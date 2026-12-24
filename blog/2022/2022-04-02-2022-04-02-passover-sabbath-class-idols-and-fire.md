@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 
 ## Introduction
 
-*[[34:25](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2065s)]* We're gonna open up with First Corinthians chapter eight and verse 1. Today's lesson, still continuation regarding Passover. It's called Idols and Fire. Idols and fire.
+*[[34:57](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2097s)]* We're gonna open up with First Corinthians chapter eight and verse 1. Today's lesson, still continuation regarding Passover. It's called Idols and Fire. Idols and fire.
 
 ## Scriptures Opened
 
-**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[35:18](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2118s)]*
+**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[35:35](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2135s)]*
 
 > <sup>[1](/bible/1-corinthians/8#v1)</sup> Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - he knoweth nothing yet as he ought to know: And that right there, I always tell brothers, never think you know it all. Never think you're a know-it-all. You can't teach them nothing, like the scribes and Pharisees thought they knew everything.
 
 
-**[John 9:39-41](/bible/john/9#v39)**  *[[38:12](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2292s)]*
+**[John 9:39-41](/bible/john/9#v39)**  *[[38:57](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2337s)]*
 
 > <sup>[39](/bible/john/9#v39)</sup> And Jesus said, For judgment I am come into this world, that they which see not might see; and that they which see might be made blind.
 >
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - but now ye say, We see; therefore your sin remaineth: We see it all, we know everything. That's why many times I tell brothers and or sisters, never say, oh, I know that already. No, you don't; you know not ought as you ought to know. Repetition is a path to mastery. As you're constantly reading and hearing the scriptures, the Most High will open your spiritual eyes to a greater understanding.
 
 
-**[1 Corinthians 8:2-6](/bible/1-corinthians/8#v2)**  *[[39:58](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2398s)]*
+**[1 Corinthians 8:2-6](/bible/1-corinthians/8#v2)**  *[[40:28](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2428s)]*
 
 > <sup>[2](/bible/1-corinthians/8#v2)</sup> And if any man think that he knoweth any thing, he knoweth nothing yet as he ought to know.
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - and one Lord Jesus Christ, by whom are all things, and we by him: All things are by Christ. He's the one the Father established to set up heaven and earth. He's the main spirit that the Lord used to create all things in Genesis 1.
 
 
-**[John 1:1-3](/bible/john/1#v1)**  *[[43:40](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2620s)]*
+**[John 1:1-3](/bible/john/1#v1)**  *[[43:58](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2638s)]*
 
 > <sup>[1](/bible/john/1#v1)</sup> In the beginning was the Word, and the Word was with God, and the Word was God.
 
@@ -93,21 +93,21 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - All things were made by him: So that's what it means back in First Corinthians chapter eight, verse six, where it says and one Lord Jesus Christ, by whom are all things, and we by him. And you know that John chapter one is why some Christians think that Christ is the heavenly Father. They have a misunderstanding on that. That's why it says he was with God.
 
 
-**[Proverbs 8:24](/bible/proverbs/8#v24)**  *[[44:40](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2680s)]*
+**[Proverbs 8:24](/bible/proverbs/8#v24)**  *[[45:23](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2723s)]*
 
 > <sup>[24](/bible/proverbs/8#v24)</sup> When there were no depths, I was brought forth; when there were no fountains abounding with water.
 
 - When there were no depths, I was brought forth: He's letting you know he was brought. That's why he said, I am the Alpha and Omega, the first and the last.
 
 
-**[Proverbs 8:30](/bible/proverbs/8#v30)**  *[[45:36](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2736s)]*
+**[Proverbs 8:30](/bible/proverbs/8#v30)**  *[[46:03](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2763s)]*
 
 > <sup>[30](/bible/proverbs/8#v30)</sup> Then I was by him, as one brought up with him: and I was daily his delight, rejoicing always before him;
 
 - Then I was by him, as one brought up with him: You see that? Then I was by him as one brought up with him, and I was daily his delight, rejoicing always before him. Christ is the Alpha; he's the first. He also said he was the Omega.
 
 
-**[Proverbs 8:12](/bible/proverbs/8#v12)**  *[[46:22](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2782s)]*
+**[Proverbs 8:12](/bible/proverbs/8#v12)**  *[[46:42](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2802s)]*
 
 > <sup>[12](/bible/proverbs/8#v12)</sup> I wisdom dwell with prudence, and find out knowledge of witty inventions.
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
     Christ is the wisdom of God. So when you read Proverbs 8 and it's talking about wisdom, I was brought up by him, I was created first: he's the wisdom of God.
 
 
-**[1 Corinthians 8:6-10](/bible/1-corinthians/8#v6)**  *[[47:16](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2836s)]*
+**[1 Corinthians 8:6-10](/bible/1-corinthians/8#v6)**  *[[47:37](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2857s)]*
 
 > <sup>[6](/bible/1-corinthians/8#v6)</sup> But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.
 
@@ -145,11 +145,11 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - sit at meat in the idol's temple: So what is Paul saying? But if I'm with a weak brother or sister and they see me, they may be saying, hey, Paul worships Buddha, Paul worships white Jesus. That's what they'll say.
 
 
-*[[49:44](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2984s)]* Now you see like that first god, that Sobek, the idol god of the river, as alligator head. There's Qetesh, idol goddess of health and beauty. This is why people want plastic surgeries and all that; they want to look a certain way. Breast implants, so you can't breastfeed your baby. And don't say you don't worship that. A lot people say, well, how do we worship the goddess of cattle? Well, if you overeat beef and you have gained 400 pounds, you, dear sister, worship Hathor, the idol goddess of cattle. Isis and Osiris, idol god of life and death.
+*[[49:56](https://www.youtube.com/watch?v=mEcJJj79JuE&t=2996s)]* Now you see like that first god, that Sobek, the idol god of the river, as alligator head. There's Qetesh, idol goddess of health and beauty. This is why people want plastic surgeries and all that; they want to look a certain way. Breast implants, so you can't breastfeed your baby. And don't say you don't worship that. A lot people say, well, how do we worship the goddess of cattle? Well, if you overeat beef and you have gained 400 pounds, you, dear sister, worship Hathor, the idol goddess of cattle. Isis and Osiris, idol god of life and death.
 
-*[[1:00:54](https://www.youtube.com/watch?v=mEcJJj79JuE&t=3654s)]* We're still dealing with these idols, and a lot of you people may think you don't worship these false gods, but you do. In case you don't know, brothers, the one on the left is a man, the one on the right is a sister. Many of these sisters are basing their ideas of beauty off drag queens. Drag queens are men who idolize women's looks. Drag queens hate the woman; they want to look like the woman because they want the man. Their features are over-exaggerated; the way they do the makeup is over, like a clown, and women today go, maybe that's the way we should look. No, sisters, you're worshiping a false god. And this is the idea of beauty. It's ridiculous. Some of our sisters based their makeup wearing off of these men. Look at this, stupid eyelashes; the colors over the eyes is based off of men with demons.
+*[[1:01:02](https://www.youtube.com/watch?v=mEcJJj79JuE&t=3662s)]* We're still dealing with these idols, and a lot of you people may think you don't worship these false gods, but you do. In case you don't know, brothers, the one on the left is a man, the one on the right is a sister. Many of these sisters are basing their ideas of beauty off drag queens. Drag queens are men who idolize women's looks. Drag queens hate the woman; they want to look like the woman because they want the man. Their features are over-exaggerated; the way they do the makeup is over, like a clown, and women today go, maybe that's the way we should look. No, sisters, you're worshiping a false god. And this is the idea of beauty. It's ridiculous. Some of our sisters based their makeup wearing off of these men. Look at this, stupid eyelashes; the colors over the eyes is based off of men with demons.
 
-**[Isaiah 57:3-4](/bible/isaiah/57#v3)**  *[[1:17:29](https://www.youtube.com/watch?v=mEcJJj79JuE&t=4649s)]*
+**[Isaiah 57:3-4](/bible/isaiah/57#v3)**  *[[1:17:50](https://www.youtube.com/watch?v=mEcJJj79JuE&t=4670s)]*
 
 > <sup>[3](/bible/isaiah/57#v3)</sup> But draw near hither, ye sons of the sorceress, the seed of the adulterer and the whore.
 
@@ -160,9 +160,9 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - against whom make ye a wide mouth, and draw out the tongue: You see a lot of some of your kids be doing this on TikTok. I want y'all to look at Cardi B. Sisters, and your kids be on TikTok and you think that's cute. That's not cute. God calls you the children of a sorceress and a child of an adulterer, and with a wide mouth and your tongue drawn out. See, the Bible covers all things. Y'all think this stuff is new. Back in the past our kids was doing it; our women was doing this evil stuff. Now you got brothers doing the same evil stupidity.
 
 
-*[[1:20:18](https://www.youtube.com/watch?v=mEcJJj79JuE&t=4818s)]* Let's go back to First Corinthians 8. I don't want y'all to forget the theme of today's class. We're dealing with idols, idols and fire. A lot of us, like I said, we can't imagine that we worship idolatry, but you do. Just look at the way you conduct yourself.
+*[[1:20:58](https://www.youtube.com/watch?v=mEcJJj79JuE&t=4858s)]* Let's go back to First Corinthians 8. I don't want y'all to forget the theme of today's class. We're dealing with idols, idols and fire. A lot of us, like I said, we can't imagine that we worship idolatry, but you do. Just look at the way you conduct yourself.
 
-**[1 Corinthians 8:10-13](/bible/1-corinthians/8#v10)**  *[[1:21:05](https://www.youtube.com/watch?v=mEcJJj79JuE&t=4865s)]*
+**[1 Corinthians 8:10-13](/bible/1-corinthians/8#v10)**  *[[1:21:25](https://www.youtube.com/watch?v=mEcJJj79JuE&t=4885s)]*
 
 > <sup>[10](/bible/1-corinthians/8#v10)</sup> For if any man see thee which hast knowledge sit at meat in the idol’s temple, shall not the conscience of him which is weak be emboldened to eat those things which are offered to idols;
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - Wherefore, if meat make my brother to offend: See what the apostle Paul said in the spirit of Christ. He said if meat make my brother to offend. What type of meat? Meat offered to idols. He said, although they don't exist, I know it's fake, but because my brother or sister is weak in the faith, they at one time believed in that, I'm not going to eat it, because they're going to be emboldened to go back into the sin that they were one time in.
 
 
-**[2 Maccabees 6:18-31](/bible/2-maccabees/6#v18)**  *[[1:26:37](https://www.youtube.com/watch?v=mEcJJj79JuE&t=5197s)]*
+**[2 Maccabees 6:18-31](/bible/2-maccabees/6#v18)**  *[[1:26:55](https://www.youtube.com/watch?v=mEcJJj79JuE&t=5215s)]*
 
 > <sup>[18](/bible/2-maccabees/6#v18)</sup> Eleazar, one of the principal scribes, an aged man, and of a well favoured countenance, was constrained to open his mouth, and to eat swine’s flesh.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - not only unto young men, but unto all his nation: Not only unto young men at that time, but into all his nation, meaning men, women, boy, girl, everybody. That's what the apostle Paul was saying in First Corinthians chapter eight. Because some of y'all always write us, or you call Deacon Asaph and say, is it okay if I go to the Christmas dinner or the Thanksgiving, just eat, I don't believe in it? Then the answer is, you shouldn't do it, because your family members that you were just showing the scriptures to, now they observe you in there. Now you cause grandma to sin, you cause grandpa to sin, you cause cousin to sin, brother to sin, uncle or aunt to sin, niece, nephew to sin.
 
 
-**[Matthew 24:7-10](/bible/matthew/24#v7)**  *[[1:41:43](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6103s)]*
+**[Matthew 24:7-10](/bible/matthew/24#v7)**  *[[1:42:52](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6172s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - and shall betray one another: This is the same thing we just read in Second Maccabees 6 with Eleazar. We'll read that and not correlate it. Christ was talking about his time and this time to come. It happened in Spain; it's going to happen here in America.
 
 
-**[Jeremiah 20:10](/bible/jeremiah/20#v10)**  *[[1:45:42](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6342s)]*
+**[Jeremiah 20:10](/bible/jeremiah/20#v10)**  *[[1:46:32](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6392s)]*
 
 > <sup>[10](/bible/jeremiah/20#v10)</sup> For I heard the defaming of many, fear on every side. Report, say they, and we will report it. All my familiars watched for my halting, saying, Peradventure he will be enticed, and we shall prevail against him, and we shall take our revenge on him.
 
@@ -294,7 +294,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - and we shall take our revenge on him: See that? We shall prevail against him, then we're going to take a revenge on you.
 
 
-**[Psalms 41:7-10](/bible/psalms/41#v7)**  *[[1:47:23](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6443s)]*
+**[Psalms 41:7-10](/bible/psalms/41#v7)**  *[[1:48:09](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6489s)]*
 
 > <sup>[7](/bible/psalms/41#v7)</sup> All that hate me whisper together against me: against me do they devise my hurt.
 
@@ -313,9 +313,9 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - that I may requite them: Hated traitors. That's one of the most worst things you can do, is be a traitor to your race. That's why we mentioned familiars: a lot of the inquisitors in Spain and Portugal, they were our own people, and a lot of the inquisitors of the Greeks were our own people also. And Paul was also a familiar. He was one too, but he repented. The Lord had mercy on him because the Lord saw a potential in him that he can use him for good. So Paul was reachable, but a lot of our brothers back in Spain and Portugal and among the Greeks, they were done. They were too far gone: too many benefits, too much wealth, too much power, too much position. Like Alcimus, Jason, Menelaus, Simon: those are familiars. You had a lot of Simon today too. Some of y'all in this damn room right now recording for massa.
 
 
-*[[1:51:35](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6695s)]* Judas had children, and they are here. They're amongst us. They show themselves.
+*[[1:52:18](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6738s)]* Judas had children, and they are here. They're amongst us. They show themselves.
 
-**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[1:52:20](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6740s)]*
+**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[1:53:08](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6788s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -356,14 +356,14 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - he should die: Anybody that did not obey the Greek authorities was put to death. The same thing happened during the time of Rome, during the time of Spain, during the time of Portugal, and it's going to happen here in these last days.
 
 
-**[1 Maccabees 1:57](/bible/1-maccabees/1#v57)**  *[[1:56:39](https://www.youtube.com/watch?v=mEcJJj79JuE&t=6999s)]*
+**[1 Maccabees 1:57](/bible/1-maccabees/1#v57)**  *[[1:57:05](https://www.youtube.com/watch?v=mEcJJj79JuE&t=7025s)]*
 
 > <sup>[57](/bible/1-maccabees/1#v57)</sup> And wheresoever was found with any the book of the testament, or if any consented to the law, the king’s commandment was, that they should put him to death.
 
 - And wheresoever was found with any the book of the testament: They did household searches to find out who had the letters of the law, what we call today the Bible. Who had those books, burned the books and killed the people because they are rebellious. This, guess what, it happened during the time of Spain and Portugal.
 
 
-**[Psalms 64:6](/bible/psalms/64#v6)**  *[[2:00:52](https://www.youtube.com/watch?v=mEcJJj79JuE&t=7252s)]*
+**[Psalms 64:6](/bible/psalms/64#v6)**  *[[2:01:26](https://www.youtube.com/watch?v=mEcJJj79JuE&t=7286s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -374,7 +374,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - both the inward thought of every one of them, and the heart, is deep: The inward thought of every one of them, every Edomite, and the heart is deep. I'm gonna give you an example. They said, hey, aren't these racist statues, the Confederates, and doesn't it offend you black people? And black people go, yeah, it's offensive. And they go, how about this, Raheem, how about we all come together and take that stuff down? And Raheem and Jezebel go, yeah, let's pull them down, pull them down. They pull the statues down from state to state, and black people were happy. So then they said, you know what, that critical race theory that's being taught in the school system about slavery, you know what, offends little white children the same way your black children was offended about slavery. Well, it offended us in the school system, so let's take it out of the school. It was a trick 22, a trick bag. The heart of every one of them. The white man says black people think only five minutes in the future; white folks think years in advance. They know the outcome of what these things is going to do. So now we trapped, we caught. We helped them tear down the racist statues; now you got to stop teaching slavery in the school system.
 
 
-**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[2:06:03](https://www.youtube.com/watch?v=mEcJJj79JuE&t=7563s)]*
+**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[2:06:12](https://www.youtube.com/watch?v=mEcJJj79JuE&t=7572s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -391,7 +391,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - being idle, with things offered unto idols: A lot of you brothers and sisters who always got idle time, and you know the ones that got idle time, because what always ends up happening, they're in the midst of fornication with somebody.
 
 
-**[2 Esdras 16:69-73](/bible/2-esdras/16#v69)**  *[[2:24:24](https://www.youtube.com/watch?v=mEcJJj79JuE&t=8664s)]*
+**[2 Esdras 16:69-73](/bible/2-esdras/16#v69)**  *[[2:25:06](https://www.youtube.com/watch?v=mEcJJj79JuE&t=8706s)]*
 
 > <sup>[69](/bible/2-esdras/16#v69)</sup> And they that consent unto them shall be had in derision and in reproach, and trodden under foot.
 
@@ -412,7 +412,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - Then shall they be known, who are my chosen: Then we're going to know who the chosen vessels of the Lord truly are, because right now everybody believes, everybody says they believe the Lord, but you're not tried and chosen until you go through this tribulation.
 
 
-**[Daniel 1:7-12](/bible/daniel/1#v7)**  *[[2:26:22](https://www.youtube.com/watch?v=mEcJJj79JuE&t=8782s)]*
+**[Daniel 1:7-12](/bible/daniel/1#v7)**  *[[2:26:52](https://www.youtube.com/watch?v=mEcJJj79JuE&t=8812s)]*
 
 > <sup>[7](/bible/daniel/1#v7)</sup> Unto whom the prince of the eunuchs gave names: for he gave unto Daniel the name of Belteshazzar; and to Hananiah, of Shadrach; and to Mishael, of Meshach; and to Azariah, of Abed–nego.
 
@@ -437,7 +437,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - let them give us pulse to eat: That means vegetables, herbs.
 
 
-**[Daniel 3:18-21](/bible/daniel/3#v18)**  *[[2:29:44](https://www.youtube.com/watch?v=mEcJJj79JuE&t=8984s)]*
+**[Daniel 3:18-21](/bible/daniel/3#v18)**  *[[2:30:10](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9010s)]*
 
 > <sup>[18](/bible/daniel/3#v18)</sup> But if not, be it known unto thee, O king, that we will not serve thy gods, nor worship the golden image which thou hast set up.
 
@@ -454,16 +454,16 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - Then these men were bound in their coats, their hosen: Hosen is an old English word that means pants.
 
 
-**[Daniel 3:25](/bible/daniel/3#v25)**  *[[2:32:54](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9174s)]*
+**[Daniel 3:25](/bible/daniel/3#v25)**  *[[2:32:48](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9168s)]*
 
 > <sup>[25](/bible/daniel/3#v25)</sup> He answered and said, Lo, I see four men loose, walking in the midst of the fire, and they have no hurt; and the form of the fourth is like the Son of God.
 
 - and the form of the fourth is like the Son of God: So this dude looked in the fire. He said, didn't we throw three men in the fire? They said, yes, king. He said, then why do I see four, and that fourth one looks like the Son of God?
 
 
-*[[2:34:30](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9270s)]* Now you might ask yourself, why are we reading this? This goes back to the prophecies we read in Second Esdras 16, which was after this. With a force they were forcing us to worship their gods, and they were using death, the fear of death, to get us to worship these other gods. Now a miracle took place, but guess what: sometimes miracles come and sometimes they don't. It's a trial and the test of your faith.
+*[[2:34:28](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9268s)]* Now you might ask yourself, why are we reading this? This goes back to the prophecies we read in Second Esdras 16, which was after this. With a force they were forcing us to worship their gods, and they were using death, the fear of death, to get us to worship these other gods. Now a miracle took place, but guess what: sometimes miracles come and sometimes they don't. It's a trial and the test of your faith.
 
-**[2 Esdras 10:22](/bible/2-esdras/10#v22)**  *[[2:34:30](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9270s)]*
+**[2 Esdras 10:22](/bible/2-esdras/10#v22)**  *[[2:35:12](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9312s)]*
 
 > <sup>[22](/bible/2-esdras/10#v22)</sup> Our psaltery is laid on the ground, our song is put to silence, our rejoicing is at an end, the light of our candlestick is put out, the ark of our covenant is spoiled, our holy things are defiled, and the name that is called upon us is almost profaned: our children are put to shame, our priests are burnt, our Levites are gone into captivity, our virgins are defiled, and our wives ravished; our righteous men carried away, our little ones destroyed, our young men are brought in bondage, and our strong men are become weak;
 
@@ -472,7 +472,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 - our wives ravished: They were raping our women.
 
 
-**[2 Maccabees 6:11](/bible/2-maccabees/6#v11)**  *[[2:36:09](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9369s)]*
+**[2 Maccabees 6:11](/bible/2-maccabees/6#v11)**  *[[2:36:32](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9392s)]*
 
 > <sup>[11](/bible/2-maccabees/6#v11)</sup> And others, that had run together into caves near by, to keep the sabbath day secretly, being discovered to Philip, were all burnt together, because they made a conscience to help themselves for the honour of the most sacred day.
 
@@ -483,7 +483,7 @@ tags: ["IUIC in the ClassRoom", "greece", "idolatry", "passover-feasts", "sabbat
 
 <div class="reading">
 
-Reading from An article on the auto-da-fé, shown on screen  *[[2:37:08](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9428s)]*
+Reading from An article on the auto-da-fé, shown on screen  *[[2:37:50](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9470s)]*
 
 > Auto-da-fé, meaning acts of faith, was the ritual of public penance carried out between the 15th and 19th centuries of condemned heretics and apostates imposed by the Spanish, Portuguese or Mexican Inquisition as punishment and enforced by civil authorities. Its most extreme form was death by burning.
 
@@ -502,9 +502,9 @@ Reading from An article on the auto-da-fé, shown on screen  *[[2:37:08](https:/
 </div>
 
 
-*[[2:43:56](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9836s)]* This is what they did to the black Jews in Spain. They burned them alive. They called it auto-da-fé. Why? Because they did not accept white supremacy Christianity. Here's another example of Portugal, where they burned the Jew alive, burned him alive. Look at the fringes he got on. Look at the border of blue on his garment, look at it at the bottom, and they went to burn him alive. That was in Peru, if I'm not mistaken, Peru in the Americas. So what have we showed you so far? Auto-da-fé, act of faith, through burning. It occurred during Babylon, it occurred during Persia-Media, it occurred during Greece, it occurred during Rome, 70 A.D. Now we're showing you Spain, Portugal and the Americas.
+*[[2:44:15](https://www.youtube.com/watch?v=mEcJJj79JuE&t=9855s)]* This is what they did to the black Jews in Spain. They burned them alive. They called it auto-da-fé. Why? Because they did not accept white supremacy Christianity. Here's another example of Portugal, where they burned the Jew alive, burned him alive. Look at the fringes he got on. Look at the border of blue on his garment, look at it at the bottom, and they went to burn him alive. That was in Peru, if I'm not mistaken, Peru in the Americas. So what have we showed you so far? Auto-da-fé, act of faith, through burning. It occurred during Babylon, it occurred during Persia-Media, it occurred during Greece, it occurred during Rome, 70 A.D. Now we're showing you Spain, Portugal and the Americas.
 
-**[Revelation 2:14](/bible/revelation/2#v14)**  *[[2:49:51](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10191s)]*
+**[Revelation 2:14](/bible/revelation/2#v14)**  *[[2:50:14](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10214s)]*
 
 > <sup>[14](/bible/revelation/2#v14)</sup> But I have a few things against thee, because thou hast there them that hold the doctrine of Balaam, who taught Balac to cast a stumblingblock before the children of Israel, to eat things sacrificed unto idols, and to commit fornication.
 
@@ -515,7 +515,7 @@ Reading from An article on the auto-da-fé, shown on screen  *[[2:37:08](https:/
 - and to commit fornication: Why? Because that showed allegiance to Rome: eat things offered to idols and to commit fornication. You had some Israelites in this church trying to convince other Israelites to do this. So this was the Roman Empire. This was after Greece, this was after Persia-Media, this was after Babylon.
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:51:45](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10305s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:51:56](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10316s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -540,7 +540,7 @@ Reading from An article on the auto-da-fé, shown on screen  *[[2:37:08](https:/
 
 <div class="reading">
 
-Reading from An article on Christianity: Lent, shown on screen  *[[2:53:24](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10404s)]*
+Reading from An article on Christianity: Lent, shown on screen  *[[2:53:37](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10417s)]*
 
 > Lent, in the Christian church, a period of penitential preparation for Easter. In Western churches it begins on Ash Wednesday, six and a half weeks before Easter, and provides for a 40-day fast.
 
@@ -553,7 +553,7 @@ Reading from An article on Christianity: Lent, shown on screen  *[[2:53:24](http
 </div>
 
 
-**[1 Timothy 4:3-8](/bible/1-timothy/4#v3)**  *[[2:55:12](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10512s)]*
+**[1 Timothy 4:3-8](/bible/1-timothy/4#v3)**  *[[2:55:36](https://www.youtube.com/watch?v=mEcJJj79JuE&t=10536s)]*
 
 > <sup>[3](/bible/1-timothy/4#v3)</sup> Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth.
 
@@ -598,7 +598,7 @@ Reading from An article on Christianity: Lent, shown on screen  *[[2:53:24](http
 
 ## In Closing
 
-*[[3:03:52](https://www.youtube.com/watch?v=mEcJJj79JuE&t=11032s)]* So all you single sisters, we got brothers in shape. Guess what, they in their 20s, 30s, 40s, 50s, 60s, so there's no excuse. So we gonna end the class right there. I pray we all learn something from today's topic. I'm trying to help the sisters out. This is love.
+*[[3:03:50](https://www.youtube.com/watch?v=mEcJJj79JuE&t=11030s)]* So all you single sisters, we got brothers in shape. Guess what, they in their 20s, 30s, 40s, 50s, 60s, so there's no excuse. So we gonna end the class right there. I pray we all learn something from today's topic. I'm trying to help the sisters out. This is love.
 
 ---
 

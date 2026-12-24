@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 
 ## Introduction
 
-*[[10:04](https://www.youtube.com/watch?v=h8lkknLPDDc&t=604s)]* Shalom, family. We're here one more time. We just passed a new moon. The Lord allowed us, now we celebrate a Sabbath. Let's give the Lord a hand for this holy days. Then, believe it or not, you need to clap your hand for yourself, you in this great wisdom, man. Then try your best to overcome you. At the end of the day is you, nobody else but you. You have to examine you. Here the title of the class: Don't you worry, Israel, everything going to be all right. Everything already waiting for us. Let's start with Romans 15, because your guys is worried too much.
+*[[10:41](https://www.youtube.com/watch?v=h8lkknLPDDc&t=641s)]* Shalom, family. We're here one more time. We just passed a new moon. The Lord allowed us, now we celebrate a Sabbath. Let's give the Lord a hand for this holy days. Then, believe it or not, you need to clap your hand for yourself, you in this great wisdom, man. Then try your best to overcome you. At the end of the day is you, nobody else but you. You have to examine you. Here the title of the class: Don't you worry, Israel, everything going to be all right. Everything already waiting for us. Let's start with Romans 15, because your guys is worried too much.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[11:30](https://www.youtube.com/watch?v=h8lkknLPDDc&t=690s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[11:52](https://www.youtube.com/watch?v=h8lkknLPDDc&t=712s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - For whatsoever things were written aforetime were written for our learning: You'll see that it's through the scriptures we're gonna have hope. It's to the scriptures that's gonna comfort us.
 
 
-**[Ephesians 5:6](/bible/ephesians/5#v6)**  *[[13:19](https://www.youtube.com/watch?v=h8lkknLPDDc&t=799s)]*
+**[Ephesians 5:6](/bible/ephesians/5#v6)**  *[[13:26](https://www.youtube.com/watch?v=h8lkknLPDDc&t=806s)]*
 
 > <sup>[6](/bible/ephesians/5#v6)</sup> Let no man deceive you with vain words: for because of these things cometh the wrath of God upon the children of disobedience.
 
@@ -37,7 +37,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - for because of these things cometh the wrath of God upon the children of disobedience: Y'all see that? It's because of that the wrath of God come upon us. So be very mindful: because of men deceiving, that's why now we're in a culture they're called Christianity culture. White men say he's a Christian, but white men ain't keeping a commandment, one. That means he is a deceiver. Perfect, is simple.
 
 
-**[Matthew 5:19](/bible/matthew/5#v19)**  *[[15:37](https://www.youtube.com/watch?v=h8lkknLPDDc&t=937s)]*
+**[Matthew 5:19](/bible/matthew/5#v19)**  *[[15:49](https://www.youtube.com/watch?v=h8lkknLPDDc&t=949s)]*
 
 > <sup>[19](/bible/matthew/5#v19)</sup> Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - the same shall be called great in the kingdom of heaven: Because their lot is to be great in the kingdom of heaven. So they ain't going to left their lot. They're going to teach as it is written. They're going to change their life for nobody. Because when they read their scriptures: oh, okay, I want to be in that lot, that lot that I can learn it and teach it to other, which is my people.
 
 
-**[Ephesians 5:6-8](/bible/ephesians/5#v6)**  *[[17:50](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1070s)]*
+**[Ephesians 5:6-8](/bible/ephesians/5#v6)**  *[[18:21](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1101s)]*
 
 > <sup>[6](/bible/ephesians/5#v6)</sup> Let no man deceive you with vain words: for because of these things cometh the wrath of God upon the children of disobedience.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - For the commandment is a lamp; and the law is light: What the Bible says: and the law is light. The law is light. You are the children of the law. You are the children of keeping God's laws. You always were. So why it seems strange to you now? It's because you've been brainwashed.
 
 
-**[John 17:8](/bible/john/17#v8)**  *[[26:20](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1580s)]*
+**[John 17:8](/bible/john/17#v8)**  *[[26:58](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1618s)]*
 
 > <sup>[8](/bible/john/17#v8)</sup> For I have given unto them the words which thou gavest me; and they have received them, and have known surely that I came out from thee, and they have believed that thou didst send me.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - and they have received them: You see that? They have received them. We understood them.
 
 
-**[John 17:14-15](/bible/john/17#v14)**  *[[28:15](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1695s)]*
+**[John 17:14-15](/bible/john/17#v14)**  *[[28:25](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1705s)]*
 
 > <sup>[14](/bible/john/17#v14)</sup> I have given them thy word; and the world hath hated them, because they are not of the world, even as I am not of the world.
 
@@ -98,21 +98,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - I pray not that thou shouldest take them out of the world, but that thou shouldest keep them from the evil: Christ say protect them from evil, because Christ know our job is going to be dangerous. You got a job to do. So that's the same thing we're saying to your guys: learn these scriptures, applying these scriptures, but we praying that God protect you from all the evil to come. COVID-19 is an evil time. But as for you that's still alive in this present time, you got a damn job to do. So buck up and do what you brought up here to do.
 
 
-**[John 17:17](/bible/john/17#v17)**  *[[32:48](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1968s)]*
+**[John 17:17](/bible/john/17#v17)**  *[[33:03](https://www.youtube.com/watch?v=h8lkknLPDDc&t=1983s)]*
 
 > <sup>[17](/bible/john/17#v17)</sup> Sanctify them through thy truth: thy word is truth.
 
 - Sanctify them through thy truth: thy word is truth: That's how we're going to be cleansed: by the word of God. If we stay in it, we're going to be cleansed. Don't worry about your old spirit. Don't worry about what you used to be in the world. If you used to be a liar, don't worry about that; the word of God will cleanse you from the spirit, the lying spirit.
 
 
-**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[33:29](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2009s)]*
+**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[33:54](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2034s)]*
 
 > <sup>[26](/bible/ephesians/5#v26)</sup> That he might sanctify and cleanse it with the washing of water by the word,
 
 - That he might sanctify and cleanse it with the washing of water by the word: Because that's what John was trying to tell our people. But John is using symbolic: the word is water. That's what the water represent: represent the word of God. That was the symbolic that John was doing it for that moment, just to come to Christ.
 
 
-**[John 17:18-19](/bible/john/17#v18)**  *[[35:56](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2156s)]*
+**[John 17:18-19](/bible/john/17#v18)**  *[[36:31](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2191s)]*
 
 > <sup>[18](/bible/john/17#v18)</sup> As thou hast sent me into the world, even so have I also sent them into the world.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - And for their sakes I sanctify myself: Christ said for our sake he kept the commandments. For our sake he obeyed what the Father said. For our sake he do the will of the Father. So we likewise, if we look in Christ as example, then we're going to do likewise. We're going to do the will of God, we're going to teach that, we're going to observe it and do it, because he was a perfect example. I cleanse myself out of all the temptations.
 
 
-**[Hebrews 2:17-18](/bible/hebrews/2#v17)**  *[[38:02](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2282s)]*
+**[Hebrews 2:17-18](/bible/hebrews/2#v17)**  *[[38:48](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2328s)]*
 
 > <sup>[17](/bible/hebrews/2#v17)</sup> Wherefore in all things it behoved him to be made like unto his brethren, that he might be a merciful and faithful high priest in things pertaining to God, to make reconciliation for the sins of the people.
 
@@ -136,14 +136,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - That's why he's qualified. Because of Christ we got their strength to do it. He's given us that blueprint. Because he did it, we can do it as well, with that mercy, with that grace. Some of us gonna slip, but their grace is there to get back in the line. Get back in line, but don't let you fall then you go all the way. You go all the way in, you cannot make a return back.
 
 
-**[Revelation 2:4](/bible/revelation/2#v4)**  *[[43:31](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2611s)]*
+**[Revelation 2:4](/bible/revelation/2#v4)**  *[[43:50](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2630s)]*
 
 > <sup>[4](/bible/revelation/2#v4)</sup> Nevertheless I have somewhat against thee, because thou hast left thy first love.
 
 - Nevertheless I have somewhat against thee, because thou hast left thy first love: Because you remember that love you have when you first heard this truth? You cannot wait to tell your family. I find me a diamond. The Lord revealed to me who am I on this earth. Then now think about the zeal you once had. Then now three years later, you hardly can open the Bible for five minutes. What happened to the zeal? But now you find yourself two, three years later, you don't have the same zeal.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[45:13](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2713s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[45:51](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2751s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - that thou mayest observe to do according to all that is written therein: All these blessings coming from this book. All these meditate coming from this book. All these observing coming from that book. But you have to read that book.
 
 
-**[Revelation 1:3](/bible/revelation/1#v3)**  *[[46:48](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2808s)]*
+**[Revelation 1:3](/bible/revelation/1#v3)**  *[[47:16](https://www.youtube.com/watch?v=h8lkknLPDDc&t=2836s)]*
 
 > <sup>[3](/bible/revelation/1#v3)</sup> Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - and they that hear the words of this prophecy, and keep those things which are written therein: When you heard these words of this prophecy, you keep them. You're supposed to keep these things, because they surely will come to pass.
 
 
-**[1 John 2:19](/bible/1-john/2#v19)**  *[[51:34](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3094s)]*
+**[1 John 2:19](/bible/1-john/2#v19)**  *[[51:48](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3108s)]*
 
 > <sup>[19](/bible/1-john/2#v19)</sup> They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us: but they went out, that they might be made manifest that they were not all of us.
 
@@ -170,14 +170,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - for if they had been of us, they would no doubt have continued with us: Because when you leave us, do you continue with us? No. God already know what kind of spirit you have on you. Is it easy for you to get upset? It's easy for you to get mad? It's easy for you to get in your emotion and your feeling? God set you to leaders that can control that for you. But you sitting there thinking that I can do it my damn self. I don't need your guys to tell me the hell to do.
 
 
-**[Sirach 32:24](/bible/sirach/32#v24)**  *[[55:36](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3336s)]*
+**[Sirach 32:24](/bible/sirach/32#v24)**  *[[55:54](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3354s)]*
 
 > <sup>[24](/bible/sirach/32#v24)</sup> He that believeth in the Lord taketh heed to the commandment; and he that trusteth in him shall fare never the worse.
 
 - He that believeth in the Lord taketh heed to the commandment: What the Bible said: taking heed to the commandment.
 
 
-**[Matthew 18:3](/bible/matthew/18#v3)**  *[[56:27](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3387s)]*
+**[Matthew 18:3](/bible/matthew/18#v3)**  *[[57:08](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3428s)]*
 
 > <sup>[3](/bible/matthew/18#v3)</sup> And said, Verily I say unto you, Except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - and become as little children: Because when your mind is converted, you become like the little children. The Bible gonna say one wife, you're gonna bow. The Bible said one wife for now. So let's listen to our Lord and Savior, because he know better. Look at the brothers, they're believing two, three wives: celebrate Passover and stripper club, all type of wicked things going on with them.
 
 
-**[Deuteronomy 18:18-19](/bible/deuteronomy/18#v18)**  *[[59:36](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3576s)]*
+**[Deuteronomy 18:18-19](/bible/deuteronomy/18#v18)**  *[[1:01:56](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3716s)]*
 
 > <sup>[18](/bible/deuteronomy/18#v18)</sup> I will raise them up a Prophet from among their brethren, like unto thee, and will put my words in his mouth; and he shall speak unto them all that I shall command him.
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - We're not equal with Christ, so surely the woman is not equal to us. We are above the woman in every ways and every sense of common sense. So your brothers, pick up your godly leadership. A lot of us, we've been living in a manly leadership. It's time to pick up your godly leadership. It's different than living as a man. You're not a man, you are gods, so act like a god. Take responsibility for your action. Raise your children.
 
 
-**[Ephesians 5:8-9](/bible/ephesians/5#v8)**  *[[1:07:45](https://www.youtube.com/watch?v=h8lkknLPDDc&t=4065s)]*
+**[Ephesians 5:8-9](/bible/ephesians/5#v8)**  *[[1:05:15](https://www.youtube.com/watch?v=h8lkknLPDDc&t=3915s)]*
 
 > <sup>[8](/bible/ephesians/5#v8)</sup> For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light:
 
@@ -227,14 +227,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - For the fruit of the Spirit is in all goodness and righteousness and truth: I want your guys to focus on that. In righteousness and truth: that's the fruit of the spirit. Some of you all want to know, yo, am I in the spirit, Deac? We just read it. That means you have to live a righteous life. You're gonna know when you're in a spirit when you live in a righteous life. That's when you're in the spirit: when you observe it and do everything that is within this Bible. You're not following after your own thought, after your own understanding. That's why you need to tell yourself shut the hell up. You might overcome a lot of things in this world if you can tell yourself shut the hell up. There's nothing wrong with that.
 
 
-**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[1:10:51](https://www.youtube.com/watch?v=h8lkknLPDDc&t=4251s)]*
+**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[1:10:59](https://www.youtube.com/watch?v=h8lkknLPDDc&t=4259s)]*
 
 > <sup>[25](/bible/deuteronomy/6#v25)</sup> And it shall be our righteousness, if we observe to do all these commandments before the Lord our God, as he hath commanded us.
 
 - And it shall be our righteousness, if we observe to do all these commandments: You see how clear it is? Our righteousness is when we're doing these commandments.
 
 
-**[1 John 2:9-10](/bible/1-john/2#v9)**  *[[1:11:39](https://www.youtube.com/watch?v=h8lkknLPDDc&t=4299s)]*
+**[1 John 2:9-10](/bible/1-john/2#v9)**  *[[1:11:57](https://www.youtube.com/watch?v=h8lkknLPDDc&t=4317s)]*
 
 > <sup>[9](/bible/1-john/2#v9)</sup> He that saith he is in the light, and hateth his brother, is in darkness even until now.
 
@@ -251,14 +251,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 - and there is none occasion of stumbling in him: You're not going to be stumbled against anything, man. You're in the commandment. You're going to notice that this is my brother, this is my sister. I got to learn how to love them according to the scripture, because Christ showing us that love.
 
 
-**[Ephesians 5:10](/bible/ephesians/5#v10)**  *[[1:23:30](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5010s)]*
+**[Ephesians 5:10](/bible/ephesians/5#v10)**  *[[1:23:49](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5029s)]*
 
 > <sup>[10](/bible/ephesians/5#v10)</sup> Proving what is acceptable unto the Lord.
 
 - Proving what is acceptable unto the Lord: You see the fruit of the spirit gonna teach us what is acceptable in the eyes of God, not in men. Because when you're trying to justify yourself before man, it ain't going to happen.
 
 
-**[Galatians 5:22](/bible/galatians/5#v22)**  *[[1:24:28](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5068s)]*
+**[Galatians 5:22](/bible/galatians/5#v22)**  *[[1:24:33](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5073s)]*
 
 > <sup>[22](/bible/galatians/5#v22)</sup> But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "love", "marriage-family
 
 <div class="reading">
 
-Reading from The words love, compassion and charity, on screen  *[[1:24:28](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5068s)]*
+Reading from The words love, compassion and charity, on screen  *[[1:25:03](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5103s)]*
 
 > Love: an intense feeling of deep affection. Synonyms: tenderness, warmth, fondness, intimacy, attachment, devotion, endearment, adoration, worship, passion, adore, desire, lust.
 
@@ -284,7 +284,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 </div>
 
 
-**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[1:32:43](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5563s)]*
+**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[1:32:59](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5579s)]*
 
 > <sup>[22](/bible/galatians/5#v22)</sup> But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
 
@@ -299,14 +299,14 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - Meekness, temperance: against such there is no law: When you have these spirit in you, that spirit will never go off. The spirit of charity will keep you going. The spirit of charity will cover many things for you. The spirit of charity will open doors for you. A spirit of charity will give you a good name.
 
 
-**[Galatians 5:24](/bible/galatians/5#v24)**  *[[1:38:25](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5905s)]*
+**[Galatians 5:24](/bible/galatians/5#v24)**  *[[1:39:03](https://www.youtube.com/watch?v=h8lkknLPDDc&t=5943s)]*
 
 > <sup>[24](/bible/galatians/5#v24)</sup> And they that are Christ’s have crucified the flesh with the affections and lusts.
 
 - And they that are Christ's have crucified the flesh: Those that are in Christ, you're gonna crucify your flesh. Meaning that any thought that will pop up in it, you will not manifest it in your flesh. That's how you crucify. Because when we crucify the flesh, we're not gonna let the flesh control us.
 
 
-**[1 Peter 2:1](/bible/1-peter/2#v1)**  *[[1:41:37](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6097s)]*
+**[1 Peter 2:1](/bible/1-peter/2#v1)**  *[[1:42:19](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6139s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -328,9 +328,9 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - For as many as are led by the Spirit of God, they are the sons of God: When you led by the spirit of God, you are the son of God. You're going to look at the sister next to you: that's your sister, you're going to treat him as a sister. You're going to look at your husband: this is my brother before he was a husband; this is my brother, then he's also my husband. So you're gonna treat him right. The same thing towards a brother: you have to look at the sister, she's your sister before she was your wife, so treat her right. No man gonna mistreat his body, so likewise you cannot mistreat your wife, because she's a part of you. She is one flesh; you and her is one flesh.
 
 
-*[[1:46:38](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6398s)]* That's why we tell you guys it's gonna be okay. Don't worry, Israel, you're gonna be okay. Everything going to be all right.
+*[[1:46:47](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6407s)]* That's why we tell you guys it's gonna be okay. Don't worry, Israel, you're gonna be okay. Everything going to be all right.
 
-**[Ephesians 5:10-13](/bible/ephesians/5#v10)**  *[[1:46:38](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6398s)]*
+**[Ephesians 5:10-13](/bible/ephesians/5#v10)**  *[[1:47:01](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6421s)]*
 
 > <sup>[10](/bible/ephesians/5#v10)</sup> Proving what is acceptable unto the Lord.
 
@@ -349,7 +349,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - But all things that are reproved are made manifest by the light: It's gonna manifest itself. It's gonna change itself, because it's in the law. Because the laws of God gonna show you if he's good or evil. The scripture going to manifest itself. It's going to show you who's of God, who's not of God. No one can hide, because the scripture is the light that shine in this dark place.
 
 
-**[Acts 20:28-31](/bible/acts/20#v28)**  *[[1:50:27](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6627s)]*
+**[Acts 20:28-31](/bible/acts/20#v28)**  *[[1:51:01](https://www.youtube.com/watch?v=h8lkknLPDDc&t=6661s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -372,7 +372,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - with tears: You see that? That's what we do every day, all day, Sabbath class, regular class: tears coming out our eyes to tell you don't follow up to these brothers, man.
 
 
-**[Ephesians 5:15-17](/bible/ephesians/5#v15)**  *[[2:08:21](https://www.youtube.com/watch?v=h8lkknLPDDc&t=7701s)]*
+**[Ephesians 5:15-17](/bible/ephesians/5#v15)**  *[[2:09:11](https://www.youtube.com/watch?v=h8lkknLPDDc&t=7751s)]*
 
 > <sup>[15](/bible/ephesians/5#v15)</sup> See then that ye walk circumspectly, not as fools, but as wise,
 
@@ -387,14 +387,14 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - Wherefore be ye not unwise, but understanding what the will of the Lord is: If we know what the will of God is, would we join Islam? Now you know what the will of God is. God could have killed you, could have killed me, but he spared our life and given us the greatest wisdom in the planet earth: be able to see in darkness, to have a spiritual eyes.
 
 
-**[Psalms 40:8](/bible/psalms/40#v8)**  *[[2:15:18](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8118s)]*
+**[Psalms 40:8](/bible/psalms/40#v8)**  *[[2:15:32](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8132s)]*
 
 > <sup>[8](/bible/psalms/40#v8)</sup> I delight to do thy will, O my God: yea, thy law is within my heart.
 
 - I delight to do thy will, O my God: yea, thy law is within my heart: When God's laws is within your heart, brothers, you're not going to entertain your thoughts. When God's laws is in your mind, brother, you're not going to entertain whatever you see in this world. There's a war against you inside your head every day. And how do you conquer this world, that spiritual warfare you got going inside your head? You got to upload these laws. You give time for the Lord; trust me, he's not going to do you wrong.
 
 
-**[Ephesians 5:20-21](/bible/ephesians/5#v20)**  *[[2:17:02](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8222s)]*
+**[Ephesians 5:20-21](/bible/ephesians/5#v20)**  *[[2:17:05](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8225s)]*
 
 > <sup>[20](/bible/ephesians/5#v20)</sup> Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ;
 
@@ -405,7 +405,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - Submitting yourselves one to another in the fear of God: That's the part I want to get to. Did he say we equal to one another? They say submit yourself to one another, because we know how God deal with order.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:18:37](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8317s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:19:10](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8350s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -414,7 +414,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you: Even though your husband at home, you make it difficult for him. I said sister, you have a roof over your head? Yes. You got food in the refrigerator? Yes. You got clothes to wear? Yes. Your husband have a job? Yes. So where the problem come from? There should not be no problem unless we make a problem in our imagination. The things we imagined, we trouble our own home, man.
 
 
-**[Ephesians 5:22-24](/bible/ephesians/5#v22)**  *[[2:24:43](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8683s)]*
+**[Ephesians 5:22-24](/bible/ephesians/5#v22)**  *[[2:25:39](https://www.youtube.com/watch?v=h8lkknLPDDc&t=8739s)]*
 
 > <sup>[22](/bible/ephesians/5#v22)</sup> Wives, submit yourselves unto your own husbands, as unto the Lord.
 
@@ -431,7 +431,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - so let the wives be to their own husbands in every thing: You see that? Not in something: in everything she has to be submitted. He don't have a job, that I can understand: you bring grief to that man, I can understand that. But if he's doing all that, what they're grieving for? It's because you the damn devil. Would that not be wise for you to make his life a little easier? Maybe you can go in the internet trying to find a job inside, a little part-time inside, help the brother.
 
 
-**[Ephesians 4:11-13](/bible/ephesians/4#v11)**  *[[2:30:58](https://www.youtube.com/watch?v=h8lkknLPDDc&t=9058s)]*
+**[Ephesians 4:11-13](/bible/ephesians/4#v11)**  *[[2:31:27](https://www.youtube.com/watch?v=h8lkknLPDDc&t=9087s)]*
 
 > <sup>[11](/bible/ephesians/4#v11)</sup> And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers;
 
@@ -452,7 +452,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 - We should be very diligent for these leaders that God set over us, man. You have your Bishop Nathanyel, you got the deacons, the captains, the officers. Those are great men. They're set up for you. They're there to serve you. Don't make their jobs grievous. Don't make their job hard.
 
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[2:35:41](https://www.youtube.com/watch?v=h8lkknLPDDc&t=9341s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[2:36:30](https://www.youtube.com/watch?v=h8lkknLPDDc&t=9390s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -465,7 +465,7 @@ Reading from The words love, compassion and charity, on screen  *[[1:24:28](http
 
 ## In Closing
 
-*[[2:37:22](https://www.youtube.com/watch?v=h8lkknLPDDc&t=9442s)]* Go back to your dirty couch you left behind. With that, brothers and sisters, we love you. Happy Sabbath, man.
+*[[2:37:27](https://www.youtube.com/watch?v=h8lkknLPDDc&t=9447s)]* Go back to your dirty couch you left behind. With that, brothers and sisters, we love you. Happy Sabbath, man.
 
 ---
 

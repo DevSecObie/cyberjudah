@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 
 ## Introduction
 
-*[[11:15](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=675s)]* Shalom, family. Most High in Christ bless you all, and for those online, Most High in Christ bless you. Happy Sabbath. Happy New Year. Passover's almost here, everybody. I haven't been on a class in a minute, but it's good to have the opportunity to sit amongst you men and ladies and teach the word of God. Today's class is entitled Jesus Christ, the Word Made Flesh. So, Jesus Christ, the Lord and Savior, the King of kings. He is the guy. Here's the thing. You have some New Testament people that would say that the Old Testament is done away with and we're under a new covenant, based on Hebrews 8 and 8, the new covenant. And then you would have some Old Testament Israelites that would say that the New Testament is not real. Both sides are wrong. The Old and New Testament is the complete story of our Lord and Savior, Jesus Christ.
+*[[10:57](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=657s)]* Shalom, family. Most High in Christ bless you all, and for those online, Most High in Christ bless you. Happy Sabbath. Happy New Year. Passover's almost here, everybody. I haven't been on a class in a minute, but it's good to have the opportunity to sit amongst you men and ladies and teach the word of God. Today's class is entitled Jesus Christ, the Word Made Flesh. So, Jesus Christ, the Lord and Savior, the King of kings. He is the guy. Here's the thing. You have some New Testament people that would say that the Old Testament is done away with and we're under a new covenant, based on Hebrews 8 and 8, the new covenant. And then you would have some Old Testament Israelites that would say that the New Testament is not real. Both sides are wrong. The Old and New Testament is the complete story of our Lord and Savior, Jesus Christ.
 
 ## Scriptures Opened
 
-**[Hebrews 10:7](/bible/hebrews/10#v7)**  *[[15:15](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=915s)]*
+**[Hebrews 10:7](/bible/hebrews/10#v7)**  *[[15:29](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=929s)]*
 
 > <sup>[7](/bible/hebrews/10#v7)</sup> Then said I, Lo, I come (in the volume of the book it is written of me,) to do thy will, O God.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - It is written of me: He said, I come in the volume of all those writings, because those writings testify of me. Testify of me means it speaks about me. He had to explain to the Hebrews so they understand that it does not matter what anybody says, I'm all over it.
 
 
-**[Psalms 40:7-8](/bible/psalms/40#v7)**  *[[17:20](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1040s)]*
+**[Psalms 40:7-8](/bible/psalms/40#v7)**  *[[18:06](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1086s)]*
 
 > <sup>[7](/bible/psalms/40#v7)</sup> Then said I, Lo, I come: in the volume of the book it is written of me,
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - I delight to do thy will, O my God: To do the will of God. So Christ was sent to do the will of God.
 
 
-**[John 5:30](/bible/john/5#v30)**  *[[18:28](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1108s)]*
+**[John 5:30](/bible/john/5#v30)**  *[[18:48](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1128s)]*
 
 > <sup>[30](/bible/john/5#v30)</sup> I can of mine own self do nothing: as I hear, I judge: and my judgment is just; because I seek not mine own will, but the will of the Father which hath sent me.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - But the will of the Father which hath sent me: For the life of me, what I cannot understand and wrap my mind around is how did the witchcraft which we call Christianity, the religion, turn us into all nations could be saved? For those that don't understand, some of the words I say might be shocking, like the witchcraft of Christianity religion. If you take your time and if you believe in Christ like you say you do, you'll go through the scriptures and understand from the beginning he was only coming to die for the nation of Israel. I know what you're thinking: St. John 3:16. There's no difference between Jew and Greek, Romans 2. I know what you're thinking. But let's read what Christ said.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[20:10](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1210s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[20:16](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1216s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Cap: A lot of you all know we speak to a lot of people on the app we use called Clubhouse. We've destroyed John 3:16. So then they came with Galatians chapter 3, no Jew, no Greek. Destroyed that. Now they had to invent a spiritual Israel. And now they are on the speaking point of no flesh and blood shall enter the kingdom of heaven, so now your race don't matter. It's just forever morphing into something else.
 
 
-**[Psalms 40:7-9](/bible/psalms/40#v7)**  *[[22:51](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1371s)]*
+**[Psalms 40:7-9](/bible/psalms/40#v7)**  *[[23:20](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1400s)]*
 
 > <sup>[7](/bible/psalms/40#v7)</sup> Then said I, Lo, I come: in the volume of the book it is written of me,
 >
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Lo, I come in the volume of the book: Now how would you know that Christ comes in the volume of the book? What would you have to do? Brother Michael: you have to read. Another word? Study. Study, that's very good.
 
 
-**[John 5:39-40](/bible/john/5#v39)**  *[[24:00](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1440s)]*
+**[John 5:39-40](/bible/john/5#v39)**  *[[24:31](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1471s)]*
 
 > <sup>[39](/bible/john/5#v39)</sup> Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And ye will not come to me, that ye might have life: And many of our people will not come to him. Because if you come to Christ, how do you come to him?
 
 
-**[James 1:5](/bible/james/1#v5)**  *[[24:34](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1474s)]*
+**[James 1:5](/bible/james/1#v5)**  *[[25:18](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1518s)]*
 
 > <sup>[5](/bible/james/1#v5)</sup> If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And it shall be given him: So how you come to him is you search the scriptures. He said, You come and I will sup with you. I will feed you understanding. I will make it without a shadow of a doubt that I am the Messiah. But you have to search the scriptures.
 
 
-**[Isaiah 43:11](/bible/isaiah/43#v11)**  *[[25:30](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1530s)]*
+**[Isaiah 43:11](/bible/isaiah/43#v11)**  *[[26:31](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1591s)]*
 
 > <sup>[11](/bible/isaiah/43#v11)</sup> I, even I, am the Lord; and beside me there is no saviour.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - I, even I, am the Lord; and beside me there is no saviour: They say, See? In the Old Testament, God said there's no savior but him. What we would respond with is we would stay in the Old Testament and show them you don't understand what you're speaking about.
 
 
-**[Nehemiah 9:27](/bible/nehemiah/9#v27)**  *[[26:12](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1572s)]*
+**[Nehemiah 9:27](/bible/nehemiah/9#v27)**  *[[27:07](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1627s)]*
 
 > <sup>[27](/bible/nehemiah/9#v27)</sup> Therefore thou deliveredst them into the hand of their enemies, who vexed them: and in the time of their trouble, when they cried unto thee, thou heardest them from heaven; and according to thy manifold mercies thou gavest them saviours, who saved them out of the hand of their enemies.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - But God said he was always going to send saviors to us. You know who the saviors today are? We're those guys. Right here. You are the saviors to bring to the people the truth. And to bring it to them, you got to be able to show them Christ is throughout all of the Bible. From the beginning of time, he's always been mentioned.
 
 
-**[John 5:45-47](/bible/john/5#v45)**  *[[28:35](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1715s)]*
+**[John 5:45-47](/bible/john/5#v45)**  *[[28:52](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1732s)]*
 
 > <sup>[45](/bible/john/5#v45)</sup> Do not think that I will accuse you to the Father: there is one that accuseth you, even Moses, in whom ye trust.
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - But if ye believe not his writings, how shall ye believe my words: So let me ask a question. If Moses wrote something on paper, when he wrote it, it became what? On a piece of paper, write down S T O P. I know what it spells. What is it? It's a word, right? So Moses wrote down words on a paper. Those words was Christ. How do we know that? Somebody said it earlier: John 1. Isaiah wrote words. Baruch wrote words. Wisdom of Solomon, David, Asaph, they wrote words. Look what the word is.
 
 
-**[John 1:1-3](/bible/john/1#v1)**  *[[30:23](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1823s)]*
+**[John 1:1-3](/bible/john/1#v1)**  *[[30:48](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=1848s)]*
 
 > <sup>[1](/bible/john/1#v1)</sup> In the beginning was the Word, and the Word was with God, and the Word was God.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 > <sup>[15](/bible/john/1#v15)</sup> John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.
 
 
-**[Philippians 2:6-7](/bible/philippians/2#v6)**  *[[33:45](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2025s)]*
+**[Philippians 2:6-7](/bible/philippians/2#v6)**  *[[33:59](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2039s)]*
 
 > <sup>[6](/bible/philippians/2#v6)</sup> Who, being in the form of God, thought it not robbery to be equal with God:
 >
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And took upon him the form of a servant, and was made in the likeness of men: He took on the form of a servant and was made in the flesh like a man. So the word was with God. Where was God literally? In the heaven, right? And Christ was in the heaven with God. And then he came down from heaven to earth and came as a man.
 
 
-**[Wisdom of Solomon 18:14-15](/bible/wisdom-of-solomon/18#v14)**  *[[34:52](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2092s)]*
+**[Wisdom of Solomon 18:14-15](/bible/wisdom-of-solomon/18#v14)**  *[[34:53](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2093s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/18#v14)</sup> For while all things were in quiet silence, and that night was in the midst of her swift course,
 >
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - As a fierce man of war into the midst of a land of destruction: Okay, that's going to be the last days. He's coming back down from heaven to this earth. So that means he went back to the Father. And he went back in his heavenly form, and he is the word. But then he's going to come back down. But next time he will not visit us as a man. He's coming down in his full power.
 
 
-**[Proverbs 8:22-32](/bible/proverbs/8#v22)**  *[[35:42](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2142s)]*
+**[Proverbs 8:22-32](/bible/proverbs/8#v22)**  *[[36:03](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2163s)]*
 
 - Nothing without him was made that was made.
 
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - For blessed are they that keep my ways: It's blessed that you keep my ways, cuz without him there was nothing made that was made. He was God's first creation. He said, I was with him from the beginning. I am his representative on earth. And I came down for you. And guess what? If you want to find me, where can you find me? Lo, I come in the volume of a book. It is written of me. So he came in the word, and he came in the flesh.
 
 
-**[1 John 5:6](/bible/1-john/5#v6)**  *[[37:54](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2274s)]*
+**[1 John 5:6](/bible/1-john/5#v6)**  *[[38:17](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2297s)]*
 
 > <sup>[6](/bible/1-john/5#v6)</sup> This is he that came by water and blood, even Jesus Christ; not by water only, but by water and blood. And it is the Spirit that beareth witness, because the Spirit is truth.
 
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 
     So that was the flesh and blood he came in.
 
-**[John 14:19](/bible/john/14#v19)**  *[[42:40](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2560s)]*
+**[John 14:19](/bible/john/14#v19)**  *[[42:53](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2573s)]*
 
 > <sup>[19](/bible/john/14#v19)</sup> Yet a little while, and the world seeth me no more; but ye see me: because I live, ye shall live also.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - That's why I told you, search the scriptures, for in them you think you have eternal life. He said they testify of me, but you got to study. You got to search the scriptures, and if you keep my laws, I'm going to give you an understanding and I'm going to reveal myself throughout the scriptures to you. All throughout the Bible you're going to see that I'm all over it.
 
 
-**[John 14:14-18](/bible/john/14#v14)**  *[[44:22](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2662s)]*
+**[John 14:14-18](/bible/john/14#v14)**  *[[44:33](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2673s)]*
 
 > <sup>[14](/bible/john/14#v14)</sup> If ye shall ask any thing in my name, I will do it.
 
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - I will come to you: Now imagine this. Christ was explaining to his disciples, right? The apostles talked with him. They fellowshipped. They broke bread. They saw him crucified. I was telling you that he wasn't referring to them right then and there. It's in the last days he's talking about.
 
 
-**[John 14:26-27](/bible/john/14#v26)**  *[[49:02](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2942s)]*
+**[John 14:26-27](/bible/john/14#v26)**  *[[49:31](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=2971s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -321,14 +321,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
     My aha moment: he that leadeth into captivity shall go into captivity. So you telling me after this there's payback? Where do I sign up?
 
 
-**[Matthew 11:28](/bible/matthew/11#v28)**  *[[53:05](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3185s)]*
+**[Matthew 11:28](/bible/matthew/11#v28)**  *[[53:26](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3206s)]*
 
 > <sup>[28](/bible/matthew/11#v28)</sup> Come unto me, all ye that labour and are heavy laden, and I will give you rest.
 
 - Come unto me, all ye that labour and are heavy laden, and I will give you rest: You know what Christ told us? That was the rest for me. Let's read about that labor and heavy laden.
 
 
-**[Lamentations 1:3](/bible/lamentations/1#v3)**  *[[53:05](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3185s)]*
+**[Lamentations 1:3](/bible/lamentations/1#v3)**  *[[54:06](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3246s)]*
 
 > <sup>[3](/bible/lamentations/1#v3)</sup> Judah is gone into captivity because of affliction, and because of great servitude: she dwelleth among the heathen, she findeth no rest: all her persecutors overtook her between the straits.
 
@@ -337,7 +337,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - She findeth no rest: all her persecutors overtook her between the straits: So it says the labor is captivity. Judah's going to captivity and they are persecuted. They are brought to hard bondage. We serve our enemies. Guess what? And because of that, we have no rest.
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[54:09](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3249s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[54:49](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3289s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Here's one way: believe that all nations can be saved. That filthy lying doctrine that Christ came for everybody. This is not your rest. Christ said, Come unto me. I'm going to give you rest. Lo, I will comfort you. I'm going to bring these things to remembrance. I'm going to show you what this Bible really means. And that's the comfort we have.
 
 
-**[Isaiah 10:24-27](/bible/isaiah/10#v24)**  *[[55:52](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3352s)]*
+**[Isaiah 10:24-27](/bible/isaiah/10#v24)**  *[[56:03](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3363s)]*
 
 > <sup>[24](/bible/isaiah/10#v24)</sup> Therefore thus saith the Lord God of hosts, O my people that dwellest in Zion, be not afraid of the Assyrian: he shall smite thee with a rod, and shall lift up his staff against thee, after the manner of Egypt.
 
@@ -367,7 +367,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And the yoke shall be destroyed because of the anointing: And the yoke is going to be destroyed because of the Christ returning. Because of the anointing, or the Christ, the yoke is going to be destroyed.
 
 
-**[Isaiah 10:12](/bible/isaiah/10#v12)**  *[[57:26](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3446s)]*
+**[Isaiah 10:12](/bible/isaiah/10#v12)**  *[[58:13](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3493s)]*
 
 > <sup>[12](/bible/isaiah/10#v12)</sup> Wherefore it shall come to pass, that when the Lord hath performed his whole work upon mount Zion and on Jerusalem, I will punish the fruit of the stout heart of the king of Assyria, and the glory of his high looks.
 
@@ -376,7 +376,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - I will punish the fruit of the stout heart of the king of Assyria, and the glory of his high looks: That's talking about America, Esau I should say. The stout heart is Esau. His pride has deceived him.
 
 
-**[Matthew 11:28-30](/bible/matthew/11#v28)**  *[[58:20](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3500s)]*
+**[Matthew 11:28-30](/bible/matthew/11#v28)**  *[[59:04](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3544s)]*
 
 > <sup>[28](/bible/matthew/11#v28)</sup> Come unto me, all ye that labour and are heavy laden, and I will give you rest.
 >
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - For my yoke is easy, and my burden is light: The yoke I have is easy. And the burden I have for you is very light, opposed to the burden you have now.
 
 
-**[Lamentations 3:24-27](/bible/lamentations/3#v24)**  *[[59:21](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3561s)]*
+**[Lamentations 3:24-27](/bible/lamentations/3#v24)**  *[[1:00:14](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3614s)]*
 
 > <sup>[24](/bible/lamentations/3#v24)</sup> The Lord is my portion, saith my soul; therefore will I hope in him.
 >
@@ -412,7 +412,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - It is good for a man that he bear the yoke in his youth: This is the yoke Christ talked about. This is the yoke you bear. You be patient and wait, cuz I will pay back your enemies. And that's what we're doing. We are waiting patiently for this yoke to come off of us. He said, Take on my yoke. Wait on me. Be patient. Keep my laws. Don't worry. I got you. I'm going to deliver you. He said, Lo, I come in the volume of the book. So that being said, we're just scraping the beginning of Christ being written throughout the Old Testament.
 
 
-**[Acts 28:23](/bible/acts/28#v23)**  *[[1:00:57](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3657s)]*
+**[Acts 28:23](/bible/acts/28#v23)**  *[[1:02:07](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3727s)]*
 
 > <sup>[23](/bible/acts/28#v23)</sup> And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.
 
@@ -429,7 +429,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Persuading them: You know what to persuade somebody means? You have to go over and over again, a preponderance of evidence. After a while, you can't resist the word. It's too much coming at you that here he is right here. That's why we say to you Old Testament Israelites: we'll just stay in the Old. We don't got to leave the Old Testament and preach Christ. You going to use Isaiah, have no other gods before me, and we going to go over: God called us gods. We were called gods.
 
 
-**[John 1:18](/bible/john/1#v18)**  *[[1:04:27](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3867s)]*
+**[John 1:18](/bible/john/1#v18)**  *[[1:04:50](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3890s)]*
 
 > <sup>[18](/bible/john/1#v18)</sup> No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.
 
@@ -442,7 +442,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And then he disseminated his information to Christ. Christ disseminated to us, the prophets, to disseminate to the people. Christ is not down here speaking to you directly. He's speaking to you through us. And God is speaking to us through Christ. And the women speak to the children, representing us. That's the flow.
 
 
-**[John 5:37](/bible/john/5#v37)**  *[[1:05:31](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3931s)]*
+**[John 5:37](/bible/john/5#v37)**  *[[1:06:08](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=3968s)]*
 
 > <sup>[37](/bible/john/5#v37)</sup> And the Father himself, which hath sent me, hath borne witness of me. Ye have neither heard his voice at any time, nor seen his shape.
 
@@ -451,7 +451,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - I like that engagement. I don't want to feel like I'm just talking to myself. All you men are meant to be prophets, right? So talk like prophets. Don't sit here like it's church folk. You want us to pass around the thing so we can collect tithes? Can somebody pull out a tambourine so these guys can start beating it? We are the prophets of God. That's who we are.
 
 
-**[Acts 28:23-24](/bible/acts/28#v23)**  *[[1:07:14](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4034s)]*
+**[Acts 28:23-24](/bible/acts/28#v23)**  *[[1:07:28](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4048s)]*
 
 > <sup>[23](/bible/acts/28#v23)</sup> And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.
 >
@@ -462,7 +462,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And some refuse to believe.
 
 
-**[Romans 3:3-4](/bible/romans/3#v3)**  *[[1:08:16](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4096s)]*
+**[Romans 3:3-4](/bible/romans/3#v3)**  *[[1:09:18](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4158s)]*
 
 > <sup>[3](/bible/romans/3#v3)</sup> For what if some did not believe? shall their unbelief make the faith of God without effect?
 >
@@ -475,7 +475,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - That's why they wanted to kill Paul, cuz Paul was cutting them with scripture. Showing them who the Christ was. Cuz remember, at a point Paul didn't believe on Christ. And then when he was shown him, his whole perspective changed.
 
 
-**[Acts 28:25-28](/bible/acts/28#v25)**  *[[1:09:55](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4195s)]*
+**[Acts 28:25-28](/bible/acts/28#v25)**  *[[1:09:59](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4199s)]*
 
 > <sup>[25](/bible/acts/28#v25)</sup> And when they agreed not among themselves, they departed, after that Paul had spoken one word, Well spake the Holy Ghost by Esaias the prophet unto our fathers,
 
@@ -490,7 +490,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - That the salvation of God is sent unto the Gentiles, and that they will hear it: He said the Gentiles, we know, is the scattered Israelites. He said some of them will not change. They do not want to hear. And God said, Fine.
 
 
-**[Isaiah 6:9-11](/bible/isaiah/6#v9)**  *[[1:10:41](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4241s)]*
+**[Isaiah 6:9-11](/bible/isaiah/6#v9)**  *[[1:11:12](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4272s)]*
 
 > <sup>[9](/bible/isaiah/6#v9)</sup> And he said, Go, and tell this people, Hear ye indeed, but understand not; and see ye indeed, but perceive not.
 >
@@ -503,7 +503,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Then said I, Lord, how long? And he answered, Until the cities be wasted without inhabitant: He said until when? Till after I destroy them? They going to have to learn when? After death. He said some of them I don't want them to understand. Why don't he want them to understand? Cuz he had enough of them.
 
 
-**[Acts 7:51-53](/bible/acts/7#v51)**  *[[1:11:29](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4289s)]*
+**[Acts 7:51-53](/bible/acts/7#v51)**  *[[1:12:42](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4362s)]*
 
 - That's these church folk today. I've said this for years, the biggest opposition we got is not even from Esau, it's from you black Christian pastors and your brethren. They will try to kill us. And all we doing is reading the Bible. Meanwhile, the dude is selling Xanax and crack. He's twerking. And you all deal with that stuff. And then we'll read the Bible and you all will come out pistols. They'll come out throwing shoes at us. They hate the word of God.
 
@@ -528,7 +528,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Deacon Abbayael: I like messing with the Old Testament Israel. And the reason being is because it's my job to make you accountable for the stuff that's coming out your mouth. You will never be able to say you didn't know Christ was there. And that's what Paul was doing. What we just read in Acts 28, Paul was showing them. And when they denied it, what did he say? He pulled Isaiah 6. Because it's come out now, they hear it, but they're denying it.
 
 
-**[Proverbs 30:4](/bible/proverbs/30#v4)**  *[[1:17:08](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4628s)]*
+**[Proverbs 30:4](/bible/proverbs/30#v4)**  *[[1:17:55](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4675s)]*
 
 > <sup>[4](/bible/proverbs/30#v4)</sup> Who hath ascended up into heaven, or descended? who hath gathered the wind in his fists? who hath bound the waters in a garment? who hath established all the ends of the earth? what is his name, and what is his son’s name, if thou canst tell?
 
@@ -543,7 +543,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Very good. That's a good precept right there. So let's go Old Testament now.
 
 
-**[Genesis 3:15-16](/bible/genesis/3#v15)**  *[[1:18:40](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4720s)]*
+**[Genesis 3:15-16](/bible/genesis/3#v15)**  *[[1:19:22](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4762s)]*
 
 > <sup>[15](/bible/genesis/3#v15)</sup> And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.
 
@@ -562,14 +562,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
 
-**[Ephesians 5:23](/bible/ephesians/5#v23)**  *[[1:20:36](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4836s)]*
+**[Ephesians 5:23](/bible/ephesians/5#v23)**  *[[1:21:09](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4869s)]*
 
 > <sup>[23](/bible/ephesians/5#v23)</sup> For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body.
 
 - Even as Christ is the head of the church: Who's the head of the church? And he is the saviour of the body. So when it says bruise thy head, the head is Christ.
 
 
-**[Isaiah 53:5](/bible/isaiah/53#v5)**  *[[1:21:38](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4898s)]*
+**[Isaiah 53:5](/bible/isaiah/53#v5)**  *[[1:21:40](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4900s)]*
 
 > <sup>[5](/bible/isaiah/53#v5)</sup> But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.
 
@@ -580,7 +580,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - When you read Isaiah 53, this is the scripture which Paul would have used to explain the Messiah being bruised, his head being bruised, he being the head, bruised for our sins. So back in Genesis the Messiah was being spoken of, in the laws of Moses.
 
 
-**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:22:30](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4950s)]*
+**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:22:33](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4953s)]*
 
 > <sup>[15](/bible/genesis/3#v15)</sup> And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.
 
@@ -589,7 +589,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And thou shalt bruise his heel: Now the ones that bruised him was Esau, the Romans. They bruised him, they killed him. So don't forget that. And we are going to bruise his heel.
 
 
-**[Romans 16:20](/bible/romans/16#v20)**  *[[1:22:35](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4955s)]*
+**[Romans 16:20](/bible/romans/16#v20)**  *[[1:23:17](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=4997s)]*
 
 > <sup>[20](/bible/romans/16#v20)</sup> And the God of peace shall bruise Satan under your feet shortly. The grace of our Lord Jesus Christ be with you. Amen.
 
@@ -598,14 +598,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - So this is the thing: they're going to be put under foot shortly. Be patient. Be patient. It's going to happen. I love these scriptures, man.
 
 
-**[Daniel 2:40](/bible/daniel/2#v40)**  *[[1:23:42](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5022s)]*
+**[Daniel 2:40](/bible/daniel/2#v40)**  *[[1:24:15](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5055s)]*
 
 > <sup>[40](/bible/daniel/2#v40)</sup> And the fourth kingdom shall be strong as iron: forasmuch as iron breaketh in pieces and subdueth all things: and as iron that breaketh all these, shall it break in pieces and bruise.
 
 - Shall it break in pieces and bruise: And bruise. That fourth kingdom is Rome, which is... America's offspring of that. Esau is going to be bruised. But by who? We just read the God of peace shall surely bruise him and bring him under foot.
 
 
-**[2 Kings 14:7](/bible/2-kings/14#v7)**  *[[1:24:47](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5087s)]*
+**[2 Kings 14:7](/bible/2-kings/14#v7)**  *[[1:25:06](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5106s)]*
 
 > <sup>[7](/bible/2-kings/14#v7)</sup> He slew of Edom in the valley of salt ten thousand, and took Selah by war, and called the name of it Joktheel unto this day.
 
@@ -618,7 +618,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - What is the irony that that's the name of the land, Joktheel? Didn't it say we going to put him under heel, under the foot? They're going to be brought in subjection. Now let this marinate in your mind a little bit. Imagine the prophets of the New Testament reading all the prophecies, and we're not even getting to all of them. Imagine them reading this: that eventually they're going to be subdued. Esau, the nations.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[1:26:05](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5165s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[1:26:52](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5212s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
@@ -631,7 +631,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Christ said, Don't worry. I'mma comfort you. I'mma bring all this back to remembrance. You thought when we went to slavery that we were not allowed to read. And then you taught us religion, Christianity, lies. And now we good Christians, and God love everybody, and all nations can be saved. He said, these … don't know how to read, so we just going to tell them what it says. Well, guess what, Esau? I learned to read. A, E, I, O, U and sometimes Y. I ain't the best speller. But God damn, I know what words mean. And I know he that leadeth into captivity shall go into captivity. I love that scripture.
 
 
-**[Isaiah 61:1-4](/bible/isaiah/61#v1)**  *[[1:29:28](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5368s)]*
+**[Isaiah 61:1-4](/bible/isaiah/61#v1)**  *[[1:29:51](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5391s)]*
 
 - So God told us to go preach this word.
 
@@ -654,7 +654,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And they shall repair the waste cities, the desolations of many generations: We are the first generation to come back to the Bible of our family line. The remembrance hit us and we said, We understand. This is the coming of the Messiah that they didn't want to be preached. We don't got to leave the Old Testament to preach Christ.
 
 
-**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:32:02](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5522s)]*
+**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:32:54](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5574s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 >
@@ -665,7 +665,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Upon the throne of David, and upon his kingdom: Now, wait a second. Let's keep it in context. This could not have been talking about back then, because they went into captivity. Assyrians came and took the northern kingdom, and the southern kingdom about 70 years later or so, I forgot what it was. They went into captivity. So he's prophesying of the future. This is a future that has never happened yet. These are all the scriptures that refer to Christ coming back. This is what Herod heard.
 
 
-**[Acts 26:2-3](/bible/acts/26#v2)**  *[[1:33:46](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5626s)]*
+**[Acts 26:2-3](/bible/acts/26#v2)**  *[[1:34:25](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5665s)]*
 
 > <sup>[2](/bible/acts/26#v2)</sup> I think myself happy, king Agrippa, because I shall answer for myself this day before thee touching all the things whereof I am accused of the Jews:
 >
@@ -678,7 +678,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Now I'm saying this to Christian folk out there. Be honest with yourself. The Christian church has failed. I'm painting you all with one big broad brush. It's failed. In the Christian church they twerking. The dude is 6'9" and the … is singing falsetto. Come on, man. Your pastors, which are men, are wearing red bottoms.
 
 
-**[Jeremiah 23:5-11](/bible/jeremiah/23#v5)**  *[[1:35:25](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5725s)]*
+**[Jeremiah 23:5-11](/bible/jeremiah/23#v5)**  *[[1:36:19](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5779s)]*
 
 > <sup>[5](/bible/jeremiah/23#v5)</sup> Behold, the days come, saith the Lord, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth.
 >
@@ -712,7 +712,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And that's why I said in Second Esdras 2: And these are those that stood stiffly for the name of the Lord. You're to stand stiffly. I hope that you are those guys that's going to stand stiffly for the name of the Lord.
 
 
-**[Zechariah 9:9-10](/bible/zechariah/9#v9)**  *[[1:38:48](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5928s)]*
+**[Zechariah 9:9-10](/bible/zechariah/9#v9)**  *[[1:39:26](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=5966s)]*
 
 - Notice I'm staying Old Testament. Just Old Testament.
 
@@ -725,14 +725,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - And he shall speak peace unto the heathen: The heathen were the uncircumcised Israelites, or the Gentiles that we read about in Ephesians, in James 1, 1 Peter 1. So don't think we making this up.
 
 
-**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[1:40:23](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6023s)]*
+**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[1:40:35](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6035s)]*
 
 > <sup>[8](/bible/ezekiel/25#v8)</sup> Thus saith the Lord God; Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen;
 
 - Behold, the house of Judah is like unto all the heathen: The house of Judah is like unto all of the heathen. That's why he said what he said over there, the heathen.
 
 
-**[Ezekiel 20:31-32](/bible/ezekiel/20#v31)**  *[[1:40:23](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6023s)]*
+**[Ezekiel 20:31-32](/bible/ezekiel/20#v31)**  *[[1:41:08](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6068s)]*
 
 > <sup>[31](/bible/ezekiel/20#v31)</sup> For when ye offer your gifts, when ye make your sons to pass through the fire, ye pollute yourselves with all your idols, even unto this day: and shall I be enquired of by you, O house of Israel? As I live, saith the Lord God, I will not be enquired of by you.
 >
@@ -741,7 +741,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - We will be as the heathen: Be what? As the heathen. That's why he said, The heathens, I'm going to talk to them. He's not talking about the other nations. Precept must be upon precept.
 
 
-**[Ezekiel 20:41](/bible/ezekiel/20#v41)**  *[[1:41:26](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6086s)]*
+**[Ezekiel 20:41](/bible/ezekiel/20#v41)**  *[[1:41:43](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6103s)]*
 
 > <sup>[41](/bible/ezekiel/20#v41)</sup> I will accept you with your sweet savour, when I bring you out from the people, and gather you out of the countries wherein ye have been scattered; and I will be sanctified in you before the heathen.
 
@@ -750,7 +750,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Again, this is Christ being preached and taught. He said, Lo, I come in the volume of the book.
 
 
-**[Zechariah 11:12-13](/bible/zechariah/11#v12)**  *[[1:42:08](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6128s)]*
+**[Zechariah 11:12-13](/bible/zechariah/11#v12)**  *[[1:42:38](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6158s)]*
 
 > <sup>[12](/bible/zechariah/11#v12)</sup> And I said unto them, If ye think good, give me my price; and if not, forbear. So they weighed for my price thirty pieces of silver.
 
@@ -759,7 +759,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 > <sup>[13](/bible/zechariah/11#v13)</sup> And the Lord said unto me, Cast it unto the potter: a goodly price that I was prised at of them. And I took the thirty pieces of silver, and cast them to the potter in the house of the Lord.
 
 
-**[Psalms 22:16-17](/bible/psalms/22#v16)**  *[[1:43:02](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6182s)]*
+**[Psalms 22:16-17](/bible/psalms/22#v16)**  *[[1:43:45](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6225s)]*
 
 > <sup>[16](/bible/psalms/22#v16)</sup> For dogs have compassed me: the assembly of the wicked have inclosed me: they pierced my hands and my feet.
 
@@ -770,7 +770,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 > <sup>[17](/bible/psalms/22#v17)</sup> I may tell all my bones: they look and stare upon me.
 
 
-**[Zechariah 12:10-11](/bible/zechariah/12#v10)**  *[[1:44:05](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6245s)]*
+**[Zechariah 12:10-11](/bible/zechariah/12#v10)**  *[[1:44:41](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6281s)]*
 
 > <sup>[10](/bible/zechariah/12#v10)</sup> And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and of supplications: and they shall look upon me whom they have pierced, and they shall mourn for him, as one mourneth for his only son, and shall be in bitterness for him, as one that is in bitterness for his firstborn.
 
@@ -783,7 +783,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - In that day shall there be a great mourning in Jerusalem: That's going to happen when he was pierced. So he prophesied that. What word is it? Sorrow.
 
 
-**[Psalms 16:10-11](/bible/psalms/16#v10)**  *[[1:45:50](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6350s)]*
+**[Psalms 16:10-11](/bible/psalms/16#v10)**  *[[1:46:58](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6418s)]*
 
 - Now notice, the ones that we normally use, I haven't even went to those yet. We didn't go to Genesis 49. There's too many to go through.
 
@@ -794,7 +794,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 > <sup>[11](/bible/psalms/16#v11)</sup> Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore.
 
 
-**[Wisdom of Solomon 2:11-22](/bible/wisdom-of-solomon/2#v11)**  *[[1:46:54](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6414s)]*
+**[Wisdom of Solomon 2:11-22](/bible/wisdom-of-solomon/2#v11)**  *[[1:47:45](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6465s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/2#v11)</sup> Let our strength be the law of justice: for that which is feeble is found to be nothing worth.
 
@@ -849,7 +849,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - As for the mysteries of God, they knew them not: They were not able to discern the mysteries of God. If we understood the mysteries of God, fully understood it, we would never sin. If we understood that Christ is found in the volume of the book, everywhere you read is about him. Some people, he just don't want them to understand that. Again, Christ preached Old Testament.
 
 
-**[2 Esdras 7:28-29](/bible/2-esdras/7#v28)**  *[[1:52:26](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6746s)]*
+**[2 Esdras 7:28-29](/bible/2-esdras/7#v28)**  *[[1:53:06](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6786s)]*
 
 > <sup>[28](/bible/2-esdras/7#v28)</sup> For my son Jesus shall be revealed with those that be with him, and they that remain shall rejoice within four hundred years.
 
@@ -862,7 +862,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - After these years shall my son Christ die, and all men that have life: Christ is going to have to die, and all men that follow him. That's why we got to stand stiffly. We can't be worried about dying in this body. We got to build ourself up to understand that there's a great deliverance coming to us. And we can preach it from the Old Testament.
 
 
-**[2 Esdras 2:34](/bible/2-esdras/2#v34)**  *[[1:55:05](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6905s)]*
+**[2 Esdras 2:34](/bible/2-esdras/2#v34)**  *[[1:55:43](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6943s)]*
 
 > <sup>[34](/bible/2-esdras/2#v34)</sup> And therefore I say unto you, O ye heathen, that hear and understand, look for your Shepherd, he shall give you everlasting rest; for he is nigh at hand, that shall come in the end of the world.
 
@@ -873,7 +873,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - For he is nigh at hand, that shall come in the end of the world: So in Esdras he spoke about the Christ coming in the end of the world.
 
 
-**[Luke 1:67-71](/bible/luke/1#v67)**  *[[1:56:05](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6965s)]*
+**[Luke 1:67-71](/bible/luke/1#v67)**  *[[1:56:31](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=6991s)]*
 
 > <sup>[67](/bible/luke/1#v67)</sup> And his father Zacharias was filled with the Holy Ghost, and prophesied, saying,
 
@@ -894,7 +894,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - That we should be saved from our enemies, and from the hand of all that hate us: So we always understood that we had to be saved from our enemies. So why is it in 2025 we don't know who our enemy is? Christianity. The Just One always spoke about delivering us from our enemies. How is it that we don't understand, that they got a foot on your neck and choking you out, that they hate us? I'm trying to understand the mind of people that say, Jesus is love.
 
 
-**[Luke 24:25-27](/bible/luke/24#v25)**  *[[1:58:32](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7112s)]*
+**[Luke 24:25-27](/bible/luke/24#v25)**  *[[1:59:06](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7146s)]*
 
 > <sup>[25](/bible/luke/24#v25)</sup> Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken:
 
@@ -913,7 +913,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Cursed be the man that trusteth in man and maketh flesh his arm. We ain't looking for you men to become followers of us, me. If you do that, you a fool. You better believe what the scriptures said. We all subject to the word of God. And then here's the point: you going to get mad at us for reading the Bible because we want deliverance to all our people. Because we care about our people. I don't give a damn about no other nation.
 
 
-**[Luke 24:44-48](/bible/luke/24#v44)**  *[[2:01:52](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7312s)]*
+**[Luke 24:44-48](/bible/luke/24#v44)**  *[[2:02:18](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7338s)]*
 
 > <sup>[44](/bible/luke/24#v44)</sup> And he said unto them, These are the words which I spake unto you, while I was yet with you, that all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.
 
@@ -936,7 +936,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 > <sup>[48](/bible/luke/24#v48)</sup> And ye are witnesses of these things.
 
 
-**[Galatians 1:11-12](/bible/galatians/1#v11)**  *[[2:05:49](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7549s)]*
+**[Galatians 1:11-12](/bible/galatians/1#v11)**  *[[2:07:03](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7623s)]*
 
 - Okay, we about to wrap it up. So now we've learned that Christ comes in the volume of the book. You'll find him from Genesis to Revelation over and over again. He is the word made flesh.
 
@@ -960,7 +960,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - He was at that middle road where you can now resist the Holy Ghost, or say, Oh snap, you're right, Lord. That was you. Paul, didn't you read Psalms, Lo, I come in the volume of the book, it is written of me? And what did Paul come back later and do in Hebrews, to the Hebrews, the Jews? Lo, Christ come in the volume of the book, as written of him. He said, Now is revealed in me who he is. He showed them over and over again evidence.
 
 
-**[Hebrews 11:1-3](/bible/hebrews/11#v1)**  *[[2:08:57](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7737s)]*
+**[Hebrews 11:1-3](/bible/hebrews/11#v1)**  *[[2:09:51](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7791s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 
@@ -977,7 +977,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 - Now I'm asking you all, and I'm being serious right now: is there any of you right now confused about Christ being written throughout the whole Bible? I'm asking you online too. Is there anybody that's still not convinced that Christ is throughout the volume of the book? Everybody's clear? All praise then. If you love me, keep his commandments. But we going to end on this.
 
 
-**[Genesis 5:4,6,9,12,15,18,21,25,29](/bible/genesis/5#v4)**  *[[2:12:44](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7964s)]*
+**[Genesis 5:4,6,9,12,15,18,21,25,29](/bible/genesis/5#v4)**  *[[2:13:04](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=7984s)]*
 
 - I need you all to follow along real quick. And everybody, I want you to write these down as we go through it.
 
@@ -1028,7 +1028,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
     What did Christ say? Lo, I come in the volume of the book, it is written of me.
 
 
-**[Sirach 44:1-8](/bible/sirach/44#v1)**  *[[2:16:19](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=8179s)]*
+**[Sirach 44:1-8](/bible/sirach/44#v1)**  *[[2:16:47](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=8207s)]*
 
 > <sup>[1](/bible/sirach/44#v1)</sup> Let us now praise famous men, and our fathers that begat us.
 >
@@ -1074,7 +1074,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "the-word"]
 
 ## In Closing
 
-*[[2:20:47](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=8447s)]* What did Christ say? Hebrews 10:7: Then said I, Lo, I come in the volume of the book, it is written of me. Israel, stand up. We the people of God, I'm telling you. Christ is king.
+*[[2:21:05](https://www.youtube.com/watch?v=3gCB2OjDOv8&t=8465s)]* What did Christ say? Hebrews 10:7: Then said I, Lo, I come in the volume of the book, it is written of me. Israel, stand up. We the people of God, I'm telling you. Christ is king.
 
 ---
 

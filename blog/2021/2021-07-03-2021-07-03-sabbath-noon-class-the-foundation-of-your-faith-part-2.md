@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "unity"]
 
 ## Introduction
 
-*[[4:50](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=290s)]* Happy Sabbath, fam. Once again, back again. All right, last night we begin the, we continue in part two. We're doing part two now: what is the foundation of your faith? Is a lot of our people don't know the foundation of their faith.
+*[[5:41](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=341s)]* Happy Sabbath, fam. Once again, back again. All right, last night we begin the, we continue in part two. We're doing part two now: what is the foundation of your faith? Is a lot of our people don't know the foundation of their faith.
 
 ## Scriptures Opened
 
-**[Joshua 24:14](/bible/joshua/24#v14)**  *[[7:30](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=450s)]*
+**[Joshua 24:14](/bible/joshua/24#v14)**  *[[7:21](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=441s)]*
 
 > <sup>[14](/bible/joshua/24#v14)</sup> Now therefore fear the Lord, and serve him in sincerity and in truth: and put away the gods which your fathers served on the other side of the flood, and in Egypt; and serve ye the Lord.
 
 - Now therefore fear the Lord, and serve him in sincerity and in truth: You heard that? Fear the Lord and serve him in sincerity and truth. A lot of us, we're not doing that, you understand.
 
 
-**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[7:30](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=450s)]*
+**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[8:22](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=502s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 >
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "unity"]
 - desire the sincere milk of the word: You see that? You have to desire that thing. That's the only way you're going to receive it, man. If you do it any type of way, you ain't gonna receive it.
 
 
-**[Joshua 24:14](/bible/joshua/24#v14)**  *[[9:15](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=555s)]*
+**[Joshua 24:14](/bible/joshua/24#v14)**  *[[9:43](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=583s)]*
 
 > <sup>[14](/bible/joshua/24#v14)</sup> Now therefore fear the Lord, and serve him in sincerity and in truth: and put away the gods which your fathers served on the other side of the flood, and in Egypt; and serve ye the Lord.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "unity"]
 
 <div class="reading">
 
-Reading from The word serve  *[[10:06](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=606s)]*
+Reading from The word serve  *[[10:32](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=632s)]*
 
 > Perform duties or services for another person or an organization.
 
@@ -59,7 +59,7 @@ Reading from The word serve  *[[10:06](https://www.youtube.com/watch?v=hmu_BsUSc
 </div>
 
 
-**[Leviticus 23:1-2](/bible/leviticus/23#v1)**  *[[11:54](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=714s)]*
+**[Leviticus 23:1-2](/bible/leviticus/23#v1)**  *[[12:10](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=730s)]*
 
 > <sup>[1](/bible/leviticus/23#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -68,14 +68,14 @@ Reading from The word serve  *[[10:06](https://www.youtube.com/watch?v=hmu_BsUSc
 - Concerning the feasts of the Lord, which ye shall proclaim to be holy convocations, even these are my feasts: You see that thing? He said to Moses, hey, speak to the children of Israel, then tell them these are my duties. We have to keep their duties.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[12:49](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=769s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[13:16](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=796s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
 - My son, if thou come to serve the Lord, prepare thy soul for temptation: Because you coming to serve him, I mean you coming to do his duty, I mean not your own, his duty. But he's telling you, by you stand up to do his duty, you're going to be tempted. That's all he's saying. Somebody going to tell you you don't have to do the sabbath no more: that's you being tempted. Somebody tell you you don't have to keep the Passover no more: yes, you being tempted, you understand, because he set these laws for you to follow.
 
 
-**[Leviticus 23:3-7](/bible/leviticus/23#v3)**  *[[14:19](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=859s)]*
+**[Leviticus 23:3-7](/bible/leviticus/23#v3)**  *[[14:57](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=897s)]*
 
 > <sup>[3](/bible/leviticus/23#v3)</sup> Six days shall work be done: but the seventh day is the sabbath of rest, an holy convocation; ye shall do no work therein: it is the sabbath of the Lord in all your dwellings.
 
@@ -115,7 +115,7 @@ Reading from The word serve  *[[10:06](https://www.youtube.com/watch?v=hmu_BsUSc
 - And if it seem evil unto you to serve the Lord, choose you this day whom ye will serve: You see that? You got the choice to choose. Who are you gonna serve today? It's only two powers on this earth, brother, you understand: either good or evil. Today you're gonna choose which way you're gonna go about your life.
 
 
-**[Romans 7:12](/bible/romans/7#v12)**  *[[27:12](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=1632s)]*
+**[Romans 7:12](/bible/romans/7#v12)**  *[[27:14](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=1634s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
@@ -124,7 +124,7 @@ Reading from The word serve  *[[10:06](https://www.youtube.com/watch?v=hmu_BsUSc
 
 <div class="reading">
 
-Reading from Birth control, blood clots and untimely death  *[[31:49](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=1909s)]*
+Reading from Birth control, blood clots and untimely death  *[[32:16](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=1936s)]*
 
 > Birth control, blood clots and untimely death.
 >
@@ -137,14 +137,14 @@ Reading from Birth control, blood clots and untimely death  *[[31:49](https://ww
 </div>
 
 
-**[Joshua 24:15](/bible/joshua/24#v15)**  *[[35:06](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2106s)]*
+**[Joshua 24:15](/bible/joshua/24#v15)**  *[[35:43](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2143s)]*
 
 > <sup>[15](/bible/joshua/24#v15)</sup> And if it seem evil unto you to serve the Lord, choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites, in whose land ye dwell: but as for me and my house, we will serve the Lord.
 
 - but as for me and my house, we will serve the Lord: Y'all heard that, brothers and sisters? As for you and your house: what house is referring to? What is the house? Your first house is what? Your body is your first house. That's what Christ was trying to tell you.
 
 
-**[Hebrews 10:5-7](/bible/hebrews/10#v5)**  *[[36:51](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2211s)]*
+**[Hebrews 10:5-7](/bible/hebrews/10#v5)**  *[[37:24](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2244s)]*
 
   Precepts:
   - **[Hebrews 10:4](/bible/hebrews/10#v4)**
@@ -165,9 +165,9 @@ Reading from Birth control, blood clots and untimely death  *[[31:49](https://ww
 - to do thy will, O God: Then the action you're about to take, you better think, because you will get judged by the action you're about to take. Either you're going to listen to him or you not, but you will be judged by your actions. Did you choose the Lord or did you choose Satan? And your action is going to show you.
 
 
-*[[42:28](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2548s)]* I mean, you love your oppressor so much. That's the spirit of madness, man. You spend one point three three trillion dollars in wig and beauty supplies. Wow, black woman. Then you are here, you are talking about they don't have good school for your kids.
+*[[43:11](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2591s)]* I mean, you love your oppressor so much. That's the spirit of madness, man. You spend one point three three trillion dollars in wig and beauty supplies. Wow, black woman. Then you are here, you are talking about they don't have good school for your kids.
 
-**[Joshua 24:15](/bible/joshua/24#v15)**  *[[44:12](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2652s)]*
+**[Joshua 24:15](/bible/joshua/24#v15)**  *[[44:15](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=2655s)]*
 
 > <sup>[15](/bible/joshua/24#v15)</sup> And if it seem evil unto you to serve the Lord, choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites, in whose land ye dwell: but as for me and my house, we will serve the Lord.
 
@@ -178,7 +178,7 @@ Reading from Birth control, blood clots and untimely death  *[[31:49](https://ww
 - but as for me and my house, we will serve the Lord: You see that? Joshua say, as for me and my house. Where the first house begin, brother, is your body. God said, are you gonna serve me in the house I just give you? Christ is saying, a body you have given me to do your will, O Lord. When you find out how the white man said every man have their own will: brother, you don't have no will, man. The children of Israel never have their own will. When we decide to have our own will, we went into captivity. The northern kingdom decided to have their own will, where they went? Under the Assyrians captivity. When Judah thought he could have think for himself, he went into Babylon captivity. When all Israel think that can do their own will, we was under the Medes and the Persian captivity. When we're thinking again we can do our own thing, Rome was the power of us. Then now we in America, we think we can do our own thing. The Lord proved to you you cannot think. That's what the Lord proven to you: don't think, just do.
 
 
-**[Joshua 24:16-22](/bible/joshua/24#v16)**  *[[50:12](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=3012s)]*
+**[Joshua 24:16-22](/bible/joshua/24#v16)**  *[[50:48](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=3048s)]*
 
 > <sup>[16](/bible/joshua/24#v16)</sup> And the people answered and said, God forbid that we should forsake the Lord, to serve other gods;
 
@@ -209,7 +209,7 @@ Reading from Birth control, blood clots and untimely death  *[[31:49](https://ww
 
 <div class="reading">
 
-Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=3580s)]*
+Reading from The words witness and evidence  *[[1:00:22](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=3622s)]*
 
 > The definition of witness: a person who sees an event, typically a crime or accident, take place.
 >
@@ -224,7 +224,7 @@ Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/w
 </div>
 
 
-**[Joshua 24:22-24](/bible/joshua/24#v22)**  *[[1:03:15](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=3795s)]*
+**[Joshua 24:22-24](/bible/joshua/24#v22)**  *[[1:04:01](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=3841s)]*
 
 > <sup>[22](/bible/joshua/24#v22)</sup> And Joshua said unto the people, Ye are witnesses against yourselves that ye have chosen you the Lord, to serve him. And they said, We are witnesses.
 
@@ -239,7 +239,7 @@ Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/w
 - The Lord our God will we serve, and his voice will we obey: You see that? His voice we're gonna obey. Where the voice of God being found? This is the voice of God: the Bible is the voice of God. When you go against this, you go against the voice of God, you understand. God is calling us every day. He's knocking: yo, turn back to me, turn back to my laws, turn back to my statutes, turn back to my commandments. We refuse to turn back.
 
 
-**[Exodus 2:11-14](/bible/exodus/2#v11)**  *[[1:06:32](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=3992s)]*
+**[Exodus 2:11-14](/bible/exodus/2#v11)**  *[[1:06:47](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4007s)]*
 
 > <sup>[11](/bible/exodus/2#v11)</sup> And it came to pass in those days, when Moses was grown, that he went out unto his brethren, and looked on their burdens: and he spied an Egyptian smiting an Hebrew, one of his brethren.
 
@@ -256,7 +256,7 @@ Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/w
 - Who made thee a prince and a judge over us: You see the language? Who make you a judge with us? That's not the same language they use today? That's not the same thing they say to us when we're in Clubhouse? Who make you the judge? I can do evil, whatever the hell I want. It's the same language, brother. The demons still here in America today.
 
 
-**[Genesis 19:4-9](/bible/genesis/19#v4)**  *[[1:10:09](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4209s)]*
+**[Genesis 19:4-9](/bible/genesis/19#v4)**  *[[1:10:26](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4226s)]*
 
 > <sup>[4](/bible/genesis/19#v4)</sup> But before they lay down, the men of the city, even the men of Sodom, compassed the house round, both old and young, all the people from every quarter:
 
@@ -279,24 +279,24 @@ Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/w
 - This one fellow came in to sojourn, and he will needs be a judge: You see that? Same thing they said to Lot. Who make you to be a judge? You're going to try to tell us what to do, you understand. I want you to see the same spirit was in Lot time. So what, we do wickedness. Get out the way, let us do the evil. It's the same spirit that's inside our people today.
 
 
-**[2 Peter 2:6](/bible/2-peter/2#v6)**  *[[1:12:44](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4364s)]*
+**[2 Peter 2:6](/bible/2-peter/2#v6)**  *[[1:13:40](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4420s)]*
 
 > <sup>[6](/bible/2-peter/2#v6)</sup> And turning the cities of Sodom and Gomorrha into ashes condemned them with an overthrow, making them an ensample unto those that after should live ungodly;
 
 - making them an ensample unto those that after should live ungodly: See, the reason God destroys Sodom is to make it the example for us today: not to live the pimp life, not to live the hatred life. Now who decide to live ungodly, who decide to take the homosexual life as your lifestyle: if that's what you want, brother, Sodom Gomorrah was an example for you. You remember what Sodom Gomorrah end was? It's the same end is gonna be for you if you don't repent out of the lifestyle. God is a perfect God. You cannot say he's a bad man, because he's giving you example.
 
 
-**[Isaiah 1:9](/bible/isaiah/1#v9)**  *[[1:16:24](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4584s)]*
+**[Isaiah 1:9](/bible/isaiah/1#v9)**  *[[1:17:05](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4625s)]*
 
 > <sup>[9](/bible/isaiah/1#v9)</sup> Except the Lord of hosts had left unto us a very small remnant, we should have been as Sodom, and we should have been like unto Gomorrah.
 
 
-**[Isaiah 3:9](/bible/isaiah/3#v9)**  *[[1:20:13](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4813s)]*
+**[Isaiah 3:9](/bible/isaiah/3#v9)**  *[[1:20:41](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4841s)]*
 
 > <sup>[9](/bible/isaiah/3#v9)</sup> The shew of their countenance doth witness against them; and they declare their sin as Sodom, they hide it not. Woe unto their soul! for they have rewarded evil unto themselves.
 
 
-**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:21:12](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4872s)]*
+**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:21:53](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=4913s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 
@@ -307,14 +307,14 @@ Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/w
 - that put darkness for light, and light for darkness: You see that thing? There's some people who think like that, man, who thinking good is evil, evil is good. This is the society we're living in right now. Your kids going to school, they don't have to ask you nothing. Imagine a five-year-old: you tell a five-year-old that you can exercise what's in your mind. Think about it, the demonic, the wickedness that's behind it. That means no more responsibility for their parents.
 
 
-*[[1:25:08](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5108s)]* **In The News: A video on Senate Bill 5395: "This bill will teach children from k-12 sex education."** — We have to pray for the destruction of this place, man. I'm telling you, we have to pray for the destruction of this place. Every chance we got, we got to pray the Lord to destroy this place and everything that is in it, man. I'm telling you, man, because what power we have, brothers? What power we have, sisters?
+*[[1:26:45](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5205s)]* **In The News: A video on Senate Bill 5395: "This bill will teach children from k-12 sex education."** — We have to pray for the destruction of this place, man. I'm telling you, we have to pray for the destruction of this place. Every chance we got, we got to pray the Lord to destroy this place and everything that is in it, man. I'm telling you, man, because what power we have, brothers? What power we have, sisters?
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:29:33](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5373s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:30:19](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5419s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
 
-**[2 Peter 2:7](/bible/2-peter/2#v7)**  *[[1:32:20](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5540s)]*
+**[2 Peter 2:7](/bible/2-peter/2#v7)**  *[[1:32:37](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5557s)]*
 
 > <sup>[7](/bible/2-peter/2#v7)</sup> And delivered just Lot, vexed with the filthy conversation of the wicked:
 
@@ -323,14 +323,14 @@ Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/w
 
 *[[1:33:11](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5591s)]* **In The News: A video of a woman who became a man: "So I didn't transition until what most people consider late."** — That's the spirit of madness, man. Lord, mercy. That's why, your brothers, man, your sisters, man, the Lord have to be in love you to win you up in here, trust me. To show you that mentality behind these things: it's a demonic spirit, man. For you to be a woman turned to be a man, for you to be a man you want to turn to be a woman, that's the most sick thing you can think about. Your mind is gone. If I was your brothers, man, I fast daily, man, to get rid of the demon daily, because I'm telling, this thing here, this thing is nothing to play with, man. That homosexual spirit is not to play with.
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:37:53](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5873s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:38:26](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=5906s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
 - The Lord shall smite thee with madness: You see that thing? That's the spirit of madness. You get paid Friday, right? So you hit the club Friday, right, party all night, right. You spend three hundred dollars that night, then you hit back on Saturday, spend another two hundred. That take you a whole week to make that money, but you give it less than two, three hours, it's gone. That's spirit of madness, man. You jump in your car driving alcohol: that's the spirit of madness, man. You hit the club, you just find a young lady, then that night, brother, HIV, son. You thought you hit the blackjack.
 
 
-**[2 Peter 2:8-10](/bible/2-peter/2#v8)**  *[[1:42:10](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6130s)]*
+**[2 Peter 2:8-10](/bible/2-peter/2#v8)**  *[[1:43:03](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6183s)]*
 
 > <sup>[8](/bible/2-peter/2#v8)</sup> (For that righteous man dwelling among them, in seeing and hearing, vexed his righteous soul from day to day with their unlawful deeds;)
 
@@ -349,7 +349,7 @@ Reading from The words witness and evidence  *[[59:40](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6476s)]*
+Reading from The word dignity  *[[1:47:53](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6473s)]*
 
 > The state or quality of being worthy of honor or respect.
 >
@@ -360,14 +360,14 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 </div>
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:48:56](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6536s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:49:14](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6554s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
 - they are not afraid to speak evil of dignities: They feel like I can speak to God prophet as I please, as I want, you understand. They're not afraid. It's time for you to just stop, stop, consider your ways. Consider you was living a wicked life, then you come to Christ for what? For the healing of these wicked ways.
 
 
-**[2 Esdras 16:67](/bible/2-esdras/16#v67)**  *[[1:51:24](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6684s)]*
+**[2 Esdras 16:67](/bible/2-esdras/16#v67)**  *[[1:51:49](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6709s)]*
 
 > <sup>[67](/bible/2-esdras/16#v67)</sup> Behold, God himself is the judge, fear him: leave off from your sins, and forget your iniquities, to meddle no more with them for ever: so shall God lead you forth, and deliver you from all trouble.
 
@@ -376,7 +376,7 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 - to meddle no more with them for ever: so shall God lead you forth, and deliver you from all trouble: He said when you don't mingle with this thing, God gonna lead you forth. Coming out of what? Coming out of your sin. He gonna lift you up, coming out these lifestyles.
 
 
-**[2 Esdras 16:75-76](/bible/2-esdras/16#v75)**  *[[1:54:23](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6863s)]*
+**[2 Esdras 16:75-76](/bible/2-esdras/16#v75)**  *[[1:54:48](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=6888s)]*
 
 > <sup>[75](/bible/2-esdras/16#v75)</sup> Be ye not afraid, neither doubt; for God is your guide,
 
@@ -387,7 +387,7 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 - And the guide of them who keep my commandments: Because you want God to guide you, man, you understand. Because a lot of your, what's going on within your head is, I don't want nobody to be in my business. There is no such a thing, sis. There is no such a thing, brother. We read in the Bible, Judith: the elders talked to Judith. They said, since a young age we know that every time you speak, wisdom it's flowing through you. Anytime that thought pop up in your mind, then you give in to the thought, I don't want leadership to be in my business, it's because you agree Satan is in your business.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:58:31](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7111s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:58:45](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7125s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -396,7 +396,7 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 - for that is unprofitable for you: You see that? Our job, you're supposed to make our job easier. And the Lord said when you make it hard, isn't it going to be unprofitable to you? Like we say marriage: wait for marriage. You decide to do the backdoor marriage. You're breaking order here, but you want your house to be in order. It's not going to work for you. It's gonna be problems.
 
 
-**[Sirach 45:26](/bible/sirach/45#v26)**  *[[2:03:24](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7404s)]*
+**[Sirach 45:26](/bible/sirach/45#v26)**  *[[2:04:24](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7464s)]*
 
 > <sup>[26](/bible/sirach/45#v26)</sup> God give you wisdom in your heart to judge his people in righteousness, that their good things be not abolished, and that their glory may endure for ever.
 
@@ -405,9 +405,9 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 - and that their glory may endure for ever: You see that? That's the only way our glory will endure forever, when we take heed to this commandment, bro, when we apply these laws. We didn't want to choose God glory. We choose our own glory. Now we work in the nine to five, and now you hardly can keep the feast days, you hardly can keep the sabbath day, you understand, because that's what you choose, man.
 
 
-*[[2:06:24](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7584s)]* That's what I tell you guys: don't think. I learned it when I first come in, not to think. I was successful in being wicked. But now when I come in this truth, especially when I joined with Bishop Nathanyel, I learned one thing about me. I have to humble myself. That's the only way I can learn. You have to learn first before you can open your big mouth. Only 17 years, 18 years old, I'm going to humble myself. I'm just a teenager, but I'm gonna humble myself. All you know is two, three precepts, brother, already high minded. I know brothers who can pull out a hundred precept, when it's time to apply one, he did not apply one. We're here to teach you how to apply. Don't just learn precept.
+*[[2:06:52](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7612s)]* That's what I tell you guys: don't think. I learned it when I first come in, not to think. I was successful in being wicked. But now when I come in this truth, especially when I joined with Bishop Nathanyel, I learned one thing about me. I have to humble myself. That's the only way I can learn. You have to learn first before you can open your big mouth. Only 17 years, 18 years old, I'm going to humble myself. I'm just a teenager, but I'm gonna humble myself. All you know is two, three precepts, brother, already high minded. I know brothers who can pull out a hundred precept, when it's time to apply one, he did not apply one. We're here to teach you how to apply. Don't just learn precept.
 
-**[James 1:22](/bible/james/1#v22)**  *[[2:09:08](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7748s)]*
+**[James 1:22](/bible/james/1#v22)**  *[[2:09:55](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7795s)]*
 
 > <sup>[22](/bible/james/1#v22)</sup> But be ye doers of the word, and not hearers only, deceiving your own selves.
 
@@ -416,7 +416,7 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 - deceiving your own selves: When you start thinking, you deceive your own self. He said be a doer. All you have to do, just do it, man. Then you find yourself been here two years, you don't wear a garment. Because you have a rebellion spirit you're dealing with. Those are little things you're supposed to catch yourself doing.
 
 
-**[Psalms 133:1-2](/bible/psalms/133#v1)**  *[[2:13:19](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=7999s)]*
+**[Psalms 133:1-2](/bible/psalms/133#v1)**  *[[2:13:58](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8038s)]*
 
 > <sup>[1](/bible/psalms/133#v1)</sup> Behold, how good and how pleasant it is for brethren to dwell together in unity!
 
@@ -429,14 +429,14 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 - that went down to the skirts of his garments: That mentality is like a spirit of selfish mentality, you understand. They would not humble to their own husband, they would not humble to the leader, but they will want other people to humble under them. It don't work out like that. Never has, never will.
 
 
-**[1 Corinthians 2:15](/bible/1-corinthians/2#v15)**  *[[2:17:42](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8262s)]*
+**[1 Corinthians 2:15](/bible/1-corinthians/2#v15)**  *[[2:18:32](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8312s)]*
 
 > <sup>[15](/bible/1-corinthians/2#v15)</sup> But he that is spiritual judgeth all things, yet he himself is judged of no man.
 
 - But he that is spiritual judgeth all things, yet he himself is judged of no man: I just want you to take that to the bank and cash it in the bank.
 
 
-**[Sirach 2:17](/bible/sirach/2#v17)**  *[[2:19:44](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8384s)]*
+**[Sirach 2:17](/bible/sirach/2#v17)**  *[[2:20:25](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8425s)]*
 
 > <sup>[17](/bible/sirach/2#v17)</sup> They that fear the Lord will prepare their hearts, and humble their souls in his sight,
 
@@ -447,7 +447,7 @@ Reading from The word dignity  *[[1:47:56](https://www.youtube.com/watch?v=hmu_B
 
 <div class="reading">
 
-Reading from The word unify  *[[2:24:55](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8695s)]*
+Reading from The word unify  *[[2:25:37](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8737s)]*
 
 > Unify: make or become united, uniform or whole.
 >
@@ -458,11 +458,11 @@ Reading from The word unify  *[[2:24:55](https://www.youtube.com/watch?v=hmu_BsU
 </div>
 
 
-*[[2:29:52](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=8992s)]* How do you prepare your mind? Every class: you got bishop, you got deacons, you got captains, you got officers, you got even the soldiers, they're stepping their game up. These are the things to help you, you understand, to humble your soul. The Bible is telling us that the only way we can humble ourselves is to listen to these classes that's coming out, you understand.
+*[[2:30:01](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=9001s)]* How do you prepare your mind? Every class: you got bishop, you got deacons, you got captains, you got officers, you got even the soldiers, they're stepping their game up. These are the things to help you, you understand, to humble your soul. The Bible is telling us that the only way we can humble ourselves is to listen to these classes that's coming out, you understand.
 
 ## In Closing
 
-*[[2:31:20](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=9080s)]* But a lot of us, we don't come in the spirit of humbleness. We coming to put two cents in. When you come with two cents, then you're gonna get the smoke. You don't want the smoke, you understand. If you don't want the smoke, don't try to put your two cents in, then you will never see smoke. But anytime you're trying to put the two cents in, you come up in here trying to be the troublemaker up in here, and you're trying to use gossip, you're trying to use a complaint, you are complaining a person, you're gonna get the smoke. They're gonna remove you out of here, man. I want each of your brothers, especially my other sisters, you're working with bitterness: trying to search out the word bitterness every chance you got. A lot of you are dealing with that bitterness spirit. Some of you are married, you've got the bitterness spirit, you understand. So before you get married, get rid of the bitterness, because you're not going to have a good relationship rolling like that. Okay, with that, brothers and sisters, stay in the spirit. Messiah in Christ bless you, man. Shalom.
+*[[2:31:35](https://www.youtube.com/watch?v=hmu_BsUSc-4&t=9095s)]* But a lot of us, we don't come in the spirit of humbleness. We coming to put two cents in. When you come with two cents, then you're gonna get the smoke. You don't want the smoke, you understand. If you don't want the smoke, don't try to put your two cents in, then you will never see smoke. But anytime you're trying to put the two cents in, you come up in here trying to be the troublemaker up in here, and you're trying to use gossip, you're trying to use a complaint, you are complaining a person, you're gonna get the smoke. They're gonna remove you out of here, man. I want each of your brothers, especially my other sisters, you're working with bitterness: trying to search out the word bitterness every chance you got. A lot of you are dealing with that bitterness spirit. Some of you are married, you've got the bitterness spirit, you understand. So before you get married, get rid of the bitterness, because you're not going to have a good relationship rolling like that. Okay, with that, brothers and sisters, stay in the spirit. Messiah in Christ bless you, man. Shalom.
 
 ---
 

@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 
 ## Introduction
 
-*[[3:34](https://www.youtube.com/watch?v=LICZaiRdyGs&t=214s)]* All praises to the Most High. We give thanks and glory to our Father, the Most High. We broke his laws, we broke his commandments, we deviated from the instructions that God has given us, and because of that, as a father would do, he would punish his children. And the punishment is designed not to destroy us, but it is designed to send a message to the mind. That's the purpose of why we're here in captivity. But once we get ourselves together, then the Lord will open up the room and says you could come back out and play. So all praise to the Most High, and he had mercy on us while we were in our captivity.
+*[[4:22](https://www.youtube.com/watch?v=LICZaiRdyGs&t=262s)]* All praises to the Most High. We give thanks and glory to our Father, the Most High. We broke his laws, we broke his commandments, we deviated from the instructions that God has given us, and because of that, as a father would do, he would punish his children. And the punishment is designed not to destroy us, but it is designed to send a message to the mind. That's the purpose of why we're here in captivity. But once we get ourselves together, then the Lord will open up the room and says you could come back out and play. So all praise to the Most High, and he had mercy on us while we were in our captivity.
 
 ## Scriptures Opened
 
-*[[4:49](https://www.youtube.com/watch?v=LICZaiRdyGs&t=289s)]* **The Lord's mercies** — And when I say some of the mercies: we are currently celebrating our Feast of Dedication. The Lord has allowed for that history to be retained and brought up to now, so that we can relish in it, where we can bathe in it, where we can take part in it and put that coat on for us to feel a part of our history, because it has been the job of our enemies to sever us from that history. But the Lord's mercies allowed for that information to come up to us, and now we can embellish and we can relish in that thing.
+*[[5:47](https://www.youtube.com/watch?v=LICZaiRdyGs&t=347s)]* **The Lord's mercies** — And when I say some of the mercies: we are currently celebrating our Feast of Dedication. The Lord has allowed for that history to be retained and brought up to now, so that we can relish in it, where we can bathe in it, where we can take part in it and put that coat on for us to feel a part of our history, because it has been the job of our enemies to sever us from that history. But the Lord's mercies allowed for that information to come up to us, and now we can embellish and we can relish in that thing.
 
-**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[5:44](https://www.youtube.com/watch?v=LICZaiRdyGs&t=344s)]*
+**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[6:30](https://www.youtube.com/watch?v=LICZaiRdyGs&t=390s)]*
 
 > <sup>[22](/bible/lamentations/3#v22)</sup> It is of the Lord’s mercies that we are not consumed, because his compassions fail not.
 
@@ -32,9 +32,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - So the Lord gave his mercy to make sure that we don't feel destroyed in our punishment and in our captivity. The Most High wants us to remember that he is our power, and once we get ourselves together we're going to be all right. So I want to lay that as the foundation.
 
 
-*[[7:28](https://www.youtube.com/watch?v=LICZaiRdyGs&t=448s)]* **The temple within** — In the Feast of Dedication the history was about us rededicating the temple after it was defiled by the Greeks. As our temple, our physical temple, was defiled by the Greeks, the Most High had our Maccabean brothers to go and win against the Greeks, and we re-established and rededicated the temple, thereby cleansing the temple. But what I wanted to focus on: not only are we making memory of us with the physical temple, there's also a temple within us that needs to be cleansed. The temple that I'm going to make reference to, rather, is the temple of our own bodies, our mind. That's the temple that we have to clean. Of course we keep our sanctuaries clean, we keep our sanctuaries in order, we make sure that sin and evil does not come inside our temples to bring rot and decadence into our sanctuary. But at the same time, while we're paying attention to that, we want to make sure that our minds is not degraded with filth. We need to make sure that we have a militant attitude when it comes to avoiding sin, when it comes to temptations, because there's always a level of temptation that is looking to defile. The temple that you really need to be concerned with is your mind.
+*[[8:06](https://www.youtube.com/watch?v=LICZaiRdyGs&t=486s)]* **The temple within** — In the Feast of Dedication the history was about us rededicating the temple after it was defiled by the Greeks. As our temple, our physical temple, was defiled by the Greeks, the Most High had our Maccabean brothers to go and win against the Greeks, and we re-established and rededicated the temple, thereby cleansing the temple. But what I wanted to focus on: not only are we making memory of us with the physical temple, there's also a temple within us that needs to be cleansed. The temple that I'm going to make reference to, rather, is the temple of our own bodies, our mind. That's the temple that we have to clean. Of course we keep our sanctuaries clean, we keep our sanctuaries in order, we make sure that sin and evil does not come inside our temples to bring rot and decadence into our sanctuary. But at the same time, while we're paying attention to that, we want to make sure that our minds is not degraded with filth. We need to make sure that we have a militant attitude when it comes to avoiding sin, when it comes to temptations, because there's always a level of temptation that is looking to defile. The temple that you really need to be concerned with is your mind.
 
-**[1 Maccabees 2:17](/bible/1-maccabees/2#v17)**  *[[11:33](https://www.youtube.com/watch?v=LICZaiRdyGs&t=693s)]*
+**[1 Maccabees 2:17](/bible/1-maccabees/2#v17)**  *[[11:53](https://www.youtube.com/watch?v=LICZaiRdyGs&t=713s)]*
 
 > <sup>[17](/bible/1-maccabees/2#v17)</sup> Then answered the king’s officers, and said to Mattathias on this wise, Thou art a ruler, and an honourable and great man in this city, and strengthened with sons and brethren:
 
@@ -49,13 +49,13 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - and strengthened with sons and brethren: You are strengthened with sons and brothers, the whole Maccabean family. That's what he's talking about. You're strengthened and you're respected among them.
 
 
-*[[20:35](https://www.youtube.com/watch?v=LICZaiRdyGs&t=1235s)]* For the record, like Bishop Nathanyel pointed out, he is not a member of IUIC. We supported him not because he asked us to; we supported him because he has the right to express himself in the truth that he's trying to find.
+*[[22:02](https://www.youtube.com/watch?v=LICZaiRdyGs&t=1322s)]* For the record, like Bishop Nathanyel pointed out, he is not a member of IUIC. We supported him not because he asked us to; we supported him because he has the right to express himself in the truth that he's trying to find.
 
 *[[23:58](https://www.youtube.com/watch?v=LICZaiRdyGs&t=1438s)]* **In The News: Kyrie Irving, in a video: "I had help from my ancestors, from people who came before me, from teachers, from guides, from spiritual workers."** — Now I'm glad that he said it, because he said focus on what matters. So he's saying get within yourself, find out what you are, and break away from the temptations of the devil. That's basically what he's saying. I can respect that.
 
-*[[25:38](https://www.youtube.com/watch?v=LICZaiRdyGs&t=1538s)]* **In The News: Kyrie Irving: "There's a whole war that's going on, and I could go deeper into it, and you know that me as a black native indigenous man..."** — That's heavy. The hell with that feeling: die for the truth if you have to. We don't want to die, but I'd rather die standing on my feet than living like a damn dog, like a scared coward. Every man dies, but not every man truly lives. My brother is saying here that he knows his heritage, and he knows that his people come from the lines of Israel. As he says, I know I'm Semitic. We're going to come back to this.
+*[[25:30](https://www.youtube.com/watch?v=LICZaiRdyGs&t=1530s)]* **In The News: Kyrie Irving: "There's a whole war that's going on, and I could go deeper into it, and you know that me as a black native indigenous man..."** — That's heavy. The hell with that feeling: die for the truth if you have to. We don't want to die, but I'd rather die standing on my feet than living like a damn dog, like a scared coward. Every man dies, but not every man truly lives. My brother is saying here that he knows his heritage, and he knows that his people come from the lines of Israel. As he says, I know I'm Semitic. We're going to come back to this.
 
-**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[29:18](https://www.youtube.com/watch?v=LICZaiRdyGs&t=1758s)]*
+**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[30:40](https://www.youtube.com/watch?v=LICZaiRdyGs&t=1840s)]*
 
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
@@ -90,18 +90,18 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - whereas the Lord was there: Whereas the people of God was there. That's what Kyrie is talking about. Whereas the people of God was there, not only in Jerusalem but also here in the Americas.
 
 
-**[1 Maccabees 2:17](/bible/1-maccabees/2#v17)**  *[[36:33](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2193s)]*
+**[1 Maccabees 2:17](/bible/1-maccabees/2#v17)**  *[[36:57](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2217s)]*
 
 > <sup>[17](/bible/1-maccabees/2#v17)</sup> Then answered the king’s officers, and said to Mattathias on this wise, Thou art a ruler, and an honourable and great man in this city, and strengthened with sons and brethren:
 
 - and strengthened with sons and brethren: Meaning now, because that's how we are: when we unite together we become this kind of example, and they always look to find the quote-unquote prominent, or the leader among them, to seek to turn him, so that the rest of the sheep are scattered.
 
 
-*[[37:35](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2255s)]* **In The News: Kyrie Irving: "Spiritual warfare at its finest, preying on people, and you guys got to work on yourself, work on your inner self, have understanding. That's how you have at least some understanding of what's going on."** — This is what I wanted to make the point of: a lot of our brothers and sisters trying to find their way home, they don't have it all yet, but have some. At least try to come out of that stupid that this system has put you in. Try to wake up.
+*[[38:09](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2289s)]* **In The News: Kyrie Irving: "Spiritual warfare at its finest, preying on people, and you guys got to work on yourself, work on your inner self, have understanding. That's how you have at least some understanding of what's going on."** — This is what I wanted to make the point of: a lot of our brothers and sisters trying to find their way home, they don't have it all yet, but have some. At least try to come out of that stupid that this system has put you in. Try to wake up.
 
-*[[38:43](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2323s)]* **In The News: Kyrie Irving: "When I found out that I was Lakota and I was native, man, and I am native, man, I changed my whole world, my whole view."** — So he found out where he belongs, and that's the journey that we all walked on before we came in.
+*[[39:08](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2348s)]* **In The News: Kyrie Irving: "When I found out that I was Lakota and I was native, man, and I am native, man, I changed my whole world, my whole view."** — So he found out where he belongs, and that's the journey that we all walked on before we came in.
 
-**[1 Maccabees 2:18-25](/bible/1-maccabees/2#v18)**  *[[42:13](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2533s)]*
+**[1 Maccabees 2:18-25](/bible/1-maccabees/2#v18)**  *[[42:32](https://www.youtube.com/watch?v=LICZaiRdyGs&t=2552s)]*
 
 > <sup>[18](/bible/1-maccabees/2#v18)</sup> Now therefore come thou first, and fulfil the king’s commandment, like as all the heathen have done, yea, and the men of Juda also, and such as remain at Jerusalem: so shalt thou and thy house be in the number of the king’s friends, and thou and thy children shall be honoured with silver and gold, and many rewards.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - Also the king's commissioner, who compelled men to sacrifice, he killed at that time: He killed the commissioner also. That's the commissioner: he's commissioning sin. He killed his ass also. Boom.
 
 
-**[Luke 19:27](/bible/luke/19#v27)**  *[[54:29](https://www.youtube.com/watch?v=LICZaiRdyGs&t=3269s)]*
+**[Luke 19:27](/bible/luke/19#v27)**  *[[55:20](https://www.youtube.com/watch?v=LICZaiRdyGs&t=3320s)]*
 
 > <sup>[27](/bible/luke/19#v27)</sup> But those mine enemies, which would not that I should reign over them, bring hither, and slay them before me.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - So Mattathias was beautiful before the eyes of Jesus. He couldn't hold back that fire. Jesus loved that. That's what Jesus loves when we do the same thing. We can't kill you now, and I ain't advocating death; I'm just a little bit zealous in speech, can you dig it. Because there is going to come a time when that power gonna be extended to the ones of us that enduring this truth. I'll put it that way.
 
 
-**[Zechariah 13:3](/bible/zechariah/13#v3)**  *[[1:00:50](https://www.youtube.com/watch?v=LICZaiRdyGs&t=3650s)]*
+**[Zechariah 13:3](/bible/zechariah/13#v3)**  *[[1:01:31](https://www.youtube.com/watch?v=LICZaiRdyGs&t=3691s)]*
 
 > <sup>[3](/bible/zechariah/13#v3)</sup> And it shall come to pass, that when any shall yet prophesy, then his father and his mother that begat him shall say unto him, Thou shalt not live; for thou speakest lies in the name of the Lord: and his father and his mother that begat him shall thrust him through when he prophesieth.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - shall thrust him through when he prophesieth: Stick a sword through his body when he prophesied. Sin is going to be instantly gone.
 
 
-**[1 Maccabees 2:26-27](/bible/1-maccabees/2#v26)**  *[[1:04:18](https://www.youtube.com/watch?v=LICZaiRdyGs&t=3858s)]*
+**[1 Maccabees 2:26-27](/bible/1-maccabees/2#v26)**  *[[1:04:56](https://www.youtube.com/watch?v=LICZaiRdyGs&t=3896s)]*
 
 > <sup>[26](/bible/1-maccabees/2#v26)</sup> Thus dealt he zealously for the law of God, like as Phinees did unto Zambri the son of Salom.
 
@@ -195,9 +195,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - Whosoever is zealous of the law, and maintaineth the covenant, let him follow me: That's what happened that day. The same thing happened with us in IUIC, when Bishop Nathanyel started Israel United in Christ. That's when he asked each of us as deacons, before he made us deacons, are y'all ready to take this truth to levels never seen before? And we said yes. You will not continue to entertain evil. You will not be an Achan, and then the people got to pull it out.
 
 
-*[[1:08:08](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4088s)]* Like I mentioned, we must be militantly zealous to keep our temple, meaning our minds, cleansed.
+*[[1:08:21](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4101s)]* Like I mentioned, we must be militantly zealous to keep our temple, meaning our minds, cleansed.
 
-**[1 Corinthians 3:16](/bible/1-corinthians/3#v16)**  *[[1:08:08](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4088s)]*
+**[1 Corinthians 3:16](/bible/1-corinthians/3#v16)**  *[[1:08:40](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4120s)]*
 
 > <sup>[16](/bible/1-corinthians/3#v16)</sup> Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - and that the Spirit of God dwelleth in you: And the spirit of God dwelleth in your clean house, meaning that your house is clean for the Most High, not clean for Satan.
 
 
-**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[1:10:13](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4213s)]*
+**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[1:10:22](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4222s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -233,7 +233,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 
 *[[1:19:38](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4778s)]* **Watch your thoughts** — Bishop Nathanyel was telling me, when he was on the job, he had to interview this young person that came into his office, and Bishop focused on the words that was on the wall behind the person. Bishop saw the statement that said: watch your thoughts, for they will become words; watch your words, for they will become action; watch your actions, for they will become habits. This is the progression of demons. And your habits will develop your character, that means that's who you become, and your character will mark your destiny. So it could start with a thought. Now evil communication corrupt good manners; Corinthians 15:33, that's what I'm getting at. Now your words is reflecting the damn filth of your thoughts. Now your words is turning into let's make it happen: that's action. Then it becomes habits, then it becomes character, then it becomes your destiny. It says the latter end is worse than when they first began.
 
-**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:22:29](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4949s)]*
+**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:23:12](https://www.youtube.com/watch?v=LICZaiRdyGs&t=4992s)]*
 
 > <sup>[20](/bible/2-peter/2#v20)</sup> For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - to turn from the holy commandment delivered unto them: The people out in the world ain't had that deliverance. They didn't have a chance to make a decision, but you do. You come in here and you find out that you're the real Jews, and that's the good news.
 
 
-**[1 Corinthians 3:16-17](/bible/1-corinthians/3#v16)**  *[[1:33:25](https://www.youtube.com/watch?v=LICZaiRdyGs&t=5605s)]*
+**[1 Corinthians 3:16-17](/bible/1-corinthians/3#v16)**  *[[1:33:31](https://www.youtube.com/watch?v=LICZaiRdyGs&t=5611s)]*
 
 > <sup>[16](/bible/1-corinthians/3#v16)</sup> Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?
 
@@ -285,9 +285,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - which temple ye are: The people out there don't know that, but you know that. Therefore govern yourselves accordingly. Now that you know who you are, and you know that you're the temple of God, by you knowing that, what manner of person should you be? How should you govern yourselves, knowing that you come from this royalty, knowing that you come from this greatness? How dare you allow yourself to be defiled.
 
 
-*[[1:44:23](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6263s)]* **The Feast of Dedication** — The reason why I wanted to use this as a connection to the Feast of Dedication is because the dedication you need to pay attention to is your mind. Dedicate this to the Lord, dedicate this to the righteousness of God, dedicate this to the commandments, so that my body followed the righteous actions and the righteous thoughts and the righteous words and the righteous habits and the righteous character. That's why you want God in here. Now the revelations, and I put s, the revelations of John and Ezekiel. Moses was shown the times.
+*[[1:45:23](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6323s)]* **The Feast of Dedication** — The reason why I wanted to use this as a connection to the Feast of Dedication is because the dedication you need to pay attention to is your mind. Dedicate this to the Lord, dedicate this to the righteousness of God, dedicate this to the commandments, so that my body followed the righteous actions and the righteous thoughts and the righteous words and the righteous habits and the righteous character. That's why you want God in here. Now the revelations, and I put s, the revelations of John and Ezekiel. Moses was shown the times.
 
-**[2 Esdras 14:1-5](/bible/2-esdras/14#v1)**  *[[1:46:33](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6393s)]*
+**[2 Esdras 14:1-5](/bible/2-esdras/14#v1)**  *[[1:46:53](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6413s)]*
 
 > <sup>[1](/bible/2-esdras/14#v1)</sup> And it came to pass upon the third day, I sat under an oak, and, behold, there came a voice out of a bush over against me, and said, Esdras, Esdras.
 >
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - shewed him the secrets of the times: Not just times: the secrets of the times, meaning things that people ain't gonna know. He showed that to Moses.
 
 
-**[Deuteronomy 28:45-46](/bible/deuteronomy/28#v45)**  *[[1:48:23](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6503s)]*
+**[Deuteronomy 28:45-46](/bible/deuteronomy/28#v45)**  *[[1:49:06](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6546s)]*
 
 > <sup>[45](/bible/deuteronomy/28#v45)</sup> Moreover all these curses shall come upon thee, and shall pursue thee, and overtake thee, till thou be destroyed; because thou hearkenedst not unto the voice of the Lord thy God, to keep his commandments and his statutes which he commanded thee:
 
@@ -327,23 +327,23 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose"]
 - And they shall be upon thee for a sign and for a wonder: These curses shall be upon us.
 
 
-**[Genesis 49:1](/bible/genesis/49#v1)**  *[[1:50:11](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6611s)]*
+**[Genesis 49:1](/bible/genesis/49#v1)**  *[[1:50:43](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6643s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
 - that I may tell you that which shall befall you in the last days: That I may tell you the secrets of the times.
 
 
-**[Genesis 49:19](/bible/genesis/49#v19)**  *[[1:50:11](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6611s)]*
+**[Genesis 49:19](/bible/genesis/49#v19)**  *[[1:51:07](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6667s)]*
 
 > <sup>[19](/bible/genesis/49#v19)</sup> Gad, a troop shall overcome him: but he shall overcome at the last.
 
 
-*[[1:51:11](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6671s)]* **Lost Tribes and Promised Lands** — Now when I gave you some scriptures earlier about the title of this book: this man Ronald Sanders, he did some study. He knows what the hell he's writing about. Not only meaning Jerusalem, but it also means the Americas, what they call Arsareth. That's the book of Second Esdras chapter 13, verse 40 to 46; you can read about that history, on how the natives got here.
+*[[1:51:25](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6685s)]* **Lost Tribes and Promised Lands** — Now when I gave you some scriptures earlier about the title of this book: this man Ronald Sanders, he did some study. He knows what the hell he's writing about. Not only meaning Jerusalem, but it also means the Americas, what they call Arsareth. That's the book of Second Esdras chapter 13, verse 40 to 46; you can read about that history, on how the natives got here.
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:51:59](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6719s)]*
+Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:52:16](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6736s)]*
 
 > Passages from Spanish explorers in the Southern United States
 
@@ -352,11 +352,11 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:51:59](htt
 </div>
 
 
-*[[1:54:17](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6857s)]* You had a man that was calling himself a Jew, and he wanted to go and meet the Jews that was in these lands, in the Americas. He came across one of the Indian guides. His name was Francisco. So this man Montezinos was pretending to be a Jew. There was a few of these guys around that was observing the customs of these quote-unquote Indians, and they will notice that they were keeping a Sabbath day, they noticed that they had fringes on their garments.
+*[[1:54:59](https://www.youtube.com/watch?v=LICZaiRdyGs&t=6899s)]* You had a man that was calling himself a Jew, and he wanted to go and meet the Jews that was in these lands, in the Americas. He came across one of the Indian guides. His name was Francisco. So this man Montezinos was pretending to be a Jew. There was a few of these guys around that was observing the customs of these quote-unquote Indians, and they will notice that they were keeping a Sabbath day, they noticed that they had fringes on their garments.
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:56:50](https://www.youtube.com/watch?v=LICZaiRdyGs&t=7010s)]*
+Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:56:52](https://www.youtube.com/watch?v=LICZaiRdyGs&t=7012s)]*
 
 > Upon his return to Cartagena, the judaizing Montezinos had found himself accused by the Inquisition and put in prison.
 
@@ -405,7 +405,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:56:50](htt
 </div>
 
 
-**[Mark 12:29](/bible/mark/12#v29)**  *[[2:09:13](https://www.youtube.com/watch?v=LICZaiRdyGs&t=7753s)]*
+**[Mark 12:29](/bible/mark/12#v29)**  *[[2:09:33](https://www.youtube.com/watch?v=LICZaiRdyGs&t=7773s)]*
 
 > <sup>[29](/bible/mark/12#v29)</sup> And Jesus answered him, The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord:
 
@@ -414,7 +414,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:56:50](htt
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:10:04](https://www.youtube.com/watch?v=LICZaiRdyGs&t=7804s)]*
+Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:10:34](https://www.youtube.com/watch?v=LICZaiRdyGs&t=7834s)]*
 
 > They told him that they were themselves of the tribe of Reuben, and that the tribe of Joseph lived on an island nearby.
 
@@ -449,9 +449,9 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:10:04](htt
 </div>
 
 
-*[[2:17:40](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8260s)]* We already clarified that the nation of Israel was split into two kingdoms, and they were called two nations. That's why they're saying one nation will come bringing many things to this land. What is it that they brought? They brought what we're about to read in Zechariah.
+*[[2:17:56](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8276s)]* We already clarified that the nation of Israel was split into two kingdoms, and they were called two nations. That's why they're saying one nation will come bringing many things to this land. What is it that they brought? They brought what we're about to read in Zechariah.
 
-**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[2:17:40](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8260s)]*
+**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[2:18:17](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8297s)]*
 
 > <sup>[7](/bible/zechariah/12#v7)</sup> The Lord also shall save the tents of Judah first, that the glory of the house of David and the glory of the inhabitants of Jerusalem do not magnify themselves against Judah.
 
@@ -460,14 +460,14 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:10:04](htt
 - do not magnify themselves against Judah: So the reason why this is going to happen over here is so that the other tribes do not magnify themselves against Judah.
 
 
-**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[2:19:30](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8370s)]*
+**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[2:19:55](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8395s)]*
 
 > <sup>[13](/bible/isaiah/11#v13)</sup> The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Ephraim shall not envy Judah, and Judah shall not vex Ephraim.
 
 - The envy also of Ephraim shall depart: Why? Because Judah gonna teach.
 
 
-**[Genesis 49:8](/bible/genesis/49#v8)**  *[[2:19:30](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8370s)]*
+**[Genesis 49:8](/bible/genesis/49#v8)**  *[[2:20:23](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8423s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 
@@ -478,7 +478,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:10:04](htt
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:21:10](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8470s)]*
+Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:21:24](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8484s)]*
 
 > One nation will come bringing many things to this land, and after we have all been provided for, these children of Israel will go forth from where they now are and reign over the whole earth as they once did.
 
@@ -487,9 +487,9 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:21:10](htt
 </div>
 
 
-*[[2:22:03](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8523s)]* **The revelations of John and Ezekiel** — The revelations of John and Ezekiel: the both of those two men, they were looking at the exact same thing. In these two particular chapters, Ezekiel the 37th chapter and Revelation chapter 11 verse 11 to 14: the entire chapter of Ezekiel the 37th chapter is covered in Revelation chapter 11 verse 11 to 14. In Ezekiel the 36th chapter, I think it is, it talked about us going back to the land, and that the land will be ready to receive us, and the land will shoot forth its branches, because the real Israelites are coming home. The land is not going to yield its fruit to Esau, because he's the damn devil that the Bible speaks of. That land over there is not going to yield her increase until you, the twelve tribes of Israel, come home.
+*[[2:22:18](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8538s)]* **The revelations of John and Ezekiel** — The revelations of John and Ezekiel: the both of those two men, they were looking at the exact same thing. In these two particular chapters, Ezekiel the 37th chapter and Revelation chapter 11 verse 11 to 14: the entire chapter of Ezekiel the 37th chapter is covered in Revelation chapter 11 verse 11 to 14. In Ezekiel the 36th chapter, I think it is, it talked about us going back to the land, and that the land will be ready to receive us, and the land will shoot forth its branches, because the real Israelites are coming home. The land is not going to yield its fruit to Esau, because he's the damn devil that the Bible speaks of. That land over there is not going to yield her increase until you, the twelve tribes of Israel, come home.
 
-**[Revelation 11:11-14](/bible/revelation/11#v11)**  *[[2:23:49](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8629s)]*
+**[Revelation 11:11-14](/bible/revelation/11#v11)**  *[[2:23:52](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8632s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -522,7 +522,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:21:10](htt
 - and, behold, the third woe cometh quickly: The third world war cometh quickly. It's right at our footsteps. We're in that time; that's where we're at right now. Ezekiel is saying the same thing.
 
 
-**[Ezekiel 36:5-8](/bible/ezekiel/36#v5)**  *[[2:29:36](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8976s)]*
+**[Ezekiel 36:5-8](/bible/ezekiel/36#v5)**  *[[2:29:52](https://www.youtube.com/watch?v=LICZaiRdyGs&t=8992s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -569,7 +569,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:21:10](htt
 
 ## In Closing
 
-*[[2:36:33](https://www.youtube.com/watch?v=LICZaiRdyGs&t=9393s)]* For the real Jews are at hand to come, and that's the good news, brothers and sisters. Most High in Christ bless you all.
+*[[2:37:00](https://www.youtube.com/watch?v=LICZaiRdyGs&t=9420s)]* For the real Jews are at hand to come, and that's the good news, brothers and sisters. Most High in Christ bless you all.
 
 ---
 

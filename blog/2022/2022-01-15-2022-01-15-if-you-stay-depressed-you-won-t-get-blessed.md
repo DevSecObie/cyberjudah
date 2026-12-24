@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 
 ## Scriptures Opened
 
-**[Revelation 1:7](/bible/revelation/1#v7)**  *[[19:31](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1171s)]*
+**[Revelation 1:7](/bible/revelation/1#v7)**  *[[20:07](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1207s)]*
 
 > <sup>[7](/bible/revelation/1#v7)</sup> Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - and all kindreds of the earth shall wail: A lot of you are gonna be crying. Because of his return, because a lot of you are evil, you're ungodly and you don't believe.
 
 
-**[John 16:28-30](/bible/john/16#v28)**  *[[21:19](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1279s)]*
+**[John 16:28-30](/bible/john/16#v28)**  *[[21:42](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1302s)]*
 
 > <sup>[28](/bible/john/16#v28)</sup> I came forth from the Father, and am come into the world: again, I leave the world, and go to the Father.
 
@@ -49,14 +49,14 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 > <sup>[30](/bible/john/16#v30)</sup> Now are we sure that thou knowest all things, and needest not that any man should ask thee: by this we believe that thou camest forth from God.
 
 
-**[Romans 10:8](/bible/romans/10#v8)**  *[[24:00](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1440s)]*
+**[Romans 10:8](/bible/romans/10#v8)**  *[[24:22](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1462s)]*
 
 > <sup>[8](/bible/romans/10#v8)</sup> But what saith it? The word is nigh thee, even in thy mouth, and in thy heart: that is, the word of faith, which we preach;
 
 - the word of faith, which we preach: Why did he put that there when he has no faith? Faith comes from Jesus Christ.
 
 
-**[1 Corinthians 15:12-17](/bible/1-corinthians/15#v12)**  *[[26:00](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1560s)]*
+**[1 Corinthians 15:12-17](/bible/1-corinthians/15#v12)**  *[[26:17](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=1577s)]*
 
 > <sup>[12](/bible/1-corinthians/15#v12)</sup> Now if Christ be preached that he rose from the dead, how say some among you that there is no resurrection of the dead?
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - your faith is vain: Your faith is lies. Vanity means lies. A Jesus Christ denier is the liar.
 
 
-**[Esther 9:13-17](/bible/esther/9#v13)**  *[[49:26](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=2966s)]*
+**[Esther 9:13-17](/bible/esther/9#v13)**  *[[50:09](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3009s)]*
 
 > <sup>[13](/bible/esther/9#v13)</sup> Then said Esther, If it please the king, let it be granted to the Jews which are in Shushan to do to morrow also according unto this day’s decree, and let Haman’s ten sons be hanged upon the gallows.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - and made it a day of feasting and gladness: So they made up a day of feasting and gladness because, as we read, they had rest from their enemies. When you read down, this day is called Purim. Moses didn't ordain this day or say it; God didn't say to set this day up. But the Israelites had the custom of glorifying and commemorating annually any time they were attacked and they survived.
 
 
-**[Proverbs 14:16](/bible/proverbs/14#v16)**  *[[56:20](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3380s)]*
+**[Proverbs 14:16](/bible/proverbs/14#v16)**  *[[57:05](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3425s)]*
 
 > <sup>[16](/bible/proverbs/14#v16)</sup> A wise man feareth, and departeth from evil: but the fool rageth, and is confident.
 
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - and is confident: They're confident in what they're saying. The Bible says fools are confident in what they're saying, in displaying their rage.
 
 
-**[Proverbs 17:28](/bible/proverbs/17#v28)**  *[[57:17](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3437s)]*
+**[Proverbs 17:28](/bible/proverbs/17#v28)**  *[[58:19](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3499s)]*
 
 > <sup>[28](/bible/proverbs/17#v28)</sup> Even a fool, when he holdeth his peace, is counted wise: and he that shutteth his lips is esteemed a man of understanding.
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - he that shutteth his lips is esteemed a man of understanding: Some of you just need to be quiet, because you don't know nothing, especially when you're new. Be quiet. So if you're new, the best thing to do is stay quiet.
 
 
-**[Proverbs 20:3](/bible/proverbs/20#v3)**  *[[59:09](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3549s)]*
+**[Proverbs 20:3](/bible/proverbs/20#v3)**  *[[59:40](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3580s)]*
 
 > <sup>[3](/bible/proverbs/20#v3)</sup> It is an honour for a man to cease from strife: but every fool will be meddling.
 
@@ -127,7 +127,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - but every fool will be meddling: Every fool you see typing on here who don't know what they're talking about. What you're doing is meddling.
 
 
-**[Esther 9:29-31](/bible/esther/9#v29)**  *[[59:58](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3598s)]*
+**[Esther 9:29-31](/bible/esther/9#v29)**  *[[1:00:54](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=3654s)]*
 
 > <sup>[29](/bible/esther/9#v29)</sup> Then Esther the queen, the daughter of Abihail, and Mordecai the Jew, wrote with all authority, to confirm this second letter of Purim.
 
@@ -142,9 +142,9 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - The feast of dedication was a day that was made up. Moses didn't write nothing about no feast of dedication, but it was to memorialize a victory from the Maccabees family. So why did IUIC have a 15 year anniversary? And I explained to you, is because people have been trying to destroy us from we came to YouTube, from our presence was known, so we memorialize our survival and our defeat of the enemies that's trying to take us down, just like we saw in the Bible our forefathers did.
 
 
-*[[1:11:40](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=4300s)]* So let's get into my topic, because a lot of people keep emailing me telling me that they're depressed and they're sad.
+*[[1:12:20](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=4340s)]* So let's get into my topic, because a lot of people keep emailing me telling me that they're depressed and they're sad.
 
-**[Matthew 5:43-48](/bible/matthew/5#v43)**  *[[1:14:23](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=4463s)]*
+**[Matthew 5:43-48](/bible/matthew/5#v43)**  *[[1:14:54](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=4494s)]*
 
 > <sup>[43](/bible/matthew/5#v43)</sup> Ye have heard that it hath been said, Thou shalt love thy neighbour, and hate thine enemy.
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - So what I'm doing tonight is displaying perfection, to have people attack and not attack back. Satan is going to send people to lie, so don't ask why. Just understand that this is what we signed up for as men and women of God.
 
 
-**[Leviticus 11:9-10](/bible/leviticus/11#v9)**  *[[1:37:39](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=5859s)]*
+**[Leviticus 11:9-10](/bible/leviticus/11#v9)**  *[[1:38:11](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=5891s)]*
 
 > <sup>[9](/bible/leviticus/11#v9)</sup> These shall ye eat of all that are in the waters: whatsoever hath fins and scales in the waters, in the seas, and in the rivers, them shall ye eat.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 > <sup>[10](/bible/leviticus/11#v10)</sup> And all that have not fins and scales in the seas, and in the rivers, of all that move in the waters, and of any living thing which is in the waters, they shall be an abomination unto you:
 
 
-**[Deuteronomy 28:1-2](/bible/deuteronomy/28#v1)**  *[[1:46:14](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=6374s)]*
+**[Deuteronomy 28:1-2](/bible/deuteronomy/28#v1)**  *[[1:46:38](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=6398s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -223,7 +223,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - We were supposed to be ruling this earth and teaching God's laws, but because we did not follow what God says, this is our condition.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:51:32](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=6692s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:51:39](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=6699s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -240,9 +240,9 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - There's people who are millionaires that they're depressed; the curses catch up with them. You can have all the money in the world, but you don't have no love, nobody cares about you.
 
 
-*[[2:01:07](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=7267s)]* This is where depression comes from, this curses on us as a people. You people that look in the mirror and you hate your nose and you want to have surgery to change it, that's depression. You hate yourself because God created you in his image. God got nappy hair and God got a big nose, but society has taught you to hate what you see in the mirror. That's depression. The Bible depicts what God looked like. And the Bible says that Christ's skin was so dark.
+*[[2:01:30](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=7290s)]* This is where depression comes from, this curses on us as a people. You people that look in the mirror and you hate your nose and you want to have surgery to change it, that's depression. You hate yourself because God created you in his image. God got nappy hair and God got a big nose, but society has taught you to hate what you see in the mirror. That's depression. The Bible depicts what God looked like. And the Bible says that Christ's skin was so dark.
 
-**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[2:03:21](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=7401s)]*
+**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[2:04:18](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=7458s)]*
 
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 
@@ -265,7 +265,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - as if they burned in a furnace: He looked like brown that was so dark that it was burned in fire. So Christ was crispy black, and a lot of you hate that dark skin. Dark skin is not in; that's a curse, especially with the woman.
 
 
-**[Isaiah 3:16-24](/bible/isaiah/3#v16)**  *[[2:07:14](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=7634s)]*
+**[Isaiah 3:16-24](/bible/isaiah/3#v16)**  *[[2:08:23](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=7703s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - and instead of well set hair baldness: Instead of that nice long hair that you used to have, baldness. Now you got to go through a ritual. You need at least an hour to put all the stuff on to prepare yourself before you can go through the door, because you are depressed about how the real you looks now.
 
 
-**[Sirach 36:22](/bible/sirach/36#v22)**  *[[2:16:49](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=8209s)]*
+**[Sirach 36:22](/bible/sirach/36#v22)**  *[[2:18:38](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=8318s)]*
 
 > <sup>[22](/bible/sirach/36#v22)</sup> The beauty of a woman cheereth the countenance, and a man loveth nothing better.
 
@@ -320,9 +320,9 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - and burning instead of beauty: There's a burning desire inside of you. Instead of you feeling beautiful, that burning makes you feel depressed. You see another woman get attention, it bothers you: why her, not me? What can I do to be skinny like her? What can I do to be light like her? That leads to depression. Same thing with the negro man. That's why you sell drugs, that's why you carry a gun, that's why the most black on black violence is amongst you wicked negroes.
 
 
-*[[2:28:11](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=8891s)]* I'm not coming here telling you I'm better than anybody else. I come here and try to connect with your pain and try to give you a sense of normalcy. Because the worst thing is for things to be going wrong and you don't know why, because you internalize it as, yo, God hates me. And once you've brought yourself to a place of God hates you, because things are not happening in your life the way you wanted to, you'll go to a state of depression if you don't have nobody to talk to.
+*[[2:29:09](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=8949s)]* I'm not coming here telling you I'm better than anybody else. I come here and try to connect with your pain and try to give you a sense of normalcy. Because the worst thing is for things to be going wrong and you don't know why, because you internalize it as, yo, God hates me. And once you've brought yourself to a place of God hates you, because things are not happening in your life the way you wanted to, you'll go to a state of depression if you don't have nobody to talk to.
 
-**[Sirach 12:8-11](/bible/sirach/12#v8)**  *[[2:35:43](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=9343s)]*
+**[Sirach 12:8-11](/bible/sirach/12#v8)**  *[[2:37:11](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=9431s)]*
 
 > <sup>[8](/bible/sirach/12#v8)</sup> A friend cannot be known in prosperity: and an enemy cannot be hidden in adversity.
 
@@ -353,9 +353,9 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - Their wickedness is not going to change. As sure as iron will rust, they will attack you as your enemy, because their job is to break you and bring you to a state of depression. So depression usually comes from the people around you.
 
 
-*[[2:58:43](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=10723s)]* The reason why I'm giving you all those analogies are, you'll remember when someone cheered you up when you were sad. So some of us grew up without that: no good parents, nobody ever, just speaking evil to them, telling them shut up, go to your room, kids should be seen not heard, just wicked evil stuff. Well, those words is the reason why right now you're older and you're depressed. So a lot of your depression is because of your upbringing, and you never had nobody around you that made you feel like everything was going to be all right.
+*[[2:58:58](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=10738s)]* The reason why I'm giving you all those analogies are, you'll remember when someone cheered you up when you were sad. So some of us grew up without that: no good parents, nobody ever, just speaking evil to them, telling them shut up, go to your room, kids should be seen not heard, just wicked evil stuff. Well, those words is the reason why right now you're older and you're depressed. So a lot of your depression is because of your upbringing, and you never had nobody around you that made you feel like everything was going to be all right.
 
-**[Sirach 30:21](/bible/sirach/30#v21)**  *[[3:02:57](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=10977s)]*
+**[Sirach 30:21](/bible/sirach/30#v21)**  *[[3:03:36](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=11016s)]*
 
 > <sup>[21](/bible/sirach/30#v21)</sup> Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.
 
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - in thine own counsel: Sometimes you let your own thoughts afflict you. So a lot of times I just got to let go of my thoughts and say, God cares about me and God loves me, so no matter how bad this gets, he's gonna work this out to my advantage. While we're on this earth we're supposed to do what's pleasing to God, not man.
 
 
-**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[3:07:01](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=11221s)]*
+**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[3:09:04](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=11344s)]*
 
 > <sup>[5](/bible/jeremiah/17#v5)</sup> Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord.
 
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - and whose heart departeth from the Lord: Our hearts have departed from God. The way to return back to God is through his word. So that's why I'm showing you things through the word of God, to bring your heart, your mind back to God.
 
 
-**[Sirach 30:21-23](/bible/sirach/30#v21)**  *[[3:13:54](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=11634s)]*
+**[Sirach 30:21-23](/bible/sirach/30#v21)**  *[[3:14:42](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=11682s)]*
 
 > <sup>[21](/bible/sirach/30#v21)</sup> Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.
 
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - remove sorrow far from thee: You gotta find a way to remove sorrow far from you, and you're gonna do that with the word of God, because the word of God gives you hope. The word of God, you see a future. The word of God makes you feel loved. You're hearing why you are created. You were created with a purpose. You are not created for somebody to take advantage of you and use you and mistreat you, then discard you.
 
 
-**[Jeremiah 1:3-5](/bible/jeremiah/1#v3)**  *[[3:41:49](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=13309s)]*
+**[Jeremiah 1:3-5](/bible/jeremiah/1#v3)**  *[[3:42:40](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=13360s)]*
 
 > <sup>[3](/bible/jeremiah/1#v3)</sup> It came also in the days of Jehoiakim the son of Josiah king of Judah, unto the end of the eleventh year of Zedekiah the son of Josiah king of Judah, unto the carrying away of Jerusalem captive in the fifth month.
 
@@ -427,7 +427,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - and I ordained thee a prophet unto the nations: He said, I don't care what you go through, you're going to be speaking my word. The spirit of Christ is the spirit of prophecy. So although men and women and your husband, your wife, your father, your friends have failed you, not God. So that alone should get rid of your depression, or else it's going to keep you from getting a blessing. If you let your depression outweigh your blessing of God knowing you and selecting you to hear this word, you're losing that blessing. Always know what your purpose is.
 
 
-**[Isaiah 30:18-21](/bible/isaiah/30#v18)**  *[[3:51:50](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=13910s)]*
+**[Isaiah 30:18-21](/bible/isaiah/30#v18)**  *[[3:52:21](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=13941s)]*
 
 > <sup>[18](/bible/isaiah/30#v18)</sup> And therefore will the Lord wait, that he may be gracious unto you, and therefore will he be exalted, that he may have mercy upon you: for the Lord is a God of judgment: blessed are all they that wait for him.
 
@@ -476,7 +476,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 - This is the way, walk ye in it: This is the way to connect with God. And do what? Walk in this way. That will remove depression from you, so you can get your blessing. We got to keep these laws to heal our hearts, to heal our mind. This is a big deal, to have the right people teaching you the word of God at the right time to heal your soul.
 
 
-**[Hebrews 6:4-8](/bible/hebrews/6#v4)**  *[[4:15:20](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=15320s)]*
+**[Hebrews 6:4-8](/bible/hebrews/6#v4)**  *[[4:16:03](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=15363s)]*
 
 > <sup>[4](/bible/hebrews/6#v4)</sup> For it is impossible for those who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost,
 
@@ -519,7 +519,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "the-word"]
 
 ## In Closing
 
-*[[4:25:41](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=15941s)]* So look, I want you to meditate on that. It's freezing here in New York. I love y'all. I hope y'all learned something from what I said. I hope this changed your life. Most High in Christ bless you, and shalom you.
+*[[4:26:10](https://www.youtube.com/watch?v=TpOfrsvk7Uw&t=15970s)]* So look, I want you to meditate on that. It's freezing here in New York. I love y'all. I hope y'all learned something from what I said. I hope this changed your life. Most High in Christ bless you, and shalom you.
 
 ---
 

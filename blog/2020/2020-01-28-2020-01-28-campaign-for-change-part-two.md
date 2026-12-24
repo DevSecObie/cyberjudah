@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 
 ## Scriptures Opened
 
-*[[1:10](https://www.youtube.com/watch?v=TpURVRKeA1s&t=70s)]* Christ said when as much as you did it to the least of them that believe in me, you did it to me.
+*[[2:07](https://www.youtube.com/watch?v=TpURVRKeA1s&t=127s)]* Christ said when as much as you did it to the least of them that believe in me, you did it to me.
 
-**[Sirach 10:9](/bible/sirach/10#v9)**  *[[2:53](https://www.youtube.com/watch?v=TpURVRKeA1s&t=173s)]*
+**[Sirach 10:9](/bible/sirach/10#v9)**  *[[2:57](https://www.youtube.com/watch?v=TpURVRKeA1s&t=177s)]*
 
 > <sup>[9](/bible/sirach/10#v9)</sup> Why is earth and ashes proud? There is not a more wicked thing than a covetous man: for such an one setteth his own soul to sale; because while he liveth he casteth away his bowels.
 
@@ -32,14 +32,14 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - Because while he liveth he casteth away his bowels: His whole point of living he cast away.
 
 
-**[Sirach 14:9](/bible/sirach/14#v9)**  *[[3:37](https://www.youtube.com/watch?v=TpURVRKeA1s&t=217s)]*
+**[Sirach 14:9](/bible/sirach/14#v9)**  *[[4:00](https://www.youtube.com/watch?v=TpURVRKeA1s&t=240s)]*
 
 > <sup>[9](/bible/sirach/14#v9)</sup> A covetous man’s eye is not satisfied with his portion; and the iniquity of the wicked drieth up his soul.
 
 
-*[[4:30](https://www.youtube.com/watch?v=TpURVRKeA1s&t=270s)]* So don't be surprised when now there may be some of you sitting in here right now plotting and planning, but we got all eyes out there. I don't get shocked. Don't compare your chapter 13 to my chapter 30. I've seen pretty much everything. Don't get shocked. I've seen this before.
+*[[5:04](https://www.youtube.com/watch?v=TpURVRKeA1s&t=304s)]* So don't be surprised when now there may be some of you sitting in here right now plotting and planning, but we got all eyes out there. I don't get shocked. Don't compare your chapter 13 to my chapter 30. I've seen pretty much everything. Don't get shocked. I've seen this before.
 
-**[Matthew 16:18](/bible/matthew/16#v18)**  *[[5:15](https://www.youtube.com/watch?v=TpURVRKeA1s&t=315s)]*
+**[Matthew 16:18](/bible/matthew/16#v18)**  *[[5:37](https://www.youtube.com/watch?v=TpURVRKeA1s&t=337s)]*
 
 > <sup>[18](/bible/matthew/16#v18)</sup> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 
@@ -48,9 +48,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - The gates of hell shall not prevail against it: The gates of Hell represent all the enemies of God. You understand that, men and women? The Bible says they will not prevail. They're not going to win. You might knock one brother out, two brothers out, three sisters out, but the gates of Hell will not prevail against the elect of God. Do y'all understand that?
 
 
-*[[9:08](https://www.youtube.com/watch?v=TpURVRKeA1s&t=548s)]* Understand this: after the BBC documentary you had many camps, or I'll say one camp particular, who said as a result of that they did not want to even be loosely associated with IUIC. So what they did, they said well, in the UK they're no longer gonna wear the fringes according to Numbers 15, but they're gonna wear tassels. Do you hear this foolish? Another Israelite said as a result they will no longer call themselves an Israelite. I'm like, this is ridiculous. It has everything to do with God's elect returning, keeping the commandments, and I'm going to show you that in the Bible. I'm gonna show you that. I'm going to show you the chain of events. It has nothing to do with some camps calling people names. Remember what J. Edgar Hoover said? He said the biggest fear is negro unity. That's what the Bible says. And I'ma show you the chain of events based on what J. Edgar Hoover said.
+*[[9:44](https://www.youtube.com/watch?v=TpURVRKeA1s&t=584s)]* Understand this: after the BBC documentary you had many camps, or I'll say one camp particular, who said as a result of that they did not want to even be loosely associated with IUIC. So what they did, they said well, in the UK they're no longer gonna wear the fringes according to Numbers 15, but they're gonna wear tassels. Do you hear this foolish? Another Israelite said as a result they will no longer call themselves an Israelite. I'm like, this is ridiculous. It has everything to do with God's elect returning, keeping the commandments, and I'm going to show you that in the Bible. I'm gonna show you that. I'm going to show you the chain of events. It has nothing to do with some camps calling people names. Remember what J. Edgar Hoover said? He said the biggest fear is negro unity. That's what the Bible says. And I'ma show you the chain of events based on what J. Edgar Hoover said.
 
-**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[11:30](https://www.youtube.com/watch?v=TpURVRKeA1s&t=690s)]*
+**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[12:10](https://www.youtube.com/watch?v=TpURVRKeA1s&t=730s)]*
 
 > <sup>[1](/bible/isaiah/58#v1)</sup> Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins.
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - And shew my people their transgression: We are commanded to show God's people their transgressions. That's the problem now.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[13:10](https://www.youtube.com/watch?v=TpURVRKeA1s&t=790s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[13:28](https://www.youtube.com/watch?v=TpURVRKeA1s&t=808s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -80,16 +80,16 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - That they may go into the gates of the nobles: That's what I wanted to get to right there. It's God's laws, his testimony, that's the offense that the people don't want to hear. So they're going to the nobles. They go into the governors, the Senators, they're going to the media, they're going to the presidents. You understand what I'm saying?
 
 
-*[[16:18](https://www.youtube.com/watch?v=TpURVRKeA1s&t=978s)]* Now we're going here because an Israelite said, ah, when we go out, meaning their particular camp, we teach nothing but love to the people. We don't want no problems from the people. We don't want the government coming against us. That's what they say. But let me show you. We're supposed to teach so rough, so hard, that people are so offended at God's law, he will go to the government against us. That's what the prophecy says.
+*[[17:00](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1020s)]* Now we're going here because an Israelite said, ah, when we go out, meaning their particular camp, we teach nothing but love to the people. We don't want no problems from the people. We don't want the government coming against us. That's what they say. But let me show you. We're supposed to teach so rough, so hard, that people are so offended at God's law, he will go to the government against us. That's what the prophecy says.
 
-**[Luke 12:3](/bible/luke/12#v3)**  *[[17:04](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1024s)]*
+**[Luke 12:3](/bible/luke/12#v3)**  *[[17:42](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1062s)]*
 
 > <sup>[3](/bible/luke/12#v3)</sup> Therefore whatsoever ye have spoken in darkness shall be heard in the light; and that which ye have spoken in the ear in closets shall be proclaimed upon the housetops.
 
 - Shall be proclaimed upon the housetops: Let me explain it to you. During the time of Rome, could they go out and say Rome was of the devil? No, they would be put to death. That's why they wrote in parables. They couldn't say certain things. But in these last days, what does it sound like Christ's telling us to do? What you learned in private, I want you to go out and proclaim it in the streets.
 
 
-**[2 Thessalonians 2:5-10](/bible/2-thessalonians/2#v5)**  *[[18:34](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1114s)]*
+**[2 Thessalonians 2:5-10](/bible/2-thessalonians/2#v5)**  *[[19:22](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1162s)]*
 
 > <sup>[5](/bible/2-thessalonians/2#v5)</sup> Remember ye not, that, when I was yet with you, I told you these things?
 >
@@ -104,9 +104,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
 
-*[[25:23](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1523s)]* How you gonna go on the street and just teach a love and peace? I'm gonna tell you something, that's a foul spirit.
+*[[25:33](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1533s)]* How you gonna go on the street and just teach a love and peace? I'm gonna tell you something, that's a foul spirit.
 
-**[Sirach 24:32-33](/bible/sirach/24#v32)**  *[[25:23](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1523s)]*
+**[Sirach 24:32-33](/bible/sirach/24#v32)**  *[[25:48](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1548s)]*
 
 > <sup>[32](/bible/sirach/24#v32)</sup> I will yet make doctrine to shine as the morning, and will send forth her light afar off.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - I will yet pour out doctrine as prophecy: God's doctrine is his prophecy as well. How did we get here? You must prophesy. You can't just end with Deuteronomy 28. What happens after that? You cannot hide that stuff. It must be proclaimed upon the housetops. The wicked must be revealed. They must go down, it will be destroyed, and Israelites will be set up under Christ. Does everybody understand that? That's prophecy.
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[26:13](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1573s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[26:50](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1610s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - All these things shall come upon this generation: Men of that generation, guess what, are the men of this generation. They're back.
 
 
-**[Matthew 24:14-15](/bible/matthew/24#v14)**  *[[30:02](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1802s)]*
+**[Matthew 24:14-15](/bible/matthew/24#v14)**  *[[30:27](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1827s)]*
 
 > <sup>[14](/bible/matthew/24#v14)</sup> And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.
 
@@ -162,9 +162,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - When ye therefore shall see the abomination of desolation: Who was Christ speaking about? He's calling a white man the abomination of desolation. I want you to proclaim it, meaning explain it crystal clear up on the rooftops, because people will ask who is the abomination of desolation. The white man. That's who it is. We're proclaiming it upon the housetops. You can read that in history. Daniel prophesied about it. It happened. You can't change it. You can't try to sugarcoat that with all your love. Somebody's gonna say who is the abomination of desolation, you have to say the white man, Rome. You can't change that.
 
 
-*[[31:39](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1899s)]* So I'm showing you, you Israelites, listen good: you better proclaim God's law and his testimony, his prophecies. You cannot sugarcoat or change the doctrine. This goes back to Isaiah 13 in Isaiah 58 that we read earlier.
+*[[32:07](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1927s)]* So I'm showing you, you Israelites, listen good: you better proclaim God's law and his testimony, his prophecies. You cannot sugarcoat or change the doctrine. This goes back to Isaiah 13 in Isaiah 58 that we read earlier.
 
-**[Esther (Greek) 13:3-5](/bible/esther-greek/13#v3)**  *[[32:25](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1945s)]*
+**[Esther (Greek) 13:3-5](/bible/esther-greek/13#v3)**  *[[32:52](https://www.youtube.com/watch?v=TpURVRKeA1s&t=1972s)]*
 
 > <sup>[3](/bible/esther-greek/13#v3)</sup> Now when I asked my counsellors how this might be brought to pass, Aman, that excelled in wisdom among us, and was approved for his constant good will and stedfast fidelity, and had the honour of the second place in the kingdom,
 
@@ -185,9 +185,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - Working all the mischief they can: Remember what Jeremiah said the prophets prophesied about. We prophesied about war, pestilence, evil. That's what the prophets was doing, because they were telling the people what was to come.
 
 
-*[[36:58](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2218s)]* Here in Revelation 17, where tells you this: the ten horns on the great red dragon shall turn against the great. So don't think the white man is clueless to what's going on. They may say things like, oh, they're a hate group. That's not why they're angry. They're angry because they know the prophets are back.
+*[[37:03](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2223s)]* Here in Revelation 17, where tells you this: the ten horns on the great red dragon shall turn against the great. So don't think the white man is clueless to what's going on. They may say things like, oh, they're a hate group. That's not why they're angry. They're angry because they know the prophets are back.
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[37:46](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2266s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[37:43](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2263s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -200,9 +200,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - And have the testimony of Jesus Christ: I want you to understand this thing. Esau, which is the great red dragon, he knows certain chains of events with scriptures, because Esau spend millions with their people to study the Bible.
 
 
-*[[38:39](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2319s)]* They study the Bible. I'ma prove to you they study the Bible. Oh, they are angry with you guys cuz you're a hate group. That's a lie. That has nothing to do with it. That's a smokescreen. They said these guys are fulfilling prophecy. They're teaching blacks and Latinos to keep the commandments, to get married and have families.
+*[[38:50](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2330s)]* They study the Bible. I'ma prove to you they study the Bible. Oh, they are angry with you guys cuz you're a hate group. That's a lie. That has nothing to do with it. That's a smokescreen. They said these guys are fulfilling prophecy. They're teaching blacks and Latinos to keep the commandments, to get married and have families.
 
-**[Acts 26:1-3](/bible/acts/26#v1)**  *[[38:39](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2319s)]*
+**[Acts 26:1-3](/bible/acts/26#v1)**  *[[39:12](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2352s)]*
 
 > <sup>[1](/bible/acts/26#v1)</sup> Then Agrippa said unto Paul, Thou art permitted to speak for thyself. Then Paul stretched forth the hand, and answered for himself:
 
@@ -217,9 +217,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 - Especially because I know thee to be expert in all customs and questions which are among the Jews: Why was, or how was Agrippa an expert in all things that pertain to the Jews? His whole family lines studied the scriptures. That's why they were called Jewish. They study Scripture. The traditional so-called Jews, they study the book of Obadiah daily. They don't understand it, but they watch the Israelites. They say, oh, that's the proper meaning.
 
 
-*[[40:10](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2410s)]* I don't listen to dumb black people saying get rid of the Bible, we don't need it, it's doing nothing for us. That's why I say you want to hide something from a black person, put it where? In the book.
+*[[40:48](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2448s)]* I don't listen to dumb black people saying get rid of the Bible, we don't need it, it's doing nothing for us. That's why I say you want to hide something from a black person, put it where? In the book.
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[42:15](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2535s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[42:40](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2560s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -230,11 +230,11 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 
 *[[48:48](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2928s)]* **In The News: The man in the video: "you've got a four tier system number one you have the Negro nomads that were exiled from the kingdom of Judah"** — My point is they've already known this. This part of history they already knew. They're only bringing it out now because we've popularized it.
 
-*[[48:48](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2928s)]* There's no place to run to no more. You can't run, you can't hide. This is the part of the movement where if you don't like it, just leave. Just get out. We're not begging nobody to stay here no more. Hell is about to be unleashed on earth at the hand of the Most High God because the truth is coming out. All bets are off. The betting window is closed. You can't prepare for death, no matter what color you are. The time has passed to be fishers of men, to keep calling people in. And you, you so stupid that the world is coming to an end right before you, and your rejoicing at the downfall of us. When I wake up I praise the Lord that I am where I am.
+*[[49:25](https://www.youtube.com/watch?v=TpURVRKeA1s&t=2965s)]* There's no place to run to no more. You can't run, you can't hide. This is the part of the movement where if you don't like it, just leave. Just get out. We're not begging nobody to stay here no more. Hell is about to be unleashed on earth at the hand of the Most High God because the truth is coming out. All bets are off. The betting window is closed. You can't prepare for death, no matter what color you are. The time has passed to be fishers of men, to keep calling people in. And you, you so stupid that the world is coming to an end right before you, and your rejoicing at the downfall of us. When I wake up I praise the Lord that I am where I am.
 
-*[[50:24](https://www.youtube.com/watch?v=TpURVRKeA1s&t=3024s)]* I didn't just say that. He's a racist? No, it has nothing to do with it. I'm saying because God says it. The Bible says.
+*[[50:53](https://www.youtube.com/watch?v=TpURVRKeA1s&t=3053s)]* I didn't just say that. He's a racist? No, it has nothing to do with it. I'm saying because God says it. The Bible says.
 
-**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[50:24](https://www.youtube.com/watch?v=TpURVRKeA1s&t=3024s)]*
+**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[51:06](https://www.youtube.com/watch?v=TpURVRKeA1s&t=3066s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prophecy", "war"]
 
 ## In Closing
 
-*[[51:14](https://www.youtube.com/watch?v=TpURVRKeA1s&t=3074s)]* You think he just discovered? I don't think he just discovered this. He already knew this, but they kept his secret, and now that we've woken up and started to teach it, they said now we might as well just come out with it.
+*[[51:33](https://www.youtube.com/watch?v=TpURVRKeA1s&t=3093s)]* You think he just discovered? I don't think he just discovered this. He already knew this, but they kept his secret, and now that we've woken up and started to teach it, they said now we might as well just come out with it.
 
 ---
 

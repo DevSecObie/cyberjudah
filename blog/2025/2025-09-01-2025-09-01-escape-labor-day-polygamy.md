@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 
 ## Scriptures Opened
 
-**[Isaiah 3:1-9](/bible/isaiah/3#v1)**  *[[3:40](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=220s)]*
+**[Isaiah 3:1-9](/bible/isaiah/3#v1)**  *[[3:50](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=230s)]*
 
 > <sup>[1](/bible/isaiah/3#v1)</sup> For, behold, the Lord, the Lord of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water,
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 - they declare their sin as Sodom: The homosexuality. Once the men are removed from the community, the homosexuality starts to spread.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[8:50](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=530s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[9:07](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=547s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 - and women rule over them: The women who are oftentimes raised in fatherless households raise fatherless children, in the world, not in here, cuz there's fathers all in here. That goes back to the men being gone. Now the roles are reversed.
 
 
-**[Isaiah 3:16](/bible/isaiah/3#v16)**  *[[10:19](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=619s)]*
+**[Isaiah 3:16](/bible/isaiah/3#v16)**  *[[10:49](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=649s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 - and wanton eyes: Wanton eyes means lustful eyes.
 
 
-**[Isaiah 3:25-26](/bible/isaiah/3#v25)**  *[[13:00](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=780s)]*
+**[Isaiah 3:25-26](/bible/isaiah/3#v25)**  *[[13:23](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=803s)]*
 
 > <sup>[25](/bible/isaiah/3#v25)</sup> Thy men shall fall by the sword, and thy mighty in the war.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 - and she being desolate shall sit upon the ground: A woman. Cuz the men will be taken captive or dead, depopulated and enslaved.
 
 
-**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[13:41](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=821s)]*
+**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[14:12](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=852s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
     So these women here lost their men in the war. Nothing to do with your multiple wives. This is the verse they use to manipulate women to go, yeah, see, you're my wife, you take care of yourself.
 
 
-**[Isaiah 4:2-4](/bible/isaiah/4#v2)**  *[[19:10](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1150s)]*
+**[Isaiah 4:2-4](/bible/isaiah/4#v2)**  *[[19:31](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1171s)]*
 
 > <sup>[2](/bible/isaiah/4#v2)</sup> In that day shall the branch of the Lord be beautiful and glorious, and the fruit of the earth shall be excellent and comely for them that are escaped of Israel.
 
@@ -139,7 +139,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 
 *[[21:15](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1275s)]* So Isaiah 3:1 to Isaiah 4:1, that is the end of Isaiah 3. That's captivity there. Isaiah 4:2 and down is kingdom, and their reproach is taken away. Not individual women that you smashing. All our sisters will be purged as a whole. So either you going to use Exodus 21 and provide for all these women you have, quote unquote, or you're going to lie and use Isaiah 4:1, which counters Exodus 21 and 10. You got to make a decision.
 
-**[Jeremiah 52:6-8](/bible/jeremiah/52#v6)**  *[[22:51](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1371s)]*
+**[Jeremiah 52:6-8](/bible/jeremiah/52#v6)**  *[[23:18](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1398s)]*
 
 > <sup>[6](/bible/jeremiah/52#v6)</sup> And in the fourth month, in the ninth day of the month, the famine was sore in the city, so that there was no bread for the people of the land.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 - and all his army was scattered from him: All his army was gone. The men were gone. That's why the women ran to that man. If you don't have bread and clothing, that's fine. We have our own. Just let us be under your protection. Who was left in the land? The poor were left in the land.
 
 
-**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[24:53](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1493s)]*
+**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[25:03](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1503s)]*
 
 > <sup>[16](/bible/exodus/22#v16)</sup> And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "marriage-family", "sexual-purity",
 
 <div class="reading">
 
-Reading from Exodus 22:17 in other versions, and the commentaries (Bible Hub)  *[[29:23](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1763s)]*
+Reading from Exodus 22:17 in other versions, and the commentaries (Bible Hub)  *[[29:27](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=1767s)]*
 
 > NIV: If her father absolutely refuses to give her to him, he must still pay the bride-price for virgins.
 
@@ -184,7 +184,7 @@ Reading from Exodus 22:17 in other versions, and the commentaries (Bible Hub)  *
 </div>
 
 
-**[Sirach 7:24-25](/bible/sirach/7#v24)**  *[[44:27](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=2667s)]*
+**[Sirach 7:24-25](/bible/sirach/7#v24)**  *[[44:55](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=2695s)]*
 
 > <sup>[24](/bible/sirach/7#v24)</sup> Hast thou daughters? have a care of their body, and shew not thyself cheerful toward them.
 
@@ -197,7 +197,7 @@ Reading from Exodus 22:17 in other versions, and the commentaries (Bible Hub)  *
 - but give her to a man of understanding: Give her to a man of understanding before she falls in love with the man. Give her to a man that you know keeps the commandments of God.
 
 
-**[1 Timothy 5:1](/bible/1-timothy/5#v1)**  *[[48:57](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=2937s)]*
+**[1 Timothy 5:1](/bible/1-timothy/5#v1)**  *[[49:19](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=2959s)]*
 
 > <sup>[1](/bible/1-timothy/5#v1)</sup> Rebuke not an elder, but intreat him as a father; and the younger men as brethren;
 
@@ -206,21 +206,21 @@ Reading from Exodus 22:17 in other versions, and the commentaries (Bible Hub)  *
 - intreat him as a father: Does that mean that you just disrespect your worldly parents? No. Then the brother who was trained and well-versed in the scriptures, if her worldly father or mother is somewhat still in her life, then you make it your obligation to try to reach and speak to the father, and ask for their blessing. We're not an orphan camp.
 
 
-**[Matthew 5:28](/bible/matthew/5#v28)**  *[[58:08](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3488s)]*
+**[Matthew 5:28](/bible/matthew/5#v28)**  *[[58:42](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3522s)]*
 
 > <sup>[28](/bible/matthew/5#v28)</sup> But I say unto you, That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.
 
 - whosoever looketh on a woman to lust after her: Where's this go back to? Entice a maid that is not betrothed. You so lust-filled, you know the father ain't going to accept you. So you go and talk to the sister, get in her drawers. So that goes back to lust.
 
 
-**[Romans 7:7](/bible/romans/7#v7)**  *[[59:44](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3584s)]*
+**[Romans 7:7](/bible/romans/7#v7)**  *[[59:46](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3586s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
 - Thou shalt not covet: So thou shalt not covet, or thou shalt not lust, is the same thing.
 
 
-**[John 4:16-18](/bible/john/4#v16)**  *[[1:00:36](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3636s)]*
+**[John 4:16-18](/bible/john/4#v16)**  *[[1:01:08](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3668s)]*
 
 > <sup>[16](/bible/john/4#v16)</sup> Jesus saith unto her, Go, call thy husband, and come hither.
 
@@ -233,7 +233,7 @@ Reading from Exodus 22:17 in other versions, and the commentaries (Bible Hub)  *
 - and he whom thou now hast is not thy husband: What was she doing? She was fornicating with a man that was not a husband. Cuz you ain't operating like a man and wife. You just screwing.
 
 
-**[John 4:29](/bible/john/4#v29)**  *[[1:01:55](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3715s)]*
+**[John 4:29](/bible/john/4#v29)**  *[[1:02:10](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3730s)]*
 
 > <sup>[29](/bible/john/4#v29)</sup> Come, see a man, which told me all things that ever I did: is not this the Christ?
 
@@ -242,7 +242,7 @@ Reading from Exodus 22:17 in other versions, and the commentaries (Bible Hub)  *
 
 <div class="reading">
 
-Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:02:40](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3760s)]*
+Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:03:08](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=3788s)]*
 
 > Barnes' Notes: Is not thy husband: You are not lawfully married to him. Either she might have left a former husband without divorce, and thus her marriage with this man was unlawful, or she was living with him without the form of marriage, in open guilt.
 
@@ -255,14 +255,14 @@ Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:02:40](https://www.yout
 </div>
 
 
-**[Ezekiel 23:5](/bible/ezekiel/23#v5)**  *[[1:07:13](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=4033s)]*
+**[Ezekiel 23:5](/bible/ezekiel/23#v5)**  *[[1:07:40](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=4060s)]*
 
 > <sup>[5](/bible/ezekiel/23#v5)</sup> And Aholah played the harlot when she was mine; and she doted on her lovers, on the Assyrians her neighbours,
 
 - And Aholah played the harlot: A lot of sisters fall victim to the Pookies and Ray Rays, the negro, financially unfortunate fornicators. Bums in the streets, kings in the sheets. The Most High call both kingdoms hoes, messing around with nations sexually and in idolatry.
 
 
-**[Ezekiel 16:25-26](/bible/ezekiel/16#v25)**  *[[1:08:01](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=4081s)]*
+**[Ezekiel 16:25-26](/bible/ezekiel/16#v25)**  *[[1:08:26](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=4106s)]*
 
 > <sup>[25](/bible/ezekiel/16#v25)</sup> Thou hast built thy high place at every head of the way, and hast made thy beauty to be abhorred, and hast opened thy feet to every one that passed by, and multiplied thy whoredoms.
 
@@ -273,7 +273,7 @@ Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:02:40](https://www.yout
 - great of flesh: The Egyptians were well-endowed is what the Lord is saying.
 
 
-**[Deuteronomy 21:11-13](/bible/deuteronomy/21#v11)**  *[[1:10:59](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=4259s)]*
+**[Deuteronomy 21:11-13](/bible/deuteronomy/21#v11)**  *[[1:11:46](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=4306s)]*
 
 > <sup>[11](/bible/deuteronomy/21#v11)</sup> And seest among the captives a beautiful woman, and hast a desire unto her, that thou wouldest have her to thy wife;
 
@@ -286,7 +286,7 @@ Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:02:40](https://www.yout
 - and after that thou shalt go in unto her: You got Jake saying we got concubines now. Negro, we are the concubines. We in captivity. A captive got a captive? You cannot use these verses to say, yeah, we got concubines now. No, brother. You're the concubine.
 
 
-**[Deuteronomy 21:15-17](/bible/deuteronomy/21#v15)**  *[[1:35:05](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=5705s)]*
+**[Deuteronomy 21:15-17](/bible/deuteronomy/21#v15)**  *[[1:36:03](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=5763s)]*
 
 > <sup>[15](/bible/deuteronomy/21#v15)</sup> If a man have two wives, one beloved, and another hated, and they have born him children, both the beloved and the hated; and if the firstborn son be hers that was hated:
 
@@ -299,21 +299,21 @@ Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:02:40](https://www.yout
 - But he shall acknowledge the son of the hated for the firstborn: This law is to assure that the firstborn of the hated is given his due, because he is the heir. This law does not have anything to do with multiple wives aside from mentioning two wives. This is a negro-proof law again.
 
 
-**[Sirach 25:26](/bible/sirach/25#v26)**  *[[1:37:45](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=5865s)]*
+**[Sirach 25:26](/bible/sirach/25#v26)**  *[[1:38:20](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=5900s)]*
 
 > <sup>[26](/bible/sirach/25#v26)</sup> If she go not as thou wouldest have her, cut her off from thy flesh, and give her a bill of divorce, and let her go.
 
 - and give her a bill of divorce: So under Moses, that's Mosaic law. If she will not go as you would have her, cut her off. Keep that in mind.
 
 
-**[Deuteronomy 24:4](/bible/deuteronomy/24#v4)**  *[[1:38:31](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=5911s)]*
+**[Deuteronomy 24:4](/bible/deuteronomy/24#v4)**  *[[1:39:47](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=5987s)]*
 
 > <sup>[4](/bible/deuteronomy/24#v4)</sup> Her former husband, which sent her away, may not take her again to be his wife, after that she is defiled; for that is abomination before the Lord: and thou shalt not cause the land to sin, which the Lord thy God giveth thee for an inheritance.
 
 - Her former husband, which sent her away, may not take her again: He can't take her back, cuz she's defiled. That marriage should be done immediately.
 
 
-**[Judges 19:2-3](/bible/judges/19#v2)**  *[[1:40:55](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6055s)]*
+**[Judges 19:2-3](/bible/judges/19#v2)**  *[[1:41:56](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6116s)]*
 
 > <sup>[2](/bible/judges/19#v2)</sup> And his concubine played the whore against him, and went away from him unto her father’s house to Beth–lehem–judah, and was there four whole months.
 
@@ -324,7 +324,7 @@ Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:02:40](https://www.yout
 - And her husband arose, and went after her: So this dude ran back to get his defiled wife back in his good graces. That's why she got killed and ravished later on, cuz God don't like that. You got Israel doing the same thing now.
 
 
-**[Matthew 19:4-9](/bible/matthew/19#v4)**  *[[1:43:14](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6194s)]*
+**[Matthew 19:4-9](/bible/matthew/19#v4)**  *[[1:43:35](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6215s)]*
 
 > <sup>[4](/bible/matthew/19#v4)</sup> And he answered and said unto them, Have ye not read, that he which made them at the beginning made them male and female,
 
@@ -349,7 +349,7 @@ Reading from Commentaries on John 4:18 (Bible Hub)  *[[1:02:40](https://www.yout
 
 <div class="reading">
 
-Reading from A screenshot of an email a sister received from her husband in the BHI community  *[[1:46:56](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6416s)]*
+Reading from A screenshot of an email a sister received from her husband in the BHI community  *[[1:47:42](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6462s)]*
 
 > I never want to see you again. I hate you. You are free to go. We are divorced. I hope you find someone who meets your standard. Have a good life.
 
@@ -358,7 +358,7 @@ Reading from A screenshot of an email a sister received from her husband in the 
 </div>
 
 
-**[Matthew 19:10](/bible/matthew/19#v10)**  *[[1:49:20](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6560s)]*
+**[Matthew 19:10](/bible/matthew/19#v10)**  *[[1:50:06](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6606s)]*
 
 > <sup>[10](/bible/matthew/19#v10)</sup> His disciples say unto him, If the case of the man be so with his wife, it is not good to marry.
 
@@ -367,7 +367,7 @@ Reading from A screenshot of an email a sister received from her husband in the 
 - it is not good to marry: These BHIs do not follow that law at all. You got to keep your disrespectful, crazy woman until she steps out.
 
 
-**[Mark 10:5](/bible/mark/10#v5)**  *[[1:51:32](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6692s)]*
+**[Mark 10:5](/bible/mark/10#v5)**  *[[1:52:25](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6745s)]*
 
 > <sup>[5](/bible/mark/10#v5)</sup> And Jesus answered and said unto them, For the hardness of your heart he wrote you this precept.
 
@@ -376,7 +376,7 @@ Reading from A screenshot of an email a sister received from her husband in the 
 
 <div class="reading">
 
-Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6781s)]*
+Reading from A book on the Israelites, p. 87  *[[1:53:40](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=6820s)]*
 
 > We must not therefore be surprised that God should tolerate polygamy, which had been introduced before the deluge, although contrary to the primitive institution of marriage; for when it was instituted in the terrestrial paradise, there was as yet no concupiscence in human nature.
 
@@ -397,35 +397,35 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 </div>
 
 
-**[Exodus 22:22](/bible/exodus/22#v22)**  *[[1:57:54](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7074s)]*
+**[Exodus 22:22](/bible/exodus/22#v22)**  *[[1:58:31](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7111s)]*
 
 > <sup>[22](/bible/exodus/22#v22)</sup> Ye shall not afflict any widow, or fatherless child.
 
 - Ye shall not afflict any widow, or fatherless child: There were instances where children had no parents, but we had elders or leaders over them to look after them. There was always a guardian involved.
 
 
-**[Tobit 1:8](/bible/tobit/1#v8)**  *[[1:58:41](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7121s)]*
+**[Tobit 1:8](/bible/tobit/1#v8)**  *[[1:59:22](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7162s)]*
 
 > <sup>[8](/bible/tobit/1#v8)</sup> And the third I gave unto them to whom it was meet, as Debora my father’s mother had commanded me, because I was left an orphan by my father.
 
 - because I was left an orphan by my father: His father abandoned him. So that's nothing new today. When men make kids and go leave them, and their grandma raise them. That's Bible too. So Tobit was raised by his grandma, but his grandma had some sense.
 
 
-**[Acts 16:1](/bible/acts/16#v1)**  *[[2:00:09](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7209s)]*
+**[Acts 16:1](/bible/acts/16#v1)**  *[[2:00:28](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7228s)]*
 
 > <sup>[1](/bible/acts/16#v1)</sup> Then came he to Derbe and Lystra: and, behold, a certain disciple was there, named Timotheus, the son of a certain woman, which was a Jewess, and believed; but his father was a Greek:
 
 - but his father was a Greek: So fatherless kids ain't nothing new, but there was always someone over them. His father was Israel, by the way, not a heathen.
 
 
-**[2 Timothy 1:5](/bible/2-timothy/1#v5)**  *[[2:01:02](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7262s)]*
+**[2 Timothy 1:5](/bible/2-timothy/1#v5)**  *[[2:01:39](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7299s)]*
 
 > <sup>[5](/bible/2-timothy/1#v5)</sup> When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy grandmother Lois, and thy mother Eunice; and I am persuaded that in thee also.
 
 - thy grandmother Lois, and thy mother Eunice: Timothy's father was the same way as Tobit's father, was no damn good, but the grandmother and mom stayed faithful. And what did Paul call him? His son in the faith. His spiritual father. Same exact thing.
 
 
-**[Matthew 19:11](/bible/matthew/19#v11)**  *[[2:01:51](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7311s)]*
+**[Matthew 19:11](/bible/matthew/19#v11)**  *[[2:02:52](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7372s)]*
 
 > <sup>[11](/bible/matthew/19#v11)</sup> But he said unto them, All men cannot receive this saying, save they to whom it is given.
 
@@ -434,7 +434,7 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - save they to whom it is given: Who rejects it, Christ is not dealing with, regardless of what name you call them.
 
 
-**[Deuteronomy 22:13-19](/bible/deuteronomy/22#v13)**  *[[2:03:20](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7400s)]*
+**[Deuteronomy 22:13-19](/bible/deuteronomy/22#v13)**  *[[2:03:45](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7425s)]*
 
 > <sup>[13](/bible/deuteronomy/22#v13)</sup> If any man take a wife, and go in unto her, and hate her,
 
@@ -459,7 +459,7 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - he may not put her away all his days: He can never put her away, like Christ said, except for fornication. If he lies on her and the slander is proven false, he can never divorce her. So he has a wife he hates forever. That explains 21:15, where it says a wife he loves and one he hates.
 
 
-**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[2:07:02](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7622s)]*
+**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[2:07:14](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7634s)]*
 
 > <sup>[28](/bible/deuteronomy/22#v28)</sup> If a man find a damsel that is a virgin, which is not betrothed, and lay hold on her, and lie with her, and they be found;
 
@@ -472,14 +472,14 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - he may not put her away all his days: Christ took this law here and expanded it for every cause. She could be crazy, deranged, a nutcase, and we can't put her away. Christ said, yeah, because in the beginning there was no divorce. Now we know why it said he had a wife loved and one hated: the one he hates, he can never put her away, for dealing with her deceitfully, either lying on her or laying with her outside the father's consent.
 
 
-**[Isaiah 42:21](/bible/isaiah/42#v21)**  *[[2:09:26](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7766s)]*
+**[Isaiah 42:21](/bible/isaiah/42#v21)**  *[[2:09:40](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7780s)]*
 
 > <sup>[21](/bible/isaiah/42#v21)</sup> The Lord is well pleased for his righteousness’ sake; he will magnify the law, and make it honourable.
 
 - he will magnify the law: He makes the law harder. Remember under Moses' law, for every cause. Now under Christ, except for fornication, you can never put her away. She a crackhead? Stuck.
 
 
-**[Malachi 2:14-16](/bible/malachi/2#v14)**  *[[2:10:18](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7818s)]*
+**[Malachi 2:14-16](/bible/malachi/2#v14)**  *[[2:10:49](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=7849s)]*
 
 > <sup>[14](/bible/malachi/2#v14)</sup> Yet ye say, Wherefore? Because the Lord hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.
 
@@ -498,7 +498,7 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - for one covereth violence with his garment: They use their fringes or the law to go, yeah, I can have a heathen because Solomon did it. You were not supposed to marry other nations at all. God had leniency for them. That don't apply to you. You ain't them.
 
 
-**[Sirach 23:16-17](/bible/sirach/23#v16)**  *[[2:15:48](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8148s)]*
+**[Sirach 23:16-17](/bible/sirach/23#v16)**  *[[2:16:04](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8164s)]*
 
 > <sup>[16](/bible/sirach/23#v16)</sup> Two sorts of men multiply sin, and the third will bring wrath: a hot mind is as a burning fire, it will never be quenched till it be consumed: a fornicator in the body of his flesh will never cease till he hath kindled a fire.
 >
@@ -507,7 +507,7 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - All bread is sweet to a whoremonger: Every kind cleaves to his like.
 
 
-**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[2:17:21](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8241s)]*
+**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[2:18:43](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8323s)]*
 
 > <sup>[11](/bible/1-corinthians/5#v11)</sup> But now I have written unto you not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.
 
@@ -520,7 +520,7 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - Therefore put away from among yourselves that wicked person: One thing I noticed about BHIs is a wicked loyalty where evil takes place in the congregation. And the reason why they can't judge it is because they all involved in the same exact thing.
 
 
-**[Susanna 1:5](/bible/susanna/1#v5)**  *[[2:21:18](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8478s)]*
+**[Susanna 1:5](/bible/susanna/1#v5)**  *[[2:21:48](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8508s)]*
 
 > <sup>[5](/bible/susanna/1#v5)</sup> The same year were appointed two of the ancients of the people to be judges, such as the Lord spake of, that wickedness came from Babylon from ancient judges, who seemed to govern the people.
 
@@ -534,28 +534,28 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - they acknowledged their lust: They both had lust in common. Let's work together. Every kind cleaves to his like. Brothers have dirt on each other, and so they keep calm.
 
 
-**[1 Corinthians 6:15](/bible/1-corinthians/6#v15)**  *[[2:25:21](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8721s)]*
+**[1 Corinthians 6:15](/bible/1-corinthians/6#v15)**  *[[2:25:54](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8754s)]*
 
 > <sup>[15](/bible/1-corinthians/6#v15)</sup> Know ye not that your bodies are the members of Christ? shall I then take the members of Christ, and make them the members of an harlot? God forbid.
 
 - shall I then take the members of Christ, and make them the members of an harlot: Don't do prostitutes.
 
 
-**[Sirach 19:2](/bible/sirach/19#v2)**  *[[2:26:55](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8815s)]*
+**[Sirach 19:2](/bible/sirach/19#v2)**  *[[2:27:40](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8860s)]*
 
 > <sup>[2](/bible/sirach/19#v2)</sup> Wine and women will make men of understanding to fall away: and he that cleaveth to harlots will become impudent.
 
 - he that cleaveth to harlots will become impudent: Disrespectful, crazy, hate God's laws. Pretty much you become one with the harlot.
 
 
-**[Sirach 26:22](/bible/sirach/26#v22)**  *[[2:27:45](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8865s)]*
+**[Sirach 26:22](/bible/sirach/26#v22)**  *[[2:28:01](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8881s)]*
 
 > <sup>[22](/bible/sirach/26#v22)</sup> An harlot shall be accounted as spittle; but a married woman is a tower against death to her husband.
 
 - An harlot shall be accounted as spittle: He don't like harlots. God says they're kind of less than nothing. Kind of spittle.
 
 
-**[Tobit 8:6-7](/bible/tobit/8#v6)**  *[[2:29:33](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8973s)]*
+**[Tobit 8:6-7](/bible/tobit/8#v6)**  *[[2:29:14](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=8954s)]*
 
 > <sup>[6](/bible/tobit/8#v6)</sup> Thou madest Adam, and gavest him Eve his wife for an helper and stay: of them came mankind: thou hast said, It is not good that man should be alone; let us make unto him an aid like unto himself.
 >
@@ -564,14 +564,14 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - I take not this my sister for lust, but uprightly: All the men that were forced to keep their wives all the days of their life did not take the sister uprightly. So their punishment was, you can't put her away ever. But you BHIs, you do the opposite.
 
 
-**[Sirach 41:17](/bible/sirach/41#v17)**  *[[2:30:21](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9021s)]*
+**[Sirach 41:17](/bible/sirach/41#v17)**  *[[2:30:35](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9035s)]*
 
 > <sup>[17](/bible/sirach/41#v17)</sup> Be ashamed of whoredom before father and mother: and of a lie before a prince and a mighty man;
 
 - Be ashamed of whoredom before father and mother: That goes for males and females.
 
 
-**[Deuteronomy 28:59-61](/bible/deuteronomy/28#v59)**  *[[2:31:04](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9064s)]*
+**[Deuteronomy 28:59-61](/bible/deuteronomy/28#v59)**  *[[2:31:23](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9083s)]*
 
 > <sup>[59](/bible/deuteronomy/28#v59)</sup> Then the Lord will make thy plagues wonderful, and the plagues of thy seed, even great plagues, and of long continuance, and sore sicknesses, and of long continuance.
 
@@ -586,11 +586,11 @@ Reading from A book on the Israelites, p. 87  *[[1:53:01](https://www.youtube.co
 - every plague, which is not written in the book of this law: Which you don't find in the Bible, like herpes, HIV, AIDS. What people on earth are disproportionately found with these diseases? Us. Because we're God's people and God said, stop whoring around or I'm make you sick.
 
 
-*[[2:32:26](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9146s)]* And then you got a bunch of BHI sitting around saying, yeah, there's more women on earth than men, too. We're supposed to have more than one wife. For every 100 girls that are born, 105 males are born. Then based upon mortality, men get killed. They die earlier. 1% difference. So that little analogy don't work no more either.
+*[[2:32:39](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9159s)]* And then you got a bunch of BHI sitting around saying, yeah, there's more women on earth than men, too. We're supposed to have more than one wife. For every 100 girls that are born, 105 males are born. Then based upon mortality, men get killed. They die earlier. 1% difference. So that little analogy don't work no more either.
 
 <div class="reading">
 
-Reading from Herpes statistics 2025, and HIV in the black community  *[[2:33:11](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9191s)]*
+Reading from Herpes statistics 2025, and HIV in the black community  *[[2:34:41](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9281s)]*
 
 > The Office on Women's Health estimates that one in two African American women develop HSV-2 between the ages of 14 and 49 years.
 
@@ -603,18 +603,18 @@ Reading from Herpes statistics 2025, and HIV in the black community  *[[2:33:11]
 </div>
 
 
-**[Baruch 3:8](/bible/baruch/3#v8)**  *[[2:39:44](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9584s)]*
+**[Baruch 3:8](/bible/baruch/3#v8)**  *[[2:40:16](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9616s)]*
 
 > <sup>[8](/bible/baruch/3#v8)</sup> Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.
 
 - and to be subject to payments: To be subject to payments.
 
 
-*[[2:40:30](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9630s)]* **In The News: A woman in a video, "Black woman weaponizes child support": "So, let's go put this dude on child support ... That white man got my back. You going to pay this child support."** — Imagine you have two of those. Three of those, cuz Moses said so. Subject to payments according to the iniquities of your fathers. That's the reward you get.
+*[[2:40:45](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9645s)]* **In The News: A woman in a video, "Black woman weaponizes child support": "So, let's go put this dude on child support ... That white man got my back. You going to pay this child support."** — Imagine you have two of those. Three of those, cuz Moses said so. Subject to payments according to the iniquities of your fathers. That's the reward you get.
 
 <div class="reading">
 
-Reading from The consequences of not paying child support  *[[2:42:19](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9739s)]*
+Reading from The consequences of not paying child support  *[[2:42:35](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9755s)]*
 
 > Not paying court-ordered child support can result in significant consequences, including fines, driver's license and passport suspension, wage garnishment, property liens, and even jail time for willful nonpayment.
 
@@ -623,7 +623,7 @@ Reading from The consequences of not paying child support  *[[2:42:19](https://w
 </div>
 
 
-**[Sirach 25:21-22](/bible/sirach/25#v21)**  *[[2:44:48](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9888s)]*
+**[Sirach 25:21-22](/bible/sirach/25#v21)**  *[[2:44:50](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9890s)]*
 
 > <sup>[21](/bible/sirach/25#v21)</sup> Stumble not at the beauty of a woman, and desire her not for pleasure.
 
@@ -634,7 +634,7 @@ Reading from The consequences of not paying child support  *[[2:42:19](https://w
 - A woman, if she maintain her husband: So when a woman got to take care of you, you ain't working cuz you doing the work of the Lord. That's not the biology of the woman, to take care of you. It's the other way around.
 
 
-**[Lamentations 4:2-3](/bible/lamentations/4#v2)**  *[[2:45:33](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9933s)]*
+**[Lamentations 4:2-3](/bible/lamentations/4#v2)**  *[[2:46:34](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=9994s)]*
 
 > <sup>[2](/bible/lamentations/4#v2)</sup> The precious sons of Zion, comparable to fine gold, how are they esteemed as earthen pitchers, the work of the hands of the potter!
 
@@ -667,70 +667,70 @@ Reading from The consequences of not paying child support  *[[2:42:19](https://w
 > <sup>[6](/bible/isaiah/1#v6)</sup> From the sole of the foot even unto the head there is no soundness in it; but wounds, and bruises, and putrifying sores: they have not been closed, neither bound up, neither mollified with ointment.
 
 
-**[1 Samuel 15:23](/bible/1-samuel/15#v23)**  *[[2:51:50](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10310s)]*
+**[1 Samuel 15:23](/bible/1-samuel/15#v23)**  *[[2:52:35](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10355s)]*
 
 > <sup>[23](/bible/1-samuel/15#v23)</sup> For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry. Because thou hast rejected the word of the Lord, he hath also rejected thee from being king.
 
 - For rebellion is as the sin of witchcraft: Rebellion and stubbornness is as idolatry.
 
 
-**[Matthew 12:29](/bible/matthew/12#v29)**  *[[2:52:41](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10361s)]*
+**[Matthew 12:29](/bible/matthew/12#v29)**  *[[2:53:09](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10389s)]*
 
 > <sup>[29](/bible/matthew/12#v29)</sup> Or else how can one enter into a strong man’s house, and spoil his goods, except he first bind the strong man? and then he will spoil his house.
 
 - except he first bind the strong man: The so-called white man destroyed the black man. Once he destroyed the Israelite man, then the woman was easy to destroy. Now we think in our mind that we're ready to be a husband of two or three of these women that are broken. You better take care of yourself.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[2:54:50](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10490s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[2:54:54](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10494s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
 - and covetousness, which is idolatry: You put your desires before what God requires. Men desire quantity more than quality. Women desire quality more than quantity. But that's not the time. We have work to do. A nation to fix.
 
 
-**[Romans 13:13](/bible/romans/13#v13)**  *[[2:56:26](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10586s)]*
+**[Romans 13:13](/bible/romans/13#v13)**  *[[2:56:30](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10590s)]*
 
 > <sup>[13](/bible/romans/13#v13)</sup> Let us walk honestly, as in the day; not in rioting and drunkenness, not in chambering and wantonness, not in strife and envying.
 
 - not in rioting and drunkenness: Many Israelites to this day, they still be out in the clubs, be in the bars. Chambering, rioting, goes back into debauchery, goes back to promiscuity. Paul said, stop doing that. I see why brothers question Paul's letters.
 
 
-**[Sirach 4:10](/bible/sirach/4#v10)**  *[[2:57:50](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10670s)]*
+**[Sirach 4:10](/bible/sirach/4#v10)**  *[[2:58:20](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10700s)]*
 
 > <sup>[10](/bible/sirach/4#v10)</sup> Be as a father unto the fatherless, and instead of an husband unto their mother: so shalt thou be as the son of the most High, and he shall love thee more than thy mother doth.
 
 - Be as a father unto the fatherless: Here's what IUIC is trying to do. Those who are not raised with a father at home, you must be a father and a guide, a leader to them. Not a husband to the husbandless, a side negro to a single mom. Look out for the sons. Look out for the daughters.
 
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[2:58:40](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10720s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[2:59:13](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10753s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
 - believe not every spirit: Not being part of this world. That's the point.
 
 
-**[Tobit 7:14](/bible/tobit/7#v14)**  *[[2:59:37](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10777s)]*
+**[Tobit 7:14](/bible/tobit/7#v14)**  *[[2:59:55](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10795s)]*
 
 > <sup>[14](/bible/tobit/7#v14)</sup> And called Edna his wife, and took paper, and did write an instrument of covenants, and sealed it.
 
 - took paper, and did write an instrument of covenants: Paperwork. That's just been passed down. Always paperwork. That's a marriage certificate.
 
 
-**[Sirach 42:7](/bible/sirach/42#v7)**  *[[2:59:37](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10777s)]*
+**[Sirach 42:7](/bible/sirach/42#v7)**  *[[3:00:22](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10822s)]*
 
 > <sup>[7](/bible/sirach/42#v7)</sup> Deliver all things in number and weight; and put all in writing that thou givest out, or receivest in.
 
 - and put all in writing: Put all things in writing.
 
 
-**[1 Maccabees 15:6](/bible/1-maccabees/15#v6)**  *[[3:01:05](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10865s)]*
+**[1 Maccabees 15:6](/bible/1-maccabees/15#v6)**  *[[3:01:17](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10877s)]*
 
 > <sup>[6](/bible/1-maccabees/15#v6)</sup> I give thee leave also to coin money for thy country with thine own stamp.
 
 - to coin money for thy country with thine own stamp: So at this point, we have our people ruling over us. We had some level of freedom at this point.
 
 
-**[Acts 22:26-28](/bible/acts/22#v26)**  *[[3:02:56](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10976s)]*
+**[Acts 22:26-28](/bible/acts/22#v26)**  *[[3:03:04](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=10984s)]*
 
 > <sup>[26](/bible/acts/22#v26)</sup> When the centurion heard that, he went and told the chief captain, saying, Take heed what thou doest: for this man is a Roman.
 
@@ -745,7 +745,7 @@ Reading from The consequences of not paying child support  *[[2:42:19](https://w
 
 <div class="reading">
 
-Reading from On Roman citizenship: was legal proof required?  *[[3:03:34](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11014s)]*
+Reading from On Roman citizenship: was legal proof required?  *[[3:04:08](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11048s)]*
 
 > Yes. In Roman law, citizenship was a legal status that could be challenged, and proof could be required. These were legal documents, not just verbal claims.
 
@@ -756,7 +756,7 @@ Reading from On Roman citizenship: was legal proof required?  *[[3:03:34](https:
 </div>
 
 
-**[1 Maccabees 13:41-42](/bible/1-maccabees/13#v41)**  *[[3:07:09](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11229s)]*
+**[1 Maccabees 13:41-42](/bible/1-maccabees/13#v41)**  *[[3:07:15](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11235s)]*
 
 > <sup>[41](/bible/1-maccabees/13#v41)</sup> Thus the yoke of the heathen was taken away from Israel in the hundred and seventieth year.
 >
@@ -765,28 +765,28 @@ Reading from On Roman citizenship: was legal proof required?  *[[3:03:34](https:
 - Then the people of Israel began to write in their instruments and contracts: We began to have our own legal documentation when we were governing ourselves. But when we're under subjugation, we must use their contracts and their instruments, like Paul was doing. Not send emails of divorce. That ain't in the Bible, sir.
 
 
-**[Acts 9:15](/bible/acts/9#v15)**  *[[3:07:56](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11276s)]*
+**[Acts 9:15](/bible/acts/9#v15)**  *[[3:08:30](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11310s)]*
 
 > <sup>[15](/bible/acts/9#v15)</sup> But the Lord said unto him, Go thy way: for he is a chosen vessel unto me, to bear my name before the Gentiles, and kings, and the children of Israel:
 
 - for he is a chosen vessel unto me: Was Paul the only chosen vessel unto Christ?
 
 
-**[2 Samuel 23:2](/bible/2-samuel/23#v2)**  *[[3:08:44](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11324s)]*
+**[2 Samuel 23:2](/bible/2-samuel/23#v2)**  *[[3:09:20](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11360s)]*
 
 > <sup>[2](/bible/2-samuel/23#v2)</sup> The Spirit of the Lord spake by me, and his word was in my tongue.
 
 - The Spirit of the Lord spake by me: The spirit of Christ spoke through David the same way he spoke through Paul. Chosen vessel.
 
 
-**[1 Timothy 3:2](/bible/1-timothy/3#v2)**  *[[3:09:33](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11373s)]*
+**[1 Timothy 3:2](/bible/1-timothy/3#v2)**  *[[3:10:15](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11415s)]*
 
 > <sup>[2](/bible/1-timothy/3#v2)</sup> A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;
 
 - the husband of one wife: Husband of one wife.
 
 
-**[1 Timothy 3:11-12](/bible/1-timothy/3#v11)**  *[[3:10:22](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11422s)]*
+**[1 Timothy 3:11-12](/bible/1-timothy/3#v11)**  *[[3:11:04](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11464s)]*
 
 > <sup>[11](/bible/1-timothy/3#v11)</sup> Even so must their wives be grave, not slanderers, sober, faithful in all things.
 >
@@ -795,56 +795,56 @@ Reading from On Roman citizenship: was legal proof required?  *[[3:03:34](https:
 - Let the deacons be the husbands of one wife: A deacon is a minister of the bishop, like Joshua was Moses' minister. They don't mean church. One wife.
 
 
-**[2 Peter 2:5](/bible/2-peter/2#v5)**  *[[3:12:15](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11535s)]*
+**[2 Peter 2:5](/bible/2-peter/2#v5)**  *[[3:12:24](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11544s)]*
 
 > <sup>[5](/bible/2-peter/2#v5)</sup> And spared not the old world, but saved Noah the eighth person, a preacher of righteousness, bringing in the flood upon the world of the ungodly;
 
 - but saved Noah the eighth person: Noah had one wife. Abraham had one wife. Isaac had one wife. Jacob desired one wife. They were monogamous. Now in the kingdom, we have more than one wife. Yes. Now Christ said through Paul, no, one wife, until we're out of captivity. Then you can have more than one in the kingdom. That's what we're saying.
 
 
-**[1 Peter 3:20](/bible/1-peter/3#v20)**  *[[3:12:59](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11579s)]*
+**[1 Peter 3:20](/bible/1-peter/3#v20)**  *[[3:13:10](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11590s)]*
 
 > <sup>[20](/bible/1-peter/3#v20)</sup> Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water.
 
 - eight souls were saved: Noah had one wife. Each of his sons had one wife.
 
 
-**[Ephesians 2:20](/bible/ephesians/2#v20)**  *[[3:12:59](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11579s)]*
+**[Ephesians 2:20](/bible/ephesians/2#v20)**  *[[3:13:38](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11618s)]*
 
 > <sup>[20](/bible/ephesians/2#v20)</sup> And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone;
 
 - built upon the foundation of the apostles and prophets: So we must build upon the foundations of the disciples and the apostles.
 
 
-**[Matthew 25:1](/bible/matthew/25#v1)**  *[[3:13:59](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11639s)]*
+**[Matthew 25:1](/bible/matthew/25#v1)**  *[[3:14:14](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11654s)]*
 
 > <sup>[1](/bible/matthew/25#v1)</sup> Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom.
 
 - ten virgins: So the bridegroom is Christ. Who are these virgins here?
 
 
-**[Isaiah 62:5](/bible/isaiah/62#v5)**  *[[3:13:59](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11639s)]*
+**[Isaiah 62:5](/bible/isaiah/62#v5)**  *[[3:14:36](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11676s)]*
 
 > <sup>[5](/bible/isaiah/62#v5)</sup> For as a young man marrieth a virgin, so shall thy sons marry thee: and as the bridegroom rejoiceth over the bride, so shall thy God rejoice over thee.
 
 - so shall thy sons marry thee: Meaning the nation Israel. Not no 10 multiple wives.
 
 
-**[2 Corinthians 11:2](/bible/2-corinthians/11#v2)**  *[[3:14:48](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11688s)]*
+**[2 Corinthians 11:2](/bible/2-corinthians/11#v2)**  *[[3:15:10](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11710s)]*
 
 > <sup>[2](/bible/2-corinthians/11#v2)</sup> For I am jealous over you with godly jealousy: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ.
 
 - for I have espoused you to one husband: Because we are the nation of Israel.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:15:27](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11727s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:15:49](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11749s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
 - for they are virgins: This is talking about the men. So those verses in Matthew 25 is going into the nation of Israel, starting with the men, then the women. That's the virgins, the righteous Israelites. That's a parable for the righteous virgins of Israel.
 
 
-**[Sirach 25:2](/bible/sirach/25#v2)**  *[[3:16:11](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11771s)]*
+**[Sirach 25:2](/bible/sirach/25#v2)**  *[[3:16:43](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11803s)]*
 
 > <sup>[2](/bible/sirach/25#v2)</sup> Three sorts of men my soul hateth, and I am greatly offended at their life: a poor man that is proud, a rich man that is a liar, and an old adulterer that doateth.
 
@@ -855,7 +855,7 @@ Reading from On Roman citizenship: was legal proof required?  *[[3:03:34](https:
 
 ## In Closing
 
-*[[3:16:52](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11812s)]* We got to be righteous examples. We got to follow the doctrine of Christ and stay faithful and steadfast in his truth. So with that, I say shalom. Have a good night, y'all. All praise to the Most High God.
+*[[3:17:13](https://www.youtube.com/watch?v=wsSnoqmA0SU&t=11833s)]* We got to be righteous examples. We got to follow the doctrine of Christ and stay faithful and steadfast in his truth. So with that, I say shalom. Have a good night, y'all. All praise to the Most High God.
 
 ---
 

@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 ## Introduction
 
-*[[0:41](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=41s)]* Fringes, failures, conspiracies and liberals. Fringes, failures, conspiracies and liberals. I'm gonna get into that, though. Bishop, you right as usual.
+*[[1:01](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=61s)]* Fringes, failures, conspiracies and liberals. Fringes, failures, conspiracies and liberals. I'm gonna get into that, though. Bishop, you right as usual.
 
 ## Scriptures Opened
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:22](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=82s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:48](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=108s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
 - a good understanding have all they that do his commandments: You got to go into the other language, you gotta be deep. And it's not that deep. It's very clear and concise.
 
 
-**[Proverbs 8:8-9](/bible/proverbs/8#v8)**  *[[2:36](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=156s)]*
+**[Proverbs 8:8-9](/bible/proverbs/8#v8)**  *[[2:44](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=164s)]*
 
 > <sup>[8](/bible/proverbs/8#v8)</sup> All the words of my mouth are in righteousness; there is nothing froward or perverse in them.
 
@@ -41,14 +41,14 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - and right to them that find knowledge: When you find knowledge. How do you find knowledge? And you apply the laws of God. Clear and plain.
 
 
-**[Sirach 39:24](/bible/sirach/39#v24)**  *[[3:22](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=202s)]*
+**[Sirach 39:24](/bible/sirach/39#v24)**  *[[3:36](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=216s)]*
 
 > <sup>[24](/bible/sirach/39#v24)</sup> As his ways are plain unto the holy; so are they stumblingblocks unto the wicked.
 
 - so are they stumblingblocks unto the wicked: They stumble and fumble. They don't understand one wife. They don't understand not to get high, not to get drunk. They confuse now: I don't get it. Because they're not holy.
 
 
-**[Proverbs 14:6](/bible/proverbs/14#v6)**  *[[4:53](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=293s)]*
+**[Proverbs 14:6](/bible/proverbs/14#v6)**  *[[5:01](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=301s)]*
 
 > <sup>[6](/bible/proverbs/14#v6)</sup> A scorner seeketh wisdom, and findeth it not: but knowledge is easy unto him that understandeth.
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - but knowledge is easy unto him that understandeth: The knowledge is easy unto him that understand it. How do you get understanding? When you do his commandments. Psalms 111 verse 10. The thought has not changed.
 
 
-**[Titus 1:15-16](/bible/titus/1#v15)**  *[[5:40](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=340s)]*
+**[Titus 1:15-16](/bible/titus/1#v15)**  *[[5:50](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=350s)]*
 
 > <sup>[15](/bible/titus/1#v15)</sup> Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - and unto every good work reprobate: Void of judgment. They go into what I mentioned earlier: reprobate remission. What is reprobate remission? I'm gonna give an example. When they leave the truth, they start to spiral out of control, like a drunk driver. They can't stay in one lane, they're all over the place. They're swerving, they're hitting every car. It is all over the place. They're not focused, they're everywhere, they're gone.
 
 
-**[Wisdom of Solomon 7:22-24](/bible/wisdom-of-solomon/7#v22)**  *[[9:49](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=589s)]*
+**[Wisdom of Solomon 7:22-24](/bible/wisdom-of-solomon/7#v22)**  *[[9:52](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=592s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/7#v22)</sup> For wisdom, which is the worker of all things, taught me: for in her is an understanding spirit, holy, one only, manifold, subtil, lively, clear, undefiled, plain, not subject to hurt, loving the thing that is good, quick, which cannot be letted, ready to do good,
 
@@ -95,14 +95,14 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 > <sup>[24](/bible/wisdom-of-solomon/7#v24)</sup> For wisdom is more moving than any motion: she passeth and goeth through all things by reason of her pureness.
 
 
-**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[12:45](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=765s)]*
+**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[12:38](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=758s)]*
 
 > <sup>[25](/bible/wisdom-of-solomon/7#v25)</sup> For she is the breath of the power of God, and a pure influence flowing from the glory of the Almighty: therefore can no defiled thing fall into her.
 
 - and a pure influence flowing from the glory of the Almighty: It's not going to teach a negative influence. Get high? No, that's not a pure influence. That's an impure influence from a defiled mind, corrupt mind, that don't see things clear anymore. They're confused now.
 
 
-**[Sirach 18:7](/bible/sirach/18#v7)**  *[[19:02](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1142s)]*
+**[Sirach 18:7](/bible/sirach/18#v7)**  *[[19:10](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1150s)]*
 
 > <sup>[7](/bible/sirach/18#v7)</sup> When a man hath done, then he beginneth; and when he leaveth off, then he shall be doubtful.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - and when he leaveth off, then he shall be doubtful: Then he stops. He goes: nah, I'm leaving, I'm offended now. He doubts now. Nah, that's not true anymore. Get high? That's wrong, but you know what, maybe it's not. Maybe I shouldn't in the first place. Maybe I don't believe it. Maybe I'm a again.
 
 
-**[Luke 9:62](/bible/luke/9#v62)**  *[[20:30](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1230s)]*
+**[Luke 9:62](/bible/luke/9#v62)**  *[[20:26](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1226s)]*
 
 > <sup>[62](/bible/luke/9#v62)</sup> And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - is fit for the kingdom of God: Doomed. You're doomed. When you examine IUIC, when they were attacking us for the first few months: the Avengers, they were all disorganized, trying to fight against one guy. They all disassembled. United, but not really. They had their own little plans and mission, but it failed. They weren't united. And there is no endgame in real life. There's no endgame, there's no second chances for you.
 
 
-**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[21:57](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1317s)]*
+**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[22:03](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1323s)]*
 
 > <sup>[25](/bible/wisdom-of-solomon/7#v25)</sup> For she is the breath of the power of God, and a pure influence flowing from the glory of the Almighty: therefore can no defiled thing fall into her.
 
@@ -131,11 +131,11 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - therefore can no defiled thing fall into her: Therefore can no defiled thing or mind fall into her. Wisdom: you ain't getting that wisdom. If you had it, it's gone now.
 
 
-*[[30:34](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1834s)]* That's called being liberal: choose your own path. That's not biblical. The path is the Bible. So you follow your own path, you're following Satan's path. That's Satan's way.
+*[[30:30](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1830s)]* That's called being liberal: choose your own path. That's not biblical. The path is the Bible. So you follow your own path, you're following Satan's path. That's Satan's way.
 
 *[[32:14](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=1934s)]* Whatever your religion is doesn't matter, because we are all family in the end of the day. No more camps. We're all brothers in Christ. That's called being a liberal: all inclusive, all exploring, all inclusive, all one, come together. We should have no camps, we should all be one. We're all Israelites. You're liberals, you're politicians. I'm gonna prove it.
 
-**[Wisdom of Solomon 3:9-11](/bible/wisdom-of-solomon/3#v9)**  *[[38:34](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=2314s)]*
+**[Wisdom of Solomon 3:9-11](/bible/wisdom-of-solomon/3#v9)**  *[[38:41](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=2321s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/3#v9)</sup> They that put their trust in him shall understand the truth: and such as be faithful in love shall abide with him: for grace and mercy is to his saints, and he hath care for his elect.
 >
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - he is miserable: Misery loves company. And that company is called enablers. That's what keeps them going: the Facebook views, the subscribers, the thumbs up, the happy faces, the laughing emojis. That's the enablers. That's the other miserable, the other undesirables. That's their drugs that keep them high, keep them encouraging their nonsense.
 
 
-**[Wisdom of Solomon 3:11](/bible/wisdom-of-solomon/3#v11)**  *[[49:02](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=2942s)]*
+**[Wisdom of Solomon 3:11](/bible/wisdom-of-solomon/3#v11)**  *[[49:06](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=2946s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/3#v11)</sup> For whoso despiseth wisdom and nurture, he is miserable, and their hope is vain, their labours unfruitful, and their works unprofitable:
 
@@ -176,9 +176,9 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - For they counted all the idols of the heathen to be gods: Namely today, that God will be Christianity. Today, liberalism. Libertas, the Statue of Liberty. The Statue of liberals.
 
 
-*[[52:32](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3152s)]* Internet activists. Nowhere else, just on the Internet, not doing any work. There's no work being done.
+*[[52:35](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3155s)]* Internet activists. Nowhere else, just on the Internet, not doing any work. There's no work being done.
 
-**[Isaiah 32:5-8](/bible/isaiah/32#v5)**  *[[52:51](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3171s)]*
+**[Isaiah 32:5-8](/bible/isaiah/32#v5)**  *[[53:12](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3192s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - But the liberal deviseth liberal things; and by liberal things shall he stand: The liberal will devise liberal things: empty things, vile things. The liberal will stand on liberal things. There's a positive and a negative. You have liberal, and you had the antonym of liberal. There's a word for it.
 
 
-**[Luke 19:21](/bible/luke/19#v21)**  *[[55:46](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3346s)]*
+**[Luke 19:21](/bible/luke/19#v21)**  *[[56:22](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3382s)]*
 
 > <sup>[21](/bible/luke/19#v21)</sup> For I feared thee, because thou art an austere man: thou takest up that thou layedst not down, and reapest that thou didst not sow.
 
@@ -218,7 +218,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 <div class="reading">
 
-Reading from Liberal, the definition, on screen  *[[57:25](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3445s)]*
+Reading from Liberal, the definition, on screen  *[[58:01](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=3481s)]*
 
 > Open to new behavior or opinions and willing to discard traditional values.
 
@@ -282,21 +282,21 @@ Reading from Austere, the definition, on screen  *[[1:03:44](https://www.youtube
 
 *[[1:11:26](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4286s)]* **In The News: The Matrix, the steak scene: Cypher's betrayal. "Ignorance is bliss."** — You just don't wanna say I'm out of Israel anymore. That's this thing right here.
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:15:41](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4541s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:16:00](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4560s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
 - The law of the Lord is perfect, converting the soul: It is perfect. So it changes the mind of the person, and that change eventually shows internally, and it shows externally over time. The law changes the soul.
 
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:16:28](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4588s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:16:42](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4602s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
 - and thy law is the truth: And the law is the truth.
 
 
-**[Psalms 119:151](/bible/psalms/119#v151)**  *[[1:17:00](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4620s)]*
+**[Psalms 119:151](/bible/psalms/119#v151)**  *[[1:16:58](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4618s)]*
 
 > <sup>[151](/bible/psalms/119#v151)</sup> Thou art near, O Lord; and all thy commandments are truth.
 
@@ -323,7 +323,7 @@ Reading from Austere, the definition, on screen  *[[1:03:44](https://www.youtube
 - profess not the knowledge therefore that thou hast not: Don't speak on things you do not understand. That's the Lord saying: dude, you don't understand, shut up.
 
 
-**[Sirach 5:10](/bible/sirach/5#v10)**  *[[1:20:05](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4805s)]*
+**[Sirach 5:10](/bible/sirach/5#v10)**  *[[1:20:24](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4824s)]*
 
 > <sup>[10](/bible/sirach/5#v10)</sup> Be stedfast in thy understanding; and let thy word be the same.
 
@@ -343,23 +343,23 @@ Reading from Austere, the definition, on screen  *[[1:03:44](https://www.youtube
 - and the tongue of man is his fall: The tongue of man will cause him to fall.
 
 
-*[[1:22:14](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4934s)]* You have people saying that the King James Version Bible is Masonic because it's the only Bible that has the word fringes in it. Otherwise we'll say tassels. But all nations at one time wore fringed clothing. Now remember, Middle Eastern clothing was all similar, but Israel dressed the best. Our fashions superseded anybody else's, according to Ezekiel 16. I'm waiting for them to show depiction of the right fringes, or to see them wearing the right fringes. You know why? Because they're trying to push you to not wear them at all. That's the agenda. That is the agenda: not to wear them at all. Their spirit is a spirit of fear.
+*[[1:22:07](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=4927s)]* You have people saying that the King James Version Bible is Masonic because it's the only Bible that has the word fringes in it. Otherwise we'll say tassels. But all nations at one time wore fringed clothing. Now remember, Middle Eastern clothing was all similar, but Israel dressed the best. Our fashions superseded anybody else's, according to Ezekiel 16. I'm waiting for them to show depiction of the right fringes, or to see them wearing the right fringes. You know why? Because they're trying to push you to not wear them at all. That's the agenda. That is the agenda: not to wear them at all. Their spirit is a spirit of fear.
 
-**[Sirach 4:22](/bible/sirach/4#v22)**  *[[1:25:35](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5135s)]*
+**[Sirach 4:22](/bible/sirach/4#v22)**  *[[1:25:38](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5138s)]*
 
 > <sup>[22](/bible/sirach/4#v22)</sup> Accept no person against thy soul, and let not the reverence of any man cause thee to fall.
 
 - let not the reverence of any man cause thee to fall: So many people have left the truth based upon this right here. The way he speaks so well. He got be righteous, he can't be evil. His vocabulary is amazing.
 
 
-**[Sirach 5:15](/bible/sirach/5#v15)**  *[[1:26:19](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5179s)]*
+**[Sirach 5:15](/bible/sirach/5#v15)**  *[[1:26:25](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5185s)]*
 
 > <sup>[15](/bible/sirach/5#v15)</sup> Be not ignorant of any thing in a great matter or a small.
 
 - Be not ignorant of any thing in a great matter or a small: You can't trust in it because this Masonic, King James is a Mason. King James has the most ugliest reputation: he's a homosexual, he's Caucasian, he started slavery.
 
 
-**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[1:29:28](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5368s)]*
+**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[1:29:33](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5373s)]*
 
 > <sup>[38](/bible/numbers/15#v38)</sup> Speak unto the children of Israel, and bid them that they make them fringes in the borders of their garments throughout their generations, and that they put upon the fringe of the borders a ribband of blue:
 
@@ -376,7 +376,7 @@ Reading from Austere, the definition, on screen  *[[1:03:44](https://www.youtube
 - after which ye use to go a whoring: That's where their mind is: a whoring after the other nations. Babylon.
 
 
-**[Sirach 16:23](/bible/sirach/16#v23)**  *[[1:31:52](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5512s)]*
+**[Sirach 16:23](/bible/sirach/16#v23)**  *[[1:32:43](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5563s)]*
 
 > <sup>[23](/bible/sirach/16#v23)</sup> He that wanteth understanding will think upon vain things: and a foolish man erring imagineth follies.
 
@@ -385,7 +385,7 @@ Reading from Austere, the definition, on screen  *[[1:03:44](https://www.youtube
 - and a foolish man erring imagineth follies: Like the King James Version Bible's of Masons. That's imagining folly. Ever see a person, like you watching movies or whatever, where a person's in the water, they fall in the water and they're drowning, and a person jumps in after them, and the person's trying to save them? They pulled them under to stay afloat. That's these that leave out of here. They grab for: okay, what can I use, as controversial, stay relevant? That's to stay afloat, because they're drowning into irrelevance. The irrelevance ocean. They're sinking, so they have to grab whatever they can to stay relevant. I gotta be important. Remember me. These are things that they use to try to stay afloat, to maintain relevance in the ocean of oblivion. When they sink to the bottom, you'll never see him again.
 
 
-**[Sirach 37:1-11](/bible/sirach/37#v1)**  *[[1:37:59](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5879s)]*
+**[Sirach 37:1-11](/bible/sirach/37#v1)**  *[[1:38:12](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=5892s)]*
 
 > <sup>[1](/bible/sirach/37#v1)</sup> Every friend saith, I am his friend also: but there is a friend, which is only a friend in name.
 
@@ -461,7 +461,7 @@ Reading from Austere, the definition, on screen  *[[1:03:44](https://www.youtube
 
 <div class="reading">
 
-Reading from Numbers 15:38 in other Bibles, on Bible Hub  *[[1:48:32](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=6512s)]*
+Reading from Numbers 15:38 in other Bibles, on Bible Hub  *[[1:50:23](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=6623s)]*
 
 > New International Version: Speak to the Israelites and say to them: Throughout the generations to come you ought to make tassels on the corners of your garments, with a blue cord on each tassel.
 
@@ -476,7 +476,7 @@ Reading from Numbers 15:38 in other Bibles, on Bible Hub  *[[1:48:32](https://ww
 </div>
 
 
-*[[1:55:06](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=6906s)]* The question is: tassels or fringes? You see the fringes there. They're balled up on top, and then on the bottom. It's balled on top, but it frays in the bottom.
+*[[1:54:42](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=6882s)]* The question is: tassels or fringes? You see the fringes there. They're balled up on top, and then on the bottom. It's balled on top, but it frays in the bottom.
 
 <div class="reading">
 
@@ -493,7 +493,7 @@ Reading from Tassel and fringe, the definitions, on screen  *[[1:58:51](https://
 </div>
 
 
-**[Deuteronomy 22:12](/bible/deuteronomy/22#v12)**  *[[2:02:49](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=7369s)]*
+**[Deuteronomy 22:12](/bible/deuteronomy/22#v12)**  *[[2:02:51](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=7371s)]*
 
 > <sup>[12](/bible/deuteronomy/22#v12)</sup> Thou shalt make thee fringes upon the four quarters of thy vesture, wherewith thou coverest thyself.
 
@@ -538,7 +538,7 @@ Reading from Tassel and fringe, the definitions, on screen  *[[1:58:51](https://
 - A bell and a pomegranate, a bell and a pomegranate, round about the hem of the robe: So you're gonna see something like that: a pomegranate and then a bell, then a pomegranate, then a bell, and it kinda goes right along the garment. And the colors was purple, scarlet and blue. So everything wasn't bunched up in one corner. The Most High give details. You can picture how the garment supposed to look by just reading it.
 
 
-**[1 Kings 12:20-21](/bible/1-kings/12#v20)**  *[[2:14:35](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8075s)]*
+**[1 Kings 12:20-21](/bible/1-kings/12#v20)**  *[[2:14:40](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8080s)]*
 
 > <sup>[20](/bible/1-kings/12#v20)</sup> And it came to pass, when all Israel heard that Jeroboam was come again, that they sent and called him unto the congregation, and made him king over all Israel: there was none that followed the house of David, but the tribe of Judah only.
 
@@ -551,7 +551,7 @@ Reading from Tassel and fringe, the definitions, on screen  *[[1:58:51](https://
 - to bring the kingdom again to Rehoboam the son of Solomon: I'm showing you: says Judah only. At this point, it's Judah only.
 
 
-**[2 Kings 17:18-20](/bible/2-kings/17#v18)**  *[[2:16:01](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8161s)]*
+**[2 Kings 17:18-20](/bible/2-kings/17#v18)**  *[[2:16:05](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8165s)]*
 
 > <sup>[18](/bible/2-kings/17#v18)</sup> Therefore the Lord was very angry with Israel, and removed them out of his sight: there was none left but the tribe of Judah only.
 
@@ -566,7 +566,7 @@ Reading from Tassel and fringe, the definitions, on screen  *[[1:58:51](https://
 
 *[[2:19:14](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8354s)]* Over time, at first it was just the three tribes. The reason why he had to stress what tribe he was from is because he's now saw the vision that we need to gather all 12. That's why he speaks about the grafting in. That's why Christ said: I have other sheep that are not of this fold. Letting them know we gotta bring all 12 back together.
 
-**[Jeremiah 50:17](/bible/jeremiah/50#v17)**  *[[2:22:10](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8530s)]*
+**[Jeremiah 50:17](/bible/jeremiah/50#v17)**  *[[2:22:17](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8537s)]*
 
 > <sup>[17](/bible/jeremiah/50#v17)</sup> Israel is a scattered sheep; the lions have driven him away: first the king of Assyria hath devoured him; and last this Nebuchadrezzar king of Babylon hath broken his bones.
 
@@ -575,14 +575,14 @@ Reading from Tassel and fringe, the definitions, on screen  *[[1:58:51](https://
 - and last this Nebuchadrezzar king of Babylon hath broken his bones: Judah. So all twelve got conquered by Assyria and Babylon.
 
 
-**[Esther (Greek) 13:4](/bible/esther-greek/13#v4)**  *[[2:23:21](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8601s)]*
+**[Esther (Greek) 13:4](/bible/esther-greek/13#v4)**  *[[2:23:24](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8604s)]*
 
 > <sup>[4](/bible/esther-greek/13#v4)</sup> Declared unto us, that in all nations throughout the world there was scattered a certain malicious people, that had laws contrary to all nations, and continually despised the commandments of kings, so as the uniting of our kingdoms, honourably intended by us, cannot go forward.
 
 - that in all nations throughout the world there was scattered a certain malicious people: Haman said about us. Throughout the world. Where? Throughout the world. Everywhere, all around. Where the fringes should be: all around the garment.
 
 
-**[James 1:1](/bible/james/1#v1)**  *[[2:24:19](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8659s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[2:24:22](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8662s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
@@ -596,14 +596,14 @@ Reading from Tassel and fringe, the definitions, on screen  *[[1:58:51](https://
 - and immediately her issue of blood stanched: So she grabbed the border of his garment, and it stopped.
 
 
-**[Matthew 9:20](/bible/matthew/9#v20)**  *[[2:25:36](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8736s)]*
+**[Matthew 9:20](/bible/matthew/9#v20)**  *[[2:25:45](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8745s)]*
 
 > <sup>[20](/bible/matthew/9#v20)</sup> And, behold, a woman, which was diseased with an issue of blood twelve years, came behind him, and touched the hem of his garment:
 
 
 <div class="reading">
 
-Reading from Hem, on Bible Study Tools  *[[2:26:23](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8783s)]*
+Reading from Hem, on Bible Study Tools  *[[2:26:36](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8796s)]*
 
 > Hem of a garment: the fringe of a garment.
 
@@ -616,7 +616,7 @@ Reading from Hem, on Bible Study Tools  *[[2:26:23](https://www.youtube.com/watc
 </div>
 
 
-**[Titus 1:9-13](/bible/titus/1#v9)**  *[[2:29:01](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8941s)]*
+**[Titus 1:9-13](/bible/titus/1#v9)**  *[[2:29:09](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=8949s)]*
 
 > <sup>[9](/bible/titus/1#v9)</sup> Holding fast the faithful word as he hath been taught, that he may be able by sound doctrine both to exhort and to convince the gainsayers.
 
@@ -641,9 +641,9 @@ Reading from Hem, on Bible Study Tools  *[[2:26:23](https://www.youtube.com/watc
 
 *[[2:32:06](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9126s)]* **In The News: Denzel Washington, asked about the news: "If you don't read the newspaper, you're uninformed. If you do read it, you're misinformed." "One of the effects is the need to be first, not even to be true anymore."** — They had nothing that was credible, but they said: I want to talk about it first. That's why it says unruly talkers and deceivers, vain talkers and deceivers. And it says whose mouths must be stopped. It's the same thing.
 
-*[[2:35:34](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9334s)]* **In The News: Denzel Washington: "So what a responsibility you all have: to tell the truth. Not just to be first, but to tell the truth."** — Just first. Who cares, get it out there. We don't care who it hurts, we don't care who we destroy, we don't care if it's true. Just say it, sell it.
+*[[2:35:23](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9323s)]* **In The News: Denzel Washington: "So what a responsibility you all have: to tell the truth. Not just to be first, but to tell the truth."** — Just first. Who cares, get it out there. We don't care who it hurts, we don't care who we destroy, we don't care if it's true. Just say it, sell it.
 
-**[Proverbs 30:21-23](/bible/proverbs/30#v21)**  *[[2:36:27](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9387s)]*
+**[Proverbs 30:21-23](/bible/proverbs/30#v21)**  *[[2:38:03](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9483s)]*
 
 > <sup>[21](/bible/proverbs/30#v21)</sup> For three things the earth is disquieted, and for four which it cannot bear:
 
@@ -671,7 +671,7 @@ Reading from Odious, the definition, on screen  *[[2:40:48](https://www.youtube.
 </div>
 
 
-**[Proverbs 30:23](/bible/proverbs/30#v23)**  *[[2:44:02](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9842s)]*
+**[Proverbs 30:23](/bible/proverbs/30#v23)**  *[[2:44:25](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9865s)]*
 
 > <sup>[23](/bible/proverbs/30#v23)</sup> For an odious woman when she is married; and an handmaid that is heir to her mistress.
 
@@ -680,7 +680,7 @@ Reading from Odious, the definition, on screen  *[[2:40:48](https://www.youtube.
 
 *[[2:45:11](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=9911s)]* I'm gonna explain something to y'all sisters. He wants us to go out there and jeopardize our lives to teach our brothers, go out on them streets and maybe not even come home in some instances. Guide the nation itself, put men in order, teach them, and get their houses in order. That's the big responsibility. Face the world, face the nations, face prison time, face death, losing your job, losing your life. That's a big thing. He requires very few things from y'all. He requires y'all to be submissive, keep your legs closed, silence, submission, and most importantly, above all else, minding your business.
 
-**[Deuteronomy 25:11-12](/bible/deuteronomy/25#v11)**  *[[2:48:13](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=10093s)]*
+**[Deuteronomy 25:11-12](/bible/deuteronomy/25#v11)**  *[[2:48:17](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=10097s)]*
 
 > <sup>[11](/bible/deuteronomy/25#v11)</sup> When men strive together one with another, and the wife of the one draweth near for to deliver her husband out of the hand of him that smiteth him, and putteth forth her hand, and taketh him by the secrets:
 >
@@ -691,7 +691,7 @@ Reading from Odious, the definition, on screen  *[[2:40:48](https://www.youtube.
 
 ## In Closing
 
-*[[2:49:59](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=10199s)]* I will never ever ever call a sister in here to join in something that the Lord put me to do. And you men that are doing it, you weak as hell, and that's why you're being revealed.
+*[[2:49:58](https://www.youtube.com/watch?v=N8ApGt1a0ts&t=10198s)]* I will never ever ever call a sister in here to join in something that the Lord put me to do. And you men that are doing it, you weak as hell, and that's why you're being revealed.
 
 ---
 

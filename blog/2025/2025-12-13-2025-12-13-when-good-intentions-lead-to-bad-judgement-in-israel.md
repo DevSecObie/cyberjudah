@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 
 ## Introduction
 
-*[[5:22](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=322s)]* Good intentions, but bad judgment. When a man says he had good intentions, that is not him being good: a lot of the time it is the cover for the folly and the foolishness he was already doing, and the escape route he keeps for when things fall apart. Before the topic, the folly of Benjamin in these churches and what the pastors are doing to our people.
+*[[5:46](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=346s)]* Good intentions, but bad judgment. When a man says he had good intentions, that is not him being good: a lot of the time it is the cover for the folly and the foolishness he was already doing, and the escape route he keeps for when things fall apart. Before the topic, the folly of Benjamin in these churches and what the pastors are doing to our people.
 
 ## Scriptures Opened
 
-**[Jeremiah 2:7-8](/bible/jeremiah/2#v7)**  *[[6:20](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=380s)]*
+**[Jeremiah 2:7-8](/bible/jeremiah/2#v7)**  *[[6:58](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=418s)]*
 
 > <sup>[7](/bible/jeremiah/2#v7)</sup> And I brought you into a plentiful country, to eat the fruit thereof and the goodness thereof; but when ye entered, ye defiled my land, and made mine heritage an abomination.
 >
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 
 *[[9:24](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=564s)]* **In The News: A church service clip, the latest gimmick on the floor** — If they don't know God, all they can do is think up the next scheme to keep everybody entertained. It ain't about teaching the Bible.
 
-**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[11:14](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=674s)]*
+**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[11:39](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=699s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 >
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 
 *[[13:32](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=812s)]* **In The News: An older man in the church dancing like he is back in the club** — He is supposed to be an example to the young man. The word is being preached and nobody has a Bible open.
 
-**[Jeremiah 5:25-28](/bible/jeremiah/5#v25)**  *[[14:35](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=875s)]*
+**[Jeremiah 5:25-28](/bible/jeremiah/5#v25)**  *[[14:58](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=898s)]*
 
 > <sup>[25](/bible/jeremiah/5#v25)</sup> Your iniquities have turned away these things, and your sins have withholden good things from you.
 >
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 
 *[[19:03](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1143s)]* **In The News: A woman on the mic as the DJ and the MC, head not covered, with a man dancing** — We got to stop this. That is why the Lord is sending us out to our people in every city and every country, to give them a chance to return.
 
-**[Matthew 15:12-14](/bible/matthew/15#v12)**  *[[20:13](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1213s)]*
+**[Matthew 15:12-14](/bible/matthew/15#v12)**  *[[21:05](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1265s)]*
 
 > <sup>[12](/bible/matthew/15#v12)</sup> Then came his disciples, and said unto him, Knowest thou that the Pharisees were offended, after they heard this saying?
 >
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Women usurping authority and weak men clapping. It shouldn't be a weak Israelite on this earth, and none of our schools is a hangout or a biker club.
 
 
-**[2 Timothy 3:5-8](/bible/2-timothy/3#v5)**  *[[23:00](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1380s)]*
+**[2 Timothy 3:5-8](/bible/2-timothy/3#v5)**  *[[23:22](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1402s)]*
 
 > <sup>[5](/bible/2-timothy/3#v5)</sup> Having a form of godliness, but denying the power thereof: from such turn away.
 >
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Them same demons that withstood Moses are back, fighting against change. Our people want change, but they don't want to change.
 
 
-**[2 Timothy 3:12-13](/bible/2-timothy/3#v12)**  *[[26:34](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1594s)]*
+**[2 Timothy 3:12-13](/bible/2-timothy/3#v12)**  *[[26:27](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1587s)]*
 
 > <sup>[12](/bible/2-timothy/3#v12)</sup> Yea, and all that will live godly in Christ Jesus shall suffer persecution.
 >
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 
 *[[32:19](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1939s)]* **In The News: A woman preaching on women's day, calling the men weak jellybacks** — Look at the man standing there looking stupid in the face while she talks to him like that.
 
-**[1 Timothy 2:11-12](/bible/1-timothy/2#v11)**  *[[33:05](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=1985s)]*
+**[1 Timothy 2:11-12](/bible/1-timothy/2#v11)**  *[[33:58](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2038s)]*
 
 > <sup>[11](/bible/1-timothy/2#v11)</sup> Let the woman learn in silence with all subjection.
 >
@@ -150,11 +150,11 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 
 *[[35:29](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2129s)]* **In The News: The definition of good intentions put on the screen** — Intentions are invisible; outcomes are not. You can only measure a man's actions. Intentions are nothing but words in the air.
 
-*[[37:07](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2227s)]* **In The News: The psychology behind good intentions: cognitive dissonance, moral licensing, self-deception** — We judge ourselves by our intentions and the next man by his actions. If your good intent keeps leading to harm, maybe it is not so good after all.
+*[[37:17](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2237s)]* **In The News: The psychology behind good intentions: cognitive dissonance, moral licensing, self-deception** — We judge ourselves by our intentions and the next man by his actions. If your good intent keeps leading to harm, maybe it is not so good after all.
 
 *[[38:47](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2327s)]* **In The News: A video: your good intentions may not be good enough** — Intentions without execution are omission by commission. When you assume your good intentions absolve you of accountability, you justify yourself instead of correcting yourself.
 
-**[1 Samuel 15:1-3](/bible/1-samuel/15#v1)**  *[[42:21](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2541s)]*
+**[1 Samuel 15:1-3](/bible/1-samuel/15#v1)**  *[[43:10](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2590s)]*
 
 > <sup>[1](/bible/1-samuel/15#v1)</sup> Samuel also said unto Saul, The Lord sent me to anoint thee to be king over his people, over Israel: now therefore hearken thou unto the voice of the words of the Lord.
 >
@@ -169,7 +169,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Spare them not. The order left him nothing to decide.
 
 
-**[1 Samuel 15:8-9](/bible/1-samuel/15#v8)**  *[[43:55](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2635s)]*
+**[1 Samuel 15:8-9](/bible/1-samuel/15#v8)**  *[[44:31](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2671s)]*
 
 > <sup>[8](/bible/1-samuel/15#v8)</sup> And he took Agag the king of the Amalekites alive, and utterly destroyed all the people with the edge of the sword.
 >
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - That was not the path he was supposed to go on.
 
 
-**[1 Samuel 15:13-14](/bible/1-samuel/15#v13)**  *[[45:34](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2734s)]*
+**[1 Samuel 15:13-14](/bible/1-samuel/15#v13)**  *[[45:47](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2747s)]*
 
 > <sup>[13](/bible/1-samuel/15#v13)</sup> And Samuel came to Saul: and Saul said unto him, Blessed be thou of the Lord: I have performed the commandment of the Lord.
 >
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Why am I hearing sheep bleating back there if you killed everything like you were supposed to?
 
 
-**[1 Samuel 15:20-24](/bible/1-samuel/15#v20)**  *[[46:21](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2781s)]*
+**[1 Samuel 15:20-24](/bible/1-samuel/15#v20)**  *[[45:51](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2751s)]*
 
 > <sup>[20](/bible/1-samuel/15#v20)</sup> And Saul said unto Samuel, Yea, I have obeyed the voice of the Lord, and have gone the way which the Lord sent me, and have brought Agag the king of Amalek, and have utterly destroyed the Amalekites.
 >
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Now he confesses, after disobeying a straight order. He feared the people instead of the Lord, and that is some evil crap.
 
 
-**[1 Samuel 15:29-33](/bible/1-samuel/15#v29)**  *[[49:57](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=2997s)]*
+**[1 Samuel 15:29-33](/bible/1-samuel/15#v29)**  *[[50:00](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3000s)]*
 
 > <sup>[29](/bible/1-samuel/15#v29)</sup> And also the Strength of Israel will not lie nor repent: for he is not a man, that he should repent.
 >
@@ -237,7 +237,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Samuel put the blade to him himself and did what the Lord ordered from the beginning.
 
 
-**[1 Samuel 2:3](/bible/1-samuel/2#v3)**  *[[51:28](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3088s)]*
+**[1 Samuel 2:3](/bible/1-samuel/2#v3)**  *[[52:03](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3123s)]*
 
 > <sup>[3](/bible/1-samuel/2#v3)</sup> Talk no more so exceeding proudly; let not arrogancy come out of your mouth: for the Lord is a God of knowledge, and by him actions are weighed.
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - By him actions are weighed, and that is how he gives you your reward.
 
 
-**[3 John 1:9-11](/bible/3-john/1#v9)**  *[[52:57](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3177s)]*
+**[3 John 1:9-11](/bible/3-john/1#v9)**  *[[53:50](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3230s)]*
 
 > <sup>[9](/bible/3-john/1#v9)</sup> I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not.
 >
@@ -265,7 +265,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - He that doeth evil hath not seen God, even with the fringes on.
 
 
-**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[57:00](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3420s)]*
+**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[57:37](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3457s)]*
 
 > <sup>[18](/bible/proverbs/16#v18)</sup> Pride goeth before destruction, and an haughty spirit before a fall.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - It is about him and not about the people. The people in there are worshipping him.
 
 
-**[Psalms 94:11](/bible/psalms/94#v11)**  *[[58:23](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3503s)]*
+**[Psalms 94:11](/bible/psalms/94#v11)**  *[[59:01](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3541s)]*
 
 > <sup>[11](/bible/psalms/94#v11)</sup> The Lord knoweth the thoughts of man, that they are vanity.
 
@@ -285,7 +285,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Brothers around just to be around. Pointless. We can't depend on you and we can't trust you.
 
 
-**[1 Maccabees 5:55-61](/bible/1-maccabees/5#v55)**  *[[1:00:08](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3608s)]*
+**[1 Maccabees 5:55-61](/bible/1-maccabees/5#v55)**  *[[1:01:08](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3668s)]*
 
 > <sup>[55](/bible/1-maccabees/5#v55)</sup> Now what time as Judas and Jonathan were in the land of Galaad, and Simon his brother in Galilee before Ptolemais,
 >
@@ -310,7 +310,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - They were self-willed and would not follow the men before them. Men want to recreate the wheel when the blueprint is laid out already.
 
 
-**[Proverbs 16:25](/bible/proverbs/16#v25)**  *[[1:04:12](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3852s)]*
+**[Proverbs 16:25](/bible/proverbs/16#v25)**  *[[1:04:48](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3888s)]*
 
 > <sup>[25](/bible/proverbs/16#v25)</sup> There is a way that seemeth right unto a man, but the end thereof are the ways of death.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Learn how to follow orders in his truth and follow what the Most High set before us.
 
 
-**[Exodus 32:1-6](/bible/exodus/32#v1)**  *[[1:05:02](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3902s)]*
+**[Exodus 32:1-6](/bible/exodus/32#v1)**  *[[1:05:33](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3933s)]*
 
 > <sup>[1](/bible/exodus/32#v1)</sup> And when the people saw that Moses delayed to come down out of the mount, the people gathered themselves together unto Aaron, and said unto him, Up, make us gods, which shall go before us; for as for this Moses, the man that brought us up out of the land of Egypt, we wot not what is become of him.
 >
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - They rose up to play: fornicating, idolatry and reveling, the same thing they do in them churches.
 
 
-**[1 Corinthians 10:5-8](/bible/1-corinthians/10#v5)**  *[[1:06:38](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=3998s)]*
+**[1 Corinthians 10:5-8](/bible/1-corinthians/10#v5)**  *[[1:07:38](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4058s)]*
 
 > <sup>[5](/bible/1-corinthians/10#v5)</sup> But with many of them God was not well pleased: for they were overthrown in the wilderness.
 >
@@ -361,7 +361,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Twenty-three thousand of our forefathers fell in one day over that foolishness.
 
 
-**[Exodus 32:7-10](/bible/exodus/32#v7)**  *[[1:08:52](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4132s)]*
+**[Exodus 32:7-10](/bible/exodus/32#v7)**  *[[1:09:20](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4160s)]*
 
 > <sup>[7](/bible/exodus/32#v7)</sup> And the Lord said unto Moses, Go, get thee down; for thy people, which thou broughtest out of the land of Egypt, have corrupted themselves:
 >
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - His wrath waxed hot because he was up there giving Moses the righteous laws to make us his special people while we were down there worshipping a calf.
 
 
-**[Leviticus 18:2-3](/bible/leviticus/18#v2)**  *[[1:09:39](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4179s)]*
+**[Leviticus 18:2-3](/bible/leviticus/18#v2)**  *[[1:10:31](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4231s)]*
 
 > <sup>[2](/bible/leviticus/18#v2)</sup> Speak unto the children of Israel, and say unto them, I am the Lord your God.
 >
@@ -389,7 +389,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - As soon as Moses disappeared they went right back to the evil the slave masters had them doing.
 
 
-**[Exodus 32:12-14](/bible/exodus/32#v12)**  *[[1:11:12](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4272s)]*
+**[Exodus 32:12-14](/bible/exodus/32#v12)**  *[[1:11:22](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4282s)]*
 
 > <sup>[12](/bible/exodus/32#v12)</sup> Wherefore should the Egyptians speak, and say, For mischief did he bring them out, to slay them in the mountains, and to consume them from the face of the earth? Turn from thy fierce wrath, and repent of this evil against thy people.
 >
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - He had to calm the Lord down. Remember, he is talking to him face to face.
 
 
-**[Exodus 32:31-35](/bible/exodus/32#v31)**  *[[1:13:18](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4398s)]*
+**[Exodus 32:31-35](/bible/exodus/32#v31)**  *[[1:13:27](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4407s)]*
 
 > <sup>[31](/bible/exodus/32#v31)</sup> And Moses returned unto the Lord, and said, Oh, this people have sinned a great sin, and have made them gods of gold.
 >
@@ -425,7 +425,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Aaron made that calf under the guise of good intentions, and it was terrible judgment: he had just been sent up to be the priest.
 
 
-**[Acts 5:1-11](/bible/acts/5#v1)**  *[[1:14:44](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4484s)]*
+**[Acts 5:1-11](/bible/acts/5#v1)**  *[[1:15:35](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4535s)]*
 
 > <sup>[1](/bible/acts/5#v1)</sup> But a certain man named Ananias, with Sapphira his wife, sold a possession,
 >
@@ -460,7 +460,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Great fear came on the church. He made an example of them so the rest of us don't play games about lying and dealing falsely; we lie for little or nothing.
 
 
-**[John 16:1-6](/bible/john/16#v1)**  *[[1:19:04](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4744s)]*
+**[John 16:1-6](/bible/john/16#v1)**  *[[1:19:16](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4756s)]*
 
 > <sup>[1](/bible/john/16#v1)</sup> These things have I spoken unto you, that ye should not be offended.
 >
@@ -483,9 +483,9 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - He warned the men around him before it happened, and sorrow filled their hearts.
 
 
-*[[1:21:47](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4907s)]* **In The News: The definition of moral licensing bias** — I gave God ten dollars, so now I can go spend a thousand on foolishness I don't need. One good act does not give you a free pass.
+*[[1:21:44](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=4904s)]* **In The News: The definition of moral licensing bias** — I gave God ten dollars, so now I can go spend a thousand on foolishness I don't need. One good act does not give you a free pass.
 
-**[Numbers 20:6-12](/bible/numbers/20#v6)**  *[[1:24:03](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5043s)]*
+**[Numbers 20:6-12](/bible/numbers/20#v6)**  *[[1:25:29](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5129s)]*
 
 > <sup>[6](/bible/numbers/20#v6)</sup> And Moses and Aaron went from the presence of the assembly unto the door of the tabernacle of the congregation, and they fell upon their faces: and the glory of the Lord appeared unto them.
 >
@@ -510,7 +510,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - For that one deed he did not bring the congregation into the land. Moses had good character, and that mistake meant he wasn't making it across.
 
 
-**[Sirach 37:7-10](/bible/sirach/37#v7)**  *[[1:26:32](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5192s)]*
+**[Sirach 37:7-10](/bible/sirach/37#v7)**  *[[1:27:16](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5236s)]*
 
 > <sup>[7](/bible/sirach/37#v7)</sup> Every counsellor extolleth counsel; but there is some that counselleth for himself.
 >
@@ -529,7 +529,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Be cautious about who you are talking to and whose advice you are taking.
 
 
-**[Judges 11:30-35](/bible/judges/11#v30)**  *[[1:29:46](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5386s)]*
+**[Judges 11:30-35](/bible/judges/11#v30)**  *[[1:30:02](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5402s)]*
 
 > <sup>[30](/bible/judges/11#v30)</sup> And Jephthah vowed a vow unto the Lord, and said, If thou shalt without fail deliver the children of Ammon into mine hands,
 >
@@ -552,7 +552,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - He had good intentions, but when you vow you keep that vow. He opened his mouth to the Lord and could not go back.
 
 
-**[1 Chronicles 13:8-12](/bible/1-chronicles/13#v8)**  *[[1:32:46](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5566s)]*
+**[1 Chronicles 13:8-12](/bible/1-chronicles/13#v8)**  *[[1:33:36](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5616s)]*
 
 > <sup>[8](/bible/1-chronicles/13#v8)</sup> And David and all Israel played before God with all their might, and with singing, and with harps, and with psalteries, and with timbrels, and with cymbals, and with trumpets.
 >
@@ -573,7 +573,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - I don't care if you have good intentions, the Lord is not playing. He said don't do it, and that is what it is with him.
 
 
-**[Leviticus 10:1-3](/bible/leviticus/10#v1)**  *[[1:36:32](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5792s)]*
+**[Leviticus 10:1-3](/bible/leviticus/10#v1)**  *[[1:37:26](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5846s)]*
 
 > <sup>[1](/bible/leviticus/10#v1)</sup> And Nadab and Abihu, the sons of Aaron, took either of them his censer, and put fire therein, and put incense thereon, and offered strange fire before the Lord, which he commanded them not.
 >
@@ -588,7 +588,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - I will be sanctified in them that come nigh me. Aaron held his peace.
 
 
-**[1 Corinthians 11:23-31](/bible/1-corinthians/11#v23)**  *[[1:38:46](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5926s)]*
+**[1 Corinthians 11:23-31](/bible/1-corinthians/11#v23)**  *[[1:39:12](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=5952s)]*
 
 > <sup>[23](/bible/1-corinthians/11#v23)</sup> For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:
 >
@@ -619,9 +619,9 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - You walked through them doors because you wanted change, the kingdom, immortality. Don't come in here holding on to the old man and talking about good intentions.
 
 
-*[[1:43:37](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6217s)]* **In The News: The definition of altruism, selfless concern for the well-being of others** — That is what we are lacking. Everything we do in this truth is supposed to be about others; it is no more I and me, it is we and us.
+*[[1:44:16](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6256s)]* **In The News: The definition of altruism, selfless concern for the well-being of others** — That is what we are lacking. Everything we do in this truth is supposed to be about others; it is no more I and me, it is we and us.
 
-**[Luke 10:30-37](/bible/luke/10#v30)**  *[[1:46:34](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6394s)]*
+**[Luke 10:30-37](/bible/luke/10#v30)**  *[[1:47:14](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6434s)]*
 
 > <sup>[30](/bible/luke/10#v30)</sup> And Jesus answering said, A certain man went down from Jerusalem to Jericho, and fell among thieves, which stripped him of his raiment, and wounded him, and departed, leaving him half dead.
 >
@@ -652,7 +652,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
     Care about your brother and care about your sister. Have care about your people more than you have care about yourself.
 
 
-**[Tobit 1:3-8](/bible/tobit/1#v3)**  *[[1:49:34](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6574s)]*
+**[Tobit 1:3-8](/bible/tobit/1#v3)**  *[[1:50:12](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6612s)]*
 
 > <sup>[3](/bible/tobit/1#v3)</sup> I Tobit have walked all the days of my life in the ways of truth and justice, and I did many almsdeeds to my brethren, and my nation, who came with me to Nineve, into the land of the Assyrians.
 >
@@ -671,7 +671,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - He was left an orphan, and his grandmother taught him how to give his tenths and take care of his business.
 
 
-**[Tobit 1:16-20](/bible/tobit/1#v16)**  *[[1:51:06](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6666s)]*
+**[Tobit 1:16-20](/bible/tobit/1#v16)**  *[[1:51:42](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6702s)]*
 
 > <sup>[16](/bible/tobit/1#v16)</sup> And in the time of Enemessar I gave many alms to my brethren, and gave my bread to the hungry,
 >
@@ -690,7 +690,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - They took everything he had for doing right; nothing was left him but his wife and his son.
 
 
-**[Philippians 2:25-30](/bible/philippians/2#v25)**  *[[1:52:32](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6752s)]*
+**[Philippians 2:25-30](/bible/philippians/2#v25)**  *[[1:53:13](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6793s)]*
 
 - God had mercy on him when he was sick nigh unto death, because he was out doing the work. Brothers get sick on these trips and the work still gets done.
 
@@ -711,7 +711,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 > <sup>[30](/bible/philippians/2#v30)</sup> Because for the work of Christ he was nigh unto death, not regarding his life, to supply your lack of service toward me.
 
 
-**[Luke 4:14-23](/bible/luke/4#v14)**  *[[1:55:19](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6919s)]*
+**[Luke 4:14-23](/bible/luke/4#v14)**  *[[1:56:26](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=6986s)]*
 
 > <sup>[14](/bible/luke/4#v14)</sup> And Jesus returned in the power of the Spirit into Galilee: and there went out a fame of him through all the region round about.
 >
@@ -740,7 +740,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Physician, heal thyself. They heard about the works he did in Capernaum and showed him no love in his own country.
 
 
-**[John 18:1-11](/bible/john/18#v1)**  *[[1:58:19](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7099s)]*
+**[John 18:1-11](/bible/john/18#v1)**  *[[1:58:45](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7125s)]*
 
 > <sup>[1](/bible/john/18#v1)</sup> When Jesus had spoken these words, he went forth with his disciples over the brook Cedron, where was a garden, into the which he entered, and his disciples.
 >
@@ -771,7 +771,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - Peter cut the man's ear off trying a heroic act, and he was trying to stop the mission from going on. The cup had to be drunk; that good deed turned out a bad result.
 
 
-**[John 21:25](/bible/john/21#v25)**  *[[2:01:21](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7281s)]*
+**[John 21:25](/bible/john/21#v25)**  *[[2:01:45](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7305s)]*
 
 > <sup>[25](/bible/john/21#v25)</sup> And there are also many other things which Jesus did, the which, if they should be written every one, I suppose that even the world itself could not contain the books that should be written. Amen.
 
@@ -780,7 +780,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 - All of it was for our people: looking out for them, healing them, feeding them, dying for them.
 
 
-*[[2:02:55](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7375s)]* **In The News: A closing video on good intentions and ownership** — Good intentions don't mean you are not the source of the problem. When you are, it is on you to own it and go make it right.
+*[[2:01:45](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7305s)]* **In The News: A closing video on good intentions and ownership** — Good intentions don't mean you are not the source of the problem. When you are, it is on you to own it and go make it right.
 
 ## Class Questions
 
@@ -790,7 +790,7 @@ tags: ["IUIC in the ClassRoom", "idolatry"]
 
 ## In Closing
 
-*[[2:02:10](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7330s)]* Ninety per cent of the time them good intentions end up being bad results, bad decisions, bad judgment. Understand that good intentions are a cover-up for doing evil work a lot of times, so be mindful when a brother talks about he had good intentions: a lot of times that is a cover-up for him not completing his task, for him not doing what he needs to do, or an escape route and an excuse ready for when he fails.
+*[[2:02:21](https://www.youtube.com/watch?v=bx1Ub_OMoZ4&t=7341s)]* Ninety per cent of the time them good intentions end up being bad results, bad decisions, bad judgment. Understand that good intentions are a cover-up for doing evil work a lot of times, so be mindful when a brother talks about he had good intentions: a lot of times that is a cover-up for him not completing his task, for him not doing what he needs to do, or an escape route and an excuse ready for when he fails.
 
 ## Announcements & References
 

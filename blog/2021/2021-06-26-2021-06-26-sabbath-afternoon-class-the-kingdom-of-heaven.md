@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath", "salvation"
 
 ## Introduction
 
-*[[14:10](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=850s)]* Shalom, Israel. Shalom. Happy Sabbath. For those of you online, shalom, happy Sabbath. I'm gonna cover for Bishop Kani today. I was just watching Deacon Malachiyah class. That's funny, because the name of my class today is The Kingdom of Heaven, and he was actually talking about the kingdom of heaven, believe it or not. I didn't talk to him. I'm just coming in, sitting down and listening to the class. So now we're going to talk about the kingdom of heaven. What is the kingdom of heaven? What is the definition of a kingdom? What is the word kingdom mean? We keep saying the kingdom of heaven, but what is the kingdom of heaven, and how do we get the kingdom of heaven? Because we are here to get the kingdom of heaven, right? So the question is now, how do we get the kingdom of heaven? Is God just gonna give it to you? Is God just gonna say, oh, you worthy? No. There is certain thing you gotta do to get the kingdom of heaven.
+*[[14:34](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=874s)]* Shalom, Israel. Shalom. Happy Sabbath. For those of you online, shalom, happy Sabbath. I'm gonna cover for Bishop Kani today. I was just watching Deacon Malachiyah class. That's funny, because the name of my class today is The Kingdom of Heaven, and he was actually talking about the kingdom of heaven, believe it or not. I didn't talk to him. I'm just coming in, sitting down and listening to the class. So now we're going to talk about the kingdom of heaven. What is the kingdom of heaven? What is the definition of a kingdom? What is the word kingdom mean? We keep saying the kingdom of heaven, but what is the kingdom of heaven, and how do we get the kingdom of heaven? Because we are here to get the kingdom of heaven, right? So the question is now, how do we get the kingdom of heaven? Is God just gonna give it to you? Is God just gonna say, oh, you worthy? No. There is certain thing you gotta do to get the kingdom of heaven.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from The definition of kingdom  *[[15:47](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=947s)]*
+Reading from The definition of kingdom  *[[15:57](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=957s)]*
 
 > A politically organized community or major territorial unit having a monarchical form of government headed by a king or queen
 
@@ -38,14 +38,14 @@ Reading from The definition of kingdom  *[[15:47](https://www.youtube.com/watch?
 </div>
 
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[16:50](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1010s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[17:10](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1030s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
 - work out your own salvation with fear and trembling: So the scripture said every one of us, you have to work out our own salvation with what? With fear and trembling. Because if you have that fear of God, there's a lot of things you will not do. There's a lot of things you would not do. If you have the fear of God, the scriptures say work your salvation with fear and trembling. So you gotta have the fear. You cannot get the kingdom without having the fear of God, because the fear of God will keep you from breaking his laws.
 
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[17:55](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1075s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[18:05](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1085s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
@@ -54,7 +54,7 @@ Reading from The definition of kingdom  *[[15:47](https://www.youtube.com/watch?
 - a good understanding have all they that do his commandments: So a good understanding is those that do God's commandment. And you have to have that fear. That fear will keep you from a lot of garbage that's going on here. That fear will keep you from disrespect your husband. But we all know our people have no fear today, but we all want the kingdom of heaven. There is a song that said we all want to go to heaven, but nobody want to die.
 
 
-**[2 Esdras 7:3-6](/bible/2-esdras/7#v3)**  *[[19:42](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1182s)]*
+**[2 Esdras 7:3-6](/bible/2-esdras/7#v3)**  *[[19:48](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1188s)]*
 
 > <sup>[3](/bible/2-esdras/7#v3)</sup> And I said, Speak on, my God. Then said he unto me, The sea is set in a wide place, that it might be deep and great.
 
@@ -73,7 +73,7 @@ Reading from The definition of kingdom  *[[15:47](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The definition of narrow  *[[22:33](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1353s)]*
+Reading from The definition of narrow  *[[22:47](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1367s)]*
 
 > Especially of something that is considerably longer or higher than it is wide: of small width
 
@@ -86,7 +86,7 @@ Reading from The definition of narrow  *[[22:33](https://www.youtube.com/watch?v
 </div>
 
 
-**[2 Esdras 7:7-8](/bible/2-esdras/7#v7)**  *[[22:33](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1353s)]*
+**[2 Esdras 7:7-8](/bible/2-esdras/7#v7)**  *[[23:16](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1396s)]*
 
 > <sup>[7](/bible/2-esdras/7#v7)</sup> The entrance thereof is narrow, and is set in a dangerous place to fall, like as if there were a fire on the right hand, and on the left a deep water:
 
@@ -105,7 +105,7 @@ Reading from The definition of narrow  *[[22:33](https://www.youtube.com/watch?v
 - so small that there could but one man go there at once: That path is so small, it's only one man can walk to that path at once. You're not gonna hold your wife hand. You're not gonna hold your children hand. They're gonna have to work their own damn salvation.
 
 
-**[Matthew 7:13-14](/bible/matthew/7#v13)**  *[[27:44](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1664s)]*
+**[Matthew 7:13-14](/bible/matthew/7#v13)**  *[[28:44](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1724s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 
@@ -118,7 +118,7 @@ Reading from The definition of narrow  *[[22:33](https://www.youtube.com/watch?v
 - and few there be that find it: You know why? Because it's very small. It's very small. Two thirds gonna die. Only one third is gonna find that very small path. Only one third. And brothers, don't try to save those that cannot be saved. Listen: our people, they'll reach a place where they cannot return. They're gonna have to die. That's it. You cannot rule the kingdom of heaven with some of our people. They're gonna have to go. If you ever want to rule the kingdom of heaven with Christ, some of our people got to go. Casualties of war. Some of you, your wife got to go. Some of you, your husband got to go. Some of you, your children got to go. It is what it is. You're going to have a choice to make: do you want to choose them or you want to choose the kingdom of heaven? It's up to you.
 
 
-**[Ezekiel 14:20](/bible/ezekiel/14#v20)**  *[[31:25](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1885s)]*
+**[Ezekiel 14:20](/bible/ezekiel/14#v20)**  *[[32:05](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1925s)]*
 
 > <sup>[20](/bible/ezekiel/14#v20)</sup> Though Noah, Daniel, and Job, were in it, as I live, saith the Lord God, they shall deliver neither son nor daughter; they shall but deliver their own souls by their righteousness.
 
@@ -131,7 +131,7 @@ Reading from The definition of narrow  *[[22:33](https://www.youtube.com/watch?v
 - they shall but deliver their own souls by their righteousness: They only can deliver their own self. By their righteousness. You know why this is heavy? Some of you been here for years, we never met your wife, but you claim you're a righteous brother. Some of you been in here for years, we never met your husband, but you claim you're a righteous sister. You want to hold on to the dragon. You sisters want to hold on to a demon who don't want to be here.
 
 
-**[2 Esdras 7:9-12](/bible/2-esdras/7#v9)**  *[[33:12](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=1992s)]*
+**[2 Esdras 7:9-12](/bible/2-esdras/7#v9)**  *[[33:53](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2033s)]*
 
 > <sup>[9](/bible/2-esdras/7#v9)</sup> If this city now were given unto a man for an inheritance, if he never shall pass the danger set before it, how shall he receive this inheritance?
 
@@ -152,7 +152,7 @@ Reading from The definition of narrow  *[[22:33](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from The definition of sorrow  *[[38:48](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2328s)]*
+Reading from The definition of sorrow  *[[39:16](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2356s)]*
 
 > A feeling of deep distress caused by loss, disappointment, or other misfortune suffered by oneself or others
 
@@ -165,7 +165,7 @@ Reading from The definition of sorrow  *[[38:48](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2454s)]*
+Reading from The definition of travail  *[[41:02](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2462s)]*
 
 > Work, especially of a painful or laborious nature
 >
@@ -178,14 +178,14 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 </div>
 
 
-*[[41:43](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2503s)]* You guys ever see what they got in New York every year, running a marathon? When you're running a marathon, it's sometimes like thousands of people. Everybody focuses at the end of the line. So guess what: it doesn't matter who's first. We all must make it to the end of the line together. Some brother is going to get weak; guess what, your job is to stop and give him a hand. Some sister is going to get weak; your job is to stop, give her a hand. This is not about you, brothers. We have to make it to the end of that line together, because we are running the same race.
+*[[41:56](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2516s)]* You guys ever see what they got in New York every year, running a marathon? When you're running a marathon, it's sometimes like thousands of people. Everybody focuses at the end of the line. So guess what: it doesn't matter who's first. We all must make it to the end of the line together. Some brother is going to get weak; guess what, your job is to stop and give him a hand. Some sister is going to get weak; your job is to stop, give her a hand. This is not about you, brothers. We have to make it to the end of that line together, because we are running the same race.
 
-**[1 Corinthians 9:24](/bible/1-corinthians/9#v24)**  *[[42:36](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2556s)]*
+**[1 Corinthians 9:24](/bible/1-corinthians/9#v24)**  *[[43:41](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2621s)]*
 
 > <sup>[24](/bible/1-corinthians/9#v24)</sup> Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.
 
 
-**[Sirach 40:1](/bible/sirach/40#v1)**  *[[44:36](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2676s)]*
+**[Sirach 40:1](/bible/sirach/40#v1)**  *[[45:00](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2700s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -194,9 +194,9 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - from the day that they go out of their mother’s womb, till the day that they return to the mother of all things: So guess what, brothers, you know there's an old say: the black man, the minute we come out of our mother behind, there's a one strike against us for being black. Yes. That's basically what the scripture is saying. The minute you come out, there's struggle against you. From the day you come out to the day you drop dead. You know, some people work all their life. Some people drop dead at their job.
 
 
-*[[47:20](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2840s)]* We talk about the kingdom of heaven, right? Some of you thinking you're going to just walk your way. No, no, no, sir. Some of you think you're gonna negotiate your way unto the kingdom of heaven. Some of you, believe it or not, some of you think you're going to step to Christ and negotiate: What's up, my? Why can't I get in here, my? Yes, I did this, I did that, my. You don't understand, it was out here in America, my. Some Christian actually got that mindset. They're going to step to Christ, the King of Israel, and negotiate their way. You actually think you're gonna walk your way. No, it's not gonna happen.
+*[[47:59](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2879s)]* We talk about the kingdom of heaven, right? Some of you thinking you're going to just walk your way. No, no, no, sir. Some of you think you're gonna negotiate your way unto the kingdom of heaven. Some of you, believe it or not, some of you think you're going to step to Christ and negotiate: What's up, my? Why can't I get in here, my? Yes, I did this, I did that, my. You don't understand, it was out here in America, my. Some Christian actually got that mindset. They're going to step to Christ, the King of Israel, and negotiate their way. You actually think you're gonna walk your way. No, it's not gonna happen.
 
-**[Sirach 2:1-4](/bible/sirach/2#v1)**  *[[49:02](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2942s)]*
+**[Sirach 2:1-4](/bible/sirach/2#v1)**  *[[49:22](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=2962s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -223,12 +223,12 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - and be patient when thou art changed to a low estate: Because sometimes you lose so much. I lost everything: the wife is gone, the kid is gone. You know what they're saying? You got nothing to lose. That's what they're saying: you got nothing to lose. When you look at the path, you got fire, you got water. What you got to lose? You got nothing to lose. You might as well stay in that path. Listen, if I were you, my advice to you online, you right here: stay in the scripture, so when the bullet come, the bullet can pass you and hit somebody else. I'm telling you straight. Stay in the scripture no matter what.
 
 
-**[Ecclesiastes 8:5](/bible/ecclesiastes/8#v5)**  *[[56:15](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3375s)]*
+**[Ecclesiastes 8:5](/bible/ecclesiastes/8#v5)**  *[[56:30](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3390s)]*
 
 > <sup>[5](/bible/ecclesiastes/8#v5)</sup> Whoso keepeth the commandment shall feel no evil thing: and a wise man’s heart discerneth both time and judgment.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[57:14](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3434s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[57:50](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3470s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -239,7 +239,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - and acceptable men in the furnace of adversity: You don't know what you went to. You have no idea what's coming. You know, Bishop say a lot of brothers, a lot of sisters is not going to stand this. When they start saying some of us got killed, some got in jail, that's when you're going to see who really believe. Because right now we walking around, we have no idea. We think it's all good in the neighborhood. What you gonna do? None of us gonna get the kingdom just handed to you. Christ say it himself.
 
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[1:00:39](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3639s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[1:01:30](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3690s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
@@ -252,14 +252,14 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - and that we must through much tribulation enter into the kingdom of God: Us today, the generation today, taking is a walk in the park. It's a walk in the park: I can do whatever the hell I want, and I'm still going to get to the kingdom of heaven. That's Christianity.
 
 
-**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[1:05:45](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3945s)]*
+**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[1:05:48](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3948s)]*
 
 > <sup>[55](/bible/2-esdras/6#v55)</sup> All this have I spoken before thee, O Lord, because thou madest the world for our sakes.
 
 - because thou madest the world for our sakes: Verse 11 say for their sake I made the world. Made the world what? For our sakes. For our sake the world was made. That's it.
 
 
-**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[1:05:45](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3945s)]*
+**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[1:06:15](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=3975s)]*
 
 > <sup>[7](/bible/2-timothy/1#v7)</sup> For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.
 
@@ -268,7 +268,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - but of power, and of love, and of a sound mind: Of a sound mind. He's talking about don't be crazy. Yes, some of us is crazy as hell. Yes. Some of us need medication. Some of us need to be medicated 24/7. I'm just telling you straight. Some of us, the Bible cannot help us. Some of us need to go and get yourself some Xanax. Literally, the Bible cannot help you, I hate to tell you. And some of us need to pay the white man a hundred fifty dollars an hour and tell him your problem. Yep. The white man. Some of us is crazy as hell. The Bible cannot help us. The Bible is supposed to be the best medicine in the planet earth.
 
 
-**[2 Esdras 7:13-14](/bible/2-esdras/7#v13)**  *[[1:09:05](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4145s)]*
+**[2 Esdras 7:13-14](/bible/2-esdras/7#v13)**  *[[1:09:17](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4157s)]*
 
 > <sup>[13](/bible/2-esdras/7#v13)</sup> For the entrances of the elder world were wide and sure, and brought immortal fruit.
 
@@ -279,7 +279,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - they can never receive those that are laid up for them: You know why? Because some blood is thinking they're just going to come here, sit back. Some sister think they're just going to come, you sit back every Saturday. That's it. No, you got to put work to get that thing. There is work behind it, and I'm going to show you.
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:10:01](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4201s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:10:53](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4253s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -290,7 +290,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - the kingdom of God is within you: You have to work for it, or it will never come. You have to work for it, or it will never come. Part of your repentance is to put work in Israel. And guess what, brothers and sisters: there's always something to do. There's always something, put your bricks in. So don't just come here and sit and wait for it. No, work for it. Christ is saying you have to work for the kingdom. That's what he's saying. Remember he said we're not going to get it just hand it to you. You got to work for it.
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[1:12:39](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4359s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[1:13:03](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4383s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -299,14 +299,14 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - So the Israelite man was created in God image, and the woman was created in the man image. But we brothers, he was not created in the woman image. Some of you actually think he was created in the woman image. Because what I'm reading, Genesis: God created Adam. God didn't create Adam from the woman. God created the woman from the man. So your negroes get it backward.
 
 
-**[Proverbs 7:2](/bible/proverbs/7#v2)**  *[[1:13:43](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4423s)]*
+**[Proverbs 7:2](/bible/proverbs/7#v2)**  *[[1:14:25](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4465s)]*
 
 > <sup>[2](/bible/proverbs/7#v2)</sup> Keep my commandments, and live; and my law as the apple of thine eye.
 
 - Keep my commandments, and live: So the Bible said keep my commandment. That's it.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[1:14:39](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4479s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[1:15:03](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4503s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -315,7 +315,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - the words that I speak unto you, they are spirit, and they are life: The Bible in your hand, brothers, there's a spirit in that Bible. There's nothing physical about that Bible. Those are spiritual words that's in that Bible. So when you read it, because some of you read it like it's a novel: that's not a novel. That's the word of God you're reading. And guess what, that same Bible you got in your hand, that same book is in the heavens.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:15:39](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4539s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:16:20](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4580s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -326,7 +326,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates: Except you be reprobate. You need to examine your own self. You need to worry about your own. You need to worry about your own salvation. You worry about my salvation, but your salvation is on the line. Stop it. Worry about yourself.
 
 
-**[Romans 13:13-14](/bible/romans/13#v13)**  *[[1:21:07](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4867s)]*
+**[Romans 13:13-14](/bible/romans/13#v13)**  *[[1:22:17](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4937s)]*
 
 > <sup>[13](/bible/romans/13#v13)</sup> Let us walk honestly, as in the day; not in rioting and drunkenness, not in chambering and wantonness, not in strife and envying.
 >
@@ -335,7 +335,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - But put ye on the Lord Jesus Christ, and make not provision for the flesh, to fulfil the lusts thereof: So what he's saying is, he's naming drunkenness, envy, strife. He said do not make provision for the flesh, because those are the lusts of the flesh. That's what he's saying. So he's talking about sin. So in other words, if you got this thing in you, you don't remove them, you're not gonna get the kingdom. That's what he's saying.
 
 
-**[Galatians 5:16-21](/bible/galatians/5#v16)**  *[[1:23:11](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=4991s)]*
+**[Galatians 5:16-21](/bible/galatians/5#v16)**  *[[1:23:48](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=5028s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 
@@ -386,7 +386,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - they which do such things shall not inherit the kingdom of God: So you see, those who do such thing, they're not going to have the kingdom of God. That's why I read the scripture earlier. So what I just read here, I guarantee you, one of them you're fighting with. All of us is fighting with one of them, including myself. Guess what you got to do: just fix it. That's all. Examine yourself. So you just have to correct it. Fix it. That's all.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:36:26](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=5786s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:37:13](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=5833s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -405,7 +405,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - and covetousness, which is idolatry: So the sister took the mortgage, the rent money, and buy a Gucci bag with it. You cannot make this up. Covetousness, which is idolatry.
 
 
-**[1 Timothy 4:13](/bible/1-timothy/4#v13)**  *[[1:47:02](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=6422s)]*
+**[1 Timothy 4:13](/bible/1-timothy/4#v13)**  *[[1:48:02](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=6482s)]*
 
 > <sup>[13](/bible/1-timothy/4#v13)</sup> Till I come, give attendance to reading, to exhortation, to doctrine.
 
@@ -414,7 +414,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - give attendance to reading: Give what? Give attendance to reading. Read, read, read. If you want to hide anything from a black man, put it in a book, because we refuse to open the damn book and read. And by the way, you brothers, y'all that's married, I'll give you a little secret. Four chapters a day, right? 28 chapters for the week, right? So you try to tell me you've got no question? Let me tell you something: I'm a deacon. With 28 chapters, hell, I got question, like, Bishop, what is this? So you try to tell me you've got no question? No, that's a lie. She's not reading it. She's not reading it. She's in, what you call that show, Atlanta Housewife. So that's my secret to you.
 
 
-**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:52:41](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=6761s)]*
+**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:53:11](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=6791s)]*
 
 > <sup>[12](/bible/1-corinthians/10#v12)</sup> Wherefore let him that thinketh he standeth take heed lest he fall.
 
@@ -427,7 +427,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - make a way to escape: The way out is, don't entertain that spirit at all. That's the way out. Because some of you want to tempt God. Okay, you go ahead. Good luck. It's always a way out. And all of you, you know the way out; you just decide not to take it. The Bible said God always gonna give you a way out. And I'm talking about sisters too. Don't call me after you do the act. Don't call me. It's too late. It's too late. Call me before you did the act.
 
 
-**[Psalms 39:4-5](/bible/psalms/39#v4)**  *[[1:58:46](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7126s)]*
+**[Psalms 39:4-5](/bible/psalms/39#v4)**  *[[1:59:30](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7170s)]*
 
 > <sup>[4](/bible/psalms/39#v4)</sup> Lord, make me to know mine end, and the measure of my days, what it is; that I may know how frail I am.
 
@@ -442,7 +442,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - verily every man at his best state is altogether vanity: Every man at his best is altogether vanity in front of Most High. You nothing. Every man at his best state is altogether vanity. Vanity means nothing. Every man at his best state is altogether vanity.
 
 
-**[Luke 14:26](/bible/luke/14#v26)**  *[[2:03:07](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7387s)]*
+**[Luke 14:26](/bible/luke/14#v26)**  *[[2:03:32](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7412s)]*
 
 > <sup>[26](/bible/luke/14#v26)</sup> If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.
 
@@ -455,14 +455,14 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - That's why the scriptures say get your mind right, get yourself right, prepare for temptation. Satan's waiting right outside for you right now. That spirit's still there. This is war. This is spiritual warfare. Some spirit, they only can come out with fasting and praying.
 
 
-**[Sirach 2:12](/bible/sirach/2#v12)**  *[[2:08:43](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7723s)]*
+**[Sirach 2:12](/bible/sirach/2#v12)**  *[[2:09:30](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7770s)]*
 
 > <sup>[12](/bible/sirach/2#v12)</sup> Woe be to fearful hearts, and faint hands, and the sinner that goeth two ways!
 
 - the sinner that goeth two ways: That's the double-minded brother. That's the double-minded sister. You got one foot in, one foot out. You either believe this or you go back to the world. You're gonna have to choose. We cannot choose for you. Remember the goal: the goal is to get the kingdom. The goal is to get the kingdom.
 
 
-**[Tobit 12:8-9](/bible/tobit/12#v8)**  *[[2:09:41](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7781s)]*
+**[Tobit 12:8-9](/bible/tobit/12#v8)**  *[[2:10:23](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=7823s)]*
 
 > <sup>[8](/bible/tobit/12#v8)</sup> Prayer is good with fasting and alms and righteousness. A little with righteousness is better than much with unrighteousness. It is better to give alms than to lay up gold:
 
@@ -477,7 +477,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 - and shall purge away all sin: Damn, that's a heavy verse right there. Shall purge away all sin. That's some heavy stuff.
 
 
-**[2 Esdras 7:20-24](/bible/2-esdras/7#v20)**  *[[2:14:35](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=8075s)]*
+**[2 Esdras 7:20-24](/bible/2-esdras/7#v20)**  *[[2:15:13](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=8113s)]*
 
 > <sup>[20](/bible/2-esdras/7#v20)</sup> For there be many that perish in this life, because they despise the law of God that is set before them.
 
@@ -522,7 +522,7 @@ Reading from The definition of travail  *[[40:54](https://www.youtube.com/watch?
 
 ## In Closing
 
-*[[2:22:00](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=8520s)]* With that, brothers and sisters, I say shalom.
+*[[2:22:13](https://www.youtube.com/watch?v=srBeXAUxS9Y&t=8533s)]* With that, brothers and sisters, I say shalom.
 
 ---
 

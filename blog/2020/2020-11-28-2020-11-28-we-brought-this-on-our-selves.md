@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "leadership"]
 
 ## Introduction
 
-*[[26:01](https://www.youtube.com/watch?v=bUh6IFgysiM&t=1561s)]* I want to have a logical discussion with you. The Bishop's been speaking about this for two weeks, and the reason why we speak about it is because there are Israelite camps that are teaching the people that they're going to inject microchips into you to control you. And every single technology that comes out, first they was saying it's going to be in the vaccine, and the vaccine is going to have a microchip in it, and the microchip is going to control you. This a sensitive topic for some, and some people are real passionate about it.
+*[[26:19](https://www.youtube.com/watch?v=bUh6IFgysiM&t=1579s)]* I want to have a logical discussion with you. The Bishop's been speaking about this for two weeks, and the reason why we speak about it is because there are Israelite camps that are teaching the people that they're going to inject microchips into you to control you. And every single technology that comes out, first they was saying it's going to be in the vaccine, and the vaccine is going to have a microchip in it, and the microchip is going to control you. This a sensitive topic for some, and some people are real passionate about it.
 
 ## Scriptures Opened
 
-*[[46:24](https://www.youtube.com/watch?v=bUh6IFgysiM&t=2784s)]* They'll say that they're going to put a chip in you to make you sin. Some of y'all wake up and go to sleep sinning. If you're saying that the chip is inside of you to control you to make you sin, well, all they got to do is get rid of the Israelites, because the Israelites is what made you stop sinning, and Esau just had to leave you alone. You make absolutely no sense. Two-thirds of our people are not going to make it. It ain't going to be because of no microchip.
+*[[47:28](https://www.youtube.com/watch?v=bUh6IFgysiM&t=2848s)]* They'll say that they're going to put a chip in you to make you sin. Some of y'all wake up and go to sleep sinning. If you're saying that the chip is inside of you to control you to make you sin, well, all they got to do is get rid of the Israelites, because the Israelites is what made you stop sinning, and Esau just had to leave you alone. You make absolutely no sense. Two-thirds of our people are not going to make it. It ain't going to be because of no microchip.
 
-**[Revelation 13:17-18](/bible/revelation/13#v17)**  *[[55:19](https://www.youtube.com/watch?v=bUh6IFgysiM&t=3319s)]*
+**[Revelation 13:17-18](/bible/revelation/13#v17)**  *[[55:35](https://www.youtube.com/watch?v=bUh6IFgysiM&t=3335s)]*
 
 > <sup>[17](/bible/revelation/13#v17)</sup> And that no man might buy or sell, save he that had the mark, or the name of the beast, or the number of his name.
 
@@ -34,9 +34,9 @@ tags: ["IUIC in the ClassRoom", "leadership"]
 - Let him that hath understanding count the number of the beast: So that's why I went over the patent of Bill Gates. I don't care if he puts that patent, because he is a part of the system that is the beast. That's his number. He should own it. He should have a shirt that says it. He should come out with the 666 collection.
 
 
-*[[59:26](https://www.youtube.com/watch?v=bUh6IFgysiM&t=3566s)]* I believe that they want to reduce the Earth's population. How is a population going to be reduced? Can someone tell me according to the Bible? Let's prove that according to the word of God. I'mma go with what God says, because the Bible been on point up until right now, and it's still going to be on point tomorrow and the next day and the next day. Man is not going to change what God has documented.
+*[[59:39](https://www.youtube.com/watch?v=bUh6IFgysiM&t=3579s)]* I believe that they want to reduce the Earth's population. How is a population going to be reduced? Can someone tell me according to the Bible? Let's prove that according to the word of God. I'mma go with what God says, because the Bible been on point up until right now, and it's still going to be on point tomorrow and the next day and the next day. Man is not going to change what God has documented.
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:02:29](https://www.youtube.com/watch?v=bUh6IFgysiM&t=3749s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:02:55](https://www.youtube.com/watch?v=bUh6IFgysiM&t=3775s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "leadership"]
 
 <div class="reading">
 
-Reading from News article on the killing of Iran's top nuclear scientist  *[[1:08:44](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4124s)]*
+Reading from News article on the killing of Iran's top nuclear scientist  *[[1:09:27](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4167s)]*
 
 > Iran's top nuclear scientists, long identified by American Israeli intelligence as the guiding figure behind a covert effort to design an atomic warhead, was shot and killed Friday in what Iranian media called a roadside ambush.
 
@@ -72,9 +72,9 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 </div>
 
 
-*[[1:10:39](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4239s)]* One of the sons of Abraham, where his bondmaid, which was Hagar, gave birth to a child named Ishmael, which is the father of the Arab race. So this was the prophecy concerning the father of the Arab race.
+*[[1:11:22](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4282s)]* One of the sons of Abraham, where his bondmaid, which was Hagar, gave birth to a child named Ishmael, which is the father of the Arab race. So this was the prophecy concerning the father of the Arab race.
 
-**[Genesis 16:10-12](/bible/genesis/16#v10)**  *[[1:10:39](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4239s)]*
+**[Genesis 16:10-12](/bible/genesis/16#v10)**  *[[1:11:52](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4312s)]*
 
 > <sup>[10](/bible/genesis/16#v10)</sup> And the angel of the Lord said unto her, I will multiply thy seed exceedingly, that it shall not be numbered for multitude.
 
@@ -95,7 +95,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - The reason why they targeted this man and his family, they not stupid. They know, according to prophecy, what's going to bring about their total demise, and it's going to be a nuclear war, and it's going to be by the people who God said are wild men. God said out of all the men on the earth, these people right here going to be wild.
 
 
-*[[1:18:55](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4735s)]* It's not about no camps coming together. If it couldn't happen in the Bible, what makes you think it's going to happen? There's nothing in the Bible that says all camps are going to come together and then everything's going to get fixed. Y'all saying stuff that's not even biblical. Let's prove it.
+*[[1:19:29](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4769s)]* It's not about no camps coming together. If it couldn't happen in the Bible, what makes you think it's going to happen? There's nothing in the Bible that says all camps are going to come together and then everything's going to get fixed. Y'all saying stuff that's not even biblical. Let's prove it.
 
 **[Genesis 49:10](/bible/genesis/49#v10)**  *[[1:20:23](https://www.youtube.com/watch?v=bUh6IFgysiM&t=4823s)]*
 
@@ -110,7 +110,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - and unto him shall the gathering of the people be: So he is going to be the one that gathers us all together. It ain't going to be from no whole bunch of camps coming together, okay. The coming together is going to be when the Messiah gets here. He's going to get that glory. The only way all camps are coming together is under the hand of the Messiah.
 
 
-**[Revelation 13:3-10](/bible/revelation/13#v3)**  *[[1:25:20](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5120s)]*
+**[Revelation 13:3-10](/bible/revelation/13#v3)**  *[[1:25:38](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5138s)]*
 
 > <sup>[3](/bible/revelation/13#v3)</sup> And I saw one of his heads as it were wounded to death; and his deadly wound was healed: and all the world wondered after the beast.
 
@@ -161,9 +161,9 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - he that killeth with the sword must be killed with the sword: They have to go down with vengeance and with violence, and they have to pay for their crimes.
 
 
-*[[1:35:11](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5711s)]* I'm telling you no Israelite camp is going to bring everybody together. You got Israelite camps that are teaching you the Bible. Everybody's not on the same level with the teaching, okay, but all the camps are here to do is to teach you how to serve God. None of you learned it on your own. You're lying if you say you learned this on your own, because that's not how God designed the movement to take place.
+*[[1:35:29](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5729s)]* I'm telling you no Israelite camp is going to bring everybody together. You got Israelite camps that are teaching you the Bible. Everybody's not on the same level with the teaching, okay, but all the camps are here to do is to teach you how to serve God. None of you learned it on your own. You're lying if you say you learned this on your own, because that's not how God designed the movement to take place.
 
-**[Ezekiel 20:33-34](/bible/ezekiel/20#v33)**  *[[1:36:05](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5765s)]*
+**[Ezekiel 20:33-34](/bible/ezekiel/20#v33)**  *[[1:36:15](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5775s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 
@@ -176,7 +176,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - will gather you out of the countries wherein ye are scattered: You're going to see violence as you're delivered.
 
 
-**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[1:39:48](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5988s)]*
+**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[1:39:50](https://www.youtube.com/watch?v=bUh6IFgysiM&t=5990s)]*
 
 > <sup>[5](/bible/jeremiah/17#v5)</sup> Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord.
 
@@ -218,7 +218,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - and ye shall know that I am the Lord: Because he got to flex his arm. He got to let you know, I am the leader, I am the king. I'm going to deliver you from the fire, but I'm not letting you into the land of the promised land. You got to get tested first. So I want to make it clear: if you don't get delivered, it's your fault, because you're living a life of sin.
 
 
-**[John 2:23-25](/bible/john/2#v23)**  *[[2:10:54](https://www.youtube.com/watch?v=bUh6IFgysiM&t=7854s)]*
+**[John 2:23-25](/bible/john/2#v23)**  *[[2:11:16](https://www.youtube.com/watch?v=bUh6IFgysiM&t=7876s)]*
 
 > <sup>[23](/bible/john/2#v23)</sup> Now when he was in Jerusalem at the passover, in the feast day, many believed in his name, when they saw the miracles which he did.
 
@@ -237,7 +237,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - for he knew what was in man: I know what's inside man: lust, lies, envy, deceit, hatred. I know what's inside man cuz I had that inside of me. But now that I'm trying to reform my hearts, I know if I don't make it into the kingdom, it's my fault. I can't blame nobody else, and that's how I'm trying to teach y'all to be.
 
 
-**[Isaiah 1:1-4](/bible/isaiah/1#v1)**  *[[2:16:30](https://www.youtube.com/watch?v=bUh6IFgysiM&t=8190s)]*
+**[Isaiah 1:1-4](/bible/isaiah/1#v1)**  *[[2:17:47](https://www.youtube.com/watch?v=bUh6IFgysiM&t=8267s)]*
 
 > <sup>[1](/bible/isaiah/1#v1)</sup> The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.
 
@@ -266,9 +266,9 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - they have provoked the Holy One of Israel unto anger: And that's how you're supposed to be thinking right now: is my behavior angering God? Even if you're having trouble with believing there's a God, one thing you can believe is that there's death. Your greatest worry should be how you're going to die and what happens when you die. You should be wondering what is going to happen to me when I die, how I'm going to leave the earth, and if I got to stand before the throne of the Most High.
 
 
-*[[2:24:23](https://www.youtube.com/watch?v=bUh6IFgysiM&t=8663s)]* You know who's thinking about that? Esau. Esau is worried about what you nigras should be worried about. Esau thinking in his head, yo, if there's a God, we are screwed. We stole his son's identity. We destroyed the earth. We enslaved his people. If there is a God, we are screwed. It's you simple Negroes that's not thinking about that. The elite, the people that control the planet Earth, they're thinking in their head, there got to be some truth to this Bible.
+*[[2:24:45](https://www.youtube.com/watch?v=bUh6IFgysiM&t=8685s)]* You know who's thinking about that? Esau. Esau is worried about what you nigras should be worried about. Esau thinking in his head, yo, if there's a God, we are screwed. We stole his son's identity. We destroyed the earth. We enslaved his people. If there is a God, we are screwed. It's you simple Negroes that's not thinking about that. The elite, the people that control the planet Earth, they're thinking in their head, there got to be some truth to this Bible.
 
-**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[2:26:39](https://www.youtube.com/watch?v=bUh6IFgysiM&t=8799s)]*
+**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[2:27:16](https://www.youtube.com/watch?v=bUh6IFgysiM&t=8836s)]*
 
 > <sup>[16](/bible/hebrews/12#v16)</sup> Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright.
 
@@ -285,7 +285,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - though he sought it carefully with tears: He considered what he was doing with tears in his eyes, saying, Lord, please, please. So we say that Esau can't get the kingdom, it's not cuz we don't like them. Esau was doing his job. God looked at his tears and said, get the hell out of here. And some of you, you've crossed that line also.
 
 
-**[Isaiah 1:5](/bible/isaiah/1#v5)**  *[[2:32:48](https://www.youtube.com/watch?v=bUh6IFgysiM&t=9168s)]*
+**[Isaiah 1:5](/bible/isaiah/1#v5)**  *[[2:35:10](https://www.youtube.com/watch?v=bUh6IFgysiM&t=9310s)]*
 
 > <sup>[5](/bible/isaiah/1#v5)</sup> Why should ye be stricken any more? ye will revolt more and more: the whole head is sick, and the whole heart faint.
 
@@ -296,7 +296,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - I don't feel sorry for nobody. Y'all brought this on yourselves, because there's a part of you that has disconnected from humanity, because you've disconnected from God. You're designed that way. That's why God has to kill you. You brought this on yourselves.
 
 
-**[Matthew 5:22](/bible/matthew/5#v22)**  *[[2:41:26](https://www.youtube.com/watch?v=bUh6IFgysiM&t=9686s)]*
+**[Matthew 5:22](/bible/matthew/5#v22)**  *[[2:41:45](https://www.youtube.com/watch?v=bUh6IFgysiM&t=9705s)]*
 
 > <sup>[22](/bible/matthew/5#v22)</sup> But I say unto you, That whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell fire.
 
@@ -328,7 +328,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - but bring them up in the nurture and admonition of the Lord: Admonition means warning, warning, warning. When you admonish someone, you constantly warning them: God is going to get you, God is going to get you. You bring them up in the nurture of the commandments. You don't deal with their attitude.
 
 
-**[Isaiah 1:6-15](/bible/isaiah/1#v6)**  *[[3:04:23](https://www.youtube.com/watch?v=bUh6IFgysiM&t=11063s)]*
+**[Isaiah 1:6-15](/bible/isaiah/1#v6)**  *[[3:06:46](https://www.youtube.com/watch?v=bUh6IFgysiM&t=11206s)]*
 
 > <sup>[6](/bible/isaiah/1#v6)</sup> From the sole of the foot even unto the head there is no soundness in it; but wounds, and bruises, and putrifying sores: they have not been closed, neither bound up, neither mollified with ointment.
 
@@ -403,7 +403,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - when ye make many prayers, I will not hear: You could pray till the saliva in your mouth is gone. He said, I'm not listening.
 
 
-**[John 9:31](/bible/john/9#v31)**  *[[3:40:47](https://www.youtube.com/watch?v=bUh6IFgysiM&t=13247s)]*
+**[John 9:31](/bible/john/9#v31)**  *[[3:06:46](https://www.youtube.com/watch?v=bUh6IFgysiM&t=11206s)]*
 
 > <sup>[31](/bible/john/9#v31)</sup> Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.
 
@@ -414,21 +414,21 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - and doeth his will, him he heareth: He hears him. A lot of you think that you could live your life and do whatever you want and come into this truth and change your name, give yourself a Hebrew name, and you're evil as hell. But you learn tonight that God is not listening to you if you're living a life of sin.
 
 
-**[Isaiah 1:15](/bible/isaiah/1#v15)**  *[[3:41:53](https://www.youtube.com/watch?v=bUh6IFgysiM&t=13313s)]*
+**[Isaiah 1:15](/bible/isaiah/1#v15)**  *[[3:39:33](https://www.youtube.com/watch?v=bUh6IFgysiM&t=13173s)]*
 
 > <sup>[15](/bible/isaiah/1#v15)</sup> And when ye spread forth your hands, I will hide mine eyes from you: yea, when ye make many prayers, I will not hear: your hands are full of blood.
 
 - your hands are full of blood: Now some of you are saying, I never killed nobody, I never shed nobody's blood. But spiritually you destroyed someone. Some of you have brought people to a place where you had a chance to make their life better, and you destroyed it. Whoever you harmed on this earth, their blood will be required at your hands.
 
 
-**[John 15:3](/bible/john/15#v3)**  *[[3:47:55](https://www.youtube.com/watch?v=bUh6IFgysiM&t=13675s)]*
+**[John 15:3](/bible/john/15#v3)**  *[[3:48:23](https://www.youtube.com/watch?v=bUh6IFgysiM&t=13703s)]*
 
 > <sup>[3](/bible/john/15#v3)</sup> Now ye are clean through the word which I have spoken unto you.
 
 - Now ye are clean through the word which I have spoken unto you: Christ is not here to speak to us now and clean us up, but he speaks through men. I got cleaned up because men before me, out of One West camp that people hate, clean me up. When I came into the truth in '96, they were all already going through their wars.
 
 
-**[Isaiah 1:16-20](/bible/isaiah/1#v16)**  *[[3:50:45](https://www.youtube.com/watch?v=bUh6IFgysiM&t=13845s)]*
+**[Isaiah 1:16-20](/bible/isaiah/1#v16)**  *[[3:51:04](https://www.youtube.com/watch?v=bUh6IFgysiM&t=13864s)]*
 
 > <sup>[16](/bible/isaiah/1#v16)</sup> Wash you, make you clean; put away the evil of your doings from before mine eyes; cease to do evil;
 
@@ -459,30 +459,30 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - for the mouth of the Lord hath spoken it: This is God. This is not me. Don't listen to me. I don't come here with my opinions. Never have I come here and tell you how I feel, and if I tell you how I feel, I'll let you know this is not in the Bible, like Paul says, I speak by permission and not commandment.
 
 
-*[[4:01:59](https://www.youtube.com/watch?v=bUh6IFgysiM&t=14519s)]* The Israelite camps that question Christ, they said, why did Moses give a bill of divorce? Christ said, from the beginning it was not so. Is Moses wicked? There was no commandment to give a bill of divorce, but Moses had to create it because of how the men were dealing with the woman. He said, from the beginning it was not so. But there were certain things that were implemented based on the leader's experience, that they had to do it based on the survival of the people.
+*[[4:02:34](https://www.youtube.com/watch?v=bUh6IFgysiM&t=14554s)]* The Israelite camps that question Christ, they said, why did Moses give a bill of divorce? Christ said, from the beginning it was not so. Is Moses wicked? There was no commandment to give a bill of divorce, but Moses had to create it because of how the men were dealing with the woman. He said, from the beginning it was not so. But there were certain things that were implemented based on the leader's experience, that they had to do it based on the survival of the people.
 
-**[Hebrews 2:18](/bible/hebrews/2#v18)**  *[[4:27:57](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16077s)]*
+**[Hebrews 2:18](/bible/hebrews/2#v18)**  *[[4:28:47](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16127s)]*
 
 > <sup>[18](/bible/hebrews/2#v18)</sup> For in that he himself hath suffered being tempted, he is able to succour them that are tempted.
 
 - For in that he himself hath suffered being tempted: Yes, while he was here in the flesh, he suffered being tempted. So don't think that he just walked here and he was oblivious to everything. He was made in the flesh so that we could be an example of him. Now the same way he overcame it, we can overcome it.
 
 
-**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[4:35:41](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16541s)]*
+**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[4:35:36](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16536s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
 - Be ye not unequally yoked together with unbelievers: So you may be married on paper, but in God's eyes, that ain't no marriage.
 
 
-**[Matthew 19:6](/bible/matthew/19#v6)**  *[[4:35:41](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16541s)]*
+**[Matthew 19:6](/bible/matthew/19#v6)**  *[[4:36:28](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16588s)]*
 
 > <sup>[6](/bible/matthew/19#v6)</sup> Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
 
 - What therefore God hath joined together, let not man put asunder: A lot of you sisters keep saying, that's my husband, I'm married. So understand, your marriage is only honored when it's under the guidelines of God. A lot of sisters are holding on to evil relationship with wicked. How does God join a relationship? With the two of you keeping the commandments.
 
 
-**[1 Corinthians 7:15-16](/bible/1-corinthians/7#v15)**  *[[4:37:41](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16661s)]*
+**[1 Corinthians 7:15-16](/bible/1-corinthians/7#v15)**  *[[4:38:03](https://www.youtube.com/watch?v=bUh6IFgysiM&t=16683s)]*
 
 > <sup>[15](/bible/1-corinthians/7#v15)</sup> But if the unbelieving depart, let him depart. A brother or a sister is not under bondage in such cases: but God hath called us to peace.
 
@@ -497,7 +497,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 - For what knowest thou, O wife: Because a lot of you say, I'm his wife, I am his wife. If you're a repentant Israelite woman, you should not have nothing that that man is doing attached to you.
 
 
-**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[4:46:04](https://www.youtube.com/watch?v=bUh6IFgysiM&t=17164s)]*
+**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[4:46:55](https://www.youtube.com/watch?v=bUh6IFgysiM&t=17215s)]*
 
 > <sup>[14](/bible/jeremiah/3#v14)</sup> Turn, O backsliding children, saith the Lord; for I am married unto you: and I will take you one of a city, and two of a family, and I will bring you to Zion:
 
@@ -524,7 +524,7 @@ Reading from News article on the killing of Iran's top nuclear scientist  *[[1:0
 
 ## In Closing
 
-*[[3:59:11](https://www.youtube.com/watch?v=bUh6IFgysiM&t=14351s)]* So take into consideration what I just brought out, and say, uh-uh, Deacon, that ain't going to be me. I don't want to be devoured with the sword. I'm willing to be obedient and willing to serve the Lord. Don't set your life up for the sword to come and devour you. The sword is here. The sword is in pestilence. The sword is why you got a mask over your face. The sword is that police officer that pull you over and he got his gun drawn on you for simple offense. The sword is the food shortage that's coming now.
+*[[4:46:55](https://www.youtube.com/watch?v=bUh6IFgysiM&t=17215s)]* So take into consideration what I just brought out, and say, uh-uh, Deacon, that ain't going to be me. I don't want to be devoured with the sword. I'm willing to be obedient and willing to serve the Lord. Don't set your life up for the sword to come and devour you. The sword is here. The sword is in pestilence. The sword is why you got a mask over your face. The sword is that police officer that pull you over and he got his gun drawn on you for simple offense. The sword is the food shortage that's coming now.
 
 ---
 

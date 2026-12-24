@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 
 ## Introduction
 
-*[[15:04](https://www.youtube.com/watch?v=ul23BlPjHQM&t=904s)]* Shalom. How is everybody doing, man? Hope you all doing well, man. Everything ain't good, all right. Ain't nothing good, man. All week is a bunch of problems. Every day is some new problem. So every time somebody like, yo Deac, everything good, and I gotta be thinking like, yo man, I know everything ain't good. I'm like, yeah man, it is what it is. But in this life, brothers, we just gotta keep enduring. No matter what you go through in life, always endure. Don't ever give up, no matter what it is, man.
+*[[15:56](https://www.youtube.com/watch?v=ul23BlPjHQM&t=956s)]* Shalom. How is everybody doing, man? Hope you all doing well, man. Everything ain't good, all right. Ain't nothing good, man. All week is a bunch of problems. Every day is some new problem. So every time somebody like, yo Deac, everything good, and I gotta be thinking like, yo man, I know everything ain't good. I'm like, yeah man, it is what it is. But in this life, brothers, we just gotta keep enduring. No matter what you go through in life, always endure. Don't ever give up, no matter what it is, man.
 
 ## Scriptures Opened
 
-*[[16:31](https://www.youtube.com/watch?v=ul23BlPjHQM&t=991s)]* When you think things is bad for you, always remember somebody else got it worse. That's why I don't complain. So you lost your job, so what? Go get another job. So that's the state of mind I want you all to have, man. Don't be worrying about things in this life.
+*[[17:06](https://www.youtube.com/watch?v=ul23BlPjHQM&t=1026s)]* When you think things is bad for you, always remember somebody else got it worse. That's why I don't complain. So you lost your job, so what? Go get another job. So that's the state of mind I want you all to have, man. Don't be worrying about things in this life.
 
-*[[18:14](https://www.youtube.com/watch?v=ul23BlPjHQM&t=1094s)]* Let me tell you, brothers and sisters, some bad things is going to happen. Bad things is going to happen if you come to serve the Lord. You'll remember with Job. Job is a representation of all of us here. When you see Satan is attacking, he come in hard, brothers, and all we could do is trust in the Most High. So the scripture says, if you come to serve the Lord, prepare your soul for temptation. He said prepare your soul and constantly endure.
+*[[18:17](https://www.youtube.com/watch?v=ul23BlPjHQM&t=1097s)]* Let me tell you, brothers and sisters, some bad things is going to happen. Bad things is going to happen if you come to serve the Lord. You'll remember with Job. Job is a representation of all of us here. When you see Satan is attacking, he come in hard, brothers, and all we could do is trust in the Most High. So the scripture says, if you come to serve the Lord, prepare your soul for temptation. He said prepare your soul and constantly endure.
 
-**[Matthew 6:25-34](/bible/matthew/6#v25)**  *[[19:58](https://www.youtube.com/watch?v=ul23BlPjHQM&t=1198s)]*
+**[Matthew 6:25-34](/bible/matthew/6#v25)**  *[[20:07](https://www.youtube.com/watch?v=ul23BlPjHQM&t=1207s)]*
 
 > <sup>[25](/bible/matthew/6#v25)</sup> Therefore I say unto you, Take no thought for your life, what ye shall eat, or what ye shall drink; nor yet for your body, what ye shall put on. Is not the life more than meat, and the body than raiment?
 
@@ -82,16 +82,16 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - Sufficient unto the day is the evil thereof: Each day there is different evil, each day that we gotta deal with. All of us go through things every day. Sufficient is the evil for that day.
 
 
-*[[34:52](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2092s)]* Sometimes you got to lose that job in order to get another job. A man's going is of the Lord. Atonement, forgiveness and judgment. That's a topic I'm going into, because as you all know, the Day of Atonement is coming up Monday night. So we want to prepare your spirit for the Day of Atonement that's coming on Monday night.
+*[[36:03](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2163s)]* Sometimes you got to lose that job in order to get another job. A man's going is of the Lord. Atonement, forgiveness and judgment. That's a topic I'm going into, because as you all know, the Day of Atonement is coming up Monday night. So we want to prepare your spirit for the Day of Atonement that's coming on Monday night.
 
-**[Exodus 20:6](/bible/exodus/20#v6)**  *[[36:40](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2200s)]*
+**[Exodus 20:6](/bible/exodus/20#v6)**  *[[37:52](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2272s)]*
 
 > <sup>[6](/bible/exodus/20#v6)</sup> And shewing mercy unto thousands of them that love me, and keep my commandments.
 
 - And shewing mercy unto thousands of them that love me, and keep my commandments: So what's the key thing, in order for mercy to be shown to us? We must keep the commandments. So what is these damn Christians talking about, you ain't gotta keep God's commandments? If you love him you're gonna keep his commandments, and that's whom the Lord is gonna show mercy to.
 
 
-**[Acts 5:31](/bible/acts/5#v31)**  *[[37:39](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2259s)]*
+**[Acts 5:31](/bible/acts/5#v31)**  *[[38:36](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2316s)]*
 
 > <sup>[31](/bible/acts/5#v31)</sup> Him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel, and forgiveness of sins.
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - and forgiveness of sins: And forgiveness of sins is for the Israelites.
 
 
-**[Isaiah 14:1](/bible/isaiah/14#v1)**  *[[39:38](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2378s)]*
+**[Isaiah 14:1](/bible/isaiah/14#v1)**  *[[40:51](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2451s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - and set them in their own land: So part of the mercies is us being set back in our own land. And you must know where your land is. Where you from? I'm from America. That's not your land. All of us was brought here in slavery.
 
 
-**[Psalms 137:5-6](/bible/psalms/137#v5)**  *[[43:39](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2619s)]*
+**[Psalms 137:5-6](/bible/psalms/137#v5)**  *[[45:09](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2709s)]*
 
 > <sup>[5](/bible/psalms/137#v5)</sup> If I forget thee, O Jerusalem, let my right hand forget her cunning.
 
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
     And the Lord shall bring thee in Egypt again with ships. That took place in the 1600s. It was a prophecy, but then it became history. So the Bible is our record.
 
 
-**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[49:03](https://www.youtube.com/watch?v=ul23BlPjHQM&t=2943s)]*
+**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[50:22](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3022s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 
@@ -163,14 +163,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - and repent: You must repent from all the lies, and you must repent from all the customs that you have learned in these lands that you was taken as slaves. Repent meaning you start keeping God laws. Because according to prophecy, you will forget who you are. The knowledge that we are the Israelites, they took that from us. Then they set up these fake Jews and put them in the land of Israel and call them the children of Israel.
 
 
-**[1 Kings 8:48](/bible/1-kings/8#v48)**  *[[56:08](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3368s)]*
+**[1 Kings 8:48](/bible/1-kings/8#v48)**  *[[56:41](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3401s)]*
 
 > <sup>[48](/bible/1-kings/8#v48)</sup> And so return unto thee with all their heart, and with all their soul, in the land of their enemies, which led them away captive, and pray unto thee toward their land, which thou gavest unto their fathers, the city which thou hast chosen, and the house which I have built for thy name:
 
 - and pray unto thee toward their land: So we must pray to God towards our land. We are acknowledging that we are the Israelites. Not the land of your captivity. I'm talking about the land that God gave to your fathers. And that's very important, because when it comes to salvation, who you are and where your land is have a very important role to play with salvation.
 
 
-**[Hebrews 13:14](/bible/hebrews/13#v14)**  *[[58:10](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3490s)]*
+**[Hebrews 13:14](/bible/hebrews/13#v14)**  *[[59:04](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3544s)]*
 
 > <sup>[14](/bible/hebrews/13#v14)</sup> For here have we no continuing city, but we seek one to come.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - but we seek one to come: We seek a continual city to come. That continual city is when we get our salvation and when we come back into our land. It's not just a regular city like the old Jerusalem. This is a different city, where the scripture said the Lord will bring us back into the land. The land gonna be different. The city gonna be different. We seek our city to come. Why? Because the old Jerusalem was destroyed.
 
 
-**[Isaiah 51:3](/bible/isaiah/51#v3)**  *[[1:04:06](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3846s)]*
+**[Isaiah 51:3](/bible/isaiah/51#v3)**  *[[1:04:40](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3880s)]*
 
 > <sup>[3](/bible/isaiah/51#v3)</sup> For the Lord shall comfort Zion: he will comfort all her waste places; and he will make her wilderness like Eden, and her desert like the garden of the Lord; joy and gladness shall be found therein, thanksgiving, and the voice of melody.
 
@@ -190,7 +190,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - and he will make her wilderness like Eden: He's gonna make the land of Israel, the land of Zion, going to be like the garden of Eden, because the land of Zion is the garden of Eden. The land gonna be different. The Lord is gonna comfort that land and beautify that land.
 
 
-**[Hebrews 11:14](/bible/hebrews/11#v14)**  *[[1:06:39](https://www.youtube.com/watch?v=ul23BlPjHQM&t=3999s)]*
+**[Hebrews 11:14](/bible/hebrews/11#v14)**  *[[1:06:49](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4009s)]*
 
 > <sup>[14](/bible/hebrews/11#v14)</sup> For they that say such things declare plainly that they seek a country.
 
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - declare plainly that they seek a country: We must declare this plainly. Why are you keeping these commandments? Because I want God to have mercy upon me and put me back in my own land and beautify my land. We got to speak plainly that we seek a country.
 
 
-**[Revelation 21:1-2](/bible/revelation/21#v1)**  *[[1:10:20](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4220s)]*
+**[Revelation 21:1-2](/bible/revelation/21#v1)**  *[[1:10:43](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4243s)]*
 
 > <sup>[1](/bible/revelation/21#v1)</sup> And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.
 >
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - coming down from God out of heaven: So this new city that going to be set up on the earth is going to be coming down from God. It's a heavenly city. It's gonna be coming down from God to earth. That's how beautiful the place is gonna be.
 
 
-**[Hebrews 11:16](/bible/hebrews/11#v16)**  *[[1:11:30](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4290s)]*
+**[Hebrews 11:16](/bible/hebrews/11#v16)**  *[[1:12:02](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4322s)]*
 
 > <sup>[16](/bible/hebrews/11#v16)</sup> But now they desire a better country, that is, an heavenly: wherefore God is not ashamed to be called their God: for he hath prepared for them a city.
 
@@ -227,14 +227,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - for he hath prepared for them a city: So you all understand that there is a city prepared for us, that are going to be coming down on this earth. That's gonna manifest itself when Christ returned.
 
 
-**[Acts 13:32](/bible/acts/13#v32)**  *[[1:13:15](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4395s)]*
+**[Acts 13:32](/bible/acts/13#v32)**  *[[1:14:10](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4450s)]*
 
 > <sup>[32](/bible/acts/13#v32)</sup> And we declare unto you glad tidings, how that the promise which was made unto the fathers,
 
 - And we declare unto you glad tidings, how that the promise which was made unto the fathers: What promise was made unto the fathers that God fulfilled to the children? It's not just that he gonna multiply his seed. The promise was that in thy seed all the nation of the earth shall be blessed.
 
 
-**[Acts 3:25-26](/bible/acts/3#v25)**  *[[1:15:28](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4528s)]*
+**[Acts 3:25-26](/bible/acts/3#v25)**  *[[1:16:13](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4573s)]*
 
 > <sup>[25](/bible/acts/3#v25)</sup> Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - in turning away every one of you from his iniquities: So the blessings is you being turned away from your sins. Israel that is scattered throughout the four corners of the earth being able to change and repent, that's what the blessings is.
 
 
-**[Acts 13:33-39](/bible/acts/13#v33)**  *[[1:18:24](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4704s)]*
+**[Acts 13:33-39](/bible/acts/13#v33)**  *[[1:18:40](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4720s)]*
 
 > <sup>[33](/bible/acts/13#v33)</sup> God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - from which ye could not be justified by the law of Moses: Broke the Sabbath your whole life before learning this truth? Everybody in here. Let's read the law concerning that.
 
 
-**[Numbers 15:29-31](/bible/numbers/15#v29)**  *[[1:22:34](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4954s)]*
+**[Numbers 15:29-31](/bible/numbers/15#v29)**  *[[1:22:52](https://www.youtube.com/watch?v=ul23BlPjHQM&t=4972s)]*
 
 > <sup>[29](/bible/numbers/15#v29)</sup> Ye shall have one law for him that sinneth through ignorance, both for him that is born among the children of Israel, and for the stranger that sojourneth among them.
 
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - that soul shall utterly be cut off: That soul should be killed. That's how it was done under Moses. A lot of you Christians like to run around talking about, I'm under the blood of Jesus, I'm under grace, so I could keep sinning, because Jesus Christ came and died for my sins, so I could stay in the midst of sin. Let's see what the scripture says.
 
 
-**[Hebrews 10:28-29](/bible/hebrews/10#v28)**  *[[1:24:26](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5066s)]*
+**[Hebrews 10:28-29](/bible/hebrews/10#v28)**  *[[1:25:00](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5100s)]*
 
 > <sup>[28](/bible/hebrews/10#v28)</sup> He that despised Moses’ law died without mercy under two or three witnesses:
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - who hath trodden under foot the Son of God: You talking about Jesus is love, Jesus is mercy, mercy, mercy, and you stay in the midst of your sin. He gave you mercy to get yourself right, to get yourself together, and you never did. You say we under grace, and you didn't use that grace period to fix yourself. And that punishment is talking about, yo, you're gonna be burning eternal fire and flames.
 
 
-**[Numbers 15:32-35](/bible/numbers/15#v32)**  *[[1:27:01](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5221s)]*
+**[Numbers 15:32-35](/bible/numbers/15#v32)**  *[[1:27:20](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5240s)]*
 
 > <sup>[32](/bible/numbers/15#v32)</sup> And while the children of Israel were in the wilderness, they found a man that gathered sticks upon the sabbath day.
 >
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - The man shall be surely put to death: Under the law of Moses, if he was a homosexual, can you repent? Was there any bullock or anything like that you could give to the priest to repent? No. But under Christ you could repent of that.
 
 
-**[Deuteronomy 23:17](/bible/deuteronomy/23#v17)**  *[[1:29:50](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5390s)]*
+**[Deuteronomy 23:17](/bible/deuteronomy/23#v17)**  *[[1:30:00](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5400s)]*
 
 > <sup>[17](/bible/deuteronomy/23#v17)</sup> There shall be no whore of the daughters of Israel, nor a sodomite of the sons of Israel.
 
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - nor a sodomite of the sons of Israel: Meaning homosexuals. A fish, that's what we call them in the islands. The Bible said there should not be a sodomite amongst us. We all know what a sodomite is. A sodomite is a man that deal with men. The law was no forgiveness for that. You did that, the law is that you should be put to death.
 
 
-**[Deuteronomy 22:13-14](/bible/deuteronomy/22#v13)**  *[[1:30:53](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5453s)]*
+**[Deuteronomy 22:13-14](/bible/deuteronomy/22#v13)**  *[[1:31:34](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5494s)]*
 
 > <sup>[13](/bible/deuteronomy/22#v13)</sup> If any man take a wife, and go in unto her, and hate her,
 
@@ -339,7 +339,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - I found her not a maid: She was not a virgin. Somebody been there, or multiple people. There's a lot of stuff there, but I'm not going to go over it today. I gotta touch on a topic dealing with peer bonding. Sisters deal with this man, that man, different men. When they come to the truth, it's hard for them to become one with the man. It's something different with sisters when you deal with multiple men. That's why Christ came and died. He came and died so y'all could repent.
 
 
-**[Deuteronomy 22:20-22](/bible/deuteronomy/22#v20)**  *[[1:33:50](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5630s)]*
+**[Deuteronomy 22:20-22](/bible/deuteronomy/22#v20)**  *[[1:34:31](https://www.youtube.com/watch?v=ul23BlPjHQM&t=5671s)]*
 
 > <sup>[20](/bible/deuteronomy/22#v20)</sup> But if this thing be true, and the tokens of virginity be not found for the damsel:
 
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - If a man be found lying with a woman married to an husband, then they shall both of them die: You all see that, both of them was put to death. The Bible says you're supposed to be put to death for that. Is no repentance if you sleep with a man's wife.
 
 
-**[John 8:3-11](/bible/john/8#v3)**  *[[1:41:43](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6103s)]*
+**[John 8:3-11](/bible/john/8#v3)**  *[[1:42:52](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6172s)]*
 
 > <sup>[3](/bible/john/8#v3)</sup> And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst,
 >
@@ -385,9 +385,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - go, and sin no more: Under the old covenant most young women was virgins. Today you rarely find a virgin. When you all hear sisters talking like that, they have not repented. You come into the truth and you have not repented as yet.
 
 
-*[[1:48:40](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6520s)]* Who inside here used to worship white Jesus? So we all, one point of time, used to worship the image of the beast, which is the white image of Christ. But when you read Exodus 20, I'm gonna show you all what law you break when you worship that image. When you break that law and you're worshiping white Jesus, there's no forgiveness for that. Because of Christ you are able to repent today.
+*[[1:49:22](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6562s)]* Who inside here used to worship white Jesus? So we all, one point of time, used to worship the image of the beast, which is the white image of Christ. But when you read Exodus 20, I'm gonna show you all what law you break when you worship that image. When you break that law and you're worshiping white Jesus, there's no forgiveness for that. Because of Christ you are able to repent today.
 
-**[Exodus 20:2-3](/bible/exodus/20#v2)**  *[[1:49:36](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6576s)]*
+**[Exodus 20:2-3](/bible/exodus/20#v2)**  *[[1:50:10](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6610s)]*
 
 > <sup>[2](/bible/exodus/20#v2)</sup> I am the Lord thy God, which have brought thee out of the land of Egypt, out of the house of bondage.
 >
@@ -396,7 +396,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - Thou shalt have no other gods before me: When you worship that white image of Christ, you are worshiping another god. You're worshiping the white man as God and saviour.
 
 
-**[Leviticus 23:26-27](/bible/leviticus/23#v26)**  *[[1:50:21](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6621s)]*
+**[Leviticus 23:26-27](/bible/leviticus/23#v26)**  *[[1:50:49](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6649s)]*
 
 > <sup>[26](/bible/leviticus/23#v26)</sup> And the Lord spake unto Moses, saying,
 >
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - there shall be a day of atonement: What is the definition of atonement? A lot of you all used to commit adultery. A lot of you all used to worship the white image of Christ. Some of you all probably used to be homosexuals.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:51:25](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6685s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:51:56](https://www.youtube.com/watch?v=ul23BlPjHQM&t=6716s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - And such were some of you: The people in the church of Corinth, some of them was extortioners, some of them was effeminate. You had brothers that used to be thieves that was in the church of Corinth. You had brothers that used to be homosexuals that was in the church of Corinth. But guess what, they changed and they repented and they stopped doing that. That's the key thing. The key thing is change, brothers. The key thing is repentance, sisters. Once you wake up, once you come to this truth that you an Israelite, you must change. You must change.
 
 
-*[[1:58:48](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7128s)]* So it's basically going into forgiveness, forgiveness of sins. That's what atonement is. It's you asking for forgiveness for your sins, or you're confessing your sin and you're forsaking it. The way how we did atonement back then, we used to do animal sacrifice. Should we do sacrifice today? Who is that sacrifice? Christ is that sacrifice. What scripture prove that? Hebrews 10 prove that Christ is that sacrifice.
+*[[1:59:00](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7140s)]* So it's basically going into forgiveness, forgiveness of sins. That's what atonement is. It's you asking for forgiveness for your sins, or you're confessing your sin and you're forsaking it. The way how we did atonement back then, we used to do animal sacrifice. Should we do sacrifice today? Who is that sacrifice? Christ is that sacrifice. What scripture prove that? Hebrews 10 prove that Christ is that sacrifice.
 
 **[Romans 5:11](/bible/romans/5#v11)**  *[[2:00:04](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7204s)]*
 
@@ -439,7 +439,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - by whom we have now received the atonement: So we receive atonement through Christ. Christ, he's the way. He became that sacrifice that we used to sacrifice for the atonement.
 
 
-**[Hebrews 2:16-18](/bible/hebrews/2#v16)**  *[[2:00:04](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7204s)]*
+**[Hebrews 2:16-18](/bible/hebrews/2#v16)**  *[[2:00:47](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7247s)]*
 
 > <sup>[16](/bible/hebrews/2#v16)</sup> For verily he took not on him the nature of angels; but he took on him the seed of Abraham.
 >
@@ -462,7 +462,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - For in that he himself hath suffered being tempted: So Christ was tempted and he suffered it. His temptation was on another level than what you all be going through. Brothers, we got to keep fighting, man. Sisters be with us for four years. After five years, that's when they start losing it. They become desperate and they go back and deal with their ex. They think Christ didn't understand what they're going through.
 
 
-**[Hebrews 9:11-12](/bible/hebrews/9#v11)**  *[[2:11:25](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7885s)]*
+**[Hebrews 9:11-12](/bible/hebrews/9#v11)**  *[[2:11:39](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7899s)]*
 
 > <sup>[11](/bible/hebrews/9#v11)</sup> But Christ being come an high priest of good things to come, by a greater and more perfect tabernacle, not made with hands, that is to say, not of this building;
 
@@ -477,7 +477,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - having obtained eternal redemption for us: We have obtained eternal redemption for us.
 
 
-**[1 John 2:1-2](/bible/1-john/2#v1)**  *[[2:12:59](https://www.youtube.com/watch?v=ul23BlPjHQM&t=7979s)]*
+**[1 John 2:1-2](/bible/1-john/2#v1)**  *[[2:13:54](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8034s)]*
 
 > <sup>[1](/bible/1-john/2#v1)</sup> My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous:
 
@@ -496,7 +496,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - but also for the sins of the whole world: Also for the sin of all 12 tribes. That's what they mean by the whole world, the whole 12 tribes.
 
 
-**[Matthew 6:14-15](/bible/matthew/6#v14)**  *[[2:18:27](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8307s)]*
+**[Matthew 6:14-15](/bible/matthew/6#v14)**  *[[2:19:02](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8342s)]*
 
 > <sup>[14](/bible/matthew/6#v14)</sup> For if ye forgive men their trespasses, your heavenly Father will also forgive you:
 
@@ -507,7 +507,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - neither will your Father forgive your trespasses: So the Most High would not forgive you if you don't forgive your brother. When it comes to forgiveness, man, sometimes it'd be hard. The Lord will try every last one of you brothers and sisters. You're gonna be tried. People going to do stuff to get you on your nerve. People going to lie on you.
 
 
-**[Sirach 28:2](/bible/sirach/28#v2)**  *[[2:20:28](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8428s)]*
+**[Sirach 28:2](/bible/sirach/28#v2)**  *[[2:21:13](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8473s)]*
 
 > <sup>[2](/bible/sirach/28#v2)</sup> Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest.
 
@@ -516,7 +516,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - so shall thy sins also be forgiven when thou prayest: If you are carrying anything towards any brother or any sister, guess what, the Lord is not going to forgive you, because you do not want to forgive your brother or your sister for whatever hurt they did to you. So the Bible says you must forgive your neighbor or your brother for the hurt that they have done unto you, and so when you pray, God is going to forgive you.
 
 
-**[Luke 17:3](/bible/luke/17#v3)**  *[[2:22:05](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8525s)]*
+**[Luke 17:3](/bible/luke/17#v3)**  *[[2:22:42](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8562s)]*
 
 > <sup>[3](/bible/luke/17#v3)</sup> Take heed to yourselves: If thy brother trespass against thee, rebuke him; and if he repent, forgive him.
 
@@ -529,7 +529,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 
 *[[2:25:06](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8706s)]* **In The News: A movie clip, played to show how brothers handle beef: "If you're so hot on discipline, god damn it, start by accepting mine, because contrary to popular opinion, I am the head in charge."** — This is how we supposed to handle beef, problems with each other. What I like about this is that he checked his brother, like, man, I'm the head in charge. I'm the principal, you're the teacher, you better listen. He had to check him. You could tell he's upset. He was like, you can't believe this dude just talk to me like that. But then, yo man, let's go get something to eat. You think you bad, huh? They could laugh it off and they go and they sit and they eat, and it's like nothing. That's how you gain your brother. You might be in your feelings a little. You laugh, whatever, you shake it off and you keep it moving. So the key thing is to gain your brother.
 
-**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[2:27:28](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8848s)]*
+**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[2:27:54](https://www.youtube.com/watch?v=ul23BlPjHQM&t=8874s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -550,11 +550,11 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts", "repentance", "sabba
 - let him be unto thee as an heathen man and a publican: It mean you don't mess with him no more. No forgiveness for that dude. Don't deal with him. Put him out the church and don't mess with him. Do we mess with heathens? Do we mess with publicans? No. So that brother that don't want to repent, you treat him as a heathen, as a publican.
 
 
-*[[2:34:42](https://www.youtube.com/watch?v=ul23BlPjHQM&t=9282s)]* So if your brother trespass against thee, the Bible says to rebuke him. Matthew 18 show you, if he don't repent, it says let him be as a heathen and a publican, meaning you don't forgive him. Somebody come bringing heresies and they did much evil, and you rebuked that person and they yet to repent, then that person is a heathen.
+*[[2:35:41](https://www.youtube.com/watch?v=ul23BlPjHQM&t=9341s)]* So if your brother trespass against thee, the Bible says to rebuke him. Matthew 18 show you, if he don't repent, it says let him be as a heathen and a publican, meaning you don't forgive him. Somebody come bringing heresies and they did much evil, and you rebuked that person and they yet to repent, then that person is a heathen.
 
 ## In Closing
 
-*[[2:36:36](https://www.youtube.com/watch?v=ul23BlPjHQM&t=9396s)]* So you all understand, when it comes to forgiveness, listen, the person must repent. Don't be an idiot. Somebody do some evil, and then you say I forgive you, but the person never acknowledged what they did wrong and never repented of it. I hope you all understand that. So as I said, Lord's will, I'll continue this class Monday night, go some more into atonement. Make sure your mind right. Brothers and sisters, keep enduring and don't give up the fight. Shalom.
+*[[2:36:57](https://www.youtube.com/watch?v=ul23BlPjHQM&t=9417s)]* So you all understand, when it comes to forgiveness, listen, the person must repent. Don't be an idiot. Somebody do some evil, and then you say I forgive you, but the person never acknowledged what they did wrong and never repented of it. I hope you all understand that. So as I said, Lord's will, I'll continue this class Monday night, go some more into atonement. Make sure your mind right. Brothers and sisters, keep enduring and don't give up the fight. Shalom.
 
 ---
 

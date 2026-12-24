@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 
 ## Scriptures Opened
 
-**[Deuteronomy 28:29-30](/bible/deuteronomy/28#v29)**  *[[1:05](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=65s)]*
+**[Deuteronomy 28:29-30](/bible/deuteronomy/28#v29)**  *[[1:57](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=117s)]*
 
 - Some people in America have a lot of money, but the Bible is talking about Israel as a whole, as a group, as a nation. Even during the time of Moses, when he was in Pharaoh's house, Moses was wealthy; you had Israelites that were set as taskmasters in Pharaoh's house who were wealthy, like Korah. 'Thou shalt not prosper in thy ways' is talking about us as a whole, collectively.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - Thou shalt build an house and shalt not dwell therein, plant a vineyard and not gather the grapes: the Bible is talking about our oppression that we would always suffer under. Remember during the time of the Congo under King Leopold II: this is how Belgium became very wealthy, the looted oppression of our people.
 
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[3:47](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=227s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[6:16](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=376s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - Egypt gave Moses fame and fortune; they gave him seats of authority over the other Israelites so that he would turn a blind eye. But Moses in his righteousness still retained right from wrong, and Moses gave up all the wealth that he had.
 
 
-**[Hebrews 11:24-26](/bible/hebrews/11#v24)**  *[[7:47](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=467s)]*
+**[Hebrews 11:24-26](/bible/hebrews/11#v24)**  *[[8:00](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=480s)]*
 
 > <sup>[24](/bible/hebrews/11#v24)</sup> By faith Moses, when he was come to years, refused to be called the son of Pharaoh’s daughter;
 >
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - In America they give certain blacks very good jobs, high positions, and they get paid very, very well, and many of those people turn a blind eye to the injustice they see. That is what it says: a gift destroys the heart.
 
 
-**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[9:46](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=586s)]*
+**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[9:56](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=596s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - Choose none of his ways: we choose his politics, we choose his religion, the way he eats, the food; we want to be just like him. They call it Stockholm Syndrome when you love your captor so much you want to be like them.
 
 
-**[Sirach 35:13](/bible/sirach/35#v13)**  *[[12:35](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=755s)]*
+**[Sirach 35:13](/bible/sirach/35#v13)**  *[[13:31](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=811s)]*
 
 > <sup>[13](/bible/sirach/35#v13)</sup> He will not accept any person against a poor man, but will hear the prayer of the oppressed.
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - The liberal deviseth liberal things: his generosity is still a slap in our face; his generosity is still not true generosity.
 
 
-**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[18:16](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1096s)]*
+**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[18:25](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1105s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - If you speak against it they say you are filled with hatred, you are a hateful person. That's the oppression and perverseness we stay on; it keeps us in sin.
 
 
-**[Psalms 73:8](/bible/psalms/73#v8)**  *[[20:12](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1212s)]*
+**[Psalms 73:8](/bible/psalms/73#v8)**  *[[21:22](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1282s)]*
 
 > <sup>[8](/bible/psalms/73#v8)</sup> They are corrupt, and speak wickedly concerning oppression: they speak loftily.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - **Host:** In Ghana we don't fabricate sophisticated weapons; how come these people get these sophisticated weapons? It comes from the Western world.
 
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[25:09](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1509s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[25:33](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1533s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -169,7 +169,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - On the side of their oppressors there was power: our oppressor has economic power, military power. America has the International Monetary Fund located in Washington DC, the World Bank; America runs these things, and with a touch of a button they can cut you off.
 
 
-**[Revelation 13:17](/bible/revelation/13#v17)**  *[[28:50](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1730s)]*
+**[Revelation 13:17](/bible/revelation/13#v17)**  *[[29:53](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1793s)]*
 
 > <sup>[17](/bible/revelation/13#v17)</sup> And that no man might buy or sell, save he that had the mark, or the name of the beast, or the number of his name.
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - America did that with Russia, America did that with Iraq, America does that with many nations: if you do not do what they say, they cut you off.
 
 
-**[Ezekiel 28:1-7](/bible/ezekiel/28#v1)**  *[[30:50](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1850s)]*
+**[Ezekiel 28:1-7](/bible/ezekiel/28#v1)**  *[[31:05](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=1865s)]*
 
 - This is a parable talking about the white man. Ezekiel went into the Babylonian captivity; Ezekiel was prophesying about Tyre, but the Tyre he is making reference to is a similitude to America and her European allies. Tyre was of the children of Ham; they're not in power today. So what is this talking about prophetically for us?
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
     I have used similitudes by the ministry of the prophets: Tyre is a similitude for America and her European allies.
 
 
-**[Revelation 13:11-18](/bible/revelation/13#v11)**  *[[49:26](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=2966s)]*
+**[Revelation 13:11-18](/bible/revelation/13#v11)**  *[[50:54](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=3054s)]*
 
 - Another beast coming up out of the earth with two horns like a lamb: the two horns represent republicanism and democracy. Like a lamb, they portray themselves as Christian; they say America is founded on Christian principles. And he spake as a dragon, because the Constitution, the Bill of Rights, freedom of religion and freedom of speech, those principles are not …; they are satanic principles.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 > <sup>[18](/bible/revelation/13#v18)</sup> Here is wisdom. Let him that hath understanding count the number of the beast: for it is the number of a man; and his number is Six hundred threescore and six.
 
 
-**[Revelation 6:12-14](/bible/revelation/6#v12)**  *[[1:06:48](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4008s)]*
+**[Revelation 6:12-14](/bible/revelation/6#v12)**  *[[1:07:26](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4046s)]*
 
 - This number 666 goes back to the other principles we read in the Bible. It represents the white man, not an individual white man but them as a race, a collective, and it represents destruction.
 
@@ -283,7 +283,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - The heaven departed as a scroll: that's when a bomb drops and you see that mushroom cloud.
 
 
-**[Revelation 9:13-16](/bible/revelation/9#v13)**  *[[1:08:38](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4118s)]*
+**[Revelation 9:13-16](/bible/revelation/9#v13)**  *[[1:09:37](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4177s)]*
 
 > <sup>[13](/bible/revelation/9#v13)</sup> And the sixth angel sounded, and I heard a voice from the four horns of the golden altar which is before God,
 >
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - The sixth angel sounding the trumpet represents the second six; it is still destruction.
 
 
-**[Revelation 16:12-13](/bible/revelation/16#v12)**  *[[1:09:42](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4182s)]*
+**[Revelation 16:12-13](/bible/revelation/16#v12)**  *[[1:09:56](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4196s)]*
 
 > <sup>[12](/bible/revelation/16#v12)</sup> And the sixth angel poured out his vial upon the great river Euphrates; and the water thereof was dried up, that the way of the kings of the east might be prepared.
 >
@@ -313,7 +313,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - It's all destruction, because this white man is who 666 represents. It's an allegory that represents him; it's a number of destruction.
 
 
-**[Romans 9:13-22](/bible/romans/9#v13)**  *[[1:10:42](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4242s)]*
+**[Romans 9:13-22](/bible/romans/9#v13)**  *[[1:11:58](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4318s)]*
 
 - Verse 14 is explaining verse 13: he's having mercy on Jacob, and he's not having mercy on Esau.
 
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:20:20](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4820s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:21:29](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=4889s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
@@ -397,7 +397,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 - We look to them for wisdom, we look to them for aid. These people cannot save us; we have to stop depending on these people. That's the gift that's destroying the heart.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:28:24](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=5304s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:29:41](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=5381s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -420,7 +420,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "justice"
 
 ## In Closing
 
-*[[1:30:15](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=5415s)]* These are the things that keep us divided, but the Most High can change all that overnight. Like the seven churches in Asia Minor in the book of Revelation, they had different problems that Christ said don't do before I come and judge you; it's the same thing today. There are several churches scattered around, and the Lord is dealing with all of us, but whatever is wrong with us we have to correct it by his laws. By the time he returns we must get it right. And remember, we love the other Israelite camps, even though they cause problems between us; we love them dearly, we pray for them every day.
+*[[1:30:44](https://www.youtube.com/watch?v=VvIAq83h-Zo&t=5444s)]* These are the things that keep us divided, but the Most High can change all that overnight. Like the seven churches in Asia Minor in the book of Revelation, they had different problems that Christ said don't do before I come and judge you; it's the same thing today. There are several churches scattered around, and the Lord is dealing with all of us, but whatever is wrong with us we have to correct it by his laws. By the time he returns we must get it right. And remember, we love the other Israelite camps, even though they cause problems between us; we love them dearly, we pray for them every day.
 
 ## Announcements & References
 

@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 
 ## Scriptures Opened
 
-**[Psalms 55:20-21](/bible/psalms/55#v20)**  *[[1:31](https://www.youtube.com/watch?v=957zs-EnVQs&t=91s)]*
+**[Psalms 55:20-21](/bible/psalms/55#v20)**  *[[1:53](https://www.youtube.com/watch?v=957zs-EnVQs&t=113s)]*
 
 > <sup>[20](/bible/psalms/55#v20)</sup> He hath put forth his hands against such as be at peace with him: he hath broken his covenant.
 >
@@ -35,7 +35,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - His words were smoother than butter: the white man came with Christianity and taught us that Jesus Christ and God were white people, that the Israelites were white, and that God loves us all, while he was reaping the benefits of our lands.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[4:56](https://www.youtube.com/watch?v=957zs-EnVQs&t=296s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[5:41](https://www.youtube.com/watch?v=957zs-EnVQs&t=341s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - Write it down: Genesis chapter 2 verse 7 proves the first man Adam was a black man.
 
 
-**[Job 30:30](/bible/job/30#v30)**  *[[6:02](https://www.youtube.com/watch?v=957zs-EnVQs&t=362s)]*
+**[Job 30:30](/bible/job/30#v30)**  *[[6:36](https://www.youtube.com/watch?v=957zs-EnVQs&t=396s)]*
 
 > <sup>[30](/bible/job/30#v30)</sup> My skin is black upon me, and my bones are burned with heat.
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - He says my skin is black because his skin was different shades of dark brown.
 
 
-**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[7:16](https://www.youtube.com/watch?v=957zs-EnVQs&t=436s)]*
+**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[7:39](https://www.youtube.com/watch?v=957zs-EnVQs&t=459s)]*
 
 > <sup>[5](/bible/song-of-solomon/1#v5)</sup> I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
 
@@ -64,14 +64,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - So far: Adam was a black man, Job was a black man, King Solomon was a black man.
 
 
-**[Jeremiah 8:21](/bible/jeremiah/8#v21)**  *[[8:24](https://www.youtube.com/watch?v=957zs-EnVQs&t=504s)]*
+**[Jeremiah 8:21](/bible/jeremiah/8#v21)**  *[[8:34](https://www.youtube.com/watch?v=957zs-EnVQs&t=514s)]*
 
 > <sup>[21](/bible/jeremiah/8#v21)</sup> For the hurt of the daughter of my people am I hurt; I am black; astonishment hath taken hold on me.
 
 - Jeremiah said "I am black." All your life you watch these Christian programs of white people portraying themselves as Adam, as Job, as King Solomon, as Jeremiah and Eve: all lies.
 
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[8:24](https://www.youtube.com/watch?v=957zs-EnVQs&t=504s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[9:18](https://www.youtube.com/watch?v=957zs-EnVQs&t=558s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - Their visage is blacker than a coal: their faces are blacker than a coal.
 
 
-**[Ezekiel 1:13](/bible/ezekiel/1#v13)**  *[[9:40](https://www.youtube.com/watch?v=957zs-EnVQs&t=580s)]*
+**[Ezekiel 1:13](/bible/ezekiel/1#v13)**  *[[10:17](https://www.youtube.com/watch?v=957zs-EnVQs&t=617s)]*
 
 > <sup>[13](/bible/ezekiel/1#v13)</sup> As for the likeness of the living creatures, their appearance was like burning coals of fire, and like the appearance of lamps: it went up and down among the living creatures; and the fire was bright, and out of the fire went forth lightning.
 
@@ -89,14 +89,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - Your preachers never taught you that; this is how Europeans dominate the world, because of the Christian lies. The Bible says the angels are blacker than a coal.
 
 
-**[Revelation 1:1](/bible/revelation/1#v1)**  *[[10:47](https://www.youtube.com/watch?v=957zs-EnVQs&t=647s)]*
+**[Revelation 1:1](/bible/revelation/1#v1)**  *[[11:41](https://www.youtube.com/watch?v=957zs-EnVQs&t=701s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
 - Revelation means the revealing: the revealing of Jesus Christ.
 
 
-**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[12:01](https://www.youtube.com/watch?v=957zs-EnVQs&t=721s)]*
+**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[12:09](https://www.youtube.com/watch?v=957zs-EnVQs&t=729s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 >
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
     Prophesied about Messiah: his eyes shall be red with wine.
 
 
-**[Daniel 10:5-6](/bible/daniel/10#v5)**  *[[14:15](https://www.youtube.com/watch?v=957zs-EnVQs&t=855s)]*
+**[Daniel 10:5-6](/bible/daniel/10#v5)**  *[[14:39](https://www.youtube.com/watch?v=957zs-EnVQs&t=879s)]*
 
 > <sup>[5](/bible/daniel/10#v5)</sup> Then I lifted up mine eyes, and looked, and behold a certain man clothed in linen, whose loins were girded with fine gold of Uphaz:
 >
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - Polished brass signifies brass burned in the furnace, so Daniel 10:5-6 describes Jesus Christ being so dark the color of his arms and feet was like he was burned in a furnace.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[15:17](https://www.youtube.com/watch?v=957zs-EnVQs&t=917s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[16:31](https://www.youtube.com/watch?v=957zs-EnVQs&t=991s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - Simeon was called black because he came from the area of the Niger River. Your ministers never expounded on that; they are busy taking your money.
 
 
-**[Zephaniah 3:10](/bible/zephaniah/3#v10)**  *[[16:28](https://www.youtube.com/watch?v=957zs-EnVQs&t=988s)]*
+**[Zephaniah 3:10](/bible/zephaniah/3#v10)**  *[[17:17](https://www.youtube.com/watch?v=957zs-EnVQs&t=1037s)]*
 
 > <sup>[10](/bible/zephaniah/3#v10)</sup> From beyond the rivers of Ethiopia my suppliants, even the daughter of my dispersed, shall bring mine offering.
 
@@ -148,7 +148,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - I challenge your Christian pastors, your reverends, your popes, your imams: prove to me the Israelites are white in the Bible, that Jesus is a white man, that the angels are white. You can't prove nothing.
 
 
-**[Zephaniah 3:13](/bible/zephaniah/3#v13)**  *[[20:36](https://www.youtube.com/watch?v=957zs-EnVQs&t=1236s)]*
+**[Zephaniah 3:13](/bible/zephaniah/3#v13)**  *[[21:15](https://www.youtube.com/watch?v=957zs-EnVQs&t=1275s)]*
 
 > <sup>[13](/bible/zephaniah/3#v13)</sup> The remnant of Israel shall not do iniquity, nor speak lies; neither shall a deceitful tongue be found in their mouth: for they shall feed and lie down, and none shall make them afraid.
 
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - We are not African; we are the Israelites who fled into Africa.
 
 
-**[Luke 21:20-22](/bible/luke/21#v20)**  *[[22:37](https://www.youtube.com/watch?v=957zs-EnVQs&t=1357s)]*
+**[Luke 21:20-22](/bible/luke/21#v20)**  *[[23:37](https://www.youtube.com/watch?v=957zs-EnVQs&t=1417s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 >
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 - Jerusalem compassed with armies means the Roman armies, in 70 AD. The mountains they fled to when Rome came against us were the mountains of Africa.
 
 
-**[Matthew 2:13](/bible/matthew/2#v13)**  *[[23:43](https://www.youtube.com/watch?v=957zs-EnVQs&t=1423s)]*
+**[Matthew 2:13](/bible/matthew/2#v13)**  *[[24:18](https://www.youtube.com/watch?v=957zs-EnVQs&t=1458s)]*
 
 > <sup>[13](/bible/matthew/2#v13)</sup> And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "christ", "deceit", "nati
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[24:48](https://www.youtube.com/watch?v=957zs-EnVQs&t=1488s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[25:46](https://www.youtube.com/watch?v=957zs-EnVQs&t=1546s)]*
 
 > In the year of 65 BC the Roman armies under general Pompey captured Jerusalem. In 70 AD general Vespasian and his son Titus put an end to the Jewish state with great slaughter. During the period of the military governors of Palestine many outrages and atrocities were committed against the residue of the people. During the period from Pompey to Julius it has been estimated that over 1 million Jews fled into Africa, fleeing from Roman persecution and slavery. The slave markets were full of black Jewish slaves.
 
@@ -190,7 +190,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[24:48](htt
 </div>
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[26:52](https://www.youtube.com/watch?v=957zs-EnVQs&t=1612s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[27:40](https://www.youtube.com/watch?v=957zs-EnVQs&t=1660s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
@@ -199,7 +199,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[24:48](htt
 - They began calling themselves Cameroonians, Nigerians, Ghanaians, Ashanti, Sierra Leoneans, Congolese. This is the history you've never been told.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[27:56](https://www.youtube.com/watch?v=957zs-EnVQs&t=1676s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[28:45](https://www.youtube.com/watch?v=957zs-EnVQs&t=1725s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
@@ -208,7 +208,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[24:48](htt
 - What makes us lost: when we were enslaved and colonized we lost our identity, our heritage, our culture, and now we go under new names: Sierra Leoneans, Ghanaians, Congolese, African Americans, Haitians, Jamaicans, Trinidadians.
 
 
-**[John 3:14-16](/bible/john/3#v14)**  *[[29:01](https://www.youtube.com/watch?v=957zs-EnVQs&t=1741s)]*
+**[John 3:14-16](/bible/john/3#v14)**  *[[30:47](https://www.youtube.com/watch?v=957zs-EnVQs&t=1847s)]*
 
 > <sup>[14](/bible/john/3#v14)</sup> And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up:
 >
@@ -223,7 +223,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[24:48](htt
 - Christmas is of the devil; God says learn not the way of the heathen. You have to come out of those Christian lies.
 
 
-**[Acts 5:30-31](/bible/acts/5#v30)**  *[[32:01](https://www.youtube.com/watch?v=957zs-EnVQs&t=1921s)]*
+**[Acts 5:30-31](/bible/acts/5#v30)**  *[[32:21](https://www.youtube.com/watch?v=957zs-EnVQs&t=1941s)]*
 
 > <sup>[30](/bible/acts/5#v30)</sup> The God of our fathers raised up Jesus, whom ye slew and hanged on a tree.
 >
@@ -247,7 +247,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[24:48](htt
 - Moses' hand turned leprous as snow and then turned again as his other flesh. This proves Moses could not have been a white man; Moses was a black man.
 
 
-**[Numbers 12:10-12](/bible/numbers/12#v10)**  *[[36:03](https://www.youtube.com/watch?v=957zs-EnVQs&t=2163s)]*
+**[Numbers 12:10-12](/bible/numbers/12#v10)**  *[[36:38](https://www.youtube.com/watch?v=957zs-EnVQs&t=2198s)]*
 
 > <sup>[10](/bible/numbers/12#v10)</sup> And the cloud departed from off the tabernacle; and, behold, Miriam became leprous, white as snow: and Aaron looked upon Miriam, and, behold, she was leprous.
 >
@@ -260,7 +260,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph Windsor, p. 84  *[[24:48](htt
 - Miriam looked dead when the brown pigmentation was taken from her. Moses, his brother Aaron and his sister Miriam were black people; all of the Israelites are black people.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[46:05](https://www.youtube.com/watch?v=957zs-EnVQs&t=2765s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[36:38](https://www.youtube.com/watch?v=957zs-EnVQs&t=2198s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 

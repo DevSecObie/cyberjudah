@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 
 ## Introduction
 
-*[[2:43](https://www.youtube.com/watch?v=3jWshNfeTP4&t=163s)]* Shalom, family. Happy Sabbath. Today's class is Romans 11. I'm going over Romans 11 because maybe about a month or two ago I said I was going to go through it. I'm going to read chapter 10. We're going to read the whole of 10 before, but I don't want to go through each precept, because it's going to go too far into the class.
+*[[3:32](https://www.youtube.com/watch?v=3jWshNfeTP4&t=212s)]* Shalom, family. Happy Sabbath. Today's class is Romans 11. I'm going over Romans 11 because maybe about a month or two ago I said I was going to go through it. I'm going to read chapter 10. We're going to read the whole of 10 before, but I don't want to go through each precept, because it's going to go too far into the class.
 
 ## Scriptures Opened
 
-**[Acts 18:1-2](/bible/acts/18#v1)**  *[[4:56](https://www.youtube.com/watch?v=3jWshNfeTP4&t=296s)]*
+**[Acts 18:1-2](/bible/acts/18#v1)**  *[[5:32](https://www.youtube.com/watch?v=3jWshNfeTP4&t=332s)]*
 
 > <sup>[1](/bible/acts/18#v1)</sup> After these things Paul departed from Athens, and came to Corinth;
 >
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - Because that Claudius had commanded all Jews to depart from Rome: So this is Claudius Caesar. So during the time of Claudius Caesar there was a persecution against the Jews, against the Israelites. They were actually dipping us in tar and light us on fires and using us as lampposts to light the way into the city. The persecution against us, and it was against the believing Israelites, and when I say believing, unto those that believed on Christ.
 
 
-**[Romans 10:1-4](/bible/romans/10#v1)**  *[[6:35](https://www.youtube.com/watch?v=3jWshNfeTP4&t=395s)]*
+**[Romans 10:1-4](/bible/romans/10#v1)**  *[[7:18](https://www.youtube.com/watch?v=3jWshNfeTP4&t=438s)]*
 
 > <sup>[1](/bible/romans/10#v1)</sup> Brethren, my heart’s desire and prayer to God for Israel is, that they might be saved.
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - For Christ is the end of the law for righteousness: The end of the law is the end of the sacrificial law, where Christ came to end of sacrificing.
 
 
-**[Romans 10:5-8](/bible/romans/10#v5)**  *[[9:38](https://www.youtube.com/watch?v=3jWshNfeTP4&t=578s)]*
+**[Romans 10:5-8](/bible/romans/10#v5)**  *[[9:57](https://www.youtube.com/watch?v=3jWshNfeTP4&t=597s)]*
 
 > <sup>[5](/bible/romans/10#v5)</sup> For Moses describeth the righteousness which is of the law, That the man which doeth those things shall live by them.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - The word is nigh thee, even in thy mouth, and in thy heart: He says this was preached to you, understood it. So don't get fooled. Don't let no man think he's gonna bring him to you. No, no, no. Instead, the word is being preached, it's nigh in you. It's going to click, it's going to make sense.
 
 
-**[Romans 10:12-13](/bible/romans/10#v12)**  *[[15:36](https://www.youtube.com/watch?v=3jWshNfeTP4&t=936s)]*
+**[Romans 10:12-13](/bible/romans/10#v12)**  *[[17:11](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1031s)]*
 
 > <sup>[12](/bible/romans/10#v12)</sup> For there is no difference between the Jew and the Greek: for the same Lord over all is rich unto all that call upon him.
 
@@ -83,14 +83,14 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     There's no respect of a person with God. Some are going to die with the law, some are going to die outside of the law, but whosoever calleth in the name of the Lord, that one, Jew or Greek, can be saved.
 
 
-**[Romans 10:15](/bible/romans/10#v15)**  *[[17:58](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1078s)]*
+**[Romans 10:15](/bible/romans/10#v15)**  *[[18:11](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1091s)]*
 
 > <sup>[15](/bible/romans/10#v15)</sup> And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!
 
 - How beautiful are the feet of them that preach the gospel of peace: The gospel of peace was a gospel to bring northern and southern kingdom back together. That's the gospel: preach peace. And that gospel is Christ, because the Old Testament sacrificial law would have always kept us divided, because they moved away from God. They didn't circumcise on the eighth day, there was no hope for you then. You didn't come back three times a year, there was no chance for you then. So that gospel of peace was Christ coming back, you hearing the word if you were scattered and you repented. You know who that is for today? That's all of us, everybody else who came to this truth in their life, meaning you lived as a Gentile first.
 
 
-**[Romans 10:18-19](/bible/romans/10#v18)**  *[[19:42](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1182s)]*
+**[Romans 10:18-19](/bible/romans/10#v18)**  *[[20:12](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1212s)]*
 
 > <sup>[18](/bible/romans/10#v18)</sup> But I say, Have they not heard? Yes verily, their sound went into all the earth, and their words unto the ends of the world.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     What they were blinded for was the second part. That was the mystery spoken about in Colossians, that these men could be grafted back in, and that's what we're going to get to in Romans 11 eventually, that they could be grafted in. Some of them understood, but many of them couldn't connect the dots, and that's that blinding.
 
 
-**[Romans 10:20-21](/bible/romans/10#v20)**  *[[27:10](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1630s)]*
+**[Romans 10:20-21](/bible/romans/10#v20)**  *[[27:31](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1651s)]*
 
 > <sup>[20](/bible/romans/10#v20)</sup> But Esaias is very bold, and saith, I was found of them that sought me not; I was made manifest unto them that asked not after me.
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - All day long I have stretched forth my hands unto a disobedient and gainsaying people: We find every reason not to keep the commandments. We're rebellious people. But even in all that rebellion, God still chose us. Time and time again the Lord has been merciful to us in all our sins, all our impurities, all our imperfections. We're just a wicked people, man. We do not like to hear the law of the Lord.
 
 
-**[Romans 11:1-4](/bible/romans/11#v1)**  *[[32:58](https://www.youtube.com/watch?v=3jWshNfeTP4&t=1978s)]*
+**[Romans 11:1-4](/bible/romans/11#v1)**  *[[33:33](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2013s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - I have reserved to myself seven thousand men: He said, even though they're trying to destroy you, I have men reserved. The whole point I want to get behind it is, there is always going to be a remnant of people. That's why this earth is standing today, because there's a remnant of us on this earth. And that's always been the case with God from the beginning. In destroying the earth he had a remnant with Noah. In these last days, when he destroys earth, there'll be a remnant again, that is going to be the obedient ones, that's going to repent from their ways.
 
 
-**[Romans 11:5-6](/bible/romans/11#v5)**  *[[35:24](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2124s)]*
+**[Romans 11:5-6](/bible/romans/11#v5)**  *[[36:10](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2170s)]*
 
 > <sup>[5](/bible/romans/11#v5)</sup> Even so then at this present time also there is a remnant according to the election of grace.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - And if by grace, then is it no more of works: If by grace, that the remnant's here, then it is no more of works. The works are talking about the sacrificial law. If it's of grace, then it's no more sacrificing. We're here of grace.
 
 
-**[Romans 9:31-33](/bible/romans/9#v31)**  *[[37:19](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2239s)]*
+**[Romans 9:31-33](/bible/romans/9#v31)**  *[[37:55](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2275s)]*
 
 > <sup>[31](/bible/romans/9#v31)</sup> But Israel, which followed after the law of righteousness, hath not attained to the law of righteousness.
 
@@ -183,14 +183,14 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - Whosoever believeth on him shall not be ashamed: So Christ became that stumbling stone to a lot of our people, because they couldn't believe that this man is the Messiah, that this man was going to be the keys to the kingdom of heaven, that this man is sent of God. And they stumbled in what? Faith. And faith coming by hearing, and hearing by the word of God, and the word of God is who? I'm gonna put my words in the prophet's mouth and record it, and I'm gonna leave it here to comfort you.
 
 
-**[Hebrews 9:14](/bible/hebrews/9#v14)**  *[[46:51](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2811s)]*
+**[Hebrews 9:14](/bible/hebrews/9#v14)**  *[[46:40](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2800s)]*
 
 > <sup>[14](/bible/hebrews/9#v14)</sup> How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?
 
 - Purge your conscience from dead works to serve the living God: The dead works were the sacrifice. It purged your conscience from dead works. Christ is the way. For those that weren't purged from that and still believe you need to sacrifice, there was a day of reckoning that was going to come, and there was severity for not believing on him, and it was a blessing to others for you not listening or you not believing.
 
 
-**[Hebrews 6:1-2](/bible/hebrews/6#v1)**  *[[49:28](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2968s)]*
+**[Hebrews 6:1-2](/bible/hebrews/6#v1)**  *[[49:42](https://www.youtube.com/watch?v=3jWshNfeTP4&t=2982s)]*
 
 > <sup>[1](/bible/hebrews/6#v1)</sup> Therefore leaving the principles of the doctrine of Christ, let us go on unto perfection; not laying again the foundation of repentance from dead works, and of faith toward God,
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 > <sup>[2](/bible/hebrews/6#v2)</sup> Of the doctrine of baptisms, and of laying on of hands, and of resurrection of the dead, and of eternal judgment.
 
 
-**[Romans 11:7](/bible/romans/11#v7)**  *[[52:57](https://www.youtube.com/watch?v=3jWshNfeTP4&t=3177s)]*
+**[Romans 11:7](/bible/romans/11#v7)**  *[[53:44](https://www.youtube.com/watch?v=3jWshNfeTP4&t=3224s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     He said these are those elect, and the rest were blinded. God closed their eyes of understanding. Here's one thing: they couldn't understand that northern kingdom could be saved. God blinded them from understanding it.
 
 
-**[Romans 11:8-10](/bible/romans/11#v8)**  *[[56:39](https://www.youtube.com/watch?v=3jWshNfeTP4&t=3399s)]*
+**[Romans 11:8-10](/bible/romans/11#v8)**  *[[57:28](https://www.youtube.com/watch?v=3jWshNfeTP4&t=3448s)]*
 
 > <sup>[8](/bible/romans/11#v8)</sup> (According as it is written, God hath given them the spirit of slumber, eyes that they should not see, and ears that they should not hear;) unto this day.
 >
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 > <sup>[10](/bible/romans/11#v10)</sup> Let their eyes be darkened, that they may not see, and bow down their back alway.
 
 
-**[Romans 11:11-12](/bible/romans/11#v11)**  *[[1:01:21](https://www.youtube.com/watch?v=3jWshNfeTP4&t=3681s)]*
+**[Romans 11:11-12](/bible/romans/11#v11)**  *[[1:01:44](https://www.youtube.com/watch?v=3jWshNfeTP4&t=3704s)]*
 
 > <sup>[11](/bible/romans/11#v11)</sup> I say then, Have they stumbled that they should fall? God forbid: but rather through their fall salvation is come unto the Gentiles, for to provoke them to jealousy.
 
@@ -294,7 +294,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     So there's nothing richer than wisdom, and we have wisdom, because we already know we can't eat pork. We all know idolatry is wrong.
 
 
-**[Matthew 24:1-2](/bible/matthew/24#v1)**  *[[1:14:25](https://www.youtube.com/watch?v=3jWshNfeTP4&t=4465s)]*
+**[Matthew 24:1-2](/bible/matthew/24#v1)**  *[[1:15:15](https://www.youtube.com/watch?v=3jWshNfeTP4&t=4515s)]*
 
 > <sup>[1](/bible/matthew/24#v1)</sup> And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple.
 >
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - There shall not be left here one stone upon another: He told us. He told his disciples. This temple will not stand.
 
 
-**[Matthew 24:15-19](/bible/matthew/24#v15)**  *[[1:15:34](https://www.youtube.com/watch?v=3jWshNfeTP4&t=4534s)]*
+**[Matthew 24:15-19](/bible/matthew/24#v15)**  *[[1:15:39](https://www.youtube.com/watch?v=3jWshNfeTP4&t=4539s)]*
 
 > <sup>[15](/bible/matthew/24#v15)</sup> When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)
 
@@ -324,7 +324,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - And woe unto them that are with child, and to them that give suck in those days: The ones who didn't do that would it be those that didn't have faith. They didn't believe that he was the Messiah. And says woe to you that gives suck in those days, because you're going to be trapped right up in this city, on Masada, and you're going to starve to death. Some people are going to be used for examples on what to do, and some are going to be used on what not to do, but you're going to be used.
 
 
-**[Acts 12:1-3](/bible/acts/12#v1)**  *[[1:22:19](https://www.youtube.com/watch?v=3jWshNfeTP4&t=4939s)]*
+**[Acts 12:1-3](/bible/acts/12#v1)**  *[[1:22:48](https://www.youtube.com/watch?v=3jWshNfeTP4&t=4968s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -335,14 +335,14 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 > <sup>[3](/bible/acts/12#v3)</sup> And because he saw it pleased the Jews, he proceeded further to take Peter also. (Then were the days of unleavened bread.)
 
 
-**[Lamentations 1:1](/bible/lamentations/1#v1)**  *[[1:24:03](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5043s)]*
+**[Lamentations 1:1](/bible/lamentations/1#v1)**  *[[1:24:34](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5074s)]*
 
 > <sup>[1](/bible/lamentations/1#v1)</sup> How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary!
 
 - How doth the city sit solitary, that was full of people: How's Jerusalem become that? Because we saw the fall. We saw the fall of northern kingdom. Judah, Benjamin, Levi, we wasn't affected like that when northern kingdom fell. And then came Babylon, and when the city of Judah fell, it's like, yo, how does the great city that everybody wants worship at fell? So imagine, 70 A.D., the temple fell, everybody scattered. The severity of that was so great, but it was a great blessing for the northern kingdom.
 
 
-**[Romans 11:22](/bible/romans/11#v22)**  *[[1:26:06](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5166s)]*
+**[Romans 11:22](/bible/romans/11#v22)**  *[[1:26:11](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5171s)]*
 
 > <sup>[22](/bible/romans/11#v22)</sup> Behold therefore the goodness and severity of God: on them which fell, severity; but toward thee, goodness, if thou continue in his goodness: otherwise thou also shalt be cut off.
 
@@ -351,7 +351,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - But toward thee, goodness: But the goodness was to the northern kingdom. So in that one act two things played out: judgment and the severity to Judah, and the goodness of mercy to the other kingdom.
 
 
-**[Luke 21:20-21](/bible/luke/21#v20)**  *[[1:26:06](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5166s)]*
+**[Luke 21:20-21](/bible/luke/21#v20)**  *[[1:27:00](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5220s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -362,14 +362,14 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - Then let them which are in Judea flee to the mountains: So wherever we went, we took this gospel with us, and that was the riches to those Gentiles. Wisdom came to them, and it slowly began to happen. Don't think when you see Jerusalem compassed with armies, it's like you woke up tomorrow and there's an army in the city. This happened over a period of time. Those with discernment can start seeing what's happening.
 
 
-**[Romans 11:13](/bible/romans/11#v13)**  *[[1:28:55](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5335s)]*
+**[Romans 11:13](/bible/romans/11#v13)**  *[[1:29:54](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5394s)]*
 
 > <sup>[13](/bible/romans/11#v13)</sup> For I speak to you Gentiles, inasmuch as I am the apostle of the Gentiles, I magnify mine office:
 
 - For I speak to you Gentiles, inasmuch as I am the apostle of the Gentiles, I magnify mine office: Paul said, I speak to you Gentiles, as I am apostle of the Gentiles, I'm magnifying, or making clear, my office. Paul's specific office was to go to the Gentiles. Why was Paul's office to go to the Gentiles? They would have really killed him, because he was one of them, and he was vexing the church, and now he believed on Christ. He had to get let down in a basket. They had to hide him because they wanted to kill him. Paul had a real hard life.
 
 
-**[Galatians 2:7-8](/bible/galatians/2#v7)**  *[[1:30:52](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5452s)]*
+**[Galatians 2:7-8](/bible/galatians/2#v7)**  *[[1:32:20](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5540s)]*
 
 > <sup>[7](/bible/galatians/2#v7)</sup> But contrariwise, when they saw that the gospel of the uncircumcision was committed unto me, as the gospel of the circumcision was unto Peter;
 
@@ -380,7 +380,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - The same was mighty in me toward the Gentiles: He said God gave that same dispensation of that spirit to me towards the Gentiles.
 
 
-**[Romans 11:14](/bible/romans/11#v14)**  *[[1:33:14](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5594s)]*
+**[Romans 11:14](/bible/romans/11#v14)**  *[[1:33:21](https://www.youtube.com/watch?v=3jWshNfeTP4&t=5601s)]*
 
 > <sup>[14](/bible/romans/11#v14)</sup> If by any means I may provoke to emulation them which are my flesh, and might save some of them.
 
@@ -413,7 +413,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     He says when the time you ought to be teachers. You Hebrews, you got to be re-taught, like Paul had been re-taught. You're like a whelp, you're like a pup. You need a little milk first to build you back up. But who was gonna rise you up? Christ. He was gonna put that spirit back in you. Judah, you were impregnable when you were keeping the commandments.
 
 
-**[Romans 11:15-16](/bible/romans/11#v15)**  *[[1:45:39](https://www.youtube.com/watch?v=3jWshNfeTP4&t=6339s)]*
+**[Romans 11:15-16](/bible/romans/11#v15)**  *[[1:45:49](https://www.youtube.com/watch?v=3jWshNfeTP4&t=6349s)]*
 
 > <sup>[15](/bible/romans/11#v15)</sup> For if the casting away of them be the reconciling of the world, what shall the receiving of them be, but life from the dead?
 
@@ -442,7 +442,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     I am the root and the offspring of David. That's where it says, and a lawgiver from between his feet.
 
 
-**[Romans 11:18](/bible/romans/11#v18)**  *[[1:49:13](https://www.youtube.com/watch?v=3jWshNfeTP4&t=6553s)]*
+**[Romans 11:18](/bible/romans/11#v18)**  *[[1:50:28](https://www.youtube.com/watch?v=3jWshNfeTP4&t=6628s)]*
 
 > <sup>[18](/bible/romans/11#v18)</sup> Boast not against the branches. But if thou boast, thou bearest not the root, but the root thee.
 
@@ -455,7 +455,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     So because we all fall, just remember that even though this is a blessing for you, don't think that you're something special, because you're not. In his eyes, none of us are.
 
 
-**[Romans 1:21-23](/bible/romans/1#v21)**  *[[1:52:16](https://www.youtube.com/watch?v=3jWshNfeTP4&t=6736s)]*
+**[Romans 1:21-23](/bible/romans/1#v21)**  *[[1:53:21](https://www.youtube.com/watch?v=3jWshNfeTP4&t=6801s)]*
 
 > <sup>[21](/bible/romans/1#v21)</sup> Because that, when they knew God, they glorified him not as God, neither were thankful; but became vain in their imaginations, and their foolish heart was darkened.
 
@@ -525,7 +525,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - Behold therefore the goodness and severity of God: So the goodness of God was they were going to get the word, and it was going to be taught by Judah, and that was because of the severity of God. The severity of the Jews, God's severity against them, was good for the northern kingdom. But while they was gone, some of them turn back. Some of them stop believing on Christ. That's why he wrote what he wrote in Hebrews.
 
 
-**[Hebrews 10:29-30](/bible/hebrews/10#v29)**  *[[2:05:53](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7553s)]*
+**[Hebrews 10:29-30](/bible/hebrews/10#v29)**  *[[2:07:08](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7628s)]*
 
 > <sup>[29](/bible/hebrews/10#v29)</sup> Of how much sorer punishment, suppose ye, shall he be thought worthy, who hath trodden under foot the Son of God, and hath counted the blood of the covenant, wherewith he was sanctified, an unholy thing, and hath done despite unto the Spirit of grace?
 
@@ -536,7 +536,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - The Lord shall judge his people: Now some of them gonna come in and be amongst them, but they're gonna forsake this. They're gonna turn around away from this.
 
 
-**[2 Timothy 3:5-7](/bible/2-timothy/3#v5)**  *[[2:07:51](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7671s)]*
+**[2 Timothy 3:5-7](/bible/2-timothy/3#v5)**  *[[2:08:38](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7718s)]*
 
 > <sup>[5](/bible/2-timothy/3#v5)</sup> Having a form of godliness, but denying the power thereof: from such turn away.
 
@@ -549,7 +549,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - Ever learning, and never able to come to the knowledge of the truth: Their eyes were still darkened. They never ever fully changed. You had some Jews that still sacrificed, and it was all right, but in their minds, their minds never fully change, and eventually they turned and they went back. So now how would you defend yourself against that? You had Jews that came in that was seemed to be part of us, but now they came with another doctrine. The only way to defeat that is you better study.
 
 
-**[2 Timothy 2:14-16](/bible/2-timothy/2#v14)**  *[[2:09:49](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7789s)]*
+**[2 Timothy 2:14-16](/bible/2-timothy/2#v14)**  *[[2:10:42](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7842s)]*
 
 > <sup>[14](/bible/2-timothy/2#v14)</sup> Of these things put them in remembrance, charging them before the Lord that they strive not about words to no profit, but to the subverting of the hearers.
 >
@@ -562,7 +562,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - But shun profane and vain babblings: Don't listen to it. I could be persuasive, but you better show yourself approved, so you can rightly divide the word of truth. These were going to be Jews that came out, that scattered amongst them, and these Jews were sent out by Satan while they was amongst them, when the spirit got on them, to now see who are the true believers amongst those northern kingdoms, because problems arose in the church. But even with that, don't boast yourself against them.
 
 
-**[Acts 21:19-21](/bible/acts/21#v19)**  *[[2:12:16](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7936s)]*
+**[Acts 21:19-21](/bible/acts/21#v19)**  *[[2:13:02](https://www.youtube.com/watch?v=3jWshNfeTP4&t=7982s)]*
 
 > <sup>[19](/bible/acts/21#v19)</sup> And when he had saluted them, he declared particularly what things God had wrought among the Gentiles by his ministry.
 
@@ -577,7 +577,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - That thou teachest all the Jews which are among the Gentiles to forsake Moses: Now they say they got word, Paul, that you're teaching the Jews, they're amongst the Gentiles. What do you think those Jews was doing there? They were teaching. They believed on Christ, but they were still sacrificing. Some of those same ones was the ones that Paul warned people about. Some of them crept in unaware and were amongst us, and they trying to lead you back out of that.
 
 
-**[Romans 11:23-24](/bible/romans/11#v23)**  *[[2:14:52](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8092s)]*
+**[Romans 11:23-24](/bible/romans/11#v23)**  *[[2:15:11](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8111s)]*
 
 > <sup>[23](/bible/romans/11#v23)</sup> And they also, if they abide not still in unbelief, shall be graffed in: for God is able to graff them in again.
 
@@ -598,7 +598,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 - How much more shall these, which be the natural branches, be graffed into their own olive tree: They're the natural branches because they were keeping the laws. They had the advantage. So what are you trying to do? Don't get too high-minded.
 
 
-**[Romans 11:25-26](/bible/romans/11#v25)**  *[[2:17:20](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8240s)]*
+**[Romans 11:25-26](/bible/romans/11#v25)**  *[[2:17:54](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8274s)]*
 
 > <sup>[25](/bible/romans/11#v25)</sup> For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in.
 
@@ -623,7 +623,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
     So what he's saying is that the spirit was going to be on some of them to do these laws. He's going to put it in them. There's a remnant that's always going to trigger back. But it was certain things that you just knew was taboo, you just didn't do.
 
 
-**[Romans 11:28-33](/bible/romans/11#v28)**  *[[2:22:35](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8555s)]*
+**[Romans 11:28-33](/bible/romans/11#v28)**  *[[2:23:33](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8613s)]*
 
 > <sup>[28](/bible/romans/11#v28)</sup> As concerning the gospel, they are enemies for your sakes: but as touching the election, they are beloved for the fathers’ sakes.
 
@@ -654,7 +654,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "purpose", "sabbath", "salvati
 
 ## In Closing
 
-*[[2:28:32](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8912s)]* Thank you God for everything you've given us, for having mercy on us, for destroying us, for the raising up of the other tribes, for letting us the opportunity to be grafted back in. And now that we're being grafted back into this northern kingdom, you have a part of us too. We come together as one nation, 12 in one. And that's a reasonable service, to give our lives to God, because he chose us, and we don't understand the depths of his mercy. All right, I pray you got something from today's class. Giving all praise to the Most High in Christ.
+*[[2:29:12](https://www.youtube.com/watch?v=3jWshNfeTP4&t=8952s)]* Thank you God for everything you've given us, for having mercy on us, for destroying us, for the raising up of the other tribes, for letting us the opportunity to be grafted back in. And now that we're being grafted back into this northern kingdom, you have a part of us too. We come together as one nation, 12 in one. And that's a reasonable service, to give our lives to God, because he chose us, and we don't understand the depths of his mercy. All right, I pray you got something from today's class. Giving all praise to the Most High in Christ.
 
 ---
 

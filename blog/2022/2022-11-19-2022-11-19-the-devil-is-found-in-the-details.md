@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 
 ## Introduction
 
-*[[4:22](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=262s)]* Today's class is entitled The Devil Is Found In The Details. For those online listening, Most High in Christ bless you all, pray all is well. Happy Sabbath. For those sitting in here, happy Sabbath. It's good to be back home. All praises. The word goes out, and it won't go out void: the devil is found in the details.
+*[[4:33](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=273s)]* Today's class is entitled The Devil Is Found In The Details. For those online listening, Most High in Christ bless you all, pray all is well. Happy Sabbath. For those sitting in here, happy Sabbath. It's good to be back home. All praises. The word goes out, and it won't go out void: the devil is found in the details.
 
 ## Scriptures Opened
 
-*[[4:22](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=262s)]* Now here's, I'm just gonna start off the top: Esau, the white man, you the devil. We're not going to change what we're saying; we're going to say what the Bible says. You so-called Jews: you are not the Israelites, you are not the Jews. You are a hybrid of Esau's invention, to whatever you think you are, and you all are going to slavery. That's right, that's the gospel of the Bible. Now you may not like it, but that doesn't change what the Bible says. I heard one of them saying, well, you know, we do know that there are Jews that are black, and we accept them, and we embrace them as being part of the family of Israel. We are the Israelites, that's it. We are biblically, by birthright, the children of God. Invite me into what I am? You should uninvite yourself.
+*[[5:13](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=313s)]* Now here's, I'm just gonna start off the top: Esau, the white man, you the devil. We're not going to change what we're saying; we're going to say what the Bible says. You so-called Jews: you are not the Israelites, you are not the Jews. You are a hybrid of Esau's invention, to whatever you think you are, and you all are going to slavery. That's right, that's the gospel of the Bible. Now you may not like it, but that doesn't change what the Bible says. I heard one of them saying, well, you know, we do know that there are Jews that are black, and we accept them, and we embrace them as being part of the family of Israel. We are the Israelites, that's it. We are biblically, by birthright, the children of God. Invite me into what I am? You should uninvite yourself.
 
-**[Amos 3:7](/bible/amos/3#v7)**  *[[6:14](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=374s)]*
+**[Amos 3:7](/bible/amos/3#v7)**  *[[7:05](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=425s)]*
 
 > <sup>[7](/bible/amos/3#v7)</sup> Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - his servants the prophets: He reveals nothing but unto his servants the prophets, meaning what? He doesn't reveal to understand his Bible to nobody but us. The Most High will do nothing but reveal his secrets, which is this Bible, to his servants the prophets, which are Israel.
 
 
-**[1 Corinthians 2:10-14](/bible/1-corinthians/2#v10)**  *[[9:38](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=578s)]*
+**[1 Corinthians 2:10-14](/bible/1-corinthians/2#v10)**  *[[10:24](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=624s)]*
 
 > <sup>[10](/bible/1-corinthians/2#v10)</sup> But God hath revealed them unto us by his Spirit: for the Spirit searcheth all things, yea, the deep things of God.
 
@@ -77,14 +77,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 
 *[[16:37](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=997s)]* Why we keep on driving this point home right now: because our job is to wake up the 12 tribes of Israel. That's what we called here to do, to bring about the elect back into position. And to do that, we have to uncover the lie of who's not the Jew. Now we ain't taking no passive route where we're just going to agree to disagree. No, no, no. Somebody's lying, somebody's telling the truth, that's just it. You're a bastard, you're a convert: you was forcibly made to keep the laws of God during the time of John Hyrcanus. We know the history, we can read now. This Bible's spiritual. You could be keeping his commandments today, knowing the laws of God, and tomorrow you talking about eating brisket on Passover.
 
-**[Joel 2:32](/bible/joel/2#v32)**  *[[17:36](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1056s)]*
+**[Joel 2:32](/bible/joel/2#v32)**  *[[18:23](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1103s)]*
 
 > <sup>[32](/bible/joel/2#v32)</sup> And it shall come to pass, that whosoever shall call on the name of the Lord shall be delivered: for in mount Zion and in Jerusalem shall be deliverance, as the Lord hath said, and in the remnant whom the Lord shall call.
 
 - whosoever shall call on: for in mount Zion and in Jerusalem shall be deliverance: Who dwells in Mount Zion in the time of Joel? Israel. So the deliverance was for who? Whosoever of Israel. Man, come on, this stuff is elementary; this ain't no deep breakdowns. How do you fit all nations in there? That witchcraft called Christianity got you all messed up in the head. Not y'all here; your people out there got you that hocus pocus white Jesus foolishness. Shut your black lips; you don't know the Bible, just keep quiet. He reveals nothing but unto his servants the prophets.
 
 
-**[Joel 2:27-28](/bible/joel/2#v27)**  *[[20:47](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1247s)]*
+**[Joel 2:27-28](/bible/joel/2#v27)**  *[[21:01](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1261s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - your sons and your: How are you gonna be able to do that unless God said he revealeth nothing unto his servants the prophets? That mean God said, if you're going to prophesy, it's because I'm gonna put my spirit in you to be able to prophesy.
 
 
-**[Matthew 24:31](/bible/matthew/24#v31)**  *[[24:02](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1442s)]*
+**[Matthew 24:31](/bible/matthew/24#v31)**  *[[24:16](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1456s)]*
 
 > <sup>[31](/bible/matthew/24#v31)</sup> And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - So who's going to be gathered? Man, listen, you hear a bunch of prophets speaking right now: it's a whole room full of prophets, all around the world. We all know who the servants are, who the prophets are, and somehow you little pale face dudes don't fit nowhere in there.
 
 
-**[Wisdom of Solomon 8:8](/bible/wisdom-of-solomon/8#v8)**  *[[25:40](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1540s)]*
+**[Wisdom of Solomon 8:8](/bible/wisdom-of-solomon/8#v8)**  *[[26:24](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1584s)]*
 
 > <sup>[8](/bible/wisdom-of-solomon/8#v8)</sup> If a man desire much experience, she knoweth things of old, and conjectureth aright what is to come: she knoweth the subtilties of speeches, and can expound dark sentences: she foreseeth signs and wonders, and the events of seasons and times.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - she foreseeth signs and: We just read that in Matthews 24, read that in Joel 2:27 and on down. Wisdom can do that, and it can only be done by the servants the prophets. Now what does it have to do with the class? The devil is found in the details. So as we go through these details, first we're going to establish who understands the Bible, who can understand the Bible, and now we're going to pick apart who's the devil, and then see what we come up with.
 
 
-**[Wisdom of Solomon 8:21](/bible/wisdom-of-solomon/8#v21)**  *[[27:26](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1646s)]*
+**[Wisdom of Solomon 8:21](/bible/wisdom-of-solomon/8#v21)**  *[[27:51](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1671s)]*
 
 > <sup>[21](/bible/wisdom-of-solomon/8#v21)</sup> Nevertheless, when I perceived that I could not otherwise obtain her, except God gave her me; and that was a point of wisdom also to know whose gift she was; I prayed unto the Lord, and besought him, and with my whole heart I said,
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - I prayed unto the: Now he prayed to the Lord because he know this is God's gift, and I want it. But God said he's only going to give it to his servants the prophets.
 
 
-**[Wisdom of Solomon 9:1-2](/bible/wisdom-of-solomon/9#v1)**  *[[28:18](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1698s)]*
+**[Wisdom of Solomon 9:1-2](/bible/wisdom-of-solomon/9#v1)**  *[[28:37](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=1717s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/9#v1)</sup> O God of my fathers, and Lord of mercy, who hast made all things with thy word,
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - that he should have: We are supposed to have dominion over every one of God's creation. We're above all nations, and we're supposed to have dominion over them. That's why the fight is so hard right now. Surely oppression makes a wise man mad. It is frustrating to look at these people, who are nothing in God's eyes, try to take my birthright. We're gonna fight for that. And don't think we talk about no violence, because that's not what we're talking about. The laws of God is revolutionary. That's why they don't want to talk with us: they know we know this Bible.
 
 
-**[1 Maccabees 2:48](/bible/1-maccabees/2#v48)**  *[[33:55](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2035s)]*
+**[1 Maccabees 2:48](/bible/1-maccabees/2#v48)**  *[[34:29](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2069s)]*
 
 > <sup>[48](/bible/1-maccabees/2#v48)</sup> So they recovered the law out of the hand of the Gentiles, and out of the hand of kings, neither suffered they the sinner to triumph.
 
@@ -166,14 +166,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - and out of the: We had to recover the law, because they took the law, because they understood the power of it.
 
 
-**[Sirach 24:2](/bible/sirach/24#v2)**  *[[39:23](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2363s)]*
+**[Sirach 24:2](/bible/sirach/24#v2)**  *[[40:09](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2409s)]*
 
 > <sup>[2](/bible/sirach/24#v2)</sup> In the congregation of the most High shall she open her mouth, and triumph before his power.
 
 - In the congregation of: So he understood: with wisdom come winning, triumph. We got to disconnect them having wisdom, because they win when they got wisdom. Once you got wisdom, they know attached to wisdom is triumphant. Who got it all to lose? Not us, we don't got nothing.
 
 
-**[Sirach 24:23](/bible/sirach/24#v23)**  *[[40:16](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2416s)]*
+**[Sirach 24:23](/bible/sirach/24#v23)**  *[[41:04](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2464s)]*
 
 > <sup>[23](/bible/sirach/24#v23)</sup> All these things are the book of the covenant of the most high God, even the law which Moses commanded for an heritage unto the congregations of Jacob.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - even the law which: The book of the law was for the congregation of Jacob, which is the 12 tribes of Israel. Those nations knew that, and they said, yo, we're gonna go to war, we're going to kill him, get that book. We need them disconnected. That's why I said the devil is found in this. Let me ask you a question: who were those people that was after that book, that we had to fight to get back? It was the white man. Don't make me the enemy for saying the truth. It was the white man, it was the Greeks. That's history. Go read a history book.
 
 
-**[Sirach 24:33-34](/bible/sirach/24#v33)**  *[[42:39](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2559s)]*
+**[Sirach 24:33-34](/bible/sirach/24#v33)**  *[[42:58](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2578s)]*
 
 > <sup>[33](/bible/sirach/24#v33)</sup> I will yet pour out doctrine as prophecy, and leave it to all ages for ever.
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - Behold that I have: We don't labor for ourselves only. We're not going to change our words; we're going to say as it is written. Somebody is the synagogue of Satan, and we know who you are: it's you people that's in our land right now, calling yourself the Jews. You are the synagogue of Satan; that's what God said. He's a master chess player. We chosen; we just got to do the right thing and endure. That's all we got to do: just endure.
 
 
-**[1 Maccabees 1:9-10](/bible/1-maccabees/1#v9)**  *[[46:57](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2817s)]*
+**[1 Maccabees 1:9-10](/bible/1-maccabees/1#v9)**  *[[47:05](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2825s)]*
 
 > <sup>[9](/bible/1-maccabees/1#v9)</sup> And after his death they all put crowns upon themselves; so did their sons after them many years: and evils were multiplied in the earth.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - And there came out: This was a bust of Antiochus Epiphanes, the son of Antiochus the Third. These were all white people: you could tell by his pasty lips, look like slices of bologna. And I'm the bad guy because I'm saying it? This ain't my picture; I didn't make that bust.
 
 
-**[1 Maccabees 1:56-58](/bible/1-maccabees/1#v56)**  *[[48:41](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2921s)]*
+**[1 Maccabees 1:56-58](/bible/1-maccabees/1#v56)**  *[[48:44](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=2924s)]*
 
 > <sup>[56](/bible/1-maccabees/1#v56)</sup> And when they had rent in pieces the books of the law which they found, they burnt them with fire.
 
@@ -221,14 +221,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - Thus did they by: Who was what? This man here, who was the king, and his minions and his people: they got the authority to do what to us? To kill us, if we're found with the books of the law.
 
 
-**[1 Maccabees 2:62](/bible/1-maccabees/2#v62)**  *[[54:53](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=3293s)]*
+**[1 Maccabees 2:62](/bible/1-maccabees/2#v62)**  *[[55:15](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=3315s)]*
 
 > <sup>[62](/bible/1-maccabees/2#v62)</sup> Fear not then the words of a sinful man: for his glory shall be dung and worms.
 
 - Fear not then the: This sinful man is talking about these Greeks. He said, don't fear the words of a sinful man. Who's that sinful man here? Very good.
 
 
-**[2 Thessalonians 1:3-6](/bible/2-thessalonians/1#v3)**  *[[57:15](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=3435s)]*
+**[2 Thessalonians 1:3-6](/bible/2-thessalonians/1#v3)**  *[[57:11](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=3431s)]*
 
 > <sup>[3](/bible/2-thessalonians/1#v3)</sup> We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth;
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - Seeing it is a: Now here come the payback. It's a righteous thing with God to recompense them that troubled you. So we got troubled by these nations because we sinned against God, and God's gonna punish them for troubling us. That's my God.
 
 
-**[2 Thessalonians 2:2-3](/bible/2-thessalonians/2#v2)**  *[[1:00:34](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=3634s)]*
+**[2 Thessalonians 2:2-3](/bible/2-thessalonians/2#v2)**  *[[1:00:42](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=3642s)]*
 
 > <sup>[2](/bible/2-thessalonians/2#v2)</sup> That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand.
 
@@ -268,7 +268,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
     So before there was what we call today media, back then the way you communicated to people was through letter, through art. So now help me understand: you killed us if we had the book, but you took possession of the book, and then you painted your images in the book. They were trying to rewrite history; that's what they're doing today, Amalek. They want to be us, and they don't want us to know who we are. The devil's in the details of how he moves.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:08:30](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4110s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:09:01](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4141s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -279,14 +279,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - The people against whom: These people God had indignation.
 
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:10:25](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4225s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:10:37](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4237s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
 - Shall the throne of: They took the book of the law, they paint the image of themselves in it, they set themselves up as the Israelites, then they begin to establish their own law. They frameth law by mischief. Here's one with the Bible: God loves everybody. You say God only love Israel, you're condemned. They changed the day. Now, listen: you can't speak against the act of homosexuality, you're condemned. Now let me say this about the homosexual world: I hope you all understand that it was a plot. It was set up as a device to destroy us, to stop us from procreating.
 
 
-**[Obadiah 1:3](/bible/obadiah/1#v3)**  *[[1:12:33](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4353s)]*
+**[Obadiah 1:3](/bible/obadiah/1#v3)**  *[[1:13:33](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4413s)]*
 
 > <sup>[3](/bible/obadiah/1#v3)</sup> The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
@@ -295,14 +295,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - thou that dwellest in: The Caucasus Mountains. Esau, they are entitled.  This earth belong to them, and they know it, even the most common one out here. They're so convinced that their kingdom is going to stand forever, they can't even imagine it falling. And what they don't realize is it's falling right in front of their face right now. They are the cavemen. They're cattle. Sound like hate speech? Sound like love speech to me.
 
 
-**[John 4:23](/bible/john/4#v23)**  *[[1:16:25](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4585s)]*
+**[John 4:23](/bible/john/4#v23)**  *[[1:17:19](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4639s)]*
 
 > <sup>[23](/bible/john/4#v23)</sup> But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him.
 
 - But the hour cometh: This is what's happening. As it is written, the hour is here now. We are not going to split our words to make it agreeable or palatable for all nations to accept. The word stands true. God created all nations; he don't care about nobody else. And if you say that we're not the ones, show us. They'll talk to every other entertainer, but to talk to us about who are the children of Israel, they do not want to have that conversation.
 
 
-**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[1:18:14](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4694s)]*
+**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[1:18:49](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4729s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -315,7 +315,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - be thou faithful unto: So for that crown of life, you gotta be faithful to death, and be thrown in prison for telling the white man the devil, you ain't the Jew. I love every bit of it. That scripture is bomb.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:22:59](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=4979s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:23:39](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5019s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -326,7 +326,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - if not, where, and who is he: If not the white man, then tell me who it is. Where else do you see a Chinese Jesus, Chinese God? Japanese, Korean, Elam, or Indian? So then who is he, if it ain't the white man? It's nobody else, it's you. So the earth was given into his hand: God gave it to you for a period of time. So that means the white man is what? The wicked. You are the wicked, you the devil, you are Satan, synagogue of Satan, Son of Perdition.
 
 
-**[Jeremiah 49:10](/bible/jeremiah/49#v10)**  *[[1:25:48](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5148s)]*
+**[Jeremiah 49:10](/bible/jeremiah/49#v10)**  *[[1:26:36](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5196s)]*
 
 > <sup>[10](/bible/jeremiah/49#v10)</sup> But I have made Esau bare, I have uncovered his secret places, and he shall not be able to hide himself: his seed is spoiled, and his brethren, and his neighbours, and he is not.
 
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - his seed is spoiled: You are a spoiled seed, Amalek, Esau. You are a spoiled seed; you're no good, there's nothing good about you.
 
 
-**[Luke 12:2-4](/bible/luke/12#v2)**  *[[1:27:49](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5269s)]*
+**[Luke 12:2-4](/bible/luke/12#v2)**  *[[1:27:51](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5271s)]*
 
 > <sup>[2](/bible/luke/12#v2)</sup> For there is nothing covered, that shall not be revealed; neither hid, that shall not be known.
 
@@ -348,14 +348,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - Be not afraid of: There's nothing more they can do; all they can do is kill you. At the end we win.  If you die, there's a crown for you for this gospel. You all understand that, right? Listen, don't be afraid, because you're gonna reveal their secrets, and that's what they're afraid of: what we're doing, revealing who they are, and the secrets of who these people are, what they've done to us. That they are the devil.
 
 
-**[Amos 1:11](/bible/amos/1#v11)**  *[[1:31:38](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5498s)]*
+**[Amos 1:11](/bible/amos/1#v11)**  *[[1:31:53](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5513s)]*
 
 > <sup>[11](/bible/amos/1#v11)</sup> Thus saith the Lord; For three transgressions of Edom, and for four, I will not turn away the punishment thereof; because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever:
 
 - and his anger did: The point I wanted that was: subject matter was Edom. But two was, that Edom's anger would tear perpetually: it was never going to end. You keep on trying to accept them. And I don't want to be accepted, I'm good where I'm at. But the point was, that's why they still to this day are killing us in the street. It's because of their makeup. It's how they are bred; they are bred like this, how God has them.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[1:32:20](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5540s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[1:33:51](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5631s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
@@ -368,7 +368,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
     Esau is Edom. You understand that, right?
 
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:34:13](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5653s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:34:27](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5667s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -381,7 +381,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
     I obey God. God said don't trust him; I don't trust him. God said never trust your enemy; I don't trust him. He said they have a perpetual hatred for me. I understand, God; I'm not going to disobey that. Now, I do not advocate violence. I don't advocate no violence against no man. Live peaceably. But your kingdom will not stand, it will fall. It is faulty.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:37:21](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5841s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:38:02](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5882s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -390,28 +390,28 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - and he shall put: Your enemy's gonna do what? Put a yoke of iron upon thy neck.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:38:09](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5889s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:38:37](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5917s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
 - And the Lord shall: And your enemy is going to take you on ships. You're gonna be on slave ships: that's what your enemy is going to do.
 
 
-**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[1:38:50](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5930s)]*
+**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[1:38:54](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5934s)]*
 
 > <sup>[41](/bible/deuteronomy/28#v41)</sup> Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
 - Thou shalt beget sons: So your enemies are going to take your children to captivity.
 
 
-**[Deuteronomy 28:30](/bible/deuteronomy/28#v30)**  *[[1:38:50](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5930s)]*
+**[Deuteronomy 28:30](/bible/deuteronomy/28#v30)**  *[[1:39:08](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=5948s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 
 - Thou shalt betroth a: So the enemy is going to take your wife, to sleep with her. You're gonna take what you built, take your children to captivity, put you on slave ships. This your enemy: which people did that to us? Say it loud: Esau, the white man, the red man. The Bible called the Son of Perdition, synagogue of Satan. You can take all you want: it's what you did, and the Bible recorded it. Now how the hell am I the enemy for reading that? The white man did that; that's what they did. That's the enemy. Then I'm the enemy, right? Cool, I'm all right with that. I think they're gonna silence us, like we're gonna be afraid to say what the Bible says. America, please, you've got to be crazy.
 
 
-**[Habakkuk 2:12](/bible/habakkuk/2#v12)**  *[[1:40:18](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6018s)]*
+**[Habakkuk 2:12](/bible/habakkuk/2#v12)**  *[[1:40:40](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6040s)]*
 
 > <sup>[12](/bible/habakkuk/2#v12)</sup> Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!
 
@@ -420,7 +420,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - and stablisheth a city by iniquity: They killed us and established city. And the pride of their heart is that they think this is never going to fall. They didn't count the Lord into this program.
 
 
-**[Obadiah 1:4](/bible/obadiah/1#v4)**  *[[1:43:18](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6198s)]*
+**[Obadiah 1:4](/bible/obadiah/1#v4)**  *[[1:43:40](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6220s)]*
 
 > <sup>[4](/bible/obadiah/1#v4)</sup> Though thou exalt thyself as the eagle, and though thou set thy nest among the stars, thence will I bring thee down, saith the Lord.
 
@@ -431,7 +431,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - thence will I bring: Thence will I bring thee down. And from that day until now, slowly we've been chipping away at this. The prophets are hitting the streets in the late 60s, and we are now the manifestation of God on Earth to rewrite this. And we're only going to get stronger; the resolve is going to get stronger. These young people don't want to hear that stuff now, but they'll listen to this: one day you will rule over the nations. That's what caught me when I first heard that.
 
 
-**[Obadiah 1:18](/bible/obadiah/1#v18)**  *[[1:46:39](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6399s)]*
+**[Obadiah 1:18](/bible/obadiah/1#v18)**  *[[1:47:15](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6435s)]*
 
 > <sup>[18](/bible/obadiah/1#v18)</sup> And the house of Jacob shall be a fire, and the house of Joseph a flame, and the house of Esau for stubble, and they shall kindle in them, and devour them; and there shall not be any remaining of the house of Esau; for the Lord hath spoken it.
 
@@ -440,7 +440,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - for the Lord hath spoken it: What the Lord said is going to happen, so it's going to happen. I'd rather obey God than man. God said Esau will cease to exist. I know why they're afraid.
 
 
-**[Psalms 49:7-8](/bible/psalms/49#v7)**  *[[1:51:29](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6689s)]*
+**[Psalms 49:7-8](/bible/psalms/49#v7)**  *[[1:52:01](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6721s)]*
 
 > <sup>[7](/bible/psalms/49#v7)</sup> None of them can by any means redeem his brother, nor give to God a ransom for him:
 
@@ -451,7 +451,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - For the redemption of: The redemption of your soul is precious to God; it will cease forever. The only payment to God is your life, white man, that's it.
 
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[1:52:56](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6776s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[1:53:02](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6782s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
@@ -460,7 +460,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - they call their lands: And it's going to be leveled, flattened, and we're gonna rename it. We're going to destroy all this by the spirit of God, and it begins with us repenting. That's what it comes down to: this battle is not with guns, it's about repentance. It's about us just keeping the commandments, and doing right by God, by each other, and speaking the truth of this Bible. You have at it, buddy: you kicking against the pricks. You do not win this one.
 
 
-**[Matthew 11:12](/bible/matthew/11#v12)**  *[[1:53:39](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6819s)]*
+**[Matthew 11:12](/bible/matthew/11#v12)**  *[[1:54:10](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=6850s)]*
 
 > <sup>[12](/bible/matthew/11#v12)</sup> And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.
 
@@ -469,14 +469,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - Yes, you better be afraid. That's right, y'all got some stuff to worry about. That's what I'm talking about. Be afraid, buddy, be afraid: these young ones ain't playing with this Bible.
 
 
-**[Luke 16:16](/bible/luke/16#v16)**  *[[1:57:19](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7039s)]*
+**[Luke 16:16](/bible/luke/16#v16)**  *[[1:57:37](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7057s)]*
 
 > <sup>[16](/bible/luke/16#v16)</sup> The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it.
 
 - since that time the: This is what's happening. We're going to suffer violence for it. These young people are invigorated behind this word. They see a change in the community, they see what we're doing, and they're pressing; they want to know. So thank you, Kyrie and Ye, and all you guys who mentioned about Israel. We take it from here. Now it's time for us to go to work. But prepare yourself: much is required. You better make sure what you're saying you believe, and you better be applying what you're saying, or God gonna pull up your skirt. That being said, we're going to suffer violence behind it.
 
 
-**[Matthew 2:16](/bible/matthew/2#v16)**  *[[1:59:33](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7173s)]*
+**[Matthew 2:16](/bible/matthew/2#v16)**  *[[2:00:26](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7226s)]*
 
 > <sup>[16](/bible/matthew/2#v16)</sup> Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.
 
@@ -485,14 +485,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - from two years old and under: The genocide that Herod did, the white man did to us. He killed the children from two years, from Bethlehem to the coast, just looking for who? Now how did Herod know to do that? This book right here: the power was right here. They believed the prophecy. That's why Esau said, let me take this book from them, let me put my image of them, stop them from reading.
 
 
-**[Matthew 14:10](/bible/matthew/14#v10)**  *[[2:02:07](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7327s)]*
+**[Matthew 14:10](/bible/matthew/14#v10)**  *[[2:02:52](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7372s)]*
 
 > <sup>[10](/bible/matthew/14#v10)</sup> And he sent, and beheaded John in the prison.
 
 - And he sent, and: John the Baptist. So this is about the kingdom of heaven suffering violence.
 
 
-**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:02:52](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7372s)]*
+**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:03:08](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7388s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -507,7 +507,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - And because he saw: And you had some sellout Jews. He decided, now I'm gonna take Peter also. This is the kingdom of heaven suffering violence. Who was doing this? This was the white man. Man, don't make me the enemy, I'm just a messenger. The white man did this.
 
 
-**[Matthew 27:24-26](/bible/matthew/27#v24)**  *[[2:03:35](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7415s)]*
+**[Matthew 27:24-26](/bible/matthew/27#v24)**  *[[2:04:04](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7444s)]*
 
 > <sup>[24](/bible/matthew/27#v24)</sup> When Pilate saw that he could prevail nothing, but that rather a tumult was made, he took water, and washed his hands before the multitude, saying, I am innocent of the blood of this just person: see ye to it.
 
@@ -529,35 +529,35 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 - And when they had: When they put that crown of thorns in the head, you think it's laid it down gently? They smashed that thing into his skull. The kingdom of heaven suffering violence. This is by the hand of the white man. You can't rewrite no history, white man; this what happened. You can't convince me nothing else: I know how to read. Ain't no friend do that to nobody. The devil is in the details.
 
 
-**[John 19:34](/bible/john/19#v34)**  *[[2:06:44](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7604s)]*
+**[John 19:34](/bible/john/19#v34)**  *[[2:07:34](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7654s)]*
 
 > <sup>[34](/bible/john/19#v34)</sup> But one of the soldiers with a spear pierced his side, and forthwith came there out blood and water.
 
 - But one of the: So after he's dead, they pierced him with a spear. We had all wicked people right there consenting to that stuff. They're gonna pay for that too; you don't get absolved from that.
 
 
-**[Luke 1:71](/bible/luke/1#v71)**  *[[2:07:37](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7657s)]*
+**[Luke 1:71](/bible/luke/1#v71)**  *[[2:07:56](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7676s)]*
 
 > <sup>[71](/bible/luke/1#v71)</sup> That we should be saved from our enemies, and from the hand of all that hate us;
 
 - That we should be: That we should be what? Saved from our enemy. So how the hell back then we understood who hate us, but now we don't understand who hate us? So what does it tell you? That we've been suffering violence, but they already turned it up. When did it really get turned up? When John the Baptist hit the scene, preparing the way for the Savior.
 
 
-**[Luke 2:1](/bible/luke/2#v1)**  *[[2:10:14](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7814s)]*
+**[Luke 2:1](/bible/luke/2#v1)**  *[[2:10:29](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7829s)]*
 
 > <sup>[1](/bible/luke/2#v1)</sup> And it came to pass in those days, that there went out a decree from Cesar Augustus, that all the world should be taxed.
 
 - there went out a: Who's Caesar Augustus? A white Edomite Roman; today you call him Italian. This is the hand of the enemy, the white man, that we had to be saved from.
 
 
-**[Luke 1:5](/bible/luke/1#v5)**  *[[2:10:14](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7814s)]*
+**[Luke 1:5](/bible/luke/1#v5)**  *[[2:11:01](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7861s)]*
 
 > <sup>[5](/bible/luke/1#v5)</sup> There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.
 
 - There was in the: So Caesar, Romans were ruling, but they had Herod as a vassal king. You're just set up as the king of that land, but you answered to Rome. So we had Herod, the white man; we had Augustus Caesar, the white man. These were the ones that was ruling over us. That's what he was talking about.
 
 
-**[Luke 23:3](/bible/luke/23#v3)**  *[[2:11:07](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7867s)]*
+**[Luke 23:3](/bible/luke/23#v3)**  *[[2:11:55](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7915s)]*
 
 > <sup>[3](/bible/luke/23#v3)</sup> And Pilate asked him, saying, Art thou the King of the Jews? And he answered him and said, Thou sayest it.
 
@@ -566,7 +566,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "salvation", "satan"
 
 <div class="reading">
 
-Reading from The subscription after 2 Timothy 4:22  *[[2:12:02](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=7922s)]*
+Reading from The subscription after 2 Timothy 4:22  *[[2:13:49](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8029s)]*
 
 > The Second Epistle unto Timotheus, ordained the first bishop of the church of the Ephesians, was written from Rome, when Paul was brought before Nero the second time.
 
@@ -577,7 +577,7 @@ Reading from The subscription after 2 Timothy 4:22  *[[2:12:02](https://www.yout
 
 <div class="reading">
 
-Reading from An article on Thessalonica  *[[2:13:43](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8023s)]*
+Reading from An article on Thessalonica  *[[2:14:46](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8086s)]*
 
 > Thessalonica was found in 315 BC by Cassander, a general under Alexander the Great.
 
@@ -590,7 +590,7 @@ Reading from An article on Thessalonica  *[[2:13:43](https://www.youtube.com/wat
 </div>
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:15:45](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8145s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:16:21](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8181s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -599,7 +599,7 @@ Reading from An article on Thessalonica  *[[2:13:43](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from What happened to the 12 disciples  *[[2:16:41](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8201s)]*
+Reading from What happened to the 12 disciples  *[[2:17:51](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8271s)]*
 
 > Peter was crucified around 66 A.D. in Rome under the persecution of Emperor Nero.
 
@@ -620,14 +620,14 @@ Reading from What happened to the 12 disciples  *[[2:16:41](https://www.youtube.
 </div>
 
 
-**[Obadiah 1:10](/bible/obadiah/1#v10)**  *[[2:22:07](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8527s)]*
+**[Obadiah 1:10](/bible/obadiah/1#v10)**  *[[2:22:55](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8575s)]*
 
 > <sup>[10](/bible/obadiah/1#v10)</sup> For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever.
 
 - thou shalt be cut off for ever: You're going to be cut off. I understand why you're doing what you're doing, but you're kicking against the pricks: you will not win, will not win. Christ is King. We are his disciples, we are the 12 tribes of Israel, and there's nothing you can do about it, buddy. That's right: you just gotta swallow that and eat it.
 
 
-**[2 Esdras 16:71-73](/bible/2-esdras/16#v71)**  *[[2:23:01](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8581s)]*
+**[2 Esdras 16:71-73](/bible/2-esdras/16#v71)**  *[[2:24:16](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8656s)]*
 
 > <sup>[71](/bible/2-esdras/16#v71)</sup> They shall be like mad men, sparing none, but still spoiling and destroying those that fear the Lord.
 
@@ -640,7 +640,7 @@ Reading from What happened to the 12 disciples  *[[2:16:41](https://www.youtube.
 - and they shall be: We're going to be tried as gold. But they're going to be like mad men, these nations, because they're going to be worried that their time is coming to end. There's nothing they can do about it, so all they can do now is kill us. You understand that, man? We ain't wavering in this. We're going to speak the truth of this Bible if it means our death. We're not going to change our words. We're not doing that. We say that, but God is going to try us against our words, and see if we believe what we said. Prepare yourself, prepare yourself. Find out if we just talking, or we believe what we say.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:24:37](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8677s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:25:25](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8725s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -653,7 +653,7 @@ Reading from What happened to the 12 disciples  *[[2:16:41](https://www.youtube.
 
 ## In Closing
 
-*[[2:25:29](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8729s)]* Remember, the devil is found in the details of his Bible. As Bishop says, SPA: study, pray, apply. The kingdom of heaven is yours.
+*[[2:26:06](https://www.youtube.com/watch?v=j8jDGzZvDx8&t=8766s)]* Remember, the devil is found in the details of his Bible. As Bishop says, SPA: study, pray, apply. The kingdom of heaven is yours.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 
 ## Introduction
 
-*[[2:17](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=137s)]* Shalom, everybody. Happy Sabbath. Good to be here. Excellent class, Lord's will. Hope you guys enjoy it. Today's class is entitled There Is No Peace Without Salvation, or freedom, or salvation. There's no peace without salvation or freedom. Same thing. I want to open up with Deuteronomy 8 verse 1. I'm going to go through this chapter extensively. Me and Laba always talk about this chapter all the time. One of our favorite chapters in Deuteronomy. There's always a lot of gems in there.
+*[[3:09](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=189s)]* Shalom, everybody. Happy Sabbath. Good to be here. Excellent class, Lord's will. Hope you guys enjoy it. Today's class is entitled There Is No Peace Without Salvation, or freedom, or salvation. There's no peace without salvation or freedom. Same thing. I want to open up with Deuteronomy 8 verse 1. I'm going to go through this chapter extensively. Me and Laba always talk about this chapter all the time. One of our favorite chapters in Deuteronomy. There's always a lot of gems in there.
 
 ## Scriptures Opened
 
-**[Deuteronomy 8:1-3](/bible/deuteronomy/8#v1)**  *[[3:30](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=210s)]*
+**[Deuteronomy 8:1-3](/bible/deuteronomy/8#v1)**  *[[3:54](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=234s)]*
 
 > <sup>[1](/bible/deuteronomy/8#v1)</sup> All the commandments which I command thee this day shall ye observe to do, that ye may live, and multiply, and go in and possess the land which the Lord sware unto your fathers.
 
@@ -40,14 +40,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - That man doth not live by bread only, but by every word that proceedeth out of the mouth of the Lord doth man live: So the Most High want us to understand that it's not about just your bread and your resources, but you must also live by the Lord as well, his words. That's where Christ got it from.
 
 
-**[Matthew 4:4](/bible/matthew/4#v4)**  *[[5:46](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=346s)]*
+**[Matthew 4:4](/bible/matthew/4#v4)**  *[[5:48](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=348s)]*
 
 > <sup>[4](/bible/matthew/4#v4)</sup> But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.
 
 - Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God: So Christ said the exact same thing.
 
 
-**[Deuteronomy 8:4-6](/bible/deuteronomy/8#v4)**  *[[6:00](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=360s)]*
+**[Deuteronomy 8:4-6](/bible/deuteronomy/8#v4)**  *[[6:20](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=380s)]*
 
 > <sup>[4](/bible/deuteronomy/8#v4)</sup> Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Therefore thou shalt keep the commandments of the Lord thy God, to walk in his ways, and to fear him: So you notice whenever he talks about the land, he always goes back to keeping the commandments, because you cannot acquire the land or retain the land if you're not keeping the laws and statutes.
 
 
-**[Hebrews 12:5-6](/bible/hebrews/12#v5)**  *[[7:25](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=445s)]*
+**[Hebrews 12:5-6](/bible/hebrews/12#v5)**  *[[7:48](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=468s)]*
 
 > <sup>[5](/bible/hebrews/12#v5)</sup> And ye have forgotten the exhortation which speaketh unto you as unto children, My son, despise not thou the chastening of the Lord, nor faint when thou art rebuked of him:
 >
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And scourgeth every son whom he receiveth: Whom he receives and who he gives land to. Saying the same exact thing.
 
 
-**[Habakkuk 1:12](/bible/habakkuk/1#v12)**  *[[8:14](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=494s)]*
+**[Habakkuk 1:12](/bible/habakkuk/1#v12)**  *[[8:52](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=532s)]*
 
 > <sup>[12](/bible/habakkuk/1#v12)</sup> Art thou not from everlasting, O Lord my God, mine Holy One? we shall not die. O Lord, thou hast ordained them for judgment; and, O mighty God, thou hast established them for correction.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - O mighty God, thou hast established them for correction: He established these nations for our correction. Cuz Israel, we would not humble ourselves down. We would constantly rebel, rebel, rebel against the Lord. So the Most High raise up these nations to humble us the same way he humbled us in that wilderness for them 40 years. This is a humbling period where we're not in the land and we're scattered abroad and we're trying to recover ourselves from the snare of the devil and from the ignorance that's in us all over the world. So right now we are in that chastening stage before we are allowed to acquire that land once again, that's being fought over as we speak by the Israelis and the so-called Palestinians.
 
 
-**[Deuteronomy 8:7-9](/bible/deuteronomy/8#v7)**  *[[9:52](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=592s)]*
+**[Deuteronomy 8:7-9](/bible/deuteronomy/8#v7)**  *[[10:18](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=618s)]*
 
 > <sup>[7](/bible/deuteronomy/8#v7)</sup> For the Lord thy God bringeth thee into a good land, a land of brooks of water, of fountains and depths that spring out of valleys and hills;
 >
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - A land wherein thou shalt eat bread without scarceness: Without scarceness means we are going to have more than enough.
 
 
-**[Hebrews 11:15-16](/bible/hebrews/11#v15)**  *[[12:48](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=768s)]*
+**[Hebrews 11:15-16](/bible/hebrews/11#v15)**  *[[13:25](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=805s)]*
 
 > <sup>[15](/bible/hebrews/11#v15)</sup> And truly, if they had been mindful of that country from whence they came out, they might have had opportunity to have returned.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - That is, an heavenly: That's how you know it's divine. It's of God. Immortality within that land. Paradise.
 
 
-**[Wisdom of Solomon 12:7](/bible/wisdom-of-solomon/12#v7)**  *[[15:46](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=946s)]*
+**[Wisdom of Solomon 12:7](/bible/wisdom-of-solomon/12#v7)**  *[[15:57](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=957s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/12#v7)</sup> That the land, which thou esteemedst above all other, might receive a worthy colony of God’s children.
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Might receive a worthy colony of God's children: Are God's children in the land now? No. A land that's worthy of the righteous must be obtained and retained by the righteous. The land must match the people. The people must match the land.
 
 
-**[2 Maccabees 5:19-20](/bible/2-maccabees/5#v19)**  *[[17:38](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1058s)]*
+**[2 Maccabees 5:19-20](/bible/2-maccabees/5#v19)**  *[[18:10](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1090s)]*
 
 > <sup>[19](/bible/2-maccabees/5#v19)</sup> Nevertheless God did not choose the people for the place’s sake, but the place for the people’s sake.
 >
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - So again, the great Lord being reconciled, it was set up with all glory: When it came to the Hasmonean family, we were granted access to that land again. But even that was short-lived. That's why I said earlier in Hebrews, a better country.
 
 
-**[Deuteronomy 8:10-13](/bible/deuteronomy/8#v10)**  *[[20:49](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1249s)]*
+**[Deuteronomy 8:10-13](/bible/deuteronomy/8#v10)**  *[[21:44](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1304s)]*
 
 > <sup>[10](/bible/deuteronomy/8#v10)</sup> When thou hast eaten and art full, then thou shalt bless the Lord thy God for the good land which he hath given thee.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And all that thou hast is multiplied: You are wealthy beyond wealthy, to the point where you can pass your wealth to your children. When your children receive an inheritance from you, that's wealth. Not rich. These celebrities, that's negro rich. That's not wealth. You got money today, you broke tomorrow. They catch a lawsuit, you're done. Negro rich is not wealthy. That's negro wealth, not godly wealth. That's a big difference.
 
 
-**[Proverbs 30:8-9](/bible/proverbs/30#v8)**  *[[29:46](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1786s)]*
+**[Proverbs 30:8-9](/bible/proverbs/30#v8)**  *[[30:32](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1832s)]*
 
 > <sup>[8](/bible/proverbs/30#v8)</sup> Remove far from me vanity and lies: give me neither poverty nor riches; feed me with food convenient for me:
 
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Lest I be full, and deny thee: That's what we read earlier. Lest you get full and forget the Lord. If you're too poor, you'll get mad at God for being too poor. If you're too rich, you'll become too arrogant to serve God. So he said, "Listen, just put me in the middle. Don't give me too little or too much. Give me just enough."
 
 
-**[Deuteronomy 6:10](/bible/deuteronomy/6#v10)**  *[[31:18](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1878s)]*
+**[Deuteronomy 6:10](/bible/deuteronomy/6#v10)**  *[[31:40](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=1900s)]*
 
 > <sup>[10](/bible/deuteronomy/6#v10)</sup> And it shall be, when the Lord thy God shall have brought thee into the land which he sware unto thy fathers, to Abraham, to Isaac, and to Jacob, to give thee great and goodly cities, which thou buildedst not,
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Which thou buildedst not: Because when we came into the land, it was already made. We said, we going to take this. Because it ain't belong to them anyway. Likewise it'll be so again.
 
 
-**[2 Esdras 7:11-13](/bible/2-esdras/7#v11)**  *[[35:56](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2156s)]*
+**[2 Esdras 7:11-13](/bible/2-esdras/7#v11)**  *[[36:08](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2168s)]*
 
 > <sup>[11](/bible/2-esdras/7#v11)</sup> Because for their sakes I made the world: and when Adam transgressed my statutes, then was decreed that now is done.
 
@@ -198,14 +198,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And brought immortal fruit: That's the city we looking for earlier in Hebrews 11. A heavenly city where immortality is found.
 
 
-**[1 Chronicles 4:24](/bible/1-chronicles/4#v24)**  *[[37:35](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2255s)]*
+**[1 Chronicles 4:24](/bible/1-chronicles/4#v24)**  *[[37:45](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2265s)]*
 
 > <sup>[24](/bible/1-chronicles/4#v24)</sup> The sons of Simeon were, Nemuel, and Jamin, Jarib, Zerah, and Shaul:
 
 - The sons of Simeon were Nemuel, and Jamin, Jarib, Zerah, and Shaul: So the point here is the sons of Simeon.
 
 
-**[1 Chronicles 4:40](/bible/1-chronicles/4#v40)**  *[[37:35](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2255s)]*
+**[1 Chronicles 4:40](/bible/1-chronicles/4#v40)**  *[[38:01](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2281s)]*
 
 > <sup>[40](/bible/1-chronicles/4#v40)</sup> And they found fat pasture and good, and the land was wide, and quiet, and peaceable; for they of Ham had dwelt there of old.
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - For they of Ham had dwelt there of old: They laid the groundwork, is what it's saying.
 
 
-**[Deuteronomy 8:16-17](/bible/deuteronomy/8#v16)**  *[[39:24](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2364s)]*
+**[Deuteronomy 8:16-17](/bible/deuteronomy/8#v16)**  *[[40:09](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2409s)]*
 
 > <sup>[16](/bible/deuteronomy/8#v16)</sup> Who fed thee in the wilderness with manna, which thy fathers knew not, that he might humble thee, and that he might prove thee, to do thee good at thy latter end;
 
@@ -262,14 +262,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Of the Rock that begat thee thou art unmindful: We are his literal children. His children rebel. Like your kids rebel, you got to chastise them.
 
 
-**[Deuteronomy 32:36](/bible/deuteronomy/32#v36)**  *[[47:07](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2827s)]*
+**[Deuteronomy 32:36](/bible/deuteronomy/32#v36)**  *[[47:16](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2836s)]*
 
 > <sup>[36](/bible/deuteronomy/32#v36)</sup> For the Lord shall judge his people, and repent himself for his servants, when he seeth that their power is gone, and there is none shut up, or left.
 
 - When he seeth that their power is gone: Is our power gone? Yes, it's gone. We have no power whatsoever. And we are so delusional. We think we have power. We can vote. We have spending power. No, we don't. Our power as a nation is gone. We are divided. We are a fractured people, a divided people in which there is no faith: different nationalities, different languages, religions, beliefs and politics. We are a powerless people. If you think we're not, watch what Trump does. All the rights we fought for in the 60s, they gone with the stroke of a pen. Power is gone.
 
 
-**[Isaiah 32:17-18](/bible/isaiah/32#v17)**  *[[48:48](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2928s)]*
+**[Isaiah 32:17-18](/bible/isaiah/32#v17)**  *[[49:39](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=2979s)]*
 
 > <sup>[17](/bible/isaiah/32#v17)</sup> And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever.
 
@@ -286,33 +286,33 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And my people shall dwell in a peaceable habitation: I told you it all goes hand in hand.
 
 
-**[Jeremiah 25:34](/bible/jeremiah/25#v34)**  *[[51:26](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3086s)]*
+**[Jeremiah 25:34](/bible/jeremiah/25#v34)**  *[[52:15](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3135s)]*
 
 > <sup>[34](/bible/jeremiah/25#v34)</sup> Howl, ye shepherds, and cry; and wallow yourselves in the ashes, ye principal of the flock: for the days of your slaughter and of your dispersions are accomplished; and ye shall fall like a pleasant vessel.
 
 - For the days of your slaughter and of your dispersions are accomplished: That means it's time to go home. That's why we're called the diaspora, because we are the dispersed.
 
 
-**[Jeremiah 25:37](/bible/jeremiah/25#v37)**  *[[52:30](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3150s)]*
+**[Jeremiah 25:37](/bible/jeremiah/25#v37)**  *[[53:08](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3188s)]*
 
 > <sup>[37](/bible/jeremiah/25#v37)</sup> And the peaceable habitations are cut down because of the fierce anger of the Lord.
 
 - And the peaceable habitations are cut down because of the fierce anger of the Lord: So we had peaceable habitations, but we lost it because we rebelled against the Lord. You're not getting no quiet. You getting ghetto, pissy staircases, Section 8, welfare, garbage in the street, dirty brown water in Detroit, lead water.
 
 
-**[2 Chronicles 27:4](/bible/2-chronicles/27#v4)**  *[[54:43](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3283s)]*
+**[2 Chronicles 27:4](/bible/2-chronicles/27#v4)**  *[[55:21](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3321s)]*
 
 > <sup>[4](/bible/2-chronicles/27#v4)</sup> Moreover he built cities in the mountains of Judah, and in the forests he built castles and towers.
 
 
-**[Isaiah 48:22](/bible/isaiah/48#v22)**  *[[56:15](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3375s)]*
+**[Isaiah 48:22](/bible/isaiah/48#v22)**  *[[56:57](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3417s)]*
 
 > <sup>[22](/bible/isaiah/48#v22)</sup> There is no peace, saith the Lord, unto the wicked.
 
 - There is no peace, saith the Lord, unto the wicked: We were wicked. We lost the peace. We lost it cuz there's no peaceable, wide, quiet place for wicked negroes. And the heathens go for them too.
 
 
-**[Isaiah 52:7](/bible/isaiah/52#v7)**  *[[57:04](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3424s)]*
+**[Isaiah 52:7](/bible/isaiah/52#v7)**  *[[57:42](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3462s)]*
 
 > <sup>[7](/bible/isaiah/52#v7)</sup> How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!
 
@@ -325,7 +325,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - That saith unto Zion, Thy God reigneth: That says to Zion, our God reigns, and he's black like you. He look like you and me. Not some pale Charles Manson in the sky or a Brad Pitt in the sky. Half Brad Pitt, half Barney. That's your god in Christianity. Love all the time. That's not the Bible.
 
 
-**[Isaiah 61:1-2](/bible/isaiah/61#v1)**  *[[59:27](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3567s)]*
+**[Isaiah 61:1-2](/bible/isaiah/61#v1)**  *[[59:43](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3583s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 
@@ -342,14 +342,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - To comfort all that mourn: To comfort us that mourn, because his year of vengeance is coming.
 
 
-**[Isaiah 61:4](/bible/isaiah/61#v4)**  *[[1:01:59](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3719s)]*
+**[Isaiah 61:4](/bible/isaiah/61#v4)**  *[[1:02:28](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3748s)]*
 
 > <sup>[4](/bible/isaiah/61#v4)</sup> And they shall build the old wastes, they shall raise up the former desolations, and they shall repair the waste cities, the desolations of many generations.
 
 - And they shall build the old wastes: The old waste is what? Our land.
 
 
-**[Ezekiel 36:11-12](/bible/ezekiel/36#v11)**  *[[1:02:52](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3772s)]*
+**[Ezekiel 36:11-12](/bible/ezekiel/36#v11)**  *[[1:03:14](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3794s)]*
 
 > <sup>[11](/bible/ezekiel/36#v11)</sup> And I will multiply upon you man and beast; and they shall increase and bring fruit: and I will settle you after your old estates, and will do better unto you than at your beginnings: and ye shall know that I am the Lord.
 
@@ -360,7 +360,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Yea, I will cause men to walk upon you, even my people Israel: To walk upon you is the land. He's talking to us and he's speaking to the land. The land is alive and it knows its people are not on it. That's why it don't grow nothing. That's why it's a damn desert. You guys don't belong here. I'm not growing nothing. You dropping bombs on me. It knows we're not there. That's why earlier it said that the land might receive a worthy colony of his people.
 
 
-**[Ezekiel 36:26-27](/bible/ezekiel/36#v26)**  *[[1:05:57](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3957s)]*
+**[Ezekiel 36:26-27](/bible/ezekiel/36#v26)**  *[[1:05:55](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=3955s)]*
 
 > <sup>[26](/bible/ezekiel/36#v26)</sup> A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh.
 
@@ -373,14 +373,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And cause you to walk in my statutes: This goes to Hebrews 8:10, where it talks about I'll write my laws in your heart and your mind.
 
 
-**[Ezekiel 36:35](/bible/ezekiel/36#v35)**  *[[1:07:20](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4040s)]*
+**[Ezekiel 36:35](/bible/ezekiel/36#v35)**  *[[1:07:42](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4062s)]*
 
 > <sup>[35](/bible/ezekiel/36#v35)</sup> And they shall say, This land that was desolate is become like the garden of Eden; and the waste and desolate and ruined cities are become fenced, and are inhabited.
 
 - This land that was desolate is become like the garden of Eden: It'll return to the Garden of Eden, because Jerusalem is part of the Garden of Eden.
 
 
-**[Isaiah 61:5-6](/bible/isaiah/61#v5)**  *[[1:08:45](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4125s)]*
+**[Isaiah 61:5-6](/bible/isaiah/61#v5)**  *[[1:09:01](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4141s)]*
 
 > <sup>[5](/bible/isaiah/61#v5)</sup> And strangers shall stand and feed your flocks, and the sons of the alien shall be your plowmen and your vinedressers.
 
@@ -391,7 +391,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Ye shall eat the riches of the Gentiles: We will eat the wealth of the nations, because their wealth is our wealth anyway. It don't belong to them in the first place. They're slaves on the loose. The leash got broken. We're going to put them back on it in the kingdom.
 
 
-**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[1:10:17](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4217s)]*
+**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[1:10:47](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4247s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 
@@ -402,14 +402,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And give him no rest: Do not give the Lord any rest. Make sure he hears us all the time.
 
 
-**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:11:06](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4266s)]*
+**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:11:35](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4295s)]*
 
 > <sup>[1](/bible/isaiah/58#v1)</sup> Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins.
 
 - And shew my people their transgression: That's our job, to show our people their transgression.
 
 
-**[Isaiah 13:2-3](/bible/isaiah/13#v2)**  *[[1:11:50](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4310s)]*
+**[Isaiah 13:2-3](/bible/isaiah/13#v2)**  *[[1:11:59](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4319s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
@@ -420,23 +420,23 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - I have commanded my sanctified ones, I have also called my mighty ones for mine anger: Sanctified ones is us. The mighty ones are the angels that activate whenever we go out there and teach the word of God. We prophesy what's in this Bible here. The angels come forth and make sure it comes to pass, so that they'll know a prophet been among them. And there's no denying it.
 
 
-*[[1:12:31](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4351s)]* There can be no peace until our enemies are at war. The Most High is rousing up the spirits of these nations to go against each other. And once they're at war, we can go home. The aftermath is our peace.
+*[[1:13:02](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4382s)]* There can be no peace until our enemies are at war. The Most High is rousing up the spirits of these nations to go against each other. And once they're at war, we can go home. The aftermath is our peace.
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:13:20](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4400s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:13:43](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4423s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
 - Of war, and of evil, and of pestilence: So we must prophesy these things so that it can come to pass and we can get what the Lord promised us.
 
 
-**[Matthew 10:18](/bible/matthew/10#v18)**  *[[1:14:06](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4446s)]*
+**[Matthew 10:18](/bible/matthew/10#v18)**  *[[1:14:46](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4486s)]*
 
 > <sup>[18](/bible/matthew/10#v18)</sup> And ye shall be brought before governors and kings for my sake, for a testimony against them and the Gentiles.
 
 - And ye shall be brought before governors and kings for my sake: This goes back to Isaiah 13, where it said they'll go to the gates of the nobles.
 
 
-**[Matthew 10:22](/bible/matthew/10#v22)**  *[[1:15:43](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4543s)]*
+**[Matthew 10:22](/bible/matthew/10#v22)**  *[[1:15:45](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4545s)]*
 
 > <sup>[22](/bible/matthew/10#v22)</sup> And ye shall be hated of all men for my name’s sake: but he that endureth to the end shall be saved.
 
@@ -445,7 +445,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - But he that endureth to the end shall be saved: And be granted that estate we've been reading about since the start of the class.
 
 
-**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:16:22](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4582s)]*
+**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:16:57](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4617s)]*
 
 > <sup>[28](/bible/matthew/10#v28)</sup> And fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell.
 
@@ -454,56 +454,56 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - But rather fear him which is able to destroy both soul and body in hell: So don't fear man.
 
 
-**[John 16:2](/bible/john/16#v2)**  *[[1:17:01](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4621s)]*
+**[John 16:2](/bible/john/16#v2)**  *[[1:17:52](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4672s)]*
 
 > <sup>[2](/bible/john/16#v2)</sup> They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.
 
 - Whosoever killeth you will think that he doeth God service: There'll come a time where this word of God will be so damaging to people, they're going to kill you and think that they're doing God a favor. That's how much hatred will increase when this gospel spreads and they can't stop it.
 
 
-**[Genesis 15:15](/bible/genesis/15#v15)**  *[[1:19:13](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4753s)]*
+**[Genesis 15:15](/bible/genesis/15#v15)**  *[[1:19:12](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4752s)]*
 
 > <sup>[15](/bible/genesis/15#v15)</sup> And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age.
 
 - And thou shalt go to thy fathers in peace: What does it mean to go to your fathers? That means you would return back to the righteous. You go to your fathers in peace.
 
 
-**[2 Chronicles 34:1](/bible/2-chronicles/34#v1)**  *[[1:19:13](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4753s)]*
+**[2 Chronicles 34:1](/bible/2-chronicles/34#v1)**  *[[1:19:50](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4790s)]*
 
 > <sup>[1](/bible/2-chronicles/34#v1)</sup> Josiah was eight years old when he began to reign, and he reigned in Jerusalem one and thirty years.
 
 - Josiah was eight years old when he began to reign: So Josiah was righteous, and he reigned 31 years.
 
 
-**[2 Chronicles 34:28](/bible/2-chronicles/34#v28)**  *[[1:21:47](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4907s)]*
+**[2 Chronicles 34:28](/bible/2-chronicles/34#v28)**  *[[1:21:51](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4911s)]*
 
 > <sup>[28](/bible/2-chronicles/34#v28)</sup> Behold, I will gather thee to thy fathers, and thou shalt be gathered to thy grave in peace, neither shall thine eyes see all the evil that I will bring upon this place, and upon the inhabitants of the same. So they brought the king word again.
 
 - And thou shalt be gathered to thy grave in peace: That goes back to your fathers in peace. The same thing he told Abraham, he told Josiah: go to your fathers in peace. Go to your grave in peace. Same thing. So my point is that through that persecution and tribulation, there should be no fear. These things are going to happen. People going to be killed. They're going to lose their lives for this truth. But you will return to your fathers in peace.
 
 
-**[Psalms 4:8](/bible/psalms/4#v8)**  *[[1:22:30](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4950s)]*
+**[Psalms 4:8](/bible/psalms/4#v8)**  *[[1:22:44](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4964s)]*
 
 > <sup>[8](/bible/psalms/4#v8)</sup> I will both lay me down in peace, and sleep: for thou, Lord, only makest me dwell in safety.
 
 - I will both lay me down in peace, and sleep: They return to their fathers in peace.
 
 
-**[Isaiah 57:2](/bible/isaiah/57#v2)**  *[[1:23:18](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=4998s)]*
+**[Isaiah 57:2](/bible/isaiah/57#v2)**  *[[1:23:33](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5013s)]*
 
 > <sup>[2](/bible/isaiah/57#v2)</sup> He shall enter into peace: they shall rest in their beds, each one walking in his uprightness.
 
 - Each one walking in his uprightness: So they're not just dead and gone, laying in the grave. They're up there walking in paradise.
 
 
-**[Wisdom of Solomon 3:1](/bible/wisdom-of-solomon/3#v1)**  *[[1:24:02](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5042s)]*
+**[Wisdom of Solomon 3:1](/bible/wisdom-of-solomon/3#v1)**  *[[1:24:14](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5054s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/3#v1)</sup> But the souls of the righteous are in the hand of God, and there shall no torment touch them.
 
 - But the souls of the righteous are in the hand of God: We must be mindful that it's not the end.
 
 
-**[2 Corinthians 5:8-9](/bible/2-corinthians/5#v8)**  *[[1:24:46](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5086s)]*
+**[2 Corinthians 5:8-9](/bible/2-corinthians/5#v8)**  *[[1:25:23](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5123s)]*
 
 > <sup>[8](/bible/2-corinthians/5#v8)</sup> We are confident, I say, and willing rather to be absent from the body, and to be present with the Lord.
 
@@ -514,14 +514,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - We may be accepted of him: We become a worthy colony of God's children.
 
 
-**[Philippians 1:21](/bible/philippians/1#v21)**  *[[1:25:38](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5138s)]*
+**[Philippians 1:21](/bible/philippians/1#v21)**  *[[1:26:30](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5190s)]*
 
 > <sup>[21](/bible/philippians/1#v21)</sup> For to me to live is Christ, and to die is gain.
 
 - For to me to live is Christ, and to die is gain: Cuz he get to go home. Get to go to paradise, get that new body, and be good.
 
 
-**[Jeremiah 29:5-7](/bible/jeremiah/29#v5)**  *[[1:28:45](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5325s)]*
+**[Jeremiah 29:5-7](/bible/jeremiah/29#v5)**  *[[1:29:29](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=5369s)]*
 
 > <sup>[5](/bible/jeremiah/29#v5)</sup> Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them;
 
@@ -544,9 +544,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 
 *[[1:41:44](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6104s)]* **In The News: Malcolm X, in the interview: "The black man in America for the past 400 years has been like a boy in the white man's house."** — If I were Esau, I give you nothing. And Esau is not stupid. That's why he rules. You get the illusion of more. That's called captivity.
 
-*[[1:43:08](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6188s)]* That's why this whole class is going into us eventually getting out of here. While we're here, being productive, self-sustaining over time, so that way we're prepared when it's time to go. Because after a while this gospel will become outlawed. What happened to us in France will happen to us eventually worldwide.
+*[[1:43:39](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6219s)]* That's why this whole class is going into us eventually getting out of here. While we're here, being productive, self-sustaining over time, so that way we're prepared when it's time to go. Because after a while this gospel will become outlawed. What happened to us in France will happen to us eventually worldwide.
 
-**[Leviticus 20:24](/bible/leviticus/20#v24)**  *[[1:44:30](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6270s)]*
+**[Leviticus 20:24](/bible/leviticus/20#v24)**  *[[1:44:51](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6291s)]*
 
 > <sup>[24](/bible/leviticus/20#v24)</sup> But I have said unto you, Ye shall inherit their land, and I will give it unto you to possess it, a land that floweth with milk and honey: I am the Lord your God, which have separated you from other people.
 
@@ -555,45 +555,45 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Which have separated you from other people: We are going to by default separate ourselves in ways that they cannot force us to segregate ourselves in.
 
 
-**[Leviticus 20:26](/bible/leviticus/20#v26)**  *[[1:47:19](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6439s)]*
+**[Leviticus 20:26](/bible/leviticus/20#v26)**  *[[1:47:44](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6464s)]*
 
 > <sup>[26](/bible/leviticus/20#v26)</sup> And ye shall be holy unto me: for I the Lord am holy, and have severed you from other people, that ye should be mine.
 
 - And have severed you from other people: Separated and severed, the same thing.
 
 
-**[Ezra 9:1](/bible/ezra/9#v1)**  *[[1:48:17](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6497s)]*
+**[Ezra 9:1](/bible/ezra/9#v1)**  *[[1:48:21](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6501s)]*
 
 > <sup>[1](/bible/ezra/9#v1)</sup> Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.
 
 
-**[Ezra 10:11](/bible/ezra/10#v11)**  *[[1:49:01](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6541s)]*
+**[Ezra 10:11](/bible/ezra/10#v11)**  *[[1:49:05](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6545s)]*
 
 > <sup>[11](/bible/ezra/10#v11)</sup> Now therefore make confession unto the Lord God of your fathers, and do his pleasure: and separate yourselves from the people of the land, and from the strange wives.
 
 - And separate yourselves from the people of the land, and from the strange wives: God says no more. Marry your own people. That alone will be a problem. They can't tell you who you can and can't be with.
 
 
-**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[1:49:41](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6581s)]*
+**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[1:50:08](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6608s)]*
 
 > <sup>[2](/bible/nehemiah/9#v2)</sup> And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.
 
 - And the seed of Israel separated themselves from all strangers: That goes into marrying them. That goes into their customs, their holidays, their politics, all of that.
 
 
-**[Nehemiah 10:28](/bible/nehemiah/10#v28)**  *[[1:50:39](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6639s)]*
+**[Nehemiah 10:28](/bible/nehemiah/10#v28)**  *[[1:50:43](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6643s)]*
 
 > <sup>[28](/bible/nehemiah/10#v28)</sup> And the rest of the people, the priests, the Levites, the porters, the singers, the Nethinims, and all they that had separated themselves from the people of the lands unto the law of God, their wives, their sons, and their daughters, every one having knowledge, and having understanding;
 
 
-**[Nehemiah 13:3](/bible/nehemiah/13#v3)**  *[[1:50:39](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6639s)]*
+**[Nehemiah 13:3](/bible/nehemiah/13#v3)**  *[[1:51:28](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6688s)]*
 
 > <sup>[3](/bible/nehemiah/13#v3)</sup> Now it came to pass, when they had heard the law, that they separated from Israel all the mixed multitude.
 
 - That they separated from Israel all the mixed multitude: To show that these laws and commandments by default cause us to separate ourselves from the heathens and their customs.
 
 
-**[Esther (Greek) 13:4-6](/bible/esther-greek/13#v4)**  *[[1:52:31](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6751s)]*
+**[Esther (Greek) 13:4-6](/bible/esther-greek/13#v4)**  *[[1:52:48](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=6768s)]*
 
 > <sup>[4](/bible/esther-greek/13#v4)</sup> Declared unto us, that in all nations throughout the world there was scattered a certain malicious people, that had laws contrary to all nations, and continually despised the commandments of kings, so as the uniting of our kingdoms, honourably intended by us, cannot go forward.
 
@@ -618,9 +618,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 
 *[[1:58:30](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7110s)]* **In The News: Malcolm X, in the clip: "It was based on land, the basis of independence."** — Land is the basis of independence. You cannot be independent and not have your own land. I'm referring to what we read earlier: the Lord puts us back in our land. So in order for us to acquire that land, it will require bloodshed. From who? From us. When we prophesy against these nations and we teach our people to keep the laws of God, and this movement grows too threatening to the powers that be, remember I said earlier in John 16, they will kill us thinking that they're doing God a service. It will require our blood to be shed, just as Christ's blood was shed. Paul's blood was shed for this gospel's sake. Peter's blood was shed. Most of the twelve's blood was shed, with the acceptance of John, for the gospel's sake. And every last one of those men will acquire the very land you heard about earlier today.
 
-*[[2:00:13](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7213s)]* Blood will be shed before independence. And with independence comes what? Land.
+*[[2:00:18](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7218s)]* Blood will be shed before independence. And with independence comes what? Land.
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[2:01:55](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7315s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[2:03:06](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7386s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -635,14 +635,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 
 *[[2:04:25](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7465s)]* **In The News: Dr. Claude Anderson, in a clip: "You must have a code of conduct on how you're going to treat each other."** — That's God's laws. And economic goes into land also, owning property of some kind. But the part I wanted was the moral code of conduct. You can get all the reparations you want. If your moral conduct is out of order, that money mean nothing. A bunch of and money means nothing. You must reform the mind of a man before putting money in his hand.
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[2:08:35](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7715s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[2:08:40](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7720s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
 - Wherefore come out from among them, and be ye separate: Separate yourselves, like Ezra and Nehemiah said to us way back in Persia. The same rules apply today.
 
 
-**[2 Maccabees 15:9](/bible/2-maccabees/15#v9)**  *[[2:10:05](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7805s)]*
+**[2 Maccabees 15:9](/bible/2-maccabees/15#v9)**  *[[2:10:23](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7823s)]*
 
 > <sup>[9](/bible/2-maccabees/15#v9)</sup> And so comforting them out of the law and the prophets, and withal putting them in mind of the battles that they won afore, he made them more cheerful.
 
@@ -651,14 +651,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And withal putting them in mind of the battles that they won afore: So even now in this very room we're battling. The Bible is for self-repair. Reparations is your mind first.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[2:12:23](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7943s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[2:12:56](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7976s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - Might have hope: Hope in what? Receiving that land that belongs to us, that immortal body that's promised to us, that heavenly kingdom, that heavenly city promised to us.
 
 
-**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[2:13:07](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=7987s)]*
+**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[2:13:35](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8015s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 
@@ -673,7 +673,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - That then the Lord thy God will turn thy captivity: Once you keep his laws and commandments.
 
 
-**[Acts 4:32](/bible/acts/4#v32)**  *[[2:15:31](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8131s)]*
+**[Acts 4:32](/bible/acts/4#v32)**  *[[2:16:20](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8180s)]*
 
 > <sup>[32](/bible/acts/4#v32)</sup> And the multitude of them that believed were of one heart and of one soul: neither said any of them that ought of the things which he possessed was his own; but they had all things common.
 
@@ -684,14 +684,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - Neither said any of them that ought of the things which he possessed was his own: There was no selfishness found among us. Everyone cared about each other, not themselves. That goes back to moral conduct. God's laws.
 
 
-**[Acts 2:44](/bible/acts/2#v44)**  *[[2:19:44](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8384s)]*
+**[Acts 2:44](/bible/acts/2#v44)**  *[[2:19:52](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8392s)]*
 
 > <sup>[44](/bible/acts/2#v44)</sup> And all that believed were together, and had all things common;
 
 - And had all things common: They had a unity, a community.
 
 
-**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[2:20:33](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8433s)]*
+**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[2:20:51](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8451s)]*
 
 > <sup>[47](/bible/1-kings/8#v47)</sup> Yet if they shall bethink themselves in the land whither they were carried captives, and repent, and make supplication unto thee in the land of them that carried them captives, saying, We have sinned, and have done perversely, we have committed wickedness;
 
@@ -702,7 +702,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 - And pray unto thee toward their land: We are to pray unto our God toward our land. That shows how important our land is.
 
 
-**[1 Kings 8:53](/bible/1-kings/8#v53)**  *[[2:22:06](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8526s)]*
+**[1 Kings 8:53](/bible/1-kings/8#v53)**  *[[2:22:43](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8563s)]*
 
 > <sup>[53](/bible/1-kings/8#v53)</sup> For thou didst separate them from among all the people of the earth, to be thine inheritance, as thou spakest by the hand of Moses thy servant, when thou broughtest our fathers out of Egypt, O Lord God.
 
@@ -711,7 +711,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "salvation"]
 
 ## In Closing
 
-*[[2:22:55](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8575s)]* So all praise to the Most High for that. Hope you guys enjoyed the lesson. All praise to the Most High. Shalom. Happy Sabbath.
+*[[2:23:15](https://www.youtube.com/watch?v=Kj3JjC5aUME&t=8595s)]* So all praise to the Most High for that. Hope you guys enjoyed the lesson. All praise to the Most High. Shalom. Happy Sabbath.
 
 ---
 

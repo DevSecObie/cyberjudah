@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "the
 
 ## Introduction
 
-*[[0:04](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=4s)]* The origin of Easter: whether Easter is of pagan origin or something from the Bible. From Acts 12:4, the high holy days of Leviticus 23 and Alexander Hislop's The Two Babylons, Bishop Nathanyel shows that Easter is Ashtaroth, Astarte, Ishtar, the Queen of Heaven, that it is nowhere among the holy days the Most High gave, that Christ could not have been crucified on Good Friday and risen on Easter Sunday, and that the world God so loved is Israel.
+*[[0:38](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=38s)]* The origin of Easter: whether Easter is of pagan origin or something from the Bible. From Acts 12:4, the high holy days of Leviticus 23 and Alexander Hislop's The Two Babylons, Bishop Nathanyel shows that Easter is Ashtaroth, Astarte, Ishtar, the Queen of Heaven, that it is nowhere among the holy days the Most High gave, that Christ could not have been crucified on Good Friday and risen on Easter Sunday, and that the world God so loved is Israel.
 
 ## Scriptures Opened
 
-**[Acts 12:1-4](/bible/acts/12#v1)**  *[[2:01](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=121s)]*
+**[Acts 12:1-4](/bible/acts/12#v1)**  *[[2:21](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=141s)]*
 
 - **Host:** We've been deceived by the devil, to the extent that what we call Christianity today has shown a lot of deception, and a lot of our brothers and sisters have been soaked in it. They have given us a lot of philosophy, like Christmas, like Easter. Today we are going to treat the origin of Easter: whether Easter is of a pagan origin or something that is from the Bible. As the Bible says, prove everything.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "the
 > <sup>[4](/bible/acts/12#v4)</sup> And when he had apprehended him, he put him in prison, and delivered him to four quaternions of soldiers to keep him; intending after Easter to bring him forth to the people.
 
 
-**[Luke 22:1](/bible/luke/22#v1)**  *[[4:02](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=242s)]*
+**[Luke 22:1](/bible/luke/22#v1)**  *[[4:18](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=258s)]*
 
 > <sup>[1](/bible/luke/22#v1)</sup> Now the feast of unleavened bread drew nigh, which is called the Passover.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "the
 - I want all you listeners to understand that the Feast of Unleavened Bread is the Passover.
 
 
-**[Leviticus 23:1-3,5-6](/bible/leviticus/23#v1)**  *[[4:02](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=242s)]*
+**[Leviticus 23:1-3,5-6](/bible/leviticus/23#v1)**  *[[4:45](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=285s)]*
 
 > <sup>[1](/bible/leviticus/23#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "the
 
 <div class="reading">
 
-Reading from the New King James Version, Acts 12:3-4 · read by the host  *[[7:01](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=421s)]*
+Reading from the New King James Version, Acts 12:3-4 · read by the host  *[[7:08](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=428s)]*
 
 > And because he saw that it pleases the Jews, he proceeded further to … Peter also. Now it was during the Days of Unleavened Bread.
 
@@ -106,7 +106,7 @@ Reading from the New King James Version, Acts 12:3-4 · read by the host  *[[7:0
 </div>
 
 
-**[Job 30:29](/bible/job/30#v29)**  *[[7:01](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=421s)]*
+**[Job 30:29](/bible/job/30#v29)**  *[[7:53](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=473s)]*
 
 > <sup>[29](/bible/job/30#v29)</sup> I am a brother to dragons, and a companion to owls.
 
@@ -117,7 +117,7 @@ Reading from the New King James Version, Acts 12:3-4 · read by the host  *[[7:0
 
 <div class="reading">
 
-Reading from the New King James Version, Job 30:29-30 · read by the host  *[[8:03](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=483s)]*
+Reading from the New King James Version, Job 30:29-30 · read by the host  *[[8:30](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=510s)]*
 
 > My skin grows black and falls from me; my bones … with fever.
 
@@ -130,7 +130,7 @@ Reading from the New King James Version, Job 30:29-30 · read by the host  *[[8:
 </div>
 
 
-**[1 Samuel 7:3-4](/bible/1-samuel/7#v3)**  *[[9:10](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=550s)]*
+**[1 Samuel 7:3-4](/bible/1-samuel/7#v3)**  *[[9:49](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=589s)]*
 
 > <sup>[3](/bible/1-samuel/7#v3)</sup> And Samuel spake unto all the house of Israel, saying, If ye do return unto the Lord with all your hearts, then put away the strange gods and Ashtaroth from among you, and prepare your hearts unto the Lord, and serve him only: and he will deliver you out of the hand of the Philistines.
 >
@@ -145,21 +145,21 @@ Reading from the New King James Version, Job 30:29-30 · read by the host  *[[8:
 - So this pagan holiday of Easter: Easter is a modern pronunciation. The ancient name is Ashtaroth.
 
 
-**[1 Samuel 12:10](/bible/1-samuel/12#v10)**  *[[10:12](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=612s)]*
+**[1 Samuel 12:10](/bible/1-samuel/12#v10)**  *[[10:46](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=646s)]*
 
 > <sup>[10](/bible/1-samuel/12#v10)</sup> And they cried unto the Lord, and said, We have sinned, because we have forsaken the Lord, and have served Baalim and Ashtaroth: but now deliver us out of the hand of our enemies, and we will serve thee.
 
 - So again we read about the children of Israel celebrating Ashtaroth.
 
 
-**[1 Kings 11:5](/bible/1-kings/11#v5)**  *[[11:08](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=668s)]*
+**[1 Kings 11:5](/bible/1-kings/11#v5)**  *[[11:16](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=676s)]*
 
 > <sup>[5](/bible/1-kings/11#v5)</sup> For Solomon went after Ashtoreth the goddess of the Zidonians, and after Milcom the abomination of the Ammonites.
 
 - Solomon went after Ashtoreth, the goddess of the Zidonians. So the Zidonians' god was Ashtoreth. That is the same goddess, Easter.
 
 
-**[Esther 2:7](/bible/esther/2#v7)**  *[[11:08](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=668s)]*
+**[Esther 2:7](/bible/esther/2#v7)**  *[[12:13](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=733s)]*
 
 > <sup>[7](/bible/esther/2#v7)</sup> And he brought up Hadassah, that is, Esther, his uncle’s daughter: for she had neither father nor mother, and the maid was fair and beautiful; whom Mordecai, when her father and mother were dead, took for his own daughter.
 
@@ -174,7 +174,7 @@ Reading from the New King James Version, Job 30:29-30 · read by the host  *[[8:
 
 <div class="reading">
 
-Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, through page 109  *[[12:29](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=749s)]*
+Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, through page 109  *[[13:31](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=811s)]*
 
 > Then look at Easter. What means the term Easter itself? It is not a Christian name. It bears its Chaldean origin on its very forehead. Easter is nothing else than Astarte,
 
@@ -217,7 +217,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 </div>
 
 
-**[Jeremiah 44:15-19](/bible/jeremiah/44#v15)**  *[[17:29](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1049s)]*
+**[Jeremiah 44:15-19](/bible/jeremiah/44#v15)**  *[[18:01](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1081s)]*
 
 > <sup>[15](/bible/jeremiah/44#v15)</sup> Then all the men which knew that their wives had burned incense unto other gods, and all the women that stood by, a great multitude, even all the people that dwelt in the land of Egypt, in Pathros, answered Jeremiah, saying,
 >
@@ -240,7 +240,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - This is also from the Good News magazine: another form of it.
 
 
-**[Wisdom of Solomon 14:16](/bible/wisdom-of-solomon/14#v16)**  *[[20:27](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1227s)]*
+**[Wisdom of Solomon 14:16](/bible/wisdom-of-solomon/14#v16)**  *[[21:39](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1299s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/14#v16)</sup> Thus in process of time an ungodly custom grown strong was kept as a law, and graven images were worshipped by the commandments of kings.
 
@@ -251,7 +251,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - You have Easter, Christmas: various holidays are always ordained by the commandments of kings. They are ungodly customs.
 
 
-**[1 Timothy 4:7](/bible/1-timothy/4#v7)**  *[[21:28](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1288s)]*
+**[1 Timothy 4:7](/bible/1-timothy/4#v7)**  *[[22:23](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1343s)]*
 
 > <sup>[7](/bible/1-timothy/4#v7)</sup> But refuse profane and old wives’ fables, and exercise thyself rather unto godliness.
 
@@ -260,7 +260,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - Paul warned us about profane and old wives' fables. He said avoid that.
 
 
-**[2 Timothy 4:4](/bible/2-timothy/4#v4)**  *[[22:37](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1357s)]*
+**[2 Timothy 4:4](/bible/2-timothy/4#v4)**  *[[22:59](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1379s)]*
 
 > <sup>[4](/bible/2-timothy/4#v4)</sup> And they shall turn away their ears from the truth, and shall be turned unto fables.
 
@@ -269,7 +269,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - Now many times people ask the question, well, what is the truth? When we go to Psalms 119, it explains the truth.
 
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[22:37](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1357s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[23:43](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1423s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
@@ -280,7 +280,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - As we discussed, the word Easter is only found that time in the King James, Acts 12:4, but as we've proven it's also recorded under a different pronunciation in 1 Samuel 7:3 and 4, 1 Samuel 12:10 and 1 Kings 11:5, and as the name Esther.
 
 
-**[Titus 1:14](/bible/titus/1#v14)**  *[[23:57](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1437s)]*
+**[Titus 1:14](/bible/titus/1#v14)**  *[[25:04](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1504s)]*
 
 > <sup>[14](/bible/titus/1#v14)</sup> Not giving heed to Jewish fables, and commandments of men, that turn from the truth.
 
@@ -299,7 +299,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - **Host:** His argument is, why am I explaining things so deep? Why shouldn't I leave the church to do its own thing, if the people want to go to church and worship? I'm saying I'm not dealing with the commandments of men; I deal with the commandments of God and I deal with the truth. Like you have proven, the truth is the law, and the laws of the feasts are there in Leviticus 23. So why do you tell me about Easter, when I don't find any Easter in any of the high holy days?
 
 
-**[John 9:21-22](/bible/john/9#v21)**  *[[28:36](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1716s)]*
+**[John 9:21-22](/bible/john/9#v21)**  *[[29:12](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1752s)]*
 
 > <sup>[21](/bible/john/9#v21)</sup> But by what means he now seeth, we know not; or who hath opened his eyes, we know not: he is of age; ask him: he shall speak for himself.
 >
@@ -318,7 +318,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - So our people in these religious institutions are under the misconception that Christ was crucified on Good Friday and rose Easter Sunday.
 
 
-**[Luke 24:1-3,6-7](/bible/luke/24#v1)**  *[[29:50](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1790s)]*
+**[Luke 24:1-3,6-7](/bible/luke/24#v1)**  *[[30:46](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1846s)]*
 
 > <sup>[1](/bible/luke/24#v1)</sup> Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them.
 >
@@ -339,7 +339,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - You cannot get three days from him being crucified on Friday to Sunday morning. That is not a total of three days.
 
 
-**[Matthew 12:40](/bible/matthew/12#v40)**  *[[31:47](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1907s)]*
+**[Matthew 12:40](/bible/matthew/12#v40)**  *[[32:35](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1955s)]*
 
 > <sup>[40](/bible/matthew/12#v40)</sup> For as Jonas was three days and three nights in the whale’s belly; so shall the Son of man be three days and three nights in the heart of the earth.
 
@@ -350,7 +350,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - **Host:** This is also not rocket science.
 
 
-**[Luke 24:19-23](/bible/luke/24#v19)**  *[[33:02](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=1982s)]*
+**[Luke 24:19-23](/bible/luke/24#v19)**  *[[33:22](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2002s)]*
 
 > <sup>[19](/bible/luke/24#v19)</sup> And he said unto them, What things? And they said unto him, Concerning Jesus of Nazareth, which was a prophet mighty in deed and word before God and all the people:
 >
@@ -371,7 +371,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 - So we know if he rose early Sunday, when you go back it has to be 24 hours, 24 hours, 24 hours: that's a total of 72 hours in the earth.
 
 
-**[Matthew 27:45-46,50](/bible/matthew/27#v45)**  *[[35:06](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2106s)]*
+**[Matthew 27:45-46,50](/bible/matthew/27#v45)**  *[[35:23](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2123s)]*
 
 > <sup>[45](/bible/matthew/27#v45)</sup> Now from the sixth hour there was darkness over all the land unto the ninth hour.
 >
@@ -394,7 +394,7 @@ Reading from *The Two Babylons* by Alexander Hislop, page 103, section two, thro
 
 <div class="reading">
 
-Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[37:24](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2244s)]*
+Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[38:20](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2300s)]*
 
 > They encourage themselves in an evil manner; they talk of … secretly; they say, Who will see them?
 
@@ -407,7 +407,7 @@ Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[37
 </div>
 
 
-**[Psalms 64:6](/bible/psalms/64#v6)**  *[[38:39](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2319s)]*
+**[Psalms 64:6](/bible/psalms/64#v6)**  *[[39:02](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2342s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -422,7 +422,7 @@ Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[37
 - But the Lord has the spirit on us: search out the Bible. One day the truth is going to come out of the earth.
 
 
-**[John 5:39](/bible/john/5#v39)**  *[[40:28](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2428s)]*
+**[John 5:39](/bible/john/5#v39)**  *[[41:04](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2464s)]*
 
 > <sup>[39](/bible/john/5#v39)</sup> Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me.
 
@@ -439,7 +439,7 @@ Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[37
 - Bacchus was a god of orgies and wine.
 
 
-**[Acts 17:10-11](/bible/acts/17#v10)**  *[[42:18](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2538s)]*
+**[Acts 17:10-11](/bible/acts/17#v10)**  *[[43:09](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2589s)]*
 
 > <sup>[10](/bible/acts/17#v10)</sup> And the brethren immediately sent away Paul and Silas by night unto Berea: who coming thither went into the synagogue of the Jews.
 >
@@ -456,7 +456,7 @@ Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[37
 - **Host:** When it is Christmas time there are also the economics attached to it: in the church people will give a lot of offering, so they think a lot more about those things rather than the truth.
 
 
-**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[44:14](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2654s)]*
+**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[44:57](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2697s)]*
 
 > <sup>[14](/bible/lamentations/2#v14)</sup> Thy prophets have seen vain and foolish things for thee: and they have not discovered thine iniquity, to turn away thy captivity; but have seen for thee false burdens and causes of banishment.
 
@@ -473,7 +473,7 @@ Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[37
 - **Host:** The pastors of our day are like the same Pharisees during the time of Apostle Paul and Jesus Christ.
 
 
-**[Matthew 15:3](/bible/matthew/15#v3)**  *[[46:49](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2809s)]*
+**[Matthew 15:3](/bible/matthew/15#v3)**  *[[47:41](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2861s)]*
 
 > <sup>[3](/bible/matthew/15#v3)</sup> But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition?
 
@@ -486,7 +486,7 @@ Reading from the New King James Version, Psalm 64:5-6 · read by the host  *[[37
 
 <div class="reading">
 
-Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47:46](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2866s)]*
+Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47:41](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=2861s)]*
 
 > He answered and said to them, Why do you also transgress the commandment of God because of your tradition?
 
@@ -497,7 +497,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
 </div>
 
 
-**[John 11:46-48](/bible/john/11#v46)**  *[[50:32](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3032s)]*
+**[John 11:46-48](/bible/john/11#v46)**  *[[52:02](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3122s)]*
 
 > <sup>[46](/bible/john/11#v46)</sup> But some of them went their ways to the Pharisees, and told them what things Jesus had done.
 >
@@ -516,7 +516,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
 - They get paid every Sunday; they get an x amount of the tithes and the offerings. Easter is a big payday, Christmas is another big payday. They don't want to miss out on that payday of the offerings and tithes of the people. That's what they live for.
 
 
-**[Isaiah 45:17](/bible/isaiah/45#v17)**  *[[54:17](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3257s)]*
+**[Isaiah 45:17](/bible/isaiah/45#v17)**  *[[55:33](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3333s)]*
 
 > <sup>[17](/bible/isaiah/45#v17)</sup> But Israel shall be saved in the Lord with an everlasting salvation: ye shall not be ashamed nor confounded world without end.
 
@@ -535,7 +535,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
     For God so loved the world: you have to search the scriptures to find out what is the world God is talking about.
 
 
-**[John 18:20](/bible/john/18#v20)**  *[[55:26](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3326s)]*
+**[John 18:20](/bible/john/18#v20)**  *[[56:04](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3364s)]*
 
 > <sup>[20](/bible/john/18#v20)</sup> Jesus answered him, I spake openly to the world; I ever taught in the synagogue, and in the temple, whither the Jews always resort; and in secret have I said nothing.
 
@@ -546,7 +546,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
 - So, for God so loved the world: now let's go more about love. Who does God love?
 
 
-**[Deuteronomy 7:6-8](/bible/deuteronomy/7#v6)**  *[[56:25](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3385s)]*
+**[Deuteronomy 7:6-8](/bible/deuteronomy/7#v6)**  *[[56:59](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3419s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 >
@@ -563,7 +563,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
 - **Host:** This is what we call dividing the word of truth, and sometimes the truth is so bitter that they cannot swallow it.
 
 
-**[John 17:9](/bible/john/17#v9)**  *[[58:16](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3496s)]*
+**[John 17:9](/bible/john/17#v9)**  *[[59:12](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3552s)]*
 
 > <sup>[9](/bible/john/17#v9)</sup> I pray for them: I pray not for the world, but for them which thou hast given me; for they are thine.
 
@@ -574,7 +574,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
 - **Host:** I was on the program show and I just pulled this same scripture out, and there was silence, because it's a very powerful thing when it comes to this John 3:16 stuff.
 
 
-**[James 4:4](/bible/james/4#v4)**  *[[59:26](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3566s)]*
+**[James 4:4](/bible/james/4#v4)**  *[[1:00:10](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3610s)]*
 
 > <sup>[4](/bible/james/4#v4)</sup> Ye adulterers and adulteresses, know ye not that the friendship of the world is enmity with God? whosoever therefore will be a friend of the world is the enemy of God.
 
@@ -587,7 +587,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
 - **Host:** The enemy knows everything. He used that kind of semantics to deceive our people.
 
 
-**[1 Timothy 6:4](/bible/1-timothy/6#v4)**  *[[1:01:20](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3680s)]*
+**[1 Timothy 6:4](/bible/1-timothy/6#v4)**  *[[1:01:42](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3702s)]*
 
 > <sup>[4](/bible/1-timothy/6#v4)</sup> He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil surmisings,
 
@@ -608,7 +608,7 @@ Reading from the New King James Version, Matthew 15:3 · read by the host  *[[47
 
 <div class="reading">
 
-Reading from the New King James Version, 1 Timothy 6:4 · read by the host  *[[1:02:20](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3740s)]*
+Reading from the New King James Version, 1 Timothy 6:4 · read by the host  *[[1:01:42](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=3702s)]*
 
 > He is proud, knowing nothing, but is obsessed with disputes and arguments over …, from which come envy, strife, reviling, evil suspicions.
 
@@ -631,7 +631,7 @@ Reading from the New King James Version, 1 Timothy 6:4 · read by the host  *[[1
 </div>
 
 
-**[Acts 26:24](/bible/acts/26#v24)**  *[[1:06:58](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=4018s)]*
+**[Acts 26:24](/bible/acts/26#v24)**  *[[1:07:55](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=4075s)]*
 
 > <sup>[24](/bible/acts/26#v24)</sup> And as he thus spake for himself, Festus said with a loud voice, Paul, thou art beside thyself; much learning doth make thee mad.
 
@@ -644,7 +644,7 @@ Reading from the New King James Version, 1 Timothy 6:4 · read by the host  *[[1
 
 ## In Closing
 
-*[[1:08:51](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=4131s)]* Hey, and for your listeners, tell them to go to the web, www.israelunite.org, for more information. All the saints over there in Belgium, shalom, shalom.
+*[[1:09:15](https://www.youtube.com/watch?v=dtuO8xMa8Ls&t=4155s)]* Hey, and for your listeners, tell them to go to the web, www.israelunite.org, for more information. All the saints over there in Belgium, shalom, shalom.
 
 ## Announcements & References
 

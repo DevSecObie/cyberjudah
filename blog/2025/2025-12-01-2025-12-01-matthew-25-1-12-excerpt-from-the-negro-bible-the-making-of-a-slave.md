@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
 
 ## Scriptures Opened
 
-**[Matthew 25:1](/bible/matthew/25#v1)**  *[[0:46](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=46s)]*
+**[Matthew 25:1](/bible/matthew/25#v1)**  *[[0:51](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=51s)]*
 
 > <sup>[1](/bible/matthew/25#v1)</sup> Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     The commandment is a lamp and the law is light, so the lamps the virgins took are the commandments.
 
 
-**[Revelation 14:1-4](/bible/revelation/14#v1)**  *[[1:29](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=89s)]*
+**[Revelation 14:1-4](/bible/revelation/14#v1)**  *[[1:40](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=100s)]*
 
 > <sup>[1](/bible/revelation/14#v1)</sup> And I looked, and, lo, a Lamb stood on the mount Sion, and with him an hundred forty and four thousand, having his Father’s name written in their foreheads.
 >
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
 - But he is not getting all Israel: one of a city and two of a family is what he brings to Zion.
 
 
-**[Matthew 25:2](/bible/matthew/25#v2)**  *[[5:35](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=335s)]*
+**[Matthew 25:2](/bible/matthew/25#v2)**  *[[5:49](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=349s)]*
 
 > <sup>[2](/bible/matthew/25#v2)</sup> And five of them were wise, and five were foolish.
 
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     The wise in heart receive commandments; a prating fool shall fall.
 
 
-**[Matthew 25:3-5](/bible/matthew/25#v3)**  *[[6:22](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=382s)]*
+**[Matthew 25:3-5](/bible/matthew/25#v3)**  *[[6:35](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=395s)]*
 
 > <sup>[3](/bible/matthew/25#v3)</sup> They that were foolish took their lamps, and took no oil with them:
 >
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     We would lose our heritage and serve our enemies in a land we knew not: that is the sleep the virgins fell into.
 
 
-**[Matthew 25:6](/bible/matthew/25#v6)**  *[[7:11](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=431s)]*
+**[Matthew 25:6](/bible/matthew/25#v6)**  *[[7:38](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=458s)]*
 
 > <sup>[6](/bible/matthew/25#v6)</sup> And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     Elijah the prophet comes before the great and dreadful day of the Lord and turns the hearts of the fathers and the children to each other.
 
 
-**[Matthew 25:7](/bible/matthew/25#v7)**  *[[8:02](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=482s)]*
+**[Matthew 25:7](/bible/matthew/25#v7)**  *[[8:30](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=510s)]*
 
 > <sup>[7](/bible/matthew/25#v7)</sup> Then all those virgins arose, and trimmed their lamps.
 
@@ -166,7 +166,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     Awake, arise from the dead, and walk circumspectly as wise, redeeming the time, because the days are evil.
 
 
-**[Matthew 25:8](/bible/matthew/25#v8)**  *[[8:57](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=537s)]*
+**[Matthew 25:8](/bible/matthew/25#v8)**  *[[9:32](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=572s)]*
 
 > <sup>[8](/bible/matthew/25#v8)</sup> And the foolish said unto the wise, Give us of your oil; for our lamps are gone out.
 
@@ -183,7 +183,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     Oil in the dwelling of the wise, but a foolish man spendeth it up.
 
 
-**[Matthew 25:9](/bible/matthew/25#v9)**  *[[9:48](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=588s)]*
+**[Matthew 25:9](/bible/matthew/25#v9)**  *[[10:20](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=620s)]*
 
 > <sup>[9](/bible/matthew/25#v9)</sup> But the wise answered, saying, Not so; lest there be not enough for us and you: but go ye rather to them that sell, and buy for yourselves.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     Buy without money and without price, and hearken diligently unto the Lord: the oil is bought from him.
 
 
-**[Matthew 25:10-12](/bible/matthew/25#v10)**  *[[11:29](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=689s)]*
+**[Matthew 25:10-12](/bible/matthew/25#v10)**  *[[11:49](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=709s)]*
 
 > <sup>[10](/bible/matthew/25#v10)</sup> And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut.
 >
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     I delight to do thy will, O my God: yea, thy law is within my heart. That is how you know the will of the Father is the commandments.
 
 
-**[Matthew 25:13](/bible/matthew/25#v13)**  *[[13:58](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=838s)]*
+**[Matthew 25:13](/bible/matthew/25#v13)**  *[[14:11](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=851s)]*
 
 > <sup>[13](/bible/matthew/25#v13)</sup> Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     Only the Father knows the day and the hour, which the father, son and holy ghost of the trinity cannot survive.
 
 
-**[Matthew 7:7-8](/bible/matthew/7#v7)**  *[[16:13](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=973s)]*
+**[Matthew 7:7-8](/bible/matthew/7#v7)**  *[[16:14](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=974s)]*
 
 > <sup>[7](/bible/matthew/7#v7)</sup> Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:
 >
@@ -287,7 +287,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     The Lord openeth the eyes of the blind and raiseth them that are bowed down: we are the spiritually blind and the ones bowed down.
 
 
-**[Isaiah 32:3-4](/bible/isaiah/32#v3)**  *[[17:59](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1079s)]*
+**[Isaiah 32:3-4](/bible/isaiah/32#v3)**  *[[18:35](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1115s)]*
 
 > <sup>[3](/bible/isaiah/32#v3)</sup> And the eyes of them that see shall not be dim, and the ears of them that hear shall hearken.
 >
@@ -310,7 +310,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
     Then the eyes of the blind shall be opened and the ears of the deaf unstopped; right now our people's ears are stopped.
 
 
-**[Revelation 3:18](/bible/revelation/3#v18)**  *[[19:43](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1183s)]*
+**[Revelation 3:18](/bible/revelation/3#v18)**  *[[20:21](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1221s)]*
 
 > <sup>[18](/bible/revelation/3#v18)</sup> I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
 - Anoint thine eyes with eyesalve, that thou mayest see — so that your spiritual eyes can see.
 
 
-**[Acts 26:17-18](/bible/acts/26#v17)**  *[[20:41](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1241s)]*
+**[Acts 26:17-18](/bible/acts/26#v17)**  *[[21:29](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1289s)]*
 
 > <sup>[17](/bible/acts/26#v17)</sup> Delivering thee from the people, and from the Gentiles, unto whom now I send thee,
 >
@@ -408,7 +408,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 
 <div class="reading">
 
-Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, written in 1930 · read by Captain Uri  *[[28:20](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1700s)]*
+Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, written in 1930 · read by Captain Uri  *[[28:16](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1696s)]*
 
 > Remnants of a far-travelled African Judaism are found in northern Nigeria, among the Hausa and Nupe on the east side of the lower … from 300 to 700 miles from the sea. The survivals are of the peculiar interest because they did not reach that region from Berber North Africa, nor through the contact of European Judaism with the west coast. They are due to the great expansion of the Nuba or Nubian Empire in Byzantine times.
 
@@ -432,7 +432,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 
 <div class="reading">
 
-Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, written in 1930 · read by Captain Uri  *[[30:04](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1804s)]*
+Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, written in 1930 · read by Captain Uri  *[[30:06](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1806s)]*
 
 > But the most striking survival of Judaism among the Hausa and Nupe is a powerful Levitical institution.
 
@@ -462,7 +462,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 
 <div class="reading">
 
-Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, written in 1930 · read by Captain Uri  *[[32:51](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1971s)]*
+Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, written in 1930 · read by Captain Uri  *[[32:58](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=1978s)]*
 
 > Thus Bishop Matthew claims an immemorial Jewish ancestry,
 
@@ -493,7 +493,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 
 ## In Closing
 
-*[[34:56](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=2096s)]* How does a slave understand that, and black Christians do not? Some black Christians refuse to accept the evil they see.
+*[[35:42](https://www.youtube.com/watch?v=8F_OivZ9pYg&t=2142s)]* How does a slave understand that, and black Christians do not? Some black Christians refuse to accept the evil they see.
 
 ## Announcements & References
 

@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "greece", "sabbath", 
 
 ## Introduction
 
-*[[18:25](https://www.youtube.com/watch?v=xrn507LyUiU&t=1105s)]* Because for some reason, whenever people can't handle the Israelites, it's pretty much like a trigger word: “You're a cult, you guys are a cult, you're a hate group,” like identity extremists. Heathens, apologetics primarily are the ones who tend to throw this term around. Defectors tend to throw this term around, those who've left. You also call us a cult, which is odd to me. I don't know how you can say we're a cult if you subscribe to the same things you subscribe to. That doesn't make any sense. Or you teach what we teach. It doesn't make any sense. But somehow we're a cult.
+*[[18:55](https://www.youtube.com/watch?v=xrn507LyUiU&t=1135s)]* Because for some reason, whenever people can't handle the Israelites, it's pretty much like a trigger word: “You're a cult, you guys are a cult, you're a hate group,” like identity extremists. Heathens, apologetics primarily are the ones who tend to throw this term around. Defectors tend to throw this term around, those who've left. You also call us a cult, which is odd to me. I don't know how you can say we're a cult if you subscribe to the same things you subscribe to. That doesn't make any sense. Or you teach what we teach. It doesn't make any sense. But somehow we're a cult.
 
 ## Scriptures Opened
 
-**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[19:28](https://www.youtube.com/watch?v=xrn507LyUiU&t=1168s)]*
+**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[20:17](https://www.youtube.com/watch?v=xrn507LyUiU&t=1217s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
 - Be ye followers of me: So Paul said, be a follower of me even as I also am of Christ. Because when you examine a cult, a cult usually tends to have a leader. A leader can be alive, a leader can be dead, but cults tend to be groups of people who share common interests and so forth, and common beliefs that are deemed to be radical or crazy or far left, whatever term you want to give it. But they tend to have a leader. So Paul is saying, be a follower of me as I also am of Christ.
 
 
-**[1 Peter 2:21](/bible/1-peter/2#v21)**  *[[21:18](https://www.youtube.com/watch?v=xrn507LyUiU&t=1278s)]*
+**[1 Peter 2:21](/bible/1-peter/2#v21)**  *[[21:44](https://www.youtube.com/watch?v=xrn507LyUiU&t=1304s)]*
 
 > <sup>[21](/bible/1-peter/2#v21)</sup> For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his steps:
 
@@ -37,7 +37,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "greece", "sabbath", 
 - leaving us an example: So Christ walked this earth. The gospels record his acts, the gospels record his miracles, the gospels record his existence and what he did while he walked amongst us, a righteous example that he left behind for us to follow regarding his footsteps. So that's why I said Paul said, be a follower of me as I am of Christ, because Paul walked the same footsteps as Christ walked in. And his disciples and disciples after them suffered the same things. People in Christianity don't suffer anything. They do whatever the hell they want to do.
 
 
-**[John 2:23-25](/bible/john/2#v23)**  *[[22:15](https://www.youtube.com/watch?v=xrn507LyUiU&t=1335s)]*
+**[John 2:23-25](/bible/john/2#v23)**  *[[22:58](https://www.youtube.com/watch?v=xrn507LyUiU&t=1378s)]*
 
 > <sup>[23](/bible/john/2#v23)</sup> Now when he was in Jerusalem at the passover, in the feast day, many believed in his name, when they saw the miracles which he did.
 >
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "greece", "sabbath", 
 - for he knew what was in man: Because he knew what's in us: wickedness, evil, hatred, envy, jealousy. So the Messiah kept his circle of friends very, very minimal. His disciples were his friends. He didn't have a whole crowd of crew around him. Even among the number of his crew, the twelve, he stuck with three, and had one favorite out of the 12. And one was the devil. But the Messiah didn't need you to tell him about how man was, because he was there before man was even made to begin with.
 
 
-**[Ephesians 5:6-7](/bible/ephesians/5#v6)**  *[[25:26](https://www.youtube.com/watch?v=xrn507LyUiU&t=1526s)]*
+**[Ephesians 5:6-7](/bible/ephesians/5#v6)**  *[[25:56](https://www.youtube.com/watch?v=xrn507LyUiU&t=1556s)]*
 
 > <sup>[6](/bible/ephesians/5#v6)</sup> Let no man deceive you with vain words: for because of these things cometh the wrath of God upon the children of disobedience.
 
@@ -72,14 +72,14 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "greece", "sabbath", 
 - walk as children of light: What happens when you're in darkness and you're now the light in the dark place? What happens? You stand out from everybody else. You're not like anybody else. Everybody is darkness and you're light. Those two can't be together, because one outshines the other. Once light enters the room, the darkness is gone. They can't dwell together. So what happens with darkness is, darkness tends to hate light, and darkness tends to say that light done away with. That's what darkness does.
 
 
-**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[33:13](https://www.youtube.com/watch?v=xrn507LyUiU&t=1993s)]*
+**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[33:58](https://www.youtube.com/watch?v=xrn507LyUiU&t=2038s)]*
 
 > <sup>[23](/bible/proverbs/6#v23)</sup> For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life:
 
 - For the commandment is a lamp: So the commandment is the law. The commandment is light. The laws of God are light. So when you walk in the light, you're walking in the commandments. That's just what it is. Christ, of course, he is the embodiment of the commandments of God. He's the word of God itself. So you're applying the commandments of God, you're walking in the Messiah's footsteps.
 
 
-**[Ephesians 5:9](/bible/ephesians/5#v9)**  *[[34:07](https://www.youtube.com/watch?v=xrn507LyUiU&t=2047s)]*
+**[Ephesians 5:9](/bible/ephesians/5#v9)**  *[[34:48](https://www.youtube.com/watch?v=xrn507LyUiU&t=2088s)]*
 
 > <sup>[9](/bible/ephesians/5#v9)</sup> (For the fruit of the Spirit is in all goodness and righteousness and truth;)
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "greece", "sabbath", 
     An instructor of the foolish: that's the Jews, the elders. The Jews' job was to be an instructor of the foolish, a teacher of babes, a teacher of those who don't know any better. Which has the form of knowledge and of the truth, where? In the law. So the form of knowledge and the truth is in the law. You cannot know what knowledge is, you cannot know what the truth is, unless you know what's in the law. You must understand what knowledge is, what goodness is, and what truth is, is found in the law.
 
 
-**[Ephesians 5:10-13](/bible/ephesians/5#v10)**  *[[38:04](https://www.youtube.com/watch?v=xrn507LyUiU&t=2284s)]*
+**[Ephesians 5:10-13](/bible/ephesians/5#v10)**  *[[38:40](https://www.youtube.com/watch?v=xrn507LyUiU&t=2320s)]*
 
 > <sup>[10](/bible/ephesians/5#v10)</sup> Proving what is acceptable unto the Lord.
 
@@ -135,9 +135,9 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "greece", "sabbath", 
 - for whatsoever doth make manifest is light: Meaning, if you're walking in the light, you're gonna manifest or reveal all that's going on in the dark. That's what these classes are for: all the schemes and plots and conspiracies that's being done behind the scenes against our people. We're revealing it: the evils of Christianity, the Catholic Church, the eugenics programs, the plots against us, the water supply being corrupted, things of that nature. Ain't nobody bringing up but us.
 
 
-*[[53:15](https://www.youtube.com/watch?v=xrn507LyUiU&t=3195s)]* They'll come with things like, “Oh, they cause divisions in families, and they tell people to cut their families off, and cut their mothers off, and cut their fathers off,” and destroying marriages. That's what you hear from these apologetics. So a leader comes forward, in modern time, I said this before but I'll say it again, a leader comes forward and says something like, “You're going to follow me, you're going to have to cut your mother off, your father off, your children off. You can't be around them anymore. You can't have no fellowship with them, because they're in darkness.” You would say that that man is a cult leader. You'd say that man is crazy, that man destroys families, right? Ain't that what you say?
+*[[53:27](https://www.youtube.com/watch?v=xrn507LyUiU&t=3207s)]* They'll come with things like, “Oh, they cause divisions in families, and they tell people to cut their families off, and cut their mothers off, and cut their fathers off,” and destroying marriages. That's what you hear from these apologetics. So a leader comes forward, in modern time, I said this before but I'll say it again, a leader comes forward and says something like, “You're going to follow me, you're going to have to cut your mother off, your father off, your children off. You can't be around them anymore. You can't have no fellowship with them, because they're in darkness.” You would say that that man is a cult leader. You'd say that man is crazy, that man destroys families, right? Ain't that what you say?
 
-**[Matthew 10:34-35](/bible/matthew/10#v34)**  *[[54:00](https://www.youtube.com/watch?v=xrn507LyUiU&t=3240s)]*
+**[Matthew 10:34-35](/bible/matthew/10#v34)**  *[[54:40](https://www.youtube.com/watch?v=xrn507LyUiU&t=3280s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "greece", "sabbath", 
 
 <div class="reading">
 
-Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch?v=xrn507LyUiU&t=3346s)]*
+Reading from the definition of variance  *[[56:06](https://www.youtube.com/watch?v=xrn507LyUiU&t=3366s)]*
 
 > The fact or quality of being different.
 
@@ -167,7 +167,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 </div>
 
 
-**[Matthew 10:35-37](/bible/matthew/10#v35)**  *[[57:52](https://www.youtube.com/watch?v=xrn507LyUiU&t=3472s)]*
+**[Matthew 10:35-37](/bible/matthew/10#v35)**  *[[57:44](https://www.youtube.com/watch?v=xrn507LyUiU&t=3464s)]*
 
 > <sup>[35](/bible/matthew/10#v35)</sup> For I am come to set a man at variance against his father, and the daughter against her mother, and the daughter in law against her mother in law.
 
@@ -184,7 +184,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 - He that loveth father or mother more than me is not worthy of me: Wait a minute. Christ is saying you gotta love me more than your own parents. That sounds very cult-like, doesn't it? We're telling people, leave their mother alone, cut their mother off, cut their father off: that's a cult. The Messiah's saying the exact same thing. They don't believe, you gotta cut them off.
 
 
-**[Matthew 8:21-22](/bible/matthew/8#v21)**  *[[1:01:52](https://www.youtube.com/watch?v=xrn507LyUiU&t=3712s)]*
+**[Matthew 8:21-22](/bible/matthew/8#v21)**  *[[1:02:05](https://www.youtube.com/watch?v=xrn507LyUiU&t=3725s)]*
 
 > <sup>[21](/bible/matthew/8#v21)</sup> And another of his disciples said unto him, Lord, suffer me first to go and bury my father.
 
@@ -197,7 +197,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 - and let the dead bury their dead: What does that mean? That's disrespectful, guys. Yo, Christ just said to hell with your father. Christ told that man, forget about them. You just follow me. You know what they're going to say, right? If we tell you that, you'll say we're evil as hell. But the Messiah said it here to a disciple. By the way, that's just a regular person, his follower. He told his follower that. White man Jesus wouldn't say that. You're right, I'm misreading it. You're right.
 
 
-**[Matthew 10:37-39](/bible/matthew/10#v37)**  *[[1:03:27](https://www.youtube.com/watch?v=xrn507LyUiU&t=3807s)]*
+**[Matthew 10:37-39](/bible/matthew/10#v37)**  *[[1:03:52](https://www.youtube.com/watch?v=xrn507LyUiU&t=3832s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
@@ -214,7 +214,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 - and he that loseth his life for my sake shall find it: Your enemies become those of your own household. You lose family. But guess what happens? You get new ones. So you lose that life in exchange for a better one. That's what happens. You lose your mother to get more mothers. You lose your father to get more fathers, brothers, sisters. That's what happens.
 
 
-**[John 3:17-19](/bible/john/3#v17)**  *[[1:11:15](https://www.youtube.com/watch?v=xrn507LyUiU&t=4275s)]*
+**[John 3:17-19](/bible/john/3#v17)**  *[[1:11:50](https://www.youtube.com/watch?v=xrn507LyUiU&t=4310s)]*
 
 > <sup>[17](/bible/john/3#v17)</sup> For God sent not his Son into the world to condemn the world; but that the world through him might be saved.
 
@@ -233,7 +233,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 - and men loved darkness rather than light: So they love the darkness. I'll give you example of the darkness.
 
 
-**[Job 10:21-22](/bible/job/10#v21)**  *[[1:12:51](https://www.youtube.com/watch?v=xrn507LyUiU&t=4371s)]*
+**[Job 10:21-22](/bible/job/10#v21)**  *[[1:13:30](https://www.youtube.com/watch?v=xrn507LyUiU&t=4410s)]*
 
 > <sup>[21](/bible/job/10#v21)</sup> Before I go whence I shall not return, even to the land of darkness and the shadow of death;
 
@@ -248,7 +248,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 - and where the light is as darkness: Where the light is, that's darkness. Meaning what you think is good is evil too. The light that's in the land is not light at all. It's darkness too. That's Christianity. Christianity is perceived as light, but it's darkness also. It's not light at all. It's darkness too.
 
 
-**[John 3:19-21](/bible/john/3#v19)**  *[[1:18:57](https://www.youtube.com/watch?v=xrn507LyUiU&t=4737s)]*
+**[John 3:19-21](/bible/john/3#v19)**  *[[1:19:33](https://www.youtube.com/watch?v=xrn507LyUiU&t=4773s)]*
 
 > <sup>[19](/bible/john/3#v19)</sup> And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil.
 
@@ -269,7 +269,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 - that they are wrought in God: I mean, he starts to change and walk in the ways of, walking the footsteps of Christ. That's what happens. For those who choose not to, you condemned already. We can't condemn. You judge yourself. That's what Christ is saying.
 
 
-**[Luke 6:22-23](/bible/luke/6#v22)**  *[[1:31:11](https://www.youtube.com/watch?v=xrn507LyUiU&t=5471s)]*
+**[Luke 6:22-23](/bible/luke/6#v22)**  *[[1:31:30](https://www.youtube.com/watch?v=xrn507LyUiU&t=5490s)]*
 
 > <sup>[22](/bible/luke/6#v22)</sup> Blessed are ye, when men shall hate you, and when they shall separate you from their company, and shall reproach you, and cast out your name as evil, for the Son of man’s sake.
 
@@ -286,7 +286,7 @@ Reading from the definition of variance  *[[55:46](https://www.youtube.com/watch
 - for in the like manner did their fathers unto the prophets: See, so the prophets went through the same thing. They were ostracized. They were hated. Nobody wanted them around, because they were doing and saying what the Bible says to do, and they didn't like it. The other nations look at you sideways. When you come in these commandments, the nations, they look at you like, “Okay, something about that one, a little different than the rest.” Esau is more curious about you than the rest. They ask questions. They smile at you. They grin.
 
 
-**[1 Peter 4:1-4](/bible/1-peter/4#v1)**  *[[1:43:29](https://www.youtube.com/watch?v=xrn507LyUiU&t=6209s)]*
+**[1 Peter 4:1-4](/bible/1-peter/4#v1)**  *[[1:43:36](https://www.youtube.com/watch?v=xrn507LyUiU&t=6216s)]*
 
 > <sup>[1](/bible/1-peter/4#v1)</sup> Forasmuch then as Christ hath suffered for us in the flesh, arm yourselves likewise with the same mind: for he that hath suffered in the flesh hath ceased from sin;
 
@@ -328,7 +328,7 @@ Reading from an article, “Why Bibles are disappearing from hotel nightstands�
 </div>
 
 
-**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[2:03:30](https://www.youtube.com/watch?v=xrn507LyUiU&t=7410s)]*
+**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[2:04:16](https://www.youtube.com/watch?v=xrn507LyUiU&t=7456s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -361,7 +361,7 @@ Reading from an article, “Why Bibles are disappearing from hotel nightstands�
 - neither also is it in them to do good: The trees cannot help you. Because the tradition back then was the trees ward off evil spirits, and all that other nonsense. The tree itself is and was an idol. Many of y'all put a stupid angel on top of the damn tree. The hell for? White angel baby, white angel with wings on top of the tree, or a star on top of the tree. For what? Customs of the heathen are vain. They use vain words to deceive people into celebrating it.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[2:07:41](https://www.youtube.com/watch?v=xrn507LyUiU&t=7661s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[2:08:20](https://www.youtube.com/watch?v=xrn507LyUiU&t=7700s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -374,7 +374,7 @@ Reading from an article, “Why Bibles are disappearing from hotel nightstands�
 - Which are a shadow of things to come: How is Halloween a shadow of things to come? How's Fourth of July a shadow of things to come? Shadow of what to come? Fireworks? That is a stupid scripture to pull to justify celebrating holidays today.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:09:29](https://www.youtube.com/watch?v=xrn507LyUiU&t=7769s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:10:19](https://www.youtube.com/watch?v=xrn507LyUiU&t=7819s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -383,7 +383,7 @@ Reading from an article, “Why Bibles are disappearing from hotel nightstands�
 - and not after Christ: Christ gave no such ordinance to celebrate any of those days, ever. And there's no scripture of any kind that substantiates those days being holy. Because the word holiday means holy day. There's no scripture for that. So therefore they're not holy days. They're just days, and they're unholy days.
 
 
-**[Ephesians 4:25](/bible/ephesians/4#v25)**  *[[2:12:12](https://www.youtube.com/watch?v=xrn507LyUiU&t=7932s)]*
+**[Ephesians 4:25](/bible/ephesians/4#v25)**  *[[2:12:47](https://www.youtube.com/watch?v=xrn507LyUiU&t=7967s)]*
 
 > <sup>[25](/bible/ephesians/4#v25)</sup> Wherefore putting away lying, speak every man truth with his neighbour: for we are members one of another.
 
@@ -392,7 +392,7 @@ Reading from an article, “Why Bibles are disappearing from hotel nightstands�
 
 <div class="reading">
 
-Reading from a search, “origin of birthdays”  *[[2:16:51](https://www.youtube.com/watch?v=xrn507LyUiU&t=8211s)]*
+Reading from a search, “origin of birthdays”  *[[2:17:13](https://www.youtube.com/watch?v=xrn507LyUiU&t=8233s)]*
 
 
 
@@ -413,14 +413,14 @@ Reading from a search, “origin of birthdays”  *[[2:16:51](https://www.youtub
 </div>
 
 
-**[Genesis 40:20](/bible/genesis/40#v20)**  *[[2:18:38](https://www.youtube.com/watch?v=xrn507LyUiU&t=8318s)]*
+**[Genesis 40:20](/bible/genesis/40#v20)**  *[[2:19:28](https://www.youtube.com/watch?v=xrn507LyUiU&t=8368s)]*
 
 > <sup>[20](/bible/genesis/40#v20)</sup> And it came to pass the third day, which was Pharaoh’s birthday, that he made a feast unto all his servants: and he lifted up the head of the chief butler and of the chief baker among his servants.
 
 - and he lifted up the head of the chief butler and of the chief baker among his servants: The chief butler and the chief baker, who eventually he killed, he hung him. But the point is that Pharaoh celebrated his birthday. That's an Egyptian.
 
 
-**[2 Maccabees 6:7](/bible/2-maccabees/6#v7)**  *[[2:19:44](https://www.youtube.com/watch?v=xrn507LyUiU&t=8384s)]*
+**[2 Maccabees 6:7](/bible/2-maccabees/6#v7)**  *[[2:20:21](https://www.youtube.com/watch?v=xrn507LyUiU&t=8421s)]*
 
 > <sup>[7](/bible/2-maccabees/6#v7)</sup> And in the day of the king’s birth every month they were brought by bitter constraint to eat of the sacrifices; and when the feast of Bacchus was kept, the Jews were compelled to go in procession to Bacchus, carrying ivy.
 
@@ -431,7 +431,7 @@ Reading from a search, “origin of birthdays”  *[[2:16:51](https://www.youtub
 - the Jews were compelled to go in procession to Bacchus: So the Greeks celebrated birthdays. The Egyptians celebrated birthdays. So I'm showing that birthday celebrations were pagan practice. They were of man, not of God. And Gentiles are doing it. Israel was not celebrating their birthdays. There's no scripture where God says you can celebrate your birth. Not one place. It's of man.
 
 
-**[Matthew 14:6](/bible/matthew/14#v6)**  *[[2:21:34](https://www.youtube.com/watch?v=xrn507LyUiU&t=8494s)]*
+**[Matthew 14:6](/bible/matthew/14#v6)**  *[[2:22:00](https://www.youtube.com/watch?v=xrn507LyUiU&t=8520s)]*
 
 > <sup>[6](/bible/matthew/14#v6)</sup> But when Herod’s birthday was kept, the daughter of Herodias danced before them, and pleased Herod.
 
@@ -440,7 +440,7 @@ Reading from a search, “origin of birthdays”  *[[2:16:51](https://www.youtub
 
 <div class="reading">
 
-Reading from websites on Calvinism  *[[2:22:41](https://www.youtube.com/watch?v=xrn507LyUiU&t=8561s)]*
+Reading from websites on Calvinism  *[[2:23:39](https://www.youtube.com/watch?v=xrn507LyUiU&t=8619s)]*
 
 
 
@@ -461,7 +461,7 @@ Reading from websites on Calvinism  *[[2:22:41](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube.com/watch?v=xrn507LyUiU&t=8850s)]*
+Reading from “Justification by faith alone”  *[[2:27:55](https://www.youtube.com/watch?v=xrn507LyUiU&t=8875s)]*
 
 
 
@@ -472,7 +472,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 </div>
 
 
-**[Galatians 2:16](/bible/galatians/2#v16)**  *[[2:41:58](https://www.youtube.com/watch?v=xrn507LyUiU&t=9718s)]*
+**[Galatians 2:16](/bible/galatians/2#v16)**  *[[2:42:24](https://www.youtube.com/watch?v=xrn507LyUiU&t=9744s)]*
 
 > <sup>[16](/bible/galatians/2#v16)</sup> Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.
 
@@ -481,7 +481,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - for by the works of the law shall no flesh be justified: They go, “See, faith alone.” That's what they use this right here to say: “See, don't keep the commandments.”
 
 
-**[Romans 2:12-13](/bible/romans/2#v12)**  *[[2:42:54](https://www.youtube.com/watch?v=xrn507LyUiU&t=9774s)]*
+**[Romans 2:12-13](/bible/romans/2#v12)**  *[[2:43:25](https://www.youtube.com/watch?v=xrn507LyUiU&t=9805s)]*
 
 > <sup>[12](/bible/romans/2#v12)</sup> For as many as have sinned without law shall also perish without law: and as many as have sinned in the law shall be judged by the law;
 
@@ -492,7 +492,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - but the doers of the law shall be justified: I'm confused, because Paul said in Galatians 2, you're not justified by the works of the law. And yet in Romans, Paul's letter again, you are justified by the law. So what laws are you referring to in both? Romans 2 is referring to the commandments. Now I'm going to prove it.
 
 
-**[James 1:21-22](/bible/james/1#v21)**  *[[2:43:59](https://www.youtube.com/watch?v=xrn507LyUiU&t=9839s)]*
+**[James 1:21-22](/bible/james/1#v21)**  *[[2:44:46](https://www.youtube.com/watch?v=xrn507LyUiU&t=9886s)]*
 
 > <sup>[21](/bible/james/1#v21)</sup> Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls.
 
@@ -513,7 +513,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - But be ye doers of the word: So be doers of the word, which is able to what? Save your soul. And not hearers only.
 
 
-**[James 2:14-17](/bible/james/2#v14)**  *[[2:46:19](https://www.youtube.com/watch?v=xrn507LyUiU&t=9979s)]*
+**[James 2:14-17](/bible/james/2#v14)**  *[[2:46:53](https://www.youtube.com/watch?v=xrn507LyUiU&t=10013s)]*
 
 > <sup>[14](/bible/james/2#v14)</sup> What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him?
 
@@ -532,7 +532,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - Even so faith: So faith alone without works is dead, meaning the faith is not real. It's a lie. It's darkness. It's vain words.
 
 
-**[James 2:20-26](/bible/james/2#v20)**  *[[2:51:34](https://www.youtube.com/watch?v=xrn507LyUiU&t=10294s)]*
+**[James 2:20-26](/bible/james/2#v20)**  *[[2:52:03](https://www.youtube.com/watch?v=xrn507LyUiU&t=10323s)]*
 
 > <sup>[20](/bible/james/2#v20)</sup> But wilt thou know, O vain man, that faith without works is dead?
 >
@@ -563,7 +563,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - For as the body without the spirit is dead: So you can't have a body without the spirit in it. Once the spirit is gone, that's it. It's gone. So you cannot have faith and no works. It's not biblical.
 
 
-**[1 John 3:4](/bible/1-john/3#v4)**  *[[2:57:08](https://www.youtube.com/watch?v=xrn507LyUiU&t=10628s)]*
+**[1 John 3:4](/bible/1-john/3#v4)**  *[[2:58:09](https://www.youtube.com/watch?v=xrn507LyUiU&t=10689s)]*
 
 > <sup>[4](/bible/1-john/3#v4)</sup> Whosoever committeth sin transgresseth also the law: for sin is the transgression of the law.
 
@@ -572,7 +572,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - for sin is the transgression of the law: So sin is a transgression of the law. So when you break the laws of God, you are a transgressor.
 
 
-**[Galatians 2:17-19](/bible/galatians/2#v17)**  *[[2:59:05](https://www.youtube.com/watch?v=xrn507LyUiU&t=10745s)]*
+**[Galatians 2:17-19](/bible/galatians/2#v17)**  *[[2:59:50](https://www.youtube.com/watch?v=xrn507LyUiU&t=10790s)]*
 
 > <sup>[17](/bible/galatians/2#v17)</sup> But if, while we seek to be justified by Christ, we ourselves also are found sinners, is therefore Christ the minister of sin? God forbid.
 
@@ -593,7 +593,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - For I through the law am dead to the law: Now when he says the law here, what's he referring to?
 
 
-**[Hebrews 10:1-4](/bible/hebrews/10#v1)**  *[[3:00:43](https://www.youtube.com/watch?v=xrn507LyUiU&t=10843s)]*
+**[Hebrews 10:1-4](/bible/hebrews/10#v1)**  *[[3:01:40](https://www.youtube.com/watch?v=xrn507LyUiU&t=10900s)]*
 
 > <sup>[1](/bible/hebrews/10#v1)</sup> For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
 
@@ -612,7 +612,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - For it is not possible that the blood of bulls and of goats should take away sins: It is not possible for the blood of bulls and of goats to take away sins, or give justification. That's what he's saying.
 
 
-**[Hebrews 10:8-14](/bible/hebrews/10#v8)**  *[[3:03:27](https://www.youtube.com/watch?v=xrn507LyUiU&t=11007s)]*
+**[Hebrews 10:8-14](/bible/hebrews/10#v8)**  *[[3:03:29](https://www.youtube.com/watch?v=xrn507LyUiU&t=11009s)]*
 
 > <sup>[8](/bible/hebrews/10#v8)</sup> Above when he said, Sacrifice and offering and burnt offerings and offering for sin thou wouldest not, neither hadst pleasure therein; which are offered by the law;
 
@@ -641,7 +641,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 - For by one offering he hath perfected for ever them that are sanctified: Them that are sanctified, or what? Justified. It's the same thing.
 
 
-**[Galatians 2:16](/bible/galatians/2#v16)**  *[[3:05:09](https://www.youtube.com/watch?v=xrn507LyUiU&t=11109s)]*
+**[Galatians 2:16](/bible/galatians/2#v16)**  *[[3:05:41](https://www.youtube.com/watch?v=xrn507LyUiU&t=11141s)]*
 
 > <sup>[16](/bible/galatians/2#v16)</sup> Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.
 
@@ -654,7 +654,7 @@ Reading from “Justification by faith alone”  *[[2:27:30](https://www.youtube
 
 ## In Closing
 
-*[[3:06:52](https://www.youtube.com/watch?v=xrn507LyUiU&t=11212s)]* All right, so I hope y'all got understanding on the class. I'm gonna wrap it up on this, and I may continue another time. Shalom. Happy Sabbath. All praises to the Most High.
+*[[3:07:27](https://www.youtube.com/watch?v=xrn507LyUiU&t=11247s)]* All right, so I hope y'all got understanding on the class. I'm gonna wrap it up on this, and I may continue another time. Shalom. Happy Sabbath. All praises to the Most High.
 
 ---
 

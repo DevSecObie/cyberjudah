@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "justice", "mental-health", "satan", "the-law", 
 
 ## Introduction
 
-*[[3:16](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=196s)]* Shalom, brothers and sisters, happy Sabbath. All praise to the Most High. As the word of God is given to you, it gives you a chance to reflect on these lessons that are coming out, and you ought to go home in your leisure time, with your libations as Bishop would put it, to indulge into the lessons and see if you can build up where the kinks may be in your armor. Men and women, we all have a spiritual armor that we have to keep maintained as we continue to endure towards the kingdom. So let us be mindful of that: always be circumspect of evil, be circumspect of the temptations and the trials. Hence that's what my subject is about today: spiritual war in the mind.
+*[[3:50](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=230s)]* Shalom, brothers and sisters, happy Sabbath. All praise to the Most High. As the word of God is given to you, it gives you a chance to reflect on these lessons that are coming out, and you ought to go home in your leisure time, with your libations as Bishop would put it, to indulge into the lessons and see if you can build up where the kinks may be in your armor. Men and women, we all have a spiritual armor that we have to keep maintained as we continue to endure towards the kingdom. So let us be mindful of that: always be circumspect of evil, be circumspect of the temptations and the trials. Hence that's what my subject is about today: spiritual war in the mind.
 
 ## Scriptures Opened
 
-**[2 Corinthians 10:4](/bible/2-corinthians/10#v4)**  *[[5:22](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=322s)]*
+**[2 Corinthians 10:4](/bible/2-corinthians/10#v4)**  *[[5:20](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=320s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mental-health", "satan", "the-law", 
 - Judgment is administered like medicine. Judgment is a medicine that is administered to the errant one, to the sick one, in the hopes that the medicine can work and cure his or her disease, to bring them back into the body. But whenever the judgment has to go because they tried to destroy the hospital, these are those heretics. Those people will never come back in IUIC, period.
 
 
-**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[13:09](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=789s)]*
+**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[13:37](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=817s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mental-health", "satan", "the-law", 
 - that he may please him who hath chosen him to be a soldier: We all have our respective roles. Let us complement each other so that we both could get the kingdom in righteousness. That's what our mission is.
 
 
-*[[18:00](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=1080s)]* This lesson has somewhat of a cross-reference to a class that I did a while back called Our Spiritual Maintenance: To Endeavor in Unity. There's some sins out here that are so potent that it is very hard to break away. There's some things I don't need to experience; I can look at you and tell what not to do.
+*[[17:54](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=1074s)]* This lesson has somewhat of a cross-reference to a class that I did a while back called Our Spiritual Maintenance: To Endeavor in Unity. There's some sins out here that are so potent that it is very hard to break away. There's some things I don't need to experience; I can look at you and tell what not to do.
 
 **[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[23:03](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=1383s)]*
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mental-health", "satan", "the-law", 
 
 <div class="reading">
 
-Reading from On screen: top 10 facts about lions, number 8: They hunt during storms  *[[30:56](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=1856s)]*
+Reading from On screen: top 10 facts about lions, number 8: They hunt during storms  *[[31:16](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=1876s)]*
 
 > Lions do most of their hunting at night, as their eyes have adapted to the dark, and this gives them a huge advantage over their prey.
 
@@ -89,9 +89,9 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 </div>
 
 
-*[[35:46](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=2146s)]* We take it for granted that we're guaranteed the kingdom because we know the history very well, we know the prophecy very well, but we are not paying attention to the commandments. If we don't have our spirits maintained in this gospel, what good is all of that? We're going to die with a pound of books.
+*[[35:55](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=2155s)]* We take it for granted that we're guaranteed the kingdom because we know the history very well, we know the prophecy very well, but we are not paying attention to the commandments. If we don't have our spirits maintained in this gospel, what good is all of that? We're going to die with a pound of books.
 
-**[Sirach 2:1-6](/bible/sirach/2#v1)**  *[[37:18](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=2238s)]*
+**[Sirach 2:1-6](/bible/sirach/2#v1)**  *[[37:42](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=2262s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -124,14 +124,14 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - order thy way aright, and trust in him: That's the gospel right there, brothers and sisters. Order your way, direct your way, steer your way right, and God will help you. The Lord knows that we have wants and needs, but don't break the commandments of God for some temporary relief.
 
 
-**[Mark 4:3](/bible/mark/4#v3)**  *[[49:22](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=2962s)]*
+**[Mark 4:3](/bible/mark/4#v3)**  *[[50:16](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=3016s)]*
 
 > <sup>[3](/bible/mark/4#v3)</sup> Hearken; Behold, there went out a sower to sow:
 
 - Behold, there went out a sower to sow: This is a parable that Christ gave, and we often refer to this as the description of the four different types of Israelites that's going to come in to this truth. Christ later explains the parable in verse 14.
 
 
-**[Mark 4:14-19](/bible/mark/4#v14)**  *[[50:22](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=3022s)]*
+**[Mark 4:14-19](/bible/mark/4#v14)**  *[[50:56](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=3056s)]*
 
 > <sup>[14](/bible/mark/4#v14)</sup> The sower soweth the word.
 >
@@ -158,7 +158,7 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - choke the word, and it becometh unfruitful: In other words, you ain't keeping the commandments no more. That's what it's talking about.
 
 
-**[James 1:12-15](/bible/james/1#v12)**  *[[57:48](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=3468s)]*
+**[James 1:12-15](/bible/james/1#v12)**  *[[58:24](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=3504s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -179,7 +179,7 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - and sin, when it is finished, bringeth forth death: That means the progression of sin has carried you all the way to the chambers of death, and you still didn't realize it. You don't even see that the bridge is out when you're driving 70 miles an hour.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:02:47](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=3767s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:04:11](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=3851s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -198,9 +198,9 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - except ye be reprobates: If you don't know that, then you are reprobate. That means you don't know the difference between right and wrong. Those are the ones that's done.
 
 
-*[[1:07:31](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4051s)]* When we talk about cleansing the temple, which is what the Feast of Dedication was about, we need to also make reference to cleansing the temple of our minds. That's the temple that needs to be cleaned, and that's where the war is. Satan battles with you up here in the mind.
+*[[1:08:16](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4096s)]* When we talk about cleansing the temple, which is what the Feast of Dedication was about, we need to also make reference to cleansing the temple of our minds. That's the temple that needs to be cleaned, and that's where the war is. Satan battles with you up here in the mind.
 
-**[Matthew 12:43](/bible/matthew/12#v43)**  *[[1:08:16](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4096s)]*
+**[Matthew 12:43](/bible/matthew/12#v43)**  *[[1:09:03](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4143s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -209,7 +209,7 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - he walketh through dry places: What are these unclean spirits? These spirits that we brought in with us.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:11:04](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4264s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:11:48](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4308s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -226,7 +226,7 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - All these evil things come from within: All of these evil things are inside you when you come into this truth, so these demons have to be exercised out of you. What exercises these demons out of you? The commandments of God.
 
 
-**[Matthew 12:43](/bible/matthew/12#v43)**  *[[1:13:29](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4409s)]*
+**[Matthew 12:43](/bible/matthew/12#v43)**  *[[1:13:48](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4428s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -235,7 +235,7 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - and findeth none: He doesn't find anybody, because everybody's on the A-game, everybody's studying. So who's orchestrating these spirits?
 
 
-**[Job 1:6-8](/bible/job/1#v6)**  *[[1:14:15](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4455s)]*
+**[Job 1:6-8](/bible/job/1#v6)**  *[[1:15:32](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4532s)]*
 
 > <sup>[6](/bible/job/1#v6)</sup> Now there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them.
 
@@ -266,17 +266,17 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
     Job said, my skin is black upon me. Just got to throw that color scripture in there, Job 30 30, just to make the white supremacists of SPLC and the ADL mad.
 
 
-*[[1:21:23](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4883s)]* Satan knows your devices. When the Bible says prove your own selves, you know what you're battling with, and guess who else knows? Satan knows. Now I'm getting ready to show you a secular point of view of how Satan works. This right here is an interview: Gil Noble from New York, he had a program called Like It Is, and he interviewed an FBI informant. His name was Darthard Perry. He also went by a couple other names, Ed Riggs and Othello, but during the 60s he was prevalent in being a spy for the FBI to sabotage black groups.
+*[[1:21:13](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4873s)]* Satan knows your devices. When the Bible says prove your own selves, you know what you're battling with, and guess who else knows? Satan knows. Now I'm getting ready to show you a secular point of view of how Satan works. This right here is an interview: Gil Noble from New York, he had a program called Like It Is, and he interviewed an FBI informant. His name was Darthard Perry. He also went by a couple other names, Ed Riggs and Othello, but during the 60s he was prevalent in being a spy for the FBI to sabotage black groups.
 
 *[[1:23:02](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=4982s)]* **In The News: Darthard Perry, FBI informant, to Gil Noble on Like It Is: "...study the profiles of celebrities who was supportive of organizations ... psychological backgrounds, weaknesses and strengths."** — Did y'all hear what he said? Satan as a roaring lion does the same thing. What I'm showing y'all here on a secular level is what happens in the spirit world. Satan knows your weaknesses, your psychological hang-ups, and he knows who to send and when to send them.
 
-*[[1:24:49](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=5089s)]* **In The News: Darthard Perry: "Did he have a weakness for money? Did he snort cocaine? Did he smoke marijuana? ... And that's one thing the bureau loves, is this sexual background. They have files and files on different blacks, not only celebrities but a lot of others."** — Did y'all hear that? Why is it that nearly everyone has an addiction to a cell phone? Don't you know your cell phone is basically the files that they have? They know what you like. That's the reason why you receive certain ads, because they know how you think, they know what your weaknesses are. Well, if I want to destroy you, I'll send you what your weakness is. So in the spirit world this is what's happening: Satan knows what your devices are. They study that thing, and they will send that person to infiltrate, to bring you down. That's what Satan does as a roaring lion: to infiltrate you, to destroy you.
+*[[1:24:54](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=5094s)]* **In The News: Darthard Perry: "Did he have a weakness for money? Did he snort cocaine? Did he smoke marijuana? ... And that's one thing the bureau loves, is this sexual background. They have files and files on different blacks, not only celebrities but a lot of others."** — Did y'all hear that? Why is it that nearly everyone has an addiction to a cell phone? Don't you know your cell phone is basically the files that they have? They know what you like. That's the reason why you receive certain ads, because they know how you think, they know what your weaknesses are. Well, if I want to destroy you, I'll send you what your weakness is. So in the spirit world this is what's happening: Satan knows what your devices are. They study that thing, and they will send that person to infiltrate, to bring you down. That's what Satan does as a roaring lion: to infiltrate you, to destroy you.
 
 *[[1:28:03](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=5283s)]* We're gonna go a step further: here's Dick Gregory. I heard this whole speech and recorded it in 1990, which was a spark plug that made me look for the truth hard. Dick Gregory was at Kent State University. There was a protest against the Vietnam War. Four of the students were killed right there on the campus. He's going to talk about how paranoid this government is concerning people knowing certain things.
 
 *[[1:30:18](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=5418s)]* **In The News: Dick Gregory at Kent State: "Pick up the paper one day and read where every governor in America had a tap on his telephone."** — That's what they call paranoia. We need to keep people dumb and stupid. You didn't realize that the educational system over the last 20 years has been about dumbing down the public, because we don't need people too smart that know how to think.
 
-*[[1:31:53](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=5513s)]* **In The News: Dick Gregory: "School teachers."** — What kind of terrorist is a school teacher? Some of these teachers are conscientious; they might be like, you know what, these are black kids here, they need a little bit extra, because this curriculum is not going to serve them any well at all.
+*[[1:32:10](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=5530s)]* **In The News: Dick Gregory: "School teachers."** — What kind of terrorist is a school teacher? Some of these teachers are conscientious; they might be like, you know what, these are black kids here, they need a little bit extra, because this curriculum is not going to serve them any well at all.
 
 *[[1:32:37](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=5557s)]* **In The News: Dick Gregory: "Students, nuns, priests, ministers."** — What you got a file on IUIC for? No criminal activity at all. If we find even in our own organization anything that borders into sin, we ourselves will check it. So how in the world do you deem us to be the subject of such surveillance, labeled as a hate group? You're able to get off with that when you've made the public stupid. If you are a terrorist and I'm a freedom fighter, of course you're going to see me as a hate group. If you are a wolf and I'm the keeper of sheep, and I'm telling the sheep not to get caught up in the wolf's teeth, you're going to say I'm a hate teacher. That's the reason why they said we got to put files on students: if they're trying to wake the public up, they're terrorists.
 
@@ -293,11 +293,11 @@ Reading from On screen: top 10 facts about lions, number 8: They hunt during sto
 - for sin is the transgression of the law: This is the definition. Sin is the breaking of God's laws. That's crystal clear.
 
 
-*[[1:40:35](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6035s)]* Now what is temptation? Temptation is the desire to do something, and I'm going to put emphasis on that word desire, because desire is manipulated. Your desire is influenced by media. Desire can be manipulated: one moment you can desire one thing, and the next moment you ain't desiring it at all, based on the influence. When we come in here, we administer the commandments to you, but when you leave, you get into another area, your job, your school, and they're saying the opposite. Now you have a yearning to commit the very same things that you were once turned off from when you had the commandments. Temptation works when your desire is influenced and manipulated to go after something that you know is wrong.
+*[[1:40:56](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6056s)]* Now what is temptation? Temptation is the desire to do something, and I'm going to put emphasis on that word desire, because desire is manipulated. Your desire is influenced by media. Desire can be manipulated: one moment you can desire one thing, and the next moment you ain't desiring it at all, based on the influence. When we come in here, we administer the commandments to you, but when you leave, you get into another area, your job, your school, and they're saying the opposite. Now you have a yearning to commit the very same things that you were once turned off from when you had the commandments. Temptation works when your desire is influenced and manipulated to go after something that you know is wrong.
 
 <div class="reading">
 
-Reading from Social deviance  *[[1:45:34](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6334s)]*
+Reading from Social deviance  *[[1:45:48](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6348s)]*
 
 > Social deviance is broadly defined, applies to any behavior, belief or appearance that violates prevailing social norms.
 
@@ -306,11 +306,11 @@ Reading from Social deviance  *[[1:45:34](https://www.youtube.com/watch?v=jwKf_f
 </div>
 
 
-*[[1:47:57](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6477s)]* The steering wheel is different from a turning wheel. When you make a left turn, you're turning the wheel to go left. Once you turn the car, it's no longer a turning wheel, because you've made the turn. Now you have to stay on course. That's the reason why you don't find a device in your car called a turning wheel. It's called a steering wheel for a reason.
+*[[1:48:21](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6501s)]* The steering wheel is different from a turning wheel. When you make a left turn, you're turning the wheel to go left. Once you turn the car, it's no longer a turning wheel, because you've made the turn. Now you have to stay on course. That's the reason why you don't find a device in your car called a turning wheel. It's called a steering wheel for a reason.
 
 <div class="reading">
 
-Reading from On screen: Social steering  *[[1:49:45](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6585s)]*
+Reading from On screen: Social steering  *[[1:49:46](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6586s)]*
 
 > Our lives are manipulated into a direction the same way that's done in driving your vehicle.
 
@@ -337,7 +337,7 @@ Reading from On screen: Social steering  *[[1:49:45](https://www.youtube.com/wat
 </div>
 
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:56:33](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=6993s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:57:16](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7036s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 >
@@ -348,11 +348,11 @@ Reading from On screen: Social steering  *[[1:49:45](https://www.youtube.com/wat
 - and constantly endure: Constantly drive and steer the car, meaning your spirit, into the direction of God, so that you can get the kingdom. So we have to constantly endure, constantly be vigilant, constantly be sober, watching which way our spirits is drifting.
 
 
-*[[1:58:11](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7091s)]* **In The News: The Adjustment Bureau: "Life is a series of events ... These moments all happen according to plan." "We are the people who make sure things happen according to plan."** — This again is an example of what happens in the spirit world. The point is that they were controlling everything around him. Don't get caught into the love story part of it; that's garbage. So this is what happens to us: those nudges. He got a nudge from the woman that veered him back to where they wanted him to be. They said, wait a minute, he's going off course, send the girl his way. Little nudges. That's what happens to us in the spirit world.
+*[[1:59:28](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7168s)]* **In The News: The Adjustment Bureau: "Life is a series of events ... These moments all happen according to plan." "We are the people who make sure things happen according to plan."** — This again is an example of what happens in the spirit world. The point is that they were controlling everything around him. Don't get caught into the love story part of it; that's garbage. So this is what happens to us: those nudges. He got a nudge from the woman that veered him back to where they wanted him to be. They said, wait a minute, he's going off course, send the girl his way. Little nudges. That's what happens to us in the spirit world.
 
-*[[2:01:30](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7290s)]* So how do we avoid all of this? The purpose of our fringes is to keep us on the road to God, on his course. The fringes are defensive counter-steers to help us avoid potholes and pitfalls, where we end up driving off a cliff.
+*[[2:01:53](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7313s)]* So how do we avoid all of this? The purpose of our fringes is to keep us on the road to God, on his course. The fringes are defensive counter-steers to help us avoid potholes and pitfalls, where we end up driving off a cliff.
 
-**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[2:02:26](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7346s)]*
+**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[2:02:43](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7363s)]*
 
 > <sup>[38](/bible/numbers/15#v38)</sup> Speak unto the children of Israel, and bid them that they make them fringes in the borders of their garments throughout their generations, and that they put upon the fringe of the borders a ribband of blue:
 
@@ -365,7 +365,7 @@ Reading from On screen: Social steering  *[[1:49:45](https://www.youtube.com/wat
 - and do them: Every time we look at the fringes and you're getting ready to deal with some wicked activity, the fringes will be a reminder: don't do that. The fringes becomes a dissonance: you want to commit this wicked act, but you got these fringes on.
 
 
-**[James 1:8](/bible/james/1#v8)**  *[[2:07:28](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7648s)]*
+**[James 1:8](/bible/james/1#v8)**  *[[2:08:07](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7687s)]*
 
 > <sup>[8](/bible/james/1#v8)</sup> A double minded man is unstable in all his ways.
 
@@ -386,7 +386,7 @@ Reading from On screen: Social steering  *[[1:49:45](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from On screen: dissonance and cognitive dissonance  *[[2:12:01](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7921s)]*
+Reading from On screen: dissonance and cognitive dissonance  *[[2:12:30](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=7950s)]*
 
 > The dissonance between the truth and what people want to believe.
 
@@ -403,13 +403,13 @@ Reading from On screen: dissonance and cognitive dissonance  *[[2:12:01](https:/
 </div>
 
 
-*[[2:15:41](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8141s)]* We view sometimes fringes as a cognitive dissonance, because our lusts is driving us to sin, and the fringes are a reminder of the commandments that we seek to mute at the moment of temptation. You are aware of what the fringes mean, but that knowledge goes against your wicked desire, so you have to get rid of one so that you can accept the other, even though you know it's harmful.
+*[[2:15:44](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8144s)]* We view sometimes fringes as a cognitive dissonance, because our lusts is driving us to sin, and the fringes are a reminder of the commandments that we seek to mute at the moment of temptation. You are aware of what the fringes mean, but that knowledge goes against your wicked desire, so you have to get rid of one so that you can accept the other, even though you know it's harmful.
 
-*[[2:17:25](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8245s)]* In the 60s you had the cigarette companies. The Surgeon General has determined that cigarettes is directly linked to cancer. So they said we must put a label on the package. So how do you get past that to smoke? That label becomes a cognitive dissonance. You are aware of the consequences, but you have to justify your actions to continue to do it. You are aware of what the fringes mean, but you have to justify your action to continue to do it. It's the same thing.
+*[[2:18:25](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8305s)]* In the 60s you had the cigarette companies. The Surgeon General has determined that cigarettes is directly linked to cancer. So they said we must put a label on the package. So how do you get past that to smoke? That label becomes a cognitive dissonance. You are aware of the consequences, but you have to justify your actions to continue to do it. You are aware of what the fringes mean, but you have to justify your action to continue to do it. It's the same thing.
 
-*[[2:18:36](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8316s)]* **In The News: "A page from our Sunday Morning Almanac": the cigarette warning labels of July 27, 1965, with the old cigarette commercials** — You're laughing, but if they started that all over again you'd be in it again. Remember I talked about how desire and temptation works: it works by the influences of media. Meanwhile the label is on the damn package. Cognitive dissonance.
+*[[2:19:23](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8363s)]* **In The News: "A page from our Sunday Morning Almanac": the cigarette warning labels of July 27, 1965, with the old cigarette commercials** — You're laughing, but if they started that all over again you'd be in it again. Remember I talked about how desire and temptation works: it works by the influences of media. Meanwhile the label is on the damn package. Cognitive dissonance.
 
-*[[2:22:32](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8552s)]* **In The News: The almanac: "The CDC estimates that just over 42 million American adults, nearly one in five, continues to smoke. CDC also blames smoking for 480,000 deaths a year, about one death in every five."** — Did y'all hear that? Do we not know that breaking God's laws is harmful? Yes, we know that. But why do we do it? Because we disassociate ourselves from God's judgment.
+*[[2:22:21](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8541s)]* **In The News: The almanac: "The CDC estimates that just over 42 million American adults, nearly one in five, continues to smoke. CDC also blames smoking for 480,000 deaths a year, about one death in every five."** — Did y'all hear that? Do we not know that breaking God's laws is harmful? Yes, we know that. But why do we do it? Because we disassociate ourselves from God's judgment.
 
 **[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[2:23:22](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8602s)]*
 
@@ -418,21 +418,21 @@ Reading from On screen: dissonance and cognitive dissonance  *[[2:12:01](https:/
 - Because sentence against an evil work is not executed speedily: So because that judgment is not on them immediately, they still think they got a chance to play with sin and smoke cigarettes. Put the two together to make the point.
 
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[2:23:22](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8602s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[2:23:45](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8625s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
 - The fear of the Lord is the beginning of wisdom: So the beginning of wisdom is the fear of God.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:23:22](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8602s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:24:00](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8640s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 - Here is the patience of the saints: The healthy fear of God will bring you to what the patience of the saints is all about, and that's when we keep God's commandments, and the keeping of God's commandments is what's going to bring us to the kingdom. That's healthy fear.
 
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[2:24:13](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8653s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[2:24:54](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8694s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -441,14 +441,14 @@ Reading from On screen: dissonance and cognitive dissonance  *[[2:12:01](https:/
 - considering thyself, lest thou also be tempted: So we need to remember that temptation is going to come to all of us. That's the reason why we must constantly examine ourselves, but not for us to get high-minded and think that that can't happen to anybody else. Once you turn your back on this gospel, there's nothing else we could do for you.
 
 
-**[Baruch 4:28](/bible/baruch/4#v28)**  *[[2:27:11](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8831s)]*
+**[Baruch 4:28](/bible/baruch/4#v28)**  *[[2:27:24](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8844s)]*
 
 > <sup>[28](/bible/baruch/4#v28)</sup> For as it was your mind to go astray from God: so, being returned, seek him ten times more.
 
 - For as it was your mind to go astray from God: so, being returned, seek him ten times more: This is when you're driving and you hit those rumble strips on the side: you might have to do an aggressive turn to get it back on the road. That's ten times more.
 
 
-**[Jeremiah 20:7-10](/bible/jeremiah/20#v7)**  *[[2:28:12](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8892s)]*
+**[Jeremiah 20:7-10](/bible/jeremiah/20#v7)**  *[[2:28:42](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=8922s)]*
 
 > <sup>[7](/bible/jeremiah/20#v7)</sup> O Lord, thou hast deceived me, and I was deceived: thou art stronger than I, and hast prevailed: I am in derision daily, every one mocketh me.
 
@@ -471,7 +471,7 @@ Reading from On screen: dissonance and cognitive dissonance  *[[2:12:01](https:/
 - and we shall take our revenge on him: They want to see the brothers and the sisters fall, to never get up. If a brother or sister stumbled, that doesn't mean that they fell. That's how you restore them in meekness. We still have to administer the judgment, but the judgment is to fix them.
 
 
-**[2 Thessalonians 3:14-15](/bible/2-thessalonians/3#v14)**  *[[2:34:11](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=9251s)]*
+**[2 Thessalonians 3:14-15](/bible/2-thessalonians/3#v14)**  *[[2:35:00](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=9300s)]*
 
 > <sup>[14](/bible/2-thessalonians/3#v14)</sup> And if any man obey not our word by this epistle, note that man, and have no company with him, that he may be ashamed.
 
@@ -514,7 +514,7 @@ Reading from On screen: dissonance and cognitive dissonance  *[[2:12:01](https:/
 
 ## In Closing
 
-*[[2:38:54](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=9534s)]* So with that, brothers and sisters, I finished the class. I got it out. All praises to the Most High.
+*[[2:39:15](https://www.youtube.com/watch?v=jwKf_f3lgcM&t=9555s)]* So with that, brothers and sisters, I finished the class. I got it out. All praises to the Most High.
 
 ---
 

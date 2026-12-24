@@ -21,16 +21,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 
 ## Scriptures Opened
 
-**[Acts 18:23](/bible/acts/18#v23)**  *[[0:37](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=37s)]*
+**[Acts 18:23](/bible/acts/18#v23)**  *[[1:34](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=94s)]*
 
 > <sup>[23](/bible/acts/18#v23)</sup> And after he had spent some time there, he departed, and went over all the country of Galatia and Phrygia in order, strengthening all the disciples.
 
 - went over all the country of Galatia and Phrygia in order, strengthening all the disciples: So the book of Galatians is written to those Israelite disciples. The word disciples means students. So he went throughout all Galatia.
 
 
-*[[2:03](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=123s)]* So now when we get to the book of Galatians, we're gonna go to the fifth chapter. I believe chapters one through four, there many YouTube lessons on the book of Galatians that we have up. I know YouTube is systematically shutting down our videos, so if you brothers and sisters have not either downloaded or gotten the copies, shame on you. Shame on you.
+*[[2:01](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=121s)]* So now when we get to the book of Galatians, we're gonna go to the fifth chapter. I believe chapters one through four, there many YouTube lessons on the book of Galatians that we have up. I know YouTube is systematically shutting down our videos, so if you brothers and sisters have not either downloaded or gotten the copies, shame on you. Shame on you.
 
-**[Galatians 5:1](/bible/galatians/5#v1)**  *[[2:03](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=123s)]*
+**[Galatians 5:1](/bible/galatians/5#v1)**  *[[2:30](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=150s)]*
 
 > <sup>[1](/bible/galatians/5#v1)</sup> Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - Because number one, he talked Galatians five, when he talks about liberty, then he talked about a yoke of bondage.
 
 
-**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[2:51](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=171s)]*
+**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[3:51](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=231s)]*
 
 > <sup>[8](/bible/hebrews/8#v8)</sup> For finding fault with them, he saith, Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah:
 >
@@ -54,14 +54,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - For this is the covenant that I will make with the house of Israel after those days: It's only for Israel.
 
 
-**[Hebrews 8:13](/bible/hebrews/8#v13)**  *[[4:42](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=282s)]*
+**[Hebrews 8:13](/bible/hebrews/8#v13)**  *[[4:45](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=285s)]*
 
 > <sup>[13](/bible/hebrews/8#v13)</sup> In that he saith, A new covenant, he hath made the first old. Now that which decayeth and waxeth old is ready to vanish away.
 
 - In that he saith, A new covenant, he hath made the first old: So that's one precept.
 
 
-**[Acts 13:38-39](/bible/acts/13#v38)**  *[[4:42](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=282s)]*
+**[Acts 13:38-39](/bible/acts/13#v38)**  *[[5:11](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=311s)]*
 
 > <sup>[38](/bible/acts/13#v38)</sup> Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - from which ye could not be justified by the law of Moses: 'Cause the old covenant was a yoke of bondage. If you committed fornication, death for you. There were many sins that the Old Covenant law of animal sacrifice could not justify you from.
 
 
-**[Acts 15:5](/bible/acts/15#v5)**  *[[5:39](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=339s)]*
+**[Acts 15:5](/bible/acts/15#v5)**  *[[6:17](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=377s)]*
 
 > <sup>[5](/bible/acts/15#v5)</sup> But there rose up certain of the sect of the Pharisees which believed, saying, That it was needful to circumcise them, and to command them to keep the law of Moses.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - which neither our fathers nor we were able to bear: We broke that old covenant. We could not bear it.
 
 
-**[Galatians 5:1-2](/bible/galatians/5#v1)**  *[[6:35](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=395s)]*
+**[Galatians 5:1-2](/bible/galatians/5#v1)**  *[[7:09](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=429s)]*
 
 > <sup>[1](/bible/galatians/5#v1)</sup> Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.
 >
@@ -99,14 +99,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - Christ shall profit you nothing: There was a big doctrine. We just read in Acts 15 verse 5. And that circumcision not only included circumcision of your penis, it meant circumcision in the law. You had to do every iota.
 
 
-**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[7:23](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=443s)]*
+**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[8:06](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=486s)]*
 
 > <sup>[19](/bible/1-corinthians/7#v19)</sup> Circumcision is nothing, and uncircumcision is nothing, but the keeping of the commandments of God.
 
 - Circumcision is nothing, and uncircumcision is nothing: Why is that important? Because you had the circumcised Israelites breaking the commandments.
 
 
-**[Matthew 23:2-3](/bible/matthew/23#v2)**  *[[8:17](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=497s)]*
+**[Matthew 23:2-3](/bible/matthew/23#v2)**  *[[8:06](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=486s)]*
 
 > <sup>[2](/bible/matthew/23#v2)</sup> Saying, The scribes and the Pharisees sit in Moses’ seat:
 >
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - for they say, and do not: They were hypocrites.
 
 
-**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[8:17](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=497s)]*
+**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[8:06](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=486s)]*
 
 > <sup>[19](/bible/1-corinthians/7#v19)</sup> Circumcision is nothing, and uncircumcision is nothing, but the keeping of the commandments of God.
 
@@ -124,11 +124,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - but the keeping of the commandments of God: That's what the Lord is looking for: keeping the commandments. Now listen good. You have Christians that use that verse to say, see, you don't have to be circumcised. That's not what Paul is saying. God wants us to keep the commandments. No way in there did he say the law of circumcision has done away with. He did not say that.
 
 
-*[[9:48](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=588s)]* Let me just prove that, since I know some of y'all might still got Christian on the brain.
+*[[9:42](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=582s)]* Let me just prove that, since I know some of y'all might still got Christian on the brain.
 
-*[[9:48](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=588s)]* You had northern kingdom, southern kingdom. They went into idolatry. Judah, the kingdom of Judah, was supposedly keeping a law. So now watch this: Judah was saying northern kingdom Israelites are not accepted because they are not circumcised. That was the argument.
+*[[10:19](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=619s)]* You had northern kingdom, southern kingdom. They went into idolatry. Judah, the kingdom of Judah, was supposedly keeping a law. So now watch this: Judah was saying northern kingdom Israelites are not accepted because they are not circumcised. That was the argument.
 
-**[Romans 4:9-11](/bible/romans/4#v9)**  *[[10:48](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=648s)]*
+**[Romans 4:9-11](/bible/romans/4#v9)**  *[[10:51](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=651s)]*
 
 > <sup>[9](/bible/romans/4#v9)</sup> Cometh this blessedness then upon the circumcision only, or upon the uncircumcision also? for we say that faith was reckoned to Abraham for righteousness.
 
@@ -147,14 +147,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - So now likewise, you've got many brothers come into this truth. God's dealing with you on certain levels. Okay, should you get circumcised? Yes. But it's not the first thing you need to do. The first thing you need to do is have what? Faith. That is the first thing: you have to have faith in Christ. Then in time get circumcised. That was the argument of Acts 15. Same argument.
 
 
-**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[12:24](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=744s)]*
+**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[12:44](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=764s)]*
 
 > <sup>[19](/bible/1-corinthians/7#v19)</sup> Circumcision is nothing, and uncircumcision is nothing, but the keeping of the commandments of God.
 
 - but the keeping of the commandments of God: That's the point.
 
 
-**[Galatians 5:3](/bible/galatians/5#v3)**  *[[12:24](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=744s)]*
+**[Galatians 5:3](/bible/galatians/5#v3)**  *[[12:59](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=779s)]*
 
 > <sup>[3](/bible/galatians/5#v3)</sup> For I testify again to every man that is circumcised, that he is a debtor to do the whole law.
 
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - Watch this. He's going back to Deuteronomy chapter 27 verse 26. Paul is explaining what it means to be a debtor to do the whole law. So we're going back to the Old Covenant, what was stipulated.
 
 
-**[Deuteronomy 27:26](/bible/deuteronomy/27#v26)**  *[[13:14](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=794s)]*
+**[Deuteronomy 27:26](/bible/deuteronomy/27#v26)**  *[[14:06](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=846s)]*
 
 > <sup>[26](/bible/deuteronomy/27#v26)</sup> Cursed be he that confirmeth not all the words of this law to do them. And all the people shall say, Amen.
 
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - And all the people shall say, Amen: All of Israel said amen to that statement.
 
 
-**[James 2:10-12](/bible/james/2#v10)**  *[[14:06](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=846s)]*
+**[James 2:10-12](/bible/james/2#v10)**  *[[14:34](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=874s)]*
 
 - James 2 and 10 is another scripture that Christians use to not keep the commandments.
 
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - as they that shall be judged by the law of liberty: The law of liberty, that's the New Covenant. The law of liberty is the New Covenant.
 
 
-**[Galatians 5:4](/bible/galatians/5#v4)**  *[[14:54](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=894s)]*
+**[Galatians 5:4](/bible/galatians/5#v4)**  *[[15:50](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=950s)]*
 
 > <sup>[4](/bible/galatians/5#v4)</sup> Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace.
 
@@ -198,14 +198,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - ye are fallen from grace: Grace is another word for liberty. Grace is another word for the New Covenant in Christ.
 
 
-**[John 1:17](/bible/john/1#v17)**  *[[15:53](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=953s)]*
+**[John 1:17](/bible/john/1#v17)**  *[[16:37](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=997s)]*
 
 > <sup>[17](/bible/john/1#v17)</sup> For the law was given by Moses, but grace and truth came by Jesus Christ.
 
 - For the law was given by Moses, but grace and truth came by Jesus Christ: So he's making a distinction. Talking about the law of animal sacrifice; the grace referring to the sacrifice of Christ. Old Covenant, New Covenant. You got to be able to make the distinction when you're reading: what are they talking about?
 
 
-**[Hebrews 10:4-10](/bible/hebrews/10#v4)**  *[[16:59](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1019s)]*
+**[Hebrews 10:4-10](/bible/hebrews/10#v4)**  *[[17:26](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1046s)]*
 
 > <sup>[4](/bible/hebrews/10#v4)</sup> For it is not possible that the blood of bulls and of goats should take away sins.
 
@@ -230,7 +230,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 > <sup>[10](/bible/hebrews/10#v10)</sup> By the which will we are sanctified through the offering of the body of Jesus Christ once for all.
 
 
-**[Galatians 5:4-6](/bible/galatians/5#v4)**  *[[19:25](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1165s)]*
+**[Galatians 5:4-6](/bible/galatians/5#v4)**  *[[19:49](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1189s)]*
 
 > <sup>[4](/bible/galatians/5#v4)</sup> Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace.
 
@@ -243,7 +243,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision: So in verse 6 he's repeating what he said in verse 2. He's saying for in Jesus Christ neither circumcision avails anything nor uncircumcision. He's reiterating, because there was a big doctrinal argument at this time: you had to be circumcised and keep animal sacrifice for salvation. That was the argument.
 
 
-**[Acts 21:20-21](/bible/acts/21#v20)**  *[[21:02](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1262s)]*
+**[Acts 21:20-21](/bible/acts/21#v20)**  *[[22:08](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1328s)]*
 
 - Let me show us something about the heavy writings of Paul. I just want to show you, based on what we read in Galatians 5 and First Corinthians, is going to coincide with what we're reading here.
 
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - neither to walk after the customs: See that? Where would they get that misconception from? His letters. His letters. He says circumcision is nothing, uncircumcision is nothing. So somebody who's not study will go, hey, Paul is saying we don't have to be circumcised. That's where the misconception was coming from.
 
 
-**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[23:17](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1397s)]*
+**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[23:22](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1402s)]*
 
 - Because the Apostle Peter had to check out the letters of Paul.
 
@@ -273,7 +273,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - as they do also the other scriptures: What are the Scriptures? The Old Testament, because the New Testament wasn't written yet.
 
 
-**[Galatians 5:6-7](/bible/galatians/5#v6)**  *[[24:53](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1493s)]*
+**[Galatians 5:6-7](/bible/galatians/5#v6)**  *[[25:15](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1515s)]*
 
 > <sup>[6](/bible/galatians/5#v6)</sup> For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love.
 
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - Ye did run well: You did run well in his truth.
 
 
-**[Acts 15:5](/bible/acts/15#v5)**  *[[25:42](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1542s)]*
+**[Acts 15:5](/bible/acts/15#v5)**  *[[26:07](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1567s)]*
 
 - So we got to know that Paul's letters are based on the writings in Acts. If you have not read Acts, you're gonna look at his letters, I'm confused, I don't know what he's talking about. Then stay out of his letters until you read Acts.
 
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - But there rose up certain of the sect of the Pharisees which believed: When you see the part which says which believed, that means they believed in who? Christ. That's what they're alleging.
 
 
-**[Acts 15:1-6](/bible/acts/15#v1)**  *[[26:30](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1590s)]*
+**[Acts 15:1-6](/bible/acts/15#v1)**  *[[26:32](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1592s)]*
 
 > <sup>[1](/bible/acts/15#v1)</sup> And certain men which came down from Judea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.
 
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 > <sup>[6](/bible/acts/15#v6)</sup> And the apostles and elders came together for to consider of this matter.
 
 
-**[Galatians 2:1-9](/bible/galatians/2#v1)**  *[[28:49](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1729s)]*
+**[Galatians 2:1-9](/bible/galatians/2#v1)**  *[[29:17](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1757s)]*
 
 - See, Galatians fills in the missing pieces. I always tell people this: the book of the New Testament is an abbreviation. You're not getting everything. You got to put the precepts together in the New Testament.
 
@@ -347,19 +347,19 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - that we should go unto the heathen, and they unto the circumcision: Now people see that word heathen, again confusing.
 
 
-**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[32:34](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1954s)]*
+**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[33:01](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1981s)]*
 
 > <sup>[8](/bible/ezekiel/25#v8)</sup> Thus saith the Lord God; Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen;
 
 
-**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[32:34](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=1954s)]*
+**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[33:25](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2005s)]*
 
 > <sup>[32](/bible/ezekiel/20#v32)</sup> And that which cometh into your mind shall not be at all, that ye say, We will be as the heathen, as the families of the countries, to serve wood and stone.
 
 - We will be as the heathen, as the families of the countries, to serve wood and stone: See how the Israelites wanted to assimilate and become like all the other nations. Just like today, is nothing different. We want to be like America. We want to be like their American white man and white woman. We want to look like them, act like them, celebrate like that. We want to be everything like them. That's what Ezekiel 20 is saying.
 
 
-**[Galatians 5:7-9](/bible/galatians/5#v7)**  *[[33:31](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2011s)]*
+**[Galatians 5:7-9](/bible/galatians/5#v7)**  *[[34:05](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2045s)]*
 
 > <sup>[7](/bible/galatians/5#v7)</sup> Ye did run well; who did hinder you that ye should not obey the truth?
 
@@ -376,14 +376,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - So you got a little leaven. I'll give you an example. At one of the old schools, a brother came and said, I don't think we have to wear fringes anymore, because Hebrews chapter 8 says the law is in our heart. And I said, the law is not in our heart yet.
 
 
-**[Hebrews 8:10](/bible/hebrews/8#v10)**  *[[35:50](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2150s)]*
+**[Hebrews 8:10](/bible/hebrews/8#v10)**  *[[35:55](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2155s)]*
 
 > <sup>[10](/bible/hebrews/8#v10)</sup> For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people:
 
 - I will put my laws into their mind, and write them in their hearts: So this idiot, guess what tribe, guess what kingdom he was from? Northern Kingdom. He said we don't got to keep the commands based upon this.
 
 
-**[Isaiah 54:13-14](/bible/isaiah/54#v13)**  *[[35:50](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2150s)]*
+**[Isaiah 54:13-14](/bible/isaiah/54#v13)**  *[[36:39](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2199s)]*
 
 > <sup>[13](/bible/isaiah/54#v13)</sup> And all thy children shall be taught of the Lord; and great shall be the peace of thy children.
 >
@@ -392,16 +392,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - for it shall not come near thee: So is that talking about now or in the kingdom? When terror is gonna be far from us: in the kingdom.
 
 
-**[Ezekiel 20:35](/bible/ezekiel/20#v35)**  *[[36:53](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2213s)]*
+**[Ezekiel 20:35](/bible/ezekiel/20#v35)**  *[[37:21](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2241s)]*
 
 > <sup>[35](/bible/ezekiel/20#v35)</sup> And I will bring you into the wilderness of the people, and there will I plead with you face to face.
 
 - and there will I plead with you face to face: See that? That's when we shall all be taught of the Lord. So don't, I pray, none of you jump up talking about you got the law in your heart.
 
 
-*[[37:59](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2279s)]* So a little leaven leaveneth the whole lump. I said to the brothers, I wouldn't listen to it if I was y'all. They said why. I said, well, the scripture says, Paul said, I didn't entertain him, no, not for how long? Not for an hour. I said, y'all want to give this dude license to spread this doctrine? I said I don't agree, because the fringes don't represent one law. The wearing of the fringes represents all the law. I said so if he says you don't got to keep this one, there's gonna be more behind it. Half the congregation got confused. The week after that he comes in with a plate of hot food. Pork. Pork, by the way. He says, yes, we don't have to obey the laws of the Sabbath. I said, I told you. But the whole school fell apart. The entire school fell apart. So if you got a doctrine in your mind, you better don't bring it up around me.
+*[[38:01](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2281s)]* So a little leaven leaveneth the whole lump. I said to the brothers, I wouldn't listen to it if I was y'all. They said why. I said, well, the scripture says, Paul said, I didn't entertain him, no, not for how long? Not for an hour. I said, y'all want to give this dude license to spread this doctrine? I said I don't agree, because the fringes don't represent one law. The wearing of the fringes represents all the law. I said so if he says you don't got to keep this one, there's gonna be more behind it. Half the congregation got confused. The week after that he comes in with a plate of hot food. Pork. Pork, by the way. He says, yes, we don't have to obey the laws of the Sabbath. I said, I told you. But the whole school fell apart. The entire school fell apart. So if you got a doctrine in your mind, you better don't bring it up around me.
 
-**[Galatians 5:9-10](/bible/galatians/5#v9)**  *[[39:32](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2372s)]*
+**[Galatians 5:9-10](/bible/galatians/5#v9)**  *[[39:49](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2389s)]*
 
 > <sup>[9](/bible/galatians/5#v9)</sup> A little leaven leaveneth the whole lump.
 
@@ -412,14 +412,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 - but he that troubleth you shall bear his judgment, whosoever he be: Wow, that's a heavy statement.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[40:25](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2425s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[39:49](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2389s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - Don't forget Romans 15:4.
 
 
-**[Galatians 5:10](/bible/galatians/5#v10)**  *[[40:25](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2425s)]*
+**[Galatians 5:10](/bible/galatians/5#v10)**  *[[39:59](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2399s)]*
 
 > <sup>[10](/bible/galatians/5#v10)</sup> I have confidence in you through the Lord, that ye will be none otherwise minded: but he that troubleth you shall bear his judgment, whosoever he be.
 
@@ -428,7 +428,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 
 *[[42:08](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2528s)]* And then you got the next idiot group, that they say we don't agree with the doctrine, but they never went against them. You understand what I'm saying? What's that expression about silence? Silence is consent. You ever heard that before? Somebody's saying evil, you hear them, but you remain silent: that means you're in agreement. 100% agreement. They are enablers.
 
-**[Galatians 2:5-6](/bible/galatians/2#v5)**  *[[42:08](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2528s)]*
+**[Galatians 2:5-6](/bible/galatians/2#v5)**  *[[43:37](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2617s)]*
 
 > <sup>[5](/bible/galatians/2#v5)</sup> To whom we gave place by subjection, no, not for an hour; that the truth of the gospel might continue with you.
 
@@ -437,11 +437,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "purpose", "the-law"]
 > <sup>[6](/bible/galatians/2#v6)</sup> But of these who seemed to be somewhat, (whatsoever they were, it maketh no matter to me: God accepteth no man’s person:) for they who seemed to be somewhat in conference added nothing to me:
 
 
-*[[43:51](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2631s)]* I'm a grown man, I'm gonna go on Facebook, watch what I want to watch. Be mindful of Facebook. Be mindful of social media. Don't watch this. Block them. Get rid of them all. You're trying to control us. Okay, no problem.
+*[[44:08](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2648s)]* I'm a grown man, I'm gonna go on Facebook, watch what I want to watch. Be mindful of Facebook. Be mindful of social media. Don't watch this. Block them. Get rid of them all. You're trying to control us. Okay, no problem.
 
 <div class="reading">
 
-Reading from The post on screen  *[[44:27](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2667s)]*
+Reading from The post on screen  *[[45:02](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2702s)]*
 
 > There comes a time when silence is betrayal.
 
@@ -460,14 +460,14 @@ Reading from The post on screen  *[[44:27](https://www.youtube.com/watch?v=XZDKY
 </div>
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[46:23](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2783s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[46:35](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2795s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
 - and acceptable men in the furnace of adversity: So when adversity comes, evil comes, the acceptable men and women, you will see them shine like the stars. Darkness comes, you gonna see the men and women shine like stars. But you silent ones, you are our enemies.
 
 
-**[Sirach 41:16](/bible/sirach/41#v16)**  *[[47:53](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2873s)]*
+**[Sirach 41:16](/bible/sirach/41#v16)**  *[[48:12](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2892s)]*
 
 > <sup>[16](/bible/sirach/41#v16)</sup> Therefore be shamefaced according to my word: for it is not good to retain all shamefacedness; neither is it altogether approved in every thing.
 
@@ -478,7 +478,7 @@ Reading from The post on screen  *[[44:27](https://www.youtube.com/watch?v=XZDKY
 
 ## In Closing
 
-*[[49:33](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2973s)]* A foolish man would think like that. If I say anything, they're gonna kick me out. That's evil, brother. That's the evil of thinking.
+*[[49:56](https://www.youtube.com/watch?v=XZDKYEEtRLc&t=2996s)]* A foolish man would think like that. If I say anything, they're gonna kick me out. That's evil, brother. That's the evil of thinking.
 
 ---
 

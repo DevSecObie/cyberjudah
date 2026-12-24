@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 
 ## Scriptures Opened
 
-**[Ezekiel 9:4-6](/bible/ezekiel/9#v4)**  *[[16:44](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1004s)]*
+**[Ezekiel 9:4-6](/bible/ezekiel/9#v4)**  *[[17:29](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1049s)]*
 
 > <sup>[4](/bible/ezekiel/9#v4)</sup> And the Lord said unto him, Go through the midst of the city, through the midst of Jerusalem, and set a mark upon the foreheads of the men that sigh and that cry for all the abominations that be done in the midst thereof.
 
@@ -44,14 +44,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - and begin at my sanctuary: That's us, the Israelites. Why? Because you get a heavier judgment the more you know.
 
 
-**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[21:23](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1283s)]*
+**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[21:47](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1307s)]*
 
 > <sup>[17](/bible/1-peter/4#v17)</sup> For the time is come that judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel of God?
 
 - judgment must begin at the house of God: Those men and women who understand the scriptures. Now we notice there's no temple today. So what does it mean, the house of God? Those Israelites that know the scriptures, you're the house of God.
 
 
-**[Revelation 7:4](/bible/revelation/7#v4)**  *[[22:15](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1335s)]*
+**[Revelation 7:4](/bible/revelation/7#v4)**  *[[22:47](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1367s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - of all the tribes: How can they be sealed if we don't know who in the hell they are, where they're located? We have to have some kind of inkling in these last days to know who these tribes are.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[24:31](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1471s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[25:09](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1509s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -71,21 +71,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 
 *[[25:14](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1514s)]* **In The News: The trailer for Little White Lies: "I come from a long line of New York Jews. I actually grew up believing I was white."** — This is how deep Deuteronomy 28:64 goes. My point is, some of the ones that think they white, they're not white, because their daddy is a I'm sorry to say, but that's true.
 
-**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[30:18](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1818s)]*
+**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[31:27](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1887s)]*
 
 > <sup>[16](/bible/isaiah/8#v16)</sup> Bind up the testimony, seal the law among my disciples.
 
 - seal the law among my disciples: That's what the Lord is looking for. He wants us to know the law. Prophecy is good, history is excellent. But we got to know what caused us to go into slavery, brothers: where we break the law. That's what we messed up on.
 
 
-**[2 Esdras 2:38](/bible/2-esdras/2#v38)**  *[[32:02](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1922s)]*
+**[2 Esdras 2:38](/bible/2-esdras/2#v38)**  *[[32:15](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=1935s)]*
 
 > <sup>[38](/bible/2-esdras/2#v38)</sup> Arise up and stand, behold the number of those that be sealed in the feast of the Lord;
 
 - the number of those that be sealed: So those that were sealed in the feast of the Lord is the same 144,000 that we just read about in Revelation 7:4 down to 8.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[34:21](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2061s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[35:02](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2102s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -99,35 +99,35 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - a great people, whom I could not number: That's the same great multitude that John the Revelator prophesied about.
 
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[36:03](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2163s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[36:23](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2183s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
 - Ye are not my people: The way they said we're not God's people, they gave us Gentile names. You're African-American, you're Puerto Rican, you're Dominican, you're Haitian.
 
 
-**[Acts 2:5](/bible/acts/2#v5)**  *[[36:47](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2207s)]*
+**[Acts 2:5](/bible/acts/2#v5)**  *[[37:07](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2227s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
 - out of every nation under heaven: All this goes back to Deuteronomy 28:64. So the Jews came out of every nation under heaven.
 
 
-**[Hebrews 8:10](/bible/hebrews/8#v10)**  *[[38:32](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2312s)]*
+**[Hebrews 8:10](/bible/hebrews/8#v10)**  *[[39:23](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2363s)]*
 
 > <sup>[10](/bible/hebrews/8#v10)</sup> For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people:
 
 - write them in their hearts: So when he says he'll write them in our hearts and in our mind, meaning it's going to be a habit, our first nature. That sin nature is in us from birth. So Paul in Hebrews 8 and 10 says we're going to be changed.
 
 
-**[Isaiah 54:13](/bible/isaiah/54#v13)**  *[[40:17](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2417s)]*
+**[Isaiah 54:13](/bible/isaiah/54#v13)**  *[[40:59](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2459s)]*
 
 > <sup>[13](/bible/isaiah/54#v13)</sup> And all thy children shall be taught of the Lord; and great shall be the peace of thy children.
 
 - taught of the Lord: Because in the wilderness, when he changes us, he's going to teach us. It's gonna be his way or the highway.
 
 
-**[1 Corinthians 13:9-10](/bible/1-corinthians/13#v9)**  *[[41:06](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2466s)]*
+**[1 Corinthians 13:9-10](/bible/1-corinthians/13#v9)**  *[[42:09](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2529s)]*
 
 > <sup>[9](/bible/1-corinthians/13#v9)</sup> For we know in part, and we prophesy in part.
 >
@@ -136,21 +136,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - that which is perfect is come: That's Christ. He's going to teach us everything. Be mindful of brothers today that say they have a hundred percent truth, they know everything. You better head for the hills.
 
 
-**[Ecclesiastes 3:18](/bible/ecclesiastes/3#v18)**  *[[42:52](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2572s)]*
+**[Ecclesiastes 3:18](/bible/ecclesiastes/3#v18)**  *[[43:38](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2618s)]*
 
 > <sup>[18](/bible/ecclesiastes/3#v18)</sup> I said in mine heart concerning the estate of the sons of men, that God might manifest them, and that they might see that they themselves are beasts.
 
 - they themselves are beasts: This is why we got to read the entire Bible. You'll get to something like the beast, the dragon. It's talking about men. Read your four chapters a day.
 
 
-**[Psalms 119:18](/bible/psalms/119#v18)**  *[[43:43](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2623s)]*
+**[Psalms 119:18](/bible/psalms/119#v18)**  *[[44:45](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2685s)]*
 
 > <sup>[18](/bible/psalms/119#v18)</sup> Open thou mine eyes, that I may behold wondrous things out of thy law.
 
 - Open thou mine eyes: That's what we pray for. When you read the Bible, start with that prayer right there and ask the Lord to show you. I've read the Bible over 10 times. There's still things I'll be like, I never saw that before.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[46:03](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2763s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[46:00](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2760s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -163,14 +163,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
     I want a precept for my people, because Christians read that and go, see, it's talking about the church. The Israelites are the church of the Bible. My people Israel. Everybody's not the people of the Lord.
 
 
-**[Hosea 12:10](/bible/hosea/12#v10)**  *[[47:35](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2855s)]*
+**[Hosea 12:10](/bible/hosea/12#v10)**  *[[47:52](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2872s)]*
 
 > <sup>[10](/bible/hosea/12#v10)</sup> I have also spoken by the prophets, and I have multiplied visions, and used similitudes, by the ministry of the prophets.
 
 - and used similitudes: Many times the Lord, he'll use a similitude which alludes to sin. But you got to be in the spirit to figure out he's talking about sin here.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[47:35](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2855s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[48:28](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2908s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -183,7 +183,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - and not after Christ: So to sum that verse up in one word, it's talking about what? Sin. But he didn't use the word.
 
 
-**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[48:32](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2912s)]*
+**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[49:21](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=2961s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
@@ -192,28 +192,28 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - no new thing under the sun: The question will be, but things like space travel, that's new. That ain't talking about space travel. That's talking about man, and whether you keep God's law or you don't keep God's law.
 
 
-**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[50:05](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3005s)]*
+**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[51:01](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3061s)]*
 
 > <sup>[27](/bible/wisdom-of-solomon/14#v27)</sup> For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
 - the beginning, the cause, and the end: Now that goes with Ecclesiastes 1 and 9. Here he tells us idolatry was the beginning sin, idolatry will be the end sin.
 
 
-**[Genesis 4:4](/bible/genesis/4#v4)**  *[[51:35](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3095s)]*
+**[Genesis 4:4](/bible/genesis/4#v4)**  *[[52:13](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3133s)]*
 
 > <sup>[4](/bible/genesis/4#v4)</sup> And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the Lord had respect unto Abel and to his offering:
 
 - the firstlings of his flock: This was the beginning of animal sacrifice. Where did they learn that from?
 
 
-**[Genesis 3:21](/bible/genesis/3#v21)**  *[[52:24](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3144s)]*
+**[Genesis 3:21](/bible/genesis/3#v21)**  *[[52:42](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3162s)]*
 
 > <sup>[21](/bible/genesis/3#v21)</sup> Unto Adam also and to his wife did the Lord God make coats of skins, and clothed them.
 
 - coats of skins: You read that and go, Adam and Eve's butt naked, gotta give them clothes. That ain't talking about that. They had to sacrifice. Why? Because Adam and Eve did what? Sinned. So now they obviously taught their children.
 
 
-**[Genesis 4:4-7](/bible/genesis/4#v4)**  *[[53:09](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3189s)]*
+**[Genesis 4:4-7](/bible/genesis/4#v4)**  *[[53:24](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3204s)]*
 
 > <sup>[4](/bible/genesis/4#v4)</sup> And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the Lord had respect unto Abel and to his offering:
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - thou shalt rule over him: Satan, you will be his god. White folks do briberies and money things under the table all the time. But we ain't them. When we do it, now we get arrested. You ain't the white man. His comings and goings are after Satan.
 
 
-**[Genesis 4:8-10](/bible/genesis/4#v8)**  *[[56:18](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3378s)]*
+**[Genesis 4:8-10](/bible/genesis/4#v8)**  *[[57:03](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3423s)]*
 
 > <sup>[8](/bible/genesis/4#v8)</sup> And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him.
 >
@@ -253,14 +253,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - thy brother's blood crieth unto me from the ground: That shows you, you may be physically dead, but you're not dead. Your spirit is still alive. We got to look at death differently. Death is like you close your eye on this side, you open them on the other side.
 
 
-**[Revelation 6:11](/bible/revelation/6#v11)**  *[[57:07](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3427s)]*
+**[Revelation 6:11](/bible/revelation/6#v11)**  *[[58:38](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3518s)]*
 
 > <sup>[11](/bible/revelation/6#v11)</sup> And white robes were given unto every one of them; and it was said unto them, that they should rest yet for a little season, until their fellowservants also and their brethren, that should be killed as they were, should be fulfilled.
 
 - that should be killed as they were: That's talking about this time here. Legislation is being already set up, so speaking and preaching the Bible is going to be outlawed, at least the way we teach it. They call that hate speech, they call that anti-Semitism. It will be fines, arrests and killings, murders.
 
 
-**[Genesis 4:12](/bible/genesis/4#v12)**  *[[59:31](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3571s)]*
+**[Genesis 4:12](/bible/genesis/4#v12)**  *[[59:50](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3590s)]*
 
 > <sup>[12](/bible/genesis/4#v12)</sup> When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earth.
 
@@ -269,14 +269,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - a fugitive and a vagabond: Mean they have never paid for their crime. Cain was killed, but their ancestors would do such evil that they would never pay for their crimes until the second coming of Christ. The white man in these days and age have not paid for no crimes. I ain't talking about one individual, I'm talking about as a nation. They stole lands.
 
 
-**[Genesis 4:15](/bible/genesis/4#v15)**  *[[1:01:44](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3704s)]*
+**[Genesis 4:15](/bible/genesis/4#v15)**  *[[1:01:41](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3701s)]*
 
 > <sup>[15](/bible/genesis/4#v15)</sup> And the Lord said unto him, Therefore whosoever slayeth Cain, vengeance shall be taken on him sevenfold. And the Lord set a mark upon Cain, lest any finding him should kill him.
 
 - set a mark upon Cain: What was the mark of God, brothers? His law. Just think about the opposite. It's gonna be sin. If there's peace on earth, Esau is the type of guy to say, I want to start a war. I'm going to start a war just cause I can.
 
 
-**[Wisdom of Solomon 10:3](/bible/wisdom-of-solomon/10#v3)**  *[[1:02:32](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3752s)]*
+**[Wisdom of Solomon 10:3](/bible/wisdom-of-solomon/10#v3)**  *[[1:03:33](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3813s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/10#v3)</sup> But when the unrighteous went away from her in his anger, he perished also in the fury wherewith he murdered his brother.
 
@@ -285,7 +285,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - he perished also: He perished the same way. Somebody killed Cain.
 
 
-**[Genesis 4:16-17](/bible/genesis/4#v16)**  *[[1:03:22](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3802s)]*
+**[Genesis 4:16-17](/bible/genesis/4#v16)**  *[[1:04:05](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=3845s)]*
 
 > <sup>[16](/bible/genesis/4#v16)</sup> And Cain went out from the presence of the Lord, and dwelt in the land of Nod, on the east of Eden.
 >
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - truly Lamech seventy and sevenfold: What do y'all think he did, or they did, with those weapons? You think they just killed one or two guys? They took out the whole family, and their friends and associates. You're like the mafia:, you, your wife, your kids. That's how they get down.
 
 
-**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[1:08:21](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4101s)]*
+**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[1:09:55](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4195s)]*
 
 > <sup>[39](/bible/genesis/27#v39)</sup> And Isaac his father answered and said unto him, Behold, thy dwelling shall be the fatness of the earth, and of the dew of heaven from above;
 
@@ -322,7 +322,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - break his yoke from off thy neck: You can read about that in Second Kings 8 verse 20, when Esau broke from under Judah's reign.
 
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[1:10:51](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4251s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[1:11:15](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4275s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
@@ -337,14 +337,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
     So that's always been the M.O. They come with peace. Those peace treaties, always is deceit behind it, for you to lower your guard. Then you dead, your mama dead, your wife dead, the baby dead, everybody dead.
 
 
-**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[1:12:40](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4360s)]*
+**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[1:13:32](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4412s)]*
 
 > <sup>[3](/bible/1-thessalonians/5#v3)</sup> For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.
 
 - Peace and safety: So be mindful when the world goes into this peace and safety. True peace only comes when the 12 tribes of Israel are established in the earth unto Christ. That's what Isaiah chapter 2 and Micah 4 is talking about.
 
 
-**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:14:57](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4497s)]*
+**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:15:02](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4502s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -359,7 +359,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - consented to his religion: See what it's calling it: religion.
 
 
-**[1 Maccabees 1:49-50](/bible/1-maccabees/1#v49)**  *[[1:16:29](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4589s)]*
+**[1 Maccabees 1:49-50](/bible/1-maccabees/1#v49)**  *[[1:16:57](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4617s)]*
 
 > <sup>[49](/bible/1-maccabees/1#v49)</sup> To the end they might forget the law, and change all the ordinances.
 >
@@ -368,7 +368,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - he should die: If you don't follow Greek customs, die. That was Greek law. Has everything to do with us today.
 
 
-**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[1:17:20](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4640s)]*
+**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[1:18:12](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=4692s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - as many as would not worship: So if you don't worship this image, you would be killed.
 
 
-**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:26:52](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=5212s)]*
+**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:27:41](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=5261s)]*
 
 > <sup>[27](/bible/wisdom-of-solomon/14#v27)</sup> For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
@@ -402,7 +402,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 - and the end, of all evil: We're reading the Book of Revelation. This book is about the end.
 
 
-**[Revelation 13:16-18](/bible/revelation/13#v16)**  *[[1:28:39](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=5319s)]*
+**[Revelation 13:16-18](/bible/revelation/13#v16)**  *[[1:28:32](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=5312s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -427,7 +427,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "heaven-hell", "p
 
 <div class="reading">
 
-Reading from Chase cancels Kanye, but should banks engage in culture wars?  *[[1:41:51](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6111s)]*
+Reading from Chase cancels Kanye, but should banks engage in culture wars?  *[[1:42:07](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6127s)]*
 
 > JP Morgan Chase sent the letter to Kanye West giving him 60 days to close his accounts and take his business elsewhere.
 
@@ -442,7 +442,7 @@ Reading from Chase cancels Kanye, but should banks engage in culture wars?  *[[1
 
 <div class="reading">
 
-Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6476s)]*
+Reading from Executive Order 14067 (Wikipedia)  *[[1:48:28](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6508s)]*
 
 > Executive order 14067, officially titled Ensuring Responsible Development of Digital Assets, was signed on March 9th, 2022.
 
@@ -453,9 +453,9 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 
 *[[1:50:20](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6620s)]* **In The News: A CBN report from Rome on the Abraham Accords Global Leadership Summit: "What we will see in this conference is an amazing coexistence of different religions."** — Where's he at, brothers? Rome. This is not by accident.
 
-*[[1:52:05](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6725s)]* **In The News: A tweet on screen: "The one on the right is a church, the one in the middle is the synagogue and the one on the left is a mosque."** — Well, alrighty then. So then it's almost done. One world religion, one world control. All goes back to what we just read in Revelation 13. Keep your eyes open. We will be tried.
+*[[1:52:47](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6767s)]* **In The News: A tweet on screen: "The one on the right is a church, the one in the middle is the synagogue and the one on the left is a mosque."** — Well, alrighty then. So then it's almost done. One world religion, one world control. All goes back to what we just read in Revelation 13. Keep your eyes open. We will be tried.
 
-**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[1:52:49](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6769s)]*
+**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[1:53:25](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6805s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -482,7 +482,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - had pleasure in unrighteousness: Had pleasure in sin. Do what you want: adultery, fornication, homosexuality, you name it, they love it.
 
 
-**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[1:56:19](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=6979s)]*
+**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[1:57:22](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7042s)]*
 
 > <sup>[9](/bible/revelation/14#v9)</sup> And the third angel followed them, saying with a loud voice, If any man worship the beast and his image, and receive his mark in his forehead, or in his hand,
 
@@ -497,44 +497,44 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - in the presence of the Lamb: So don't think you're going to escape when you die. Your flesh may pass away quickly, instantly, but your spirit is still alive.
 
 
-*[[1:58:51](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7131s)]* **Historical examples of tribulation** — Write this down: historical examples of tribulation. So now I'm going to go historically and show you, just like I did with Maccabees.
+*[[1:59:17](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7157s)]* **Historical examples of tribulation** — Write this down: historical examples of tribulation. So now I'm going to go historically and show you, just like I did with Maccabees.
 
-**[Daniel 3:1](/bible/daniel/3#v1)**  *[[1:58:51](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7131s)]*
+**[Daniel 3:1](/bible/daniel/3#v1)**  *[[1:59:55](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7195s)]*
 
 > <sup>[1](/bible/daniel/3#v1)</sup> Nebuchadnezzar the king made an image of gold, whose height was threescore cubits, and the breadth thereof six cubits: he set it up in the plain of Dura, in the province of Babylon.
 
 - made an image of gold: I'm precepting these with what we've read in Revelation 13 and 14. He made an image too.
 
 
-**[Daniel 3:6](/bible/daniel/3#v6)**  *[[1:59:45](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7185s)]*
+**[Daniel 3:6](/bible/daniel/3#v6)**  *[[2:00:39](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7239s)]*
 
 > <sup>[6](/bible/daniel/3#v6)</sup> And whoso falleth not down and worshippeth shall the same hour be cast into the midst of a burning fiery furnace.
 
 - And whoso falleth not down and worshippeth: What we read in Revelation: whoever would not worship the image of the beast should be killed. There's nothing changed, brothers and sisters. That's just a new time, era, that's all.
 
 
-**[Daniel 6:12](/bible/daniel/6#v12)**  *[[2:00:42](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7242s)]*
+**[Daniel 6:12](/bible/daniel/6#v12)**  *[[2:01:03](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7263s)]*
 
 > <sup>[12](/bible/daniel/6#v12)</sup> Then they came near, and spake before the king concerning the king’s decree; Hast thou not signed a decree, that every man that shall ask a petition of any God or man within thirty days, save of thee, O king, shall be cast into the den of lions? The king answered and said, The thing is true, according to the law of the Medes and Persians, which altereth not.
 
 - Hast thou not signed a decree: So they made a decree, you couldn't even worship any God. You got to go to the king if you want anything.
 
 
-**[Psalms 55:17](/bible/psalms/55#v17)**  *[[2:01:33](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7293s)]*
+**[Psalms 55:17](/bible/psalms/55#v17)**  *[[2:02:35](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7355s)]*
 
 > <sup>[17](/bible/psalms/55#v17)</sup> Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.
 
 - Evening, and morning, and at noon: Now why three times a day? So that's what Daniel did. All of us must be praying three times a day.
 
 
-**[2 Maccabees 6:1](/bible/2-maccabees/6#v1)**  *[[2:05:39](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7539s)]*
+**[2 Maccabees 6:1](/bible/2-maccabees/6#v1)**  *[[2:05:50](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7550s)]*
 
 > <sup>[1](/bible/2-maccabees/6#v1)</sup> Not long after this the king sent an old man of Athens to compel the Jews to depart from the laws of their fathers, and not to live after the laws of God:
 
 - to depart from the laws of their fathers: Pay very close attention. The thing that has been is that which shall be.
 
 
-**[2 Maccabees 6:6-7](/bible/2-maccabees/6#v6)**  *[[2:06:29](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7589s)]*
+**[2 Maccabees 6:6-7](/bible/2-maccabees/6#v6)**  *[[2:07:03](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7623s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -545,14 +545,14 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - the feast of Bacchus: So they forced us on the king's birthday to worship the god Bacchus, or bacchanal, as y'all call them today.
 
 
-**[Acts 22:4](/bible/acts/22#v4)**  *[[2:08:10](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7690s)]*
+**[Acts 22:4](/bible/acts/22#v4)**  *[[2:08:43](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7723s)]*
 
 > <sup>[4](/bible/acts/22#v4)</sup> And I persecuted this way unto the death, binding and delivering into prisons both men and women.
 
 - And I persecuted this way: This is the Apostle Paul talking. He's confessing his sins. These are the things he did to the Israelites.
 
 
-**[Acts 26:11](/bible/acts/26#v11)**  *[[2:09:04](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7744s)]*
+**[Acts 26:11](/bible/acts/26#v11)**  *[[2:09:24](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7764s)]*
 
 > <sup>[11](/bible/acts/26#v11)</sup> And I punished them oft in every synagogue, and compelled them to blaspheme; and being exceedingly mad against them, I persecuted them even unto strange cities.
 
@@ -567,7 +567,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - even unto strange cities: He followed those Israelites that believed in Christ wherever they was. There was a manhunt for them. Don't think America is any different. We're going to be Public Enemy Number One. Why? Because we want to keep the commandments, keep our family together, keep our nation together. They say that's evil, that's hate speech.
 
 
-**[Hebrews 10:34](/bible/hebrews/10#v34)**  *[[2:11:30](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7890s)]*
+**[Hebrews 10:34](/bible/hebrews/10#v34)**  *[[2:11:52](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7912s)]*
 
 > <sup>[34](/bible/hebrews/10#v34)</sup> For ye had compassion of me in my bonds, and took joyfully the spoiling of your goods, knowing in yourselves that ye have in heaven a better and an enduring substance.
 
@@ -576,16 +576,16 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - a better and an enduring substance: They knew that when Paul spoke about heaven, it's talking about heaven on earth. Christ said thy kingdom come, thy will be done in earth as it is in heaven.
 
 
-**[Hebrews 12:4](/bible/hebrews/12#v4)**  *[[2:12:24](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7944s)]*
+**[Hebrews 12:4](/bible/hebrews/12#v4)**  *[[2:13:06](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7986s)]*
 
 > <sup>[4](/bible/hebrews/12#v4)</sup> Ye have not yet resisted unto blood, striving against sin.
 
 - Ye have not yet resisted unto blood: Paul was warning the Hebrews, just like I'm warning y'all. None of us in here have resisted. Striving against what? These kings, these presidents' mandates, what they decree. It's going to come to the point of death.
 
 
-*[[2:13:16](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=7996s)]* **Tribulation prophecies** — Now let's talk about tribulation prophecies. Write that down.
+*[[2:13:52](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8032s)]* **Tribulation prophecies** — Now let's talk about tribulation prophecies. Write that down.
 
-**[Revelation 12:1](/bible/revelation/12#v1)**  *[[2:14:07](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8047s)]*
+**[Revelation 12:1](/bible/revelation/12#v1)**  *[[2:14:52](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8092s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
@@ -600,7 +600,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - a crown of twelve stars: Represents the 12 tribes of Israel.
 
 
-**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:15:08](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8108s)]*
+**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:15:47](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8147s)]*
 
 > <sup>[14](/bible/revelation/12#v14)</sup> And to the woman were given two wings of a great eagle, that she might fly into the wilderness, into her place, where she is nourished for a time, and times, and half a time, from the face of the serpent.
 
@@ -629,7 +629,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
     So it's telling you that the people, if you want food, water, clothing, you got to get it from your enemies. This is calling our enemies here the serpent.
 
 
-**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:19:39](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8379s)]*
+**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:20:22](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8422s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -658,7 +658,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - make war with the remnant of her seed: Now we're here in good old America. They shall make war against those that keep the commandments of God and have the testimony of Jesus.
 
 
-**[2 Esdras 2:16](/bible/2-esdras/2#v16)**  *[[2:27:28](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8848s)]*
+**[2 Esdras 2:16](/bible/2-esdras/2#v16)**  *[[2:27:40](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8860s)]*
 
 > <sup>[16](/bible/2-esdras/2#v16)</sup> And those that be dead will I raise up again from their places, and bring them out of the graves: for I have known my name in Israel.
 
@@ -671,14 +671,14 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
     Saying the same thing. The Lord promised he's going to raise the dead first.
 
 
-**[Revelation 7:14](/bible/revelation/7#v14)**  *[[2:29:18](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8958s)]*
+**[Revelation 7:14](/bible/revelation/7#v14)**  *[[2:29:49](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=8989s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
 - These are they which came out of great tribulation: I hear Christians argue about, no, the church is not going to go through tribulation. These people are stupid as hell. We are going to go through tribulation. It ain't no easy way out of this, unless you die.
 
 
-**[Deuteronomy 4:29-30](/bible/deuteronomy/4#v29)**  *[[2:30:57](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9057s)]*
+**[Deuteronomy 4:29-30](/bible/deuteronomy/4#v29)**  *[[2:31:45](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9105s)]*
 
 > <sup>[29](/bible/deuteronomy/4#v29)</sup> But if from thence thou shalt seek the Lord thy God, thou shalt find him, if thou seek him with all thy heart and with all thy soul.
 
@@ -691,7 +691,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - even in the latter days: So Moses prophesied we would go through tribulation in the latter days. They believe everything that comes out of the mouth of the dragon, and the mouth of the dragon, believe it or not, is this white man's media.
 
 
-**[2 Esdras 16:40-41](/bible/2-esdras/16#v40)**  *[[2:33:21](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9201s)]*
+**[2 Esdras 16:40-41](/bible/2-esdras/16#v40)**  *[[2:33:49](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9229s)]*
 
 > <sup>[40](/bible/2-esdras/16#v40)</sup> O my people, hear my word: make you ready to the battle, and in those evils be even as pilgrims upon the earth.
 
@@ -702,14 +702,14 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - He that selleth: So it's letting you know the frame of mind to be in, in these last days. Because why? When this war pop off, he that buys, you just bought something, as one that will lose.
 
 
-**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[2:39:56](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9596s)]*
+**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[2:40:29](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9629s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
 - a great insurrection upon those that fear the Lord: That's what we read in Revelation 12:17. Esdras is going in detail now. John didn't go into much detail. That's why you need the Old Testament with the new.
 
 
-**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[2:41:35](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9695s)]*
+**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[2:42:14](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9734s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
@@ -720,7 +720,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - shall betray one another: That's when the betrayal comes. That's when the hate comes.
 
 
-**[Mark 4:16-17](/bible/mark/4#v16)**  *[[2:43:16](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9796s)]*
+**[Mark 4:16-17](/bible/mark/4#v16)**  *[[2:43:34](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9814s)]*
 
 > <sup>[16](/bible/mark/4#v16)</sup> And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;
 
@@ -735,7 +735,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - immediately they are offended: Because you never prepare yourself.
 
 
-**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[2:45:50](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9950s)]*
+**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[2:46:08](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=9968s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -744,7 +744,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - with things offered unto idols: They're gonna make you do what they want you to do. Once they blasphemed, you think they let them go? No, they killed them. It's going to happen again in these last days.
 
 
-**[Matthew 24:10-12](/bible/matthew/24#v10)**  *[[2:50:15](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=10215s)]*
+**[Matthew 24:10-12](/bible/matthew/24#v10)**  *[[2:50:18](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=10218s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
@@ -761,14 +761,14 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 
 *[[2:53:31](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=10411s)]* **In The News: A video on screen, in a store: "I'm gonna ask you for the fifth time to stop calling me a man, because quite clearly I am not."** — This is iniquity shall abound, about not using proper pronouns. They will get you fired.
 
-**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[2:57:05](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=10625s)]*
+**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[2:57:19](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=10639s)]*
 
 > <sup>[2](/bible/2-esdras/5#v2)</sup> But iniquity shall be increased above that which now thou seest, or that thou hast heard long ago.
 
 - But iniquity shall be increased: He said it's going to be worse than what you heard long ago. We read about Sodom and Gomorrah. You wait till you see what happens in America, Babylon the great. You're gonna see some Sodom and Gomorrah like you've never seen it.
 
 
-**[Matthew 24:13-14](/bible/matthew/24#v13)**  *[[3:04:09](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11049s)]*
+**[Matthew 24:13-14](/bible/matthew/24#v13)**  *[[3:04:39](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11079s)]*
 
 > <sup>[13](/bible/matthew/24#v13)</sup> But he that shall endure unto the end, the same shall be saved.
 
@@ -779,7 +779,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - and then shall the end come: So we got to go through all of this that we just read, and then we got to testify, prophesy, like it says in Jeremiah 28 and 8. We prophesy what's going to happen to us before it happens.
 
 
-**[Sirach 2:5-7](/bible/sirach/2#v5)**  *[[3:06:30](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11190s)]*
+**[Sirach 2:5-7](/bible/sirach/2#v5)**  *[[3:07:10](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11230s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -794,7 +794,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - go not aside: Don't leave this truth.
 
 
-**[Sirach 2:4](/bible/sirach/2#v4)**  *[[3:08:06](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11286s)]*
+**[Sirach 2:4](/bible/sirach/2#v4)**  *[[3:08:46](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11326s)]*
 
 > <sup>[4](/bible/sirach/2#v4)</sup> Whatsoever is brought upon thee take cheerfully, and be patient when thou art changed to a low estate.
 
@@ -803,7 +803,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - changed to a low estate: They took your house, they took your property, they took the clothes in your house.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[3:10:11](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11411s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[3:10:59](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11459s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
@@ -812,7 +812,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - be thou faithful unto death: Death is not what we think. We got to meditate on that, to prepare our souls, prepare our hearts, our minds, to get ready for that.
 
 
-**[2 Esdras 16:74-75](/bible/2-esdras/16#v74)**  *[[3:12:43](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11563s)]*
+**[2 Esdras 16:74-75](/bible/2-esdras/16#v74)**  *[[3:12:49](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11569s)]*
 
 > <sup>[74](/bible/2-esdras/16#v74)</sup> Hear, O ye my beloved, saith the Lord: behold, the days of trouble are at hand, but I will deliver you from the same.
 
@@ -823,7 +823,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - Be ye not afraid: In order not to be afraid, you must study, you must pray, you must apply. The afraid it's talking about is, I'm leaving this truth. Where's T.D. Jakes? I'm going to join him. Where's Farrakhan? I'm going to go join him.
 
 
-**[Revelation 20:4](/bible/revelation/20#v4)**  *[[3:17:39](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11859s)]*
+**[Revelation 20:4](/bible/revelation/20#v4)**  *[[3:17:54](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11874s)]*
 
 > <sup>[4](/bible/revelation/20#v4)</sup> And I saw thrones, and they sat upon them, and judgment was given unto them: and I saw the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received his mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years.
 
@@ -834,7 +834,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 - neither had received his mark: This is talking about these latter days. In your mind, you didn't follow behind their policies.
 
 
-**[2 Esdras 2:46-47](/bible/2-esdras/2#v46)**  *[[3:19:16](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11956s)]*
+**[2 Esdras 2:46-47](/bible/2-esdras/2#v46)**  *[[3:19:50](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=11990s)]*
 
 > <sup>[46](/bible/2-esdras/2#v46)</sup> Then said I unto the angel, What young person is it that crowneth them, and giveth them palms in their hands?
 
@@ -852,7 +852,7 @@ Reading from Executive Order 14067 (Wikipedia)  *[[1:47:56](https://www.youtube.
 
 ## In Closing
 
-*[[3:21:08](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=12068s)]* So brothers, sisters, 12 tribes. Happy Sabbath.
+*[[3:21:29](https://www.youtube.com/watch?v=B4Prn2E_i-I&t=12089s)]* So brothers, sisters, 12 tribes. Happy Sabbath.
 
 ---
 

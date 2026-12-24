@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 
 ## Introduction
 
-*[[3:48](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=228s)]* Welcome to Friday Night Raw. Happy Sabbath. Most High in Christ bless. Glad you brothers and sisters tune in devoutly every single week to hear the word of the Lord. I hope y'all having a good Feast of Dedication. I'm going to go straight to the class. Christ warned us.
+*[[4:48](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=288s)]* Welcome to Friday Night Raw. Happy Sabbath. Most High in Christ bless. Glad you brothers and sisters tune in devoutly every single week to hear the word of the Lord. I hope y'all having a good Feast of Dedication. I'm going to go straight to the class. Christ warned us.
 
 ## Scriptures Opened
 
-**[Mark 13:11-12](/bible/mark/13#v11)**  *[[10:06](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=606s)]*
+**[Mark 13:11-12](/bible/mark/13#v11)**  *[[12:26](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=746s)]*
 
 > <sup>[11](/bible/mark/13#v11)</sup> But when they shall lead you, and deliver you up, take no thought beforehand what ye shall speak, neither do ye premeditate: but whatsoever shall be given you in that hour, that speak ye: for it is not ye that speak, but the Holy Ghost.
 
@@ -48,14 +48,14 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 - and shall cause them to be put to death: Notice every time the betrayal comes, they want you dead. They want you dead. I don't listen to the talk. I listen to their actions.
 
 
-**[Mark 14:18](/bible/mark/14#v18)**  *[[28:18](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=1698s)]*
+**[Mark 14:18](/bible/mark/14#v18)**  *[[28:28](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=1708s)]*
 
 > <sup>[18](/bible/mark/14#v18)</sup> And as they sat and did eat, Jesus said, Verily I say unto you, One of you which eateth with me shall betray me.
 
 - One of you which eateth with me shall betray me: So if Christ had men with him that was ready to betray him, don't think it's not happening in the church. You got people sitting amongst us, breaking bread, coming every week. They will betray you when the time comes.
 
 
-**[Sirach 11:9](/bible/sirach/11#v9)**  *[[30:16](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=1816s)]*
+**[Sirach 11:9](/bible/sirach/11#v9)**  *[[30:34](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=1834s)]*
 
 > <sup>[9](/bible/sirach/11#v9)</sup> Strive not in a matter that concerneth thee not; and sit not in judgment with sinners.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 - sit not in judgment with sinners: Nobody had enough sense to say, yo, what y'all doing is sin.
 
 
-**[Sirach 38:23](/bible/sirach/38#v23)**  *[[34:25](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=2065s)]*
+**[Sirach 38:23](/bible/sirach/38#v23)**  *[[35:01](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=2101s)]*
 
 > <sup>[23](/bible/sirach/38#v23)</sup> When the dead is at rest, let his remembrance rest; and be comforted for him, when his spirit is departed from him.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 - and be comforted for him: Because he's with the Lord now.
 
 
-**[Job 3:13-17](/bible/job/3#v13)**  *[[42:38](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=2558s)]*
+**[Job 3:13-17](/bible/job/3#v13)**  *[[43:32](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=2612s)]*
 
 > <sup>[13](/bible/job/3#v13)</sup> For now should I have lain still and been quiet, I should have slept: then had I been at rest,
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 - and there the weary be at rest: The people who are weary of this life. Because we had a rough life. We all struggle. We all did things wrong. We all went through this thing. We all tried to get close to the Lord.
 
 
-**[Sirach 11:9-10](/bible/sirach/11#v9)**  *[[47:12](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=2832s)]*
+**[Sirach 11:9-10](/bible/sirach/11#v9)**  *[[47:50](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=2870s)]*
 
 > <sup>[9](/bible/sirach/11#v9)</sup> Strive not in a matter that concerneth thee not; and sit not in judgment with sinners.
 
@@ -115,9 +115,9 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 - neither shalt thou escape by fleeing: You're not escaping. You're going to pay, because you'll be like, oh, I just wanted to hear what he was saying or hear what she was saying. No, you're there for a reason. He see everything. He know why you click that.
 
 
-*[[58:12](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=3492s)]* **The fear of God** — If I was caught up in that, the first thing I would think about is, what if that same day that I just finished watching pornography Christ returns, and he's like, oh, not you. You get out of here, you unclean. I gotta be blunt. You're not thinking that way because that's the stronghold Satan got on you. You're going to be a closed chapter in the Book of Life. God is going to expose you before he close you.
+*[[58:06](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=3486s)]* **The fear of God** — If I was caught up in that, the first thing I would think about is, what if that same day that I just finished watching pornography Christ returns, and he's like, oh, not you. You get out of here, you unclean. I gotta be blunt. You're not thinking that way because that's the stronghold Satan got on you. You're going to be a closed chapter in the Book of Life. God is going to expose you before he close you.
 
-**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[1:01:52](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=3712s)]*
+**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[1:02:39](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=3759s)]*
 
 - Imagine all the angels and the 24 elders looking at you when you're being judged. That's how I think when I think to do evil.
 
@@ -132,9 +132,9 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 - the race that is set before us: There's a race before you for everlasting life. You want to play with your penis and watch pornography and then die and lose out on everlasting life? I can't save you.
 
 
-*[[1:05:29](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=3929s)]* **Question** — How do you stop condemning yourself from past sins or shortcomings?
+*[[1:06:22](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=3982s)]* **Question** — How do you stop condemning yourself from past sins or shortcomings?
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:06:51](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4011s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:07:28](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4048s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 
 <div class="reading">
 
-Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4288s)]*
+Reading from "Burning sage", a definition shown on screen  *[[1:12:44](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4364s)]*
 
 > Burning sage is a ritual where you burn a bundle of sage leaves to cleanse yourself or dwelling from bad things of the past.
 
@@ -158,7 +158,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 </div>
 
 
-**[Ephesians 5:25-26](/bible/ephesians/5#v25)**  *[[1:11:28](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4288s)]*
+**[Ephesians 5:25-26](/bible/ephesians/5#v25)**  *[[1:13:31](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4411s)]*
 
 > <sup>[25](/bible/ephesians/5#v25)</sup> Husbands, love your wives, even as Christ also loved the church, and gave himself for it;
 
@@ -173,9 +173,9 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - and cleanse it with the washing of water by the word: The word is the commandments. No, the bad things that could kill you is breaking God's commandments.
 
 
-*[[1:18:06](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4686s)]* **Question** — Will we remember what the other nations did to us when they go into captivity? The Lord says he'll bring it to our remembrance. How are we going to judge them if we forgot?
+*[[1:18:32](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4712s)]* **Question** — Will we remember what the other nations did to us when they go into captivity? The Lord says he'll bring it to our remembrance. How are we going to judge them if we forgot?
 
-**[Revelation 18:4-5](/bible/revelation/18#v4)**  *[[1:19:02](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4742s)]*
+**[Revelation 18:4-5](/bible/revelation/18#v4)**  *[[1:19:06](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4746s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -188,9 +188,9 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - God hath remembered her iniquities: So God say he's going to remember all the evil, so when he remembers, he's going to remind us.
 
 
-*[[1:19:46](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4786s)]* **Question** — How do I stop burning without breaking the commandments? There's no blanket answer for that. The scriptures tell you it's better to marry than to burn.
+*[[1:19:40](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4780s)]* **Question** — How do I stop burning without breaking the commandments? There's no blanket answer for that. The scriptures tell you it's better to marry than to burn.
 
-**[1 Corinthians 7:9](/bible/1-corinthians/7#v9)**  *[[1:22:14](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4934s)]*
+**[1 Corinthians 7:9](/bible/1-corinthians/7#v9)**  *[[1:22:44](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=4964s)]*
 
 > <sup>[9](/bible/1-corinthians/7#v9)</sup> But if they cannot contain, let them marry: for it is better to marry than to burn.
 
@@ -201,9 +201,9 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - for it is better to marry than to burn: Now some of you may not be old enough to marry. You may not be worthy of a husband. You may not be worthy of a wife.
 
 
-*[[1:30:34](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5434s)]* **Question** — Should your hair be covered as a woman?
+*[[1:30:50](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5450s)]* **Question** — Should your hair be covered as a woman?
 
-**[1 Corinthians 11:4-5](/bible/1-corinthians/11#v4)**  *[[1:31:27](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5487s)]*
+**[1 Corinthians 11:4-5](/bible/1-corinthians/11#v4)**  *[[1:31:32](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5492s)]*
 
 > <sup>[4](/bible/1-corinthians/11#v4)</sup> Every man praying or prophesying, having his head covered, dishonoureth his head.
 
@@ -225,16 +225,16 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - and double unto her double: They made us work sun up to sun down. They going to get it also.
 
 
-**[Matthew 1:25](/bible/matthew/1#v25)**  *[[1:38:19](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5899s)]*
+**[Matthew 1:25](/bible/matthew/1#v25)**  *[[1:38:32](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5912s)]*
 
 > <sup>[25](/bible/matthew/1#v25)</sup> And knew her not till she had brought forth her firstborn son: and he called his name JESUS.
 
 - And knew her not till she had brought forth her firstborn son: All it means is, while she was pregnant he didn't have sex with her. So when it say he knew her not, when he found out she was pregnant, he didn't have sex with her no more.
 
 
-*[[1:39:12](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5952s)]* **Question** — What does 1 Corinthians 15:45 mean?
+*[[1:39:34](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=5974s)]* **Question** — What does 1 Corinthians 15:45 mean?
 
-**[1 Corinthians 15:45-47](/bible/1-corinthians/15#v45)**  *[[1:41:01](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=6061s)]*
+**[1 Corinthians 15:45-47](/bible/1-corinthians/15#v45)**  *[[1:41:38](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=6098s)]*
 
 > <sup>[45](/bible/1-corinthians/15#v45)</sup> And so it is written, The first man Adam was made a living soul; the last Adam was made a quickening spirit.
 
@@ -251,14 +251,14 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - the second man is the Lord from heaven: Because the spirit of the Lord is resting upon us now, and we have to be quickened. We have to be changed. That's why the scriptures say we have to be born again.
 
 
-**[Romans 14:3](/bible/romans/14#v3)**  *[[1:44:51](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=6291s)]*
+**[Romans 14:3](/bible/romans/14#v3)**  *[[1:45:01](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=6301s)]*
 
 > <sup>[3](/bible/romans/14#v3)</sup> Let not him that eateth despise him that eateth not; and let not him which eateth not judge him that eateth: for God hath received him.
 
 - Let not him that eateth despise him that eateth not: Because there was a custom back then, during the time of the Greeks, that was forcing us to eat unclean food. So he said, don't get mad at him if his mindset was still not to eat the meat. Don't despise him. That's all it's saying.
 
 
-*[[1:48:46](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=6526s)]* **Question** — I can physically see spirits. It could have been the Lord visiting you. This is the proof of how he visits us.
+*[[1:49:45](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=6585s)]* **Question** — I can physically see spirits. It could have been the Lord visiting you. This is the proof of how he visits us.
 
 **[Hebrews 1:1](/bible/hebrews/1#v1)**  *[[1:49:50](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=6590s)]*
 
@@ -271,18 +271,18 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - spake in time past unto the fathers by the prophets: The Lord could come to us in any form, in any way.
 
 
-*[[1:57:12](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7032s)]* **Question** — Someone of another nation outside of Israel, be saved through repentance of the faith in Christ?
+*[[1:57:40](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7060s)]* **Question** — Someone of another nation outside of Israel, be saved through repentance of the faith in Christ?
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[1:58:18](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7098s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[1:58:26](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7106s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
 - for he shall save his people from their sins: What people? His people. What people? His people. So Christ came and died for his people to save them from their sins.
 
 
-*[[2:04:41](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7481s)]* **Question** — Been in truth for eight months. Don't do it. You can't put your husband's needs before God's needs.
+*[[2:04:24](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7464s)]* **Question** — Been in truth for eight months. Don't do it. You can't put your husband's needs before God's needs.
 
-**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[2:04:41](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7481s)]*
+**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[2:05:00](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7500s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -297,9 +297,9 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - And a man's foes shall be they of his own household: Your husband is your foe, cuz your husband don't care about God and he wants you to go against God.
 
 
-*[[2:07:41](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7661s)]* **Question** — How do we confess one to another properly? Is there scripture with the instructions?
+*[[2:07:46](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7666s)]* **Question** — How do we confess one to another properly? Is there scripture with the instructions?
 
-**[James 5:16](/bible/james/5#v16)**  *[[2:07:41](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7661s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[2:08:31](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7711s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -310,18 +310,18 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - The effectual fervent prayer of a righteous man: Of what kind of man? A righteous man. So it tells you there, you confess it to a righteous man, one who you know that's keeping the commandments, and they have a reputation of helping people.
 
 
-*[[2:10:07](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7807s)]* **Question** — Why does Romans 11:26 say all Israel shall be saved? The reason why he said all Israel shall be saved is because the prophecy is all 12 tribes will come back together again. In the New Testament, when Christ blood was spill to wash away the sins of all Israel, all Israel shall be saved.
+*[[2:10:21](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7821s)]* **Question** — Why does Romans 11:26 say all Israel shall be saved? The reason why he said all Israel shall be saved is because the prophecy is all 12 tribes will come back together again. In the New Testament, when Christ blood was spill to wash away the sins of all Israel, all Israel shall be saved.
 
-**[Ezekiel 43:9](/bible/ezekiel/43#v9)**  *[[2:11:40](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7900s)]*
+**[Ezekiel 43:9](/bible/ezekiel/43#v9)**  *[[2:13:02](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=7982s)]*
 
 > <sup>[9](/bible/ezekiel/43#v9)</sup> Now let them put away their whoredom, and the carcases of their kings, far from me, and I will dwell in the midst of them for ever.
 
 - Now let them put away their whoredom: That's self-explanatory. There's nothing to explain with that. They were wicked. God said put away the wickedness so he could dwell with them. That's it.
 
 
-*[[2:22:16](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=8536s)]* **Question** — Is there a scripture stating an angel is assigned to each of us and they report back to God? This is it.
+*[[2:22:20](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=8540s)]* **Question** — Is there a scripture stating an angel is assigned to each of us and they report back to God? This is it.
 
-**[Matthew 18:10-11](/bible/matthew/18#v10)**  *[[2:22:16](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=8536s)]*
+**[Matthew 18:10-11](/bible/matthew/18#v10)**  *[[2:22:41](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=8561s)]*
 
 > <sup>[10](/bible/matthew/18#v10)</sup> Take heed that ye despise not one of these little ones; for I say unto you, That in heaven their angels do always behold the face of my Father which is in heaven.
 
@@ -345,7 +345,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - which the Lord thy God giveth thee for an inheritance: Because us as teachers, we're set to a higher standard than the people we're teaching.
 
 
-**[Deuteronomy 9:12-19](/bible/deuteronomy/9#v12)**  *[[2:28:30](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=8910s)]*
+**[Deuteronomy 9:12-19](/bible/deuteronomy/9#v12)**  *[[2:29:45](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=8985s)]*
 
 > <sup>[12](/bible/deuteronomy/9#v12)</sup> And the Lord said unto me, Arise, get thee down quickly from hence; for thy people which thou hast brought forth out of Egypt have corrupted themselves; they are quickly turned aside out of the way which I commanded them; they have made them a molten image.
 
@@ -384,7 +384,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - For I was afraid of the anger and hot displeasure: Sometimes you could be more afraid of God than the people you're trying to help. He said the reason why he didn't eat or drink is because I was afraid of what God would do.
 
 
-**[Deuteronomy 9:26-29](/bible/deuteronomy/9#v26)**  *[[2:39:36](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=9576s)]*
+**[Deuteronomy 9:26-29](/bible/deuteronomy/9#v26)**  *[[2:40:00](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=9600s)]*
 
 > <sup>[26](/bible/deuteronomy/9#v26)</sup> I prayed therefore unto the Lord, and said, O Lord God, destroy not thy people and thine inheritance, which thou hast redeemed through thy greatness, which thou hast brought forth out of Egypt with a mighty hand.
 
@@ -407,11 +407,11 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - Yet they are thy people and thine inheritance: That's heavy. He had to remind him he made a promise to Abraham, Isaac and Jacob, and these people are your inheritance. An inheritance is something that goes from generation to generation to generation. Some of you don't value that, and some of you will throw that away for, as we see, pornography. So you must walk, talk and speak and act accordingly, so you can make God look good.
 
 
-*[[2:46:51](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=10011s)]* **The inheritance of God** — This night you should be looking at yourself as: I am an inheritance of God, so I got to change my ways. God says that we're his inheritance. Moses argued the importance of us, and you people are throwing it away now like it's garbage.
+*[[2:46:25](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=9985s)]* **The inheritance of God** — This night you should be looking at yourself as: I am an inheritance of God, so I got to change my ways. God says that we're his inheritance. Moses argued the importance of us, and you people are throwing it away now like it's garbage.
 
-*[[2:54:03](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=10443s)]* **How do I not lose my inheritance** — That's what your every day, when you wake up, that's what your purpose should be: how do I not lose my inheritance? I just showed you where we were called the inheritance of God, so your purpose every single day is how could I hold on to that and not lose it. Some of us may not make it. For you, the sky is a limit, literally, because you're going to be taken up into the sky when you get delivered.
+*[[2:55:02](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=10502s)]* **How do I not lose my inheritance** — That's what your every day, when you wake up, that's what your purpose should be: how do I not lose my inheritance? I just showed you where we were called the inheritance of God, so your purpose every single day is how could I hold on to that and not lose it. Some of us may not make it. For you, the sky is a limit, literally, because you're going to be taken up into the sky when you get delivered.
 
-**[Numbers 27:12-20](/bible/numbers/27#v12)**  *[[2:59:31](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=10771s)]*
+**[Numbers 27:12-20](/bible/numbers/27#v12)**  *[[3:00:05](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=10805s)]*
 
 > <sup>[12](/bible/numbers/27#v12)</sup> And the Lord said unto Moses, Get thee up into this mount Abarim, and see the land which I have given unto the children of Israel.
 
@@ -450,7 +450,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - that all the congregation of the children of Israel may be obedient: So if Moses didn't take some of his spirit and put it on Joshua, he wouldn't have been able to fulfill that job, to get it done. And that's how important you are. And a lot of you don't care.
 
 
-**[2 Esdras 6:55-59](/bible/2-esdras/6#v55)**  *[[3:17:23](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=11843s)]*
+**[2 Esdras 6:55-59](/bible/2-esdras/6#v55)**  *[[3:18:38](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=11918s)]*
 
 > <sup>[55](/bible/2-esdras/6#v55)</sup> All this have I spoken before thee, O Lord, because thou madest the world for our sakes.
 
@@ -477,7 +477,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - If the world now be made for our sakes, why do we not possess an inheritance with the world? how long shall this endure: And that's what you should be asking yourself. The world is ours. I want my inheritance. How could y'all be comfortable with this life? That's the spirit you're supposed to be in, awaiting your inheritance as the inheritance of God.
 
 
-**[Ecclesiastes 9:11-12](/bible/ecclesiastes/9#v11)**  *[[3:23:26](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12206s)]*
+**[Ecclesiastes 9:11-12](/bible/ecclesiastes/9#v11)**  *[[3:23:28](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12208s)]*
 
 > <sup>[11](/bible/ecclesiastes/9#v11)</sup> I returned, and saw under the sun, that the race is not to the swift, nor the battle to the strong, neither yet bread to the wise, nor yet riches to men of understanding, nor yet favour to men of skill; but time and chance happeneth to them all.
 
@@ -494,7 +494,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - so are the sons of men snared in an evil time: And that's what we're in now. We in an evil time.
 
 
-**[Luke 12:16-21](/bible/luke/12#v16)**  *[[3:25:18](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12318s)]*
+**[Luke 12:16-21](/bible/luke/12#v16)**  *[[3:26:24](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12384s)]*
 
 > <sup>[16](/bible/luke/12#v16)</sup> And he spake a parable unto them, saying, The ground of a certain rich man brought forth plentifully:
 
@@ -519,7 +519,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - So is he that layeth up treasure for himself, and is not rich toward God: So as the inheritance of God, you're supposed to lay up treasures towards God, not just be rich for yourself. Your job is to be working on making yourself rich towards God. Spiritual riches, not physical riches.
 
 
-**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[3:30:11](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12611s)]*
+**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[3:31:04](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12664s)]*
 
 > <sup>[19](/bible/matthew/6#v19)</sup> Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:
 
@@ -536,7 +536,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - For where your treasure is, there will your heart be also: Whatever you put your focus on is where your heart is going to be, and your focus should be on the inheritance of God and building up treasures with God.
 
 
-**[Revelation 3:15-18](/bible/revelation/3#v15)**  *[[3:34:00](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12840s)]*
+**[Revelation 3:15-18](/bible/revelation/3#v15)**  *[[3:34:34](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=12874s)]*
 
 > <sup>[15](/bible/revelation/3#v15)</sup> I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.
 
@@ -557,7 +557,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - and that the shame of thy nakedness do not appear: What's the shame of our nakedness? You go against God, you're now naked. Cuz now we got our beards. Now we got our fringes. Now we keep the Sabbath. So we don't have to be ashamed.
 
 
-**[Revelation 3:19-22](/bible/revelation/3#v19)**  *[[3:47:06](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=13626s)]*
+**[Revelation 3:19-22](/bible/revelation/3#v19)**  *[[3:48:48](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=13728s)]*
 
 > <sup>[19](/bible/revelation/3#v19)</sup> As many as I love, I rebuke and chasten: be zealous therefore, and repent.
 
@@ -578,7 +578,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - what the Spirit saith unto the churches: This is what the spirit of God is saying to the church of Israel.
 
 
-**[Sirach 33:19-22](/bible/sirach/33#v19)**  *[[3:50:39](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=13839s)]*
+**[Sirach 33:19-22](/bible/sirach/33#v19)**  *[[3:51:39](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=13899s)]*
 
 > <sup>[19](/bible/sirach/33#v19)</sup> Give not thy son and wife, thy brother and friend, power over thee while thou livest, and give not thy goods to another: lest it repent thee, and thou intreat for the same again.
 
@@ -597,7 +597,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - In all thy works keep to thyself the preeminence; leave not a stain in thine honour: There's a certain way you live on this earth where you don't have to rely on other people. Some of you, your family members are waiting for you to die so they can take your inheritance, and they wicked as hell.
 
 
-**[Proverbs 13:22-24](/bible/proverbs/13#v22)**  *[[3:57:59](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=14279s)]*
+**[Proverbs 13:22-24](/bible/proverbs/13#v22)**  *[[3:58:53](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=14333s)]*
 
 > <sup>[22](/bible/proverbs/13#v22)</sup> A good man leaveth an inheritance to his children’s children: and the wealth of the sinner is laid up for the just.
 
@@ -627,7 +627,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - For alms is a good gift unto all that give it in the sight of the most High: Because God is watching. It says alms is a good gift unto all that give it in the sight of the Most High, meaning God is watching what you do with your finances and making a decision on how to deal with your soul.
 
 
-**[Sirach 12:1-6](/bible/sirach/12#v1)**  *[[4:10:58](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=15058s)]*
+**[Sirach 12:1-6](/bible/sirach/12#v1)**  *[[4:11:08](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=15068s)]*
 
 > <sup>[1](/bible/sirach/12#v1)</sup> When thou wilt do good, know to whom thou doest it; so shalt thou be thanked for thy benefits.
 
@@ -656,9 +656,9 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - For the most High hateth sinners, and will repay vengeance unto the ungodly: Stop thinking with your emotions. God hates sinners. Value yourself as Moses did, who cried before the Lord, who wouldn't eat and drink.
 
 
-*[[4:18:48](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=15528s)]* **Question** — Can you please explain Matthew 25:8?
+*[[4:19:53](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=15593s)]* **Question** — Can you please explain Matthew 25:8?
 
-**[Matthew 25:8-10](/bible/matthew/25#v8)**  *[[4:20:10](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=15610s)]*
+**[Matthew 25:8-10](/bible/matthew/25#v8)**  *[[4:20:40](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=15640s)]*
 
 > <sup>[8](/bible/matthew/25#v8)</sup> And the foolish said unto the wise, Give us of your oil; for our lamps are gone out.
 
@@ -677,7 +677,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 - and they that were ready went in with him to the marriage: My job is to prepare myself for the return of Christ, not to keep going back to rejects, to keep going over the same stuff with them. That's why you people, that you're here one week and you don't come the next week, you are the foolish virgins.
 
 
-**[2 Corinthians 9:6-7](/bible/2-corinthians/9#v6)**  *[[4:28:39](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=16119s)]*
+**[2 Corinthians 9:6-7](/bible/2-corinthians/9#v6)**  *[[4:29:20](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=16160s)]*
 
 > <sup>[6](/bible/2-corinthians/9#v6)</sup> But this I say, He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully.
 
@@ -699,7 +699,7 @@ Reading from "Burning sage", a definition shown on screen  *[[1:11:28](https://w
 
 ## In Closing
 
-*[[4:35:16](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=16516s)]* So look, my men are falling asleep. They want to go home. I just thought I shared that thought process that I had with you this week. Love you guys. See you next week. Most High in Christ bless. Happy Feast of Dedication, and shalom.
+*[[4:35:58](https://www.youtube.com/watch?v=sXf0ImoM5_c&t=16558s)]* So look, my men are falling asleep. They want to go home. I just thought I shared that thought process that I had with you this week. Love you guys. See you next week. Most High in Christ bless. Happy Feast of Dedication, and shalom.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 
 ## Introduction
 
-*[[6:50](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=410s)]* All praise to the Most High. We thank the Lord, we thank the Most High for sending his son Jesus Christ, the black Messiah. I have to make sure that that is said, because there's trend and there's an objective to get us to not say that, although the Bible says that Jesus Christ is a black man. But in terms of the color of what we really are, we range from a dark chocolate to a light brown, like the northern kingdom brothers. And our people sometimes get intellectually trapped into not being able to say that Christ is a black man, to not be able to say that the Jews are black, the angels are black, and you feel restricted, because they have already put a narrative out there that whenever you mention it you're making it a black supremacist kind of thing. But the reason why we make the point about Jesus Christ being a black man is because our enemies have lied on the Bible, and we have to put so much force into making sure that you understand what the Bible is really saying, to clear up the damage that has been done. We're doing part two of a class called Following God's Vision That's Beyond Obscured Eyes. We have to be able to take God's vision and follow that vision despite the obscured eyes, or the obscured mind, that our enemies have caused us to live within. The mindset that we are currently living in is a slave mind. Yes, the Israelites are the creation of God, and it started with Adam, Adam being the black man, because he was made out of the dark soil that's in the garden of Eden.
+*[[7:25](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=445s)]* All praise to the Most High. We thank the Lord, we thank the Most High for sending his son Jesus Christ, the black Messiah. I have to make sure that that is said, because there's trend and there's an objective to get us to not say that, although the Bible says that Jesus Christ is a black man. But in terms of the color of what we really are, we range from a dark chocolate to a light brown, like the northern kingdom brothers. And our people sometimes get intellectually trapped into not being able to say that Christ is a black man, to not be able to say that the Jews are black, the angels are black, and you feel restricted, because they have already put a narrative out there that whenever you mention it you're making it a black supremacist kind of thing. But the reason why we make the point about Jesus Christ being a black man is because our enemies have lied on the Bible, and we have to put so much force into making sure that you understand what the Bible is really saying, to clear up the damage that has been done. We're doing part two of a class called Following God's Vision That's Beyond Obscured Eyes. We have to be able to take God's vision and follow that vision despite the obscured eyes, or the obscured mind, that our enemies have caused us to live within. The mindset that we are currently living in is a slave mind. Yes, the Israelites are the creation of God, and it started with Adam, Adam being the black man, because he was made out of the dark soil that's in the garden of Eden.
 
 ## Scriptures Opened
 
-**[Hosea 4:1](/bible/hosea/4#v1)**  *[[12:01](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=721s)]*
+**[Hosea 4:1](/bible/hosea/4#v1)**  *[[12:07](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=727s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - nor mercy, nor knowledge of God in the land: So there's no truth, there's no mercy, there's no knowledge of God in the land. The laws of God are not being taught in this Babylon degree. The laws of God is not really being taught nowhere, no country. So they don't want this truth to come out. So any semblance of truth and facts that's going to come out, that's going to work on cleaning up the minds of our people, our enemies gonna immediately go against that.
 
 
-**[Hosea 4:2](/bible/hosea/4#v2)**  *[[21:50](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=1310s)]*
+**[Hosea 4:2](/bible/hosea/4#v2)**  *[[23:52](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=1432s)]*
 
 > <sup>[2](/bible/hosea/4#v2)</sup> By swearing, and lying, and killing, and stealing, and committing adultery, they break out, and blood toucheth blood.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - and committing adultery: You got songs that's about adultery, no problem. Number one hit, number two hits, no problem with that at all. We're trying to clean our sisters up, trying to clean our brothers up, and they said we're a hate group.
 
 
-**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[24:25](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=1465s)]*
+**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[24:45](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=1485s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - That's a hard thing, right, because our people are so psyched out we don't realize that we don't have to choose his ways. God says, I have a vision for you, follow my vision. Follow the vision that God gave us, and we can get what we need to get in righteousness. In order for you to overcome oppression you have to fight twice as hard, or three times harder, or as the scriptures say ten times harder, to overcome their will of resistance for you to reach your goal. And our goal is to follow and keep these commandments, so we have to fight that much harder to overcome their will to keep us in captivity.
 
 
-**[Baruch 4:28](/bible/baruch/4#v28)**  *[[30:33](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=1833s)]*
+**[Baruch 4:28](/bible/baruch/4#v28)**  *[[31:53](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=1913s)]*
 
 > <sup>[28](/bible/baruch/4#v28)</sup> For as it was your mind to go astray from God: so, being returned, seek him ten times more.
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - seek him ten times more: We have to find 10 times more strength, 10 times more study, 10 times more of watching the classes, ten times more building proper relationships.
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[37:55](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=2275s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[39:26](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=2366s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - but the way of the wicked seduceth them: But the way of the wicked wore the righteous down, because you entertained it. You would allow to have company with it, and the next thing you know your defenses are worn down. How does a whoremonger man breaks up a righteous man and a woman's holy matrimony marriage? Because one of them begins to give attention to the slick stuff that's outside. He gets to talking and gets to talking, and the next thing you know her schedule changes.
 
 
-**[Proverbs 7:19-21](/bible/proverbs/7#v19)**  *[[44:24](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=2664s)]*
+**[Proverbs 7:19-21](/bible/proverbs/7#v19)**  *[[44:43](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=2683s)]*
 
 > <sup>[19](/bible/proverbs/7#v19)</sup> For the goodman is not at home, he is gone a long journey:
 
@@ -113,14 +113,14 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - With her much fair speech: Of her continually wearing on this man, like Delilah did Samson. She continued every day and wore him down, so he just had to give in. That's what it means to yield. And we yield to evil, we yield to wickedness, and when we do that, we're not recognizing that there's a caboose of death connected to that wickedness that you're taking on. You're only looking at the front part of the pleasurable train that's coming in, but the grim reaper is in the caboose coming to kill you.
 
 
-**[Baruch 4:28](/bible/baruch/4#v28)**  *[[1:01:21](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=3681s)]*
+**[Baruch 4:28](/bible/baruch/4#v28)**  *[[1:02:01](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=3721s)]*
 
 > <sup>[28](/bible/baruch/4#v28)</sup> For as it was your mind to go astray from God: so, being returned, seek him ten times more.
 
 - seek him ten times more: Seek God 10 times more. So that means our will to do right has to be ten times greater than the temptation that took us in the wrong direction. We can't just simply come in here and just be mediocre, because the forces outside ain't mediocre at all. 10 times harder you got to work to do right in this truth, because we want that vision. We want to follow God's vision, and we do not want to be deceived by the flattery lips that our obscured eyes are seeing, because we're thinking that that's the way, and it's the wrong way.
 
 
-**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[1:03:15](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=3795s)]*
+**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[1:04:08](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=3848s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - they break out, and blood toucheth blood: And because of all of this evil, blood touches blood. You slept with my wife,, you got to die. All that kind of stuff going down, and the next thing you know gunfire is all over the place, because wickedness was allowed to lead into that situation. Blood touches blood, that's murdering, killing, all of that.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[1:05:10](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=3910s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[1:06:43](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=4003s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -152,9 +152,9 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - I will also forget thy children: I will also forget your children in the generations and generations to come. This is a result of us not keeping the commandments of God. The Lord said that he will not only tear us up, he will also jack up our children as well.
 
 
-*[[1:11:16](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=4276s)]* These things here is the reality of what happens when we do not put the effort to walk in righteousness, and it will lead to situations like this, and the Lord will allow our enemies to fabricate and pave the way for us to do these things to each other. Like for instance, we have a self-esteem issue, and we don't feel good about our black skin, as Gino Jennings perfectly put it out there: and you walking around with your cheap, dirty, filthy, ungodly black skin. So our enemies have paved the way to allow us to take and get ourselves hooked on these drugs, for us to say that we feel a little bit better because we're high. And because of that, our enemies have paved the way, supplied you with the dope, supplied you with the weapons, and we use it on each other. So because of the curses that came upon us as a result of breaking God's laws, it has led to situations like this.
+*[[1:11:43](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=4303s)]* These things here is the reality of what happens when we do not put the effort to walk in righteousness, and it will lead to situations like this, and the Lord will allow our enemies to fabricate and pave the way for us to do these things to each other. Like for instance, we have a self-esteem issue, and we don't feel good about our black skin, as Gino Jennings perfectly put it out there: and you walking around with your cheap, dirty, filthy, ungodly black skin. So our enemies have paved the way to allow us to take and get ourselves hooked on these drugs, for us to say that we feel a little bit better because we're high. And because of that, our enemies have paved the way, supplied you with the dope, supplied you with the weapons, and we use it on each other. So because of the curses that came upon us as a result of breaking God's laws, it has led to situations like this.
 
-*[[1:15:21](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=4521s)]* **In The News: A news report: "Father kills his three children then himself while live streaming."** — Some responsible community leaders, some responsible fathers, some responsible men have to say, listen, we need to fix this, because if we don't fix this we will not have no nation left at all. This is real psychological situations going on right now, and drugs lead to that. Telling people that their skin is ungodly leads to this. Us not knowing who we are, we don't know where we came from, that leaves psychological vacant holes in your spirit. And whenever we don't have those psychological vacancies filled with knowledge, it causes us to look for other means to fill those holes. That's where drugs come in, that's where alcoholism come in, because I'm trying to compensate for the emptiness.
+*[[1:15:44](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=4544s)]* **In The News: A news report: "Father kills his three children then himself while live streaming."** — Some responsible community leaders, some responsible fathers, some responsible men have to say, listen, we need to fix this, because if we don't fix this we will not have no nation left at all. This is real psychological situations going on right now, and drugs lead to that. Telling people that their skin is ungodly leads to this. Us not knowing who we are, we don't know where we came from, that leaves psychological vacant holes in your spirit. And whenever we don't have those psychological vacancies filled with knowledge, it causes us to look for other means to fill those holes. That's where drugs come in, that's where alcoholism come in, because I'm trying to compensate for the emptiness.
 
 *[[1:17:38](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=4658s)]* **In The News: The father, in his live video: "This is gonna be the last time, to be the last video I make."** — He said this is gonna be the last video that I'm gonna do. When he says this is my last video, what is he saying? He's saying he's going to kill himself. But what else is he saying? In his making videos prior to this, what was he looking for? He's looking for attention. My numerous attempts to get the proper attention to deal with my sickness has been exhausted, so I'm going to turn it up a little bit more by saying I'm going to kill myself along with everybody else that's in my circle, and then I'm going to blame it on you, because you never gave me what I've been begging for as a psych patient.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 
 *[[1:20:52](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=4852s)]* **In The News: The father, in his live video: "I forgave you for it. You won't even come home."** — She went and recklessly jumped on all kinds of rods, got diseases and everything else, then brought it back to him, and his esteem is so low he took her back anyway. That's what he's saying. Why would a man degrade himself like this? Because he's empty, no self value. And I said this before, sisters, simps are dangerous. You think they're punks. Simps are dangerous, because they will react like this. All their lives they've been shunned at and ridiculed and had no self-esteem, and then they finally get with someone who they think is going to fulfill all their dreams, and then they turn on them, then they flip out. These come from psychological or spiritual vacancies, from them not knowing who they are. That's because they never got that hole filled with proper knowledge of themselves, with proper valuing of themselves, and they're looking at themselves with that dark black ugly cheap ungodly skin. You talking about a real psychological demon, because of the absence of what should have been in the spirit, if he would have been taught properly, if she would have been taught properly.
 
-*[[1:27:07](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=5227s)]* **In The News: The news report: "Sadly he executed his own children and then turned the gun on himself. The oldest child just six years old."** — So that's a hard thing, ain't it. He was so empty in his own spirit, because this is all selfishness, because the vacant esteem was not addressed. I'm taking out my own kids, I'm taking out everybody, and then I'm going to kill myself, because I don't want to live in this vacant spirit anymore. That's his way out. A lot of people feel this way. Hospitals are full of them.
+*[[1:27:40](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=5260s)]* **In The News: The news report: "Sadly he executed his own children and then turned the gun on himself. The oldest child just six years old."** — So that's a hard thing, ain't it. He was so empty in his own spirit, because this is all selfishness, because the vacant esteem was not addressed. I'm taking out my own kids, I'm taking out everybody, and then I'm going to kill myself, because I don't want to live in this vacant spirit anymore. That's his way out. A lot of people feel this way. Hospitals are full of them.
 
 *[[1:29:53](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=5393s)]* **In The News: A mother in New Orleans, in her video: "I'm done. I'm done."** — It's another one of those situations where you have some real psychological, and I'm using the word psychological because what we're really talking about is the people that are spiritually broken. If they can't escape through drugs, if they can't escape through alcohol, they do it with suicide, because the emptiness in our spirit is so great it'll lead to these things, because we are not being properly fed where we can find the righteous way to live without having to resort to these things: drugs, alcohol, getting high, promiscuity, all undisciplined sex all over the place.
 
@@ -170,11 +170,11 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 
 *[[1:35:15](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=5715s)]* **In The News: The report on the custody battle: the father sued "for visitation rights, claiming she was not stable or providing a healthy environment."** — Don't you know that a lot of times the kids are used as an ATM machine? This whole child support issue, this system set it up that way. So in her mind, this is my ATM bank. And basically the last part of that video said that they were in a child custody dispute, which meant she knew that the kids was going to go with him, and if the kids go with him, I can't get child support from you, so before you take them, I'll kill them.
 
-*[[1:38:48](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=5928s)]* **In The News: A woman explains why she has six kids by six different baby daddies: "Six baby daddies is 2040. So why don't you have six baby daddies?"** — Look, this the mindset of our sisters today. She putting y'all in game, that's what she said. This is madness.
+*[[1:38:54](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=5934s)]* **In The News: A woman explains why she has six kids by six different baby daddies: "Six baby daddies is 2040. So why don't you have six baby daddies?"** — Look, this the mindset of our sisters today. She putting y'all in game, that's what she said. This is madness.
 
 *[[1:40:34](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=6034s)]* This is the mother that killed her kid. She got the children's blood on her. This is when they said it's all your fault. This is horrible, this is horrible. And if we neglect to deal with these issues, brothers and sisters, we're lost, we will be lost forever, we will never get out of here. Many of our people are suffering from stuff like this here, and we got to be that example to lead the way for them.
 
-**[Deuteronomy 28:15-20](/bible/deuteronomy/28#v15)**  *[[1:41:32](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=6092s)]*
+**[Deuteronomy 28:15-20](/bible/deuteronomy/28#v15)**  *[[1:42:24](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=6144s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - whereby thou hast forsaken me: Because we have forgotten God. God said, I will also forget you, and I'll also forget your children.
 
 
-**[Deuteronomy 28:58-59](/bible/deuteronomy/28#v58)**  *[[1:53:15](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=6795s)]*
+**[Deuteronomy 28:58-59](/bible/deuteronomy/28#v58)**  *[[1:53:20](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=6800s)]*
 
 > <sup>[58](/bible/deuteronomy/28#v58)</sup> If thou wilt not observe to do all the words of this law that are written in this book, that thou mayest fear this glorious and fearful name, THE LORD THY GOD;
 
@@ -222,15 +222,15 @@ tags: ["IUIC in the ClassRoom", "mental-health", "sabbath", "sexual-purity", "su
 - and sore sicknesses: Diseases, all kinds of diseases, not only blood diseases, but spiritual, psychological diseases. He's going to make them wonderful, without boundaries. That's the kind of hell we were going to get.
 
 
-*[[1:56:57](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7017s)]* When we see things like this here, I want you to meditate on what I talked about in the beginning, that we are trying to follow the vision that God gave us, because he created us to be what he needed us to be. He fashioned us the way we're supposed to be fashioned. But because of so much evil that's being projected towards us, it has left some serious consequences, not only medical consequences, physical consequences, left psychological and spiritual consequences, and we have that whole mess to deal with.
+*[[1:56:55](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7015s)]* When we see things like this here, I want you to meditate on what I talked about in the beginning, that we are trying to follow the vision that God gave us, because he created us to be what he needed us to be. He fashioned us the way we're supposed to be fashioned. But because of so much evil that's being projected towards us, it has left some serious consequences, not only medical consequences, physical consequences, left psychological and spiritual consequences, and we have that whole mess to deal with.
 
-*[[1:58:01](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7081s)]* The name of this book is called Post Traumatic Slave Syndrome. The title of this book is actually interesting. It says America's Legacy of Enduring Injury and Healing. That's what this book is about, written by Dr. Joy DeGruy, formerly known as Joy Leary. Collectively we suffered an injury that left a hole in our heads, that left a hole in our esteem, that left a hole in our confidence. And because we're not being fed with the right oil, we would substitute and get drugs, we would substitute and go to church. That's why I call it a crack house. Malcolm referred to it as a sleeping pill, because it allows us, just like taking drugs, it allows us to sleep through reality.
+*[[1:57:42](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7062s)]* The name of this book is called Post Traumatic Slave Syndrome. The title of this book is actually interesting. It says America's Legacy of Enduring Injury and Healing. That's what this book is about, written by Dr. Joy DeGruy, formerly known as Joy Leary. Collectively we suffered an injury that left a hole in our heads, that left a hole in our esteem, that left a hole in our confidence. And because we're not being fed with the right oil, we would substitute and get drugs, we would substitute and go to church. That's why I call it a crack house. Malcolm referred to it as a sleeping pill, because it allows us, just like taking drugs, it allows us to sleep through reality.
 
-*[[2:01:39](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7299s)]* Here's the medical diagnosis, if you will. This woman's a doctor. She wants to speak about what is known as vacant esteem. Vacant esteem, meaning that your self-esteem is vacant and it's empty, and because it's empty you have no self-respect. The reason why we're warped in our minds is because of white supremacy that made us hate anything that didn't look like them. No, we're mentioning that because you've been poisoned by wrong teachings, and you must get the truth in order to cure the sickness of white supremacy teachings. But if you never got to love what God made in your physical body, how in the world could you even think to do anything righteous when your mind is sick?
+*[[2:01:41](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7301s)]* Here's the medical diagnosis, if you will. This woman's a doctor. She wants to speak about what is known as vacant esteem. Vacant esteem, meaning that your self-esteem is vacant and it's empty, and because it's empty you have no self-respect. The reason why we're warped in our minds is because of white supremacy that made us hate anything that didn't look like them. No, we're mentioning that because you've been poisoned by wrong teachings, and you must get the truth in order to cure the sickness of white supremacy teachings. But if you never got to love what God made in your physical body, how in the world could you even think to do anything righteous when your mind is sick?
 
 <div class="reading">
 
-Reading from *Post Traumatic Slave Syndrome: America's Legacy of Enduring Injury and Healing* by Dr. Joy DeGruy  *[[2:03:22](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7402s)]*
+Reading from *Post Traumatic Slave Syndrome: America's Legacy of Enduring Injury and Healing* by Dr. Joy DeGruy  *[[2:03:25](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=7405s)]*
 
 > Society contributes to the formation of vacant esteem in a number of ways: through its laws, institutions, schools and policies, as well as through the media.
 
@@ -281,7 +281,7 @@ Reading from *Post Traumatic Slave Syndrome: America's Legacy of Enduring Injury
 </div>
 
 
-**[Hebrews 1:1-3](/bible/hebrews/1#v1)**  *[[2:13:33](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=8013s)]*
+**[Hebrews 1:1-3](/bible/hebrews/1#v1)**  *[[2:14:17](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=8057s)]*
 
 > <sup>[1](/bible/hebrews/1#v1)</sup> God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,
 >
@@ -302,7 +302,7 @@ Reading from *Post Traumatic Slave Syndrome: America's Legacy of Enduring Injury
 
 ## In Closing
 
-*[[2:17:15](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=8235s)]* With that, brothers and sisters, I'll leave it alone. I would definitely want to get into these other points on this thing. Next time I really want to go into the fullness of this subject, Following God's Vision That's Beyond Obscured Eyes. And my whole point in this class today was to show you the things that have caused our eyes to be obscured. We have to work hard to overcome that, so that we can in fact follow God's vision. Happy Sabbath. Keep the commandments, and stay tuned for Bishop Nathanyel, he's coming on next. Love you brothers and sisters. Stay strong, and let's keep these commandments and fight like hell to get the kingdom. Most High in Christ bless you all. Shalom.
+*[[2:17:12](https://www.youtube.com/watch?v=_2L6Cb_HO-A&t=8232s)]* With that, brothers and sisters, I'll leave it alone. I would definitely want to get into these other points on this thing. Next time I really want to go into the fullness of this subject, Following God's Vision That's Beyond Obscured Eyes. And my whole point in this class today was to show you the things that have caused our eyes to be obscured. We have to work hard to overcome that, so that we can in fact follow God's vision. Happy Sabbath. Keep the commandments, and stay tuned for Bishop Nathanyel, he's coming on next. Love you brothers and sisters. Stay strong, and let's keep these commandments and fight like hell to get the kingdom. Most High in Christ bless you all. Shalom.
 
 ---
 

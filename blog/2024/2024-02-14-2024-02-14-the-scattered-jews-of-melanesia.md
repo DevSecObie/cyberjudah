@@ -21,14 +21,14 @@ tags: ["IUIC in the ClassRoom"]
 
 ## Scriptures Opened
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:19](https://www.youtube.com/watch?v=fcJc30kzDsw&t=79s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:30](https://www.youtube.com/watch?v=fcJc30kzDsw&t=90s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
 - I said, I would scatter them into corners: Now the important note that we want to have here is the Bible says the Israelites will be scattered into corners. Now when I think about the corners of the earth, I think about the top left corner where Alaska is. Think about the bottom left corner where South America is, and a lot of water. I think about the top right corner where Russia is. But let's talk about the bottom right corner, where we find the islands of Melanesia.
 
 
-**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[2:12](https://www.youtube.com/watch?v=fcJc30kzDsw&t=132s)]*
+**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[2:16](https://www.youtube.com/watch?v=fcJc30kzDsw&t=136s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
@@ -45,11 +45,11 @@ tags: ["IUIC in the ClassRoom"]
 - and from the islands of the sea: So the Bible tells us that the Israelites will be scattered into corners, and you will find them in the islands of the sea. Now typically when you think about the islands of the sea, what do you think about? The Hawaiian Islands, maybe the Caribbean islands, maybe even Cape Verde off the western coast of Africa. But we're here to tell you today that God's people are in the Melanesian area, in the Melanesian islands.
 
 
-*[[4:05](https://www.youtube.com/watch?v=fcJc30kzDsw&t=245s)]* **What do they look like** — All right, so we talked about where the Israelites will be in these last days. They'll be scattered in corners, they'll be in the islands of the sea. So next let's talk about what are they going to look like. If I go to these places looking for the Israelites, who am I looking for? What do they look like? Well, let's start off with Wikipedia. We're going to go to Wikipedia and find out more about this term Melanesia.
+*[[4:45](https://www.youtube.com/watch?v=fcJc30kzDsw&t=285s)]* **What do they look like** — All right, so we talked about where the Israelites will be in these last days. They'll be scattered in corners, they'll be in the islands of the sea. So next let's talk about what are they going to look like. If I go to these places looking for the Israelites, who am I looking for? What do they look like? Well, let's start off with Wikipedia. We're going to go to Wikipedia and find out more about this term Melanesia.
 
 <div class="reading">
 
-Reading from Wikipedia, "Melanesia" (as read on air)  *[[4:56](https://www.youtube.com/watch?v=fcJc30kzDsw&t=296s)]*
+Reading from Wikipedia, "Melanesia" (as read on air)  *[[4:59](https://www.youtube.com/watch?v=fcJc30kzDsw&t=299s)]*
 
 > The name Melanesia, from Greek black and island,
 >
@@ -70,7 +70,7 @@ Reading from Wikipedia, "Melanesia" (as read on air)  *[[4:56](https://www.youtu
 </div>
 
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[6:58](https://www.youtube.com/watch?v=fcJc30kzDsw&t=418s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[7:16](https://www.youtube.com/watch?v=fcJc30kzDsw&t=436s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -79,23 +79,23 @@ Reading from Wikipedia, "Melanesia" (as read on air)  *[[4:56](https://www.youtu
 - is blacker than a coal: The Bible says that the face of the Israelites is blacker than a coal. And we're reading about the Melanesians and how they're this old dark and distinct race. What does the Bible say about the race of people that God chose, that will be scattered into corners, that will be in the islands of the sea? The Bible says that they would have a face that is blacker than a coal. And what does Melanesia mean? It means islands of black people. I hope you're connecting the dots.
 
 
-**[Job 30:30](/bible/job/30#v30)**  *[[7:56](https://www.youtube.com/watch?v=fcJc30kzDsw&t=476s)]*
+**[Job 30:30](/bible/job/30#v30)**  *[[8:05](https://www.youtube.com/watch?v=fcJc30kzDsw&t=485s)]*
 
 > <sup>[30](/bible/job/30#v30)</sup> My skin is black upon me, and my bones are burned with heat.
 
 - My skin is black upon me: You hear that? My skin is black upon me. So further proven that the people of this book right here are black. They're an old dark race. That's what the Bible says.
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[7:56](https://www.youtube.com/watch?v=fcJc30kzDsw&t=476s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[8:29](https://www.youtube.com/watch?v=fcJc30kzDsw&t=509s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
 - they are black unto the ground: Let's get another scripture just to further prove the point.
 
 
-*[[7:56](https://www.youtube.com/watch?v=fcJc30kzDsw&t=476s)]* Now we're going to go ahead and put the nail in the coffin with this one. The last scripture I'm going to show you about what that old dark race looks like according to the Bible, that same race that was scattered into corners, that same race that can be found in the islands of the sea. Let's talk about one of their ancestors, King Solomon.
+*[[8:47](https://www.youtube.com/watch?v=fcJc30kzDsw&t=527s)]* Now we're going to go ahead and put the nail in the coffin with this one. The last scripture I'm going to show you about what that old dark race looks like according to the Bible, that same race that was scattered into corners, that same race that can be found in the islands of the sea. Let's talk about one of their ancestors, King Solomon.
 
-**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[9:02](https://www.youtube.com/watch?v=fcJc30kzDsw&t=542s)]*
+**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[9:23](https://www.youtube.com/watch?v=fcJc30kzDsw&t=563s)]*
 
 > <sup>[5](/bible/song-of-solomon/1#v5)</sup> I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
 
@@ -104,9 +104,9 @@ Reading from Wikipedia, "Melanesia" (as read on air)  *[[4:56](https://www.youtu
 - but comely: Comely means beautiful.
 
 
-*[[9:02](https://www.youtube.com/watch?v=fcJc30kzDsw&t=542s)]* **The Solomon Islands** — So now we understand where the Israelites are, we know what they look like. So now let's talk about one particular group that we can specifically identify as the real Jews. Let's talk about the people of the Solomon Islands. Now we just read a scripture that told us what King Solomon looked like. King Solomon, out of his own mouth and his own writings, says that he was black. And now we find an island, or a group of islands, named after a black man himself, King Solomon. And guess what the people look like on this island? They look just like King Solomon, because they are black too. Now you might ask yourself, okay, well, I read those scriptures about the islands of the sea and they're being black, but I never knew the Israelites to travel the world by way of ship. Well guess what, I'm going to show you according to the Bible that the Israelites were very familiar with the seas. So again, let's let the Bible prove every point.
+*[[9:34](https://www.youtube.com/watch?v=fcJc30kzDsw&t=574s)]* **The Solomon Islands** — So now we understand where the Israelites are, we know what they look like. So now let's talk about one particular group that we can specifically identify as the real Jews. Let's talk about the people of the Solomon Islands. Now we just read a scripture that told us what King Solomon looked like. King Solomon, out of his own mouth and his own writings, says that he was black. And now we find an island, or a group of islands, named after a black man himself, King Solomon. And guess what the people look like on this island? They look just like King Solomon, because they are black too. Now you might ask yourself, okay, well, I read those scriptures about the islands of the sea and they're being black, but I never knew the Israelites to travel the world by way of ship. Well guess what, I'm going to show you according to the Bible that the Israelites were very familiar with the seas. So again, let's let the Bible prove every point.
 
-**[1 Kings 9:26-28](/bible/1-kings/9#v26)**  *[[10:05](https://www.youtube.com/watch?v=fcJc30kzDsw&t=605s)]*
+**[1 Kings 9:26-28](/bible/1-kings/9#v26)**  *[[10:53](https://www.youtube.com/watch?v=fcJc30kzDsw&t=653s)]*
 
 > <sup>[26](/bible/1-kings/9#v26)</sup> And king Solomon made a navy of ships in Ezion–geber, which is beside Eloth, on the shore of the Red sea, in the land of Edom.
 
@@ -125,7 +125,7 @@ Reading from Wikipedia, "Melanesia" (as read on air)  *[[4:56](https://www.youtu
 
 ## In Closing
 
-*[[12:04](https://www.youtube.com/watch?v=fcJc30kzDsw&t=724s)]* So what did we learn today? We learned the answers to all the controversial questions about who are the Israelites, where can we find them, and what do they look like. Well, number one, the Israelites are black. They are that old dark race. Number two, where can we find them? The Bible says that the Israelites will be scattered to the four corners of the earth and to the islands of the sea. So what must you do? You must wake up, return back to God as the real Jews of the Bible, as the real Israelites, and keep his Commandments.
+*[[12:36](https://www.youtube.com/watch?v=fcJc30kzDsw&t=756s)]* So what did we learn today? We learned the answers to all the controversial questions about who are the Israelites, where can we find them, and what do they look like. Well, number one, the Israelites are black. They are that old dark race. Number two, where can we find them? The Bible says that the Israelites will be scattered to the four corners of the earth and to the islands of the sea. So what must you do? You must wake up, return back to God as the real Jews of the Bible, as the real Israelites, and keep his Commandments.
 
 ---
 

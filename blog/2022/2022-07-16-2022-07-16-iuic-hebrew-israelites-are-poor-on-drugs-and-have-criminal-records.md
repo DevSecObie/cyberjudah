@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "substance-abuse", "wisdom"]
 
 <div class="reading">
 
-Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=804s)]*
+Reading from A message of a pastor, an evangelist, shown on screen  *[[13:27](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=807s)]*
 
 > All of the black so-called Israelites are all ex-convicts who have criminal records, and they all hate the white race. They are promoting hatred, not Jesus, not God. They are criminals; they need to be back in jail.
 
@@ -36,7 +36,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 </div>
 
 
-**[Psalms 22:1](/bible/psalms/22#v1)**  *[[31:08](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=1868s)]*
+**[Psalms 22:1](/bible/psalms/22#v1)**  *[[31:42](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=1902s)]*
 
 > <sup>[1](/bible/psalms/22#v1)</sup> My God, my God, why hast thou forsaken me? why art thou so far from helping me, and from the words of my roaring?
 
@@ -47,7 +47,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - why art thou so far from helping me: And then it feels like God is far from helping you, with the attacks, with the struggles, with the difficult obstacles we have to overcome, and the praying and the fasting.
 
 
-**[Matthew 26:41-50](/bible/matthew/26#v41)**  *[[34:34](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=2074s)]*
+**[Matthew 26:41-50](/bible/matthew/26#v41)**  *[[35:47](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=2147s)]*
 
 > <sup>[41](/bible/matthew/26#v41)</sup> Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.
 
@@ -137,9 +137,9 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - my heart is like wax; it is melted in the midst of my bowels: It just melts, because when that affliction, when those attacks come, when the disrespect comes, and you gotta play by God's rule book, it feels like your heart is melting.
 
 
-*[[1:09:49](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=4189s)]* Captain Abiel was the one that told me to watch it, where these aliens took over a certain land mass, and the aliens had the ability to control other human beings, and the aliens were controlling the human beings to attack other people. That's what it feels like is happening right now, like Satan has control over the people to attack us. I think it's called Blackout.
+*[[1:10:28](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=4228s)]* Captain Abiel was the one that told me to watch it, where these aliens took over a certain land mass, and the aliens had the ability to control other human beings, and the aliens were controlling the human beings to attack other people. That's what it feels like is happening right now, like Satan has control over the people to attack us. I think it's called Blackout.
 
-**[Psalms 22:15-21](/bible/psalms/22#v15)**  *[[1:16:27](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=4587s)]*
+**[Psalms 22:15-21](/bible/psalms/22#v15)**  *[[1:16:54](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=4614s)]*
 
 > <sup>[15](/bible/psalms/22#v15)</sup> My strength is dried up like a potsherd; and my tongue cleaveth to my jaws; and thou hast brought me into the dust of death.
 
@@ -168,7 +168,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - Save me from the lion's mouth: Why does he say save me from the lion's mouth? Watch this.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:23:34](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=5014s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:23:57](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=5037s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -179,7 +179,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - Be sober: You gotta have a clear mind, so this class is to give you a sober mind.
 
 
-**[Psalms 22:22-26](/bible/psalms/22#v22)**  *[[1:26:34](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=5194s)]*
+**[Psalms 22:22-26](/bible/psalms/22#v22)**  *[[1:27:13](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=5233s)]*
 
 > <sup>[22](/bible/psalms/22#v22)</sup> I will declare thy name unto my brethren: in the midst of the congregation will I praise thee.
 
@@ -206,7 +206,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - your heart shall live for ever: And your heart is going to live forever in seeking God. I'm just giving you the stuff that gets me going while we're at war, because I get my strength from the word of God.
 
 
-**[Deuteronomy 15:1-12](/bible/deuteronomy/15#v1)**  *[[1:32:07](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=5527s)]*
+**[Deuteronomy 15:1-12](/bible/deuteronomy/15#v1)**  *[[1:33:09](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=5589s)]*
 
 > <sup>[1](/bible/deuteronomy/15#v1)</sup> At the end of every seven years thou shalt make a release.
 
@@ -257,7 +257,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - then in the seventh year thou shalt let him go: No matter how much hardship he's going through, you let him go. Our people are the first to ridicule us and belittle us and reduce us to nothing.
 
 
-**[1 Corinthians 1:17-31](/bible/1-corinthians/1#v17)**  *[[1:48:39](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=6519s)]*
+**[1 Corinthians 1:17-31](/bible/1-corinthians/1#v17)**  *[[1:49:00](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=6540s)]*
 
 > <sup>[17](/bible/1-corinthians/1#v17)</sup> For Christ sent me not to baptize, but to preach the gospel: not with wisdom of words, lest the cross of Christ should be made of none effect.
 
@@ -316,7 +316,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - He that glorieth, let him glory in the Lord: We glory in God and his Son, because that's how you get redemption. So it's glorifying to know that even though I'm a worm, even though I'm a fool, even though I'm weak, even though I'm despised, I could glory in the Lord for the redemption of my people.
 
 
-**[1 Corinthians 2:1-12](/bible/1-corinthians/2#v1)**  *[[2:12:40](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=7960s)]*
+**[1 Corinthians 2:1-12](/bible/1-corinthians/2#v1)**  *[[2:13:28](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=8008s)]*
 
 > <sup>[1](/bible/1-corinthians/2#v1)</sup> And I, brethren, when I came to you, came not with excellency of speech or of wisdom, declaring unto you the testimony of God.
 
@@ -377,7 +377,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - Now we have received, not the spirit of the world: We don't care about this world.
 
 
-**[Proverbs 14:18-22](/bible/proverbs/14#v18)**  *[[2:28:50](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=8930s)]*
+**[Proverbs 14:18-22](/bible/proverbs/14#v18)**  *[[2:30:22](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=9022s)]*
 
 > <sup>[18](/bible/proverbs/14#v18)</sup> The simple inherit folly: but the prudent are crowned with knowledge.
 
@@ -398,7 +398,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 > <sup>[22](/bible/proverbs/14#v22)</sup> Do they not err that devise evil? but mercy and truth shall be to them that devise good.
 
 
-**[1 Timothy 6:1-10](/bible/1-timothy/6#v1)**  *[[2:35:22](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=9322s)]*
+**[1 Timothy 6:1-10](/bible/1-timothy/6#v1)**  *[[2:35:56](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=9356s)]*
 
 > <sup>[1](/bible/1-timothy/6#v1)</sup> Let as many servants as are under the yoke count their own masters worthy of all honour, that the name of God and his doctrine be not blasphemed.
 
@@ -447,7 +447,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - For the love of money is the root of all evil: And a lot of y'all think that it's all about the money. That green stuff ain't gonna save you; that green stuff is temporary. What I'm giving you is for everlasting life.
 
 
-**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[2:55:20](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=10520s)]*
+**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[2:55:54](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=10554s)]*
 
 > <sup>[12](/bible/proverbs/13#v12)</sup> Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.
 
@@ -458,7 +458,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - it is a tree of life: It's a tree of life. You hope in something and it's deferred; when your desire gets here, it brings life to you.
 
 
-**[Galatians 3:27-28](/bible/galatians/3#v27)**  *[[2:59:45](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=10785s)]*
+**[Galatians 3:27-28](/bible/galatians/3#v27)**  *[[3:00:32](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=10832s)]*
 
 > <sup>[27](/bible/galatians/3#v27)</sup> For as many of you as have been baptized into Christ have put on Christ.
 >
@@ -473,9 +473,9 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 - for ye are all one in Christ Jesus: Once you learn Christ, he put us on the same playing field, because the Jews thought that they were better than the Gentiles living as Greeks. Christ levels the playing field. There was divisions amongst us as black people, but you're no better than the other individual once you have the love of Christ in you.
 
 
-*[[3:05:28](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=11128s)]* **My two sons turned up with their white girlfriends at my door and I sent them on their way. Am I wrong for doing this?** — Let's see what the Bible says. Let's see if she was right for kicking them out with their Edomite girlfriends.
+*[[3:05:54](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=11154s)]* **My two sons turned up with their white girlfriends at my door and I sent them on their way. Am I wrong for doing this?** — Let's see what the Bible says. Let's see if she was right for kicking them out with their Edomite girlfriends.
 
-**[2 John 1:9-12](/bible/2-john/1#v9)**  *[[3:06:43](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=11203s)]*
+**[2 John 1:9-12](/bible/2-john/1#v9)**  *[[3:06:50](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=11210s)]*
 
 > <sup>[9](/bible/2-john/1#v9)</sup> Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
 
@@ -505,7 +505,7 @@ Reading from A message of a pastor, an evangelist, shown on screen  *[[13:24](ht
 
 ## In Closing
 
-*[[3:29:39](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=12579s)]* So hope I answered your questions. I gotta let these young men go. Most High in Christ bless you, shalom, love you guys. Happy Sabbath and shalom.
+*[[3:30:37](https://www.youtube.com/watch?v=-4iIm6TvWzM&t=12637s)]* So hope I answered your questions. I gotta let these young men go. Most High in Christ bless you, shalom, love you guys. Happy Sabbath and shalom.
 
 ---
 

@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "sabbath"]
 
 ## Introduction
 
-*[[4:50](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=290s)]* Shalom brothers, how you're doing? The seventh day, all praises to the Lord. I heard that camp was good, Deacon Malachi, today. I heard that the protest turned against the God of the Bible. Wow. Our people filled with hatred against the Word of God. We're preaching hate by reading the Bible. That's preaching hate, that's what the protesters were saying today. All we're doing is reading a book that we didn't write. They're burning stuff, they're breaking windows, throwing bricks. I guess that's love.
+*[[3:58](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=238s)]* Shalom brothers, how you're doing? The seventh day, all praises to the Lord. I heard that camp was good, Deacon Malachi, today. I heard that the protest turned against the God of the Bible. Wow. Our people filled with hatred against the Word of God. We're preaching hate by reading the Bible. That's preaching hate, that's what the protesters were saying today. All we're doing is reading a book that we didn't write. They're burning stuff, they're breaking windows, throwing bricks. I guess that's love.
 
 ## Scriptures Opened
 
-*[[10:10](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=610s)]* **Image of the Black** — I like to open up with a little history for today, before we curse everybody out. This is a series put together and edited by David Bindman and Henry Louis Gates Jr. Henry Louis Gates Jr., when I'm reading the commentaries on the images, he really doesn't know what he's talking about. You read things like it's not certain why there are black images throughout Europe. Either he's a paid puppet or he's just simple as hell.
+*[[10:18](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=618s)]* **Image of the Black** — I like to open up with a little history for today, before we curse everybody out. This is a series put together and edited by David Bindman and Henry Louis Gates Jr. Henry Louis Gates Jr., when I'm reading the commentaries on the images, he really doesn't know what he's talking about. You read things like it's not certain why there are black images throughout Europe. Either he's a paid puppet or he's just simple as hell.
 
-*[[11:07](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=667s)]* This is proof, evidence that black people ruled Europe for a thousand years. In the castle you see a black woman and black men within the castle, and the soldiers in the front, they are fighting off the nation of Edom, Esau. Not only were we fighting against the Muslim onslaught, we also had a moment in history we had to fight the so-called white man to keep him out of our castles, our riches and things like that.
+*[[11:37](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=697s)]* This is proof, evidence that black people ruled Europe for a thousand years. In the castle you see a black woman and black men within the castle, and the soldiers in the front, they are fighting off the nation of Edom, Esau. Not only were we fighting against the Muslim onslaught, we also had a moment in history we had to fight the so-called white man to keep him out of our castles, our riches and things like that.
 
 <div class="reading">
 
-Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[12:59](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=779s)]*
+Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[13:01](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=781s)]*
 
 > Black men marching toward the Antichrist. Adoration of the Antichrist.
 
@@ -36,7 +36,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 </div>
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[15:07](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=907s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[16:03](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=963s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -47,13 +47,13 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 - They shall build, but I will throw down: So the white man did build, but God has promised to throw down.
 
 
-*[[16:51](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1011s)]* We had let them into our military. Like it says in Sirach, never trust your enemy, don't set him beside you, lest he rise up and take your place. That's exactly what happened, because we needed the white man's help against the Arab onslaught. Our history, they lead us to believe, began with slavery. The devil is a liar. Our history is greater than slavery.
+*[[17:34](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1054s)]* We had let them into our military. Like it says in Sirach, never trust your enemy, don't set him beside you, lest he rise up and take your place. That's exactly what happened, because we needed the white man's help against the Arab onslaught. Our history, they lead us to believe, began with slavery. The devil is a liar. Our history is greater than slavery.
 
-*[[19:30](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1170s)]* When you read about the Christians before the Renaissance, the Christians was us. Don't ever let people tell you the white man gave us the Bible. That's a lie. The difference is when they conquered us and they made those laws forbidding us to read and write, we thought that this was their book. So they raised us up like brute beasts, so they were able to tell us anything.
+*[[20:19](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1219s)]* When you read about the Christians before the Renaissance, the Christians was us. Don't ever let people tell you the white man gave us the Bible. That's a lie. The difference is when they conquered us and they made those laws forbidding us to read and write, we thought that this was their book. So they raised us up like brute beasts, so they were able to tell us anything.
 
 <div class="reading">
 
-Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[24:00](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1440s)]*
+Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[24:18](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1458s)]*
 
 > In this case a group of young gentlemen practicing the wielding of the lance by tilting at the quintain. The target figure is the bust of a dark-skinned man wearing a helmet, and the shield at which the lances are aimed bears the head of a Moor, very like the Pucci arms.
 
@@ -62,7 +62,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 </div>
 
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[25:54](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1554s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[26:10](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1570s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -73,7 +73,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 - because these two prophets tormented them that dwelt on the earth: These two prophets was the kingdom of Judah and the kingdom of Israel. Yes, we tormented them. And they only defeated because we broke God's commandments, which was according to prophecy. But now we're in the end days now.
 
 
-**[Psalms 64:2-6](/bible/psalms/64#v2)**  *[[27:37](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1657s)]*
+**[Psalms 64:2-6](/bible/psalms/64#v2)**  *[[29:57](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1797s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -126,7 +126,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 - and the heart, is deep: God says they think very deep. They think and rethink when they set things up in place.
 
 
-**[Psalms 64:8](/bible/psalms/64#v8)**  *[[33:19](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=1999s)]*
+**[Psalms 64:8](/bible/psalms/64#v8)**  *[[33:52](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2032s)]*
 
 > <sup>[8](/bible/psalms/64#v8)</sup> So they shall make their own tongue to fall upon themselves: all that see them shall flee away.
 
@@ -135,7 +135,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 - all that see them shall flee away: When it starts to come out, people gonna realize this white man is the devil the Bible speaks of.
 
 
-**[Matthew 10:25-26](/bible/matthew/10#v25)**  *[[35:52](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2152s)]*
+**[Matthew 10:25-26](/bible/matthew/10#v25)**  *[[35:55](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2155s)]*
 
 > <sup>[25](/bible/matthew/10#v25)</sup> It is enough for the disciple that he be as his master, and the servant as his lord. If they have called the master of the house Beelzebub, how much more shall they call them of his household?
 
@@ -160,11 +160,11 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 
 *[[37:22](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2242s)]* **In The News: A white man who calls himself a good old redneck, in a video called "Shocker": "White Jesus has been used to kill millions of people, indigenous people, and it's still going on today."** — So that shows you how the Lord will send an angel to say, speak the truth. It might only be for five minutes, but some truth.
 
-*[[41:59](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2519s)]* **Psalm 64:8 again** — So this is what we just saw an example of. And he talked about the hypocrisy of white Christians. These are the same white Christians that conquered us during the Dark Ages. These are the same white Christians that enslaved us. These are the same white Christians that instituted the Jim Crow era. These are the same white Christians who have grown up today and a part of the police department, this educational system, the fire department, the White House.
+*[[42:40](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2560s)]* **Psalm 64:8 again** — So this is what we just saw an example of. And he talked about the hypocrisy of white Christians. These are the same white Christians that conquered us during the Dark Ages. These are the same white Christians that enslaved us. These are the same white Christians that instituted the Jim Crow era. These are the same white Christians who have grown up today and a part of the police department, this educational system, the fire department, the White House.
 
 <div class="reading">
 
-Reading from *The Borgias* by Marion Johnson  *[[42:54](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2574s)]*
+Reading from *The Borgias* by Marion Johnson  *[[44:21](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2661s)]*
 
 > Portrait sketches of Cesare by Leonardo da Vinci. After the fall of Milan and of his patron Ludovico il Moro, Leonardo found employment with Cesare as his chief engineer, his main task being to supervise fortifications.
 
@@ -175,7 +175,7 @@ Reading from *The Borgias* by Marion Johnson  *[[42:54](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2793s)]*
+Reading from Another book on Leonardo's sketches, by four writers  *[[47:15](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2835s)]*
 
 > Cesare Borgia being Leonardo's model for the Prince of Peace.
 
@@ -184,7 +184,7 @@ Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](htt
 </div>
 
 
-**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[47:18](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2838s)]*
+**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[48:02](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=2882s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -199,7 +199,7 @@ Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](htt
 
 *[[50:48](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3048s)]* **In The News: Pastor Carl Lentz, to TD Jakes, in their interview: "That was early on. I thought, man, if he still loves me after he catches me stealing ice cream from his actual refrigerator, we're gonna be friends for life."** — Did you hear this? I just get so furious when I hear this foolishness from our people. These guys, no leaders, but our people look up to these guys as leaders. That's what our people is following. They look at the white man like he's God.
 
-**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[55:05](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3305s)]*
+**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[56:05](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3365s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -218,7 +218,7 @@ Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](htt
 - And his feet like unto fine brass: As you take that brown brass and you burn it, it turns very dark black. But these bishops, these pastors, these ministers push that false narrative into the minds of our sons and daughters, wives and husbands, mothers and fathers.
 
 
-**[Wisdom of Solomon 14:15-16](/bible/wisdom-of-solomon/14#v15)**  *[[56:15](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3375s)]*
+**[Wisdom of Solomon 14:15-16](/bible/wisdom-of-solomon/14#v15)**  *[[57:31](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3451s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/14#v15)</sup> For a father afflicted with untimely mourning, when he hath made an image of his child soon taken away, now honoured him as a god, which was then a dead man, and delivered to those that were under him ceremonies and sacrifices.
 
@@ -231,9 +231,9 @@ Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](htt
 - Thus in process of time an ungodly custom grown strong was kept as a law: So it happened from the time of Nimrod to the time of the Renaissance, when Leonardo was chosen to paint Alexander the sixth as God the Father, and then his son as Jesus. Michelangelo took over after Leonardo passed on, and the Borgias used him to continue it.
 
 
-*[[59:06](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3546s)]* **The Sistine Chapel and the Last Supper** — The famous painting of the Last Supper is nothing more than the Borgia family. In the center, as Jesus Christ the Son of God, is Cesare Borgia. See the man with the big white beard? That's Rodrigo Borgia, Pope Alexander. That's the one Michelangelo used as God the Father. It's the same guy. He used their family in these images.
+*[[1:00:18](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3618s)]* **The Sistine Chapel and the Last Supper** — The famous painting of the Last Supper is nothing more than the Borgia family. In the center, as Jesus Christ the Son of God, is Cesare Borgia. See the man with the big white beard? That's Rodrigo Borgia, Pope Alexander. That's the one Michelangelo used as God the Father. It's the same guy. He used their family in these images.
 
-**[Wisdom of Solomon 14:16-17](/bible/wisdom-of-solomon/14#v16)**  *[[1:01:33](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3693s)]*
+**[Wisdom of Solomon 14:16-17](/bible/wisdom-of-solomon/14#v16)**  *[[1:01:59](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3719s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/14#v16)</sup> Thus in process of time an ungodly custom grown strong was kept as a law, and graven images were worshipped by the commandments of kings.
 
@@ -248,14 +248,14 @@ Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](htt
 - they might flatter him that was absent, as if he were present: That's what they do. They were flattering Rodrigo Borgia. They were flattering Nimrod and his wife Semiramis.
 
 
-**[Matthew 24:5](/bible/matthew/24#v5)**  *[[1:04:24](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3864s)]*
+**[Matthew 24:5](/bible/matthew/24#v5)**  *[[1:05:14](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=3914s)]*
 
 > <sup>[5](/bible/matthew/24#v5)</sup> For many shall come in my name, saying, I am Christ; and shall deceive many.
 
 - For many shall come in my name, saying, I am Christ: That many is talking about the white man. That's who Christ was warning us about. Not just one of them, not just two of them, all of them, the men and the women. Believe it or not, the white woman pushes the white man's rhetoric, pushes his doctrine, pushes his belief system. She got his back.
 
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:07:12](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=4032s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:07:25](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=4045s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -274,7 +274,7 @@ Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](htt
 
 *[[1:09:51](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=4191s)]* **In The News: TD Jakes, in the same interview, on his son's car wreck: "I was more scared of the police than I was of the car wreck. I was scared to death."** — Brother TD Jakes, you only have a few more years to live. Can you please get it right, brother? You got your 10 million dollars, you got your mansion, you got it all. Now's the time to repent in these last and grueling days. Come repent, come join us.
 
-**[Psalms 126:1-2](/bible/psalms/126#v1)**  *[[1:14:04](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=4444s)]*
+**[Psalms 126:1-2](/bible/psalms/126#v1)**  *[[1:14:42](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=4482s)]*
 
 > <sup>[1](/bible/psalms/126#v1)</sup> When the Lord turned again the captivity of Zion, we were like them that dream.
 
@@ -293,7 +293,7 @@ Reading from Another book on Leonardo's sketches, by four writers  *[[46:33](htt
 
 <div class="reading">
 
-Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5138s)]*
+Reading from A Stokely Carmichael quote, shown on screen  *[[1:26:19](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5179s)]*
 
 > He only made one fallacious assumption: in order for non-violence to work, your opponent must have a conscience. The United States has none.
 
@@ -302,18 +302,18 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 </div>
 
 
-*[[1:26:32](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5192s)]* **In The News: TD Jakes's video on church and race, with a panel of white preachers; Christine Caine: "I have black friends." And TD Jakes: "Christine came from another country, so we give her a pass."** — Notice his panel's all white Christians. She said she's Greek Australian. She never grew up in the midst of this type of things, so she don't get it. Do you realise that the Australians come from Britain?
+*[[1:26:44](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5204s)]* **In The News: TD Jakes's video on church and race, with a panel of white preachers; Christine Caine: "I have black friends." And TD Jakes: "Christine came from another country, so we give her a pass."** — Notice his panel's all white Christians. She said she's Greek Australian. She never grew up in the midst of this type of things, so she don't get it. Do you realise that the Australians come from Britain?
 
-*[[1:32:32](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5552s)]* **In The News: A short video called Australia's Dark Past: "The black war was the period of violent conflict between British squatters and Aboriginal Australians in Tasmania from the mid-1820s to 1832."** — I'm showing you how these Christians lie. She's a liar. Because you mean she's a grown woman, she don't know her own history? She's an author. That means she know the history. She knows full well what's going on, because the history of America is the same as the history of Australia. The British came to America, the British went to Australia, did the same damn thing.
+*[[1:32:40](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5560s)]* **In The News: A short video called Australia's Dark Past: "The black war was the period of violent conflict between British squatters and Aboriginal Australians in Tasmania from the mid-1820s to 1832."** — I'm showing you how these Christians lie. She's a liar. Because you mean she's a grown woman, she don't know her own history? She's an author. That means she know the history. She knows full well what's going on, because the history of America is the same as the history of Australia. The British came to America, the British went to Australia, did the same damn thing.
 
-**[Psalms 58:3](/bible/psalms/58#v3)**  *[[1:35:40](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5740s)]*
+**[Psalms 58:3](/bible/psalms/58#v3)**  *[[1:36:41](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=5801s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
 - The wicked are estranged from the womb: So the white woman got on there with TD Jakes and lied, lied, lied. That's what they do. If I steal your wallet, you got money in your wallet, and I say I'm sorry, but I never give back the wallet, am I really sorry? No. They stole the country, they stole the people, then they come back and say sorry. They're not really sorry.
 
 
-**[Sirach 41:7](/bible/sirach/41#v7)**  *[[1:40:17](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6017s)]*
+**[Sirach 41:7](/bible/sirach/41#v7)**  *[[1:40:20](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6020s)]*
 
 > <sup>[7](/bible/sirach/41#v7)</sup> The children will complain of an ungodly father, because they shall be reproached for his sake.
 
@@ -324,14 +324,14 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 
 *[[1:44:18](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6258s)]* **In The News: A news report on the Ahmaud Arbery case: "Gregory McMichael and his son Travis told officers they thought Arbery was a burglary suspect."** — He was shot in the chest point-blank with a shotgun, but it was by white Christian civilians, so we don't want to talk about that. The scripture we read early in Psalms, how the Most High said he would cause Esau's tongue to fall upon themselves: just recently one of the responding officers to that scene, the guy who shot Arbery, he was standing over his body and he said effin. There's a video with him testifying about that.
 
-**[Psalms 59:1](/bible/psalms/59#v1)**  *[[1:46:41](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6401s)]*
+**[Psalms 59:1](/bible/psalms/59#v1)**  *[[1:48:00](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6480s)]*
 
 > <sup>[1](/bible/psalms/59#v1)</sup> Deliver me from mine enemies, O my God: defend me from them that rise up against me.
 
 - Deliver me from mine enemies, O my God: So in order to read the Bible, and this is for you Christians out there, you must be able to identify who the enemies are that God is speaking about. Somebody might say, oh well, this is King David during a time when King Saul was after him. This is beyond King Saul.
 
 
-**[Psalms 59:5](/bible/psalms/59#v5)**  *[[1:47:51](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6471s)]*
+**[Psalms 59:5](/bible/psalms/59#v5)**  *[[1:48:31](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6511s)]*
 
 > <sup>[5](/bible/psalms/59#v5)</sup> Thou therefore, O Lord God of hosts, the God of Israel, awake to visit all the heathen: be not merciful to any wicked transgressors. Selah.
 
@@ -342,7 +342,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 
 *[[1:51:40](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6700s)]* **In The News: TD Jakes, in the church and race video: "Right now our enemies are having a party, because while we fight amongst ourselves they are strategically buying a property in the recession, taking control of the land around us."** — He never says where the enemies are. Who is this mystery they, who's fighting us with germ warfare, buying the land? It's mystery talk. But he know what's going on, but he's getting paid and refuses to speak on the subject. He will not tell the truth, the full truth and nothing but the truth, so help him God.
 
-**[Matthew 10:27](/bible/matthew/10#v27)**  *[[1:54:32](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6872s)]*
+**[Matthew 10:27](/bible/matthew/10#v27)**  *[[1:55:12](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=6912s)]*
 
 > <sup>[27](/bible/matthew/10#v27)</sup> What I tell you in darkness, that speak ye in light: and what ye hear in the ear, that preach ye upon the housetops.
 
@@ -363,7 +363,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 
 *[[2:01:54](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7314s)]* **In The News: Pastor Michael Todd, on the police coming to his property: "It was the attitude and the prejudgment of that woman who drove by and yelled out to us, get out of there."** — So what about all the racial reconciliation? There is no racial reconciliation in the Bible.
 
-**[Ezekiel 45:17](/bible/ezekiel/45#v17)**  *[[2:02:45](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7365s)]*
+**[Ezekiel 45:17](/bible/ezekiel/45#v17)**  *[[2:02:57](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7377s)]*
 
 > <sup>[17](/bible/ezekiel/45#v17)</sup> And it shall be the prince’s part to give burnt offerings, and meat offerings, and drink offerings, in the feasts, and in the new moons, and in the sabbaths, in all solemnities of the house of Israel: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel.
 
@@ -372,7 +372,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 
 *[[2:04:29](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7469s)]* **In The News: Pastor Michael Todd, on Pentecost: "They were all races, all tongues, all tribes, all nations waiting for the outpouring."** — Stop right there. That devil is a liar.
 
-**[Acts 2:5](/bible/acts/2#v5)**  *[[2:05:34](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7534s)]*
+**[Acts 2:5](/bible/acts/2#v5)**  *[[2:05:42](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7542s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
@@ -381,11 +381,11 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 
 *[[2:08:32](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7712s)]* **In The News: Pastor Michael Todd: "When I saw George Floyd gasping for air."** — Let me tell you, his church is 60% white. Now this is in Tulsa, on an anniversary of Tulsa, and his church is 60% of the people that destroyed Tulsa. It makes no biblical sense. The people whose homes were burned down and destroyed, and the people displaced, with all the hurting and crying and tears, you replace them with white people. You should be ashamed of yourself.
 
-*[[2:09:42](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7782s)]* **In The News: A video on Greenwood, Tulsa's Black Wall Street: "On May 30th 1921 the mob came to Greenwood."** — Now go back to the minister, Michael Todd. Now his church is 60% of the new residents who helped run the black residents out and took their homes.
+*[[2:11:06](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=7866s)]* **In The News: A video on Greenwood, Tulsa's Black Wall Street: "On May 30th 1921 the mob came to Greenwood."** — Now go back to the minister, Michael Todd. Now his church is 60% of the new residents who helped run the black residents out and took their homes.
 
 *[[2:13:51](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8031s)]* **In The News: Pastor Michael Todd, on Revelation 7:9: "Another translation says every race." And: "God gave us a picture in Revelations of what it's gonna be: every tongue, every race, every background."** — That's the wrong translation. That's a lie.
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:15:24](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8124s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:15:41](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8141s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -398,7 +398,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
     Who's that great multitude in verse 9? That's the question. Now let's see what the prophecy says about this great multitude.
 
 
-**[Deuteronomy 4:27-28](/bible/deuteronomy/4#v27)**  *[[2:17:16](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8236s)]*
+**[Deuteronomy 4:27-28](/bible/deuteronomy/4#v27)**  *[[2:17:31](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8251s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -415,7 +415,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
     This tribulation is the same tribulation John spoke of in Revelation 7:14. This is the same tribulation here that Moses prophesied about. Even in the latter day: that's this time right now.
 
 
-**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:19:45](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8385s)]*
+**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:20:01](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8401s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -432,9 +432,9 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - and they shall come up out of the land: And the only ones that's gonna be raptured, as the church like to say, is Judah and Israel.
 
 
-*[[2:21:17](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8477s)]* **In The News: Pastor Michael Todd: "Neither Jew or Gentile, black or white, Hispanic or Asian, I'm gonna give you the blood of Jesus." And: "When I send my son I'm gonna give you a new race."** — That is the stupidity. At the beginning of this video, remember what he said: I'm your pastor, I'm a black man. What happened to the new race? All that goes out the window when you face reality.
+*[[2:23:00](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8580s)]* **In The News: Pastor Michael Todd: "Neither Jew or Gentile, black or white, Hispanic or Asian, I'm gonna give you the blood of Jesus." And: "When I send my son I'm gonna give you a new race."** — That is the stupidity. At the beginning of this video, remember what he said: I'm your pastor, I'm a black man. What happened to the new race? All that goes out the window when you face reality.
 
-**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[2:23:51](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8631s)]*
+**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[2:24:26](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8666s)]*
 
 > <sup>[15](/bible/isaiah/65#v15)</sup> And ye shall leave your name for a curse unto my chosen: for the Lord God shall slay thee, and call his servants by another name:
 
@@ -443,7 +443,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - and call his servants by another name: We left the names that God gave us for a curse.
 
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[2:25:39](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8739s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[2:26:15](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8775s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -454,9 +454,9 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - Thou shalt not avenge, nor bear any grudge against the children of thy people: That's the answer. So your neighbor, which is your brother, is the children of thy people. Brother, learn the Bible and stop preaching.
 
 
-*[[2:27:11](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8831s)]* **Galatians 3:28** — But is it talking about racial reconciliation of all nations, of all peoples and tongues? We don't care if white people say the Apocrypha is not canon. It was in all the Bible before the Protestant whites came on the scene and took it out.
+*[[2:27:38](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8858s)]* **Galatians 3:28** — But is it talking about racial reconciliation of all nations, of all peoples and tongues? We don't care if white people say the Apocrypha is not canon. It was in all the Bible before the Protestant whites came on the scene and took it out.
 
-**[2 Maccabees 4:15-16](/bible/2-maccabees/4#v15)**  *[[2:28:10](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8890s)]*
+**[2 Maccabees 4:15-16](/bible/2-maccabees/4#v15)**  *[[2:28:26](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8906s)]*
 
 > <sup>[15](/bible/2-maccabees/4#v15)</sup> Not setting by the honours of their fathers, but liking the glory of the Grecians best of all.
 
@@ -471,7 +471,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - whose custom they followed so earnestly: We followed their customs, the customs of the Greeks, so earnestly.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[2:29:46](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8986s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[2:29:43](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=8983s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -484,7 +484,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
     Whoever did not conform themselves to the manners of the Greeks. That's the Gentiles is talking about. That was the law during the time of the Greeks.
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[2:30:34](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9034s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[2:31:17](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9077s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
@@ -495,7 +495,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - for ye are all one in Christ Jesus: You are all one. What one? One people, one race, one nation. That's what it's talking about.
 
 
-**[Daniel 9:8](/bible/daniel/9#v8)**  *[[2:34:25](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9265s)]*
+**[Daniel 9:8](/bible/daniel/9#v8)**  *[[2:35:20](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9320s)]*
 
 > <sup>[8](/bible/daniel/9#v8)</sup> O Lord, to us belongeth confusion of face, to our kings, to our princes, and to our fathers, because we have sinned against thee.
 
@@ -504,7 +504,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - because we have sinned against thee: As a race, we were the ones that sinned against the Lord.
 
 
-**[2 Esdras 12:29-30](/bible/2-esdras/12#v29)**  *[[2:36:17](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9377s)]*
+**[2 Esdras 12:29-30](/bible/2-esdras/12#v29)**  *[[2:36:35](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9395s)]*
 
 > <sup>[29](/bible/2-esdras/12#v29)</sup> And whereas thou sawest two feathers under the wings passing over the head that is on the right side;
 
@@ -515,7 +515,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - this is the small kingdom and full of trouble, as thou sawest: So you're sitting here in America waiting for it to be peace, peace, peace. The Bible has prophesied this kingdom here is full of trouble. Black man, black woman, Latin man, Latin woman, if you're looking for safety and peace here, it's not prophesied. This is not our rest.
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[2:38:16](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9496s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[2:38:10](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9490s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -526,7 +526,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - because it is polluted, it shall destroy you: This kingdom is polluted. It shall destroy us.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:40:07](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9607s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:40:36](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9636s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
@@ -545,7 +545,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - in the time that their iniquity had an end: When we were emancipated. They kept forwarding the evil that they did to us.
 
 
-**[Isaiah 51:23](/bible/isaiah/51#v23)**  *[[2:41:51](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9711s)]*
+**[Isaiah 51:23](/bible/isaiah/51#v23)**  *[[2:42:40](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9760s)]*
 
 > <sup>[23](/bible/isaiah/51#v23)</sup> But I will put it into the hand of them that afflict thee; which have said to thy soul, Bow down, that we may go over: and thou hast laid thy body as the ground, and as the street, to them that went over.
 
@@ -556,7 +556,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - and thou hast laid thy body as the ground: Black men and Latin men have laid their body as the ground.
 
 
-**[Isaiah 29:11-12](/bible/isaiah/29#v11)**  *[[2:42:47](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9767s)]*
+**[Isaiah 29:11-12](/bible/isaiah/29#v11)**  *[[2:43:29](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9809s)]*
 
 > <sup>[11](/bible/isaiah/29#v11)</sup> And the vision of all is become unto you as the words of a book that is sealed, which men deliver to one that is learned, saying, Read this, I pray thee: and he saith, I cannot; for it is sealed:
 
@@ -571,7 +571,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - And the book is delivered to him that is not learned: Meaning to that brother who never went to theology school, but he parakeets what your Creflo say.
 
 
-**[Deuteronomy 32:35](/bible/deuteronomy/32#v35)**  *[[2:45:20](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9920s)]*
+**[Deuteronomy 32:35](/bible/deuteronomy/32#v35)**  *[[2:46:00](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=9960s)]*
 
 > <sup>[35](/bible/deuteronomy/32#v35)</sup> To me belongeth vengeance, and recompence; their foot shall slide in due time: for the day of their calamity is at hand, and the things that shall come upon them make haste.
 
@@ -598,14 +598,14 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
     Like it says in Luke 18 1 through 8, where Christ said pray for vengeance, wait for vengeance. But black men and Latin men are afraid of that thing. So your sons and fathers and mothers and daughters will continue to die in the streets of America.
 
 
-**[Matthew 2:6](/bible/matthew/2#v6)**  *[[2:47:07](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10027s)]*
+**[Matthew 2:6](/bible/matthew/2#v6)**  *[[2:47:33](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10053s)]*
 
 > <sup>[6](/bible/matthew/2#v6)</sup> And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel.
 
 - that shall rule my people Israel: I just want to show you who his people are, because right now there's a Christian saying everybody is God's people. My people Israel. That's the New Testament.
 
 
-**[Deuteronomy 32:37-39](/bible/deuteronomy/32#v37)**  *[[2:48:03](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10083s)]*
+**[Deuteronomy 32:37-39](/bible/deuteronomy/32#v37)**  *[[2:48:21](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10101s)]*
 
 > <sup>[37](/bible/deuteronomy/32#v37)</sup> And he shall say, Where are their gods, their rock in whom they trusted,
 
@@ -622,7 +622,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - neither is there any that can deliver out of my hand: You cannot change this system. God set up this kingdom called Babylon the Great, the United States of America. Black man, black woman, there's nothing you can do to undo this. You're marching, you're protesting, will not change nothing.
 
 
-**[Deuteronomy 32:41-42](/bible/deuteronomy/32#v41)**  *[[2:50:31](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10231s)]*
+**[Deuteronomy 32:41-42](/bible/deuteronomy/32#v41)**  *[[2:50:26](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10226s)]*
 
 > <sup>[41](/bible/deuteronomy/32#v41)</sup> If I whet my glittering sword, and mine hand take hold on judgment; I will render vengeance to mine enemies, and will reward them that hate me.
 
@@ -637,7 +637,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - from the beginning of revenges upon the enemy: So when he gets vengeance against our enemies, he's gonna kill a lot of our own people.
 
 
-**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[2:51:18](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10278s)]*
+**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[2:52:06](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10326s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
@@ -656,7 +656,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - and gather together the dispersed of Judah from the four corners of the earth: That's what it means by when it calls us nations.
 
 
-**[Deuteronomy 32:43](/bible/deuteronomy/32#v43)**  *[[2:52:59](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10379s)]*
+**[Deuteronomy 32:43](/bible/deuteronomy/32#v43)**  *[[2:53:22](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10402s)]*
 
 > <sup>[43](/bible/deuteronomy/32#v43)</sup> Rejoice, O ye nations, with his people: for he will avenge the blood of his servants, and will render vengeance to his adversaries, and will be merciful unto his land, and to his people.
 
@@ -667,9 +667,9 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 - and will be merciful unto his land, and to his people: It's only going to be merciful to his land and his people.
 
 
-*[[2:53:45](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10425s)]* **In The News: A protester: "You got people all races spraying on buildings talk about black lives matter, that ain't even us."** — That's why our forefathers in Ezra chapter four, that's why he said not to join with the other races. Our people are so simple.
+*[[2:55:50](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10550s)]* **In The News: A protester: "You got people all races spraying on buildings talk about black lives matter, that ain't even us."** — That's why our forefathers in Ezra chapter four, that's why he said not to join with the other races. Our people are so simple.
 
-**[Ezra 4:2-4](/bible/ezra/4#v2)**  *[[2:56:43](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10603s)]*
+**[Ezra 4:2-4](/bible/ezra/4#v2)**  *[[2:57:23](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10643s)]*
 
 > <sup>[2](/bible/ezra/4#v2)</sup> Then they came to Zerubbabel, and to the chief of the fathers, and said unto them, Let us build with you: for we seek your God, as ye do; and we do sacrifice unto him since the days of Esar–haddon king of Assur, which brought us up hither.
 
@@ -686,7 +686,7 @@ Reading from A Stokely Carmichael quote, shown on screen  *[[1:25:38](https://ww
 
 ## In Closing
 
-*[[2:59:54](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10794s)]* Brothers, you only supposed to actually talking to one sister at a time, because what you're doing is you're leading sisters on. You talk to the sister, that's fine, but you don't go and talk to two, three, four sisters at the same time. And you not allow a sister you talking to to talk to two different men at the same time. So don't do that. That's evil.
+*[[3:00:27](https://www.youtube.com/watch?v=Adk5GEXCYtM&t=10827s)]* Brothers, you only supposed to actually talking to one sister at a time, because what you're doing is you're leading sisters on. You talk to the sister, that's fine, but you don't go and talk to two, three, four sisters at the same time. And you not allow a sister you talking to to talk to two different men at the same time. So don't do that. That's evil.
 
 ---
 

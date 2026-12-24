@@ -21,16 +21,16 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## Scriptures Opened
 
-*[[2:00](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=120s)]* Stop going on creating your own madness. This is what the class is about. Brothers will create a doctrine. How many of you got drawers on in here? Your drawers fit tight? Hold up, it's elastic in there. It's not a hundred percent. Going too far to the left, going too far to the right.
+*[[2:10](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=130s)]* Stop going on creating your own madness. This is what the class is about. Brothers will create a doctrine. How many of you got drawers on in here? Your drawers fit tight? Hold up, it's elastic in there. It's not a hundred percent. Going too far to the left, going too far to the right.
 
-**[Sirach 4:22](/bible/sirach/4#v22)**  *[[2:00](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=120s)]*
+**[Sirach 4:22](/bible/sirach/4#v22)**  *[[3:07](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=187s)]*
 
 > <sup>[22](/bible/sirach/4#v22)</sup> Accept no person against thy soul, and let not the reverence of any man cause thee to fall.
 
 - Let not the reverence of any man cause thee to fall: The first school that we left, some of us left out of, we love those brothers immensely. We had to bounce, although we love them with all our heart, okay, because we will not allow our reverence for man to cause us to sin.
 
 
-**[Sirach 4:27](/bible/sirach/4#v27)**  *[[3:14](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=194s)]*
+**[Sirach 4:27](/bible/sirach/4#v27)**  *[[3:54](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=234s)]*
 
 > <sup>[27](/bible/sirach/4#v27)</sup> Make not thyself an underling to a foolish man; neither accept the person of the mighty.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Make not thyself an underling to a foolish man: You get some dumb brothers out there who put burdens on you and say, oh, you got elastic in your socks and your underwear, you have to leave the congregation. You big dummy, shut up. Read your labels. Just walk through the congregation reading labels? Stop that. That's some evil stuff right there.
 
 
-**[1 Corinthians 5:11](/bible/1-corinthians/5#v11)**  *[[5:20](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=320s)]*
+**[1 Corinthians 5:11](/bible/1-corinthians/5#v11)**  *[[6:05](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=365s)]*
 
 > <sup>[11](/bible/1-corinthians/5#v11)</sup> But now I have written unto you not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.
 
@@ -52,9 +52,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - With such an one no not to eat: So this is the guidelines of why we're to put someone out of the congregation.
 
 
-*[[7:05](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=425s)]* Now some of you in here have jobs where some of you are working on the Sabbath. Most of us don't, but I know some of us in here do. Oh, you can't get the Sabbath off, you're gonna die, you cannot get eternal life. Really? Is that right? So what we're gonna do now is examine our forefathers, and we're gonna see how the Lord dealt with them. Now listen, I want you to listen good: this class is not saying giving anyone license to sin. It is not. In situations beyond your control, that's what we're talking about. Because if you work for yourself, can you get every Sabbath off? Now if you choose not to, you chose to break that law.
+*[[6:55](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=415s)]* Now some of you in here have jobs where some of you are working on the Sabbath. Most of us don't, but I know some of us in here do. Oh, you can't get the Sabbath off, you're gonna die, you cannot get eternal life. Really? Is that right? So what we're gonna do now is examine our forefathers, and we're gonna see how the Lord dealt with them. Now listen, I want you to listen good: this class is not saying giving anyone license to sin. It is not. In situations beyond your control, that's what we're talking about. Because if you work for yourself, can you get every Sabbath off? Now if you choose not to, you chose to break that law.
 
-**[Genesis 41:14](/bible/genesis/41#v14)**  *[[9:00](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=540s)]*
+**[Genesis 41:14](/bible/genesis/41#v14)**  *[[8:56](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=536s)]*
 
 > <sup>[14](/bible/genesis/41#v14)</sup> Then Pharaoh sent and called Joseph, and they brought him hastily out of the dungeon: and he shaved himself, and changed his raiment, and came in unto Pharaoh.
 
@@ -63,9 +63,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And he shaved himself: Joseph, you go before Pharaoh, you in jail, Pharaoh wants to speak with you.
 
 
-*[[10:01](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=601s)]* I'm just touching a beard again. Some of you have corporate jobs where some corporations will allow you to have beards.
+*[[10:39](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=639s)]* I'm just touching a beard again. Some of you have corporate jobs where some corporations will allow you to have beards.
 
-**[2 Samuel 10:4-5](/bible/2-samuel/10#v4)**  *[[11:01](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=661s)]*
+**[2 Samuel 10:4-5](/bible/2-samuel/10#v4)**  *[[11:32](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=692s)]*
 
 > <sup>[4](/bible/2-samuel/10#v4)</sup> Wherefore Hanun took David’s servants, and shaved off the one half of their beards, and cut off their garments in the middle, even to their buttocks, and sent them away.
 >
@@ -74,11 +74,11 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Tarry at Jericho until your beards be grown, and then return: So these are things that I was showing you.
 
 
-*[[11:55](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=715s)]* The next thing: some of you have dress codes on your job. There's some sisters I've known that, when they repented, they were correctional officers, some were police officers, some are in the medical field and they wear scrubs. Now those occupations that they're in, thinking they could try to fight that, guess what, that is their fight. That is not your fight. Because you get an idiot brother that says you've got to quit your job. Don't listen to an idiot brother. There's a lot of them out here who will take power over your life, and then when things fall apart they'll step back. There's a lot of idiots among us who tell you quit, and when you quit and things go bad, you're looking at me like I'm the devil.
+*[[12:17](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=737s)]* The next thing: some of you have dress codes on your job. There's some sisters I've known that, when they repented, they were correctional officers, some were police officers, some are in the medical field and they wear scrubs. Now those occupations that they're in, thinking they could try to fight that, guess what, that is their fight. That is not your fight. Because you get an idiot brother that says you've got to quit your job. Don't listen to an idiot brother. There's a lot of them out here who will take power over your life, and then when things fall apart they'll step back. There's a lot of idiots among us who tell you quit, and when you quit and things go bad, you're looking at me like I'm the devil.
 
-*[[14:44](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=884s)]* When you go back during the ancient times, the women will often expose at the tops. You could see their top, their belly. That's how they dress, and it would have gorgeous apparel around the hair and all around, and the bottom was covered with a sheer fabric. Now let's talk about Esther. You don't know nothing, you don't know what you're talking about. Esther was queen of Persia, the East Indies.
+*[[14:34](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=874s)]* When you go back during the ancient times, the women will often expose at the tops. You could see their top, their belly. That's how they dress, and it would have gorgeous apparel around the hair and all around, and the bottom was covered with a sheer fabric. Now let's talk about Esther. You don't know nothing, you don't know what you're talking about. Esther was queen of Persia, the East Indies.
 
-**[Esther (Greek) 14:16](/bible/esther-greek/14#v16)**  *[[14:44](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=884s)]*
+**[Esther (Greek) 14:16](/bible/esther-greek/14#v16)**  *[[15:16](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=916s)]*
 
 > <sup>[16](/bible/esther-greek/14#v16)</sup> Thou knowest my necessity: for I abhor the sign of my high estate, which is upon mine head in the days wherein I shew myself, and that I abhor it as a menstruous rag, and that I wear it not when I am private by myself,
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And that I wear it not when I am private by myself: That's the key I want y'all to see. Esther was not the devil. Esther was used to do what? Save Israel. That's cuz you don't know nothing. You've been following idiots all your lives.
 
 
-**[Esther 1:9-19](/bible/esther/1#v9)**  *[[16:31](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=991s)]*
+**[Esther 1:9-19](/bible/esther/1#v9)**  *[[16:57](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1017s)]*
 
 > <sup>[9](/bible/esther/1#v9)</sup> Also Vashti the queen made a feast for the women in the royal house which belonged to king Ahasuerus.
 >
@@ -120,9 +120,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 *[[20:13](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1213s)]* She's in a position to help you, and the Lord put in that position. Somebody gets stupid: so you're saying it's okay to be a stripper? Wait, nobody talked about that. We're talking about legitimate jobs. But that's not for you to say, quit today. Shut up, shut up, mind your business, and you take care of your own job. So when y'all read the Bible, look at the cultures, to give you a better understanding of what you're looking at and reading about.
 
-*[[22:38](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1358s)]* That brother or sister, that's their personal fight. Our job is to help you, give you the paperwork to help fight. We can help you but so much, but it's gonna be ultimately, the decision is yours. When I worked at that company fifteen years ago, a security company, they would not give me Sabbath. Until this lawsuit went through, I had to abide. But then I started getting sick every Sabbath. But that was my fight. That was my fight.
+*[[23:00](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1380s)]* That brother or sister, that's their personal fight. Our job is to help you, give you the paperwork to help fight. We can help you but so much, but it's gonna be ultimately, the decision is yours. When I worked at that company fifteen years ago, a security company, they would not give me Sabbath. Until this lawsuit went through, I had to abide. But then I started getting sick every Sabbath. But that was my fight. That was my fight.
 
-**[1 Maccabees 2:34-41](/bible/1-maccabees/2#v34)**  *[[23:33](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1413s)]*
+**[1 Maccabees 2:34-41](/bible/1-maccabees/2#v34)**  *[[24:15](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1455s)]*
 
 > <sup>[34](/bible/1-maccabees/2#v34)</sup> But they said, We will not come forth, neither will we do the king’s commandment, to profane the sabbath day.
 >
@@ -147,9 +147,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - At that time therefore they decreed: So now when they had that counsel, Mattathias and his men said, listen, yes, the law says we shouldn't do this. So they made a decree amongst themselves.
 
 
-*[[27:07](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1627s)]* Like I said, these scriptures we went over, Genesis 41 about Joseph shaving himself, Esther, Maccabees fighting on a Sabbath: these things are not here to justify sinning or breaking God's laws. They are written here to show us what? God had mercy upon our people. That's it.
+*[[27:03](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1623s)]* Like I said, these scriptures we went over, Genesis 41 about Joseph shaving himself, Esther, Maccabees fighting on a Sabbath: these things are not here to justify sinning or breaking God's laws. They are written here to show us what? God had mercy upon our people. That's it.
 
-**[Luke 1:72-74](/bible/luke/1#v72)**  *[[28:02](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1682s)]*
+**[Luke 1:72-74](/bible/luke/1#v72)**  *[[28:59](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1739s)]*
 
 > <sup>[72](/bible/luke/1#v72)</sup> To perform the mercy promised to our fathers, and to remember his holy covenant;
 >
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Might serve him without fear: Let me give you an example of that. You ask your boss, can you have Passover, seven days? You want the seven days off. Your boss says no, I'm not giving you seven days, I might give you two, but you're not getting all seven. That's fear. We're gonna read about that in the Book of Daniel. You want certain days off to serve the Lord, and you got to go to your enemies and beg and plead for the day, unless you work for yourself. Most of us in here do not work for ourselves. I wish we can.
 
 
-**[Sirach 15:19-20](/bible/sirach/15#v19)**  *[[31:11](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1871s)]*
+**[Sirach 15:19-20](/bible/sirach/15#v19)**  *[[31:42](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1902s)]*
 
 > <sup>[19](/bible/sirach/15#v19)</sup> And his eyes are upon them that fear him, and he knoweth every work of man.
 >
@@ -169,9 +169,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Neither hath he given any man licence to sin: He has not given any man license to sin. Showing you that in this walk he has not given us license to sin, but you may be in a situation where you are breaking God's law because it's a job you might have. That's the cross you have to bear.
 
 
-*[[32:16](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1936s)]* Now we always tell you, when you go for a job or something, you tell them first and foremost. Now you're gonna tell them what days you are available. You're available six days a week except this Saturday. You gotta sell yourself on that thing. See, that's your problem: you think too much.
+*[[32:34](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1954s)]* Now we always tell you, when you go for a job or something, you tell them first and foremost. Now you're gonna tell them what days you are available. You're available six days a week except this Saturday. You gotta sell yourself on that thing. See, that's your problem: you think too much.
 
-**[Baruch 3:8](/bible/baruch/3#v8)**  *[[33:08](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=1988s)]*
+**[Baruch 3:8](/bible/baruch/3#v8)**  *[[33:33](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2013s)]*
 
 > <sup>[8](/bible/baruch/3#v8)</sup> Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 *[[33:58](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2038s)]* Let's look at what our forefathers Daniel did. Joseph was in the Egyptian captivity; he was second in command, right? Then you had Nehemiah, was the king's cupbearer. Then you had Zerubbabel, was the king's bodyguard. You mean none of those kings needed them on a Sabbath? What do you think would happen if they called and they did not go? I need you to think. Use your brain. For all those things are written for learning. Today, don't be stupid, judgmental or condemning. Our job is to teach the law, and we should teach it in the spirit of Christ, understanding where mercy and grace comes in.
 
-**[Daniel 1:3-4](/bible/daniel/1#v3)**  *[[34:58](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2098s)]*
+**[Daniel 1:3-4](/bible/daniel/1#v3)**  *[[35:38](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2138s)]*
 
 > <sup>[3](/bible/daniel/1#v3)</sup> And the king spake unto Ashpenaz the master of his eunuchs, that he should bring certain of the children of Israel, and of the king’s seed, and of the princes;
 
@@ -197,7 +197,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 *[[39:53](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2393s)]* There's a movie called The Spook Who Sat by the Door. It's very inexpensive, but it's good. That goes for any job or schooling you have: bring it on at home and teach the rest of us. He was going to get all that information and all that for the purpose of going back to his people. That's what the whole point is. And that's what you read in the scriptures about Joseph, Mordecai, Nehemiah, Esther: they used their blessings and wisdom to benefit the nation of Israel.
 
-**[Daniel 1:5-13](/bible/daniel/1#v5)**  *[[42:30](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2550s)]*
+**[Daniel 1:5-13](/bible/daniel/1#v5)**  *[[43:09](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2589s)]*
 
 > <sup>[5](/bible/daniel/1#v5)</sup> And the king appointed them a daily provision of the king’s meat, and of the wine which he drank: so nourishing them three years, that at the end thereof they might stand before the king.
 
@@ -234,18 +234,18 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And the countenance of the children that eat of the portion of the king's meat: Look our faces, and compare us to them.
 
 
-*[[49:44](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=2984s)]* Once you get in and you show them how good you are with the particular job, you can go in there and ask them for certain things. But now you got the power to negotiate.
+*[[50:14](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3014s)]* Once you get in and you show them how good you are with the particular job, you can go in there and ask them for certain things. But now you got the power to negotiate.
 
-**[Ezra 7:6](/bible/ezra/7#v6)**  *[[50:31](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3031s)]*
+**[Ezra 7:6](/bible/ezra/7#v6)**  *[[51:21](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3081s)]*
 
 > <sup>[6](/bible/ezra/7#v6)</sup> This Ezra went up from Babylon; and he was a ready scribe in the law of Moses, which the Lord God of Israel had given: and the king granted him all his request, according to the hand of the Lord his God upon him.
 
 - According to the hand of the Lord his God upon him: So the Most High was going with Ezra.
 
 
-*[[51:43](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3103s)]* Nehemiah was the king's cupbearer, remember? Any time the king wanted a cup of water or wine, Nehemiah's job was to bring it.
+*[[51:59](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3119s)]* Nehemiah was the king's cupbearer, remember? Any time the king wanted a cup of water or wine, Nehemiah's job was to bring it.
 
-**[Nehemiah 2:4-6](/bible/nehemiah/2#v4)**  *[[51:43](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3103s)]*
+**[Nehemiah 2:4-6](/bible/nehemiah/2#v4)**  *[[52:28](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3148s)]*
 
 > <sup>[4](/bible/nehemiah/2#v4)</sup> Then the king said unto me, For what dost thou make request? So I prayed to the God of heaven.
 
@@ -275,7 +275,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Then this Daniel was preferred above the presidents and princes: A lot of you twisted in your mind like they were serving their enemies, because Babylon was not their friends. Babylon destroyed our people.
 
 
-**[Daniel 2:49](/bible/daniel/2#v49)**  *[[1:04:16](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3856s)]*
+**[Daniel 2:49](/bible/daniel/2#v49)**  *[[1:05:54](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=3954s)]*
 
 > <sup>[49](/bible/daniel/2#v49)</sup> Then Daniel requested of the king, and he set Shadrach, Meshach, and Abed–nego, over the affairs of the province of Babylon: but Daniel sat in the gate of the king.
 
@@ -284,14 +284,14 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And he set Shadrach, Meshach, and Abed-nego, over the affairs of the province of Babylon: So Daniel needed help. He said, well, I got some trusted brothers that get down with me. So that's how we gotta be in this kingdom. This is how we have to roll. We get someplace, let's see who we can bring up. And you brothers, when you get brought up, don't be messin' up the next brother. But you better watch a, he'll destroy it.
 
 
-**[1 Peter 2:17](/bible/1-peter/2#v17)**  *[[1:07:30](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4050s)]*
+**[1 Peter 2:17](/bible/1-peter/2#v17)**  *[[1:08:25](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4105s)]*
 
 > <sup>[17](/bible/1-peter/2#v17)</sup> Honour all men. Love the brotherhood. Fear God. Honour the king.
 
 - Honour the king: He didn't say cut his head off. Honor the king. We're not plotting to overthrow. Some of you might have come from those black revolutionary groups: go gather weapons, and we go overthrown. No, no, no. They knew how to be wise in this captivity. They knew how to operate. They were very cunning. We got to be that same way.
 
 
-**[1 Peter 2:13-15](/bible/1-peter/2#v13)**  *[[1:10:34](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4234s)]*
+**[1 Peter 2:13-15](/bible/1-peter/2#v13)**  *[[1:11:01](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4261s)]*
 
 > <sup>[13](/bible/1-peter/2#v13)</sup> Submit yourselves to every ordinance of man for the Lord’s sake: whether it be to the king, as supreme;
 
@@ -306,7 +306,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - That with well doing ye may put to silence the ignorance of foolish men: Shut the hell up. So all this learning is the benefit the nation of Israel. Because if we also acted crazy out here on the streets, we all get locked up in jail. Who are we gonna benefit? Nobody. Let's teach the word according as it is written. What the Pontius Pilate say about Christ? That there was no evil found.
 
 
-**[Luke 22:36](/bible/luke/22#v36)**  *[[1:15:47](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4547s)]*
+**[Luke 22:36](/bible/luke/22#v36)**  *[[1:15:59](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4559s)]*
 
 > <sup>[36](/bible/luke/22#v36)</sup> Then said he unto them, But now, he that hath a purse, let him take it, and likewise his scrip: and he that hath no sword, let him sell his garment, and buy one.
 
@@ -315,9 +315,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - He that hath no sword, let him sell his garment, and buy one: So now my brother reads that from another camp and begins to teach you. What is the stipulation? I'm only talking about this country here. The weapon we're talking about, a gun. Now you got arrested for having a loaded firearm. You want to get it done, you get a gun, but make sure you got papers on that gun. That's what we say. Don't be buying a gun off the street with a serial number scratched, or that's a felony, you in trouble. So just use wisdom.
 
 
-*[[1:18:33](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4713s)]* Oh, we can sin, it's okay? That is not the message. That is not the message.
+*[[1:19:28](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4768s)]* Oh, we can sin, it's okay? That is not the message. That is not the message.
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[1:18:33](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4713s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[1:20:04](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4804s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - There shall they rehearse the righteous acts of the Lord: That's the point. We're rehearsing for the big day when Christ returns. If you're not rehearsing, when that day comes you will be messed up, like in a play. They rehearse, they rehearse, then comes opening night. So now here we are in America. We must rehearse God's laws. Why? Because opening night is soon to come, when we're in the wilderness. We must be prepared. So do what this Bible says a hundred percent. He says he's gonna rule over us with a rod of iron. He ain't gonna play with us.
 
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[1:22:14](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4934s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[1:22:42](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=4962s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
@@ -337,23 +337,23 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Work out your own salvation with fear and trembling: That's what I wanted you to read and understand. You have a job, try your best to keep the commandments of the Most High. Rehearse the righteous acts. Don't get it twisted as to what we're saying. If your job is no good for you to keep this walk, there may be a better one for you. You gotta spend time looking for another occupation, another profession, another job that's gonna help benefit you and your people in this captivity. I'm not gonna tell you jump, quit right now, and now you can't feed yourself, you got no place to live. That's just stupid. So take your time and work it out.
 
 
-**[Hebrews 10:26-27](/bible/hebrews/10#v26)**  *[[1:23:59](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5039s)]*
+**[Hebrews 10:26-27](/bible/hebrews/10#v26)**  *[[1:24:31](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5071s)]*
 
 > <sup>[26](/bible/hebrews/10#v26)</sup> For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins,
 >
 > <sup>[27](/bible/hebrews/10#v27)</sup> But a certain fearful looking for of judgment and fiery indignation, which shall devour the adversaries.
 
 
-*[[1:25:39](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5139s)]* When we counsel brothers, don't ask me to tell you what to do. I'm gonna give you the scriptures. You want somebody to tell me what to do? No, you grow up. You're coming up in this truth to be a man of the Lord. Learn to make a decision.
+*[[1:26:28](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5188s)]* When we counsel brothers, don't ask me to tell you what to do. I'm gonna give you the scriptures. You want somebody to tell me what to do? No, you grow up. You're coming up in this truth to be a man of the Lord. Learn to make a decision.
 
-**[Romans 6:1](/bible/romans/6#v1)**  *[[1:27:29](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5249s)]*
+**[Romans 6:1](/bible/romans/6#v1)**  *[[1:27:40](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5260s)]*
 
 > <sup>[1](/bible/romans/6#v1)</sup> What shall we say then? Shall we continue in sin, that grace may abound?
 
 - Shall we continue in sin, that grace may abound?: Don't come in here with that Christian mindset of grace, grace, grace. That's Christianity, and this is what Paul addressed. Should we just look for reasons to break God's commandments and say grace, grace, grace? Paul says no, don't do that, that's evil. Because that's not what we said.
 
 
-**[Galatians 2:17-18](/bible/galatians/2#v17)**  *[[1:28:17](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5297s)]*
+**[Galatians 2:17-18](/bible/galatians/2#v17)**  *[[1:29:07](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5347s)]*
 
 > <sup>[17](/bible/galatians/2#v17)</sup> But if, while we seek to be justified by Christ, we ourselves also are found sinners, is therefore Christ the minister of sin? God forbid.
 
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - I make myself a transgressor: So if you build again the things you destroyed, homosexuality, adultery, lesbianism, alcohol, you destroyed those things, but if you start to build them again, I'm gonna go right back to that stuff. It says if I build again the things which I destroyed, I make myself a what? A transgressor. To build again the things that you destroy: you kill those things within you.
 
 
-**[Luke 14:16-21](/bible/luke/14#v16)**  *[[1:32:21](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5541s)]*
+**[Luke 14:16-21](/bible/luke/14#v16)**  *[[1:32:47](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5567s)]*
 
 > <sup>[16](/bible/luke/14#v16)</sup> Then said he unto him, A certain man made a great supper, and bade many:
 >
@@ -385,7 +385,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Then the master of the house being angry: God hates excuses. Brother ask you to do something here, there's an excuse. We on the street teaching people to repent, and they make excuses.
 
 
-**[Acts 13:45-46](/bible/acts/13#v45)**  *[[1:34:20](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5660s)]*
+**[Acts 13:45-46](/bible/acts/13#v45)**  *[[1:35:05](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5705s)]*
 
 > <sup>[45](/bible/acts/13#v45)</sup> But when the Jews saw the multitudes, they were filled with envy, and spake against those things which were spoken by Paul, contradicting and blaspheming.
 >
@@ -396,7 +396,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Lo, we turn to the Gentiles: Which is Ephraim. That's what happened. Y'all understand that?
 
 
-**[Luke 14:22-24](/bible/luke/14#v22)**  *[[1:35:20](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5720s)]*
+**[Luke 14:22-24](/bible/luke/14#v22)**  *[[1:36:10](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5770s)]*
 
 > <sup>[22](/bible/luke/14#v22)</sup> And the servant said, Lord, it is done as thou hast commanded, and yet there is room.
 >
@@ -413,7 +413,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And compel them to come in: How do we compel them to come in?
 
 
-**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:36:57](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5817s)]*
+**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:37:56](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5876s)]*
 
 > <sup>[1](/bible/isaiah/58#v1)</sup> Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins.
 
@@ -424,7 +424,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And the house of Jacob their sins: We gotta show all Israel their sins.
 
 
-**[Matthew 21:28-31](/bible/matthew/21#v28)**  *[[1:38:11](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5891s)]*
+**[Matthew 21:28-31](/bible/matthew/21#v28)**  *[[1:38:39](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=5919s)]*
 
 > <sup>[28](/bible/matthew/21#v28)</sup> But what think ye? A certain man had two sons; and he came to the first, and said, Son, go work to day in my vineyard.
 >
@@ -441,16 +441,16 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 *[[1:42:32](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6152s)]* **In The News: A CNN Money report: Wachovia apologizes for its ties to slavery** — They're going to pay for all the evil they have.
 
-*[[1:43:36](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6216s)]* Remember, what did Daniel and them see when Babylon came to Jerusalem? Destruction of his people, destruction of the temple, the slaughter of his people. You don't know what's going on in these men's mind. They saw many of their people enslaved and slaughtered, put to death, their mothers, their fathers, and still deal right. That's where we're at today. Knowing all that, you still have to be able to conduct yourself in his wicked society.
+*[[1:44:31](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6271s)]* Remember, what did Daniel and them see when Babylon came to Jerusalem? Destruction of his people, destruction of the temple, the slaughter of his people. You don't know what's going on in these men's mind. They saw many of their people enslaved and slaughtered, put to death, their mothers, their fathers, and still deal right. That's where we're at today. Knowing all that, you still have to be able to conduct yourself in his wicked society.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:45:33](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6333s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:45:46](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6346s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
 - Surely oppression maketh a wise man mad: That's us. We mad, because we know the history. We know what is transpired. And guess what, they're still doing it today and keeping it secret.
 
 
-**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[1:46:21](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6381s)]*
+**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[1:46:33](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6393s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
@@ -459,7 +459,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Their rejoicing was as to devour the poor secretly: Their rejoicing was to devour the poor what? Secretly. That's what we just saw about the experiments. I want all y'all to understand the evil that this country perpetuates. That don't mean you go deaf, dumb and blind to this truth. We gotta bring this truth out.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:47:14](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6434s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:47:44](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6464s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -476,11 +476,11 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - So they oppress a man and his house, even a man and his heritage: He changed our names and he became us. You know, the and, blacks and African-Americans, Latinos. That's what they did. That's what it means: they oppress a man and his heritage. That's what they did. That's a Bible prophecy. You ain't gonna read that in the Quran.
 
 
-*[[1:48:53](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6533s)]* So knowing all this, we still have to be wise as a serpent, harmless as a dove. When you understand it, you really want to go and hurt somebody, but you can't. You think Christ wanted to destroy Rome at that time? But it was not time.
+*[[1:49:32](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6572s)]* So knowing all this, we still have to be wise as a serpent, harmless as a dove. When you understand it, you really want to go and hurt somebody, but you can't. You think Christ wanted to destroy Rome at that time? But it was not time.
 
-*[[1:52:28](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6748s)]* **The purpose of discipline** — It keeps you from going off of the path. If these brothers would have went out and did something crazy, then you cannot get that end result. So he will endure all of it. Discipline causes you to focus on the mission. When you get in a position of authority, then you get to a position of advantage, then you take off his head.
+*[[1:53:05](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6785s)]* **The purpose of discipline** — It keeps you from going off of the path. If these brothers would have went out and did something crazy, then you cannot get that end result. So he will endure all of it. Discipline causes you to focus on the mission. When you get in a position of authority, then you get to a position of advantage, then you take off his head.
 
-**[2 Esdras 11:40-42](/bible/2-esdras/11#v40)**  *[[1:54:53](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6893s)]*
+**[2 Esdras 11:40-42](/bible/2-esdras/11#v40)**  *[[1:55:01](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=6901s)]*
 
 > <sup>[40](/bible/2-esdras/11#v40)</sup> And the fourth came, and overcame all the beasts that were past, and had power over the world with great fearfulness, and over the whole compass of the earth with much wicked oppression; and so long time dwelt he upon the earth with deceit.
 
@@ -503,7 +503,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And hast cast down the walls of such as did thee no harm: God is letting the Israelites know, listen, I got this covered, but I'm making you aware, because a lot of you are in love with your slave masters.
 
 
-**[Deuteronomy 33:24-25](/bible/deuteronomy/33#v24)**  *[[1:57:44](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=7064s)]*
+**[Deuteronomy 33:24-25](/bible/deuteronomy/33#v24)**  *[[1:57:51](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=7071s)]*
 
 > <sup>[24](/bible/deuteronomy/33#v24)</sup> And of Asher he said, Let Asher be blessed with children; let him be acceptable to his brethren, and let him dip his foot in oil.
 
@@ -518,7 +518,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And as thy days, so shall thy strength be: So God is saying that Asher shall be a strong tribe.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[2:00:29](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=7229s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[2:00:34](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=7234s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -536,7 +536,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## In Closing
 
-*[[2:01:21](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=7281s)]* That means we go on conquer them with Christ's return. We will destroy all nations.
+*[[2:01:24](https://www.youtube.com/watch?v=3hA-iEyNT1E&t=7284s)]* That means we go on conquer them with Christ's return. We will destroy all nations.
 
 ---
 

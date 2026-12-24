@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 
 ## Introduction
 
-*[[7:08](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=428s)]* Shalom family, Most High in Christ bless you all, happy Sabbath. For those that are listening online, IUIC, also, in Christ bless you all. It's good to be here in Atlanta. Today's class is entitled Fall in Love and Live Forever. Love is conditional. All right, let's begin in the book of Proverbs chapter 8.
+*[[7:17](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=437s)]* Shalom family, Most High in Christ bless you all, happy Sabbath. For those that are listening online, IUIC, also, in Christ bless you all. It's good to be here in Atlanta. Today's class is entitled Fall in Love and Live Forever. Love is conditional. All right, let's begin in the book of Proverbs chapter 8.
 
 ## Scriptures Opened
 
-**[Proverbs 8:17](/bible/proverbs/8#v17)**  *[[8:13](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=493s)]*
+**[Proverbs 8:17](/bible/proverbs/8#v17)**  *[[8:36](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=516s)]*
 
 > <sup>[17](/bible/proverbs/8#v17)</sup> I love them that love me; and those that seek me early shall find me.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - We want to be that one that seek him early, and then we find him.
 
 
-**[Romans 8:28](/bible/romans/8#v28)**  *[[10:23](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=623s)]*
+**[Romans 8:28](/bible/romans/8#v28)**  *[[11:15](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=675s)]*
 
 > <sup>[28](/bible/romans/8#v28)</sup> And we know that all things work together for good to them that love God, to them who are the called according to his purpose.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - to them who are the called according to his purpose: It's to them that are called. So for us that are repented, we've been called of God. And he says if you love me, I'm gonna love you back. He said everything's gonna work good for you, but you better seek me early. We better be so in love with God and his wisdom, because it doesn't fare well the other way.
 
 
-**[Proverbs 8:18-21](/bible/proverbs/8#v18)**  *[[12:30](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=750s)]*
+**[Proverbs 8:18-21](/bible/proverbs/8#v18)**  *[[13:00](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=780s)]*
 
 > <sup>[18](/bible/proverbs/8#v18)</sup> Riches and honour are with me; yea, durable riches and righteousness.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - and I will fill their treasures: And he said I'm going to fill your treasures. But this is the kingdom; that's the durable riches. This is kingdom; don't fool yourself and think this is on this side. So it will behoove you to fall in love with wisdom, fall in love with God, love everything about it. Let him become the apple of your eye, because he said I'm gonna give you something good in return. We're here in Babylon, but he's still merciful.
 
 
-**[Sirach 19:18-20](/bible/sirach/19#v18)**  *[[17:30](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1050s)]*
+**[Sirach 19:18-20](/bible/sirach/19#v18)**  *[[18:40](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1120s)]*
 
 > <sup>[18](/bible/sirach/19#v18)</sup> The fear of the Lord is the first step to be accepted of him, and wisdom obtaineth his love.
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - and the knowledge of his omnipotency: Omnipotence: the quality of having unlimited or very great power. Okay, unlimited power. So serving him, loving him, what he said he's going to give you, he can do it. It ain't nothing for him to do it, because he's all powerful.
 
 
-**[Exodus 20:5-6](/bible/exodus/20#v5)**  *[[23:32](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1412s)]*
+**[Exodus 20:5-6](/bible/exodus/20#v5)**  *[[24:32](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1472s)]*
 
 > <sup>[5](/bible/exodus/20#v5)</sup> Thou shalt not bow down thyself to them, nor serve them: for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me;
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - and keep my commandments: You see that commandment again? That's that key right there, those laws. So in relationships, in loving relationships, there are stipulations. No woman in here can love their husband the way you want to love him; you have to love him the way he prescribes he wants to be loved. And men, you have to learn how to love your wife also. That's how relationships work. So here's the trade-off again: you love God, God love you.
 
 
-**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[29:04](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1744s)]*
+**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[30:00](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1800s)]*
 
 > <sup>[1](/bible/proverbs/7#v1)</sup> My son, keep my words, and lay up my commandments with thee.
 
@@ -109,14 +109,14 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - and my law as the apple of thine eye: Let my laws be the apple of thy eye. Let my laws twinkle in your eye, like you just love it, it's so important to you. He's asking you: keep my commandments and let my wisdom, my laws, be important to you.
 
 
-**[Psalms 17:8](/bible/psalms/17#v8)**  *[[31:08](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1868s)]*
+**[Psalms 17:8](/bible/psalms/17#v8)**  *[[31:49](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1909s)]*
 
 > <sup>[8](/bible/psalms/17#v8)</sup> Keep me as the apple of the eye, hide me under the shadow of thy wings,
 
 - Keep me as the apple of the eye, hide me under the shadow of thy wings: So we asking God to keep us as the apple of his eye and hide us under the shadow of him. Well, he said I love them that love me. If my law is the apple of your eye, you can ask me to be the apple of your eye, and we good. God is a fair God, he's just, and I keep on telling you, the deal breaker is we stop loving him and loving his wisdom, and he don't have nothing to work with but judgment for us.
 
 
-**[Psalms 17:1-7](/bible/psalms/17#v1)**  *[[32:26](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1946s)]*
+**[Psalms 17:1-7](/bible/psalms/17#v1)**  *[[32:57](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=1977s)]*
 
 > <sup>[1](/bible/psalms/17#v1)</sup> Hear the right, O Lord, attend unto my cry, give ear unto my prayer, that goeth not out of feigned lips.
 
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - them which put their trust in thee from those that rise up against them: We trust in God. You know why? Because God is omnipotent, he's all-powerful; he can deliver you from your enemies. Like a husband to a wife: you're supposed to protect them.
 
 
-**[Proverbs 7:3-5](/bible/proverbs/7#v3)**  *[[37:25](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2245s)]*
+**[Proverbs 7:3-5](/bible/proverbs/7#v3)**  *[[38:07](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2287s)]*
 
 > <sup>[3](/bible/proverbs/7#v3)</sup> Bind them upon thy fingers, write them upon the table of thine heart.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - from the stranger which flattereth with her words: She's going to deceive you.
 
 
-**[Sirach 25:10-12](/bible/sirach/25#v10)**  *[[38:25](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2305s)]*
+**[Sirach 25:10-12](/bible/sirach/25#v10)**  *[[39:08](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2348s)]*
 
 > <sup>[10](/bible/sirach/25#v10)</sup> O how great is he that findeth wisdom! yet is there none above him that feareth the Lord.
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - and faith is the beginning of cleaving unto him: So guess what: you fear him, you fear his judgments, your faith is why you cleave on him. You have faith, is believe. You believe that there is a judgment for disobedience, and you believe there's a reward for loving him, and if you believe enough you're gonna do what? You're going to keep these commandments.
 
 
-**[Wisdom of Solomon 8:1-2](/bible/wisdom-of-solomon/8#v1)**  *[[45:22](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2722s)]*
+**[Wisdom of Solomon 8:1-2](/bible/wisdom-of-solomon/8#v1)**  *[[46:39](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2799s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/8#v1)</sup> Wisdom reacheth from one end to another mightily: and sweetly doth she order all things.
 
@@ -188,14 +188,14 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - I loved her, and sought her out from my youth: The one word I want out of this: love. I loved her from my youth. What did I start the class that will attach to youth? Early, right. We better seek him and his wisdom early.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[49:44](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2984s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[49:42](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=2982s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - I will go and return to my place, till they acknowledge their offence: You understand what the Lord said: I'm going to go and return to their place until they acknowledge the offense. When God turned his back on us, he said he went back to his place. He said I ain't defending you, you on your own on this one, buddy, you're gonna figure this out by yourself. That's called captivity for us. God said you have to acknowledge that you stop loving me.
 
 
-**[Jeremiah 17:1](/bible/jeremiah/17#v1)**  *[[53:14](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3194s)]*
+**[Jeremiah 17:1](/bible/jeremiah/17#v1)**  *[[53:30](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3210s)]*
 
 > <sup>[1](/bible/jeremiah/17#v1)</sup> The sin of Judah is written with a pen of iron, and with the point of a diamond: it is graven upon the table of their heart, and upon the horns of your altars;
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - and upon the horns of your altars: The horns of your altar is referring to your conscience. When you get a chance, read Leviticus 4, the whole chapter: it tells you about us touching the horn of the altar for forgiveness, or priest touching it for forgiveness. All sins are so etched in us, we don't have a conscience of repentance.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[54:59](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3299s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[55:10](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3310s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 - for ye have kindled a fire in mine anger: As long as you're disconnected from God, he's going to be angry.
 
 
-**[Sirach 17:11](/bible/sirach/17#v11)**  *[[56:03](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3363s)]*
+**[Sirach 17:11](/bible/sirach/17#v11)**  *[[56:16](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3376s)]*
 
 > <sup>[11](/bible/sirach/17#v11)</sup> Beside this he gave them knowledge, and the law of life for an heritage.
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "anger", "money", "the-law", "wisdom", "youth"]
 
 <div class="reading">
 
-Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3410s)]*
+Reading from Heritage, in the dictionary  *[[57:09](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3429s)]*
 
 > Heritage: property that is or may be inherited; an inheritance.
 
@@ -235,7 +235,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 </div>
 
 
-**[Sirach 17:8-11](/bible/sirach/17#v8)**  *[[1:02:19](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3739s)]*
+**[Sirach 17:8-11](/bible/sirach/17#v8)**  *[[1:02:44](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3764s)]*
 
 > <sup>[8](/bible/sirach/17#v8)</sup> He set his eye upon their hearts, that he might shew them the greatness of his works.
 
@@ -252,7 +252,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - Beside this he gave them knowledge, and the law of life for an heritage: Gave us the law of life, the source, for a heritage. We got an allotted portion. You know what that portion was? The earth. Out of all his creation, he gave us the whole earth. That's how much he loved us. And you know what, God still loves us, but he's punishing us, because if it wasn't for us, the Israelites, this earth wouldn't be here right now. But he's given us to buy time, to get our minds right and learn how to love him. He wants us to learn how to love him, just like you men want your wife: learn how to love me. You gotta love me the way I need you to love me, not the way you want to.
 
 
-**[Wisdom of Solomon 8:2-18](/bible/wisdom-of-solomon/8#v2)**  *[[1:04:59](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3899s)]*
+**[Wisdom of Solomon 8:2-18](/bible/wisdom-of-solomon/8#v2)**  *[[1:05:37](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=3937s)]*
 
 > <sup>[2](/bible/wisdom-of-solomon/8#v2)</sup> I loved her, and sought her out from my youth, I desired to make her my spouse, and I was a lover of her beauty.
 
@@ -333,7 +333,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - I went about seeking how to take her to me: So then that's what you do: you seek to figure out. If all these things come from wisdom, and in chapter 7 and 28, for God loveth none but him that dwelt with wisdom, then you're going to do what? Seek how to dwell with her. You're going to open this book, you're going to study, you're going to pray, and you're going to apply, because I want access to this. How do I prove that I love her? By applying these laws.
 
 
-**[Sirach 50:27-29](/bible/sirach/50#v27)**  *[[1:30:51](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=5451s)]*
+**[Sirach 50:27-29](/bible/sirach/50#v27)**  *[[1:31:10](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=5470s)]*
 
 > <sup>[27](/bible/sirach/50#v27)</sup> Jesus the son of Sirach of Jerusalem hath written in this book the instruction of understanding and knowledge, who out of his heart poured forth wisdom.
 
@@ -352,7 +352,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - for the light of the Lord leadeth him, who giveth wisdom to the godly: He give wisdom to who? The godly. God's light is going to lead you. God is going to turn on a light for you and say, look, here's my light, follow it. He's going to make it clear to you that I'm dealing with you. All you got to do is follow. Don't think; I got you, follow. He loves you. For whatever reason God loved us. He loved me because I was a sinner, and he said I'ma wake you up to know who you are, because it wasn't like I deserved it. And all I'm asking now for you to do is to love me back. That's a great trade-off. So I'm in love. I'm in love with wisdom.
 
 
-**[Sirach 38:24](/bible/sirach/38#v24)**  *[[1:37:38](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=5858s)]*
+**[Sirach 38:24](/bible/sirach/38#v24)**  *[[1:38:54](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=5934s)]*
 
 > <sup>[24](/bible/sirach/38#v24)</sup> The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.
 
@@ -363,14 +363,14 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - and he that hath little business shall become wise: Put that to a relationship: God is telling you, don't occupy yourself with a whole bunch of things, you better occupy yourself for me. Our focal point must be on God. He must be the apple of our eye; he has to be paramount in our lives. Once you access that with him, he says I'm going to give you all the other blessings that come along with this.
 
 
-**[Colossians 4:6](/bible/colossians/4#v6)**  *[[1:45:26](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=6326s)]*
+**[Colossians 4:6](/bible/colossians/4#v6)**  *[[1:45:30](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=6330s)]*
 
 > <sup>[6](/bible/colossians/4#v6)</sup> Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.
 
 - Let your speech be alway with grace, seasoned with salt: That salt is that wisdom, that you may know how you ought to answer every man. With wisdom, you have to input this wisdom into your mind by studying. Take this word in, so then when it's time for you to speak, what's going to come out of you is going to be God's word. You cannot counsel sisters or brothers if you ain't studied. I'll be hearing some people counsel, and I'm like, whoa, it ain't in the Bible. Why? Because they did not seasonate their speech with God's wisdom.
 
 
-**[Colossians 4:3-6](/bible/colossians/4#v3)**  *[[1:48:45](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=6525s)]*
+**[Colossians 4:3-6](/bible/colossians/4#v3)**  *[[1:49:39](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=6579s)]*
 
 > <sup>[3](/bible/colossians/4#v3)</sup> Withal praying also for us, that God would open unto us a door of utterance, to speak the mystery of Christ, for which I am also in bonds:
 
@@ -389,7 +389,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - that ye may know how ye ought to answer every man: That you know how to speak when you deal with every man. Some people don't got wisdom, and that's why when police pull them over they get locked up; they don't know how to deal, how to talk. If you got God's wisdom, as soon as you're dealing with situation, what's going through your mind? Scriptures. Get pulled over, you see the cop coming, you know how to deal with it: agree with your adversary while you're in the way. Yes officer, how can I help you? You know why I pulled you over? No sir, but I'm assuming you have a good reason. That's wisdom: you just know how to deal with them.
 
 
-**[1 Peter 3:15-16](/bible/1-peter/3#v15)**  *[[1:55:04](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=6904s)]*
+**[1 Peter 3:15-16](/bible/1-peter/3#v15)**  *[[1:55:28](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=6928s)]*
 
 > <sup>[15](/bible/1-peter/3#v15)</sup> But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:
 
@@ -400,14 +400,14 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - Having a good conscience: Because with God's wisdom is going to come what? The adversary. We understand, serving God is going to come the adversary, but we're going to know how to answer and how to operate, how to conduct ourselves, that we give good answer. I'm going to defend you and I'm going to put my words in your mouth, if you allow him to, and he's going to show you how to navigate around that.
 
 
-**[Psalms 119:42](/bible/psalms/119#v42)**  *[[1:57:13](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7033s)]*
+**[Psalms 119:42](/bible/psalms/119#v42)**  *[[1:57:46](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7066s)]*
 
 > <sup>[42](/bible/psalms/119#v42)</sup> So shall I have wherewith to answer him that reproacheth me: for I trust in thy word.
 
 - for I trust in thy word: I trust in what? In thy word.
 
 
-**[Psalms 119:46-48](/bible/psalms/119#v46)**  *[[1:58:33](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7113s)]*
+**[Psalms 119:46-48](/bible/psalms/119#v46)**  *[[1:58:35](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7115s)]*
 
 > <sup>[46](/bible/psalms/119#v46)</sup> I will speak of thy testimonies also before kings, and will not be ashamed.
 
@@ -424,7 +424,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - and I will meditate in thy statutes: My thought process will be to learn how to serve him better, how to be a better servant of him. That's when it says wisdom is come by the opportunity of leisure: you have to make time. So if you got time to spend an hour on social media and you don't have no time to study, well then that's your love. Don't ever say you don't have time, because we always find time. Our chief love will be the thing we spend time doing. So I don't care if he's watching Power, video games, basketball, rap, whatever you call it: if the Bible is secondary on that list or third on that list, then that's not your love. You love him little, he gonna love you back little.
 
 
-**[1 Timothy 4:12-16](/bible/1-timothy/4#v12)**  *[[2:00:27](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7227s)]*
+**[1 Timothy 4:12-16](/bible/1-timothy/4#v12)**  *[[2:02:02](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7322s)]*
 
 > <sup>[12](/bible/1-timothy/4#v12)</sup> Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.
 
@@ -447,7 +447,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - for in doing this thou shalt both save thyself, and them that hear thee: If you continue this, you're going to save yourself from what? From his wrath, from the destroyer, by continuing this.
 
 
-**[Wisdom of Solomon 9:9-12](/bible/wisdom-of-solomon/9#v9)**  *[[2:05:16](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7516s)]*
+**[Wisdom of Solomon 9:9-12](/bible/wisdom-of-solomon/9#v9)**  *[[2:06:04](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7564s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/9#v9)</sup> And wisdom was with thee: which knoweth thy works, and was present when thou madest the world, and knew what was acceptable in thy sight, and right in thy commandments.
 >
@@ -466,7 +466,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - and then shall I judge thy people righteously, and be worthy to sit in my father: God's going to give you dominion to judge, to sit and judge the 12 tribes of Israel. All that comes from his love towards us, that we get to sit in a seat of authority. That's a good trade-off.
 
 
-**[Sirach 2:16-18](/bible/sirach/2#v16)**  *[[2:10:03](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7803s)]*
+**[Sirach 2:16-18](/bible/sirach/2#v16)**  *[[2:10:53](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=7853s)]*
 
 > <sup>[16](/bible/sirach/2#v16)</sup> They that fear the Lord will seek that which is well pleasing unto him; and they that love him shall be filled with the law.
 
@@ -485,7 +485,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - for as his majesty is, so is his mercy: So guess what: we have fell to the hand of man.
 
 
-**[Psalms 119:125-128](/bible/psalms/119#v125)**  *[[2:14:04](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=8044s)]*
+**[Psalms 119:125-128](/bible/psalms/119#v125)**  *[[2:15:31](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=8131s)]*
 
 > <sup>[125](/bible/psalms/119#v125)</sup> I am thy servant; give me understanding, that I may know thy testimonies.
 
@@ -506,7 +506,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 - and I hate every false way: And I hate everything else, 'cause to love God you gotta hate everything else. He ain't gonna take you when you love this world, you love gold. He said no, you better choose: love me and hate everything. That's plain to understand.
 
 
-**[Psalms 119:131-134](/bible/psalms/119#v131)**  *[[2:17:25](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=8245s)]*
+**[Psalms 119:131-134](/bible/psalms/119#v131)**  *[[2:17:54](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=8274s)]*
 
 > <sup>[131](/bible/psalms/119#v131)</sup> I opened my mouth, and panted: for I longed for thy commandments.
 
@@ -527,7 +527,7 @@ Reading from Heritage, in the dictionary  *[[56:50](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[2:20:20](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=8420s)]* Lord, I learned. All right, that's it for me. Hey listen, I hope you got some from today's class. Stay strong in the Lord.
+*[[2:20:22](https://www.youtube.com/watch?v=dI7aoE4yPHc&t=8422s)]* Lord, I learned. All right, that's it for me. Hey listen, I hope you got some from today's class. Stay strong in the Lord.
 
 ---
 

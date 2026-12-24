@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "egypt", "passover-feasts", "sabbath"]
 
 ## Introduction
 
-*[[1:09](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=69s)]* Today's topic is called The Concept of Time. We're gonna go into how to count days. Some people here just, you know, don't know what the hell is going on in terms of days, so I'm help you out. Sirach 5 and 10, we'll go there first.
+*[[1:47](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=107s)]* Today's topic is called The Concept of Time. We're gonna go into how to count days. Some people here just, you know, don't know what the hell is going on in terms of days, so I'm help you out. Sirach 5 and 10, we'll go there first.
 
 ## Scriptures Opened
 
-**[Sirach 5:10](/bible/sirach/5#v10)**  *[[2:24](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=144s)]*
+**[Sirach 5:10](/bible/sirach/5#v10)**  *[[3:00](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=180s)]*
 
 > <sup>[10](/bible/sirach/5#v10)</sup> Be stedfast in thy understanding; and let thy word be the same.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "egypt", "passover-feasts", "sabbath"]
 
 <div class="reading">
 
-Reading from Definition of steadfast, shown on screen  *[[3:21](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=201s)]*
+Reading from Definition of steadfast, shown on screen  *[[3:23](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=203s)]*
 
 > Resolutely or dutifully firm and unwavering. Synonyms are loyal, faithful, committed, devoted, dedicated, dependable, reliable, steady, true, constant, staunch, solid, trusty, firm, determined, resolute, relentless, implacable, single-minded, unchanging.
 
@@ -41,7 +41,7 @@ Reading from Definition of steadfast, shown on screen  *[[3:21](https://www.yout
 </div>
 
 
-**[Sirach 5:10](/bible/sirach/5#v10)**  *[[4:19](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=259s)]*
+**[Sirach 5:10](/bible/sirach/5#v10)**  *[[4:36](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=276s)]*
 
 > <sup>[10](/bible/sirach/5#v10)</sup> Be stedfast in thy understanding; and let thy word be the same.
 
@@ -50,7 +50,7 @@ Reading from Definition of steadfast, shown on screen  *[[3:21](https://www.yout
 - So listen, when it says your understanding should be unwavering, meaning there's no such thing as debate. There's no such thing as debate, you understand me.
 
 
-**[Genesis 1:1-5](/bible/genesis/1#v1)**  *[[5:03](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=303s)]*
+**[Genesis 1:1-5](/bible/genesis/1#v1)**  *[[5:42](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=342s)]*
 
 > <sup>[1](/bible/genesis/1#v1)</sup> In the beginning God created the heaven and the earth.
 >
@@ -77,16 +77,16 @@ Reading from Definition of steadfast, shown on screen  *[[3:21](https://www.yout
 - And the evening and the morning were the first day: And the evening, which is the darkness, which came first, and the morning, which came after, is what were the first day. So evening came first, then light came, then light ended. That started what? The next day.
 
 
-*[[8:13](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=493s)]* The Most High gave it to Moses so we can understand it.
+*[[8:28](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=508s)]* The Most High gave it to Moses so we can understand it.
 
-**[2 Peter 3:8](/bible/2-peter/3#v8)**  *[[8:13](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=493s)]*
+**[2 Peter 3:8](/bible/2-peter/3#v8)**  *[[8:57](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=537s)]*
 
 > <sup>[8](/bible/2-peter/3#v8)</sup> But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day.
 
 - That one day is with the Lord as a thousand years: So a thousand years gone by for the Lord is a day. So his concept of a day is a thousand years gone by. Our concept of a thousand years is a thousand years; that's not a day for us, that's millennia, thousands of years.
 
 
-**[Genesis 1:5](/bible/genesis/1#v5)**  *[[9:51](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=591s)]*
+**[Genesis 1:5](/bible/genesis/1#v5)**  *[[10:31](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=631s)]*
 
 > <sup>[5](/bible/genesis/1#v5)</sup> And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.
 
@@ -117,7 +117,7 @@ Reading from Definition of steadfast, shown on screen  *[[3:21](https://www.yout
     Sixth day.
 
 
-**[Genesis 2:1-3](/bible/genesis/2#v1)**  *[[11:17](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=677s)]*
+**[Genesis 2:1-3](/bible/genesis/2#v1)**  *[[11:41](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=701s)]*
 
 > <sup>[1](/bible/genesis/2#v1)</sup> Thus the heavens and the earth were finished, and all the host of them.
 >
@@ -134,7 +134,7 @@ Reading from Definition of steadfast, shown on screen  *[[3:21](https://www.yout
 
 <div class="reading">
 
-Reading from Bible dictionary, "Calendar"  *[[12:43](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=763s)]*
+Reading from Bible dictionary, "Calendar"  *[[13:00](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=780s)]*
 
 > The seven-day week is of Semitic origin.
 
@@ -163,9 +163,9 @@ Reading from Bible dictionary, "Calendar"  *[[12:43](https://www.youtube.com/wat
 </div>
 
 
-*[[16:14](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=974s)]* So far we have the Lord resting one time, and until I see a second time I'm going to deal with what he did the first time.
+*[[17:22](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1042s)]* So far we have the Lord resting one time, and until I see a second time I'm going to deal with what he did the first time.
 
-**[Exodus 31:16-18](/bible/exodus/31#v16)**  *[[17:03](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1023s)]*
+**[Exodus 31:16-18](/bible/exodus/31#v16)**  *[[17:36](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1056s)]*
 
 > <sup>[16](/bible/exodus/31#v16)</sup> Wherefore the children of Israel shall keep the sabbath, to observe the sabbath throughout their generations, for a perpetual covenant.
 
@@ -182,11 +182,11 @@ Reading from Bible dictionary, "Calendar"  *[[12:43](https://www.youtube.com/wat
 - Two tables of testimony, tables of stone, written with the finger of God: Commandments.
 
 
-*[[18:37](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1117s)]* The doctrine is that the Israelites learned evening to evening, day beginning and ending, from Babylon. That's what they're saying. So we're gonna see if that's true.
+*[[19:01](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1141s)]* The doctrine is that the Israelites learned evening to evening, day beginning and ending, from Babylon. That's what they're saying. So we're gonna see if that's true.
 
 <div class="reading">
 
-Reading from Wikipedia, "Babylonian calendar"  *[[19:25](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1165s)]*
+Reading from Wikipedia, "Babylonian calendar"  *[[19:50](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1190s)]*
 
 > The Babylonian calendar was a lunisolar calendar with years consisted of 12 lunar months
 
@@ -215,9 +215,9 @@ Reading from Wikipedia, "Babylonian calendar"  *[[19:25](https://www.youtube.com
 </div>
 
 
-*[[23:24](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1404s)]* Real quick, regarding confusion. People sit there, say they're not confused, still be confused.
+*[[23:36](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1416s)]* Real quick, regarding confusion. People sit there, say they're not confused, still be confused.
 
-**[Sirach 20:22](/bible/sirach/20#v22)**  *[[23:24](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1404s)]*
+**[Sirach 20:22](/bible/sirach/20#v22)**  *[[24:01](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1441s)]*
 
 > <sup>[22](/bible/sirach/20#v22)</sup> There is that destroyeth his own soul through bashfulness, and by accepting of persons overthroweth himself.
 
@@ -226,7 +226,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[19:25](https://www.youtube.com
 
 <div class="reading">
 
-Reading from Definition of bashful, shown on screen  *[[24:23](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1463s)]*
+Reading from Definition of bashful, shown on screen  *[[24:33](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1473s)]*
 
 > Reluctant to draw attention to oneself.
 
@@ -247,7 +247,7 @@ Reading from Definition of bashful, shown on screen  *[[24:23](https://www.youtu
 </div>
 
 
-**[Sirach 20:22](/bible/sirach/20#v22)**  *[[25:59](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1559s)]*
+**[Sirach 20:22](/bible/sirach/20#v22)**  *[[25:52](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1552s)]*
 
 > <sup>[22](/bible/sirach/20#v22)</sup> There is that destroyeth his own soul through bashfulness, and by accepting of persons overthroweth himself.
 
@@ -260,7 +260,7 @@ Reading from Definition of bashful, shown on screen  *[[24:23](https://www.youtu
 
 <div class="reading">
 
-Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1700s)]*
+Reading from Wikipedia, "Babylonian calendar"  *[[28:28](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1708s)]*
 
 > Days: counting from the new moon
 
@@ -285,7 +285,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 </div>
 
 
-**[2 Peter 2:5](/bible/2-peter/2#v5)**  *[[30:04](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1804s)]*
+**[2 Peter 2:5](/bible/2-peter/2#v5)**  *[[30:38](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1838s)]*
 
 > <sup>[5](/bible/2-peter/2#v5)</sup> And spared not the old world, but saved Noah the eighth person, a preacher of righteousness, bringing in the flood upon the world of the ungodly;
 
@@ -294,7 +294,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - A preacher of righteousness: So Noah was a preacher of righteousness. What was he preaching?
 
 
-**[2 Peter 3:4-7](/bible/2-peter/3#v4)**  *[[30:59](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1859s)]*
+**[2 Peter 3:4-7](/bible/2-peter/3#v4)**  *[[31:34](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=1894s)]*
 
 > <sup>[4](/bible/2-peter/3#v4)</sup> And saying, Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were from the beginning of the creation.
 
@@ -317,7 +317,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - So Noah was preaching righteousness back then; that's how his family was spared. Noah was righteous, his wife was righteous. So they were all spared, all eight of them. So Noah taught his sons righteousness, so they maintained Noah's righteousness when they got off the ship. Then over time, it said earlier in the dictionary, it got revived, because over time it got lost. Shem's line maintained it.
 
 
-**[Genesis 9:26](/bible/genesis/9#v26)**  *[[34:19](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2059s)]*
+**[Genesis 9:26](/bible/genesis/9#v26)**  *[[34:41](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2081s)]*
 
 > <sup>[26](/bible/genesis/9#v26)</sup> And he said, Blessed be the Lord God of Shem; and Canaan shall be his servant.
 
@@ -326,19 +326,19 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - Blessed be the Lord God of Shem, because the Lord was gonna deal with the special seed he chose out of Shem, who would revive the same things that were taught during the creation: seventh-day Sabbath, the year beginning in the spring, 12-month year. We did not learn that from them; we had it already.
 
 
-*[[36:13](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2173s)]* They had a 12-month calendar, sometimes 13. Like for example this year, this so-called year 2018, if you count 12 months, we had 13 moons. That's why our feast days fell so late. Usually Passover falls between late March, early April; we had it late April, because things are shifted to a later time. We had an extra month. So they had to add an extra month, intercalary month, or inserted month, to keep all the feast days to fall in their proper season, or things will be out of whack. The Babylonians, the same exact thing, because they learned it from Noah. We had an extra month, we would do that. It's called Veadar, or second Adar.
+*[[36:08](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2168s)]* They had a 12-month calendar, sometimes 13. Like for example this year, this so-called year 2018, if you count 12 months, we had 13 moons. That's why our feast days fell so late. Usually Passover falls between late March, early April; we had it late April, because things are shifted to a later time. We had an extra month. So they had to add an extra month, intercalary month, or inserted month, to keep all the feast days to fall in their proper season, or things will be out of whack. The Babylonians, the same exact thing, because they learned it from Noah. We had an extra month, we would do that. It's called Veadar, or second Adar.
 
-*[[39:38](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2378s)]* You have, it is called the spring or fall equinox, right? That is when you have equal hours of both day and night. Because the night hours match the day hours. Longer nights, shorter days, called solstices: winter solstice, summer solstice.
+*[[40:08](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2408s)]* You have, it is called the spring or fall equinox, right? That is when you have equal hours of both day and night. Because the night hours match the day hours. Longer nights, shorter days, called solstices: winter solstice, summer solstice.
 
-*[[41:29](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2489s)]* Friday evening to Saturday is day seven, right? So Saturday evening marks what day? Day one. So let's say for example it gets dark at 6:00 p.m. Black, stars, dark, no sun. So at 5:45, what day is it? Seven day. At 6 p.m. on Saturday, what day is that, when it's black outside? That's the first day. So even means when it's black out, darkness, evening. So the seventh day at even, when it's black, what day is it? Day one. There's only a few minutes difference between the seventh day of the week and the first day of the week. It's minutes difference, not hours.
+*[[41:44](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2504s)]* Friday evening to Saturday is day seven, right? So Saturday evening marks what day? Day one. So let's say for example it gets dark at 6:00 p.m. Black, stars, dark, no sun. So at 5:45, what day is it? Seven day. At 6 p.m. on Saturday, what day is that, when it's black outside? That's the first day. So even means when it's black out, darkness, evening. So the seventh day at even, when it's black, what day is it? Day one. There's only a few minutes difference between the seventh day of the week and the first day of the week. It's minutes difference, not hours.
 
-*[[44:38](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2678s)]* So the seventh day at evening is day one. Day six, that evening is what? The seventh day. That's the end of the sixth day, starting what? The seventh, the Sabbath. Y'all got it now?
+*[[45:10](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2710s)]* So the seventh day at evening is day one. Day six, that evening is what? The seventh day. That's the end of the sixth day, starting what? The seventh, the Sabbath. Y'all got it now?
 
-*[[47:22](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2842s)]* These things are known since the beginning of time.
+*[[47:55](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=2875s)]* These things are known since the beginning of time.
 
-*[[50:00](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3000s)]* This is new to me, solstice and equinox. It's okay, this is good to know. So I'm teaching myself as well, so don't feel embarrassed if you don't understand, cuz I don't understand when I first started looking over it myself.
+*[[50:46](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3046s)]* This is new to me, solstice and equinox. It's okay, this is good to know. So I'm teaching myself as well, so don't feel embarrassed if you don't understand, cuz I don't understand when I first started looking over it myself.
 
-**[Exodus 12:1-2](/bible/exodus/12#v1)**  *[[50:57](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3057s)]*
+**[Exodus 12:1-2](/bible/exodus/12#v1)**  *[[51:07](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3067s)]*
 
 > <sup>[1](/bible/exodus/12#v1)</sup> And the Lord spake unto Moses and Aaron in the land of Egypt, saying,
 >
@@ -349,7 +349,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - It shall be the first month of the year to you: He gave us the beginning of our month, our first month. So he gave us, the first thing he gave us was a new moon.
 
 
-**[Psalms 81:3-5](/bible/psalms/81#v3)**  *[[52:31](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3151s)]*
+**[Psalms 81:3-5](/bible/psalms/81#v3)**  *[[53:00](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3180s)]*
 
 > <sup>[3](/bible/psalms/81#v3)</sup> Blow up the trumpet in the new moon, in the time appointed, on our solemn feast day.
 >
@@ -362,7 +362,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - When he went out through the land of Egypt: So he ordained this in Egypt. The new moon was ordained in Egypt. So he gave us the new moon first, and it was established when we was in Egypt: this month is your first month. So we observed that every month.
 
 
-**[Exodus 12:3-16](/bible/exodus/12#v3)**  *[[54:28](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3268s)]*
+**[Exodus 12:3-16](/bible/exodus/12#v3)**  *[[55:15](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3315s)]*
 
 > <sup>[3](/bible/exodus/12#v3)</sup> Speak ye unto all the congregation of Israel, saying, In the tenth day of this month they shall take to them every man a lamb, according to the house of their fathers, a lamb for an house:
 
@@ -413,16 +413,16 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - And in the first day there shall be an holy convocation, and in the seventh day: The first day and seven day, what? Is a Sabbath. Takes place that evening, first day and the seventh day, when it says the 14th day at evening.
 
 
-*[[1:00:08](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3608s)]* Every last one of y'all, y'all got to learn this. Y'all never know what could happen and we could be separated and scattered. You never know what could happen. Y'all pay attention, man; learn to check the High Holy Days.
+*[[1:00:38](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3638s)]* Every last one of y'all, y'all got to learn this. Y'all never know what could happen and we could be separated and scattered. You never know what could happen. Y'all pay attention, man; learn to check the High Holy Days.
 
-**[John 19:31](/bible/john/19#v31)**  *[[1:00:08](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3608s)]*
+**[John 19:31](/bible/john/19#v31)**  *[[1:00:57](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3657s)]*
 
 > <sup>[31](/bible/john/19#v31)</sup> The Jews therefore, because it was the preparation, that the bodies should not remain upon the cross on the sabbath day, (for that sabbath day was an high day,) besought Pilate that their legs might be broken, and that they might be taken away.
 
 - For that sabbath day was an high day: The first day of Passover was a high day, a Sabbath. That day, that Sabbath evening, the first day of Passover, was a high day. It was a Sabbath.
 
 
-**[Exodus 12:17-20](/bible/exodus/12#v17)**  *[[1:01:52](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3712s)]*
+**[Exodus 12:17-20](/bible/exodus/12#v17)**  *[[1:02:09](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3729s)]*
 
 > <sup>[17](/bible/exodus/12#v17)</sup> And ye shall observe the feast of unleavened bread; for in this selfsame day have I brought your armies out of the land of Egypt: therefore shall ye observe this day in your generations by an ordinance for ever.
 >
@@ -439,14 +439,14 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - In all your habitations shall ye eat unleavened bread: So he said, wherever your habitation will be in the future from now, no leaven, unleavened bread for seven days.
 
 
-**[Exodus 12:23](/bible/exodus/12#v23)**  *[[1:03:38](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3818s)]*
+**[Exodus 12:23](/bible/exodus/12#v23)**  *[[1:04:01](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3841s)]*
 
 > <sup>[23](/bible/exodus/12#v23)</sup> For the Lord will pass through to smite the Egyptians; and when he seeth the blood upon the lintel, and on the two side posts, the Lord will pass over the door, and will not suffer the destroyer to come in unto your houses to smite you.
 
 - And will not suffer the destroyer to come in unto your houses to smite you: That's Christ.
 
 
-**[Exodus 12:29-42](/bible/exodus/12#v29)**  *[[1:04:23](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3863s)]*
+**[Exodus 12:29-42](/bible/exodus/12#v29)**  *[[1:05:03](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=3903s)]*
 
 > <sup>[29](/bible/exodus/12#v29)</sup> And it came to pass, that at midnight the Lord smote all the firstborn in the land of Egypt, from the firstborn of Pharaoh that sat on his throne unto the firstborn of the captive that was in the dungeon; and all the firstborn of cattle.
 
@@ -499,9 +499,9 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - It is a night to be much observed unto the LORD: This is that night.
 
 
-*[[1:09:19](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4159s)]* Night, night, night, not seeing day here yet.
+*[[1:09:37](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4177s)]* Night, night, night, not seeing day here yet.
 
-**[Deuteronomy 16:1-4](/bible/deuteronomy/16#v1)**  *[[1:09:19](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4159s)]*
+**[Deuteronomy 16:1-4](/bible/deuteronomy/16#v1)**  *[[1:09:51](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4191s)]*
 
 > <sup>[1](/bible/deuteronomy/16#v1)</sup> Observe the month of Abib, and keep the passover unto the Lord thy God: for in the month of Abib the Lord thy God brought thee forth out of Egypt by night.
 
@@ -516,7 +516,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - Remain all night until the morning: First day at even, right? First day at even, all night into the morning.
 
 
-**[Numbers 33:1-3](/bible/numbers/33#v1)**  *[[1:11:07](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4267s)]*
+**[Numbers 33:1-3](/bible/numbers/33#v1)**  *[[1:12:02](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4322s)]*
 
 > <sup>[1](/bible/numbers/33#v1)</sup> These are the journeys of the children of Israel, which went forth out of the land of Egypt with their armies under the hand of Moses and Aaron.
 >
@@ -529,7 +529,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - And they departed from Rameses in the first month: We departed from Rameses in the first month. Month was called what? Abib.
 
 
-**[Genesis 46:34](/bible/genesis/46#v34)**  *[[1:13:03](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4383s)]*
+**[Genesis 46:34](/bible/genesis/46#v34)**  *[[1:13:11](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4391s)]*
 
 > <sup>[34](/bible/genesis/46#v34)</sup> That ye shall say, Thy servants’ trade hath been about cattle from our youth even until now, both we, and also our fathers: that ye may dwell in the land of Goshen; for every shepherd is an abomination unto the Egyptians.
 
@@ -538,14 +538,14 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - For every shepherd is an abomination unto the Egyptians: So the Egyptians hated shepherds. So he gave us a land called Goshen in Egypt.
 
 
-**[Genesis 47:11](/bible/genesis/47#v11)**  *[[1:13:57](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4437s)]*
+**[Genesis 47:11](/bible/genesis/47#v11)**  *[[1:14:11](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4451s)]*
 
 > <sup>[11](/bible/genesis/47#v11)</sup> And Joseph placed his father and his brethren, and gave them a possession in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded.
 
 - In the land of Rameses, as Pharaoh had commanded: So was Goshen called Rameses, you understand.
 
 
-**[Numbers 33:3-5](/bible/numbers/33#v3)**  *[[1:13:57](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4437s)]*
+**[Numbers 33:3-5](/bible/numbers/33#v3)**  *[[1:14:43](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4483s)]*
 
 > <sup>[3](/bible/numbers/33#v3)</sup> And they departed from Rameses in the first month, on the fifteenth day of the first month; on the morrow after the passover the children of Israel went out with an high hand in the sight of all the Egyptians.
 
@@ -560,7 +560,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - And the children of Israel removed from Rameses, and pitched in Succoth: So he's explaining to you what took place after we got out of Egypt.
 
 
-**[Luke 22:1](/bible/luke/22#v1)**  *[[1:16:50](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4610s)]*
+**[Luke 22:1](/bible/luke/22#v1)**  *[[1:17:36](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4656s)]*
 
 > <sup>[1](/bible/luke/22#v1)</sup> Now the feast of unleavened bread drew nigh, which is called the Passover.
 
@@ -569,14 +569,14 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - Now the way it's written in Leviticus 23 could throw you off. That's why it's important to ask questions, and study, to be sure, to be certain.
 
 
-**[Luke 22:7](/bible/luke/22#v7)**  *[[1:17:47](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4667s)]*
+**[Luke 22:7](/bible/luke/22#v7)**  *[[1:18:17](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4697s)]*
 
 > <sup>[7](/bible/luke/22#v7)</sup> Then came the day of unleavened bread, when the passover must be killed.
 
 - Then came the day of unleavened bread, when the passover must be killed: Which is at night time, which is also what? 15. You're getting it. It's that simple.
 
 
-**[Leviticus 23:27-32](/bible/leviticus/23#v27)**  *[[1:18:42](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4722s)]*
+**[Leviticus 23:27-32](/bible/leviticus/23#v27)**  *[[1:19:14](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4754s)]*
 
 > <sup>[27](/bible/leviticus/23#v27)</sup> Also on the tenth day of this seventh month there shall be a day of atonement: it shall be an holy convocation unto you; and ye shall afflict your souls, and offer an offering made by fire unto the Lord.
 >
@@ -601,7 +601,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - And ye shall afflict your souls: in the ninth day of the month: Now it says ninth day here; earlier said tenth day. Remember that.
 
 
-**[Leviticus 23:32](/bible/leviticus/23#v32)**  *[[1:21:46](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4906s)]*
+**[Leviticus 23:32](/bible/leviticus/23#v32)**  *[[1:21:03](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4863s)]*
 
 > <sup>[32](/bible/leviticus/23#v32)</sup> It shall be unto you a sabbath of rest, and ye shall afflict your souls: in the ninth day of the month at even, from even unto even, shall ye celebrate your sabbath.
 
@@ -612,23 +612,23 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - Then 12 hours a day goes back into what? Another evening, starting anew what? New day. Even to even, that's a day.
 
 
-**[Leviticus 23:39](/bible/leviticus/23#v39)**  *[[1:23:31](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5011s)]*
+**[Leviticus 23:39](/bible/leviticus/23#v39)**  *[[1:21:33](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=4893s)]*
 
 > <sup>[39](/bible/leviticus/23#v39)</sup> Also in the fifteenth day of the seventh month, when ye have gathered in the fruit of the land, ye shall keep a feast unto the Lord seven days: on the first day shall be a sabbath, and on the eighth day shall be a sabbath.
 
 - When ye have gathered in the fruit of the land: Feast of Tabernacles, or feast of ingathering: he gathered in the fruits and crops and so forth.
 
 
-*[[1:24:32](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5072s)]* Sometimes the most basic things are most important.
+*[[1:25:19](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5119s)]* Sometimes the most basic things are most important.
 
-**[John 7:2](/bible/john/7#v2)**  *[[1:24:32](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5072s)]*
+**[John 7:2](/bible/john/7#v2)**  *[[1:25:35](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5135s)]*
 
 > <sup>[2](/bible/john/7#v2)</sup> Now the Jews’ feast of tabernacles was at hand.
 
 - Now the Jews' feast of tabernacles was at hand: The Jews' what? Feast of Tabernacles was at hand.
 
 
-**[John 7:37](/bible/john/7#v37)**  *[[1:25:35](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5135s)]*
+**[John 7:37](/bible/john/7#v37)**  *[[1:25:52](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5152s)]*
 
 > <sup>[37](/bible/john/7#v37)</sup> In the last day, that great day of the feast, Jesus stood and cried, saying, If any man thirst, let him come unto me, and drink.
 
@@ -637,7 +637,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - It was a High Holy Day Sabbath, not the regular Sabbath weekly, but the high holy day Sabbath.
 
 
-**[Esther (Greek) 10:12-13](/bible/esther-greek/10#v12)**  *[[1:27:55](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5275s)]*
+**[Esther (Greek) 10:12-13](/bible/esther-greek/10#v12)**  *[[1:27:57](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5277s)]*
 
 > <sup>[12](/bible/esther-greek/10#v12)</sup> So God remembered his people, and justified his inheritance.
 
@@ -654,14 +654,14 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - So if Passover was the 14th day and 15th day, two separate days, it would be written like that. In case you may think it is written that way based upon Leviticus 23, that's what the confusion comes from.
 
 
-**[Esther 9:27](/bible/esther/9#v27)**  *[[1:28:53](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5333s)]*
+**[Esther 9:27](/bible/esther/9#v27)**  *[[1:29:48](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5388s)]*
 
 > <sup>[27](/bible/esther/9#v27)</sup> The Jews ordained, and took upon them, and upon their seed, and upon all such as joined themselves unto them, so as it should not fail, that they would keep these two days according to their writing, and according to their appointed time every year;
 
 - That they would keep these two days: Two days, what days? Fourteenth and fifteenth, two separate days. So we celebrate Purim for two days, the fourteenth day and fifteenth day, you understand, two separate days.
 
 
-**[1 Corinthians 5:5-8](/bible/1-corinthians/5#v5)**  *[[1:31:00](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5460s)]*
+**[1 Corinthians 5:5-8](/bible/1-corinthians/5#v5)**  *[[1:31:14](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5474s)]*
 
 > <sup>[5](/bible/1-corinthians/5#v5)</sup> To deliver such an one unto Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus.
 
@@ -684,7 +684,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - But with the unleavened bread of sincerity and truth: You must keep the feasts with us in sincerity and in truth.
 
 
-**[Jude 1:8-12](/bible/jude/1#v8)**  *[[1:33:25](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5605s)]*
+**[Jude 1:8-12](/bible/jude/1#v8)**  *[[1:34:11](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=5651s)]*
 
 > <sup>[8](/bible/jude/1#v8)</sup> Likewise also these filthy dreamers defile the flesh, despise dominion, and speak evil of dignities.
 
@@ -725,7 +725,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 
 *[[1:42:12](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6132s)]* Example: the movie The Omen, Damien. Some of y'all know about that movie. There's a young boy named Damien; he was a son of the devil. And what happened was he didn't know. You look in the mirror, look at his head, it's his scalp, you see three sixes. Then his little brother realizes that he's a devil. All it took was that nudge. It just took time. Don't become Cain, don't become a Damien. But the point is that the young boy Damien had to come into his form over time. It wasn't immediate.
 
-**[Sirach 6:1-2](/bible/sirach/6#v1)**  *[[1:45:47](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6347s)]*
+**[Sirach 6:1-2](/bible/sirach/6#v1)**  *[[1:46:35](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6395s)]*
 
 > <sup>[1](/bible/sirach/6#v1)</sup> Instead of a friend become not an enemy; for thereby thou shalt inherit an ill name, shame, and reproach: even so shall a sinner that hath a double tongue.
 
@@ -740,7 +740,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - Extol not thyself in the counsel of thine own heart: Exalt not yourself in the counsel of your own heart: I know this, I built this, I built that.
 
 
-**[2 Corinthians 10:17-18](/bible/2-corinthians/10#v17)**  *[[1:52:39](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6759s)]*
+**[2 Corinthians 10:17-18](/bible/2-corinthians/10#v17)**  *[[1:53:13](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6793s)]*
 
 > <sup>[17](/bible/2-corinthians/10#v17)</sup> But he that glorieth, let him glory in the Lord.
 
@@ -757,7 +757,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
     He's quoting Jeremiah 9.
 
 
-**[Sirach 6:2-4](/bible/sirach/6#v2)**  *[[1:53:31](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6811s)]*
+**[Sirach 6:2-4](/bible/sirach/6#v2)**  *[[1:54:06](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6846s)]*
 
 > <sup>[2](/bible/sirach/6#v2)</sup> Extol not thyself in the counsel of thine own heart; that thy soul be not torn in pieces as a bull straying alone.
 
@@ -774,7 +774,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - And shall make him to be laughed to scorn of his enemies: You will bring to yourself an ill name, a shame and reproach. You'll destroy your own self.
 
 
-**[1 Kings 18:21](/bible/1-kings/18#v21)**  *[[1:55:21](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6921s)]*
+**[1 Kings 18:21](/bible/1-kings/18#v21)**  *[[1:56:16](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=6976s)]*
 
 > <sup>[21](/bible/1-kings/18#v21)</sup> And Elijah came unto all the people, and said, How long halt ye between two opinions? if the Lord be God, follow him: but if Baal, then follow him. And the people answered him not a word.
 
@@ -783,7 +783,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - But if Baal, then follow him: You're gonna follow people like Korah, Balaam and Cain, then follow them. Make a choice. Don't be lukewarm. You cannot be caught between two opinions. Many amongst us who are with us are not really with us. They're not really here. They're here but not here, because they are halted between two opinions.
 
 
-**[1 Corinthians 14:33](/bible/1-corinthians/14#v33)**  *[[1:57:15](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=7035s)]*
+**[1 Corinthians 14:33](/bible/1-corinthians/14#v33)**  *[[1:57:29](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=7049s)]*
 
 > <sup>[33](/bible/1-corinthians/14#v33)</sup> For God is not the author of confusion, but of peace, as in all churches of the saints.
 
@@ -792,7 +792,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 - But of peace: Of what? But of peace.
 
 
-**[Hebrews 4:11-13](/bible/hebrews/4#v11)**  *[[1:58:26](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=7106s)]*
+**[Hebrews 4:11-13](/bible/hebrews/4#v11)**  *[[1:58:46](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=7126s)]*
 
 > <sup>[11](/bible/hebrews/4#v11)</sup> Let us labour therefore to enter into that rest, lest any man fall after the same example of unbelief.
 
@@ -809,7 +809,7 @@ Reading from Wikipedia, "Babylonian calendar"  *[[28:20](https://www.youtube.com
 > <sup>[13](/bible/hebrews/4#v13)</sup> Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom we have to do.
 
 
-**[Hebrews 5:12-14](/bible/hebrews/5#v12)**  *[[2:02:06](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=7326s)]*
+**[Hebrews 5:12-14](/bible/hebrews/5#v12)**  *[[2:02:31](https://www.youtube.com/watch?v=UJ0nRIVRPls&t=7351s)]*
 
 > <sup>[12](/bible/hebrews/5#v12)</sup> For when for the time ye ought to be teachers, ye have need that one teach you again which be the first principles of the oracles of God; and are become such as have need of milk, and not of strong meat.
 

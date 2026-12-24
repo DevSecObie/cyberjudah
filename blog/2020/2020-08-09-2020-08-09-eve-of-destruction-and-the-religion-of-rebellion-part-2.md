@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 
 ## Introduction
 
-*[[2:32](https://www.youtube.com/watch?v=Knnde9PdG-A&t=152s)]* All right, so we're gonna go with First Esdras 4:13.
+*[[2:36](https://www.youtube.com/watch?v=Knnde9PdG-A&t=156s)]* All right, so we're gonna go with First Esdras 4:13.
 
 ## Scriptures Opened
 
-**[1 Esdras 4:13](/bible/1-esdras/4#v13)**  *[[2:32](https://www.youtube.com/watch?v=Knnde9PdG-A&t=152s)]*
+**[1 Esdras 4:13](/bible/1-esdras/4#v13)**  *[[2:53](https://www.youtube.com/watch?v=Knnde9PdG-A&t=173s)]*
 
 > <sup>[13](/bible/1-esdras/4#v13)</sup> Then the third, who had spoken of women, and of the truth, (this was Zorobabel) began to speak.
 
 - Then the third, who had spoken of women, and of the truth: This is Zerubbabel speaking regarding the truth. He was the king's bodyguard, and the king basically gave a decree on those who can give the best speech, and Zerubbabel gives his speech, which became the best one.
 
 
-**[1 Esdras 4:19-24](/bible/1-esdras/4#v19)**  *[[4:16](https://www.youtube.com/watch?v=Knnde9PdG-A&t=256s)]*
+**[1 Esdras 4:19-24](/bible/1-esdras/4#v19)**  *[[4:05](https://www.youtube.com/watch?v=Knnde9PdG-A&t=245s)]*
 
 > <sup>[19](/bible/1-esdras/4#v19)</sup> And letting all those things go, do they not gape, and even with open mouth fix their eyes fast on her; and have not all men more desire unto her than unto silver or gold, or any goodly thing whatsoever?
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 - he bringeth it to his love: People do dumb things for women. Men, weak men, will do simple things for women.
 
 
-**[1 Esdras 4:29-32](/bible/1-esdras/4#v29)**  *[[5:41](https://www.youtube.com/watch?v=Knnde9PdG-A&t=341s)]*
+**[1 Esdras 4:29-32](/bible/1-esdras/4#v29)**  *[[5:44](https://www.youtube.com/watch?v=Knnde9PdG-A&t=344s)]*
 
 > <sup>[29](/bible/1-esdras/4#v29)</sup> Yet did I see him and Apame the king’s concubine, the daughter of the admirable Bartacus, sitting at the right hand of the king,
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 > <sup>[32](/bible/1-esdras/4#v32)</sup> O ye men, how can it be but women should be strong, seeing they do thus?
 
 
-**[1 Esdras 4:37-38](/bible/1-esdras/4#v37)**  *[[7:56](https://www.youtube.com/watch?v=Knnde9PdG-A&t=476s)]*
+**[1 Esdras 4:37-38](/bible/1-esdras/4#v37)**  *[[8:16](https://www.youtube.com/watch?v=Knnde9PdG-A&t=496s)]*
 
 > <sup>[37](/bible/1-esdras/4#v37)</sup> Wine is wicked, the king is wicked, women are wicked, all the children of men are wicked, and such are all their wicked works; and there is no truth in them; in their unrighteousness also they shall perish.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 - As for the truth, it endureth: So the truth supersedes all the things he just said earlier. Supersedes women, all that. The truth supersedes everything. But women are powerful, Zerubbabel is saying. When it comes to women in this world, they are powerful. Man leaves father and mother, man goes to kill, sin, steal, lie, rob, fight lions, fight bears, tigers, whatever he can to please the woman.
 
 
-**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[10:24](https://www.youtube.com/watch?v=Knnde9PdG-A&t=624s)]*
+**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[10:33](https://www.youtube.com/watch?v=Knnde9PdG-A&t=633s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 - another gospel, which ye have not accepted: Now the gospel goes into what? Christ dying for everybody. Christ, the whole world, look, God loves the whole world. That's another gospel, which was not taught, that you did not accept.
 
 
-**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[15:15](https://www.youtube.com/watch?v=Knnde9PdG-A&t=915s)]*
+**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[15:20](https://www.youtube.com/watch?v=Knnde9PdG-A&t=920s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 - his ministers also be transformed as the ministers of righteousness: So it's not a coincidence. Paul is saying that the ministers, like Satan, are transformed, or appear to be righteous as well. That Satan has ministers out here: Christian churches, Catholic churches, or politics, same thing, who are perceived as liberals and so forth, righteous.
 
 
-**[Genesis 1:26-27](/bible/genesis/1#v26)**  *[[23:17](https://www.youtube.com/watch?v=Knnde9PdG-A&t=1397s)]*
+**[Genesis 1:26-27](/bible/genesis/1#v26)**  *[[23:20](https://www.youtube.com/watch?v=Knnde9PdG-A&t=1400s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -132,7 +132,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 
 *[[24:07](https://www.youtube.com/watch?v=Knnde9PdG-A&t=1447s)]* The reason why Paul is addressing this is because during this time in Corinth you had a feminist movement arising in the churches. Remember when you read Acts, Diana of the Ephesians. They mention that the Diana of the Ephesians was a goddess that was worshiped all throughout the churches of Asia Minor. Corinthians is included in that, Thessalonians is included in that, Ephesians is included in that. So during this time, during Paul's time, you had the feminist goddess being worshipped. So the women were trying to uprise in the churches that Paul was setting up, and Paul's telling men, yo, check these women, check them. Don't let them run their mouth. That goes to Timothy, 1 Timothy chapter 2 verse 11 to 14.
 
-**[1 Corinthians 11:7-10](/bible/1-corinthians/11#v7)**  *[[24:49](https://www.youtube.com/watch?v=Knnde9PdG-A&t=1489s)]*
+**[1 Corinthians 11:7-10](/bible/1-corinthians/11#v7)**  *[[25:15](https://www.youtube.com/watch?v=Knnde9PdG-A&t=1515s)]*
 
 > <sup>[7](/bible/1-corinthians/11#v7)</sup> For a man indeed ought not to cover his head, forasmuch as he is the image and glory of God: but the woman is the glory of the man.
 
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 - For this cause ought the woman to have power on her head: Misogyny is a Greek word. It means woman and hater. There's a Greek word because Greeks hated women. Greeks were primarily homosexual and pedophiles. So misogyny is a Greek term that was deemed because Greeks had a hatred for their women. They felt there was more love between a man and a boy than a man and a woman. That's the Greek and the Roman philosophy. The Israelites loved the women. We loved our sisters. They were our princesses. However, the Greek and Roman influence, which became later on American influence, turned y'all against us, and now, the same way Satan turned Eve against Adam, has y'all now feeling, oh, we're equal to you, did not God make us in the same image? No, God made men in his image. Yes, that's the order of things. If you cannot respect the order of things, you're going to follow America, which is on borrowed time, which is declining and dying slowly, as you can see. You're gonna die along with it.
 
 
-**[Revelation 13:1-6](/bible/revelation/13#v1)**  *[[29:08](https://www.youtube.com/watch?v=Knnde9PdG-A&t=1748s)]*
+**[Revelation 13:1-6](/bible/revelation/13#v1)**  *[[29:14](https://www.youtube.com/watch?v=Knnde9PdG-A&t=1754s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 - them that dwell in heaven: Speaking against them that dwell in heaven by what? Going into space, traveling up there, trying to go against them. Space Force, same thing. It's all rebellion.
 
 
-**[Revelation 13:11-15](/bible/revelation/13#v11)**  *[[34:12](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2052s)]*
+**[Revelation 13:11-15](/bible/revelation/13#v11)**  *[[34:44](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2084s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -241,21 +241,21 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "persia-medes", "sat
 - as many as would not worship the image of the beast should be killed: Because initially, when the image was being pushed, those who did not succumb or worship that image was put to death. It happened to us in Africa during colonization. It happened to us on this side of the world when they colonized us over here. It happened to us and we were conquered in Spain during the Inquisition. It happened numerous times, because the Spaniards, or the Visigoths that conquered us out of Spain, those are descendants of Rome. King Ferdinand, Isabella, were Romans, descendant children of Romans.
 
 
-**[Proverbs 15:28](/bible/proverbs/15#v28)**  *[[41:49](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2509s)]*
+**[Proverbs 15:28](/bible/proverbs/15#v28)**  *[[42:22](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2542s)]*
 
 > <sup>[28](/bible/proverbs/15#v28)</sup> The heart of the righteous studieth to answer: but the mouth of the wicked poureth out evil things.
 
 - The heart of the righteous studieth to answer: The heart of the righteous studies to answer.
 
 
-**[1 Peter 3:15](/bible/1-peter/3#v15)**  *[[42:55](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2575s)]*
+**[1 Peter 3:15](/bible/1-peter/3#v15)**  *[[42:57](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2577s)]*
 
 > <sup>[15](/bible/1-peter/3#v15)</sup> But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:
 
 - be ready always to give an answer: The same thing that Solomon said in Proverbs 15. So it says give an answer.
 
 
-*[[42:55](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2575s)]* **Apologetics** — The word answer in the Greek is apologia. So you have a group of Christians, ministers of Satan, they call themselves apologetics. And these apologetics are the ones that you're seeing trying to build a defense to combat the Israelites, which will never happen. These guys are novices. And they call themselves apologetics because they say that they give an answer to the faith. Their job is to defend the faith, and that we're pushing a racist agenda or anti-Semitic agenda. When you ask these dumbass apologetics, well, if we're not Jews, what are we? They go, oh, we're all children of God. They get vague, ambiguously stupid-ass answers, without an answer. Or they'll say, oh, you're Africans. Okay, which ones are we? Which Africans are we? We come from Ham? Is it Canaan? Are we Jebusites? Are we Girgashites? It doesn't matter, we're all one in Christ.
+*[[43:22](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2602s)]* **Apologetics** — The word answer in the Greek is apologia. So you have a group of Christians, ministers of Satan, they call themselves apologetics. And these apologetics are the ones that you're seeing trying to build a defense to combat the Israelites, which will never happen. These guys are novices. And they call themselves apologetics because they say that they give an answer to the faith. Their job is to defend the faith, and that we're pushing a racist agenda or anti-Semitic agenda. When you ask these dumbass apologetics, well, if we're not Jews, what are we? They go, oh, we're all children of God. They get vague, ambiguously stupid-ass answers, without an answer. Or they'll say, oh, you're Africans. Okay, which ones are we? Which Africans are we? We come from Ham? Is it Canaan? Are we Jebusites? Are we Girgashites? It doesn't matter, we're all one in Christ.
 
 <div class="reading">
 
@@ -266,7 +266,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[47:40](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2860s)]*
+**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[48:02](https://www.youtube.com/watch?v=Knnde9PdG-A&t=2882s)]*
 
 > <sup>[9](/bible/isaiah/28#v9)</sup> Whom shall he teach knowledge? and whom shall he make to understand doctrine? them that are weaned from the milk, and drawn from the breasts.
 
@@ -281,7 +281,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from Etymology Online, "context"  *[[50:09](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3009s)]*
+Reading from Etymology Online, "context"  *[[50:27](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3027s)]*
 
 > the entire text of a writing
 
@@ -298,7 +298,7 @@ Reading from Etymology Online, "context"  *[[50:09](https://www.youtube.com/watc
 </div>
 
 
-**[Romans 9:4-13](/bible/romans/9#v4)**  *[[51:25](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3085s)]*
+**[Romans 9:4-13](/bible/romans/9#v4)**  *[[52:41](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3161s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
@@ -347,7 +347,7 @@ Reading from Etymology Online, "context"  *[[50:09](https://www.youtube.com/watc
 - Jacob have I loved, but Esau have I hated: So what's he quoting from? He's quoting Malachi here. So he's not quoting the entire chapter. He quoted Moses in verse nine and ten, then he's quoting Malachi in verse 12.
 
 
-**[Romans 9:14-21](/bible/romans/9#v14)**  *[[56:46](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3406s)]*
+**[Romans 9:14-21](/bible/romans/9#v14)**  *[[56:50](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3410s)]*
 
 > <sup>[14](/bible/romans/9#v14)</sup> What shall we say then? Is there unrighteousness with God? God forbid.
 
@@ -382,7 +382,7 @@ Reading from Etymology Online, "context"  *[[50:09](https://www.youtube.com/watc
 - Hath not the potter power over the clay: Going into Isaiah again. Because out of that same clay came Esau and Jacob. One vessel of honor and one unto dishonor.
 
 
-**[Romans 9:24-33](/bible/romans/9#v24)**  *[[59:43](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3583s)]*
+**[Romans 9:24-33](/bible/romans/9#v24)**  *[[1:00:08](https://www.youtube.com/watch?v=Knnde9PdG-A&t=3608s)]*
 
 > <sup>[24](/bible/romans/9#v24)</sup> Even us, whom he hath called, not of the Jews only, but also of the Gentiles?
 
@@ -429,7 +429,7 @@ Reading from Etymology Online, "context"  *[[50:09](https://www.youtube.com/watc
 - Behold, I lay in Sion a stumblingstone: Isaiah 28? No, Isaiah 8 and 14 he's quoting from. So he's jumping all over the place. He jumped Isaiah 1:9, he went to Isaiah 10:22, he went to Isaiah 28. He went all over the place. He didn't read the entire chapter. Okay, apologetics? This is the perfect example of precept upon precept, line upon line. There's nowhere in the New Testament we could read it as a novel, let's read straight down, because the New Testament is specifically based upon the Old Testament.
 
 
-**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[1:08:59](https://www.youtube.com/watch?v=Knnde9PdG-A&t=4139s)]*
+**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[1:09:26](https://www.youtube.com/watch?v=Knnde9PdG-A&t=4166s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -478,7 +478,7 @@ Reading from Etymology Online, "context"  *[[50:09](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from *The Martyrdom of Man*, p. 15  *[[1:14:03](https://www.youtube.com/watch?v=Knnde9PdG-A&t=4443s)]*
+Reading from *The Martyrdom of Man*, p. 15  *[[1:14:39](https://www.youtube.com/watch?v=Knnde9PdG-A&t=4479s)]*
 
 > God made all men equal is a fine sounding phrase
 
@@ -505,7 +505,7 @@ Reading from *The Martyrdom of Man*, p. 15  *[[1:14:03](https://www.youtube.com/
 </div>
 
 
-**[James 3:16](/bible/james/3#v16)**  *[[1:17:57](https://www.youtube.com/watch?v=Knnde9PdG-A&t=4677s)]*
+**[James 3:16](/bible/james/3#v16)**  *[[1:18:33](https://www.youtube.com/watch?v=Knnde9PdG-A&t=4713s)]*
 
 > <sup>[16](/bible/james/3#v16)</sup> For where envying and strife is, there is confusion and every evil work.
 
@@ -521,7 +521,7 @@ Reading from *The Martyrdom of Man*, p. 15  *[[1:14:03](https://www.youtube.com/
 
 *[[1:22:30](https://www.youtube.com/watch?v=Knnde9PdG-A&t=4950s)]* **In The News: A Family Guy scene: Stewie and Brian, in the military, try to get out, and democracy shows up.** — That's democracy letting you know. The men are all shaved up, women turning lesbians. They all fully covered, now they're half naked, kiss each other. That's democracy. He's telling you what democracy is. Even comically he's telling you this is democracy, and we accept it.
 
-**[Isaiah 32:5-9](/bible/isaiah/32#v5)**  *[[1:23:44](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5024s)]*
+**[Isaiah 32:5-9](/bible/isaiah/32#v5)**  *[[1:24:24](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5064s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -544,16 +544,16 @@ Reading from *The Martyrdom of Man*, p. 15  *[[1:14:03](https://www.youtube.com/
 - Rise up, ye women that are at ease: You don't find it odd that the Lord talks about liberals and then goes to women afterwards? That's a coincidence? For some reason he talks about liberals, then it jumps right to black women right after that, because the main victims of this nonsense is you women that are mainstream. That's why I said, you careless daughters, because y'all fall for liberal talk: equality, liberty, free women must be free. Free, liberal, careless, carefree. Just like carefree: have babies, don't take care of them. Carefree: get pregnant and kill it, abortion. Carefree, careless, liberal freedom. It's not coincidence that the Lord talks about liberals then jumps right down to you afterwards.
 
 
-**[Isaiah 32:11](/bible/isaiah/32#v11)**  *[[1:25:58](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5158s)]*
+**[Isaiah 32:11](/bible/isaiah/32#v11)**  *[[1:26:23](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5183s)]*
 
 > <sup>[11](/bible/isaiah/32#v11)</sup> Tremble, ye women that are at ease; be troubled, ye careless ones: strip you, and make you bare, and gird sackcloth upon your loins.
 
 - gird sackcloth upon your loins: Show repentance. It's not coincidence that the Lord goes into liberals and the churl and villainy, then right after he talks about them, he jumps right into women being careless, because y'all follow that stuff, like Black Lives Matter movement. It's not a coincidence.
 
 
-*[[1:27:44](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5264s)]* **On screen** — So the first image we have here is this: it's a rainbow flag symbolizing homosexuality, which is a blasphemy against God, because the rainbow represents the covenant with God and Noah, not flooding the earth. The white man who took that and blasphemed God again, Revelation 13, with this nonsense. And do you see the fist? Look where the black is. The black's in the bottom and the white to the top. So even in this agenda, this is still on the bottom.
+*[[1:27:41](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5261s)]* **On screen** — So the first image we have here is this: it's a rainbow flag symbolizing homosexuality, which is a blasphemy against God, because the rainbow represents the covenant with God and Noah, not flooding the earth. The white man who took that and blasphemed God again, Revelation 13, with this nonsense. And do you see the fist? Look where the black is. The black's in the bottom and the white to the top. So even in this agenda, this is still on the bottom.
 
-*[[1:33:21](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5601s)]* **In The News: Malcolm X on the March on Washington: "If I have a cup of coffee that's too strong for me because it's too black, I weaken it by pouring cream into it." And: "This is what happened with the March on Washington. They didn't integrate it, they infiltrated it."** — So that's what happens when you add the other nations into your business. You pretty much integrate it to the point where it's no longer your movement anymore. It becomes someone else's.
+*[[1:34:11](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5651s)]* **In The News: Malcolm X on the March on Washington: "If I have a cup of coffee that's too strong for me because it's too black, I weaken it by pouring cream into it." And: "This is what happened with the March on Washington. They didn't integrate it, they infiltrated it."** — So that's what happens when you add the other nations into your business. You pretty much integrate it to the point where it's no longer your movement anymore. It becomes someone else's.
 
 **[Sirach 12:10-17](/bible/sirach/12#v10)**  *[[1:36:25](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5785s)]*
 
@@ -594,7 +594,7 @@ Reading from *The Martyrdom of Man*, p. 15  *[[1:14:03](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from The definition of undermine  *[[1:38:41](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5921s)]*
+Reading from The definition of undermine  *[[1:39:24](https://www.youtube.com/watch?v=Knnde9PdG-A&t=5964s)]*
 
 > erode the base or foundation of
 
@@ -605,7 +605,7 @@ Reading from The definition of undermine  *[[1:38:41](https://www.youtube.com/wa
 </div>
 
 
-**[1 Esdras 5:68-73](/bible/1-esdras/5#v68)**  *[[1:40:35](https://www.youtube.com/watch?v=Knnde9PdG-A&t=6035s)]*
+**[1 Esdras 5:68-73](/bible/1-esdras/5#v68)**  *[[1:42:24](https://www.youtube.com/watch?v=Knnde9PdG-A&t=6144s)]*
 
 > <sup>[68](/bible/1-esdras/5#v68)</sup> So they went to Zorobabel and Jesus, and to the chief of the families, and said unto them, We will build together with you.
 
@@ -634,7 +634,7 @@ Reading from The definition of undermine  *[[1:38:41](https://www.youtube.com/wa
 - until the reign of Darius: So the heathens had secret plots, popular persuasions, which will be the media today, and commotions, goes into riots and protests. Same nonsense.
 
 
-**[Sirach 19:28-29](/bible/sirach/19#v28)**  *[[1:44:07](https://www.youtube.com/watch?v=Knnde9PdG-A&t=6247s)]*
+**[Sirach 19:28-29](/bible/sirach/19#v28)**  *[[1:44:42](https://www.youtube.com/watch?v=Knnde9PdG-A&t=6282s)]*
 
 > <sup>[28](/bible/sirach/19#v28)</sup> And if for want of power he be hindered from sinning, yet when he findeth opportunity he will do evil.
 
@@ -651,7 +651,7 @@ Reading from The definition of undermine  *[[1:38:41](https://www.youtube.com/wa
 
 ## In Closing
 
-*[[1:49:23](https://www.youtube.com/watch?v=Knnde9PdG-A&t=6563s)]* All right, so we're gonna wrap it up. I wasn't able to finish. I might finish going something else next week. All right, so hope you enjoyed the class.
+*[[1:49:54](https://www.youtube.com/watch?v=Knnde9PdG-A&t=6594s)]* All right, so we're gonna wrap it up. I wasn't able to finish. I might finish going something else next week. All right, so hope you enjoyed the class.
 
 ---
 

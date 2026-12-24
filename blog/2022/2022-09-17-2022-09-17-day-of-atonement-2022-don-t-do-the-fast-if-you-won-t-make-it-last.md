@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "prayer"]
 
 ## Introduction
 
-*[[6:26](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=386s)]* Happy Sabbath. Today we're going to go over the day of atonement. I don't want to take for granted that everyone knows what the day of atonement is. Some of you, as I said before, you never heard anything about the day of atonement. None of you know that this day comes every single year, and we are supposed to honor it.
+*[[6:44](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=404s)]* Happy Sabbath. Today we're going to go over the day of atonement. I don't want to take for granted that everyone knows what the day of atonement is. Some of you, as I said before, you never heard anything about the day of atonement. None of you know that this day comes every single year, and we are supposed to honor it.
 
 ## Scriptures Opened
 
-**[Leviticus 23:27](/bible/leviticus/23#v27)**  *[[1:24:09](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=5049s)]*
+**[Leviticus 23:27](/bible/leviticus/23#v27)**  *[[1:25:05](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=5105s)]*
 
 > <sup>[27](/bible/leviticus/23#v27)</sup> Also on the tenth day of this seventh month there shall be a day of atonement: it shall be an holy convocation unto you; and ye shall afflict your souls, and offer an offering made by fire unto the Lord.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "prayer"]
 - offer an offering made by fire unto the Lord: So we don't do the offering made by fire, because animal sacrifice was replaced by Christ sacrificing himself on the cross. His blood is more precious than the blood of animals. When you're read in the New Testament where it says that a law is done away with, that is the only law that was done away with: the law of animal sacrifice. Christ is the end of the law. He didn't say that you can start stealing and killing and committing adultery. When it says Christ is the end of the law, it's the end of animal sacrifice. You have to keep it in context: what law did he end?
 
 
-**[Matthew 5:17-20](/bible/matthew/5#v17)**  *[[1:29:32](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=5372s)]*
+**[Matthew 5:17-20](/bible/matthew/5#v17)**  *[[1:30:00](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=5400s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "prayer"]
 
 <div class="reading">
 
-Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=5985s)]*
+Reading from The word atonement  *[[1:40:20](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=6020s)]*
 
 > Atonement: reparation for a wrong or injury. She wanted to make atonement for her husband's behavior. In religious context: reparation or expiation for sin. An annual ceremony of confession and atonement for sin.
 
@@ -74,7 +74,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 </div>
 
 
-**[Leviticus 23:27-28](/bible/leviticus/23#v27)**  *[[1:51:15](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=6675s)]*
+**[Leviticus 23:27-28](/bible/leviticus/23#v27)**  *[[1:52:02](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=6722s)]*
 
 > <sup>[27](/bible/leviticus/23#v27)</sup> Also on the tenth day of this seventh month there shall be a day of atonement: it shall be an holy convocation unto you; and ye shall afflict your souls, and offer an offering made by fire unto the Lord.
 
@@ -93,16 +93,16 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - to make an atonement for you: Now if you're pregnant, consult your doctor. If you're on medication, consult your doctor. Don't just not eat food and then say IUIC told me not to eat. Some people have fainted, some people have passed out, their blood sugar goes low. They don't say it's the day of atonement, it's in the Bible, I'm trying to get right with God.
 
 
-**[Leviticus 23:29](/bible/leviticus/23#v29)**  *[[1:56:10](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=6970s)]*
+**[Leviticus 23:29](/bible/leviticus/23#v29)**  *[[1:57:42](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=7062s)]*
 
 > <sup>[29](/bible/leviticus/23#v29)</sup> For whatsoever soul it be that shall not be afflicted in that same day, he shall be cut off from among his people.
 
 - he shall be cut off from among his people: Meaning God takes that as disrespect. Then he says you can't be around your people.
 
 
-*[[1:58:44](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=7124s)]* Again, like I said, if you're sick, consult with your physician. If you're pregnant, speak to your husband. What we could do is show you what the Bible says. You could test the waters and see. I've seen a lot of people who take medication, and they tried it and they made it, and they rejoice. But do not go and do it and then blame us. All we did was show you it in the Bible.
+*[[1:59:44](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=7184s)]* Again, like I said, if you're sick, consult with your physician. If you're pregnant, speak to your husband. What we could do is show you what the Bible says. You could test the waters and see. I've seen a lot of people who take medication, and they tried it and they made it, and they rejoice. But do not go and do it and then blame us. All we did was show you it in the Bible.
 
-**[Deuteronomy 6:18-24](/bible/deuteronomy/6#v18)**  *[[2:00:19](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=7219s)]*
+**[Deuteronomy 6:18-24](/bible/deuteronomy/6#v18)**  *[[2:02:05](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=7325s)]*
 
 > <sup>[18](/bible/deuteronomy/6#v18)</sup> And thou shalt do that which is right and good in the sight of the Lord: that it may be well with thee, and that thou mayest go in and possess the good land which the Lord sware unto thy fathers,
 
@@ -141,7 +141,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - that he might preserve us alive: Keeping God's Commandments gives you everlasting life.
 
 
-**[Genesis 6:1-5](/bible/genesis/6#v1)**  *[[2:06:46](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=7606s)]*
+**[Genesis 6:1-5](/bible/genesis/6#v1)**  *[[2:07:18](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=7638s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 
@@ -170,7 +170,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - And God saw that the wickedness of man was great in the earth: If you leave men alone to do their own thing, their wickedness will be exceedingly great. If you're a man or a woman of God, the scriptures will resonate with your soul, and you say, look, I don't want to be that. I'm going to afflict my soul, I'm going to keep the day of atonement, and I'm going to keep this between me and God, and show them that I love him and I want to get right.
 
 
-**[Leviticus 23:29-31](/bible/leviticus/23#v29)**  *[[2:22:05](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=8525s)]*
+**[Leviticus 23:29-31](/bible/leviticus/23#v29)**  *[[2:22:34](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=8554s)]*
 
 > <sup>[29](/bible/leviticus/23#v29)</sup> For whatsoever soul it be that shall not be afflicted in that same day, he shall be cut off from among his people.
 
@@ -191,9 +191,9 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - it shall be a statute for ever throughout your generations: And I'll show you people that say, oh, that was at that time, you don't have to do it again. So you have to show me where it says that we don't have to do it.
 
 
-*[[2:28:57](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=8937s)]* Day of atonement is Monday at sundown. On Monday, when the sun goes down, you stop eating, and you don't resume eating again until Tuesday. 24 hours, Monday sundown to Tuesday sundown. This coming Monday, it's the 19th, right? Monday the 19th, when the sun goes down, that Monday is when the fast begins.
+*[[2:29:28](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=8968s)]* Day of atonement is Monday at sundown. On Monday, when the sun goes down, you stop eating, and you don't resume eating again until Tuesday. 24 hours, Monday sundown to Tuesday sundown. This coming Monday, it's the 19th, right? Monday the 19th, when the sun goes down, that Monday is when the fast begins.
 
-**[1 Maccabees 1:13-15](/bible/1-maccabees/1#v13)**  *[[2:28:57](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=8937s)]*
+**[1 Maccabees 1:13-15](/bible/1-maccabees/1#v13)**  *[[2:30:00](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=9000s)]*
 
 > <sup>[13](/bible/1-maccabees/1#v13)</sup> Then certain of the people were so forward herein, that they went to the king, who gave them licence to do after the ordinances of the heathen:
 
@@ -216,7 +216,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - And made themselves uncircumcised: They stopped doing the Lord's circumcision.
 
 
-**[Romans 5:10-11](/bible/romans/5#v10)**  *[[2:38:03](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=9483s)]*
+**[Romans 5:10-11](/bible/romans/5#v10)**  *[[2:39:07](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=9547s)]*
 
 > <sup>[10](/bible/romans/5#v10)</sup> For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life.
 
@@ -231,7 +231,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - by whom we have now received the atonement: Does that scripture say that because of Christ we receive the atonement, that we don't have to keep the day of atonement? Because there are Black Hebrew Israelites teaching that. That's why I read the definition. It does not say we don't have to keep the day of atonement. We do it forever. There's no time where it said, oh, you don't have to do it no more. If there's a scripture, please show it to me, because I haven't found a scripture. But they will use this word and say Christ is our atonement, so we don't have to keep the day no more.
 
 
-**[Jonah 3:1-8](/bible/jonah/3#v1)**  *[[2:40:52](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=9652s)]*
+**[Jonah 3:1-8](/bible/jonah/3#v1)**  *[[2:41:36](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=9696s)]*
 
 > <sup>[1](/bible/jonah/3#v1)</sup> And the word of the Lord came unto Jonah the second time, saying,
 >
@@ -270,9 +270,9 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - yea, let them turn every one from his evil way: When you fast, you're supposed to be focusing on the things that you did wrong. That's what the day of atonement is: turn from your evil way. It's not just starve yourself and then go back to being a wicked. Change your life after the fast.
 
 
-*[[2:50:53](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=10253s)]* This is some of you: you got the cheeseburger right there and you got the Bible right there, and you're trying to decide which one. That's how some of you are right now, and I know it, because that's how I used to be also. I'm watching TV and I'm looking at the KFC commercial. I used to be that right there, trying to convince myself, maybe I don't have to do this. Y'all better not be like that on Monday night. Listen, don't be that dude. If you're gonna do the fast, make it last forever, like Keith Sweat says.
+*[[2:50:42](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=10242s)]* This is some of you: you got the cheeseburger right there and you got the Bible right there, and you're trying to decide which one. That's how some of you are right now, and I know it, because that's how I used to be also. I'm watching TV and I'm looking at the KFC commercial. I used to be that right there, trying to convince myself, maybe I don't have to do this. Y'all better not be like that on Monday night. Listen, don't be that dude. If you're gonna do the fast, make it last forever, like Keith Sweat says.
 
-**[Sirach 34:25-26](/bible/sirach/34#v25)**  *[[2:53:20](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=10400s)]*
+**[Sirach 34:25-26](/bible/sirach/34#v25)**  *[[2:54:21](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=10461s)]*
 
 > <sup>[25](/bible/sirach/34#v25)</sup> He that washeth himself after the touching of a dead body, if he touch it again, what availeth his washing?
 
@@ -295,7 +295,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - or what doth his humbling profit him: Why did you humble yourself? What profit was it, if right after the fast you're gonna go right back to being that wicked that you was? So don't be fake, eat the steak.
 
 
-**[Jeremiah 14:10-13](/bible/jeremiah/14#v10)**  *[[2:59:08](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=10748s)]*
+**[Jeremiah 14:10-13](/bible/jeremiah/14#v10)**  *[[3:00:45](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=10845s)]*
 
 > <sup>[10](/bible/jeremiah/14#v10)</sup> Thus saith the Lord unto this people, Thus have they loved to wander, they have not refrained their feet, therefore the Lord doth not accept them; he will now remember their iniquity, and visit their sins.
 
@@ -328,7 +328,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - but I will give you assured peace in this place: Come join this camp, everything is going to be good, nothing bad happens here. If nothing is happening where you are, because you ain't keeping God's laws, so Satan ain't stepping to you, because you're already wicked, you're not a problem to them.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[3:06:46](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=11206s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[3:08:09](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=11289s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -339,7 +339,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - and have the testimony of Jesus Christ: So Satan is specific about who he's going to attack and who he's going to leave alone. Satan is going to systematically target the people who keep the Commandments and have the testimony of Jesus Christ. Everybody does not keep the Commandments.
 
 
-**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[3:12:05](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=11525s)]*
+**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[3:12:17](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=11537s)]*
 
 > <sup>[5](/bible/1-corinthians/7#v5)</sup> Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.
 
@@ -350,7 +350,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - and come together again: Then after you've finished the fast, you can go and do the do. No sexual relations on the fast.
 
 
-**[James 5:14-16](/bible/james/5#v14)**  *[[3:14:06](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=11646s)]*
+**[James 5:14-16](/bible/james/5#v14)**  *[[3:14:44](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=11684s)]*
 
 > <sup>[14](/bible/james/5#v14)</sup> Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
 
@@ -369,7 +369,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - The effectual fervent prayer of a righteous man availeth much: You confess your faults to someone who you know is keeping the Commandments, that's not going to gossip, that's not going to tell your business, that's not going to make you feel bad, that's not going to embarrass you, because they're walking in righteousness. Those prayers will avail through the clouds and go to God. A righteous man is going to feel sorrow for you, and they're going to go to talk to God on your behalf, and pray with you, so that you could get better, not gossip about you.
 
 
-**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[3:20:09](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=12009s)]*
+**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[3:20:20](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=12020s)]*
 
 > <sup>[23](/bible/matthew/5#v23)</sup> Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee;
 
@@ -384,7 +384,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - and then come and offer thy gift: And then give the offering. Because a lot of you are fake. You'll come to the church week after week after week, meanwhile you have issue with another brother or sister. What he's saying is, fix that problem first, and don't be fake.
 
 
-**[John 15:10](/bible/john/15#v10)**  *[[3:39:11](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=13151s)]*
+**[John 15:10](/bible/john/15#v10)**  *[[3:39:34](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=13174s)]*
 
 > <sup>[10](/bible/john/15#v10)</sup> If ye keep my commandments, ye shall abide in my love; even as I have kept my Father’s commandments, and abide in his love.
 
@@ -401,14 +401,14 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
     This is how we show love to God, to Christ. So we're justified through Christ dying on the cross, but we have to keep the laws of God.
 
 
-**[Leviticus 23:32](/bible/leviticus/23#v32)**  *[[3:41:57](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=13317s)]*
+**[Leviticus 23:32](/bible/leviticus/23#v32)**  *[[3:43:07](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=13387s)]*
 
 > <sup>[32](/bible/leviticus/23#v32)</sup> It shall be unto you a sabbath of rest, and ye shall afflict your souls: in the ninth day of the month at even, from even unto even, shall ye celebrate your sabbath.
 
 - in the ninth day of the month at even, from even unto even, shall ye celebrate your sabbath: When you read in 27, it says also on the 10th day of this seventh month. Remember, the ninth day carries into the tenth. We're starting on a Monday and it's ending on a Tuesday. It's not just that one 24 hour period; the day crosses over. We start the day on a Monday, but we end it on a Tuesday. That's why it's written that way.
 
 
-**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[3:48:59](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=13739s)]*
+**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[3:50:28](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=13828s)]*
 
 > <sup>[14](/bible/jeremiah/3#v14)</sup> Turn, O backsliding children, saith the Lord; for I am married unto you: and I will take you one of a city, and two of a family, and I will bring you to Zion:
 
@@ -419,7 +419,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - and two of a family: Some of you want your whole family to come. You'll be lucky if you get another family member. We saw that in the time of Lot: when the destruction was coming, God said if you could find me 50 good people I won't destroy the city. Then he dropped it down to 30, then 20, then 10, and he couldn't find. So not every place that's going to be a congregation.
 
 
-**[Sirach 33:13-18](/bible/sirach/33#v13)**  *[[4:10:07](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=15007s)]*
+**[Sirach 33:13-18](/bible/sirach/33#v13)**  *[[4:11:16](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=15076s)]*
 
 > <sup>[13](/bible/sirach/33#v13)</sup> As the clay is in the potter’s hand, to fashion it at his pleasure: so man is in the hand of him that made him, to render to them as liketh him best.
 
@@ -450,7 +450,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - Hear me, O ye great men of the people: So you've got to listen to these words. When we do this class, it's not just for me to communicate to you. I don't take the praise. If you look at these pastors, Creflo Dollar, T.D. Jakes, Gino Jennings, they're trying to move the crowd for more money. I'm trying to move the crowd to go to God. That's why I don't ask for no money; that's not my motivating factor here. What motivates me is that I'm learning this stuff to bring you closer to God. When you get closer to God, that's how I get my reward.
 
 
-**[Matthew 6:16-18](/bible/matthew/6#v16)**  *[[4:16:41](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=15401s)]*
+**[Matthew 6:16-18](/bible/matthew/6#v16)**  *[[4:18:07](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=15487s)]*
 
 > <sup>[16](/bible/matthew/6#v16)</sup> Moreover when ye fast, be not, as the hypocrites, of a sad countenance: for they disfigure their faces, that they may appear unto men to fast. Verily I say unto you, They have their reward.
 
@@ -469,9 +469,9 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 - That thou appear not unto men to fast: You're not supposed to be putting on an act while you're doing the fast. Some people are actors.
 
 
-*[[4:29:08](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=16148s)]* When you go to the enemy and you try to tear down the nation, there is no forgiveness for that. Christ says if you blaspheme against God, there's no forgiveness. Let's let the Bible say it.
+*[[4:29:28](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=16168s)]* When you go to the enemy and you try to tear down the nation, there is no forgiveness for that. Christ says if you blaspheme against God, there's no forgiveness. Let's let the Bible say it.
 
-**[Hebrews 6:4-8](/bible/hebrews/6#v4)**  *[[4:29:08](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=16148s)]*
+**[Hebrews 6:4-8](/bible/hebrews/6#v4)**  *[[4:30:07](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=16207s)]*
 
 > <sup>[4](/bible/hebrews/6#v4)</sup> For it is impossible for those who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost,
 
@@ -529,7 +529,7 @@ Reading from The word atonement  *[[1:39:45](https://www.youtube.com/watch?v=AG1
 
 ## In Closing
 
-*[[4:40:31](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=16831s)]* So I think we're going to end on that note. I think y'all need to meditate on that. Israel, love you. Thanks for spending time with you. Hope all y'all make it through the day of atonement. For those of you who can't make it, you just send me a short email, I'll keep you in prayer. Thanks for supporting me, thanks for supporting Israel United in Christ. Keep the bishop in prayer, keep the leadership in prayer.
+*[[4:41:41](https://www.youtube.com/watch?v=AG1B6WqYUwE&t=16901s)]* So I think we're going to end on that note. I think y'all need to meditate on that. Israel, love you. Thanks for spending time with you. Hope all y'all make it through the day of atonement. For those of you who can't make it, you just send me a short email, I'll keep you in prayer. Thanks for supporting me, thanks for supporting Israel United in Christ. Keep the bishop in prayer, keep the leadership in prayer.
 
 ---
 

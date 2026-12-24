@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 
 ## Introduction
 
-*[[25:39](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=1539s)]* To the honorable daughters of Sarah we say shalom. Clap your hand for yourself, and we also thank the Lord to bring the unity back. Let's keep the unity between us, let's keep the love going. Learn how to control your thoughts, knowing that this is a family trying to build. Always remember this is a family. Don't get in your emotion and your feeling and destroy what God trying to build in you. I don't know how many of y'all saw the movie Antebellum. At the beginning the wording was: the past is never dead, it's not even the past. You cannot ignore your past no more than you can ignore your memories. Although our people want to forget their past, try to forget their past, you cannot forget it. So today's lesson is going to deal with our past, our past and where we all come from: how Cain does return as Esau.
+*[[26:10](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=1570s)]* To the honorable daughters of Sarah we say shalom. Clap your hand for yourself, and we also thank the Lord to bring the unity back. Let's keep the unity between us, let's keep the love going. Learn how to control your thoughts, knowing that this is a family trying to build. Always remember this is a family. Don't get in your emotion and your feeling and destroy what God trying to build in you. I don't know how many of y'all saw the movie Antebellum. At the beginning the wording was: the past is never dead, it's not even the past. You cannot ignore your past no more than you can ignore your memories. Although our people want to forget their past, try to forget their past, you cannot forget it. So today's lesson is going to deal with our past, our past and where we all come from: how Cain does return as Esau.
 
 ## Scriptures Opened
 
-**[Ecclesiastes 3:15](/bible/ecclesiastes/3#v15)**  *[[30:49](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=1849s)]*
+**[Ecclesiastes 3:15](/bible/ecclesiastes/3#v15)**  *[[31:26](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=1886s)]*
 
 > <sup>[15](/bible/ecclesiastes/3#v15)</sup> That which hath been is now; and that which is to be hath already been; and God requireth that which is past.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - That body you got dies once, and then you get judged, and then you come back. Now I know that's a hard saying.
 
 
-**[Ecclesiastes 1:9-10](/bible/ecclesiastes/1#v9)**  *[[37:11](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2231s)]*
+**[Ecclesiastes 1:9-10](/bible/ecclesiastes/1#v9)**  *[[37:39](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2259s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - Is there any thing whereof it may be said, See, this is new: We hear a baby cry, we say, see, this is a new baby. But from verse 4 again, he's saying no, it's not new. We are our past. How can you judge a baby that only lived for like three days? That spirit didn't live just for three days. That spirit was here before. This is what Solomon's explaining.
 
 
-**[John 1:19-21](/bible/john/1#v19)**  *[[42:03](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2523s)]*
+**[John 1:19-21](/bible/john/1#v19)**  *[[42:17](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2537s)]*
 
 > <sup>[19](/bible/john/1#v19)</sup> And this is the record of John, when the Jews sent priests and Levites from Jerusalem to ask him, Who art thou?
 >
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - Art thou Elias: Elias is Elijah. Why would they ask him that? These are learned scholars, doctors of the law. These are scribes and Pharisees. Are you Elijah? But wait a minute, Elijah was hundreds of years ago. Why would you ask a question like that?
 
 
-**[Matthew 11:13-14](/bible/matthew/11#v13)**  *[[43:54](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2634s)]*
+**[Matthew 11:13-14](/bible/matthew/11#v13)**  *[[44:20](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2660s)]*
 
 > <sup>[13](/bible/matthew/11#v13)</sup> For all the prophets and the law prophesied until John.
 >
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - this is Elias, which was for to come: He says this is Elijah, which was for to come, which was prophesied to come. So Christ just verified something that Christianity says does not exist: the regeneration of the soul, the regeneration of peoples on the planet. That's not what my pastor taught me. Well, that's why Christ said you must be born again. We gotta forget everything we've been taught by society and be truly born again.
 
 
-**[Matthew 17:11-13](/bible/matthew/17#v11)**  *[[45:44](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2744s)]*
+**[Matthew 17:11-13](/bible/matthew/17#v11)**  *[[46:04](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2764s)]*
 
 > <sup>[11](/bible/matthew/17#v11)</sup> And Jesus answered and said unto them, Elias truly shall first come, and restore all things.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - Then the disciples understood that he spake unto them of John the Baptist: Now they understood regarding Elijah was John. Even this goes over Christianity's head. Pastor T.D. is right? Really? So you put your pastor over the Son of God? Okay, then you stay over there.
 
 
-**[Matthew 11:3-6](/bible/matthew/11#v3)**  *[[48:30](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2910s)]*
+**[Matthew 11:3-6](/bible/matthew/11#v3)**  *[[49:17](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=2957s)]*
 
 > <sup>[3](/bible/matthew/11#v3)</sup> And said unto him, Art thou he that should come, or do we look for another?
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - And blessed is he, whosoever shall not be offended in me: People, like John himself, thought Christ was coming to deliver them then. But that was not Christ's mission, to deliver the people physically at that time.
 
 
-**[2 Thessalonians 2:2-3](/bible/2-thessalonians/2#v2)**  *[[51:03](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3063s)]*
+**[2 Thessalonians 2:2-3](/bible/2-thessalonians/2#v2)**  *[[51:57](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3117s)]*
 
 > <sup>[2](/bible/2-thessalonians/2#v2)</sup> That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - and that man of sin be revealed, the son of perdition: So two things have to happen before Christ come back. All 12 tribes of Israel must go into captivity, and then the man of sin must be revealed. He said then the Lord is going to return.
 
 
-**[Matthew 24:30-34](/bible/matthew/24#v30)**  *[[52:40](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3160s)]*
+**[Matthew 24:30-34](/bible/matthew/24#v30)**  *[[53:51](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3231s)]*
 
 > <sup>[30](/bible/matthew/24#v30)</sup> And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory.
 
@@ -127,14 +127,14 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - This generation shall not pass, till all these things be fulfilled: Now wait a minute, that generation is dead and gone. That's why you got to look at it with your spiritual eyes. You got to be born again. You got to forget all that you thought you knew about the Bible.
 
 
-**[Revelation 1:7](/bible/revelation/1#v7)**  *[[55:06](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3306s)]*
+**[Revelation 1:7](/bible/revelation/1#v7)**  *[[55:20](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3320s)]*
 
 > <sup>[7](/bible/revelation/1#v7)</sup> Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen.
 
 - and they also which pierced him: Wait a minute, the dude that pierced Christ when he was on the cross is dead, centuries ago. They must have read that a million times. They didn't understand it. That generation that Christ spoke of is going to be the same generation in his return. Some of them same spirits that said crucify him, crucify him, they back here today. Them Pharisees and them, all back today. And guess what, the righteous are back today too.
 
 
-**[Job 19:25-27](/bible/job/19#v25)**  *[[57:41](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3461s)]*
+**[Job 19:25-27](/bible/job/19#v25)**  *[[58:21](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3501s)]*
 
 > <sup>[25](/bible/job/19#v25)</sup> For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
     Show you it's not the kingdom. Flesh and blood, you ain't entering the kingdom with this type of body. So when Job said I'm going to see him in my flesh, that's before the kingdom.
 
 
-**[2 Esdras 4:40-41](/bible/2-esdras/4#v40)**  *[[1:00:16](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3616s)]*
+**[2 Esdras 4:40-41](/bible/2-esdras/4#v40)**  *[[1:00:38](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3638s)]*
 
 > <sup>[40](/bible/2-esdras/4#v40)</sup> So he answered me, and said, Go thy way to a woman with child, and ask of her when she hath fulfilled her nine months, if her womb may keep the birth any longer within her.
 >
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - In the grave the chambers of souls are like the womb of a woman: He said the grave is like the womb of a woman. The earth can't hold a dead but for so long. That's some heavy stuff right there.
 
 
-**[1 Corinthians 2:12-14](/bible/1-corinthians/2#v12)**  *[[1:01:16](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3676s)]*
+**[1 Corinthians 2:12-14](/bible/1-corinthians/2#v12)**  *[[1:02:06](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3726s)]*
 
 > <sup>[12](/bible/1-corinthians/2#v12)</sup> Now we have received, not the spirit of the world, but the spirit which is of God; that we might know the things that are freely given to us of God.
 
@@ -179,14 +179,14 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - for they are foolishness unto him: You trying to show them that we come back, they go, that's some stupid stuff, that sounds like Hare Krishna reincarnation bull crap. No, mom, look, Christ said that John was Elijah. I know that, it just means he had a spirit that was like Elijah. They can't receive what the Bible is saying.
 
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:04:34](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3874s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:04:47](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3887s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
 - a good understanding have all they that do his commandments: Here's the key. They're missing a key element. The natural man won't understand that. Keep the command? No, no, no, grace, grace, grace.
 
 
-**[Genesis 4:4-7](/bible/genesis/4#v4)**  *[[1:06:42](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=4002s)]*
+**[Genesis 4:4-7](/bible/genesis/4#v4)**  *[[1:06:22](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=3982s)]*
 
 > <sup>[4](/bible/genesis/4#v4)</sup> And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the Lord had respect unto Abel and to his offering:
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
     I just want to show you all a precept for that verse 7. That's what it means: and unto thee shall be his desire, and thou shalt rule over him. Satan's at this man's right hand.
 
 
-**[Genesis 4:10-12](/bible/genesis/4#v10)**  *[[1:10:02](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=4202s)]*
+**[Genesis 4:10-12](/bible/genesis/4#v10)**  *[[1:12:02](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=4322s)]*
 
 > <sup>[10](/bible/genesis/4#v10)</sup> And he said, What hast thou done? the voice of thy brother’s blood crieth unto me from the ground.
 
@@ -250,7 +250,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - a fugitive and a vagabond shalt thou be in the earth: You know what a fugitive is? Someone that has never paid for their crimes. This is generational cursing here.
 
 
-**[Genesis 4:13-14](/bible/genesis/4#v13)**  *[[1:14:24](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=4464s)]*
+**[Genesis 4:13-14](/bible/genesis/4#v13)**  *[[1:15:01](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=4501s)]*
 
 > <sup>[13](/bible/genesis/4#v13)</sup> And Cain said unto the Lord, My punishment is greater than I can bear.
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
     So this was after the ark, after the flood. They already knew the law of murder. Don't let people fool you and go, no, no, those laws are instituted with Moses. Oh no, not all of them. Some were, some weren't.
 
 
-**[Exodus 21:12-14](/bible/exodus/21#v12)**  *[[1:17:34](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=4654s)]*
+**[Exodus 21:12-14](/bible/exodus/21#v12)**  *[[1:17:45](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=4665s)]*
 
 > <sup>[12](/bible/exodus/21#v12)</sup> He that smiteth a man, so that he die, shall be surely put to death.
 
@@ -297,7 +297,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 - seeing him not: So now you throw the rock in the air, you don't see nobody. You shoot a gun in the air, you don't see nobody. It just happened. It's accidental.
 
 
-**[Genesis 4:15](/bible/genesis/4#v15)**  *[[1:28:54](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5334s)]*
+**[Genesis 4:15](/bible/genesis/4#v15)**  *[[1:28:51](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5331s)]*
 
 > <sup>[15](/bible/genesis/4#v15)</sup> And the Lord said unto him, Therefore whosoever slayeth Cain, vengeance shall be taken on him sevenfold. And the Lord set a mark upon Cain, lest any finding him should kill him.
 
@@ -306,7 +306,7 @@ tags: ["IUIC in the ClassRoom", "anger", "edom-esau", "false-religion", "sabbath
 
 <div class="reading">
 
-Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5340s)]*
+Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:52](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5392s)]*
 
 > When Cain killed Abel he was horrified at himself and terrified of God, and so he carried the body away from beside the altar where it lay.
 
@@ -317,7 +317,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 </div>
 
 
-**[Genesis 4:17-22](/bible/genesis/4#v17)**  *[[1:30:55](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5455s)]*
+**[Genesis 4:17-22](/bible/genesis/4#v17)**  *[[1:31:09](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5469s)]*
 
 > <sup>[17](/bible/genesis/4#v17)</sup> And Cain knew his wife; and she conceived, and bare Enoch: and he builded a city, and called the name of the city, after the name of his son, Enoch.
 
@@ -338,7 +338,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 - an instructer of every artificer in brass and iron: So Tubal-cain was an instructor, meaning he instructed people on how to create weapons. I want you to understand that Cain seed began to create all forms of weaponry.
 
 
-**[Genesis 6:2-3](/bible/genesis/6#v2)**  *[[1:34:30](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5670s)]*
+**[Genesis 6:2-3](/bible/genesis/6#v2)**  *[[1:35:16](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5716s)]*
 
 > <sup>[2](/bible/genesis/6#v2)</sup> That the sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose.
 
@@ -351,14 +351,14 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 - for that he also is flesh: So these sons of God is man, in the flesh. The Bible's telling you who's talking about. So this is that sin that was going on: was interracial marriage, interracial sexuality.
 
 
-**[Exodus 1:12](/bible/exodus/1#v12)**  *[[1:38:44](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5924s)]*
+**[Exodus 1:12](/bible/exodus/1#v12)**  *[[1:39:59](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5999s)]*
 
 > <sup>[12](/bible/exodus/1#v12)</sup> But the more they afflicted them, the more they multiplied and grew. And they were grieved because of the children of Israel.
 
 - But the more they afflicted them, the more they multiplied and grew: What did the children of Israel do? They were born as a nation and made slaves. And why don't they ever ask themselves, well, what was their sin? What did we do?
 
 
-**[Exodus 4:22](/bible/exodus/4#v22)**  *[[1:39:43](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=5983s)]*
+**[Exodus 4:22](/bible/exodus/4#v22)**  *[[1:40:28](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6028s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 
@@ -373,7 +373,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 - Notice, after the sons of God did what they did, the Lord instituted the flood and killed everybody. After the flood, the nations are coming back. Now you've got this nation called Israel that God says, this is my son. This is the son of God. Do you understand what's going on here?
 
 
-**[Genesis 7:2](/bible/genesis/7#v2)**  *[[1:41:35](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6095s)]*
+**[Genesis 7:2](/bible/genesis/7#v2)**  *[[1:42:11](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6131s)]*
 
 > <sup>[2](/bible/genesis/7#v2)</sup> Of every clean beast thou shalt take to thee by sevens, the male and his female: and of beasts that are not clean by two, the male and his female.
 
@@ -388,9 +388,9 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
     Genesis 9:3 is when the diet changed from herbs and vegetation to meat. This is after the ark. The carnivores wasn't eating everything because they didn't eat meat at that time. Everything was vegan at that time, everything, man and animals.
 
 
-*[[1:46:36](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6396s)]* Before the flood you had nations upon earth. They were all destroyed. After the flood, guess what? One generation comes and another generation comes again. It's talking about mankind. So now man was on the earth, man gets destroyed off the earth, now the flood's past, man comes back again. The sons of God were killed before the flood; they came back in Egypt. That's what the Lord said: Israel is my son.
+*[[1:47:01](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6421s)]* Before the flood you had nations upon earth. They were all destroyed. After the flood, guess what? One generation comes and another generation comes again. It's talking about mankind. So now man was on the earth, man gets destroyed off the earth, now the flood's past, man comes back again. The sons of God were killed before the flood; they came back in Egypt. That's what the Lord said: Israel is my son.
 
-**[Wisdom of Solomon 10:3-4](/bible/wisdom-of-solomon/10#v3)**  *[[1:47:32](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6452s)]*
+**[Wisdom of Solomon 10:3-4](/bible/wisdom-of-solomon/10#v3)**  *[[1:48:16](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6496s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/10#v3)</sup> But when the unrighteous went away from her in his anger, he perished also in the fury wherewith he murdered his brother.
 
@@ -403,7 +403,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 - in a piece of wood of small value: The righteous was spared by wood. God had him create an ark of gopher's wood.
 
 
-**[Wisdom of Solomon 10:10](/bible/wisdom-of-solomon/10#v10)**  *[[1:49:15](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6555s)]*
+**[Wisdom of Solomon 10:10](/bible/wisdom-of-solomon/10#v10)**  *[[1:49:37](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6577s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/10#v10)</sup> When the righteous fled from his brother’s wrath, she guided him in right paths, shewed him the kingdom of God, and gave him knowledge of holy things, made him rich in his travels, and multiplied the fruit of his labours.
 
@@ -418,7 +418,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 - shewed him the kingdom of God: Wisdom showed Jacob the kingdom of God. That's when he went to sleep and he saw angels going up and down, from heaven to the earth.
 
 
-**[Genesis 28:12-14](/bible/genesis/28#v12)**  *[[1:51:52](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6712s)]*
+**[Genesis 28:12-14](/bible/genesis/28#v12)**  *[[1:51:42](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6702s)]*
 
 > <sup>[12](/bible/genesis/28#v12)</sup> And he dreamed, and behold a ladder set up on the earth, and the top of it reached to heaven: and behold the angels of God ascending and descending on it.
 >
@@ -429,7 +429,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 - and in thy seed shall all the families of the earth be blessed: He's telling Jacob your seed will be scattered from the north, south, east, going to be scattered throughout the world. He's talking about the Israelites scattered everywhere. Christians will read that, then go, see, the Chinese is blessed, see, the white man, Irish. No. It's telling you to see that Jacob is going to be everywhere.
 
 
-**[Wisdom of Solomon 14:6](/bible/wisdom-of-solomon/14#v6)**  *[[1:53:31](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6811s)]*
+**[Wisdom of Solomon 14:6](/bible/wisdom-of-solomon/14#v6)**  *[[1:54:17](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6857s)]*
 
 > <sup>[6](/bible/wisdom-of-solomon/14#v6)</sup> For in the old time also, when the proud giants perished, the hope of the world governed by thy hand escaped in a weak vessel, and left to all ages a seed of generation.
 
@@ -438,37 +438,37 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 - escaped in a weak vessel: Who escaped in a weak vessel? That was Noah and his family, and the animals that was with him.
 
 
-*[[1:54:24](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6864s)]* So God cursed Cain. Cursed him from the earth. Melanin was gone. That was before the flood. What happened after the flood?
+*[[1:55:26](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6926s)]* So God cursed Cain. Cursed him from the earth. Melanin was gone. That was before the flood. What happened after the flood?
 
-**[Genesis 25:25](/bible/genesis/25#v25)**  *[[1:55:19](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6919s)]*
+**[Genesis 25:25](/bible/genesis/25#v25)**  *[[1:55:44](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6944s)]*
 
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
 - And the first came out red, all over like an hairy garment: So this kid had no melanin either. Notice, this is after the flood, after everybody's dead. Now this baby comes into earth cursed from the earth, with no melanin. Hmm. I wonder who this spirit is.
 
 
-**[Genesis 27:41](/bible/genesis/27#v41)**  *[[1:56:23](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=6983s)]*
+**[Genesis 27:41](/bible/genesis/27#v41)**  *[[1:56:44](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7004s)]*
 
 > <sup>[41](/bible/genesis/27#v41)</sup> And Esau hated Jacob because of the blessing wherewith his father blessed him: and Esau said in his heart, The days of mourning for my father are at hand; then will I slay my brother Jacob.
 
 - And Esau hated Jacob because of the blessing: Now from there, that was before the flood. Let's go after the flood. He hated his brother. He couldn't stand his brother. He wanted to murder his brother.
 
 
-**[Genesis 27:40](/bible/genesis/27#v40)**  *[[1:57:12](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7032s)]*
+**[Genesis 27:40](/bible/genesis/27#v40)**  *[[1:57:48](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7068s)]*
 
 > <sup>[40](/bible/genesis/27#v40)</sup> And by thy sword shalt thou live, and shalt serve thy brother; and it shall come to pass when thou shalt have the dominion, that thou shalt break his yoke from off thy neck.
 
 - And by thy sword shalt thou live: So Esau's kids had the art of weapons. That was Esau's blessing. You and your descendants gonna live by the sword. They had the blessing of war, just like Cain's seed had the blessing of war, making all manner of weapons. Does Esau have that power today on earth? You better believe they got that power. They got weapons you wouldn't even put on TV yet.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[1:58:01](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7081s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[1:58:22](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7102s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
 - Because thou hast had a perpetual hatred: See, some of y'all think, or some of the people listening, you think you can really charm this white man to love black people. The Bible has prophesied. This is for you entertainers out there, to think you got the magic words. Your words is garbage.
 
 
-**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[1:59:41](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7181s)]*
+**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[2:00:44](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7244s)]*
 
 > <sup>[2](/bible/ezekiel/35#v2)</sup> Son of man, set thy face against mount Seir, and prophesy against it,
 
@@ -481,7 +481,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
     Esau is Edom. So Esau is Edom, and they dwelt where? In mount Seir.
 
 
-**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[2:01:45](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7305s)]*
+**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[2:03:04](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7384s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
@@ -490,7 +490,7 @@ Reading from *West African Studies* by Mary H. Kingsley  *[[1:29:00](https://www
 
 <div class="reading">
 
-Reading from *Modern Judaism* by John Allen, p. 231  *[[2:02:50](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7370s)]*
+Reading from *Modern Judaism* by John Allen, p. 231  *[[2:03:49](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7429s)]*
 
 > That the descendants of Esau, the sworn enemies of the descendants of Jacob even to the end of the world,
 
@@ -515,7 +515,7 @@ Reading from *Modern Judaism* by John Allen, p. 231  *[[2:02:50](https://www.you
 </div>
 
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[2:13:08](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7988s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[2:13:17](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=7997s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -532,7 +532,7 @@ Reading from *Modern Judaism* by John Allen, p. 231  *[[2:02:50](https://www.you
 - Then you got Protestants to say, well, that's why we broke off from the Catholic church. Oh, you don't believe the pope represents God on earth? Thank you. But you took white man Jesus with you. You also took Christmas with you. You took the virgin birth with you. You took Easter with you. You took all the doctrines from the Catholic church and you hold it true.
 
 
-**[2 Thessalonians 2:8-12](/bible/2-thessalonians/2#v8)**  *[[2:18:54](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8334s)]*
+**[2 Thessalonians 2:8-12](/bible/2-thessalonians/2#v8)**  *[[2:19:29](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8369s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -571,21 +571,21 @@ Reading from *Modern Judaism* by John Allen, p. 231  *[[2:02:50](https://www.you
 - but had pleasure in unrighteousness: Pleasure in sin. Pleasure in breaking God's laws. Ain't keeping no Passover, keep Easter though. They talk about replacement theology. They are replacement theology.
 
 
-**[Romans 9:13](/bible/romans/9#v13)**  *[[2:26:06](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8766s)]*
+**[Romans 9:13](/bible/romans/9#v13)**  *[[2:26:24](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8784s)]*
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 
 - Jacob have I loved, but Esau have I hated: So even in the New Testament Paul has to remind us: listen, God hates Esau. Who was Esau at the time of Paul? The Roman empire. But Paul could not write God hates the Roman empire. Because Rome had checkpoints, and examined and read everything. So Paul had to write in code. And guess who delivered his writings? A sister named Phoebe.
 
 
-**[Romans 16:27](/bible/romans/16#v27)**  *[[2:27:59](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8879s)]*
+**[Romans 16:27](/bible/romans/16#v27)**  *[[2:28:03](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8883s)]*
 
 > <sup>[27](/bible/romans/16#v27)</sup> To God only wise, be glory through Jesus Christ for ever. Amen. Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.
 
 - and sent by Phebe servant of the church at Cenchrea: So this sister, she was putting her life on the line. She obviously had freedom. She was freeborn, was able to do those travels, and had the money to do so. That's some faith right there, to make sure that the letters that Paul wrote got to where they were supposed to be.
 
 
-**[1 John 3:10-14](/bible/1-john/3#v10)**  *[[2:28:49](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8929s)]*
+**[1 John 3:10-14](/bible/1-john/3#v10)**  *[[2:29:21](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=8961s)]*
 
 > <sup>[10](/bible/1-john/3#v10)</sup> In this the children of God are manifest, and the children of the devil: whosoever doeth not righteousness is not of God, neither he that loveth not his brother.
 
@@ -614,7 +614,7 @@ Reading from *Modern Judaism* by John Allen, p. 231  *[[2:02:50](https://www.you
 - We know that we have passed from death unto life, because we love the brethren: So when you see Israelite camps teaching of hatred for their brothers, hatred for us, they're abiding in death. When I came up, all we knew was the white man is the devil. But when we got asked questions like, hey, how do I mend things with my neighbor, we would be like, uh. Because we weren't learning that. I'm not saying that part is wrong, but I'm saying there's more to it than that: how to mend the nation, how to bring families back together.
 
 
-**[Matthew 5:21-22](/bible/matthew/5#v21)**  *[[2:41:51](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=9711s)]*
+**[Matthew 5:21-22](/bible/matthew/5#v21)**  *[[2:42:14](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=9734s)]*
 
 > <sup>[21](/bible/matthew/5#v21)</sup> Ye have heard that it was said by them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment:
 
@@ -635,7 +635,7 @@ Reading from *Modern Judaism* by John Allen, p. 231  *[[2:02:50](https://www.you
 - and whosoever shall say to his brother, Raca, shall be in danger of the council: That's name-calling, insults. It's done with a spirit of hatred. That's when you take men and women like that to counsel.
 
 
-**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[2:46:56](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10016s)]*
+**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[2:47:08](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10028s)]*
 
 > <sup>[23](/bible/matthew/5#v23)</sup> Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee;
 
@@ -656,7 +656,7 @@ Reading from *Modern Judaism* by John Allen, p. 231  *[[2:02:50](https://www.you
 
 <div class="reading">
 
-Reading from *Reconcile*, on screen  *[[2:53:29](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10409s)]*
+Reading from *Reconcile*, on screen  *[[2:53:33](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10413s)]*
 
 > Reconcile: restore friendly relations between.
 
@@ -669,7 +669,7 @@ Reading from *Reconcile*, on screen  *[[2:53:29](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *A Tribute for the Negro*  *[[2:56:10](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10570s)]*
+Reading from *A Tribute for the Negro*  *[[2:57:29](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10649s)]*
 
 > A remarkable fact in the history of Loango, in the empire of Congo, is that the country, according to a statement which was fully credited by Oldendorp himself, a writer of most correct judgment and of an unimpeachable veracity, contains many Jews settled in it, who retain their religious rights and the distinct habits which keep them isolated from other nations. Though thus separate from the African population, they are black, and resemble the other negroes in every respect as to physical character.
 
@@ -678,7 +678,7 @@ Reading from *A Tribute for the Negro*  *[[2:56:10](https://www.youtube.com/watc
 </div>
 
 
-**[Matthew 3:8-10](/bible/matthew/3#v8)**  *[[2:58:54](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10734s)]*
+**[Matthew 3:8-10](/bible/matthew/3#v8)**  *[[2:59:01](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=10741s)]*
 
 > <sup>[8](/bible/matthew/3#v8)</sup> Bring forth therefore fruits meet for repentance:
 
@@ -709,7 +709,7 @@ Reading from *A Tribute for the Negro*  *[[2:56:10](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[3:03:42](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=11022s)]* And with that, brothers and sisters, we say shalom.
+*[[3:03:46](https://www.youtube.com/watch?v=IyNTwUsJbW8&t=11026s)]* And with that, brothers and sisters, we say shalom.
 
 ---
 

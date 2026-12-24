@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 
 ## Introduction
 
-*[[0:22](https://www.youtube.com/watch?v=OfeSju75iMY&t=22s)]* Today's topic, we're going to go over the truth of Thanksgiving. The ten tribes that came over here, that you call Indians, the Bible calls the ten tribes of Israel; the North American Indians are the tribe of Gad, and the first Thanksgiving of the Indians and the pilgrims sitting down in peace is all bull crap, malarkey, and lies. Your Thanksgiving Day is based on genocide, evil, and bloodshed.
+*[[0:29](https://www.youtube.com/watch?v=OfeSju75iMY&t=29s)]* Today's topic, we're going to go over the truth of Thanksgiving. The ten tribes that came over here, that you call Indians, the Bible calls the ten tribes of Israel; the North American Indians are the tribe of Gad, and the first Thanksgiving of the Indians and the pilgrims sitting down in peace is all bull crap, malarkey, and lies. Your Thanksgiving Day is based on genocide, evil, and bloodshed.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:39](https://www.youtube.com/watch?v=OfeSju75iMY&t=39s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:42](https://www.youtube.com/watch?v=OfeSju75iMY&t=42s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -33,7 +33,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 - If you want deliverance, you must repent as the Israelites and keep the Most High's laws, statutes, and commandments.
 
 
-**[2 Esdras 13:40-45](/bible/2-esdras/13#v40)**  *[[1:05](https://www.youtube.com/watch?v=OfeSju75iMY&t=65s)]*
+**[2 Esdras 13:40-45](/bible/2-esdras/13#v40)**  *[[1:08](https://www.youtube.com/watch?v=OfeSju75iMY&t=68s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 >
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 > <sup>[45](/bible/2-esdras/13#v45)</sup> For through that country there was a great way to go, namely, of a year and a half: and the same region is called Arsareth.
 
 
-**[Hosea 11:10-11](/bible/hosea/11#v10)**  *[[2:20](https://www.youtube.com/watch?v=OfeSju75iMY&t=140s)]*
+**[Hosea 11:10-11](/bible/hosea/11#v10)**  *[[2:22](https://www.youtube.com/watch?v=OfeSju75iMY&t=142s)]*
 
 - The prophecy says that the Israelites shall walk after the Lord.
 
@@ -71,14 +71,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 - I will place them in their houses: the Most High is going to bring us back to our homeland.
 
 
-**[Deuteronomy 33:1](/bible/deuteronomy/33#v1)**  *[[3:24](https://www.youtube.com/watch?v=OfeSju75iMY&t=204s)]*
+**[Deuteronomy 33:1](/bible/deuteronomy/33#v1)**  *[[3:26](https://www.youtube.com/watch?v=OfeSju75iMY&t=206s)]*
 
 > <sup>[1](/bible/deuteronomy/33#v1)</sup> And this is the blessing, wherewith Moses the man of God blessed the children of Israel before his death.
 
 - Some of you don't understand that just as the prophet Esdras prophesied the ten tribes would come on this side of the world, the prophet Moses prophesied the same thing.
 
 
-**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[3:35](https://www.youtube.com/watch?v=OfeSju75iMY&t=215s)]*
+**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[4:14](https://www.youtube.com/watch?v=OfeSju75iMY&t=254s)]*
 
 > <sup>[20](/bible/deuteronomy/33#v20)</sup> And of Gad he said, Blessed be he that enlargeth Gad: he dwelleth as a lion, and teareth the arm with the crown of the head.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 - Why does it specify the crown of the head? Because the tribe of Gad had an unusual crown that was different than all the kings and leaders of the world. Their crown was made up of eagles' feathers.
 
 
-**[1 Chronicles 12:8](/bible/1-chronicles/12#v8)**  *[[5:01](https://www.youtube.com/watch?v=OfeSju75iMY&t=301s)]*
+**[1 Chronicles 12:8](/bible/1-chronicles/12#v8)**  *[[5:05](https://www.youtube.com/watch?v=OfeSju75iMY&t=305s)]*
 
 > <sup>[8](/bible/1-chronicles/12#v8)</sup> And of the Gadites there separated themselves unto David into the hold to the wilderness men of might, and men of war fit for the battle, that could handle shield and buckler, whose faces were like the faces of lions, and were as swift as the roes upon the mountains;
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 - Because the white man said in history they couldn't overcome them, they couldn't catch them; these guys are too swift for us. That's why they had to get the Buffalo Soldiers to help overcome them, and the so-called Mexicans.
 
 
-**[Deuteronomy 33:21](/bible/deuteronomy/33#v21)**  *[[7:23](https://www.youtube.com/watch?v=OfeSju75iMY&t=443s)]*
+**[Deuteronomy 33:21](/bible/deuteronomy/33#v21)**  *[[7:44](https://www.youtube.com/watch?v=OfeSju75iMY&t=464s)]*
 
 > <sup>[21](/bible/deuteronomy/33#v21)</sup> And he provided the first part for himself, because there, in a portion of the lawgiver, was he seated; and he came with the heads of the people, he executed the justice of the Lord, and his judgments with Israel.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 - The tribe of Gad executed the justice of the Lord, and his judgments with Israel.
 
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[9:37](https://www.youtube.com/watch?v=OfeSju75iMY&t=577s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[9:39](https://www.youtube.com/watch?v=OfeSju75iMY&t=579s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
@@ -134,14 +134,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 - How did this land become known as America? Psalm 49:11. God proved it and showed you it.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[11:13](https://www.youtube.com/watch?v=OfeSju75iMY&t=673s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[11:16](https://www.youtube.com/watch?v=OfeSju75iMY&t=676s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - Listen good: all these curses shall come upon thee and overtake thee if thou will not hearken to do all his commandments and his statutes.
 
 
-**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[11:31](https://www.youtube.com/watch?v=OfeSju75iMY&t=691s)]*
+**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[11:33](https://www.youtube.com/watch?v=OfeSju75iMY&t=693s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 >
@@ -162,11 +162,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "endurance", "eu
 - Google Thanksgiving genocide, or genocide Thanksgiving: they give you a list of the actual truth behind Thanksgiving.
 
 
-*[[14:08](https://www.youtube.com/watch?v=OfeSju75iMY&t=848s)]* **In The News: A clip from Goodbye Uncle Tom** — They show you American Indians beside the Negroes sold into slavery.
+*[[14:06](https://www.youtube.com/watch?v=OfeSju75iMY&t=846s)]* **In The News: A clip from Goodbye Uncle Tom** — They show you American Indians beside the Negroes sold into slavery.
 
 <div class="reading">
 
-Reading from a printout by Glen Ford, printed November 27th, 2006, on the truth behind Thanksgiving (the highlighted parts) · read by Deacon Asaph  *[[14:48](https://www.youtube.com/watch?v=OfeSju75iMY&t=888s)]*
+Reading from a printout by Glen Ford, printed November 27th, 2006, on the truth behind Thanksgiving (the highlighted parts) · read by Deacon Asaph  *[[15:01](https://www.youtube.com/watch?v=OfeSju75iMY&t=901s)]*
 
 > Why did America embrace Thanksgiving? Because a majority of population glories in the fruits if not the unpleasant details of genocide and slavery and feels good about their heritage.
 
@@ -187,7 +187,7 @@ Reading from a printout by Glen Ford, printed November 27th, 2006, on the truth 
 </div>
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[17:05](https://www.youtube.com/watch?v=OfeSju75iMY&t=1025s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[17:10](https://www.youtube.com/watch?v=OfeSju75iMY&t=1030s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -234,7 +234,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[17:59
 
 <div class="reading">
 
-Reading from the Glen Ford printout, continued, page eight · read by Deacon Asaph  *[[21:16](https://www.youtube.com/watch?v=OfeSju75iMY&t=1276s)]*
+Reading from the Glen Ford printout, continued, page eight · read by Deacon Asaph  *[[21:21](https://www.youtube.com/watch?v=OfeSju75iMY&t=1281s)]*
 
 > The country they claimed as their own was fathered by genocide and mothered by slavery.
 
@@ -253,14 +253,14 @@ Reading from the Glen Ford printout, continued, page eight · read by Deacon Asa
 </div>
 
 
-**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[23:29](https://www.youtube.com/watch?v=OfeSju75iMY&t=1409s)]*
+**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[23:34](https://www.youtube.com/watch?v=OfeSju75iMY&t=1414s)]*
 
 > <sup>[36](/bible/deuteronomy/28#v36)</sup> The Lord shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known; and there shalt thou serve other gods, wood and stone.
 
 - Did that happen to the so-called American Indians? Yes, cuz when they were made slaves throughout Europe, they were forced to worship the white image of Jesus Christ.
 
 
-**[Hosea 4:12](/bible/hosea/4#v12)**  *[[24:02](https://www.youtube.com/watch?v=OfeSju75iMY&t=1442s)]*
+**[Hosea 4:12](/bible/hosea/4#v12)**  *[[24:14](https://www.youtube.com/watch?v=OfeSju75iMY&t=1454s)]*
 
 > <sup>[12](/bible/hosea/4#v12)</sup> My people ask counsel at their stocks, and their staff declareth unto them: for the spirit of whoredoms hath caused them to err, and they have gone a whoring from under their God.
 
@@ -282,7 +282,7 @@ Reading from the Glen Ford printout, continued, page eight · read by Deacon Asa
 - The words of his mouth were smoother than butter, because the white man speaks good in his letters; he writes real well. But war was in his heart: behind all his words is war. That's what God says. You better believe the Bible, you disbelievers out there.
 
 
-**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[26:37](https://www.youtube.com/watch?v=OfeSju75iMY&t=1597s)]*
+**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[26:43](https://www.youtube.com/watch?v=OfeSju75iMY&t=1603s)]*
 
 - The Bible's written twofold: these Chaldeans at one time was making reference to the ancient Babylonians, but this time it's talking about the white man. That's why in Psalms it calls the white man the daughter of Babylon.
 
@@ -337,7 +337,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
 - A lot of you always write us, 'How do you know the Native American Indians are the tribe of Gad?' It's told you here. Jacob prophesied it, that which shall befall you in the last days.
 
 
-**[Genesis 49:19](/bible/genesis/49#v19)**  *[[32:55](https://www.youtube.com/watch?v=OfeSju75iMY&t=1975s)]*
+**[Genesis 49:19](/bible/genesis/49#v19)**  *[[32:57](https://www.youtube.com/watch?v=OfeSju75iMY&t=1977s)]*
 
 > <sup>[19](/bible/genesis/49#v19)</sup> Gad, a troop shall overcome him: but he shall overcome at the last.
 
@@ -348,7 +348,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
 - All these clues are in the Bible for you to read and understand.
 
 
-**[Isaiah 65:11](/bible/isaiah/65#v11)**  *[[34:06](https://www.youtube.com/watch?v=OfeSju75iMY&t=2046s)]*
+**[Isaiah 65:11](/bible/isaiah/65#v11)**  *[[34:10](https://www.youtube.com/watch?v=OfeSju75iMY&t=2050s)]*
 
 > <sup>[11](/bible/isaiah/65#v11)</sup> But ye are they that forsake the Lord, that forget my holy mountain, that prepare a table for that troop, and that furnish the drink offering unto that number.
 
@@ -378,7 +378,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
 > <sup>[9](/bible/hosea/7#v9)</sup> Strangers have devoured his strength, and he knoweth it not: yea, gray hairs are here and there upon him, yet he knoweth not.
 
 
-**[Proverbs 15:17](/bible/proverbs/15#v17)**  *[[37:55](https://www.youtube.com/watch?v=OfeSju75iMY&t=2275s)]*
+**[Proverbs 15:17](/bible/proverbs/15#v17)**  *[[38:01](https://www.youtube.com/watch?v=OfeSju75iMY&t=2281s)]*
 
 > <sup>[17](/bible/proverbs/15#v17)</sup> Better is a dinner of herbs where love is, than a stalled ox and hatred therewith.
 
@@ -412,7 +412,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
 - You talking about Thanksgiving Day: you better shut up before judgment come on you. And it's about to.
 
 
-**[Isaiah 1:14-17](/bible/isaiah/1#v14)**  *[[41:04](https://www.youtube.com/watch?v=OfeSju75iMY&t=2464s)]*
+**[Isaiah 1:14-17](/bible/isaiah/1#v14)**  *[[41:06](https://www.youtube.com/watch?v=OfeSju75iMY&t=2466s)]*
 
 > <sup>[14](/bible/isaiah/1#v14)</sup> Your new moons and your appointed feasts my soul hateth: they are a trouble unto me; I am weary to bear them.
 >
@@ -435,7 +435,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
 - Wash you, make you clean, meaning repent. We all must put away the evil of our doings, all the twelve tribes, and return to the laws, statutes, and commandments of the one true God.
 
 
-**[Lamentations 5:1-8](/bible/lamentations/5#v1)**  *[[44:35](https://www.youtube.com/watch?v=OfeSju75iMY&t=2675s)]*
+**[Lamentations 5:1-8](/bible/lamentations/5#v1)**  *[[44:39](https://www.youtube.com/watch?v=OfeSju75iMY&t=2679s)]*
 
 > <sup>[1](/bible/lamentations/5#v1)</sup> Remember, O Lord, what is come upon us: consider, and behold our reproach.
 >
@@ -472,7 +472,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
     Solomon is speaking in a spirit: what does the horse represent? Power, authority. Who was the servants sitting upon horses? The white man. There's a famous statue with the white man on a horse, a so-called American Indian on one side and a Negro on the other; the Negro got his gun up saying I'm going to fight for you, master, while the American Indian's gun is pointed down, because the majority of them refused to fight.
 
 
-**[Nahum 3:1-2](/bible/nahum/3#v1)**  *[[49:22](https://www.youtube.com/watch?v=OfeSju75iMY&t=2962s)]*
+**[Nahum 3:1-2](/bible/nahum/3#v1)**  *[[49:26](https://www.youtube.com/watch?v=OfeSju75iMY&t=2966s)]*
 
 - What does the word woe mean? Destruction. What's the bloody city? The United States of America. How did they get this land? Was it through peace? It was through bloodshed.
 
@@ -493,7 +493,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
 > <sup>[2](/bible/nahum/3#v2)</sup> The noise of a whip, and the noise of the rattling of the wheels, and of the pransing horses, and of the jumping chariots.
 
 
-**[2 Chronicles 28:8-11](/bible/2-chronicles/28#v8)**  *[[52:16](https://www.youtube.com/watch?v=OfeSju75iMY&t=3136s)]*
+**[2 Chronicles 28:8-11](/bible/2-chronicles/28#v8)**  *[[52:22](https://www.youtube.com/watch?v=OfeSju75iMY&t=3142s)]*
 
 > <sup>[8](/bible/2-chronicles/28#v8)</sup> And the children of Israel carried away captive of their brethren two hundred thousand, women, sons, and daughters, and took also away much spoil from them, and brought the spoil to Samaria.
 >
@@ -514,7 +514,7 @@ Reading from the Glen Ford printout, continued · read by Deacon Asaph  *[[31:11
 - This proves that the kingdom of Israel had the kingdom of Judah in captivity, slaves. You were quick to write on our comments, 'How could the Indians be Israelites when some of their tribes made the blacks slaves?' We just read that in the Bible.
 
 
-**[Revelation 7:4-5](/bible/revelation/7#v4)**  *[[54:57](https://www.youtube.com/watch?v=OfeSju75iMY&t=3297s)]*
+**[Revelation 7:4-5](/bible/revelation/7#v4)**  *[[55:01](https://www.youtube.com/watch?v=OfeSju75iMY&t=3301s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 >

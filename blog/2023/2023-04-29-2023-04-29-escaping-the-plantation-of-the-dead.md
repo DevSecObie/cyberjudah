@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 
 ## Introduction
 
-*[[5:50](https://www.youtube.com/watch?v=8dctVR-WNhI&t=350s)]* All praise to the Most High. First of all, I'm going to give all praises to the Father and the Son, Jesus Christ, for allowing us to come together again. You always got to thank the Lord for these great opportunities for us to fellowship once again. So we're going to go into the lesson. My lesson today is Escaping The Plantation Of The Dead, and we want to talk about the plantation of the dead. Plantation of the dead: dead not necessarily meaning physically dead, but mentally dead. And the objective of this class is to lead and teach our people how to escape that. This American Babylonian system is basically a plantation that has caused us to be dead in our mind and in our spirit.
+*[[6:19](https://www.youtube.com/watch?v=8dctVR-WNhI&t=379s)]* All praise to the Most High. First of all, I'm going to give all praises to the Father and the Son, Jesus Christ, for allowing us to come together again. You always got to thank the Lord for these great opportunities for us to fellowship once again. So we're going to go into the lesson. My lesson today is Escaping The Plantation Of The Dead, and we want to talk about the plantation of the dead. Plantation of the dead: dead not necessarily meaning physically dead, but mentally dead. And the objective of this class is to lead and teach our people how to escape that. This American Babylonian system is basically a plantation that has caused us to be dead in our mind and in our spirit.
 
 ## Scriptures Opened
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[13:50](https://www.youtube.com/watch?v=8dctVR-WNhI&t=830s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[14:00](https://www.youtube.com/watch?v=8dctVR-WNhI&t=840s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
@@ -30,42 +30,42 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - shall remain in the congregation of the dead: These people shall remain, those men and women, any of us that find ourselves on the outside of God's Commandments. They will be termed as the dead. So escaping the plantation is to escape the incubation machine, if you will, that causes us all to operate without God's laws, where we have hatred towards one another, We don't have any of that when we don't have God's Commandments, and we'll actually make that sick mind normal. We have normalized sick behavior. We have normalized madness in how we deal with each other.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[16:20](https://www.youtube.com/watch?v=8dctVR-WNhI&t=980s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[17:07](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1027s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
 - And their dead bodies shall lie in the street of the great city: So we're talking about escaping the plantation of the dead, and that plantation is basically a mentality of not keeping God's laws, of not keeping God's Commandments, where we live in comfort in being outside of God's Commandments. We've gotten comfortable with that, and we've made a culture out of that. Is talking about the Israelites. It's talking about spiritually dead.
 
 
-**[Baruch 3:4](/bible/baruch/3#v4)**  *[[18:02](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1082s)]*
+**[Baruch 3:4](/bible/baruch/3#v4)**  *[[18:36](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1116s)]*
 
 > <sup>[4](/bible/baruch/3#v4)</sup> O Lord Almighty, thou God of Israel, hear now the prayers of the dead Israelites, and of their children, which have sinned before thee, and not hearkened unto the voice of thee their God: for the which cause these plagues cleave unto us.
 
 - O Lord Almighty, thou God of Israel, hear now the prayers of the dead Israelites: If the people are truly dead, you can't hear their prayers. So if you're physically dead, nobody's hearing your prayers. So the Israelites were dead because they were not keeping God's Commandments, and we are living in a plantation system that causes us to be away from God's Commandments,.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[19:03](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1143s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[19:33](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1173s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
 - Come out of her, my people: The my people is Israel. Here we are on the book of Revelation, the New Testament, the last book of the New Testament, and the Lord is saying come out of her, my people. My people is not talking about all people. My people is the 12 tribes of Israel.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[19:50](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1190s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[20:10](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1210s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
 - My people are destroyed for lack of knowledge: Here's God's people again. All of this represents the dead. My people are destroyed for the lack of knowledge. The knowledge is the Commandments of the Most High. Our people have been destroyed because they don't have that. So that's what makes us dead.
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[19:50](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1190s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[20:36](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1236s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
 - Israel doth not know, my people doth not consider: My people are the Israelites that don't know where their land is at, and they don't know where their power is. Again, that's what makes us dead. So here you got a whole lot of scriptures that's pointing out about us being dead, and we're not physically dead.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[20:40](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1240s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[21:13](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1273s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - which spiritually is called Sodom: How in the hell does the world bypass real women and said this is woman of the year? And if we ever got to the point where we are comfortable with that, that is a super real plantation of destroyed minds, and that's what that whole purpose is designed for: to make that normal.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[24:09](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1449s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[23:37](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1417s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -83,14 +83,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - where also our Lord was crucified: Jesus Christ wasn't crucified in these countries, not at all. He was crucified in Jerusalem. But why do they say that the Lord was crucified, where also our Lord was crucified? Because they gave you Christianity, which is not about Jesus at all. Crucify means to destroy. Are they teaching us about the real Jesus? No. When you open up the Bible and read the Bible in its words, describes Christ as a black man.
 
 
-**[Revelation 1:1](/bible/revelation/1#v1)**  *[[25:38](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1538s)]*
+**[Revelation 1:1](/bible/revelation/1#v1)**  *[[25:56](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1556s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
 - The Revelation of Jesus Christ: So the revelation, meaning the revealing of Jesus Christ, our Lord and Savior. To reveal Jesus Christ means to make him known, make it plain for the people. If we're going to read about Jesus Christ, and the Bible says that he is to be revealed, especially if it's written down, what he looked like is not a mystery, because it's recorded.
 
 
-**[Revelation 1:14](/bible/revelation/1#v14)**  *[[26:27](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1587s)]*
+**[Revelation 1:14](/bible/revelation/1#v14)**  *[[26:39](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1599s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -99,14 +99,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - and his eyes were as a flame of fire: His eyes, the whites of his eyes, was red like a flame of fire, meaning because he drank wine. It wasn't that his eyes was red per se. When he drank, the alcohol would make your eyes red.
 
 
-**[Genesis 49:12](/bible/genesis/49#v12)**  *[[27:14](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1634s)]*
+**[Genesis 49:12](/bible/genesis/49#v12)**  *[[27:21](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1641s)]*
 
 > <sup>[12](/bible/genesis/49#v12)</sup> His eyes shall be red with wine, and his teeth white with milk.
 
 - His eyes shall be red with wine: That's Jesus Christ.
 
 
-**[Genesis 49:10](/bible/genesis/49#v10)**  *[[27:14](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1634s)]*
+**[Genesis 49:10](/bible/genesis/49#v10)**  *[[27:29](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1649s)]*
 
 > <sup>[10](/bible/genesis/49#v10)</sup> The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - and unto him shall the gathering of the people be: Shiloh, meaning the peaceable one. That's why they call him the Prince of Peace, because when Christ was put on the cross to die for the nation of Israel, he made peace between the Israelites and the Most High, because we have broke the first covenant. So once he was put on the cross and was the sacrifice that allowed us to atone for our sins, now we are made back into the good graces of the Lord. That's why it's calling his name Shiloh.
 
 
-**[Genesis 49:12](/bible/genesis/49#v12)**  *[[28:01](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1681s)]*
+**[Genesis 49:12](/bible/genesis/49#v12)**  *[[28:34](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1714s)]*
 
 > <sup>[12](/bible/genesis/49#v12)</sup> His eyes shall be red with wine, and his teeth white with milk.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - and his teeth white with milk: And why is it specifying his teeth? Because white teeth will definitely show up on a brown, dark brown-skinned man. Dig it. If he was a white man, you might not really catch his teeth so much, but because he's dark brown, the dark chocolate, you can see those pearly whites. Y'all dig it? That's the reason why the Most High put it in there like that: his teeth white with milk, because his teeth is white with the contrast of his burnt skin,
 
 
-**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[29:38](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1778s)]*
+**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[30:01](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1801s)]*
 
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - his feet like unto fine brass, as if they burned in a furnace: As if the feet were burned in a furnace. So that's that dark brown skin feet,. How in the world is the people going to say that the description of Jesus is not in the Bible, when we just clearly read it?
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[31:45](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1905s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[32:00](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1920s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -158,11 +158,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "health", "substance-abuse
 - where also our Lord was crucified: They lied about Jesus. That's the point. They lied about Jesus. So although we got Bibles, we don't read our Bibles. We don't find out that what the Bible is saying is actually true, and there's been a spell that's put over our minds that caused us to not even see clear English.
 
 
-*[[33:21](https://www.youtube.com/watch?v=8dctVR-WNhI&t=2001s)]* **Charles Manson (on screen)** — How is it that people have Bibles in their houses for years and still talking about we don't know what Jesus looked like? But then when I show them Charles Manson, your friendly neighborhood murderer. This is who they call Jesus. This is Charles Manson, a damn murderer, and this is what people say that Jesus Christ looked like, and that's nowhere in the Bible. We just read what Jesus Christ looks like. But for our people to believe that, that's letting you know that we are in an insane asylum called the plantation of the United States, and we have to escape from that, because it's nothing but dead people there, meaning dead in our brains.
+*[[33:13](https://www.youtube.com/watch?v=8dctVR-WNhI&t=1993s)]* **Charles Manson (on screen)** — How is it that people have Bibles in their houses for years and still talking about we don't know what Jesus looked like? But then when I show them Charles Manson, your friendly neighborhood murderer. This is who they call Jesus. This is Charles Manson, a damn murderer, and this is what people say that Jesus Christ looked like, and that's nowhere in the Bible. We just read what Jesus Christ looks like. But for our people to believe that, that's letting you know that we are in an insane asylum called the plantation of the United States, and we have to escape from that, because it's nothing but dead people there, meaning dead in our brains.
 
 <div class="reading">
 
-Reading from What does plantation mean in slavery (on screen)  *[[35:35](https://www.youtube.com/watch?v=8dctVR-WNhI&t=2135s)]*
+Reading from What does plantation mean in slavery (on screen)  *[[36:09](https://www.youtube.com/watch?v=8dctVR-WNhI&t=2169s)]*
 
 > What does plantation mean in slavery? A slave plantation was an agricultural farm that used enslaved people for labor.
 
@@ -177,7 +177,7 @@ Reading from What does plantation mean in slavery (on screen)  *[[35:35](https:/
 </div>
 
 
-**[Exodus 1:7-14](/bible/exodus/1#v7)**  *[[38:47](https://www.youtube.com/watch?v=8dctVR-WNhI&t=2327s)]*
+**[Exodus 1:7-14](/bible/exodus/1#v7)**  *[[39:18](https://www.youtube.com/watch?v=8dctVR-WNhI&t=2358s)]*
 
 > <sup>[7](/bible/exodus/1#v7)</sup> And the children of Israel were fruitful, and increased abundantly, and multiplied, and waxed exceeding mighty; and the land was filled with them.
 
@@ -212,7 +212,7 @@ Reading from What does plantation mean in slavery (on screen)  *[[35:35](https:/
 - in all manner of service in the field: All their service, everything that we did, we did it under hard bondage, we've done with rigor. So we worked hard in Egypt. But there was a lot of stuff that was going on back then. There was hell going on in our homes, just like now. Revellings, fornication, all that stuff was going on among the Israelites even in Goshen.
 
 
-**[Exodus 20:1-2](/bible/exodus/20#v1)**  *[[47:24](https://www.youtube.com/watch?v=8dctVR-WNhI&t=2844s)]*
+**[Exodus 20:1-2](/bible/exodus/20#v1)**  *[[47:36](https://www.youtube.com/watch?v=8dctVR-WNhI&t=2856s)]*
 
 > <sup>[1](/bible/exodus/20#v1)</sup> And God spake all these words, saying,
 >
@@ -227,7 +227,7 @@ Reading from What does plantation mean in slavery (on screen)  *[[35:35](https:/
 
 <div class="reading">
 
-Reading from The definition of Egypt, from a dictionary (on screen)  *[[50:24](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3024s)]*
+Reading from The definition of Egypt, from a dictionary (on screen)  *[[51:16](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3076s)]*
 
 > Egypt, which means shut in, restraint, misery, tribulation, distress.
 
@@ -247,7 +247,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[52:41](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3161s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[53:05](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3185s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -258,7 +258,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from *Emerge* magazine: 40 Years of a Mother's Agony  *[[57:50](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3470s)]*
+Reading from *Emerge* magazine: 40 Years of a Mother's Agony  *[[58:04](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3484s)]*
 
 > 40 Years of a Mother's Agony
 
@@ -275,7 +275,7 @@ Reading from *Emerge* magazine: 40 Years of a Mother's Agony  *[[57:50](https://
 </div>
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:00:23](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3623s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:00:48](https://www.youtube.com/watch?v=8dctVR-WNhI&t=3648s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -297,7 +297,7 @@ Reading from *Emerge* magazine: 40 Years of a Mother's Agony  *[[57:50](https://
 - Hope deferred: Deferred means put beyond your control for the moment, like when they defer payments. Well, that's how our people are in church. They got this pie in the sky: I'm going to get it later. Don't do nothing for yourselves now, just wait. No, them people don't believe. You have to have a mentality of making things happen now so that you can get to the true riches.
 
 
-**[Luke 16:11](/bible/luke/16#v11)**  *[[1:08:46](https://www.youtube.com/watch?v=8dctVR-WNhI&t=4126s)]*
+**[Luke 16:11](/bible/luke/16#v11)**  *[[1:09:21](https://www.youtube.com/watch?v=8dctVR-WNhI&t=4161s)]*
 
 > <sup>[11](/bible/luke/16#v11)</sup> If therefore ye have not been faithful in the unrighteous mammon, who will commit to your trust the true riches?
 
@@ -321,7 +321,7 @@ Reading from *Emerge* magazine: 40 Years of a Mother's Agony  *[[57:50](https://
 - maketh the heart sick: The Bible says we are prisoners of hope. It makes the heart sick. It makes the mind sick. Your heart is your mind. It makes your mind crazy, because your mind is supposed to be innovative. We got these great minds and we're unable to use them. That's a death sentence. That's Egypt.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:21:01](https://www.youtube.com/watch?v=8dctVR-WNhI&t=4861s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:21:34](https://www.youtube.com/watch?v=8dctVR-WNhI&t=4894s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -336,7 +336,7 @@ Reading from *Emerge* magazine: 40 Years of a Mother's Agony  *[[57:50](https://
 
 <div class="reading">
 
-Reading from News report on Rasheem Carter (on screen)  *[[1:27:48](https://www.youtube.com/watch?v=8dctVR-WNhI&t=5268s)]*
+Reading from News report on Rasheem Carter (on screen)  *[[1:28:26](https://www.youtube.com/watch?v=8dctVR-WNhI&t=5306s)]*
 
 > Police said they found no foul play was suspected in his death
 
@@ -355,18 +355,18 @@ Reading from News report on Rasheem Carter (on screen)  *[[1:27:48](https://www.
 </div>
 
 
-**[1 Maccabees 2:7](/bible/1-maccabees/2#v7)**  *[[1:32:04](https://www.youtube.com/watch?v=8dctVR-WNhI&t=5524s)]*
+**[1 Maccabees 2:7](/bible/1-maccabees/2#v7)**  *[[1:32:22](https://www.youtube.com/watch?v=8dctVR-WNhI&t=5542s)]*
 
 > <sup>[7](/bible/1-maccabees/2#v7)</sup> He said, Woe is me! wherefore was I born to see this misery of my people, and of the holy city, and to dwell there, when it was delivered into the hand of the enemy, and the sanctuary into the hand of strangers?
 
 
-*[[1:34:23](https://www.youtube.com/watch?v=8dctVR-WNhI&t=5663s)]* If we are really upset about what happened to Emmett Till, if we're really upset about what happened to Yusuf Hawkins, if we're really upset about what happened with Eric Garner, if we're really upset about what happened with Trayvon Martin. And think about this: the gun that was used to kill him got auctioned off for damn near hundreds of thousands of dollars. They said, man, I want that gun. That gun still got the smoke of you killing that. They can do that because there's no respect that we demand. We demand it. And the way you demand it: comes Fourth of July. You black people at home, don't spend a damn thing. Come Thanksgiving, Halloween, don't spend a damn thing, and say, you know what, I'm not going to give any more money into the system until they deal with my people right.
+*[[1:34:18](https://www.youtube.com/watch?v=8dctVR-WNhI&t=5658s)]* If we are really upset about what happened to Emmett Till, if we're really upset about what happened to Yusuf Hawkins, if we're really upset about what happened with Eric Garner, if we're really upset about what happened with Trayvon Martin. And think about this: the gun that was used to kill him got auctioned off for damn near hundreds of thousands of dollars. They said, man, I want that gun. That gun still got the smoke of you killing that. They can do that because there's no respect that we demand. We demand it. And the way you demand it: comes Fourth of July. You black people at home, don't spend a damn thing. Come Thanksgiving, Halloween, don't spend a damn thing, and say, you know what, I'm not going to give any more money into the system until they deal with my people right.
 
-*[[1:39:43](https://www.youtube.com/watch?v=8dctVR-WNhI&t=5983s)]* **Discipline** — Case in point, the Montgomery, Alabama boycott. Are y'all listening to me? Comfortable, but you're at the back of the bus, being treated like what they would call. Those don't belong in the front of this bus,. Imagine that. You would shove your dignity in your pocket. What was that word that we read? You would have to shut in and restrain how you really feel, and get up and kindly walk to the back and smile. That's exactly what's happening to you and your spirit when you have to swallow down what you know you should not have to do.
+*[[1:40:56](https://www.youtube.com/watch?v=8dctVR-WNhI&t=6056s)]* **Discipline** — Case in point, the Montgomery, Alabama boycott. Are y'all listening to me? Comfortable, but you're at the back of the bus, being treated like what they would call. Those don't belong in the front of this bus,. Imagine that. You would shove your dignity in your pocket. What was that word that we read? You would have to shut in and restrain how you really feel, and get up and kindly walk to the back and smile. That's exactly what's happening to you and your spirit when you have to swallow down what you know you should not have to do.
 
-*[[1:44:28](https://www.youtube.com/watch?v=8dctVR-WNhI&t=6268s)]* **The window** — Years ago I'm living in Harlem in New York. There was a store, an Arab store, and they have the window. I coined the phrase the window. So I go to the corner store and I want to go inside. The store is open, but the door's locked. In other words, we don't trust you after 12. That's the message. But we'll take your money. And then you will insult me by telling me to put my money on a damn turnstile for them to turn it around, take my money, and then they go and get whatever milk they want to give me. I said, well, at least my mind will be intact, and I'm trying to make my brothers have that same kind of dignity. That's how we all got to be.
+*[[1:44:32](https://www.youtube.com/watch?v=8dctVR-WNhI&t=6272s)]* **The window** — Years ago I'm living in Harlem in New York. There was a store, an Arab store, and they have the window. I coined the phrase the window. So I go to the corner store and I want to go inside. The store is open, but the door's locked. In other words, we don't trust you after 12. That's the message. But we'll take your money. And then you will insult me by telling me to put my money on a damn turnstile for them to turn it around, take my money, and then they go and get whatever milk they want to give me. I said, well, at least my mind will be intact, and I'm trying to make my brothers have that same kind of dignity. That's how we all got to be.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:00:20](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7220s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:00:24](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7224s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -375,7 +375,7 @@ Reading from News report on Rasheem Carter (on screen)  *[[1:27:48](https://www.
 - with ships: Tribulation. You shall be brought into tribulation again with ships. You see tribulation and you see distress.
 
 
-**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[2:04:26](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7466s)]*
+**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[2:04:48](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7488s)]*
 
 > <sup>[3](/bible/isaiah/14#v3)</sup> And it shall come to pass in the day that the Lord shall give thee rest from thy sorrow, and from thy fear, and from the hard bondage wherein thou wast made to serve,
 
@@ -386,17 +386,17 @@ Reading from News report on Rasheem Carter (on screen)  *[[1:27:48](https://www.
 - and from the hard bondage: That's the part that I want it right there. The Lord said that he will deliver us from the hard bondage. The Most High put the word hard bondage in there. Nobody else on the planet suffered what we suffered. So this Bible is talking about us. People in the church, they'll read that and they'll say, let's talk about so-called Jews, five years tops of that so-called Holocaust. I call it that because if you compare to what happened to us: 246 official years of being brought over here on those cargo ships. They were not the Love Boat.
 
 
-**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[2:10:02](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7802s)]*
+**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[2:10:45](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7845s)]*
 
 > <sup>[25](/bible/hebrews/10#v25)</sup> Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.
 
 
-**[Matthew 12:30](/bible/matthew/12#v30)**  *[[2:12:21](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7941s)]*
+**[Matthew 12:30](/bible/matthew/12#v30)**  *[[2:12:57](https://www.youtube.com/watch?v=8dctVR-WNhI&t=7977s)]*
 
 > <sup>[30](/bible/matthew/12#v30)</sup> He that is not with me is against me; and he that gathereth not with me scattereth abroad.
 
 
-**[Deuteronomy 28:64-66](/bible/deuteronomy/28#v64)**  *[[2:15:05](https://www.youtube.com/watch?v=8dctVR-WNhI&t=8105s)]*
+**[Deuteronomy 28:64-66](/bible/deuteronomy/28#v64)**  *[[2:15:20](https://www.youtube.com/watch?v=8dctVR-WNhI&t=8120s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -423,7 +423,7 @@ Reading from News report on Rasheem Carter (on screen)  *[[1:27:48](https://www.
 - And thy life shall hang in doubt: All of that is the misery. All of that is Egypt.
 
 
-**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[2:18:59](https://www.youtube.com/watch?v=8dctVR-WNhI&t=8339s)]*
+**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[2:19:49](https://www.youtube.com/watch?v=8dctVR-WNhI&t=8389s)]*
 
 > <sup>[3](/bible/isaiah/14#v3)</sup> And it shall come to pass in the day that the Lord shall give thee rest from thy sorrow, and from thy fear, and from the hard bondage wherein thou wast made to serve,
 
@@ -438,11 +438,11 @@ Reading from News report on Rasheem Carter (on screen)  *[[1:27:48](https://www.
 
 *[[2:28:28](https://www.youtube.com/watch?v=8dctVR-WNhI&t=8908s)]* **In The News: A news report on Rasheem Carter: "A murder in Mississippi is now on the radar of federal investigators. This comes as an autopsy of the victim, Rasheem Carter, revealed he was beheaded."** — Just listen to the horror that the family had to experience, and the reason why I'm playing it, because this is no different from the other sons that were murdered. The autopsy revealed that he was beheaded. Beheaded, meaning his head was taken off. Why do they treat this man like this here? If they'd have no respect for him, to have no respect for you, your son, your father. Collectively we should work together and say, you did this to one of us, none of us is going to patronize you. Let us do something for our own selves.
 
-*[[2:30:27](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9027s)]* **In The News: The report goes on: "25 year old was last seen alive in October. Now parts of his body were found in the woods a month later."** — A mother that gave birth to her son, to have her son to be delivered to her like this, in a box. Could you imagine the pain that that sister felt? Could you imagine the pain of Emmett Till's mother? Can you imagine the pain of Yusuf Hawkins' mother? Emmett Till, Medgar Evers, Martin Luther King, Betty Shabazz, murdered. What produced this? How is it that these people get to do this thing to us with impunity? There's a reason behind this.
+*[[2:30:38](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9038s)]* **In The News: The report goes on: "25 year old was last seen alive in October. Now parts of his body were found in the woods a month later."** — A mother that gave birth to her son, to have her son to be delivered to her like this, in a box. Could you imagine the pain that that sister felt? Could you imagine the pain of Emmett Till's mother? Can you imagine the pain of Yusuf Hawkins' mother? Emmett Till, Medgar Evers, Martin Luther King, Betty Shabazz, murdered. What produced this? How is it that these people get to do this thing to us with impunity? There's a reason behind this.
 
 <div class="reading">
 
-Reading from On screen: white supremacy and the "ape stage"; *Ebony* magazine, December 1979  *[[2:32:42](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9162s)]*
+Reading from On screen: white supremacy and the "ape stage"; *Ebony* magazine, December 1979  *[[2:33:36](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9216s)]*
 
 > White supremacy comes in many forms. Here is one of the most direct and basic presentations.
 
@@ -459,7 +459,7 @@ Reading from On screen: white supremacy and the "ape stage"; *Ebony* magazine, D
 </div>
 
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[2:38:54](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9534s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[2:39:54](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9594s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -474,7 +474,7 @@ Reading from On screen: white supremacy and the "ape stage"; *Ebony* magazine, D
 
 ## In Closing
 
-*[[2:42:24](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9744s)]* So we better wake up and follow what the Bible says, and stand up and be men. Don't you sisters want to see that? Can I get a witness? The sisters want to see real men stand up and be men. Let us do that. You all right? Escaping The Plantation 2.0. Shout out to Captain Gedaliah. All praise to the Most High. Shalom Israel, happy Sabbath.
+*[[2:42:45](https://www.youtube.com/watch?v=8dctVR-WNhI&t=9765s)]* So we better wake up and follow what the Bible says, and stand up and be men. Don't you sisters want to see that? Can I get a witness? The sisters want to see real men stand up and be men. Let us do that. You all right? Escaping The Plantation 2.0. Shout out to Captain Gedaliah. All praise to the Most High. Shalom Israel, happy Sabbath.
 
 ---
 

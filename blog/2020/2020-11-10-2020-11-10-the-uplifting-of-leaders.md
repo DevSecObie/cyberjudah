@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 
 ## Introduction
 
-*[[2:20](https://www.youtube.com/watch?v=_peqP-M86hk&t=140s)]* Now let's get these that we have to obey to. Let's get the Ezra, the leaders he's gonna send. You know what I'm talking about, right?
+*[[2:33](https://www.youtube.com/watch?v=_peqP-M86hk&t=153s)]* Now let's get these that we have to obey to. Let's get the Ezra, the leaders he's gonna send. You know what I'm talking about, right?
 
 ## Scriptures Opened
 
-**[2 Esdras 1:30-40](/bible/2-esdras/1#v30)**  *[[2:20](https://www.youtube.com/watch?v=_peqP-M86hk&t=140s)]*
+**[2 Esdras 1:30-40](/bible/2-esdras/1#v30)**  *[[2:51](https://www.youtube.com/watch?v=_peqP-M86hk&t=171s)]*
 
 > <sup>[30](/bible/2-esdras/1#v30)</sup> I gathered you together, as a hen gathereth her chickens under her wings: but now, what shall I do unto you? I will cast you out from my face.
 >
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 - You see the brother that's sitting next to you, you might not see him next conference. The devil come quickly, take away all he learned in the main conference. Now the bugged out his mind. You already heard that before; it's not the first time y'all heard that. But I guess this truth is not for some of our people.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[9:54](https://www.youtube.com/watch?v=_peqP-M86hk&t=594s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[9:50](https://www.youtube.com/watch?v=_peqP-M86hk&t=590s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 - Y'all know how to flip this, flip that. When it's time to say, brother, apply: nah, nah, but I don't know, man. All these precepts, you cannot apply one. You see what I'm saying. And so brothers have to understand this truth is given to great men. You see the men that sit next to you, you have to admire him as a brother, you understand, see him as a brother. So pay attention to your leaders.
 
 
-**[2 Esdras 2:33-45](/bible/2-esdras/2#v33)**  *[[13:21](https://www.youtube.com/watch?v=_peqP-M86hk&t=801s)]*
+**[2 Esdras 2:33-45](/bible/2-esdras/2#v33)**  *[[13:53](https://www.youtube.com/watch?v=_peqP-M86hk&t=833s)]*
 
 > <sup>[33](/bible/2-esdras/2#v33)</sup> I Esdras received a charge of the Lord upon the mount Oreb, that I should go unto Israel; but when I came unto them, they set me at nought, and despised the commandment of the Lord.
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 > <sup>[45](/bible/2-esdras/2#v45)</sup> He answered and said unto me, These be they that have put off the mortal clothing, and put on the immortal, and have confessed the name of God: now are they crowned, and receive palms.
 
 
-**[2 Esdras 14:14-20](/bible/2-esdras/14#v14)**  *[[28:33](https://www.youtube.com/watch?v=_peqP-M86hk&t=1713s)]*
+**[2 Esdras 14:14-20](/bible/2-esdras/14#v14)**  *[[29:59](https://www.youtube.com/watch?v=_peqP-M86hk&t=1799s)]*
 
 > <sup>[14](/bible/2-esdras/14#v14)</sup> Let go from thee mortal thoughts, cast away the burdens of man, put off now the weak nature,
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 - We have to push these things like there is no tomorrow, like we only last for today. So let's push it for today, you understand. Ask yourself what have you done for the last three months for the Most High. What have you done? What have you pushed that can get a soul up in here? Ask yourself the question.
 
 
-**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[42:47](https://www.youtube.com/watch?v=_peqP-M86hk&t=2567s)]*
+**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[42:57](https://www.youtube.com/watch?v=_peqP-M86hk&t=2577s)]*
 
 > <sup>[27](/bible/1-corinthians/9#v27)</sup> But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 - Don't let no man remove you from these truths, man. Remember when you first came here: who's saying that God put you here? That was your words; your spirit confessed that you was here, God lead you here. How would you want to follow another man who left at this door, unless Satan entered to that man? That man did not bring you here. You show up in here, you gonna let brother take you out of here? You stupid. You got to know you, man. Be honest: you're gonna have to learn that, because you're easy to be persuaded by friends. This thing is not about friendship, you understand; it's about gathering the 12 tribes, man. We're only going to work with brothers that's willing to sacrifice their life for this. If you're not willing to sacrifice your life for this, you can get at the door now. Remember there's a missile with your name on it too, by the way.
 
 
-**[Matthew 18:4-6](/bible/matthew/18#v4)**  *[[51:30](https://www.youtube.com/watch?v=_peqP-M86hk&t=3090s)]*
+**[Matthew 18:4-6](/bible/matthew/18#v4)**  *[[52:00](https://www.youtube.com/watch?v=_peqP-M86hk&t=3120s)]*
 
 > <sup>[4](/bible/matthew/18#v4)</sup> Whosoever therefore shall humble himself as this little child, the same is greatest in the kingdom of heaven.
 
@@ -246,7 +246,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 - That's why you guys have to understand it's two type of brothers, man. One who's just yo, yo, I don't care what you say, you know, man. Two witnesses: that brother ain't going to stay that long, I'm telling you straight. You got to get in the spirit of that faith, man. Humble your spirit, humble your spirit, humble your spirit.
 
 
-**[Romans 5:1-3](/bible/romans/5#v1)**  *[[59:38](https://www.youtube.com/watch?v=_peqP-M86hk&t=3578s)]*
+**[Romans 5:1-3](/bible/romans/5#v1)**  *[[59:47](https://www.youtube.com/watch?v=_peqP-M86hk&t=3587s)]*
 
 > <sup>[1](/bible/romans/5#v1)</sup> Therefore being justified by faith, we have peace with God through our Lord Jesus Christ:
 
@@ -261,7 +261,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "heaven-hell", "leadership", "obedi
 
 <div class="reading">
 
-Reading from The word tribulation, defined on screen  *[[1:02:00](https://www.youtube.com/watch?v=_peqP-M86hk&t=3720s)]*
+Reading from The word tribulation, defined on screen  *[[1:02:26](https://www.youtube.com/watch?v=_peqP-M86hk&t=3746s)]*
 
 > Tribulation: distress or suffering resulting from oppression or persecution.
 
@@ -272,7 +272,7 @@ Reading from The word tribulation, defined on screen  *[[1:02:00](https://www.yo
 
 ## In Closing
 
-*[[1:03:33](https://www.youtube.com/watch?v=_peqP-M86hk&t=3813s)]* A lot of y'all, when you get that tribulation, you don't want to go through it: no, brothers, I don't want to put myself first to go preaching. We will see you again, don't worry about it, we will see you again.
+*[[1:03:28](https://www.youtube.com/watch?v=_peqP-M86hk&t=3808s)]* A lot of y'all, when you get that tribulation, you don't want to go through it: no, brothers, I don't want to put myself first to go preaching. We will see you again, don't worry about it, we will see you again.
 
 ---
 

@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
 
 ## Scriptures Opened
 
-**[1 Timothy 4:1](/bible/1-timothy/4#v1)**  *[[20:03](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1203s)]*
+**[1 Timothy 4:1](/bible/1-timothy/4#v1)**  *[[20:36](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1236s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -31,9 +31,9 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
 - In American Gods, the old gods are weaker because nobody prays to Odin or Ostara anymore, and new gods rise. He used to be an avid reader, but if he isn't doing his four chapters, why read fiction?
 
 
-*[[24:10](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1450s)]* **In The News: A guide to the gods of American Gods, the Neil Gaiman series: new gods Technical Boy ("religion is an operating system, prayers are just so much spam"), Media ("time and attention, better than lamb's blood") and Mr. World, the surveillance state; the old goddess Bilquis, the Queen of Sheba, finds worshippers through online dating** — These new gods are the idols of our time: people check their phones first and last, Facebook was researched to be addictive, and binge-watching is worship of a medium. Mr. World is globalism, as in Revelation where all must buy and sell; Amazon and Walmart fall under it. Some of your gods are drugs or alcohol: whatever gets your time and attention in excess. That's why Christ had to die: the world is too polluted for any other redemption.
+*[[24:21](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1461s)]* **In The News: A guide to the gods of American Gods, the Neil Gaiman series: new gods Technical Boy ("religion is an operating system, prayers are just so much spam"), Media ("time and attention, better than lamb's blood") and Mr. World, the surveillance state; the old goddess Bilquis, the Queen of Sheba, finds worshippers through online dating** — These new gods are the idols of our time: people check their phones first and last, Facebook was researched to be addictive, and binge-watching is worship of a medium. Mr. World is globalism, as in Revelation where all must buy and sell; Amazon and Walmart fall under it. Some of your gods are drugs or alcohol: whatever gets your time and attention in excess. That's why Christ had to die: the world is too polluted for any other redemption.
 
-**[Numbers 25:1](/bible/numbers/25#v1)**  *[[25:35](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1535s)]*
+**[Numbers 25:1](/bible/numbers/25#v1)**  *[[26:06](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1566s)]*
 
 > <sup>[1](/bible/numbers/25#v1)</sup> And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab.
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
     And Israel joined himself unto Baal–peor: and the anger of the Lord was kindled against Israel.
 
 
-**[2 Esdras 13:41](/bible/2-esdras/13#v41)**  *[[26:58](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1618s)]*
+**[2 Esdras 13:41](/bible/2-esdras/13#v41)**  *[[27:35](https://www.youtube.com/watch?v=37LVmJtKUmo&t=1655s)]*
 
 > <sup>[41](/bible/2-esdras/13#v41)</sup> But they took this counsel among themselves, that they would leave the multitude of the heathen, and go forth into a further country, where never mankind dwelt,
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
 - The heathen multitude was all on that side of the world, the known world, so Arsareth wasn't there. You marry strange wives and you worship strange gods. America, like Greece in 1 Maccabees, says be one people, a melting pot, and the old gods are forgotten.
 
 
-**[Ezekiel 14:3](/bible/ezekiel/14#v3)**  *[[52:27](https://www.youtube.com/watch?v=37LVmJtKUmo&t=3147s)]*
+**[Ezekiel 14:3](/bible/ezekiel/14#v3)**  *[[52:52](https://www.youtube.com/watch?v=37LVmJtKUmo&t=3172s)]*
 
 > <sup>[3](/bible/ezekiel/14#v3)</sup> Son of man, these men have set up their idols in their heart, and put the stumblingblock of their iniquity before their face: should I be enquired of at all by them?
 
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
 
 *[[1:09:43](https://www.youtube.com/watch?v=37LVmJtKUmo&t=4183s)]* **In The News: Vulture and Wikipedia on Eostre: a Germanic goddess of spring and dawn, attested by Bede, saved from oblivion by attaching herself to the Christian holiday; "religious Darwinism, adapt and survive"** — Old spirits take on a new outfit. It goes back further, to Diana of the Ephesians and Egyptian fertility goddesses; read The Two Babylons.
 
-**[Psalms 64:6](/bible/psalms/64#v6)**  *[[1:12:54](https://www.youtube.com/watch?v=37LVmJtKUmo&t=4374s)]*
+**[Psalms 64:6](/bible/psalms/64#v6)**  *[[1:13:36](https://www.youtube.com/watch?v=37LVmJtKUmo&t=4416s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -115,18 +115,18 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
 
 *[[1:16:36](https://www.youtube.com/watch?v=37LVmJtKUmo&t=4596s)]* **In The News: Clip from the 1972 film Trick Baby: only the smart ones we raise up into white society; he loses his identity, becomes worthless to them and safe for us, and in his love for the creature comforts, except for his color, he's become one of us** — That's the illusion of inclusion, which did more damage than anything done outright, because you can't see your enemy. Ethnic scholarships identify the smart ones. Liberal and conservative are the same, dining together and plotting against you.
 
-**[Wisdom of Solomon 13:1](/bible/wisdom-of-solomon/13#v1)**  *[[1:25:44](https://www.youtube.com/watch?v=37LVmJtKUmo&t=5144s)]*
+**[Wisdom of Solomon 13:1](/bible/wisdom-of-solomon/13#v1)**  *[[1:26:02](https://www.youtube.com/watch?v=37LVmJtKUmo&t=5162s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/13#v1)</sup> Surely vain are all men by nature, who are ignorant of God, and could not out of the good things that are seen know him that is: neither by considering the works did they acknowledge the workmaster;
 
 - The officer: vain are all men by nature who are ignorant of God, and could not out of the good things that are seen know him that is. They see an establishment teaching God's laws the proper way, but neither by considering the works do they acknowledge the workmaster, God's hand in building it.
 
 
-*[[1:29:30](https://www.youtube.com/watch?v=37LVmJtKUmo&t=5370s)]* **In The News: Holy Week in Spain: Catholic brotherhoods in penitential processions, wearing pointed hoods** — Semana Santa customs have nothing biblical about them, and the hoods look like the Ku Klux Klan: and they say it isn't the white man's religion.
+*[[1:29:50](https://www.youtube.com/watch?v=37LVmJtKUmo&t=5390s)]* **In The News: Holy Week in Spain: Catholic brotherhoods in penitential processions, wearing pointed hoods** — Semana Santa customs have nothing biblical about them, and the hoods look like the Ku Klux Klan: and they say it isn't the white man's religion.
 
 *[[1:31:38](https://www.youtube.com/watch?v=37LVmJtKUmo&t=5498s)]* **In The News: Wikipedia on theology, philosophy and seminaries: seminaries came from the Council of Trent (1545 to 1563) in the Catholic Counter-Reformation against the Protestant Reformation, teaching philosophy as preparation for theology** — Seminary is a man-made Catholic thing; all the denominations are offshoots of Catholicism. They use that same playbook on the Israelites now, buying our precept book like a weapon they don't know how to load.
 
-**[Isaiah 29:9](/bible/isaiah/29#v9)**  *[[1:48:18](https://www.youtube.com/watch?v=37LVmJtKUmo&t=6498s)]*
+**[Isaiah 29:9](/bible/isaiah/29#v9)**  *[[1:48:25](https://www.youtube.com/watch?v=37LVmJtKUmo&t=6505s)]*
 
 > <sup>[9](/bible/isaiah/29#v9)</sup> Stay yourselves, and wonder; cry ye out, and cry: they are drunken, but not with wine; they stagger, but not with strong drink.
 
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
     Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
 
-**[Romans 11:7](/bible/romans/11#v7)**  *[[1:50:30](https://www.youtube.com/watch?v=37LVmJtKUmo&t=6630s)]*
+**[Romans 11:7](/bible/romans/11#v7)**  *[[1:50:40](https://www.youtube.com/watch?v=37LVmJtKUmo&t=6640s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
     Let their eyes be darkened, that they may not see, and bow down their back alway.
 
 
-**[Luke 24:44](/bible/luke/24#v44)**  *[[1:56:21](https://www.youtube.com/watch?v=37LVmJtKUmo&t=6981s)]*
+**[Luke 24:44](/bible/luke/24#v44)**  *[[1:56:31](https://www.youtube.com/watch?v=37LVmJtKUmo&t=6991s)]*
 
 > <sup>[44](/bible/luke/24#v44)</sup> And he said unto them, These are the words which I spake unto you, while I was yet with you, that all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
     Then opened he their understanding, that they might understand the scriptures,
 
 
-**[Titus 1:9](/bible/titus/1#v9)**  *[[2:00:18](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7218s)]*
+**[Titus 1:9](/bible/titus/1#v9)**  *[[2:00:20](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7220s)]*
 
 > <sup>[9](/bible/titus/1#v9)</sup> Holding fast the faithful word as he hath been taught, that he may be able by sound doctrine both to exhort and to convince the gainsayers.
 
@@ -210,14 +210,14 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
     For there are many unruly and vain talkers and deceivers, specially they of the circumcision:
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:01:54](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7314s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:02:17](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7337s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
 - Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ: philosophy is the basis of theology and seminary. They learn to win an argument for a white supremacist doctrine. The officer: the Bible's words aren't a coincidence.
 
 
-**[2 Corinthians 4:3](/bible/2-corinthians/4#v3)**  *[[2:03:20](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7400s)]*
+**[2 Corinthians 4:3](/bible/2-corinthians/4#v3)**  *[[2:04:02](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7442s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "false-religion", "idolatry"
 
 ## In Closing
 
-*[[2:04:51](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7491s)]* Next week he'll break down Holy Week, the low church and the high church. We had to lay the history first so the words we've read many times get more emphasis: more layers of understanding. Support the Phoenix page; Saturday's Spanish show is 11 a.m. Arizona time on Facebook.
+*[[2:05:02](https://www.youtube.com/watch?v=37LVmJtKUmo&t=7502s)]* Next week he'll break down Holy Week, the low church and the high church. We had to lay the history first so the words we've read many times get more emphasis: more layers of understanding. Support the Phoenix page; Saturday's Spanish show is 11 a.m. Arizona time on Facebook.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 
 ## Introduction
 
-*[[27:14](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1634s)]* All praises. Happy Sabbath, y'all. I touched on these before, I wanted to touch them again briefly.
+*[[27:30](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1650s)]* All praises. Happy Sabbath, y'all. I touched on these before, I wanted to touch them again briefly.
 
 ## Scriptures Opened
 
-**[Deuteronomy 25:17-18](/bible/deuteronomy/25#v17)**  *[[27:14](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1634s)]*
+**[Deuteronomy 25:17-18](/bible/deuteronomy/25#v17)**  *[[27:50](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1670s)]*
 
 > <sup>[17](/bible/deuteronomy/25#v17)</sup> Remember what Amalek did unto thee by the way, when ye were come forth out of Egypt;
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - And he feared not God: Because Amalek is a child of Esau. So Esau acknowledges our God. He knows our God is real, because his father is our forefather's brother. They didn't care, because their hatred from their father passed into them, and it's still in them today. As they do so today with the Planned Parenthood, as they do so today with the drugs, as they do so today with the religion. Your Christian church system also is them attacking us as well, because the main ones you see in the church is who? Old people, women and children. The feeble.
 
 
-**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[29:46](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1786s)]*
+**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[30:33](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1833s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
@@ -45,9 +45,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - As a wild bull in a net: A net is a trap. What do they call the ghetto? They call it the trap, because these young men are in the ghetto, in the slums, and they feel trapped. They're trapped in the drug, they're trapped in the gangs, they're trapped in the murder, the violence, the poverty, the church, government instituted church system. And Edom is behind it all.
 
 
-*[[32:14](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1934s)]* Even our women today. You have Margaret Sanger. Then they had a thing called the project. Then her grandson comes along and he's the CEO of the Planned Parenthood, at the forefront pushing Planned Parenthood in all these urban communities. They attack the women too. So Edom attacks the feeble of us in many spectrums: the men, the women, the children, the old.
+*[[32:46](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=1966s)]* Even our women today. You have Margaret Sanger. Then they had a thing called the project. Then her grandson comes along and he's the CEO of the Planned Parenthood, at the forefront pushing Planned Parenthood in all these urban communities. They attack the women too. So Edom attacks the feeble of us in many spectrums: the men, the women, the children, the old.
 
-**[Deuteronomy 25:19](/bible/deuteronomy/25#v19)**  *[[33:54](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2034s)]*
+**[Deuteronomy 25:19](/bible/deuteronomy/25#v19)**  *[[34:10](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2050s)]*
 
 > <sup>[19](/bible/deuteronomy/25#v19)</sup> Therefore it shall be, when the Lord thy God hath given thee rest from all thine enemies round about, in the land which the Lord thy God giveth thee for an inheritance to possess it, that thou shalt blot out the remembrance of Amalek from under heaven; thou shalt not forget it.
 
@@ -58,14 +58,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - Thou shalt not forget it: Like 9/11, same thing with this. Do not forget it, what the nations have done to us and what they do to us even now, attacking the weak of us and the feeble of us.
 
 
-**[1 Corinthians 12:14](/bible/1-corinthians/12#v14)**  *[[35:26](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2126s)]*
+**[1 Corinthians 12:14](/bible/1-corinthians/12#v14)**  *[[36:24](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2184s)]*
 
 > <sup>[14](/bible/1-corinthians/12#v14)</sup> For the body is not one member, but many.
 
 - For the body is not one member, but many: The body of Christ, the church is not just one person but many. It's not an individual. Most members of Israel and Israeli nation, they run with the DNA stuff. They're the ones that don't go out in the street and teach. They're members, they're not a body. They're one eyeball, one ear, one tongue, no nose.
 
 
-**[1 Corinthians 12:18](/bible/1-corinthians/12#v18)**  *[[37:09](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2229s)]*
+**[1 Corinthians 12:18](/bible/1-corinthians/12#v18)**  *[[37:37](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2257s)]*
 
 > <sup>[18](/bible/1-corinthians/12#v18)</sup> But now hath God set the members every one of them in the body, as it hath pleased him.
 
@@ -81,16 +81,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - Nay, much more those members of the body, which seem to be more feeble, are necessary: Like the pinky finger or the pinky toe. The pinky finger is important to hold, the pinky toe is important for balance. The tongue, small, very important to speak with.
 
 
-**[1 Corinthians 12:25](/bible/1-corinthians/12#v25)**  *[[41:34](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2494s)]*
+**[1 Corinthians 12:25](/bible/1-corinthians/12#v25)**  *[[41:58](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2518s)]*
 
 > <sup>[25](/bible/1-corinthians/12#v25)</sup> That there should be no schism in the body; but that the members should have the same care one for another.
 
 - But that the members should have the same care one for another: Each member plays a role, regardless of how small you may believe it is. It is essential to the production of the nation of the body of Israel.
 
 
-*[[42:18](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2538s)]* So I mentioned earlier how Edom were the first nation to attack us at our weakest. But what ended up happening was, over time, Israel waxed evil and wicked as hell as well, and began to side with the same nation of people that sought to destroy us from the beginning.
+*[[42:44](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2564s)]* So I mentioned earlier how Edom were the first nation to attack us at our weakest. But what ended up happening was, over time, Israel waxed evil and wicked as hell as well, and began to side with the same nation of people that sought to destroy us from the beginning.
 
-**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[43:13](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2593s)]*
+**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[43:15](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2595s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -105,16 +105,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - Let us break their bands asunder: Let's stop their teachings, let's blackball them, let's defame them, let's slander them, smear campaign, call them a cult, say that they're wife beaters, they're violent, they're evil, they're wicked, they're brainwashed. That's what this is.
 
 
-**[Acts 26:22](/bible/acts/26#v22)**  *[[44:50](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2690s)]*
+**[Acts 26:22](/bible/acts/26#v22)**  *[[45:15](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2715s)]*
 
 > <sup>[22](/bible/acts/26#v22)</sup> Having therefore obtained help of God, I continue unto this day, witnessing both to small and great, saying none other things than those which the prophets and Moses did say should come:
 
 - Saying none other things than those which the prophets and Moses did say should come: So whenever Paul taught, he taught nothing else other than what the law and the prophets should say. So whatever Paul wrote, you're gonna find in the law and the prophets. So when you read Paul's letters, you have to go back to the old to see who is he referring to when he uses words like elect, beloved, saints, redemption.
 
 
-*[[46:34](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2794s)]* Today's topic is entitled Prepare the Body Before the Battle.
+*[[46:39](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2799s)]* Today's topic is entitled Prepare the Body Before the Battle.
 
-**[Acts 28:23](/bible/acts/28#v23)**  *[[46:34](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2794s)]*
+**[Acts 28:23](/bible/acts/28#v23)**  *[[47:01](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2821s)]*
 
 > <sup>[23](/bible/acts/28#v23)</sup> And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - Both out of the law of Moses, and out of the prophets, from morning till evening: That's the second time you're reading that, 26:22, 28:23. No denying this.
 
 
-**[Colossians 1:15](/bible/colossians/1#v15)**  *[[49:17](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2957s)]*
+**[Colossians 1:15](/bible/colossians/1#v15)**  *[[49:33](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=2973s)]*
 
 > <sup>[15](/bible/colossians/1#v15)</sup> Who is the image of the invisible God, the firstborn of every creature:
 
@@ -132,62 +132,62 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - The firstborn of every creature: He's the firstborn of everything created, meaning he has a creator. God the Father wasn't made, he's always been. So that destroys trinity by itself.
 
 
-**[Colossians 1:18](/bible/colossians/1#v18)**  *[[51:11](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3071s)]*
+**[Colossians 1:18](/bible/colossians/1#v18)**  *[[52:14](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3134s)]*
 
 > <sup>[18](/bible/colossians/1#v18)</sup> And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence.
 
 - And he is the head of the body, the church: The leadership is the head, but Christ is the brain in that head. So the church is the body. The body and the church are synonymous.
 
 
-**[Acts 7:38](/bible/acts/7#v38)**  *[[52:01](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3121s)]*
+**[Acts 7:38](/bible/acts/7#v38)**  *[[52:29](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3149s)]*
 
 > <sup>[38](/bible/acts/7#v38)</sup> This is he, that was in the church in the wilderness with the angel which spake to him in the mount Sina, and with our fathers: who received the lively oracles to give unto us:
 
 - This is he, that was in the church in the wilderness: The he is verse 37, is Moses. The church is an assembly. Another word for church, it means assembly, an assembly of people.
 
 
-**[Deuteronomy 9:10](/bible/deuteronomy/9#v10)**  *[[52:01](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3121s)]*
+**[Deuteronomy 9:10](/bible/deuteronomy/9#v10)**  *[[52:59](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3179s)]*
 
 > <sup>[10](/bible/deuteronomy/9#v10)</sup> And the Lord delivered unto me two tables of stone written with the finger of God; and on them was written according to all the words, which the Lord spake with you in the mount out of the midst of the fire in the day of the assembly.
 
 - In the day of the assembly: In the day of whose assembly? The children of Israel.
 
 
-*[[53:55](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3235s)]* What church was in the wilderness? Was the church all nations in the wilderness? No. Was the church Baptist in the wilderness? No. Catholic in the wilderness? No. Pentecostal in the wilderness? No. So it ain't biblical. So the church it's referring to is the assembly of Israel.
+*[[54:18](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3258s)]* What church was in the wilderness? Was the church all nations in the wilderness? No. Was the church Baptist in the wilderness? No. Catholic in the wilderness? No. Pentecostal in the wilderness? No. So it ain't biblical. So the church it's referring to is the assembly of Israel.
 
-**[Exodus 16:1](/bible/exodus/16#v1)**  *[[53:55](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3235s)]*
+**[Exodus 16:1](/bible/exodus/16#v1)**  *[[54:46](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3286s)]*
 
 > <sup>[1](/bible/exodus/16#v1)</sup> And they took their journey from Elim, and all the congregation of the children of Israel came unto the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt.
 
 - And all the congregation of the children of Israel came unto the wilderness of Sin: That is who the church was in the wilderness. That's what Stephen is referring to in Acts chapter 7.
 
 
-*[[54:50](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3290s)]* This lesson is basically to help arm you brothers and sisters, or sisters and brothers, when you are engaging apologists, because this is what they're going to come with. I'm preparing the body before the battle.
+*[[55:27](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3327s)]* This lesson is basically to help arm you brothers and sisters, or sisters and brothers, when you are engaging apologists, because this is what they're going to come with. I'm preparing the body before the battle.
 
-**[Hebrews 12:23](/bible/hebrews/12#v23)**  *[[55:44](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3344s)]*
+**[Hebrews 12:23](/bible/hebrews/12#v23)**  *[[55:55](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3355s)]*
 
 > <sup>[23](/bible/hebrews/12#v23)</sup> To the general assembly and church of the firstborn, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect,
 
 - To the general assembly and church of the firstborn, which are written in heaven: Who is the church of the firstborn? Where is Paul getting this from, and who is he writing to? He's writing to Hebrews, because they know who he's referring to.
 
 
-**[Exodus 4:22](/bible/exodus/4#v22)**  *[[55:44](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3344s)]*
+**[Exodus 4:22](/bible/exodus/4#v22)**  *[[56:38](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3398s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 
 - Israel is my son, even my firstborn: Because in the eyes of God, even though Israel is the last of the nations, he says, no, in my eyes you're the first, because you're going to rule over everyone else.
 
 
-*[[56:45](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3405s)]* It is the church of the firstborn, written, my Bible says enrolled, enrolled in heaven, meaning the Lord already has written in heaven who his church is. They don't say the church of the Catholics, the church of the Pentecostals, church and Seventh-day Adventists written in heaven. That ain't written there.
+*[[57:36](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3456s)]* It is the church of the firstborn, written, my Bible says enrolled, enrolled in heaven, meaning the Lord already has written in heaven who his church is. They don't say the church of the Catholics, the church of the Pentecostals, church and Seventh-day Adventists written in heaven. That ain't written there.
 
-**[Ephesians 1:1](/bible/ephesians/1#v1)**  *[[57:36](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3456s)]*
+**[Ephesians 1:1](/bible/ephesians/1#v1)**  *[[58:38](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3518s)]*
 
 > <sup>[1](/bible/ephesians/1#v1)</sup> Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus:
 
 - To the saints which are at Ephesus: Now who could the saints be? Christians will say a believer in Christ. No, that's not what a saint is according to the law and the prophets. Christians think Paul was just freestyling like a rapper. Paul was reading from the law and the prophets. He wasn't quoting from John, Mark, Matthew, Luke. Those guys, they weren't written down yet.
 
 
-**[Deuteronomy 33:2-3](/bible/deuteronomy/33#v2)**  *[[59:21](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3561s)]*
+**[Deuteronomy 33:2-3](/bible/deuteronomy/33#v2)**  *[[1:00:02](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3602s)]*
 
 > <sup>[2](/bible/deuteronomy/33#v2)</sup> And he said, The Lord came from Sinai, and rose up from Seir unto them; he shined forth from mount Paran, and he came with ten thousands of saints: from his right hand went a fiery law for them.
 
@@ -198,26 +198,26 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - Yea, he loved the people; all his saints are in thy hand: Saints are Israelites. That's in the law, who the saints are. One said to me, oh, Rahab the harlot was a saint. A Hamite ho was a saint. please.
 
 
-**[Psalms 148:14](/bible/psalms/148#v14)**  *[[1:01:11](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3671s)]*
+**[Psalms 148:14](/bible/psalms/148#v14)**  *[[1:01:56](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3716s)]*
 
 > <sup>[14](/bible/psalms/148#v14)</sup> He also exalteth the horn of his people, the praise of all his saints; even of the children of Israel, a people near unto him. Praise ye the Lord.
 
 - Even of the children of Israel, a people near unto him: So the people near unto him are the saints. That's the children of Israel. There's no getting around it. So you read Ephesians 1, when Paul says to the saints at Ephesus, that's the Israelites dwelling in Ephesus. So whenever you read Paul's letters, go to the very, very beginning, and you'll see who he's writing to. If it says dear John, it's not dear Jason later on.
 
 
-**[Ephesians 1:4](/bible/ephesians/1#v4)**  *[[1:03:07](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3787s)]*
+**[Ephesians 1:4](/bible/ephesians/1#v4)**  *[[1:03:27](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3807s)]*
 
 > <sup>[4](/bible/ephesians/1#v4)</sup> According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love:
 
 - According as he hath chosen us in him before the foundation of the world: The us is the people he's writing to from verse one. So how did he choose us before the foundation of the world? That doesn't make any sense. How'd that happen? We wasn't there.
 
 
-**[Genesis 2:2](/bible/genesis/2#v2)**  *[[1:03:07](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3787s)]*
+**[Genesis 2:2](/bible/genesis/2#v2)**  *[[1:04:12](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3852s)]*
 
 > <sup>[2](/bible/genesis/2#v2)</sup> And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.
 
 
-**[Exodus 31:16-17](/bible/exodus/31#v16)**  *[[1:04:12](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3852s)]*
+**[Exodus 31:16-17](/bible/exodus/31#v16)**  *[[1:04:55](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3895s)]*
 
 > <sup>[16](/bible/exodus/31#v16)</sup> Wherefore the children of Israel shall keep the sabbath, to observe the sabbath throughout their generations, for a perpetual covenant.
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - It is a sign between me and the children of Israel for ever: So the Sabbath day was a sign between him and his chosen people. We weren't even born yet. Before the foundation of the world, before nations were around, the Sabbath was a sign that God would choose us above everybody else.
 
 
-**[John 19:31](/bible/john/19#v31)**  *[[1:05:53](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3953s)]*
+**[John 19:31](/bible/john/19#v31)**  *[[1:06:24](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=3984s)]*
 
 > <sup>[31](/bible/john/19#v31)</sup> The Jews therefore, because it was the preparation, that the bodies should not remain upon the cross on the sabbath day, (for that sabbath day was an high day,) besought Pilate that their legs might be broken, and that they might be taken away.
 
@@ -242,14 +242,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - And God made two great lights: The greater light to rule the day, he made the sun, and the lesser light to rule the night, he made the moon.
 
 
-**[Genesis 1:19](/bible/genesis/1#v19)**  *[[1:08:36](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4116s)]*
+**[Genesis 1:19](/bible/genesis/1#v19)**  *[[1:09:09](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4149s)]*
 
 > <sup>[19](/bible/genesis/1#v19)</sup> And the evening and the morning were the fourth day.
 
 - And the evening and the morning were the fourth day: So those lights were made on the fourth day, before man came into existence. Man came into existence the sixth day.
 
 
-**[Jeremiah 31:35-37](/bible/jeremiah/31#v35)**  *[[1:09:19](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4159s)]*
+**[Jeremiah 31:35-37](/bible/jeremiah/31#v35)**  *[[1:09:47](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4187s)]*
 
 > <sup>[35](/bible/jeremiah/31#v35)</sup> Thus saith the Lord, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The Lord of hosts is his name:
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - For all that they have done, saith the LORD: So is the sun and moon still here? So Israel obviously ain't cast away.
 
 
-**[Romans 11:1](/bible/romans/11#v1)**  *[[1:13:52](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4432s)]*
+**[Romans 11:1](/bible/romans/11#v1)**  *[[1:14:12](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4452s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -275,7 +275,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - For I also am an Israelite: If he did cast away, he wouldn't use me. That thought was back then too, that assimilated mindset. Israel's not a people anymore. We're all Romans, we're all Greeks. The Christian doctrine of today, it perpetuates that doctrine even so now on a worldwide scale.
 
 
-**[2 Esdras 7:11](/bible/2-esdras/7#v11)**  *[[1:17:07](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4627s)]*
+**[2 Esdras 7:11](/bible/2-esdras/7#v11)**  *[[1:17:39](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4659s)]*
 
 > <sup>[11](/bible/2-esdras/7#v11)</sup> Because for their sakes I made the world: and when Adam transgressed my statutes, then was decreed that now is done.
 
@@ -284,9 +284,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - And when Adam transgressed my statutes, then was decreed that now is done: All that was predestined, because Christ had to come and remove the sins of us. Everything is and was predestined, revolving around God's chosen people, which is all of you in this room. You don't need a DNA test to tell you that.
 
 
-*[[1:18:54](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4734s)]* The confirmation is the Bible, the confirmations of prophecies, the confirmation is the history our people are ashamed of. You got a new doctrine going on: Slave ships never existed, we're Indians. Really? You can't even hold a bow in your hand, negro. Because they're ashamed of that history. Don't be ashamed of that.
+*[[1:19:18](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4758s)]* The confirmation is the Bible, the confirmations of prophecies, the confirmation is the history our people are ashamed of. You got a new doctrine going on: Slave ships never existed, we're Indians. Really? You can't even hold a bow in your hand, negro. Because they're ashamed of that history. Don't be ashamed of that.
 
-**[Jeremiah 33:24-26](/bible/jeremiah/33#v24)**  *[[1:19:42](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4782s)]*
+**[Jeremiah 33:24-26](/bible/jeremiah/33#v24)**  *[[1:20:23](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4823s)]*
 
 > <sup>[24](/bible/jeremiah/33#v24)</sup> Considerest thou not what this people have spoken, saying, The two families which the Lord hath chosen, he hath even cast them off? thus they have despised my people, that they should be no more a nation before them.
 
@@ -301,7 +301,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - For I will cause their captivity to return, and have mercy on them: As long as that sun and moon, stars, you see them at night out your window, I'ma come save you. You must be patient, and you must teach your people the same.
 
 
-**[Exodus 12:42-44](/bible/exodus/12#v42)**  *[[1:22:04](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4924s)]*
+**[Exodus 12:42-44](/bible/exodus/12#v42)**  *[[1:22:43](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=4963s)]*
 
 > <sup>[42](/bible/exodus/12#v42)</sup> It is a night to be much observed unto the Lord for bringing them out from the land of Egypt: this is that night of the Lord to be observed of all the children of Israel in their generations.
 
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - But every man's servant that is bought for money, when thou hast circumcised him: Because Christians use this to say, see, if a heathen gets circumcised, they can become part of the covenant, and then they get saved too.
 
 
-**[Leviticus 25:39-40](/bible/leviticus/25#v39)**  *[[1:23:48](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5028s)]*
+**[Leviticus 25:39-40](/bible/leviticus/25#v39)**  *[[1:24:21](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5061s)]*
 
 > <sup>[39](/bible/leviticus/25#v39)</sup> And if thy brother that dwelleth by thee be waxen poor, and be sold unto thee; thou shalt not compel him to serve as a bondservant:
 
@@ -325,21 +325,21 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 > <sup>[40](/bible/leviticus/25#v40)</sup> But as an hired servant, and as a sojourner, he shall be with thee, and shall serve thee unto the year of jubile:
 
 
-*[[1:24:38](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5078s)]* So your brother who waxes poor, he puts himself under servitude to you. So he's bought for money and becomes your servant, to do what? Work off his debt. It's referring to your brother here in verse 45. That stranger in the bottom of verse 43, that's a heathen. In their generations. So this is perpetual. During Moses' time Israel had to be circumcised to keep this ordinance, but there will come a time where Israel would do what? Stop doing it.
+*[[1:25:14](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5114s)]* So your brother who waxes poor, he puts himself under servitude to you. So he's bought for money and becomes your servant, to do what? Work off his debt. It's referring to your brother here in verse 45. That stranger in the bottom of verse 43, that's a heathen. In their generations. So this is perpetual. During Moses' time Israel had to be circumcised to keep this ordinance, but there will come a time where Israel would do what? Stop doing it.
 
-**[Exodus 12:45](/bible/exodus/12#v45)**  *[[1:27:01](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5221s)]*
+**[Exodus 12:45](/bible/exodus/12#v45)**  *[[1:27:12](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5232s)]*
 
 > <sup>[45](/bible/exodus/12#v45)</sup> A foreigner and an hired servant shall not eat thereof.
 
 - A foreigner and an hired servant shall not eat thereof: These foreigner hired servants are heathen foreigners and heathen hired servants. They cannot eat the Passover in this instance.
 
 
-**[Leviticus 22:11](/bible/leviticus/22#v11)**  *[[1:27:01](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5221s)]*
+**[Leviticus 22:11](/bible/leviticus/22#v11)**  *[[1:27:54](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5274s)]*
 
 > <sup>[11](/bible/leviticus/22#v11)</sup> But if the priest buy any soul with his money, he shall eat of it, and he that is born in his house: they shall eat of his meat.
 
 
-**[Exodus 12:47-48](/bible/exodus/12#v47)**  *[[1:27:59](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5279s)]*
+**[Exodus 12:47-48](/bible/exodus/12#v47)**  *[[1:28:45](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5325s)]*
 
 > <sup>[47](/bible/exodus/12#v47)</sup> All the congregation of Israel shall keep it.
 
@@ -350,28 +350,28 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - And when a stranger shall sojourn with thee, and will keep the passover to the LORD: So who's the stranger that shall sojourn with you and keep the Passover?
 
 
-**[Leviticus 25:35](/bible/leviticus/25#v35)**  *[[1:28:52](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5332s)]*
+**[Leviticus 25:35](/bible/leviticus/25#v35)**  *[[1:29:37](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5377s)]*
 
 > <sup>[35](/bible/leviticus/25#v35)</sup> And if thy brother be waxen poor, and fallen in decay with thee; then thou shalt relieve him: yea, though he be a stranger, or a sojourner; that he may live with thee.
 
 - Yea, though he be a stranger, or a sojourner: Because now you can have a brother that's a child of Benjamin, he waxes poor, and he moves over there. He's a stranger to that allotment of land. He belongs in Benjamin land, but he's a stranger somewhere else.
 
 
-**[Joshua 5:2](/bible/joshua/5#v2)**  *[[1:31:25](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5485s)]*
+**[Joshua 5:2](/bible/joshua/5#v2)**  *[[1:31:40](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5500s)]*
 
 > <sup>[2](/bible/joshua/5#v2)</sup> At that time the Lord said unto Joshua, Make thee sharp knives, and circumcise again the children of Israel the second time.
 
 - Make thee sharp knives, and circumcise again the children of Israel the second time: Who did the first time? Moses. So why is Joshua doing it a second time?
 
 
-**[Joshua 5:5](/bible/joshua/5#v5)**  *[[1:32:10](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5530s)]*
+**[Joshua 5:5](/bible/joshua/5#v5)**  *[[1:32:24](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5544s)]*
 
 > <sup>[5](/bible/joshua/5#v5)</sup> Now all the people that came out were circumcised: but all the people that were born in the wilderness by the way as they came forth out of Egypt, them they had not circumcised.
 
 - Them they had not circumcised: So Israel was being rebellious. They were not circumcising their kid. So that's why that law was put out, for what? For generations.
 
 
-**[Acts 16:1-3](/bible/acts/16#v1)**  *[[1:33:41](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5621s)]*
+**[Acts 16:1-3](/bible/acts/16#v1)**  *[[1:34:21](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5661s)]*
 
 > <sup>[1](/bible/acts/16#v1)</sup> Then came he to Derbe and Lystra: and, behold, a certain disciple was there, named Timotheus, the son of a certain woman, which was a Jewess, and believed; but his father was a Greek:
 
@@ -386,16 +386,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - And took and circumcised him because of the Jews which were in those quarters: Now if circumcision is not important, why did Paul go out of his way to circumcise somebody else's child?
 
 
-*[[1:35:17](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5717s)]* If you are unfamiliar with Old Testament history, you're not worthy of debating. You have to understand what took place, the things that transpired in the Old Testament, to know why things are being written and what for. That's like you argued about a movie, you only seen the end of it.
+*[[1:35:56](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5756s)]* If you are unfamiliar with Old Testament history, you're not worthy of debating. You have to understand what took place, the things that transpired in the Old Testament, to know why things are being written and what for. That's like you argued about a movie, you only seen the end of it.
 
-**[Isaiah 56:6](/bible/isaiah/56#v6)**  *[[1:37:00](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5820s)]*
+**[Isaiah 56:6](/bible/isaiah/56#v6)**  *[[1:37:45](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5865s)]*
 
 > <sup>[6](/bible/isaiah/56#v6)</sup> Also the sons of the stranger, that join themselves to the Lord, to serve him, and to love the name of the Lord, to be his servants, every one that keepeth the sabbath from polluting it, and taketh hold of my covenant;
 
 - Also the sons of the stranger, that join themselves to the LORD, to serve him: It doesn't change what's written. Scriptures can't be broken.
 
 
-**[Deuteronomy 28:12-13](/bible/deuteronomy/28#v12)**  *[[1:38:53](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=5933s)]*
+**[Deuteronomy 28:12-13](/bible/deuteronomy/28#v12)**  *[[1:40:06](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6006s)]*
 
 > <sup>[12](/bible/deuteronomy/28#v12)</sup> The Lord shall open unto thee his good treasure, the heaven to give the rain unto thy land in his season, and to bless all the work of thine hand: and thou shalt lend unto many nations, and thou shalt not borrow.
 
@@ -406,7 +406,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - If that thou hearken unto the commandments of the LORD thy God: That's the blessing. You shall lend, not borrow. You shall be the head, not the tail, and you should be above only.
 
 
-**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[1:41:25](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6085s)]*
+**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[1:41:42](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6102s)]*
 
 > <sup>[43](/bible/deuteronomy/28#v43)</sup> The stranger that is within thee shall get up above thee very high; and thou shalt come down very low.
 >
@@ -415,14 +415,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - He shall be the head, and thou shalt be the tail: I thought we're under the same curses. Shouldn't they be the tail too? Shouldn't they be borrowing too? But they're not, because they're not under the covenant. So that proves that just because they came out with us in Egypt, they are not under the covenant with us. This is simple, because what's happening to us is not happening to them.
 
 
-**[Isaiah 56:8](/bible/isaiah/56#v8)**  *[[1:44:55](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6295s)]*
+**[Isaiah 56:8](/bible/isaiah/56#v8)**  *[[1:45:33](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6333s)]*
 
 > <sup>[8](/bible/isaiah/56#v8)</sup> The Lord God which gathereth the outcasts of Israel saith, Yet will I gather others to him, beside those that are gathered unto him.
 
 - Yet will I gather others to him, beside those that are gathered unto him: Who are the others to him in verse six? The sons of the stranger. Who's gathered unto him already? Judah. So who are the others? Northern. Remember early in Jeremiah, the two families.
 
 
-**[2 Chronicles 15:9](/bible/2-chronicles/15#v9)**  *[[1:47:49](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6469s)]*
+**[2 Chronicles 15:9](/bible/2-chronicles/15#v9)**  *[[1:48:03](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6483s)]*
 
 > <sup>[9](/bible/2-chronicles/15#v9)</sup> And he gathered all Judah and Benjamin, and the strangers with them out of Ephraim and Manasseh, and out of Simeon: for they fell to him out of Israel in abundance, when they saw that the Lord his God was with him.
 
@@ -431,14 +431,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - For they fell to him out of Israel in abundance: So when it says in Isaiah 56 the sons of the stranger that will take hold of the covenant, is talking about northern kingdom.
 
 
-**[2 Chronicles 30:11](/bible/2-chronicles/30#v11)**  *[[1:50:33](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6633s)]*
+**[2 Chronicles 30:11](/bible/2-chronicles/30#v11)**  *[[1:50:47](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6647s)]*
 
 > <sup>[11](/bible/2-chronicles/30#v11)</sup> Nevertheless divers of Asher and Manasseh and of Zebulun humbled themselves, and came to Jerusalem.
 
 - Nevertheless divers of Asher and Manasseh and of Zebulun humbled themselves, and came to Jerusalem: That's the same strangers in 2 Chronicles 15.
 
 
-**[2 Chronicles 30:18](/bible/2-chronicles/30#v18)**  *[[1:51:29](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6689s)]*
+**[2 Chronicles 30:18](/bible/2-chronicles/30#v18)**  *[[1:51:27](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6687s)]*
 
 > <sup>[18](/bible/2-chronicles/30#v18)</sup> For a multitude of the people, even many of Ephraim, and Manasseh, Issachar, and Zebulun, had not cleansed themselves, yet did they eat the passover otherwise than it was written. But Hezekiah prayed for them, saying, The good Lord pardon every one
 
@@ -447,14 +447,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - Yet did they eat the passover otherwise than it was written: Even in the Old Testament, mercy being granted.
 
 
-**[2 Chronicles 30:20](/bible/2-chronicles/30#v20)**  *[[1:52:15](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6735s)]*
+**[2 Chronicles 30:20](/bible/2-chronicles/30#v20)**  *[[1:52:19](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6739s)]*
 
 > <sup>[20](/bible/2-chronicles/30#v20)</sup> And the Lord hearkened to Hezekiah, and healed the people.
 
 - And the LORD hearkened to Hezekiah, and healed the people: And they were not baptized. They were healed without water. Old Testament, by the way.
 
 
-**[Hosea 1:11](/bible/hosea/1#v11)**  *[[1:54:08](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6848s)]*
+**[Hosea 1:11](/bible/hosea/1#v11)**  *[[1:54:16](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6856s)]*
 
 > <sup>[11](/bible/hosea/1#v11)</sup> Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
@@ -463,42 +463,42 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 - For great shall be the day of Jezreel: Both southern and northern kingdoms, deliverance will be great. We'll be delivered at the same time.
 
 
-**[Ephesians 1:5](/bible/ephesians/1#v5)**  *[[1:54:55](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6895s)]*
+**[Ephesians 1:5](/bible/ephesians/1#v5)**  *[[1:55:28](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=6928s)]*
 
 > <sup>[5](/bible/ephesians/1#v5)</sup> Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will,
 
 - Having predestinated us unto the adoption of children: We are predestined, before nations are made, to be adopted through his son. That's what it says in verse 4 and 5.
 
 
-**[Ephesians 1:10](/bible/ephesians/1#v10)**  *[[1:57:49](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7069s)]*
+**[Ephesians 1:10](/bible/ephesians/1#v10)**  *[[1:57:40](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7060s)]*
 
 > <sup>[10](/bible/ephesians/1#v10)</sup> That in the dispensation of the fulness of times he might gather together in one all things in Christ, both which are in heaven, and which are on earth; even in him:
 
 - He might gather together in one all things in Christ: So which both things did he gather together on earth in him? He read it earlier: Judah and Ephraim, Hosea 1:10-11.
 
 
-**[Ephesians 1:11](/bible/ephesians/1#v11)**  *[[1:58:38](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7118s)]*
+**[Ephesians 1:11](/bible/ephesians/1#v11)**  *[[1:58:56](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7136s)]*
 
 > <sup>[11](/bible/ephesians/1#v11)</sup> In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will:
 
 - In whom also we have obtained an inheritance, being predestinated: So the children of Israel have always been predestined to inherit the earth, everything and everyone on it. That's predestination. And if the other nations can now come in, that means God is a liar.
 
 
-**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[2:00:26](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7226s)]*
+**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[2:00:31](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7231s)]*
 
 > <sup>[22](/bible/ezekiel/37#v22)</sup> And I will make them one nation in the land upon the mountains of Israel; and one king shall be king to them all: and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all:
 
 - Neither shall they be divided into two kingdoms any more at all: Southern, northern kingdom, that's going to end when Christ returns.
 
 
-**[Ezekiel 39:25](/bible/ezekiel/39#v25)**  *[[2:01:20](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7280s)]*
+**[Ezekiel 39:25](/bible/ezekiel/39#v25)**  *[[2:01:40](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7300s)]*
 
 > <sup>[25](/bible/ezekiel/39#v25)</sup> Therefore thus saith the Lord God; Now will I bring again the captivity of Jacob, and have mercy upon the whole house of Israel, and will be jealous for my holy name;
 
 - Now will I bring again the captivity of Jacob, and have mercy upon the whole house of Israel: He'll have mercy upon the whole house. That's both families.
 
 
-**[Ezekiel 39:27-28](/bible/ezekiel/39#v27)**  *[[2:02:10](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7330s)]*
+**[Ezekiel 39:27-28](/bible/ezekiel/39#v27)**  *[[2:02:16](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7336s)]*
 
 > <sup>[27](/bible/ezekiel/39#v27)</sup> When I have brought them again from the people, and gathered them out of their enemies’ lands, and am sanctified in them in the sight of many nations;
 
@@ -511,7 +511,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "sabbath", "the-b
 
 <div class="reading">
 
-Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7381s)]*
+Reading from The definition of captive  *[[2:03:59](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7439s)]*
 
 > taken and held as or as if a prisoner of war
 
@@ -526,16 +526,16 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 </div>
 
 
-*[[2:06:09](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7569s)]* We all know now that we are under control and we are not independent. That is a first step towards getting delivered: knowing who you are, repenting, applying God's laws, and knowing that you are still a slave. Neo, you're still in the matrix.
+*[[2:06:42](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7602s)]* We all know now that we are under control and we are not independent. That is a first step towards getting delivered: knowing who you are, repenting, applying God's laws, and knowing that you are still a slave. Neo, you're still in the matrix.
 
-**[Psalms 119:45](/bible/psalms/119#v45)**  *[[2:07:56](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7676s)]*
+**[Psalms 119:45](/bible/psalms/119#v45)**  *[[2:08:22](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7702s)]*
 
 > <sup>[45](/bible/psalms/119#v45)</sup> And I will walk at liberty: for I seek thy precepts.
 
 - And I will walk at liberty: for I seek thy precepts: So when you keep his laws, you are in liberty. You must seek the laws of God. And if you're not keeping the laws of God or seeking the laws of God, you're what? You're captive in the mind also.
 
 
-**[2 Peter 2:18](/bible/2-peter/2#v18)**  *[[2:09:00](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7740s)]*
+**[2 Peter 2:18](/bible/2-peter/2#v18)**  *[[2:09:28](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7768s)]*
 
 > <sup>[18](/bible/2-peter/2#v18)</sup> For when they speak great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those that were clean escaped from them who live in error.
 
@@ -544,7 +544,7 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 - Through much wantonness, those that were clean escaped from them who live in error: These apologists, these Christian leaders, they pretty much target those who hear the word of God from the Israelites and try to win them back into the world, try to put their minds back into captivity again. Christians don't believe that America is going to be destroyed. They think Christ is going to come here and hug Biden and heal him from his oldness.
 
 
-**[2 Peter 2:17](/bible/2-peter/2#v17)**  *[[2:12:29](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=7949s)]*
+**[2 Peter 2:17](/bible/2-peter/2#v17)**  *[[2:13:29](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8009s)]*
 
 > <sup>[17](/bible/2-peter/2#v17)</sup> These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.
 
@@ -553,7 +553,7 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 - Clouds that are carried with a tempest: They're all over the place. Christ is the Trinity, then he's not. Then Christ is men of color, then he's translucent.
 
 
-**[2 Peter 2:19](/bible/2-peter/2#v19)**  *[[2:16:18](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8178s)]*
+**[2 Peter 2:19](/bible/2-peter/2#v19)**  *[[2:17:37](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8257s)]*
 
 > <sup>[19](/bible/2-peter/2#v19)</sup> While they promise them liberty, they themselves are the servants of corruption: for of whom a man is overcome, of the same is he brought in bondage.
 
@@ -562,21 +562,21 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 - For of whom a man is overcome, of the same is he brought in bondage: These are their servants, these are their familiars, they're inquisitors. These are puppets. The liberty that we receive is in what? Seeking God's precepts, knowing the truth, which is the law.
 
 
-**[Acts 15:1](/bible/acts/15#v1)**  *[[2:17:53](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8273s)]*
+**[Acts 15:1](/bible/acts/15#v1)**  *[[2:18:39](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8319s)]*
 
 > <sup>[1](/bible/acts/15#v1)</sup> And certain men which came down from Judea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.
 
 - Except ye be circumcised after the manner of Moses, ye cannot be saved: Under Moses you had to sacrifice an animal once the circumcision took place. They're in conjunction.
 
 
-**[Acts 15:10](/bible/acts/15#v10)**  *[[2:19:30](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8370s)]*
+**[Acts 15:10](/bible/acts/15#v10)**  *[[2:19:59](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8399s)]*
 
 > <sup>[10](/bible/acts/15#v10)</sup> Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?
 
 - To put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear: This is Peter's argument.
 
 
-**[Galatians 4:1-3](/bible/galatians/4#v1)**  *[[2:20:10](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8410s)]*
+**[Galatians 4:1-3](/bible/galatians/4#v1)**  *[[2:20:22](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8422s)]*
 
 > <sup>[1](/bible/galatians/4#v1)</sup> Now I say, That the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all;
 
@@ -591,21 +591,21 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 - Even so we, when we were children, were in bondage under the elements of the world: That just goes back to that yoke that we know our fathers are unable to bear in Acts 15 and 10.
 
 
-**[Galatians 4:9](/bible/galatians/4#v9)**  *[[2:21:41](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8501s)]*
+**[Galatians 4:9](/bible/galatians/4#v9)**  *[[2:22:10](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8530s)]*
 
 > <sup>[9](/bible/galatians/4#v9)</sup> But now, after that ye have known God, or rather are known of God, how turn ye again to the weak and beggarly elements, whereunto ye desire again to be in bondage?
 
 - How turn ye again to the weak and beggarly elements: What are the weak and beggarly elements? Desiring to be in bondage, or that yoke in Acts 15 verse 10. Because they were being seduced by the Pharisees to return back to the laws of sacrifice.
 
 
-**[Hebrews 10:1](/bible/hebrews/10#v1)**  *[[2:24:12](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8652s)]*
+**[Hebrews 10:1](/bible/hebrews/10#v1)**  *[[2:24:13](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8653s)]*
 
 > <sup>[1](/bible/hebrews/10#v1)</sup> For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
 
 - Can never with those sacrifices which they offered year by year continually make the comers thereunto perfect: So the sacrifices cannot make you perfect. You can link those together in your Bible, because if you don't, they're going to challenge you.
 
 
-**[Romans 8:3-4](/bible/romans/8#v3)**  *[[2:29:04](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8944s)]*
+**[Romans 8:3-4](/bible/romans/8#v3)**  *[[2:29:15](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8955s)]*
 
 > <sup>[3](/bible/romans/8#v3)</sup> For what the law could not do, in that it was weak through the flesh, God sending his own Son in the likeness of sinful flesh, and for sin, condemned sin in the flesh:
 
@@ -616,14 +616,14 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 - That the righteousness of the law might be fulfilled in us: So we must walk in the righteousness of the law, acknowledging Christ's sacrifice.
 
 
-**[Ephesians 4:8](/bible/ephesians/4#v8)**  *[[2:29:53](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=8993s)]*
+**[Ephesians 4:8](/bible/ephesians/4#v8)**  *[[2:30:07](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=9007s)]*
 
 > <sup>[8](/bible/ephesians/4#v8)</sup> Wherefore he saith, When he ascended up on high, he led captivity captive, and gave gifts unto men.
 
 - He led captivity captive: What did Christ do? He led captivity captive. Christ as a leader while in captivity.
 
 
-**[Ephesians 4:11-13](/bible/ephesians/4#v11)**  *[[2:30:45](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=9045s)]*
+**[Ephesians 4:11-13](/bible/ephesians/4#v11)**  *[[2:30:49](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=9049s)]*
 
 > <sup>[11](/bible/ephesians/4#v11)</sup> And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers;
 
@@ -638,7 +638,7 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 - Unto a perfect man: Under Moses, under that schoolmaster, we were children. When you come into Christ, he helps you, what? To mature.
 
 
-**[Ephesians 4:16](/bible/ephesians/4#v16)**  *[[2:33:10](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=9190s)]*
+**[Ephesians 4:16](/bible/ephesians/4#v16)**  *[[2:33:27](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=9207s)]*
 
 > <sup>[16](/bible/ephesians/4#v16)</sup> From whom the whole body fitly joined together and compacted by that which every joint supplieth, according to the effectual working in the measure of every part, maketh increase of the body unto the edifying of itself in love.
 
@@ -649,7 +649,7 @@ Reading from The definition of captive  *[[2:03:01](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[2:33:58](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=9238s)]* So I hope you understood the class, hope you enjoyed it, and with that, stay shalom and good night.
+*[[2:34:33](https://www.youtube.com/watch?v=-JwHIrBga8Y&t=9273s)]* So I hope you understood the class, hope you enjoyed it, and with that, stay shalom and good night.
 
 ---
 

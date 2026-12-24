@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath", "satan"]
 
 ## Introduction
 
-*[[6:00](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=360s)]* We say shalom. You have given us the whole week for us to get it together. Another week gonna begin next week, so let's hope this class able to strengthen your guys for the next week to come. Do not give up, do not give in, stay strong, man. Where you think you're weak, that's when you're more stronger than ever. That's what Satan wants you to believe: you weak. But when he was in the world, when you was weak, you were doing all type of foolish things. But in here, when you weak, then you stronger, because you trying to apply his laws into your life. Happy Sabbath to you. Part two: stop thinking, apply laws, part two. Because a lot of times we had a problem with our thoughts; we don't know how to control that thing. And when you come to this truth, is one thing you're gonna have to control: you cannot think, you just observing and do, because the blueprint already here.
+*[[7:00](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=420s)]* We say shalom. You have given us the whole week for us to get it together. Another week gonna begin next week, so let's hope this class able to strengthen your guys for the next week to come. Do not give up, do not give in, stay strong, man. Where you think you're weak, that's when you're more stronger than ever. That's what Satan wants you to believe: you weak. But when he was in the world, when you was weak, you were doing all type of foolish things. But in here, when you weak, then you stronger, because you trying to apply his laws into your life. Happy Sabbath to you. Part two: stop thinking, apply laws, part two. Because a lot of times we had a problem with our thoughts; we don't know how to control that thing. And when you come to this truth, is one thing you're gonna have to control: you cannot think, you just observing and do, because the blueprint already here.
 
 ## Scriptures Opened
 
-*[[8:40](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=520s)]* It's because of our thinking we came in this captivity in the first place. We decided to do our own will. Look where we are today. So what we must focus on now: let's acknowledge is our own will to put us in the condition we in today, and give God glory. He didn't take us out in our own will; he given us a chance now to come back to his laws and learn it again, all over again.
+*[[8:36](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=516s)]* It's because of our thinking we came in this captivity in the first place. We decided to do our own will. Look where we are today. So what we must focus on now: let's acknowledge is our own will to put us in the condition we in today, and give God glory. He didn't take us out in our own will; he given us a chance now to come back to his laws and learn it again, all over again.
 
-**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[8:40](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=520s)]*
+**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[9:06](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=546s)]*
 
 > <sup>[25](/bible/deuteronomy/6#v25)</sup> And it shall be our righteousness, if we observe to do all these commandments before the Lord our God, as he hath commanded us.
 
@@ -32,14 +32,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath", "satan"]
 - If we observe to do all these commandments: So the Lord said we must observe it and do it. When you observe something, you more awake. When you observe something, you know what the hell to do. We was living a suicidal life in the world. Everything you used to do in the world was death. Because you didn't know how important you are, man. You very special to the Lord.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[10:45](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=645s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[10:58](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=658s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
 - There hath no temptation taken you but such as is common to man: There's nothing hard in this truth, but you're hard, being hard against him. That means that every man gonna go to that temptation. Your temptation might not be my temptation, but you're still tempted, I'm still tempted.
 
 
-**[Sirach 2:1-7](/bible/sirach/2#v1)**  *[[11:34](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=694s)]*
+**[Sirach 2:1-7](/bible/sirach/2#v1)**  *[[12:04](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=724s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -82,9 +82,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath", "satan"]
 - And go not aside, lest ye fall: You left him, you fall, you're gone.
 
 
-*[[24:32](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1472s)]* Who bring you up in here? The Lord, right? You didn't come with nobody. Same way you come in this earth, you was butt naked crying, you ain't come with nobody, right? So the Lord give you a new life now. You didn't come with nobody up in here. So you're not here to listen to left. You are here to focus in what God has brought in you here to do.
+*[[24:54](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1494s)]* Who bring you up in here? The Lord, right? You didn't come with nobody. Same way you come in this earth, you was butt naked crying, you ain't come with nobody, right? So the Lord give you a new life now. You didn't come with nobody up in here. So you're not here to listen to left. You are here to focus in what God has brought in you here to do.
 
-**[Acts 20:28](/bible/acts/20#v28)**  *[[25:13](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1513s)]*
+**[Acts 20:28](/bible/acts/20#v28)**  *[[25:40](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1540s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath", "satan"]
 - To feed the church of God: We're gonna feed the church of God. Hold on to that.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[26:47](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1607s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[26:42](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1602s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -102,23 +102,23 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath", "satan"]
 - Which shall feed you with knowledge and understanding: So we've been inside the churches: which pastor who teach you with knowledge and understanding? None of them. Christian church, none of them. Religion, none of them teach us with that knowledge that can win our soul back. They're gonna teach you that knowledge. Why? Because you was in your dead state.
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[27:32](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1652s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[28:12](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1692s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
 - That the soul be without knowledge, it is not good: The knowledge is very important. These wicked person ain't going to teach you knowledge. But the real pastors the God gonna rise up is gonna teach you that knowledge; they're able to feed your soul with it. He's gonna give it to you too, for you to feed your soul, because your soul is in a dead state.
 
 
-**[Sirach 19:19](/bible/sirach/19#v19)**  *[[28:23](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1703s)]*
+**[Sirach 19:19](/bible/sirach/19#v19)**  *[[28:55](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1735s)]*
 
 > <sup>[19](/bible/sirach/19#v19)</sup> The knowledge of the commandments of the Lord is the doctrine of life: and they that do things that please him shall receive the fruit of the tree of immortality.
 
 - The knowledge of the commandments of the Lord is the doctrine of life: This is why the knowledge must be preached to you. That's the only way you may live life. The knowledge of the commandment of God, that is your life. That's it. You don't have no other life, because if you choose to live another life, the Lord gonna put your simple behind to death. That knowledge of God is the doctrine: how to live life, how to be a godly man, how to be a godly woman, how to be a real man, how to be a real sister. The knowledge of God gonna teach you that. But the Lord said, hey, listen, you're no longer the ashy devil no mo'. I'm giving you my knowledge now. Clean yourself up, Israel.
 
 
-*[[29:53](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1793s)]* He will give you pastors according to his heart, and y'all know what the knowledge is. He's gonna reach out for you. Bring you to your feet and say, brother, you better than the drug dealer, you better than the trash that say you are in the world. You better than that. You're not a, you're a man. You are God chosen people, man. We're not above the law, brothers. Always remember that. Nobody's above the laws.
+*[[30:03](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1803s)]* He will give you pastors according to his heart, and y'all know what the knowledge is. He's gonna reach out for you. Bring you to your feet and say, brother, you better than the drug dealer, you better than the trash that say you are in the world. You better than that. You're not a, you're a man. You are God chosen people, man. We're not above the law, brothers. Always remember that. Nobody's above the laws.
 
-**[Acts 20:28-31](/bible/acts/20#v28)**  *[[31:16](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1876s)]*
+**[Acts 20:28-31](/bible/acts/20#v28)**  *[[31:30](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=1890s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath", "satan"]
 
 <div class="reading">
 
-Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=2708s)]*
+Reading from The definition of the word *Satan*  *[[46:33](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=2793s)]*
 
 > Satan: the rebellious angel who in Christian belief is the adversary of God and lord of evil.
 
@@ -170,7 +170,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 </div>
 
 
-**[Zechariah 3:1-4](/bible/zechariah/3#v1)**  *[[48:42](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=2922s)]*
+**[Zechariah 3:1-4](/bible/zechariah/3#v1)**  *[[49:22](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=2962s)]*
 
 > <sup>[1](/bible/zechariah/3#v1)</sup> And he shewed me Joshua the high priest standing before the angel of the Lord, and Satan standing at his right hand to resist him.
 
@@ -195,9 +195,9 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - And I will clothe thee with change of raiment: He will change his garment.
 
 
-*[[51:39](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3099s)]* Now we understand the job of Satan. Because I'm going to say: sister, you need to cut these sisters off; brothers, you need to cut these brothers off. They're against God's commandments. Then Satan gonna come to you, say, you don't have to listen what Deac Labachaa said; she's your friend, he's your friend. Then now you're gonna go home and say, you know what, let me call my girl. You know what, let me call my man. Then Satan say, oops, I got you.
+*[[52:05](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3125s)]* Now we understand the job of Satan. Because I'm going to say: sister, you need to cut these sisters off; brothers, you need to cut these brothers off. They're against God's commandments. Then Satan gonna come to you, say, you don't have to listen what Deac Labachaa said; she's your friend, he's your friend. Then now you're gonna go home and say, you know what, let me call my girl. You know what, let me call my man. Then Satan say, oops, I got you.
 
-**[1 John 3:8](/bible/1-john/3#v8)**  *[[52:22](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3142s)]*
+**[1 John 3:8](/bible/1-john/3#v8)**  *[[52:58](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3178s)]*
 
 > <sup>[8](/bible/1-john/3#v8)</sup> He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil.
 
@@ -212,7 +212,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - That he might destroy the works of the devil: When you talk to people there is married in the world, they all about they're having a good marriage. That's a lie. I'm saying that clearly. Don't listen to them; they're a bunch of liars. They don't have that. Every worldly marriage is a backdoor marriage, because it's not according to God's will. The woman need to submit under the man. Some sisters, they still have the mindset of the backdoor marriage.
 
 
-**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[1:00:13](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3613s)]*
+**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[1:00:22](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3622s)]*
 
 > <sup>[28](/bible/deuteronomy/22#v28)</sup> If a man find a damsel that is a virgin, which is not betrothed, and lay hold on her, and lie with her, and they be found;
 
@@ -225,7 +225,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - Because he hath humbled her, he may not put her away all his days: You'll come up in here three months later, she says something about, I need me a husband. Sis, you look good. You good up here, or you let downstairs thinking for you? But at the end of the day, you wanna be honored, because your honor gonna allow other sisters to see your honor, then they're gonna follow suit. You wanna be example to these things. You ain't ready yet, so be very mindful, bruh.
 
 
-**[1 John 3:8-10](/bible/1-john/3#v8)**  *[[1:03:10](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3790s)]*
+**[1 John 3:8-10](/bible/1-john/3#v8)**  *[[1:03:53](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=3833s)]*
 
 > <sup>[8](/bible/1-john/3#v8)</sup> He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil.
 
@@ -242,7 +242,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - In this the children of God are manifest: When the children of God are manifested, the world gonna acknowledge it. You are a law keeper now. You used to be a drug dealer, you ain't no drug dealer no more. You used to be in gangs, you ain't no gangs no more. It's that change going to manifest in you. Don't follow a crowd.
 
 
-**[Exodus 23:2](/bible/exodus/23#v2)**  *[[1:07:51](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=4071s)]*
+**[Exodus 23:2](/bible/exodus/23#v2)**  *[[1:08:37](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=4117s)]*
 
 > <sup>[2](/bible/exodus/23#v2)</sup> Thou shalt not follow a multitude to do evil; neither shalt thou speak in a cause to decline after many to wrest judgment:
 
@@ -253,9 +253,9 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 
 *[[1:11:35](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=4295s)]* **In The News: A man riding a bull** — I'm gonna show you what you are. I want you guys to focus, man. Some of you, Satan been using you for a while. It's time to cut Satan off, man. You think that bull wanted to be in his back? No, man. That dude said, no, no, no, I can do it. This is what sin will allow you to think. The second you're doing it, you feel so good; then after he left you, you feel so ashamed. That's what some of you think: I can ride up on that, I'm good with that. They think they can handle sin, or a little bit of sin, and get away with it.
 
-*[[1:12:53](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=4373s)]* All that to show you guys, understand what's going on in the spirit world. Do not go after your own lust. That's what the class is: stop thinking. You have to learn how to stop thinking. Anytime you start thinking, you're gonna find yourself, Satan gonna use you, man.
+*[[1:13:09](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=4389s)]* All that to show you guys, understand what's going on in the spirit world. Do not go after your own lust. That's what the class is: stop thinking. You have to learn how to stop thinking. Anytime you start thinking, you're gonna find yourself, Satan gonna use you, man.
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:13:50](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=4430s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:14:55](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=4495s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -270,7 +270,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - For that is unprofitable for you: Our job supposed to be easier, man, but you make a job harder, harder, harder every day.
 
 
-**[1 Peter 5:5](/bible/1-peter/5#v5)**  *[[1:23:45](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=5025s)]*
+**[1 Peter 5:5](/bible/1-peter/5#v5)**  *[[1:24:40](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=5080s)]*
 
 > <sup>[5](/bible/1-peter/5#v5)</sup> Likewise, ye younger, submit yourselves unto the elder. Yea, all of you be subject one to another, and be clothed with humility: for God resisteth the proud, and giveth grace to the humble.
 
@@ -281,7 +281,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - Likewise, ye younger, submit yourselves unto the elder: So what Peter trying to tell us, man: a lot of times you guys don't understand, the temptation is out there. As leaders, we trying to scoop you up before that thing happening to you, because we went through it, so you guys don't have to go through it.
 
 
-**[James 1:12-21](/bible/james/1#v12)**  *[[1:27:49](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=5269s)]*
+**[James 1:12-21](/bible/james/1#v12)**  *[[1:28:12](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=5292s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -328,7 +328,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - Receive with meekness the engrafted word, which is able to save your souls: That's the word we bring out every Sabbath. That's the word we went out every class, that's the word we went out every feast. So why are you not getting it? When you start thinking, you're gonna disrespect your lord.
 
 
-**[James 1:22-24](/bible/james/1#v22)**  *[[1:44:07](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=6247s)]*
+**[James 1:22-24](/bible/james/1#v22)**  *[[1:44:50](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=6290s)]*
 
 > <sup>[22](/bible/james/1#v22)</sup> But be ye doers of the word, and not hearers only, deceiving your own selves.
 
@@ -351,7 +351,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 > <sup>[24](/bible/james/1#v24)</sup> For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was.
 
 
-**[Sirach 33:1-2](/bible/sirach/33#v1)**  *[[1:53:36](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=6816s)]*
+**[Sirach 33:1-2](/bible/sirach/33#v1)**  *[[1:54:00](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=6840s)]*
 
 > <sup>[1](/bible/sirach/33#v1)</sup> There shall no evil happen unto him that feareth the Lord; but in temptation even again he will deliver him.
 
@@ -370,7 +370,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 - A wise man hateth not the law: When you a hypocrite, you ain't gonna keep no laws, man. You're always gonna justify yourself, why are you doing things that's not of the Lord? Because you're a hypocrite.
 
 
-**[Sirach 42:9-11](/bible/sirach/42#v9)**  *[[1:54:28](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=6868s)]*
+**[Sirach 42:9-11](/bible/sirach/42#v9)**  *[[1:55:09](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=6909s)]*
 
 > <sup>[9](/bible/sirach/42#v9)</sup> The father waketh for the daughter, when no man knoweth; and the care for her taketh away sleep: when she is young, lest she pass away the flower of her age; and being married, lest she should be hated:
 
@@ -393,7 +393,7 @@ Reading from The definition of the word *Satan*  *[[45:08](https://www.youtube.c
 
 <div class="reading">
 
-Reading from The definition of the word *lust*  *[[2:05:19](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=7519s)]*
+Reading from The definition of the word *lust*  *[[2:05:56](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=7556s)]*
 
 > Lust: very strong sexual desire.
 
@@ -424,7 +424,7 @@ Reading from The definition of the word *lust*  *[[2:05:19](https://www.youtube.
 </div>
 
 
-**[Sirach 42:11](/bible/sirach/42#v11)**  *[[2:10:48](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=7848s)]*
+**[Sirach 42:11](/bible/sirach/42#v11)**  *[[2:11:13](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=7873s)]*
 
 > <sup>[11](/bible/sirach/42#v11)</sup> Keep a sure watch over a shameless daughter, lest she make thee a laughingstock to thine enemies, and a byword in the city, and a reproach among the people, and make thee ashamed before the multitude.
 
@@ -437,7 +437,7 @@ Reading from The definition of the word *lust*  *[[2:05:19](https://www.youtube.
 - And make thee ashamed before the multitude: Because that's what your daughter gonna do, man, when she defile herself. Guess what, other sister gonna look at and say, look what your daughter doing out here.
 
 
-**[Sirach 34:14-17](/bible/sirach/34#v14)**  *[[2:16:32](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=8192s)]*
+**[Sirach 34:14-17](/bible/sirach/34#v14)**  *[[2:17:26](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=8246s)]*
 
 > <sup>[14](/bible/sirach/34#v14)</sup> Whoso feareth the Lord shall not fear nor be afraid; for he is his hope.
 
@@ -468,7 +468,7 @@ Reading from The definition of the word *lust*  *[[2:05:19](https://www.youtube.
 
 <div class="reading">
 
-Reading from a text shown on screen  *[[2:25:56](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=8756s)]*
+Reading from a text shown on screen  *[[2:27:19](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=8839s)]*
 
 > I asked for strength and God gave me difficulties to make me strong.
 
@@ -491,7 +491,7 @@ Reading from a text shown on screen  *[[2:25:56](https://www.youtube.com/watch?v
 </div>
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:29:00](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=8940s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:29:35](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=8975s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -502,7 +502,7 @@ Reading from a text shown on screen  *[[2:25:56](https://www.youtube.com/watch?v
 
 ## In Closing
 
-*[[2:30:39](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=9039s)]* All right, I'm just hoping, your brothers, your sisters, may the Lord open your eyes and ears, able to look at this class is a form of building your soul, building your spirit, building your faith. Stay in the spirit, Israel. Happy Sabbath.
+*[[2:30:40](https://www.youtube.com/watch?v=PRKwUd_5Kp8&t=9040s)]* All right, I'm just hoping, your brothers, your sisters, may the Lord open your eyes and ears, able to look at this class is a form of building your soul, building your spirit, building your faith. Stay in the spirit, Israel. Happy Sabbath.
 
 ---
 

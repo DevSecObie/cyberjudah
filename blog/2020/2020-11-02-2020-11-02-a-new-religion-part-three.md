@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "nations", "pride", "spain-inq
 
 <div class="reading">
 
-Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[2:44](https://www.youtube.com/watch?v=IHEYv1O98FM&t=164s)]*
+Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[2:48](https://www.youtube.com/watch?v=IHEYv1O98FM&t=168s)]*
 
 > Relating to the people of Spain, including 11 drawings of Moors from Granada. Although Spanish Moors were allowed free exercise of their religion after the fall of the kingdom of Granada on the 2nd of January 1492, Isabella the First of Castile ordered on the 2nd of February 1502 that they had to choose between baptism and exile,
 
@@ -60,13 +60,13 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 </div>
 
 
-*[[5:19](https://www.youtube.com/watch?v=IHEYv1O98FM&t=319s)]* This is it here. This is how they dealt with those black Jews that were runaways. Okay, this is how they dealt with it. You see how the chain is tied to his waist? So when he's working, he took the chain off the other ankle and put it on the waist, so when he's done working they put it right back on the other ankle, right? And that prevented you from running away.
+*[[5:23](https://www.youtube.com/watch?v=IHEYv1O98FM&t=323s)]* This is it here. This is how they dealt with those black Jews that were runaways. Okay, this is how they dealt with it. You see how the chain is tied to his waist? So when he's working, he took the chain off the other ankle and put it on the waist, so when he's done working they put it right back on the other ankle, right? And that prevented you from running away.
 
-*[[5:56](https://www.youtube.com/watch?v=IHEYv1O98FM&t=356s)]* Okay, you see this, the one in the middle where he got the chain down his back with a ball on it? This is to prevent you from running away. Y'all see how he got his leg chained behind his neck? This is what they did to us. This what I'm showing you, the same thing they did in America is the same thing they did in Spain in the 1400s. If you was a runaway, this is one of the things they did to you. This is what they did to the runaway slaves in Spain and in America. It's the same thing.
+*[[6:03](https://www.youtube.com/watch?v=IHEYv1O98FM&t=363s)]* Okay, you see this, the one in the middle where he got the chain down his back with a ball on it? This is to prevent you from running away. Y'all see how he got his leg chained behind his neck? This is what they did to us. This what I'm showing you, the same thing they did in America is the same thing they did in Spain in the 1400s. If you was a runaway, this is one of the things they did to you. This is what they did to the runaway slaves in Spain and in America. It's the same thing.
 
 <div class="reading">
 
-Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[6:55](https://www.youtube.com/watch?v=IHEYv1O98FM&t=415s)]*
+Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates Jr.  *[[6:59](https://www.youtube.com/watch?v=IHEYv1O98FM&t=419s)]*
 
 > The slave is dressed in a red blouse with frayed white breeches.
 
@@ -107,7 +107,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 </div>
 
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[11:52](https://www.youtube.com/watch?v=IHEYv1O98FM&t=712s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[12:01](https://www.youtube.com/watch?v=IHEYv1O98FM&t=721s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -116,7 +116,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 - because these two prophets tormented them that dwelt on the earth: Judah and Israel are the two prophets. We tormented because we ruled, and we had them up in the Caucasus Mountains of Georgia, Russia. So my point is, we were the gifts, and this is the proof. For the doubting Christians who don't believe a damn thing the Bible says, now you got proof.
 
 
-**[Zephaniah 3:10](/bible/zephaniah/3#v10)**  *[[13:00](https://www.youtube.com/watch?v=IHEYv1O98FM&t=780s)]*
+**[Zephaniah 3:10](/bible/zephaniah/3#v10)**  *[[13:07](https://www.youtube.com/watch?v=IHEYv1O98FM&t=787s)]*
 
 > <sup>[10](/bible/zephaniah/3#v10)</sup> From beyond the rivers of Ethiopia my suppliants, even the daughter of my dispersed, shall bring mine offering.
 
@@ -127,7 +127,7 @@ Reading from *Image of the Black*, edited by David Bindman and Henry Louis Gates
 
 <div class="reading">
 
-Reading from A dictionary, on the word suppliant  *[[13:44](https://www.youtube.com/watch?v=IHEYv1O98FM&t=824s)]*
+Reading from A dictionary, on the word suppliant  *[[13:47](https://www.youtube.com/watch?v=IHEYv1O98FM&t=827s)]*
 
 > Suppliant: a person making a humble plea to someone in power or authority.
 
@@ -163,13 +163,13 @@ Reading from A dictionary, on the word suppliant  *[[13:44](https://www.youtube.
 - for then I will take away out of the midst of thee them that rejoice in thy pride: You have Christian Jesuits, Christian priests that go throughout Africa, and Amalek goes throughout, missionaries. Amalek does the same thing, and they teach them not to keep God's laws. They teach them to cover their heads, ignore Christ. I'm talking about the Amalek now. Teach them Judaism or teach them Christianity. Don't y'all understand that? That's them that rejoice in thy pride. They rejoice: oh, they're not keeping the commandments as Israelites, yeah, we won. That's the mentality.
 
 
-*[[17:53](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1073s)]* Let me show you our brother Amar'e Stoudemire. Let's put it on the screen. Look at this, look at his transition. Anything that's not threatening their position, they'll go right in. A lot of these entertainers, remember, don't sleep on Willie Lynch. Willie Lynch said these athletes are physically strong but mentally weak. Here's a perfect example.
+*[[17:56](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1076s)]* Let me show you our brother Amar'e Stoudemire. Let's put it on the screen. Look at this, look at his transition. Anything that's not threatening their position, they'll go right in. A lot of these entertainers, remember, don't sleep on Willie Lynch. Willie Lynch said these athletes are physically strong but mentally weak. Here's a perfect example.
 
-*[[19:09](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1149s)]* This is Amar'e Stoudemire, big black man, giant brother, mentally weak. These are the same people that owned us as slaves. These are the same people that had us. Didn't we just read that they had us as slaves? And he has joined them, okay, to rejoice. You can't make this
+*[[19:16](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1156s)]* This is Amar'e Stoudemire, big black man, giant brother, mentally weak. These are the same people that owned us as slaves. These are the same people that had us. Didn't we just read that they had us as slaves? And he has joined them, okay, to rejoice. You can't make this
 
 <div class="reading">
 
-Reading from A definition of conversion to Judaism, on screen  *[[21:41](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1301s)]*
+Reading from A definition of conversion to Judaism, on screen  *[[21:44](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1304s)]*
 
 > Conversion to Judaism is the process by which non-Jews adopt the Jewish religion and become members of the Jewish ethno-religious community.
 
@@ -178,11 +178,11 @@ Reading from A definition of conversion to Judaism, on screen  *[[21:41](https:/
 </div>
 
 
-*[[22:27](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1347s)]* So he does not believe he's a Jew, right? He does not believe he is a Jew. He knows who he's following: the white man. He's not a Jew, he's a convert. He believes he is a convert while following converts. It's sad. And don't none of you ever come in here with no black dusty hat and dusty coat, not washing your hair, with dandruff all on your shoulders. The hell is this?
+*[[22:28](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1348s)]* So he does not believe he's a Jew, right? He does not believe he is a Jew. He knows who he's following: the white man. He's not a Jew, he's a convert. He believes he is a convert while following converts. It's sad. And don't none of you ever come in here with no black dusty hat and dusty coat, not washing your hair, with dandruff all on your shoulders. The hell is this?
 
 <div class="reading">
 
-Reading from Amar'e Stoudemire's post on Twitter, on screen  *[[22:59](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1379s)]*
+Reading from Amar'e Stoudemire's post on Twitter, on screen  *[[23:04](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1384s)]*
 
 > Young brothers in the land of Israel. We've learned at the most prestigious yeshiva.
 
@@ -199,7 +199,7 @@ Reading from Amar'e Stoudemire's post on Twitter, on screen  *[[22:59](https://w
 </div>
 
 
-**[Zephaniah 1:14-18](/bible/zephaniah/1#v14)**  *[[28:17](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1697s)]*
+**[Zephaniah 1:14-18](/bible/zephaniah/1#v14)**  *[[28:21](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1701s)]*
 
 > <sup>[14](/bible/zephaniah/1#v14)</sup> The great day of the Lord is near, it is near, and hasteth greatly, even the voice of the day of the Lord: the mighty man shall cry there bitterly.
 >
@@ -212,7 +212,7 @@ Reading from Amar'e Stoudemire's post on Twitter, on screen  *[[22:59](https://w
 > <sup>[18](/bible/zephaniah/1#v18)</sup> Neither their silver nor their gold shall be able to deliver them in the day of the Lord’s wrath; but the whole land shall be devoured by the fire of his jealousy: for he shall make even a speedy riddance of all them that dwell in the land.
 
 
-**[Zephaniah 3:10-12](/bible/zephaniah/3#v10)**  *[[31:53](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1913s)]*
+**[Zephaniah 3:10-12](/bible/zephaniah/3#v10)**  *[[32:00](https://www.youtube.com/watch?v=IHEYv1O98FM&t=1920s)]*
 
 > <sup>[10](/bible/zephaniah/3#v10)</sup> From beyond the rivers of Ethiopia my suppliants, even the daughter of my dispersed, shall bring mine offering.
 >
@@ -235,13 +235,13 @@ Reading from Amar'e Stoudemire's post on Twitter, on screen  *[[22:59](https://w
     His name is called the Word of God. His name is called the Word of God. So why you want to argue about how to pronounce his name in Hebrew?
 
 
-*[[33:48](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2028s)]* All right, here's the partition of Africa during the Berlin Conference. I want y'all to look, you see the lower left, right? Y'all see the German Southwest Africa? Today is called Namibia. Give me the video, it's called Namibian genocide. That's in south Africa, on the southwest side of Africa, right above South Africa. We never talk about it. It's never really mentioned amongst Israel.
+*[[33:49](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2029s)]* All right, here's the partition of Africa during the Berlin Conference. I want y'all to look, you see the lower left, right? Y'all see the German Southwest Africa? Today is called Namibia. Give me the video, it's called Namibian genocide. That's in south Africa, on the southwest side of Africa, right above South Africa. We never talk about it. It's never really mentioned amongst Israel.
 
 *[[34:11](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2051s)]* **In The News: A documentary on the Namibian genocide: "when the nama another namibian peoples rose up the germans turned instead to a recent invention the concentration camp"** — Pause it right there. This was just before World War II. They did a lot of the experiments here on Shark Island. This was previous, a few years just before World War II began, but the so-called Jewish guy, Amalek, never talks about this.
 
-*[[35:44](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2144s)]* **In The News: The documentary: "others raped beaten or simply murdered by the guards"** — This is Deuteronomy 28, verse 48. Lynching. Y'all see this? Wait a minute. This is the same thing they did here in the United States of America to us.
+*[[35:58](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2158s)]* **In The News: The documentary: "others raped beaten or simply murdered by the guards"** — This is Deuteronomy 28, verse 48. Lynching. Y'all see this? Wait a minute. This is the same thing they did here in the United States of America to us.
 
-**[Jeremiah 8:1-2](/bible/jeremiah/8#v1)**  *[[39:19](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2359s)]*
+**[Jeremiah 8:1-2](/bible/jeremiah/8#v1)**  *[[39:24](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2364s)]*
 
 > <sup>[1](/bible/jeremiah/8#v1)</sup> At that time, saith the Lord, they shall bring out the bones of the kings of Judah, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves:
 >
@@ -254,11 +254,11 @@ Reading from Amar'e Stoudemire's post on Twitter, on screen  *[[22:59](https://w
 - they shall not be gathered, nor be buried; they shall be for dung upon the face of the earth: Because you'll get these dumb Christians say, well, they didn't call themselves Jews, they weren't keeping the commandments. Yes, this is the evidence, what we just read. We started to leave off from our true identity and worship the sun, the moon and the stars, and this is the judgment that came upon us.
 
 
-*[[41:08](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2468s)]* **In The News: The documentary: "their skulls and even severed heads were sold to museums in europe and used to prove the inferiority of africans"** — Wait, wait, play that again. Go back. Gotta hear this. They cut our heads off and sent him to Europe to experiment on. That's where Sarah Baartman is from. It took her body piece by piece, how she looked. It took her apart and had it in a jar in the museum. The same way, did the exact same thing. And this is what they showed in movie Django, Django, where they had Senor Candie. He talked about how they found three dents in the skull, symbolizing their submissiveness and being inferior. All right, you got dumb Black Hebrew Israelite camps using that same science to determine who the Israelites are. Now you don't hear them talking about that phenotype and all that geno and all that stupid garbage that they're using. They're using that same wicked science, and they're staying away from the curses and what the scriptures say. Don't entertain those dumbass
+*[[41:05](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2465s)]* **In The News: The documentary: "their skulls and even severed heads were sold to museums in europe and used to prove the inferiority of africans"** — Wait, wait, play that again. Go back. Gotta hear this. They cut our heads off and sent him to Europe to experiment on. That's where Sarah Baartman is from. It took her body piece by piece, how she looked. It took her apart and had it in a jar in the museum. The same way, did the exact same thing. And this is what they showed in movie Django, Django, where they had Senor Candie. He talked about how they found three dents in the skull, symbolizing their submissiveness and being inferior. All right, you got dumb Black Hebrew Israelite camps using that same science to determine who the Israelites are. Now you don't hear them talking about that phenotype and all that geno and all that stupid garbage that they're using. They're using that same wicked science, and they're staying away from the curses and what the scriptures say. Don't entertain those dumbass
 
 *[[43:12](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2592s)]* **In The News: A second video, on the Herero and Nama genocide in Namibia** — I'm showing you the evils of the white man, which all fits perfectly with Deuteronomy 28, verse 15 through 60. Don't fall for the old: because they didn't call themselves Israelites. We stopped calling ourselves Israelites a long time ago, and they made those of us that were still saying that in Spain, remember what they did, they made laws outlawing it.
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[45:39](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2739s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[45:47](https://www.youtube.com/watch?v=IHEYv1O98FM&t=2747s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -271,7 +271,7 @@ Reading from Amar'e Stoudemire's post on Twitter, on screen  *[[22:59](https://w
 
 <div class="reading">
 
-Reading from An article on the remains of the Herero and Nama  *[[52:35](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3155s)]*
+Reading from An article on the remains of the Herero and Nama  *[[52:39](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3159s)]*
 
 > The remains of the victims of Germany's first genocide are in the American Natural History Museum.
 
@@ -290,7 +290,7 @@ Reading from An article on the remains of the Herero and Nama  *[[52:35](https:/
 
 <div class="reading">
 
-Reading from The next book  *[[53:56](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3236s)]*
+Reading from The next book  *[[54:03](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3243s)]*
 
 > Nuclear war, environmental pollution, resource rape, all the primary threats to our survival and all are the result of peculiarly Caucasoid behavior, Caucasoid values and Caucasoid psychology. There is no way to avoid the truth. The problem with the world is white men.
 
@@ -313,13 +313,13 @@ Reading from The next book  *[[53:56](https://www.youtube.com/watch?v=IHEYv1O98F
 </div>
 
 
-*[[57:26](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3446s)]* **In The News: Van Jones: "if a christian shoots somebody we don't say a christian shot him but if a muslim shoots somebody we say a muslim shot"** — And you know, a lot of times when Christians kill people, they don't tell you he was Christian. They like to hide that fact.
+*[[57:27](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3447s)]* **In The News: Van Jones: "if a christian shoots somebody we don't say a christian shot him but if a muslim shoots somebody we say a muslim shot"** — And you know, a lot of times when Christians kill people, they don't tell you he was Christian. They like to hide that fact.
 
-*[[57:49](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3469s)]* By the way, Van Jones is a Christian. Remember what the guy said: these poor black Americans, the Christians, like to separate Jewish people from Germans, other Caucasians. Watch what this brother, this black Christian apologetics guy says, or whatever the hell he is. I don't give a damn.
+*[[57:52](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3472s)]* By the way, Van Jones is a Christian. Remember what the guy said: these poor black Americans, the Christians, like to separate Jewish people from Germans, other Caucasians. Watch what this brother, this black Christian apologetics guy says, or whatever the hell he is. I don't give a damn.
 
-*[[59:12](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3552s)]* **In The News: Van Jones: "the stories that she's told me about her family and the things that her family suffer in europe"** — He cried over Jewish people. What about his own people? See, this is wrong with these Christians out here. Oh, listen, Van Jones don't represent us. We don't need these weak people. Van Jones doesn't even represent his own grandma. This brown-skin black man is like, my Jewish god mama. What about your grandparents, your great-grandparents? You look like a brown-skinned black man to me. Who are your people, when you crying about the Holocaust? I have sympathy for the Holocaust and everything they went through. I'm not anti-Semitic, but he crying for another race that enslaved us, but not his own people. What the hell is wrong with us? These Christians, I tell you, they've lost their mind. Christians make me sick. You make God sick. The hell is this? You cry for every race but your own.
+*[[59:14](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3554s)]* **In The News: Van Jones: "the stories that she's told me about her family and the things that her family suffer in europe"** — He cried over Jewish people. What about his own people? See, this is wrong with these Christians out here. Oh, listen, Van Jones don't represent us. We don't need these weak people. Van Jones doesn't even represent his own grandma. This brown-skin black man is like, my Jewish god mama. What about your grandparents, your great-grandparents? You look like a brown-skinned black man to me. Who are your people, when you crying about the Holocaust? I have sympathy for the Holocaust and everything they went through. I'm not anti-Semitic, but he crying for another race that enslaved us, but not his own people. What the hell is wrong with us? These Christians, I tell you, they've lost their mind. Christians make me sick. You make God sick. The hell is this? You cry for every race but your own.
 
-**[Zephaniah 3:13-20](/bible/zephaniah/3#v13)**  *[[1:01:29](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3689s)]*
+**[Zephaniah 3:13-20](/bible/zephaniah/3#v13)**  *[[1:01:36](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3696s)]*
 
 > <sup>[13](/bible/zephaniah/3#v13)</sup> The remnant of Israel shall not do iniquity, nor speak lies; neither shall a deceitful tongue be found in their mouth: for they shall feed and lie down, and none shall make them afraid.
 
@@ -364,7 +364,7 @@ Reading from The next book  *[[53:56](https://www.youtube.com/watch?v=IHEYv1O98F
 
 ## In Closing
 
-*[[1:04:14](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3854s)]* And I will get them praise and fame in every land where they have been put to shame. So I don't know what your brothers are looking for. God promised to give us praise, to give us fame in every land. Do you know what that means? Every nation is going to know who we are. Every nation's gonna know our name, our wife name, our sons and daughters names. And as it says in Isaiah, they're gonna bow down to our children. God has promised he's gonna give us fame in every land.
+*[[1:04:11](https://www.youtube.com/watch?v=IHEYv1O98FM&t=3851s)]* And I will get them praise and fame in every land where they have been put to shame. So I don't know what your brothers are looking for. God promised to give us praise, to give us fame in every land. Do you know what that means? Every nation is going to know who we are. Every nation's gonna know our name, our wife name, our sons and daughters names. And as it says in Isaiah, they're gonna bow down to our children. God has promised he's gonna give us fame in every land.
 
 ---
 

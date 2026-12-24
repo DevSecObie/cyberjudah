@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 
 ## Scriptures Opened
 
-**[2 Esdras 9:28-33](/bible/2-esdras/9#v28)**  *[[5:48](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=348s)]*
+**[2 Esdras 9:28-33](/bible/2-esdras/9#v28)**  *[[6:06](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=366s)]*
 
 > <sup>[28](/bible/2-esdras/9#v28)</sup> And I opened my mouth, and began to talk before the most High, and said,
 >
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - Yet they that received it perished: You see that? Your forefather that received the law, they perish, because they didn't want to keep the law. Let's see the first men that perish. Let's get them in Genesis. I want you guys to see these things is from the beginning.
 
 
-**[Genesis 2:17-18](/bible/genesis/2#v17)**  *[[11:39](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=699s)]*
+**[Genesis 2:17-18](/bible/genesis/2#v17)**  *[[11:55](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=715s)]*
 
 > <sup>[17](/bible/genesis/2#v17)</sup> But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die.
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - It is not good that the man should be alone: You see that? He give him the garden, then he's also give him a help meet. Look at the life today we live. The Lord said marriage is honorable. No, sister: according to the Hebrew 13, marriage, that's when you show the Lord you love him, not boyfriend and girlfriend. It's a big difference. When you live the life of boyfriend and girlfriend, is a life that today is a suicidal life, because you can be put to death in that life.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[19:40](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1180s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[19:43](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1183s)]*
 
 - Deacon Labachaa don't want nothing good for me. Bishop Nathanyel don't want nothing good for me. Bishop Kani don't want nothing good for me. But you gonna find out these men will set up over you for a reason.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
     So the Lord is telling you something about your heart. That's why they have to set people over you, because there's things in you you don't even know yet. Let me show you the things that is in you. You got to know the things that's in you.
 
 
-**[Mark 7:21-22](/bible/mark/7#v21)**  *[[21:56](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1316s)]*
+**[Mark 7:21-22](/bible/mark/7#v21)**  *[[22:10](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1330s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - Thefts, covetousness: You see covetousness? Covetousness is in your mind. Let's learn something about covetousness. You have to be familiar with this thing right here.
 
 
-**[Romans 7:18](/bible/romans/7#v18)**  *[[22:58](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1378s)]*
+**[Romans 7:18](/bible/romans/7#v18)**  *[[23:33](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1413s)]*
 
 > <sup>[18](/bible/romans/7#v18)</sup> For I know that in me (that is, in my flesh,) dwelleth no good thing: for to will is present with me; but how to perform that which is good I find not.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - for I had not known lust, except the law had said, Thou shalt not covet: Listen to what he said. This spirit lust walk with covet. That's what Paul trying to tell you: the spirit of lust walk with what you covet. You lust after it, guess what, you want it. Paul let you know something about lust: covetousness walk with lust. They're both a lot like best friend.
 
 
-**[Mark 7:22-23](/bible/mark/7#v22)**  *[[24:58](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1498s)]*
+**[Mark 7:22-23](/bible/mark/7#v22)**  *[[25:02](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1502s)]*
 
 > <sup>[22](/bible/mark/7#v22)</sup> Thefts, covetousness, wickedness, deceit, lasciviousness, an evil eye, blasphemy, pride, foolishness:
 >
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - All these evil things come from within, and defile the man: Y'all see that? All these demons we just mentioned is coming from within. That's what's gonna defile you when you don't know. So brothers and sisters, you got to learn how to do what? Within.
 
 
-**[Romans 7:24-25](/bible/romans/7#v24)**  *[[25:32](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1532s)]*
+**[Romans 7:24-25](/bible/romans/7#v24)**  *[[25:49](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1549s)]*
 
 > <sup>[24](/bible/romans/7#v24)</sup> O wretched man that I am! who shall deliver me from the body of this death?
 
@@ -135,19 +135,19 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - but with the flesh the law of sin: You see that? He also acknowledged he's in the flesh, so he got to pay attention, because the day he slipped, guess what, the flesh gonna take over. So you got to pay attention to what, brothers? Your thoughts. Every sin is a thought. Is that a righteous thought or it's just an evil thought? That's how you have to pay attention. Because the scripture said love your neighbors as yourself. When you love your neighbors as yourself, you're gonna protect your neighbor. How you gonna protect your neighbor? From within, from within that mind. You have to learn how to control these thoughts.
 
 
-**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[29:28](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1768s)]*
+**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[29:31](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1771s)]*
 
 > <sup>[30](/bible/2-esdras/4#v30)</sup> For the grain of evil seed hath been sown in the heart of Adam from the beginning, and how much ungodliness hath it brought up unto this time? and how much shall it yet bring forth until the time of threshing come?
 
 - For the grain of evil seed hath been sown in the heart of Adam: Y'all see that thing? The first Adam. You'll see what happened to the first Adam: that thing was within him. The evil seed was already in Adam. So when his wife went to him, guess what, there was a thought. Then he entertained the thoughts. He entertained his wife with their foolishness. Now Adam was conquered by what? Sin.
 
 
-**[Isaiah 59:2](/bible/isaiah/59#v2)**  *[[31:37](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1897s)]*
+**[Isaiah 59:2](/bible/isaiah/59#v2)**  *[[31:41](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1901s)]*
 
 > <sup>[2](/bible/isaiah/59#v2)</sup> But your iniquities have separated between you and your God, and your sins have hid his face from you, that he will not hear.
 
 
-**[Genesis 3:22-24](/bible/genesis/3#v22)**  *[[32:42](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1962s)]*
+**[Genesis 3:22-24](/bible/genesis/3#v22)**  *[[32:45](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=1965s)]*
 
 > <sup>[22](/bible/genesis/3#v22)</sup> And the Lord God said, Behold, the man is become as one of us, to know good and evil: and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever:
 >
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - You have to have a counselor, because you cannot do it by yourself, brothers. When you find yourself been in this truth for a year, you don't have no counselor, that means, I'm telling you straight, the devil is dealing with you. The devil is your counselor.
 
 
-**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[34:48](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=2088s)]*
+**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[35:22](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=2122s)]*
 
 > <sup>[30](/bible/2-esdras/4#v30)</sup> For the grain of evil seed hath been sown in the heart of Adam from the beginning, and how much ungodliness hath it brought up unto this time? and how much shall it yet bring forth until the time of threshing come?
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - and how much shall it yet bring forth until the time of threshing come: You see that? You leave her with three kids. Now she don't know better: she goes sell her body just to keep her lifestyle. The charge is over your head, man, because she didn't know better. We destroy them. Now in a black community, marriage is decreased. There is no love of families in the black community. Sisters don't know better, brothers don't know better. Now these things that we teaching you here today, you cannot say you don't know better now.
 
 
-**[2 Esdras 9:36-37](/bible/2-esdras/9#v36)**  *[[40:27](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=2427s)]*
+**[2 Esdras 9:36-37](/bible/2-esdras/9#v36)**  *[[40:59](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=2459s)]*
 
 > <sup>[36](/bible/2-esdras/9#v36)</sup> For we that have received the law perish by sin, and our heart also which received it.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - For we that have received the law perish by sin: Listen, I want you to focus: the power of sin. When sin entered to you, listen to the power of sin.
 
 
-**[2 Esdras 7:6-8](/bible/2-esdras/7#v6)**  *[[48:52](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=2932s)]*
+**[2 Esdras 7:6-8](/bible/2-esdras/7#v6)**  *[[49:14](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=2954s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-body", "the-law", "wome
 - so small that there could but one man go there at once: You see that? It's only one of y'all can go through it. Remember the kingdom of heaven: to get there, you can only go there alone. That's why Paul said examine yourself daily, to see if you have that faith. Because a lot of you, you're thinking that it's two people gonna pass to the little one-way street. No, no: I'm gonna bring my wife with me, I'm gonna bring everything I love here. When Lot wife thought that, what happened to her? What happened to Lot wife when she thought she could have bring something with her? She turned around, then what? She turned to a pillar.
 
 
-**[1 Corinthians 1:11](/bible/1-corinthians/1#v11)**  *[[52:16](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=3136s)]*
+**[1 Corinthians 1:11](/bible/1-corinthians/1#v11)**  *[[52:37](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=3157s)]*
 
 - There was a sister that was in the same congregation as us today. She was in a congregation herself. This is the mindset she had.
 
@@ -237,7 +237,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 </div>
 
 
-**[1 Corinthians 1:11-15](/bible/1-corinthians/1#v11)**  *[[55:20](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=3320s)]*
+**[1 Corinthians 1:11-15](/bible/1-corinthians/1#v11)**  *[[55:50](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=3350s)]*
 
 > <sup>[11](/bible/1-corinthians/1#v11)</sup> For it hath been declared unto me of you, my brethren, by them which are of the house of Chloe, that there are contentions among you.
 
@@ -260,7 +260,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - We're supposed to be here helping one another, man. Some of you are backstabbers, man. Y'all cannot wait for the officer to make a mistake to get a complaint. That's not the mindset to have, bro. Imagine: Bishop Nathanyel cannot do it alone, the Deac cannot do it alone, the captain cannot do it alone, the officer cannot do it alone, the soldiers cannot do it alone. That's what is referring to: unity. Unity. We are one. Think about it, man: we are one. I'm supposed to trust you, same way you trust me. I'm supposed to do right by you.
 
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[1:12:25](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=4345s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[1:12:41](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=4361s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
@@ -269,21 +269,21 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - who will rise up for me against the evildoers: That's what the Bible said. You heard any evil, you're gonna rise up for the Lord: yo, sis, don't come up in here with the gossip. If you're gonna make a complaint, make sure you've given us the solution to your complaint.
 
 
-**[1 Corinthians 1:11](/bible/1-corinthians/1#v11)**  *[[1:24:18](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5058s)]*
+**[1 Corinthians 1:11](/bible/1-corinthians/1#v11)**  *[[1:24:21](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5061s)]*
 
 > <sup>[11](/bible/1-corinthians/1#v11)</sup> For it hath been declared unto me of you, my brethren, by them which are of the house of Chloe, that there are contentions among you.
 
 - that there are contentions among you: You see that? There was complaining, man. There was things that's going inside the body. But the sister Chloe, she was in a spirit. She went to Paul. This is what's going on in the body. Because guess what, sister: you are eyes and ears for Christ. You are eyes and ears, brother, for Christ. But a lot of time you guys not paying attention what's going on, because you don't give a damn about your own soul.
 
 
-**[2 Esdras 7:8](/bible/2-esdras/7#v8)**  *[[1:25:43](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5143s)]*
+**[2 Esdras 7:8](/bible/2-esdras/7#v8)**  *[[1:26:05](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5165s)]*
 
 > <sup>[8](/bible/2-esdras/7#v8)</sup> And one only path between them both, even between the fire and the water, so small that there could but one man go there at once.
 
 - so small that there could but one man go there at once: You see that? Only one sister can go through at once, the only one brother can go through at once.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:26:58](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5218s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:27:15](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5235s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -292,7 +292,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - how that Jesus Christ is in you, except ye be reprobates: You see that? You have to know Jesus Christ is in you. So every day you look at yourself in the mirror, you have to see Jesus Christ. But when you look at yourself in the mirror, who you see? You see something before you see Jesus Christ: their own ego. I have Christ in me; my job is to watch you. That's how you have to look at yourself. You got to constantly check yourself. It's easy for you to go off, because look at their foremothers, look at their forefathers: they went off. That's why we're here now, trying to get it together.
 
 
-**[2 Esdras 7:9-10](/bible/2-esdras/7#v9)**  *[[1:29:16](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5356s)]*
+**[2 Esdras 7:9-10](/bible/2-esdras/7#v9)**  *[[1:29:35](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5375s)]*
 
 > <sup>[9](/bible/2-esdras/7#v9)</sup> If this city now were given unto a man for an inheritance, if he never shall pass the danger set before it, how shall he receive this inheritance?
 
@@ -307,7 +307,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - Even so also is Israel’s portion: Are you not Israel? Your portion: you got to pass the test. Each one of us will have to pass the test. Christ passed the test. Who the hell is you? Christ was tempted like us. We tempted today, but he overcome his temptation. That's what I want you guys to focus. When we read about Mark 7:21, he's telling you what inside you. Your job is to make sure this thing is not active in you, because they're already in you.
 
 
-**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:32:28](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5548s)]*
+**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:32:31](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5551s)]*
 
 > <sup>[15](/bible/hebrews/4#v15)</sup> For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.
 
@@ -316,7 +316,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - but was in all points tempted like as we are, yet without sin: You see that? He was tempted the same way we tempted. But he did not sin. He conquered. So likewise we have to do the same thing. When he take you to Mark 7:21, he's giving you the blueprints: don't let this spirit defile you. That's what he's telling you. He's giving you how he's able to control his thoughts. He's telling you what you made of.
 
 
-**[2 Esdras 7:10-11](/bible/2-esdras/7#v10)**  *[[1:34:45](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5685s)]*
+**[2 Esdras 7:10-11](/bible/2-esdras/7#v10)**  *[[1:34:49](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5689s)]*
 
 > <sup>[10](/bible/2-esdras/7#v10)</sup> And I said, It is so, Lord. Then said he unto me, Even so also is Israel’s portion.
 
@@ -329,14 +329,14 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - when Adam transgressed my statutes, then was decreed that now is done: You see that? Now we're living the way we're living. But the whole planet earth was made for us to inherit everything. But he try us in the garden; we fail. America is a garden. You see all that tree: Christmas, Thanksgiving, Mother's Day, those are trees. Are you gonna hide like Adam? Because there's a lot of sin here.
 
 
-**[Matthew 5:16](/bible/matthew/5#v16)**  *[[1:35:51](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5751s)]*
+**[Matthew 5:16](/bible/matthew/5#v16)**  *[[1:35:56](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5756s)]*
 
 > <sup>[16](/bible/matthew/5#v16)</sup> Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.
 
 - Let your light so shine before men: Y'all see that thing? Men love darkness. So if your light gonna be shine, you're gonna stand up for Christ. That's why your light must be shine. You're gonna stand up for Christ. You left this truth: I might just walk by you and say nothing to you, because you hurt me. You leave me in a battlefield.
 
 
-**[1 John 2:19](/bible/1-john/2#v19)**  *[[1:39:04](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5944s)]*
+**[1 John 2:19](/bible/1-john/2#v19)**  *[[1:39:07](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=5947s)]*
 
 > <sup>[19](/bible/1-john/2#v19)</sup> They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us: but they went out, that they might be made manifest that they were not all of us.
 
@@ -347,7 +347,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - but they went out, that they might be made manifest that they were not all of us: That's why they're gonna go out: because the Lord said he's gonna manifest them in front of your eyes. What y'all seeing, man, is visions. It's the vision of God. We're gonna have to stand up in our feet, brothers. Then we're gonna have to be the man of God. That's what I call the class: The strong men will survive. Yes or no, brothers? Let's say together: the strong men will do what? Survive. The faithful sister will do what? Survive. You will survive. You will survive.
 
 
-**[2 Esdras 7:12-13](/bible/2-esdras/7#v12)**  *[[1:48:58](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=6538s)]*
+**[2 Esdras 7:12-13](/bible/2-esdras/7#v12)**  *[[1:49:36](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=6576s)]*
 
 > <sup>[12](/bible/2-esdras/7#v12)</sup> Then were the entrances of this world made narrow, full of sorrow and travail: they are but few and evil, full of perils and very painful.
 
@@ -360,7 +360,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - For the entrances of the elder world were wide and sure: You see that? It said the garden was wide and sure. Everything in it was sure. Imagine that: you don't have to plant nothing. All you're doing is just enjoy yourself. Then the Lord said, son, listen: for me to give you that kingdom back, you're going to have to fight for it now.
 
 
-**[Sirach 40:1-5](/bible/sirach/40#v1)**  *[[1:54:40](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=6880s)]*
+**[Sirach 40:1-5](/bible/sirach/40#v1)**  *[[1:54:54](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=6894s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -383,7 +383,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - and in the time of rest upon his bed his night sleep, do change his knowledge: You see that thing? We trouble, man. This flesh trouble. So my advice to you brothers and sisters, man: keep on loading the fourth chapter a day. Keep on loading these things, class. You may, out of the thousand, get a counselor you can talk to, man. Don't overcome by your sin, man. That's what the Lord wants you to understand.
 
 
-**[2 Esdras 7:14-18](/bible/2-esdras/7#v14)**  *[[1:59:45](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7185s)]*
+**[2 Esdras 7:14-18](/bible/2-esdras/7#v14)**  *[[1:59:55](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7195s)]*
 
 > <sup>[14](/bible/2-esdras/7#v14)</sup> If then they that live labour not to enter these strait and vain things, they can never receive those that are laid up for them.
 
@@ -410,14 +410,14 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - for they that have done wickedly have suffered the strait things, and yet shall not see the wide: You see that? You're able to overcome all these things that come in your way. That temptation come, you're able to overcome it. That's why Christ is telling you what you made of is coming from within your mind.
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[2:07:30](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7650s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[2:07:47](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7667s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
 - Also, that the soul be without knowledge, it is not good: Now y'all understand what God said. The Lord said a soul without knowledge is no good. So the Lord gonna tell you what the hell going on with you.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:08:10](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7690s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:08:21](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7701s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -426,21 +426,21 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - because thou hast rejected knowledge, I will also reject thee: Because God cannot deal with you: you reject knowledge. That's how God deal with you, is to his laws. That's what he telling you: I can only deal with you while you're in my laws. But when you left this laws, Satan can attack you, do anything. I'm not involved with that. That's on you. You choose to go that way. That's on you. Like these brothers that left: they're no good to God. They're so no good. They're just ready for get punished. That's it, if they don't repent back to God.
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[2:11:10](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7870s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[2:11:17](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=7877s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
 - Also, that the soul be without knowledge, it is not good: You see that, brothers? So you want to entertain knowledge. We cannot deal with each other without knowledge. I can only see the brother here as my brother if I'm looking through him through knowledge. I see Christ in the brother right here: I have to deal with him right.
 
 
-**[2 Esdras 9:36](/bible/2-esdras/9#v36)**  *[[2:13:33](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=8013s)]*
+**[2 Esdras 9:36](/bible/2-esdras/9#v36)**  *[[2:13:35](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=8015s)]*
 
 > <sup>[36](/bible/2-esdras/9#v36)</sup> For we that have received the law perish by sin, and our heart also which received it.
 
 - For we that have received the law perish by sin: You see that? We was perished by sin. You remember we just read: what was set up for us, fire in one side, water in the other side. It's hard now for us to get it together. All right, now that is hope, brothers. There is hope. There is hope.
 
 
-**[1 Corinthians 15:20-24](/bible/1-corinthians/15#v20)**  *[[2:14:05](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=8045s)]*
+**[1 Corinthians 15:20-24](/bible/1-corinthians/15#v20)**  *[[2:14:16](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=8056s)]*
 
 > <sup>[20](/bible/1-corinthians/15#v20)</sup> But now is Christ risen from the dead, and become the firstfruits of them that slept.
 >
@@ -521,7 +521,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 - even the Son of man which is in heaven: We came down as men. We're gonna return back as what, brothers? As gods. We came down as men; we're gonna return back as what? As gods. You are the gods. Act like gods, brothers. You are a god. You have to think like God. You got to do things as God. But other people are not going to understand how you move.
 
 
-**[Romans 12:1](/bible/romans/12#v1)**  *[[2:30:00](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=9000s)]*
+**[Romans 12:1](/bible/romans/12#v1)**  *[[2:30:21](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=9021s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -538,7 +538,7 @@ Reading from The word "contentions"  *[[53:30](https://www.youtube.com/watch?v=Z
 
 ## In Closing
 
-*[[2:34:14](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=9254s)]* But guess what, brothers and sisters: I want you to get this knowledge in you. Live this knowledge, apply this knowledge, because if you don't, I feel sorry for you, because that door is waiting to receive you. You see that door? Somebody open the door. He's ready to receive you. You're gonna open it up and close it back up. That's it. We don't have time for your foolishness, because we're looking at this thing as a bigger picture, man. Keep us in your prayer, we'll keep you in our prayer. Shalom, Israel. Happy Sabbath.
+*[[2:34:41](https://www.youtube.com/watch?v=ZzGqN6uOxi8&t=9281s)]* But guess what, brothers and sisters: I want you to get this knowledge in you. Live this knowledge, apply this knowledge, because if you don't, I feel sorry for you, because that door is waiting to receive you. You see that door? Somebody open the door. He's ready to receive you. You're gonna open it up and close it back up. That's it. We don't have time for your foolishness, because we're looking at this thing as a bigger picture, man. Keep us in your prayer, we'll keep you in our prayer. Shalom, Israel. Happy Sabbath.
 
 ---
 

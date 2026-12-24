@@ -22,14 +22,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:06](https://www.youtube.com/watch?v=4DrKt9DguwA&t=6s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:38](https://www.youtube.com/watch?v=4DrKt9DguwA&t=38s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - Black man, Latin man, Latin woman and black woman, if you want the truth you must humble yourselves and acknowledge that you are the biblical Israelites.
 
 
-**[Deuteronomy 7:3-4](/bible/deuteronomy/7#v3)**  *[[0:06](https://www.youtube.com/watch?v=4DrKt9DguwA&t=6s)]*
+**[Deuteronomy 7:3-4](/bible/deuteronomy/7#v3)**  *[[1:04](https://www.youtube.com/watch?v=4DrKt9DguwA&t=64s)]*
 
 > <sup>[3](/bible/deuteronomy/7#v3)</sup> Neither shalt thou make marriages with them; thy daughter thou shalt not give unto his son, nor his daughter shalt thou take unto thy son.
 >
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - The Most High told Miriam and Aaron: mind your business, shut the hell up, I allowed Moses. You are not Moses. Are your people in captivity in another land and you're someplace else? No, you're not in that situation.
 
 
-**[Deuteronomy 23:3](/bible/deuteronomy/23#v3)**  *[[2:55](https://www.youtube.com/watch?v=4DrKt9DguwA&t=175s)]*
+**[Deuteronomy 23:3](/bible/deuteronomy/23#v3)**  *[[3:01](https://www.youtube.com/watch?v=4DrKt9DguwA&t=181s)]*
 
 > <sup>[3](/bible/deuteronomy/23#v3)</sup> An Ammonite or Moabite shall not enter into the congregation of the Lord; even to their tenth generation shall they not enter into the congregation of the Lord for ever:
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - So we got the two laws: no interracial marriage, and Moab and Ammon shall not enter the congregation until the tenth generation, forever.
 
 
-**[Judges 21:25](/bible/judges/21#v25)**  *[[5:09](https://www.youtube.com/watch?v=4DrKt9DguwA&t=309s)]*
+**[Judges 21:25](/bible/judges/21#v25)**  *[[5:26](https://www.youtube.com/watch?v=4DrKt9DguwA&t=326s)]*
 
 > <sup>[25](/bible/judges/21#v25)</sup> In those days there was no king in Israel: every man did that which was right in his own eyes.
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - Every man did that which was right in his own eyes, not according to the laws of the Most High. So the Israelites were not following the laws of the Most High.
 
 
-**[Ruth 1:1-6](/bible/ruth/1#v1)**  *[[5:09](https://www.youtube.com/watch?v=4DrKt9DguwA&t=309s)]*
+**[Ruth 1:1-6](/bible/ruth/1#v1)**  *[[5:57](https://www.youtube.com/watch?v=4DrKt9DguwA&t=357s)]*
 
 - The Most High brought a famine in the land because Israel was sinning, because every man did that which was right in his own eyes.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - There was a law that there should be no sons of Israel cut off; the nearest of kin had to marry the wife to raise up seed.
 
 
-**[Ruth 4:4-6](/bible/ruth/4#v4)**  *[[9:03](https://www.youtube.com/watch?v=4DrKt9DguwA&t=543s)]*
+**[Ruth 4:4-6](/bible/ruth/4#v4)**  *[[9:51](https://www.youtube.com/watch?v=4DrKt9DguwA&t=591s)]*
 
 > <sup>[4](/bible/ruth/4#v4)</sup> And I thought to advertise thee, saying, Buy it before the inhabitants, and before the elders of my people. If thou wilt redeem it, redeem it: but if thou wilt not redeem it, then tell me, that I may know: for there is none to redeem it beside thee; and I am after thee. And he said, I will redeem it.
 >
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - When it was just redeeming the land he said I could do it, but when he had to take on Ruth the Moabitess he said I cannot, lest I mar my own inheritance, because the child would have been not in his name but in the name of the dead man.
 
 
-**[Deuteronomy 25:5-6](/bible/deuteronomy/25#v5)**  *[[11:32](https://www.youtube.com/watch?v=4DrKt9DguwA&t=692s)]*
+**[Deuteronomy 25:5-6](/bible/deuteronomy/25#v5)**  *[[12:28](https://www.youtube.com/watch?v=4DrKt9DguwA&t=748s)]*
 
 > <sup>[5](/bible/deuteronomy/25#v5)</sup> If brethren dwell together, and one of them die, and have no child, the wife of the dead shall not marry without unto a stranger: her husband’s brother shall go in unto her, and take her to him to wife, and perform the duty of an husband’s brother unto her.
 >
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - So your time of mentioning Ruth to justify yourself is over.
 
 
-**[Exodus 12:38](/bible/exodus/12#v38)**  *[[14:41](https://www.youtube.com/watch?v=4DrKt9DguwA&t=881s)]*
+**[Exodus 12:38](/bible/exodus/12#v38)**  *[[15:27](https://www.youtube.com/watch?v=4DrKt9DguwA&t=927s)]*
 
 > <sup>[38](/bible/exodus/12#v38)</sup> And a mixed multitude went up also with them; and flocks, and herds, even very much cattle.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - These Israelites who hate themselves and hate their people will search the scriptures to break the Most High's laws.
 
 
-**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[16:19](https://www.youtube.com/watch?v=4DrKt9DguwA&t=979s)]*
+**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[16:46](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1006s)]*
 
 > <sup>[43](/bible/deuteronomy/28#v43)</sup> The stranger that is within thee shall get up above thee very high; and thou shalt come down very low.
 >
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
     If you don't hearken to the Lord your God and obey all these commandments, all these curses will come upon you and overtake you.
 
 
-**[Joshua 23:11-13](/bible/joshua/23#v11)**  *[[18:35](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1115s)]*
+**[Joshua 23:11-13](/bible/joshua/23#v11)**  *[[19:03](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1143s)]*
 
 > <sup>[11](/bible/joshua/23#v11)</sup> Take good heed therefore unto yourselves, that ye love the Lord your God.
 >
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - Joshua reminded us: in case you forgot when Moses commanded you, I'm gonna remind you again.
 
 
-**[Nehemiah 13:23-27](/bible/nehemiah/13#v23)**  *[[20:50](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1250s)]*
+**[Nehemiah 13:23-27](/bible/nehemiah/13#v23)**  *[[21:07](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1267s)]*
 
 > <sup>[23](/bible/nehemiah/13#v23)</sup> In those days also saw I Jews that had married wives of Ashdod, of Ammon, and of Moab:
 >
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - Do you hear what the Bible calls interracial marriage? Evil and sin. You never read this in church.
 
 
-**[Ezra 10:7-19](/bible/ezra/10#v7)**  *[[24:52](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1492s)]*
+**[Ezra 10:7-19](/bible/ezra/10#v7)**  *[[25:19](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1519s)]*
 
 > <sup>[7](/bible/ezra/10#v7)</sup> And they made proclamation throughout Judah and Jerusalem unto all the children of the captivity, that they should gather themselves together unto Jerusalem;
 >
@@ -275,7 +275,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - Here we are in the United States of America, our last captivity, and many of you are guilty of the same sins our forefathers were doing. When will you say I must repent and put away these women of the other nations?
 
 
-**[Malachi 2:11-12](/bible/malachi/2#v11)**  *[[30:55](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1855s)]*
+**[Malachi 2:11-12](/bible/malachi/2#v11)**  *[[31:39](https://www.youtube.com/watch?v=4DrKt9DguwA&t=1899s)]*
 
 > <sup>[11](/bible/malachi/2#v11)</sup> Judah hath dealt treacherously, and an abomination is committed in Israel and in Jerusalem; for Judah hath profaned the holiness of the Lord which he loved, and hath married the daughter of a strange god.
 >
@@ -317,7 +317,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 
 *[[40:16](https://www.youtube.com/watch?v=4DrKt9DguwA&t=2416s)]* **In The News: A news segment on Nicole, a 31-year-old prosecuting attorney still single, with Steve Harvey, on the 42% of black women never married and the number of black women entering interracial marriage more than doubling** — You go to work with all the other nations around you, but you better go home to your people and marry a son or daughter of your people.
 
-**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[44:30](https://www.youtube.com/watch?v=4DrKt9DguwA&t=2670s)]*
+**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[44:55](https://www.youtube.com/watch?v=4DrKt9DguwA&t=2695s)]*
 
 > <sup>[2](/bible/nehemiah/9#v2)</sup> And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 > <sup>[9](/bible/habakkuk/2#v9)</sup> Woe to him that coveteth an evil covetousness to his house, that he may set his nest on high, that he may be delivered from the power of evil!
 
 
-**[Revelation 18:1-5](/bible/revelation/18#v1)**  *[[49:07](https://www.youtube.com/watch?v=4DrKt9DguwA&t=2947s)]*
+**[Revelation 18:1-5](/bible/revelation/18#v1)**  *[[49:57](https://www.youtube.com/watch?v=4DrKt9DguwA&t=2997s)]*
 
 - John sees in a vision Babylon the great, which is the United States of America, fallen. When this place is destroyed it becomes a habitation of devils, just like Isaiah 34 says.
 
@@ -376,7 +376,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 - Her sins have reached unto heaven: in 1969 America claimed the moon. That's saying the same thing as Habakkuk 2:9.
 
 
-**[Isaiah 13:12-16](/bible/isaiah/13#v12)**  *[[52:46](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3166s)]*
+**[Isaiah 13:12-16](/bible/isaiah/13#v12)**  *[[53:39](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3219s)]*
 
 - We're still dealing with interracial marriage. All nations are here, and it says come out from amongst them; you're not supposed to join in their religions, their politics, and definitely not supposed to be marrying these people of other nations.
 
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 
 *[[1:00:01](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3601s)]* **In The News: A talk-show segment in which Candace seeks to learn whether her ex-boyfriend Andrew, a white man she calls a racist, is the father of her biracial child** — Black woman, your children will be the seed of the white man, the Chinese man, the Arab, the African man; there is no salvation for them.
 
-**[2 Corinthians 6:14-17](/bible/2-corinthians/6#v14)**  *[[1:00:50](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3650s)]*
+**[2 Corinthians 6:14-17](/bible/2-corinthians/6#v14)**  *[[1:01:38](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3698s)]*
 
 - Let's see if the law changed in the New Testament.
 
@@ -434,7 +434,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
 
-**[Deuteronomy 32:7-8](/bible/deuteronomy/32#v7)**  *[[1:03:05](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3785s)]*
+**[Deuteronomy 32:7-8](/bible/deuteronomy/32#v7)**  *[[1:03:52](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3832s)]*
 
 > <sup>[7](/bible/deuteronomy/32#v7)</sup> Remember the days of old, consider the years of many generations: ask thy father, and he will shew thee; thy elders, and they will tell thee.
 >
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "repentanc
 
 ## In Closing
 
-*[[1:05:22](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3922s)]* Don't fall for the lies in their constitution. This Bible is your book, black man and Latin man. This is your Constitution: believe it and repent.
+*[[1:05:48](https://www.youtube.com/watch?v=4DrKt9DguwA&t=3948s)]* Don't fall for the lies in their constitution. This Bible is your book, black man and Latin man. This is your Constitution: believe it and repent.
 
 ## Announcements & References
 

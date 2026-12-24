@@ -17,19 +17,19 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "idolatry", "s
 
 ## Introduction
 
-*[[10:28](https://www.youtube.com/watch?v=BukNUd4Gons&t=628s)]* Part two. A lot more to go over; I didn't get a chance to go over last time, so now I'm gonna go over tonight. So we're gonna pretty much pick up what we left off from last week. Get a little bit more in depth regarding these nations that rule over us today, who he is, being Esau, Edom.
+*[[11:31](https://www.youtube.com/watch?v=BukNUd4Gons&t=691s)]* Part two. A lot more to go over; I didn't get a chance to go over last time, so now I'm gonna go over tonight. So we're gonna pretty much pick up what we left off from last week. Get a little bit more in depth regarding these nations that rule over us today, who he is, being Esau, Edom.
 
 ## Scriptures Opened
 
-*[[12:51](https://www.youtube.com/watch?v=BukNUd4Gons&t=771s)]* Garcia is an explorer. He was a Spaniard explorer that came to the Americas, and when he encountered the so-called Aztecs or Yucatan inhabitants, they told him that their forefather was Issachar. It's the same Garcia that I taught about in class years ago.
+*[[13:03](https://www.youtube.com/watch?v=BukNUd4Gons&t=783s)]* Garcia is an explorer. He was a Spaniard explorer that came to the Americas, and when he encountered the so-called Aztecs or Yucatan inhabitants, they told him that their forefather was Issachar. It's the same Garcia that I taught about in class years ago.
 
-*[[13:41](https://www.youtube.com/watch?v=BukNUd4Gons&t=821s)]* The reason why I bring that up was because northern kingdom was on this side of the world in the time of Solomon and upward. And then eventually Assyria conquered them that remained in Samaria, and then Persia gave them liberty. They all eventually knew about their brothers over here, and a majority of them made their way over here. Remnants of them fled into Africa, majority of them fled into the Americas, and remnants of them remain with Judah as well, or in Jerusalem and so forth. I bring that up because you got Israel saying that northern kingdom is in Africa and Africa alone, which doesn't make any damn sense at all.
+*[[13:40](https://www.youtube.com/watch?v=BukNUd4Gons&t=820s)]* The reason why I bring that up was because northern kingdom was on this side of the world in the time of Solomon and upward. And then eventually Assyria conquered them that remained in Samaria, and then Persia gave them liberty. They all eventually knew about their brothers over here, and a majority of them made their way over here. Remnants of them fled into Africa, majority of them fled into the Americas, and remnants of them remain with Judah as well, or in Jerusalem and so forth. I bring that up because you got Israel saying that northern kingdom is in Africa and Africa alone, which doesn't make any damn sense at all.
 
-*[[15:14](https://www.youtube.com/watch?v=BukNUd4Gons&t=914s)]* The majority of Israel was brought here. Remnants of Israel are scattered everywhere else, but the bulk of the Twelve are here in America. Because everywhere else you go, Germany, Russia, they know for a fact that the Israelites were black. They have pictures and paintings and sculptures all over their cathedrals, all over Europe. So that's not a mystery to them. It's the mystery here, because the powers that be know that the bulk of us are here, and the bulk of us here wake up, it's a wrap.
+*[[15:22](https://www.youtube.com/watch?v=BukNUd4Gons&t=922s)]* The majority of Israel was brought here. Remnants of Israel are scattered everywhere else, but the bulk of the Twelve are here in America. Because everywhere else you go, Germany, Russia, they know for a fact that the Israelites were black. They have pictures and paintings and sculptures all over their cathedrals, all over Europe. So that's not a mystery to them. It's the mystery here, because the powers that be know that the bulk of us are here, and the bulk of us here wake up, it's a wrap.
 
 <div class="reading">
 
-Reading from *Origins of the American Indians: European Concepts, 1492-1729* by Lee Eldridge Huddleston  *[[15:59](https://www.youtube.com/watch?v=BukNUd4Gons&t=959s)]*
+Reading from *Origins of the American Indians: European Concepts, 1492-1729* by Lee Eldridge Huddleston  *[[16:57](https://www.youtube.com/watch?v=BukNUd4Gons&t=1017s)]*
 
 > and that Noah divided the world, giving Asia to Shem,
 
@@ -53,7 +53,7 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 </div>
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[21:09](https://www.youtube.com/watch?v=BukNUd4Gons&t=1269s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[21:35](https://www.youtube.com/watch?v=BukNUd4Gons&t=1295s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -62,7 +62,7 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 
 *[[22:56](https://www.youtube.com/watch?v=BukNUd4Gons&t=1376s)]* **In The News: A Family Guy clip on democracy: the characters, in the military in the near East, trying to get out of the military before democracy sets in** — I'm gonna give you an example regarding death and hell whenever he comes around. This is called democracy. Everybody: democracy just kicked in. See, the democracy brings. So they make fun of it, they make mock of it, but they know that's when they bring democracy into a land, that's what happens. They know what they're doing.
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[25:11](https://www.youtube.com/watch?v=BukNUd4Gons&t=1511s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[25:08](https://www.youtube.com/watch?v=BukNUd4Gons&t=1508s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -71,7 +71,7 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 - to kill with sword: They came over here as the conquistadors, and over here as the pilgrims, to kill with the sword.
 
 
-**[Habakkuk 2:3-4](/bible/habakkuk/2#v3)**  *[[27:59](https://www.youtube.com/watch?v=BukNUd4Gons&t=1679s)]*
+**[Habakkuk 2:3-4](/bible/habakkuk/2#v3)**  *[[28:08](https://www.youtube.com/watch?v=BukNUd4Gons&t=1688s)]*
 
 > <sup>[3](/bible/habakkuk/2#v3)</sup> For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.
 
@@ -86,9 +86,9 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 - Behold, his soul which is lifted up is not upright in him: This man's soul is not right. You cannot fix this man or this woman. They will forever be who and what they are. That's their nature; that's their job on this earth.
 
 
-*[[33:37](https://www.youtube.com/watch?v=BukNUd4Gons&t=2017s)]* Esau, that's just who he is. He is born and made to hate God. That's why he made himself God, because he is incapable of believing in God, so he must worship himself. That's how messed up he is. And Christianity, made by him, creates delusional atheists, because those who are on Christianity, you're atheists too. You're worshiping him, not the Lord but him. So you're atheist as well, in essence.
+*[[33:42](https://www.youtube.com/watch?v=BukNUd4Gons&t=2022s)]* Esau, that's just who he is. He is born and made to hate God. That's why he made himself God, because he is incapable of believing in God, so he must worship himself. That's how messed up he is. And Christianity, made by him, creates delusional atheists, because those who are on Christianity, you're atheists too. You're worshiping him, not the Lord but him. So you're atheist as well, in essence.
 
-**[2 Thessalonians 2:8-12](/bible/2-thessalonians/2#v8)**  *[[38:37](https://www.youtube.com/watch?v=BukNUd4Gons&t=2317s)]*
+**[2 Thessalonians 2:8-12](/bible/2-thessalonians/2#v8)**  *[[38:51](https://www.youtube.com/watch?v=BukNUd4Gons&t=2331s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -131,7 +131,7 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 - but had pleasure in unrighteousness: Pleasure in this man, pleasure in America, pleasure in the wicked.
 
 
-**[Habakkuk 2:4-5](/bible/habakkuk/2#v4)**  *[[50:44](https://www.youtube.com/watch?v=BukNUd4Gons&t=3044s)]*
+**[Habakkuk 2:4-5](/bible/habakkuk/2#v4)**  *[[51:31](https://www.youtube.com/watch?v=BukNUd4Gons&t=3091s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -160,7 +160,7 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 - but gathereth unto him all nations: America, being what? The great melting pot. He gathers unto him all nations, with liberty and justice for some.
 
 
-**[Daniel 2:40-41](/bible/daniel/2#v40)**  *[[54:27](https://www.youtube.com/watch?v=BukNUd4Gons&t=3267s)]*
+**[Daniel 2:40-41](/bible/daniel/2#v40)**  *[[55:02](https://www.youtube.com/watch?v=BukNUd4Gons&t=3302s)]*
 
 > <sup>[40](/bible/daniel/2#v40)</sup> And the fourth kingdom shall be strong as iron: forasmuch as iron breaketh in pieces and subdueth all things: and as iron that breaketh all these, shall it break in pieces and bruise.
 
@@ -177,13 +177,13 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 - the kingdom shall be divided: Esau already knew. He foresaw, when Biden came into office, what would take place. Esau complaining about inflation, price going up on everything, building material, everything.
 
 
-*[[58:02](https://www.youtube.com/watch?v=BukNUd4Gons&t=3482s)]* **In The News: Joe Biden rambling, talking to Don Lemon** — Pay attention: China's seeing this, Russia's seeing this, Iran is seeing this, North Korea's seeing this. All the nations that have nuclear capabilities are seeing this man. This is the president of the free world. It's confirmed: he is senile.
+*[[59:27](https://www.youtube.com/watch?v=BukNUd4Gons&t=3567s)]* **In The News: Joe Biden rambling, talking to Don Lemon** — Pay attention: China's seeing this, Russia's seeing this, Iran is seeing this, North Korea's seeing this. All the nations that have nuclear capabilities are seeing this man. This is the president of the free world. It's confirmed: he is senile.
 
 *[[1:01:38](https://www.youtube.com/watch?v=BukNUd4Gons&t=3698s)]* **In The News: Joe Biden, in the clip: "You got the vaccination? Yeah. Are you okay?"** — That's the leader of the free world.
 
 *[[1:04:13](https://www.youtube.com/watch?v=BukNUd4Gons&t=3853s)]* So I'm just letting you guys know, don't you haters who think we're a cult: that's your president, man. You racist white folks that hate in purple, or hate in general: that's your leader. And China sees that, Russia sees that, Iran sees that, and they're all coming together to blow this place to hell. Old senile president and a fake black woman telling people, you know, if you get the vaccine, it's loving your neighbor as yourself.
 
-**[Daniel 2:42-43](/bible/daniel/2#v42)**  *[[1:09:38](https://www.youtube.com/watch?v=BukNUd4Gons&t=4178s)]*
+**[Daniel 2:42-43](/bible/daniel/2#v42)**  *[[1:10:10](https://www.youtube.com/watch?v=BukNUd4Gons&t=4210s)]*
 
 > <sup>[42](/bible/daniel/2#v42)</sup> And as the toes of the feet were part of iron, and part of clay, so the kingdom shall be partly strong, and partly broken.
 
@@ -198,7 +198,7 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 - even as iron is not mixed with clay: Because all nations are not meant to be together; they're meant to be divided. When you put them all together, that's called confusion. That's why it's Babylon: because all nations are together. Nimrod tried it, and God said, I'ma confound everybody. I don't want them all together; I want them separate. Everybody together is not normal; it's confusion. The Lord said, you can try to put it together: ain't gonna happen. It's iron mixed with clay. It don't work.
 
 
-**[1 Maccabees 1:41-45](/bible/1-maccabees/1#v41)**  *[[1:17:25](https://www.youtube.com/watch?v=BukNUd4Gons&t=4645s)]*
+**[1 Maccabees 1:41-45](/bible/1-maccabees/1#v41)**  *[[1:18:21](https://www.youtube.com/watch?v=BukNUd4Gons&t=4701s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -227,11 +227,11 @@ Reading from On the four continents, shown on screen  *[[19:23](https://www.yout
 - that they should profane the sabbaths and festival days: Stop keeping those holidays, done away with. Christianity: Christ died on the cross, he nailed those Commandments to the cross, they're done away with, it's over. Just sit back, relax, and just be a until Christ comes, and he'll love you all the same.
 
 
-*[[1:24:51](https://www.youtube.com/watch?v=BukNUd4Gons&t=5091s)]* Let me show you the book called The Other 1492, because 1492 is when they basically begin to expel Israel out of Spain and Portugal. At the same time they conquered our forefathers on this side of the world, Native Americans, and they instilled the same Inquisition on this side of the world, and did the same thing to them on this side as to our brothers and sisters on the other side of the world.
+*[[1:25:16](https://www.youtube.com/watch?v=BukNUd4Gons&t=5116s)]* Let me show you the book called The Other 1492, because 1492 is when they basically begin to expel Israel out of Spain and Portugal. At the same time they conquered our forefathers on this side of the world, Native Americans, and they instilled the same Inquisition on this side of the world, and did the same thing to them on this side as to our brothers and sisters on the other side of the world.
 
 <div class="reading">
 
-Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://www.youtube.com/watch?v=BukNUd4Gons&t=5146s)]*
+Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:26:10](https://www.youtube.com/watch?v=BukNUd4Gons&t=5170s)]*
 
 > Yet as the inquisitors entered Seville for the first time, they were grandly received
 
@@ -260,7 +260,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 </div>
 
 
-**[Wisdom of Solomon 14:11-14](/bible/wisdom-of-solomon/14#v11)**  *[[1:36:42](https://www.youtube.com/watch?v=BukNUd4Gons&t=5802s)]*
+**[Wisdom of Solomon 14:11-14](/bible/wisdom-of-solomon/14#v11)**  *[[1:36:56](https://www.youtube.com/watch?v=BukNUd4Gons&t=5816s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/14#v11)</sup> Therefore even upon the idols of the Gentiles shall there be a visitation: because in the creature of God they are become an abomination, and stumblingblocks to the souls of men, and a snare to the feet of the unwise.
 
@@ -279,7 +279,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 - For by the vain glory of men they entered into the world, and therefore shall they come shortly to an end: Because idols made by the nations are made to glorify themselves. All these idols, Zeus, Jupiter, Odin, Bacchus, Molech: these are all idols that the nations made to worship themselves, to do what they want to do. This vain glory behind idolatry: vainglory is involved.
 
 
-**[Wisdom of Solomon 14:21-27](/bible/wisdom-of-solomon/14#v21)**  *[[1:39:22](https://www.youtube.com/watch?v=BukNUd4Gons&t=5962s)]*
+**[Wisdom of Solomon 14:21-27](/bible/wisdom-of-solomon/14#v21)**  *[[1:39:46](https://www.youtube.com/watch?v=BukNUd4Gons&t=5986s)]*
 
 > <sup>[21](/bible/wisdom-of-solomon/14#v21)</sup> And this was an occasion to deceive the world: for men, serving either calamity or tyranny, did ascribe unto stones and stocks the incommunicable name.
 
@@ -316,7 +316,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 - For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil: Idolatry is the beginning, the cause and the end of all evil.
 
 
-**[Isaiah 10:1-4](/bible/isaiah/10#v1)**  *[[1:47:16](https://www.youtube.com/watch?v=BukNUd4Gons&t=6436s)]*
+**[Isaiah 10:1-4](/bible/isaiah/10#v1)**  *[[1:48:10](https://www.youtube.com/watch?v=BukNUd4Gons&t=6490s)]*
 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
@@ -347,7 +347,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 - For all this his anger is not turned away, but his hand is stretched out still: But despite our condition, our adversity, God is still saying, I'm my hands open to you. I got my men out there in the street teaching y'all who you are according to the Bible. We are no longer in the age of ignorance. I'm telling you straight: it's your choice. You just choose to be stupid. You want to come here and get trouble, you can get the hell out.
 
 
-**[Isaiah 10:5](/bible/isaiah/10#v5)**  *[[1:53:24](https://www.youtube.com/watch?v=BukNUd4Gons&t=6804s)]*
+**[Isaiah 10:5](/bible/isaiah/10#v5)**  *[[1:54:30](https://www.youtube.com/watch?v=BukNUd4Gons&t=6870s)]*
 
 > <sup>[5](/bible/isaiah/10#v5)</sup> O Assyrian, the rod of mine anger, and the staff in their hand is mine indignation.
 
@@ -356,7 +356,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 - and the staff in their hand is mine indignation: Their actions, what they do to you, is my anger. They torture you, kill you, rape you, rob you, murder you: that's my anger in them doing that to you, 'cause you did it towards me, towards each other, in front of me. Have someone else do to you what you do to each other: that's what God is saying. What they do to you, I told them to do that. My anger make them do that. It's not their own mind; it's the Lord's.
 
 
-**[Psalms 17:13-14](/bible/psalms/17#v13)**  *[[1:54:51](https://www.youtube.com/watch?v=BukNUd4Gons&t=6891s)]*
+**[Psalms 17:13-14](/bible/psalms/17#v13)**  *[[1:55:33](https://www.youtube.com/watch?v=BukNUd4Gons&t=6933s)]*
 
 > <sup>[13](/bible/psalms/17#v13)</sup> Arise, O Lord, disappoint him, cast him down: deliver my soul from the wicked, which is thy sword:
 
@@ -373,7 +373,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 - and leave the rest of their substance to their babes: They pass it on. Old money passed on, stock exchange passed on, land and acres of land passed on, jobs. Why you think certain jobs is just predominantly white? They call it a patronage job, because they make sure they bring their little nephews, their cousins, people from their country, everybody. And then you fighting for racial equality there. Oh, this is God who set this up, like we just read.
 
 
-**[Isaiah 10:6-7](/bible/isaiah/10#v6)**  *[[1:59:55](https://www.youtube.com/watch?v=BukNUd4Gons&t=7195s)]*
+**[Isaiah 10:6-7](/bible/isaiah/10#v6)**  *[[2:00:31](https://www.youtube.com/watch?v=BukNUd4Gons&t=7231s)]*
 
 > <sup>[6](/bible/isaiah/10#v6)</sup> I will send him against an hypocritical nation, and against the people of my wrath will I give him a charge, to take the spoil, and to take the prey, and to tread them down like the mire of the streets.
 
@@ -390,7 +390,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 - but it is in his heart to destroy and cut off nations not a few: God put it inside to cut off nations: us and many other nations. Many nations, not a few. Assyrians are the sword of God. All nations are, especially this one over us now.
 
 
-**[Revelation 17:1-3](/bible/revelation/17#v1)**  *[[2:02:23](https://www.youtube.com/watch?v=BukNUd4Gons&t=7343s)]*
+**[Revelation 17:1-3](/bible/revelation/17#v1)**  *[[2:02:41](https://www.youtube.com/watch?v=BukNUd4Gons&t=7361s)]*
 
 > <sup>[1](/bible/revelation/17#v1)</sup> And there came one of the seven angels which had the seven vials, and talked with me, saying unto me, Come hither; I will shew unto thee the judgment of the great whore that sitteth upon many waters:
 
@@ -411,7 +411,7 @@ Reading from *The Other 1492* by Norman Finkelstein, p. 29  *[[1:25:46](https://
 
 <div class="reading">
 
-Reading from A book published in 1899, shown on screen  *[[2:06:11](https://www.youtube.com/watch?v=BukNUd4Gons&t=7571s)]*
+Reading from A book published in 1899, shown on screen  *[[2:07:04](https://www.youtube.com/watch?v=BukNUd4Gons&t=7624s)]*
 
 > and the remaining seven still stand till the present day as the kingdoms of Western Europe.
 
@@ -426,7 +426,7 @@ Reading from A book published in 1899, shown on screen  *[[2:06:11](https://www.
 
 <div class="reading">
 
-Reading from Wikipedia, "Inner Six", shown on screen  *[[2:11:04](https://www.youtube.com/watch?v=BukNUd4Gons&t=7864s)]*
+Reading from Wikipedia, "Inner Six", shown on screen  *[[2:11:24](https://www.youtube.com/watch?v=BukNUd4Gons&t=7884s)]*
 
 > The Inner Six, or simply the Six, were the six founding member states of the European Communities.
 
@@ -439,9 +439,9 @@ Reading from Wikipedia, "Inner Six", shown on screen  *[[2:11:04](https://www.yo
 </div>
 
 
-*[[2:14:44](https://www.youtube.com/watch?v=BukNUd4Gons&t=8084s)]* Now in 2020, recently, the UK left, as the Lord saying, okay, it's time to start trying to turn them against the, Brexit: Britain's exit. That's why it says that she shall give her power for one hour, for a time.
+*[[2:15:16](https://www.youtube.com/watch?v=BukNUd4Gons&t=8116s)]* Now in 2020, recently, the UK left, as the Lord saying, okay, it's time to start trying to turn them against the, Brexit: Britain's exit. That's why it says that she shall give her power for one hour, for a time.
 
-**[Habakkuk 2:6-8](/bible/habakkuk/2#v6)**  *[[2:19:27](https://www.youtube.com/watch?v=BukNUd4Gons&t=8367s)]*
+**[Habakkuk 2:6-8](/bible/habakkuk/2#v6)**  *[[2:20:09](https://www.youtube.com/watch?v=BukNUd4Gons&t=8409s)]*
 
 > <sup>[6](/bible/habakkuk/2#v6)</sup> Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth that which is not his! how long? and to him that ladeth himself with thick clay!
 
@@ -468,7 +468,7 @@ Reading from Wikipedia, "Inner Six", shown on screen  *[[2:11:04](https://www.yo
 - and for the violence of the land: The violence of what land? This land right here.
 
 
-**[Ezekiel 28:2-9](/bible/ezekiel/28#v2)**  *[[2:22:57](https://www.youtube.com/watch?v=BukNUd4Gons&t=8577s)]*
+**[Ezekiel 28:2-9](/bible/ezekiel/28#v2)**  *[[2:22:48](https://www.youtube.com/watch?v=BukNUd4Gons&t=8568s)]*
 
 > <sup>[2](/bible/ezekiel/28#v2)</sup> Son of man, say unto the prince of Tyrus, Thus saith the Lord God; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; yet thou art a man, and not God, though thou set thine heart as the heart of God:
 
@@ -507,7 +507,7 @@ Reading from Wikipedia, "Inner Six", shown on screen  *[[2:11:04](https://www.yo
 - Wilt thou yet say before him that slayeth thee, I am God: You're going to say to that man that's going to kill you, I'm a God, before he kills you. And that day you shall be a man and not God, when I put you in the hands of the nations that you tortured and destroyed all these years, overtly and covertly.
 
 
-**[Habakkuk 2:8-12](/bible/habakkuk/2#v8)**  *[[2:27:09](https://www.youtube.com/watch?v=BukNUd4Gons&t=8829s)]*
+**[Habakkuk 2:8-12](/bible/habakkuk/2#v8)**  *[[2:27:42](https://www.youtube.com/watch?v=BukNUd4Gons&t=8862s)]*
 
 > <sup>[8](/bible/habakkuk/2#v8)</sup> Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein.
 
@@ -536,7 +536,7 @@ Reading from Wikipedia, "Inner Six", shown on screen  *[[2:11:04](https://www.yo
 
 <div class="reading">
 
-Reading from *Modern Judaism*, p. 231  *[[2:29:53](https://www.youtube.com/watch?v=BukNUd4Gons&t=8993s)]*
+Reading from *Modern Judaism*, p. 231  *[[2:30:00](https://www.youtube.com/watch?v=BukNUd4Gons&t=9000s)]*
 
 > Esau's descendants are the subjects of extensive traditions,
 
@@ -592,7 +592,7 @@ Reading from *Modern Judaism*, the next page  *[[2:38:29](https://www.youtube.co
 </div>
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[2:54:55](https://www.youtube.com/watch?v=BukNUd4Gons&t=10495s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[2:55:41](https://www.youtube.com/watch?v=BukNUd4Gons&t=10541s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -601,7 +601,7 @@ Reading from *Modern Judaism*, the next page  *[[2:38:29](https://www.youtube.co
 - against spiritual wickedness in high places: That's Satan. The rulers of the darkness of this world gain their power from spiritual wickedness in high places. The rulers of the darkness of this world: I listed them earlier.
 
 
-**[Job 10:21-22](/bible/job/10#v21)**  *[[2:55:49](https://www.youtube.com/watch?v=BukNUd4Gons&t=10549s)]*
+**[Job 10:21-22](/bible/job/10#v21)**  *[[2:56:33](https://www.youtube.com/watch?v=BukNUd4Gons&t=10593s)]*
 
 > <sup>[21](/bible/job/10#v21)</sup> Before I go whence I shall not return, even to the land of darkness and the shadow of death;
 
@@ -614,7 +614,7 @@ Reading from *Modern Judaism*, the next page  *[[2:38:29](https://www.youtube.co
 - and where the light is as darkness: And where the good is seen as bad, and bad is seen as good.
 
 
-**[Psalms 107:10](/bible/psalms/107#v10)**  *[[2:57:47](https://www.youtube.com/watch?v=BukNUd4Gons&t=10667s)]*
+**[Psalms 107:10](/bible/psalms/107#v10)**  *[[2:58:29](https://www.youtube.com/watch?v=BukNUd4Gons&t=10709s)]*
 
 > <sup>[10](/bible/psalms/107#v10)</sup> Such as sit in darkness and in the shadow of death, being bound in affliction and iron;
 
@@ -623,7 +623,7 @@ Reading from *Modern Judaism*, the next page  *[[2:38:29](https://www.youtube.co
 - being bound in affliction and iron: Where's that? That's captivity. That is slavery. The land of your captivity is the land of darkness, as darkness, a land without any order.
 
 
-**[Psalms 107:11-14](/bible/psalms/107#v11)**  *[[3:09:06](https://www.youtube.com/watch?v=BukNUd4Gons&t=11346s)]*
+**[Psalms 107:11-14](/bible/psalms/107#v11)**  *[[3:09:43](https://www.youtube.com/watch?v=BukNUd4Gons&t=11383s)]*
 
 > <sup>[11](/bible/psalms/107#v11)</sup> Because they rebelled against the words of God, and contemned the counsel of the most High:
 
@@ -675,7 +675,7 @@ Reading from *Open Season* by Ben Crump  *[[3:10:53](https://www.youtube.com/wat
 </div>
 
 
-**[Baruch 3:10-11](/bible/baruch/3#v10)**  *[[3:11:05](https://www.youtube.com/watch?v=BukNUd4Gons&t=11465s)]*
+**[Baruch 3:10-11](/bible/baruch/3#v10)**  *[[3:11:59](https://www.youtube.com/watch?v=BukNUd4Gons&t=11519s)]*
 
 > <sup>[10](/bible/baruch/3#v10)</sup> How happeneth it, Israel, that thou art in thine enemies’ land, that thou art waxen old in a strange country, that thou art defiled with the dead,
 
@@ -688,7 +688,7 @@ Reading from *Open Season* by Ben Crump  *[[3:10:53](https://www.youtube.com/wat
 - That thou art counted with them that go down into the grave: You're counted as what? Dead bodies in a strange land. You're counted with the dead: spiritually dead, the walking dead, like in that book.
 
 
-**[Revelation 16:10](/bible/revelation/16#v10)**  *[[3:12:05](https://www.youtube.com/watch?v=BukNUd4Gons&t=11525s)]*
+**[Revelation 16:10](/bible/revelation/16#v10)**  *[[3:12:49](https://www.youtube.com/watch?v=BukNUd4Gons&t=11569s)]*
 
 > <sup>[10](/bible/revelation/16#v10)</sup> And the fifth angel poured out his vial upon the seat of the beast; and his kingdom was full of darkness; and they gnawed their tongues for pain,
 
@@ -697,7 +697,7 @@ Reading from *Open Season* by Ben Crump  *[[3:10:53](https://www.youtube.com/wat
 - and his kingdom was full of darkness: The rulers of the darkness of this world, Ephesians 6 and 12. So this land is full of darkness.
 
 
-**[Isaiah 60:1-2](/bible/isaiah/60#v1)**  *[[3:12:58](https://www.youtube.com/watch?v=BukNUd4Gons&t=11578s)]*
+**[Isaiah 60:1-2](/bible/isaiah/60#v1)**  *[[3:13:24](https://www.youtube.com/watch?v=BukNUd4Gons&t=11604s)]*
 
 > <sup>[1](/bible/isaiah/60#v1)</sup> Arise, shine; for thy light is come, and the glory of the Lord is risen upon thee.
 >
@@ -712,7 +712,7 @@ Reading from *Open Season* by Ben Crump  *[[3:10:53](https://www.youtube.com/wat
 
 *[[3:17:28](https://www.youtube.com/watch?v=BukNUd4Gons&t=11848s)]* **In The News: The movie Constantine: the scene where he wakes up in hell** — I want you to see what hell looks like. Look where he is: you see the background? He's burning. That's the city; that's the nuclear fallout. Burnt trees, burnt cars, buildings burnt. That's Brooklyn. See, that's a burning city. Supposed to be hell, but it's a burning city: that's Babylon. That's what hell is. America on fire is hell.
 
-**[Baruch 4:30-35](/bible/baruch/4#v30)**  *[[3:19:23](https://www.youtube.com/watch?v=BukNUd4Gons&t=11963s)]*
+**[Baruch 4:30-35](/bible/baruch/4#v30)**  *[[3:20:02](https://www.youtube.com/watch?v=BukNUd4Gons&t=12002s)]*
 
 > <sup>[30](/bible/baruch/4#v30)</sup> Take a good heart, O Jerusalem: for he that gave thee that name will comfort thee.
 >
@@ -737,7 +737,7 @@ Reading from *Open Season* by Ben Crump  *[[3:10:53](https://www.youtube.com/wat
 - For fire shall come upon her from the Everlasting, long to endure: Long awaited for.
 
 
-**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[3:20:12](https://www.youtube.com/watch?v=BukNUd4Gons&t=12012s)]*
+**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[3:21:23](https://www.youtube.com/watch?v=BukNUd4Gons&t=12083s)]*
 
 > <sup>[1](/bible/revelation/18#v1)</sup> And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory.
 
@@ -748,7 +748,7 @@ Reading from *Open Season* by Ben Crump  *[[3:10:53](https://www.youtube.com/wat
 
 ## In Closing
 
-*[[3:21:04](https://www.youtube.com/watch?v=BukNUd4Gons&t=12064s)]* That thing happens sooner and later; hopefully we're ready for it. Thank you. Shalom.
+*[[3:21:51](https://www.youtube.com/watch?v=BukNUd4Gons&t=12111s)]* That thing happens sooner and later; hopefully we're ready for it. Thank you. Shalom.
 
 ---
 

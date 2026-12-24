@@ -17,19 +17,19 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 
 ## Introduction
 
-*[[8:41](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=521s)]* All praise to the most high. Shalom, Israel. It's good to see everyone. We have to remember to keep each other in the fear and respect of each other and always look to keep the spirit of unity among us. And unity goes deep. Without governance, without rules, without policies, without commandments, without statutes and laws, you have chaos. It is because of our absence of that is how we ended up in a mess. When we came out of Egypt 40 years we kept running around the same mountain because we just refuse to learn and stick with it. We always find a way to just go back to our old negro ways. So, today's topic is the Bible versus the false doctrine of Christianity. This is pretty much a continuation from the previous classes. I kind of want to keep the flow of information to stack on top of what we talked about in previous classes.
+*[[9:11](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=551s)]* All praise to the most high. Shalom, Israel. It's good to see everyone. We have to remember to keep each other in the fear and respect of each other and always look to keep the spirit of unity among us. And unity goes deep. Without governance, without rules, without policies, without commandments, without statutes and laws, you have chaos. It is because of our absence of that is how we ended up in a mess. When we came out of Egypt 40 years we kept running around the same mountain because we just refuse to learn and stick with it. We always find a way to just go back to our old negro ways. So, today's topic is the Bible versus the false doctrine of Christianity. This is pretty much a continuation from the previous classes. I kind of want to keep the flow of information to stack on top of what we talked about in previous classes.
 
 ## Scriptures Opened
 
-*[[12:34](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=754s)]* **The Bible versus Christianity** — You may ask yourself the question, how in the world could the Bible be versus Christianity? Ain't Christianity about the Bible? Well, the answer is simple. Because Christianity has nothing to do with the Bible. Christianity is a white, quote unquote white supremacist doctrine. It was given to us as slavery to modify our behavior to make us into slaves. Period. It was literally a doctrine that was formulated to enslave mentally the children of Israel, to make them perpetual slaves. And we're going to prove that.
+*[[12:32](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=752s)]* **The Bible versus Christianity** — You may ask yourself the question, how in the world could the Bible be versus Christianity? Ain't Christianity about the Bible? Well, the answer is simple. Because Christianity has nothing to do with the Bible. Christianity is a white, quote unquote white supremacist doctrine. It was given to us as slavery to modify our behavior to make us into slaves. Period. It was literally a doctrine that was formulated to enslave mentally the children of Israel, to make them perpetual slaves. And we're going to prove that.
 
-*[[14:05](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=845s)]* **The dangers of this slave doctrine** — The people have been made to believe that they are dealing with the Bible when they're not dealing with the Bible at all. Whenever we come up to the brothers and sisters and we trying to show them what's in the Bible, they are literally resistant to it. A black woman walks by and she says, "I rebuke you in the name of Jesus," while the brother's reading out the Bible. That's the effect of Christianity.
+*[[13:54](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=834s)]* **The dangers of this slave doctrine** — The people have been made to believe that they are dealing with the Bible when they're not dealing with the Bible at all. Whenever we come up to the brothers and sisters and we trying to show them what's in the Bible, they are literally resistant to it. A black woman walks by and she says, "I rebuke you in the name of Jesus," while the brother's reading out the Bible. That's the effect of Christianity.
 
-*[[15:25](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=925s)]* White people view their doctrine of Christianity as something that's dear to them because it guarantees perpetual slaves to be servants unto them. And we take it as a doctrine that basically dulls our senses, our minds, our spirits. We will come across things like servants obey your masters, or turn the other cheek. All of these scriptures was used wrongfully. Christianity is literally worse than any drug you can think of. I'm talking about crack, opium, whatever.
+*[[15:28](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=928s)]* White people view their doctrine of Christianity as something that's dear to them because it guarantees perpetual slaves to be servants unto them. And we take it as a doctrine that basically dulls our senses, our minds, our spirits. We will come across things like servants obey your masters, or turn the other cheek. All of these scriptures was used wrongfully. Christianity is literally worse than any drug you can think of. I'm talking about crack, opium, whatever.
 
-*[[16:19](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=979s)]* **Christianity blinds the mind** — Christianity blinds the mind and the eyes from seeing the obvious. We see drugs all in the streets. We see unwed mothers all in the streets. We see gang violence. And Christianity basically tells us to turn a blind eye to it. In Christianity there is absolutely no accountability. None. No repentance. Which keeps us in slavery, which keeps us in disfavor with the Most High, which is exactly what our enemies want for us. Here's an example. The color of Jesus is in the Bible. Crystal clear.
+*[[16:58](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1018s)]* **Christianity blinds the mind** — Christianity blinds the mind and the eyes from seeing the obvious. We see drugs all in the streets. We see unwed mothers all in the streets. We see gang violence. And Christianity basically tells us to turn a blind eye to it. In Christianity there is absolutely no accountability. None. No repentance. Which keeps us in slavery, which keeps us in disfavor with the Most High, which is exactly what our enemies want for us. Here's an example. The color of Jesus is in the Bible. Crystal clear.
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[19:30](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1170s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[19:53](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1193s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - So your minds should be corrupted from the simplicity that is in Christ: That's Christianity. The minds of the people have been corrupted from the simple things in the Bible. They're rebuttling while you're talking and don't realize that they're doing evil. All mouths are supposed to be shut down when that Bible is open.
 
 
-**[Ecclesiastes 5:1-2](/bible/ecclesiastes/5#v1)**  *[[22:46](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1366s)]*
+**[Ecclesiastes 5:1-2](/bible/ecclesiastes/5#v1)**  *[[23:20](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1400s)]*
 
 > <sup>[1](/bible/ecclesiastes/5#v1)</sup> Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil.
 
@@ -57,14 +57,14 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - And let not thine heart be hasty to utter any thing before God: Before the Most High's word when it's being spoken. These are levels of manners that we have to keep learning because we tend to forget.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[26:30](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1590s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[26:34](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1594s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
 - The simplicity that is in Christ: The simple things is like what Christ looked like. If John said, "I look in the midst of the seven candlesticks, one like unto the son of man," he had to have seen Christ before in order to make that statement. And then he's going to give him a full physical description. That's the simplicity in Christ that people are blinded by. Because the Bible is written of Christ.
 
 
-**[Matthew 16:24](/bible/matthew/16#v24)**  *[[27:58](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1678s)]*
+**[Matthew 16:24](/bible/matthew/16#v24)**  *[[30:02](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=1802s)]*
 
 > <sup>[24](/bible/matthew/16#v24)</sup> Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - Let him deny himself: And that's how we're supposed to be with the Most High. Deny all of the things that will keep you from following Christ. But black folks in Christianity have totally denied reality. Drugs on the block, husbands are drunk, daughters are hoe, the sons of pimp. They won't touch any of it and just say, "I'm all right in Jesus."
 
 
-**[Revelation 1:1-3](/bible/revelation/1#v1)**  *[[33:28](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2008s)]*
+**[Revelation 1:1-3](/bible/revelation/1#v1)**  *[[33:54](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2034s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - For the time is at hand: That should be even more poignant to put you on the path of making sure that I stay right with the Most High.
 
 
-**[1 John 5:10](/bible/1-john/5#v10)**  *[[37:18](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2238s)]*
+**[1 John 5:10](/bible/1-john/5#v10)**  *[[38:03](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2283s)]*
 
 > <sup>[10](/bible/1-john/5#v10)</sup> He that believeth on the Son of God hath the witness in himself: he that believeth not God hath made him a liar; because he believeth not the record that God gave of his Son.
 
@@ -111,16 +111,16 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 
 *[[40:41](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2441s)]* **A church full of Klan members** — This is not a painting. This is an actual photograph of a church with Ku Klux Klan members all in it. And they talking about some Jesus saves. This is basically how I see Christianity today. The same doctrine that they were pushing here is the same doctrine that they're pushing all the way up to now.
 
-*[[41:28](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2488s)]* **The thumbnail** — In the thumbnail I see the chariots. I know the chariots is going to have a lot to do with destroying our enemies as this gospel comes out. You see Christ coming through with the sword. So, that's the judgment. How in the world is Christianity going to be the religion of white folks when Christ himself is black? So they cannot give us Christ. They got to lie about it. Because once it's established that Jesus Christ is a black man, everybody else got to put the Bible down, because they did black people wrong.
+*[[41:24](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2484s)]* **The thumbnail** — In the thumbnail I see the chariots. I know the chariots is going to have a lot to do with destroying our enemies as this gospel comes out. You see Christ coming through with the sword. So, that's the judgment. How in the world is Christianity going to be the religion of white folks when Christ himself is black? So they cannot give us Christ. They got to lie about it. Because once it's established that Jesus Christ is a black man, everybody else got to put the Bible down, because they did black people wrong.
 
-**[1 John 5:10](/bible/1-john/5#v10)**  *[[42:10](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2530s)]*
+**[1 John 5:10](/bible/1-john/5#v10)**  *[[42:52](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2572s)]*
 
 > <sup>[10](/bible/1-john/5#v10)</sup> He that believeth on the Son of God hath the witness in himself: he that believeth not God hath made him a liar; because he believeth not the record that God gave of his Son.
 
 - He that believeth not God hath made him a liar: A man that don't believe in the record that the most high had written of Christ is a fool. You got to believe the words of the Bible. The prophecies in this Bible going to come to pass left and right. You can always read in the Bible and check history and find out that yes, the Lord said it and yes, it came to pass, including our wake up. They can't stop us from waking up.
 
 
-**[Hebrews 10:1-10](/bible/hebrews/10#v1)**  *[[43:44](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2624s)]*
+**[Hebrews 10:1-10](/bible/hebrews/10#v1)**  *[[44:17](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=2657s)]*
 
 > <sup>[1](/bible/hebrews/10#v1)</sup> For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - Through the offering of the body of Jesus Christ once for all: That's the last sacrifice. That's why he was called the lamb.
 
 
-**[Romans 9:3-4](/bible/romans/9#v3)**  *[[56:22](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=3382s)]*
+**[Romans 9:3-4](/bible/romans/9#v3)**  *[[56:50](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=3410s)]*
 
 > <sup>[3](/bible/romans/9#v3)</sup> For I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh:
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - And the covenants: The covenants with an S. The old covenant and the new covenant. Both covenants pertain to the Israelites.
 
 
-**[Hebrews 8:7-13](/bible/hebrews/8#v7)**  *[[58:48](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=3528s)]*
+**[Hebrews 8:7-13](/bible/hebrews/8#v7)**  *[[59:01](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=3541s)]*
 
 > <sup>[7](/bible/hebrews/8#v7)</sup> For if that first covenant had been faultless, then should no place have been sought for the second.
 
@@ -237,7 +237,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - Now that which decayeth and waxeth old is ready to vanish away: So the old covenant of sacrificing animals is done away with. Now we have the new covenant. Who does this pertain to? The Israelites only. So-called Christians, it's like you're trying to wake somebody up out of a deep sleep. You got to hit them upside the head sometimes. Pour cold water on them.
 
 
-**[Galatians 3:22-23](/bible/galatians/3#v22)**  *[[1:14:40](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=4480s)]*
+**[Galatians 3:22-23](/bible/galatians/3#v22)**  *[[1:15:06](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=4506s)]*
 
 > <sup>[22](/bible/galatians/3#v22)</sup> But the scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe.
 
@@ -250,7 +250,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - Shut up unto the faith which should afterwards be revealed: There were certain laws that you broke, your own blood had to be spilled. There would be no remission of sins without bloodshed. Many of the laws that we broke, we were allowed to shed the blood of a bullock, a lamb, a turtle dove. But then there were other laws that you could not bring any animals. Meaning your blood be spilled. That's what the scriptures mean when it says their blood shall be upon them.
 
 
-**[Hebrews 10:28-29](/bible/hebrews/10#v28)**  *[[1:16:26](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=4586s)]*
+**[Hebrews 10:28-29](/bible/hebrews/10#v28)**  *[[1:16:52](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=4612s)]*
 
 > <sup>[28](/bible/hebrews/10#v28)</sup> He that despised Moses’ law died without mercy under two or three witnesses:
 
@@ -273,7 +273,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - And hath done despite unto the Spirit of grace: Grace is mercy. You didn't have grace under Moses. Now you got mercy where you can repent and keep your behind out of trouble. But some people going to trample on that like it's nothing. It's going to be worse than being stoned to death. So when you get a chance to repent for some evil, make sure you stay in repentance. Always read those commandments. You will start to forget things.
 
 
-**[Galatians 3:23-29](/bible/galatians/3#v23)**  *[[1:27:51](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=5271s)]*
+**[Galatians 3:23-29](/bible/galatians/3#v23)**  *[[1:27:42](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=5262s)]*
 
 > <sup>[23](/bible/galatians/3#v23)</sup> But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.
 
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - And heirs according to the promise: Let's find out who the promises was made to.
 
 
-**[Romans 9:4-8](/bible/romans/9#v4)**  *[[1:36:35](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=5795s)]*
+**[Romans 9:4-8](/bible/romans/9#v4)**  *[[1:37:08](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=5828s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - These are not the children of God: All the other nations, particularly talking about Ishmael. Even though they came from Abraham. Esau, his lot is death and destruction. We came through Isaac under Jacob. We're the Israelites. That's who this whole Bible is talking about.
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:39:40](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=5980s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:39:46](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=5986s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -344,9 +344,9 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - My people doth not consider: Because Christianity makes you not consider. Christianity is really akin to alcohol. It's created to make you forget the real pain that you feel. People in Christianity deep down are hurting. That person that's buried way down in themselves is afraid to even stand up. Instead of fixing it, you drown it with alcohol. You're prisoners of hope, but yet you're going to church. No different.
 
 
-*[[1:44:07](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6247s)]* **The show was good** — When we go inside the church, we know that there's things that we need to have dealt with. But we won't bring it up because we know that there's going to be a backlash. You might even hear the preacher say, "Oh, guess what? Satan has just walked up in here." And you go back home and somebody would say, "Well, how was church?" "I don't know, but the show was good." That's known as cognitive dissonance. You are aware of the consequences, so you don't even ask it. So, they have to justify their ignorance by saying, "Oh, y'all are a cult. Y'all a hate group."
+*[[1:46:02](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6362s)]* **The show was good** — When we go inside the church, we know that there's things that we need to have dealt with. But we won't bring it up because we know that there's going to be a backlash. You might even hear the preacher say, "Oh, guess what? Satan has just walked up in here." And you go back home and somebody would say, "Well, how was church?" "I don't know, but the show was good." That's known as cognitive dissonance. You are aware of the consequences, so you don't even ask it. So, they have to justify their ignorance by saying, "Oh, y'all are a cult. Y'all a hate group."
 
-*[[1:47:02](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6422s)]* **The table of nations** — You ask black Christians, who are you according to the Bible? You open up the table of nations, Genesis the 10th chapter. The question is, well, which one are you? You say, I'm a child of God. You say that because you don't know who you are. The Lord has enemies in the Bible. You don't even know if you're on God's hit list.
+*[[1:47:46](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6466s)]* **The table of nations** — You ask black Christians, who are you according to the Bible? You open up the table of nations, Genesis the 10th chapter. The question is, well, which one are you? You say, I'm a child of God. You say that because you don't know who you are. The Lord has enemies in the Bible. You don't even know if you're on God's hit list.
 
 **[Psalms 83:2-7](/bible/psalms/83#v2)**  *[[1:48:47](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6527s)]*
 
@@ -373,9 +373,9 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 - The Philistines with the inhabitants of Tyre: Which one of these nations are you? Our people don't know. And they say, "Well, that's the reason why Christ died for all nations." So just throw me in there with the rest of them. That's people in church.
 
 
-*[[1:52:28](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6748s)]* **All nations** — Black Christians particularly talk that all nations quote unquote crap, not even accepting that our people are not even respected among quote unquote white Christians as a full human being. We couldn't even worship together in these so-called churches. White folks are enjoying the prosperity that they've accumulated off of our destruction. Christianity to them means this is how we got what we wanted. Our Christianity, the version that we get, is about making us slaves.
+*[[1:52:37](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6757s)]* **All nations** — Black Christians particularly talk that all nations quote unquote crap, not even accepting that our people are not even respected among quote unquote white Christians as a full human being. We couldn't even worship together in these so-called churches. White folks are enjoying the prosperity that they've accumulated off of our destruction. Christianity to them means this is how we got what we wanted. Our Christianity, the version that we get, is about making us slaves.
 
-*[[1:54:05](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6845s)]* **In The News: The film Goodbye, Uncle Tom: a Sunday worship in slavery, as "the precious white children" walk in.** — They tell you in the film that all of the points that's made in this film is historically accurate and true. Black women, they will see scenes like this and they say, "I want my daughters to look precious and special like them." But your black daughters ain't going to get no respect when they put that dress on. Black men taking their hats off as the precious white people are walking inside, because that seeks to their comfort.
+*[[1:54:20](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6860s)]* **In The News: The film Goodbye, Uncle Tom: a Sunday worship in slavery, as "the precious white children" walk in.** — They tell you in the film that all of the points that's made in this film is historically accurate and true. Black women, they will see scenes like this and they say, "I want my daughters to look precious and special like them." But your black daughters ain't going to get no respect when they put that dress on. Black men taking their hats off as the precious white people are walking inside, because that seeks to their comfort.
 
 *[[1:56:08](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=6968s)]* **In The News: Goodbye, Uncle Tom, the preacher: "Let me remind you that God condemned to slavery the damned posterity of Canaan in the days of Joshua."** — Did y'all notice at the window? The black people can't even get inside. They got to look through the window. I'm telling you they do this today.
 
@@ -383,7 +383,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 
 *[[1:59:56](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7196s)]* **In The News: Goodbye, Uncle Tom, the preacher: "Slavery is therefore a divine institution ordered and sanctioned by God."** — Y'all see the look in them people's faces, the black people's faces. Y'all might say, "Well, that's slavery. That ain't today." Believe me, the spirits are exactly the same now.
 
-**[Revelation 1:12-13](/bible/revelation/1#v12)**  *[[2:00:48](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7248s)]*
+**[Revelation 1:12-13](/bible/revelation/1#v12)**  *[[2:01:35](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7295s)]*
 
 > <sup>[12](/bible/revelation/1#v12)</sup> And I turned to see the voice that spake with me. And being turned, I saw seven golden candlesticks;
 
@@ -394,7 +394,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 
 
-**[Philemon 1:1-2](/bible/philemon/1#v1)**  *[[2:02:23](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7343s)]*
+**[Philemon 1:1-2](/bible/philemon/1#v1)**  *[[2:03:07](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7387s)]*
 
 > <sup>[1](/bible/philemon/1#v1)</sup> Paul, a prisoner of Jesus Christ, and Timothy our brother, unto Philemon our dearly beloved, and fellowlabourer,
 >
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "purpose", "repentan
 
 <div class="reading">
 
-Reading from *Our Living Bible*, by Michael Avi-Yonah and Emil Kraeling  *[[2:04:59](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7499s)]*
+Reading from *Our Living Bible*, by Michael Avi-Yonah and Emil Kraeling  *[[2:05:34](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7534s)]*
 
 > White was the hallowed garb of purity among the pagans as well as among the Christians and Jews. Thus the Israelite priests were dressed in white linen.
 
@@ -418,7 +418,7 @@ Reading from *Our Living Bible*, by Michael Avi-Yonah and Emil Kraeling  *[[2:04
 </div>
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[2:07:44](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7664s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[2:07:41](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7661s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
@@ -427,7 +427,7 @@ Reading from *Our Living Bible*, by Michael Avi-Yonah and Emil Kraeling  *[[2:04
 
 <div class="reading">
 
-Reading from Jeremiah 14:2 in the NIV, on screen  *[[2:08:30](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7710s)]*
+Reading from Jeremiah 14:2 in the NIV, on screen  *[[2:09:02](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7742s)]*
 
 > Judah mourns. Her cities languish. They wail for the land, and a cry goes up from Jerusalem.
 
@@ -436,7 +436,7 @@ Reading from Jeremiah 14:2 in the NIV, on screen  *[[2:08:30](https://www.youtub
 </div>
 
 
-**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[2:10:07](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7807s)]*
+**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[2:10:32](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7832s)]*
 
 > <sup>[5](/bible/song-of-solomon/1#v5)</sup> I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
 
@@ -456,11 +456,11 @@ Reading from On screen: the meaning of Kedar  *[[2:11:04](https://www.youtube.co
 </div>
 
 
-*[[2:12:42](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7962s)]* **Atlanta Burning 2.0** — This was a Sunday where the brothers had to answer the call when Pam called us out. You had his patrons that had to stay two extra hours looking through the blinds. People were still walking by and they got their helmet on, the Christianity helmet, that blocks the scriptures out. This is a video that Captain Amaziah put out, Atlanta Burning 2.0. Go and watch this video. And I'm not making fun of the sister, cuz she can repent. But to see the effect of what Christianity has done to our people is absolutely horrible.
+*[[2:12:49](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=7969s)]* **Atlanta Burning 2.0** — This was a Sunday where the brothers had to answer the call when Pam called us out. You had his patrons that had to stay two extra hours looking through the blinds. People were still walking by and they got their helmet on, the Christianity helmet, that blocks the scriptures out. This is a video that Captain Amaziah put out, Atlanta Burning 2.0. Go and watch this video. And I'm not making fun of the sister, cuz she can repent. But to see the effect of what Christianity has done to our people is absolutely horrible.
 
 *[[2:14:58](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=8098s)]* **In The News: Captain Amaziah's video Atlanta Burning 2.0, the mother: "He was asking me what color is Jesus. I think y'all making y'all skin color idol."** — Many times we've went out there and taught the Bible, and we'll show young children Revelation 1 and 14. We'll ask them which one of these is Christ. Who do they normally point to? That's Christianity. The sister said that we're making skin color an idol because we're reading the record of Jesus in the Bible.
 
-**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[2:16:56](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=8216s)]*
+**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[2:17:22](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=8242s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -485,7 +485,7 @@ Reading from On screen: the meaning of Kedar  *[[2:11:04](https://www.youtube.co
 
 <div class="reading">
 
-Reading from *Post Traumatic Slave Syndrome*, by Joy DeGruy  *[[2:22:36](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=8556s)]*
+Reading from *Post Traumatic Slave Syndrome*, by Joy DeGruy  *[[2:22:34](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=8554s)]*
 
 > Society contributes to the formation of vacant esteem in a number of ways: through its laws, institutions, and policies, as well as through the media.
 
@@ -510,7 +510,7 @@ Reading from *Post Traumatic Slave Syndrome*, by Joy DeGruy  *[[2:22:36](https:/
 
 <div class="reading">
 
-Reading from On screen: Stockholm syndrome  *[[2:31:26](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9086s)]*
+Reading from On screen: Stockholm syndrome  *[[2:31:52](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9112s)]*
 
 > Stockholm syndrome is a psychological coping mechanism
 
@@ -531,7 +531,7 @@ Reading from On screen: Stockholm syndrome  *[[2:31:26](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from On screen: Stockholm syndrome signs  *[[2:36:47](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9407s)]*
+Reading from On screen: Stockholm syndrome signs  *[[2:36:54](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9414s)]*
 
 > Believing that the captor is a victim.
 
@@ -547,7 +547,7 @@ Reading from On screen: Stockholm syndrome signs  *[[2:36:47](https://www.youtub
 - That we should be saved from our enemies, and from the hand of all that hate us: So Christ is coming back to save us from those that hate us. So who in the hell does a white man need to be saved from? Himself. We are to be saved from him, from his evil. He is the devil that the Bible speaks of.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:38:21](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9501s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:38:07](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9487s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -560,7 +560,7 @@ Reading from On screen: Stockholm syndrome signs  *[[2:36:47](https://www.youtub
 
 <div class="reading">
 
-Reading from Deuteronomy 28:68 in the NIV, on screen  *[[2:39:45](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9585s)]*
+Reading from Deuteronomy 28:68 in the NIV, on screen  *[[2:39:50](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9590s)]*
 
 > There you will offer yourselves for sale to your enemies as male and female slaves, but no one will buy you.
 
@@ -569,7 +569,7 @@ Reading from Deuteronomy 28:68 in the NIV, on screen  *[[2:39:45](https://www.yo
 </div>
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:41:17](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9677s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:41:43](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9703s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -578,7 +578,7 @@ Reading from Deuteronomy 28:68 in the NIV, on screen  *[[2:39:45](https://www.yo
 - And there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you: If you were sold, that means someone bought you. So that word at the end, no man shall buy you, means redeem. It don't say we offered a damn thing. No man shall save you. That's how it really reads.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:42:47](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9767s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:42:56](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9776s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -591,7 +591,7 @@ Reading from Deuteronomy 28:68 in the NIV, on screen  *[[2:39:45](https://www.yo
 
 <div class="reading">
 
-Reading from An orange book, How to make a negro a Christian  *[[2:44:26](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9866s)]*
+Reading from An orange book, How to make a negro a Christian  *[[2:44:34](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=9874s)]*
 
 > We must keep in mind that enslaved Africans were not Christians when they were brought to the new world. Therefore, the Christian religion along with its ideological doctrines were taught to and imposed on enslaved Africans by their white masters.
 
@@ -614,7 +614,7 @@ Reading from An orange book, How to make a negro a Christian  *[[2:44:26](https:
 
 <div class="reading">
 
-Reading from Serenity Malibu: Why most addicts and alcoholics seek to escape reality  *[[2:48:01](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=10081s)]*
+Reading from Serenity Malibu: Why most addicts and alcoholics seek to escape reality  *[[2:49:46](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=10186s)]*
 
 > Alcohol is often used as a means of escapism, providing a temporary reprieve from unpleasant emotions
 
@@ -646,7 +646,7 @@ Reading from Serenity Malibu: Why most addicts and alcoholics seek to escape rea
 
 ## In Closing
 
-*[[2:53:24](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=10404s)]* Brothers and sisters, I'm going to stop it here. But just know that the Bible is not what you think in terms of Christianity. Christianity has nothing to do with the Bible. Christianity is a white supremacist doctrine that is set up to destroy our people. And I got a lot more that I'm gonna deal with this thing on, but not today. Stay tuned for Bishop Nathanyel. Brothers and sisters, happy Sabbath. Shalom Israel. Most High Christ bless you all.
+*[[2:54:03](https://www.youtube.com/watch?v=h4WCZObc2tQ&t=10443s)]* Brothers and sisters, I'm going to stop it here. But just know that the Bible is not what you think in terms of Christianity. Christianity has nothing to do with the Bible. Christianity is a white supremacist doctrine that is set up to destroy our people. And I got a lot more that I'm gonna deal with this thing on, but not today. Stay tuned for Bishop Nathanyel. Brothers and sisters, happy Sabbath. Shalom Israel. Most High Christ bless you all.
 
 ---
 

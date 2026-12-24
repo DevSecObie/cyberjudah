@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 
 ## Introduction
 
-*[[21:36](https://www.youtube.com/watch?v=wUru07qWF1o&t=1296s)]* How you brothers doing this Sabbath day? Sisters, how are y'all doing? There's a lot of things going on in the world, a lot of things going on. I need you officers, no, you captains, officers, soldiers, make sure y'all take good notes. Sisters, if you can, make sure y'all take good notes. We're going to discuss a lot of things today. We're going to discuss events that's going on in the world currently. We're going to discuss future events, and we're going to open up in the Book of Luke. So today's title of today's class is The Plot and Devastation of Gaza in the Bible. The plot and devastation of Gaza in the Bible.
+*[[21:43](https://www.youtube.com/watch?v=wUru07qWF1o&t=1303s)]* How you brothers doing this Sabbath day? Sisters, how are y'all doing? There's a lot of things going on in the world, a lot of things going on. I need you officers, no, you captains, officers, soldiers, make sure y'all take good notes. Sisters, if you can, make sure y'all take good notes. We're going to discuss a lot of things today. We're going to discuss events that's going on in the world currently. We're going to discuss future events, and we're going to open up in the Book of Luke. So today's title of today's class is The Plot and Devastation of Gaza in the Bible. The plot and devastation of Gaza in the Bible.
 
 ## Scriptures Opened
 
-**[Luke 18:1-8](/bible/luke/18#v1)**  *[[23:02](https://www.youtube.com/watch?v=wUru07qWF1o&t=1382s)]*
+**[Luke 18:1-8](/bible/luke/18#v1)**  *[[23:25](https://www.youtube.com/watch?v=wUru07qWF1o&t=1405s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 
@@ -64,14 +64,14 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 - Nevertheless when the Son of man cometh, shall he find faith on the earth: Because some of you men, some of you women will not believe that in the last days. Why? Because we've been so brainwashed, so indoctrinated, that we think it's a sin to pray for vengeance against our enemies. We think it's a sin to pray for vengeance against our oppressor. Ask your mama. You know your mama said, hell no, vengeance is the Lord's. Yeah, it is the Lord's, but he said pray for vengeance.
 
 
-*[[29:06](https://www.youtube.com/watch?v=wUru07qWF1o&t=1746s)]* **A serious time** — Hey, we living in a serious time, brothers and sisters. Today I came out of my tent and the sky was looking weird, man. I'm like, what's going on? Do you all know today was a solar eclipse? A solar eclipse, man, took place today. In order for a solar eclipse to take place, when you look at the calendar, it always take place when? On the dark moon.
+*[[28:53](https://www.youtube.com/watch?v=wUru07qWF1o&t=1733s)]* **A serious time** — Hey, we living in a serious time, brothers and sisters. Today I came out of my tent and the sky was looking weird, man. I'm like, what's going on? Do you all know today was a solar eclipse? A solar eclipse, man, took place today. In order for a solar eclipse to take place, when you look at the calendar, it always take place when? On the dark moon.
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[30:19](https://www.youtube.com/watch?v=wUru07qWF1o&t=1819s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[30:38](https://www.youtube.com/watch?v=wUru07qWF1o&t=1838s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
 
-**[2 Thessalonians 1:6-9](/bible/2-thessalonians/1#v6)**  *[[32:11](https://www.youtube.com/watch?v=wUru07qWF1o&t=1931s)]*
+**[2 Thessalonians 1:6-9](/bible/2-thessalonians/1#v6)**  *[[32:34](https://www.youtube.com/watch?v=wUru07qWF1o&t=1954s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 >
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 > <sup>[9](/bible/2-thessalonians/1#v9)</sup> Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;
 
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[34:39](https://www.youtube.com/watch?v=wUru07qWF1o&t=2079s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[35:01](https://www.youtube.com/watch?v=wUru07qWF1o&t=2101s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 >
@@ -91,9 +91,9 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 
 *[[39:19](https://www.youtube.com/watch?v=wUru07qWF1o&t=2359s)]* **In The News: Video from Morocco, with the words on screen: "Trying to reach Melilla, a Spanish occupied part of North Africa, dozens are massacred by Moroccan authorities."** — Y'all going to have to look at the video on your phones. This is in Morocco, earlier this year in Morocco. This is our people that went through Morocco to try to get to Europe. They beat the hell out of hundreds of them. The ones that's moving around, they continuously was beating them with night sticks. So they were killing them. So this is a still shot of them massacring our people there. How many of us have been praying for vengeance against our adversary? Raise your hand and say I. How about you sisters? Raise your hand.
 
-*[[40:54](https://www.youtube.com/watch?v=wUru07qWF1o&t=2454s)]* **In The News: News report: "A powerful earthquake shook Morocco."** — So what did God do? He sent an earthquake to Morocco. What you crying for? What you upset for? You praying for vengeance, God hear your prayers, and you crying? That's equivalent to us coming through the Red Sea, and then when we get to the other side, the Egyptians follow us and the Most High kill all of them, and some of us are weeping, talking about, why did the Lord kill them? That's the equivalent of us not rejoicing at the destruction of our enemies.
+*[[41:09](https://www.youtube.com/watch?v=wUru07qWF1o&t=2469s)]* **In The News: News report: "A powerful earthquake shook Morocco."** — So what did God do? He sent an earthquake to Morocco. What you crying for? What you upset for? You praying for vengeance, God hear your prayers, and you crying? That's equivalent to us coming through the Red Sea, and then when we get to the other side, the Egyptians follow us and the Most High kill all of them, and some of us are weeping, talking about, why did the Lord kill them? That's the equivalent of us not rejoicing at the destruction of our enemies.
 
-**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[43:30](https://www.youtube.com/watch?v=wUru07qWF1o&t=2610s)]*
+**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[43:48](https://www.youtube.com/watch?v=wUru07qWF1o&t=2628s)]*
 
 > <sup>[6](/bible/isaiah/29#v6)</sup> Thou shalt be visited of the Lord of hosts with thunder, and with earthquake, and great noise, with storm and tempest, and the flame of devouring fire.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 - and the flame of devouring fire: So that's the Lord visiting this earth, sending the angels down.
 
 
-**[Matthew 24:7](/bible/matthew/24#v7)**  *[[44:09](https://www.youtube.com/watch?v=wUru07qWF1o&t=2649s)]*
+**[Matthew 24:7](/bible/matthew/24#v7)**  *[[44:23](https://www.youtube.com/watch?v=wUru07qWF1o&t=2663s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 - and there shall be famines, and pestilences: There shall be famines and pestilence. Disease.
 
 
-**[2 Esdras 9:1-4](/bible/2-esdras/9#v1)**  *[[44:45](https://www.youtube.com/watch?v=wUru07qWF1o&t=2685s)]*
+**[2 Esdras 9:1-4](/bible/2-esdras/9#v1)**  *[[44:59](https://www.youtube.com/watch?v=wUru07qWF1o&t=2699s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 
@@ -132,18 +132,18 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 - Then shalt thou well understand, that the most High spake of those things: So that's what the Lord has always been prophesying to us. Now we're living in it. We're living in it.
 
 
-*[[47:18](https://www.youtube.com/watch?v=wUru07qWF1o&t=2838s)]* **In The News: Video from Libya** — This is Libya. So they were selling our people in Libya on auction blocks. Okay, selling them.
+*[[47:24](https://www.youtube.com/watch?v=wUru07qWF1o&t=2844s)]* **In The News: Video from Libya** — This is Libya. So they were selling our people in Libya on auction blocks. Okay, selling them.
 
-*[[49:56](https://www.youtube.com/watch?v=wUru07qWF1o&t=2996s)]* **In The News: News report: "The latest on the flooding catastrophe in Libya, the death toll climbing again."** — So now, as a result of Libya, the Arab Muslims selling us as slaves in Libya again, y'all been sending vengeance prayers? Raise your hand. Hallelujah, hallelujah, hallelujah. You don't want to stop slave trade? God said, I'm going to stop the slave trade over there. So now the Lord's answering our prayers of vengeance. That's our power right now, brothers and sisters, the power of prayer. Christ said never faint, never give up and never give in. Everybody understand that?
+*[[50:03](https://www.youtube.com/watch?v=wUru07qWF1o&t=3003s)]* **In The News: News report: "The latest on the flooding catastrophe in Libya, the death toll climbing again."** — So now, as a result of Libya, the Arab Muslims selling us as slaves in Libya again, y'all been sending vengeance prayers? Raise your hand. Hallelujah, hallelujah, hallelujah. You don't want to stop slave trade? God said, I'm going to stop the slave trade over there. So now the Lord's answering our prayers of vengeance. That's our power right now, brothers and sisters, the power of prayer. Christ said never faint, never give up and never give in. Everybody understand that?
 
-**[2 Esdras 15:21](/bible/2-esdras/15#v21)**  *[[52:05](https://www.youtube.com/watch?v=wUru07qWF1o&t=3125s)]*
+**[2 Esdras 15:21](/bible/2-esdras/15#v21)**  *[[52:19](https://www.youtube.com/watch?v=wUru07qWF1o&t=3139s)]*
 
 > <sup>[21](/bible/2-esdras/15#v21)</sup> Like as they do yet this day unto my chosen, so will I do also, and recompense in their bosom. Thus saith the Lord God;
 
 - Like as they do yet this day unto my chosen, so will I do also: You see that right there? Like as they do yet this day unto my chosen. Do you see that? The Lord said the way they have done to us, he says, so will I do to these nations. They have killed us. God said, don't worry, I'm going to start to kill them now. That's what the Bible is saying. That's what your churches won't reveal to you.
 
 
-**[Joel 3:1-6](/bible/joel/3#v1)**  *[[52:47](https://www.youtube.com/watch?v=wUru07qWF1o&t=3167s)]*
+**[Joel 3:1-6](/bible/joel/3#v1)**  *[[53:06](https://www.youtube.com/watch?v=wUru07qWF1o&t=3186s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 - that ye might remove them far from their border: And they removed us far from our border.
 
 
-**[Amos 3:5-8](/bible/amos/3#v5)**  *[[57:33](https://www.youtube.com/watch?v=wUru07qWF1o&t=3453s)]*
+**[Amos 3:5-8](/bible/amos/3#v5)**  *[[57:48](https://www.youtube.com/watch?v=wUru07qWF1o&t=3468s)]*
 
 > <sup>[5](/bible/amos/3#v5)</sup> Can a bird fall in a snare upon the earth, where no gin is for him? shall one take up a snare from the earth, and have taken nothing at all?
 >
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 - the Lord God hath spoken, who can but prophesy: And when the Lord God speaks through his Bible, who can but prophesy? Everybody understand that?
 
 
-**[Jeremiah 25:15-31](/bible/jeremiah/25#v15)**  *[[59:25](https://www.youtube.com/watch?v=wUru07qWF1o&t=3565s)]*
+**[Jeremiah 25:15-31](/bible/jeremiah/25#v15)**  *[[59:40](https://www.youtube.com/watch?v=wUru07qWF1o&t=3580s)]*
 
 > <sup>[15](/bible/jeremiah/25#v15)</sup> For thus saith the Lord God of Israel unto me; Take the wine cup of this fury at my hand, and cause all the nations, to whom I send thee, to drink it.
 
@@ -314,7 +314,7 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 > <sup>[31](/bible/jeremiah/25#v31)</sup> A noise shall come even to the ends of the earth; for the Lord hath a controversy with the nations, he will plead with all flesh; he will give them that are wicked to the sword, saith the Lord.
 
 
-**[Isaiah 34:8](/bible/isaiah/34#v8)**  *[[1:06:52](https://www.youtube.com/watch?v=wUru07qWF1o&t=4012s)]*
+**[Isaiah 34:8](/bible/isaiah/34#v8)**  *[[1:06:59](https://www.youtube.com/watch?v=wUru07qWF1o&t=4019s)]*
 
 > <sup>[8](/bible/isaiah/34#v8)</sup> For it is the day of the Lord’s vengeance, and the year of recompences for the controversy of Zion.
 
@@ -323,7 +323,7 @@ tags: ["IUIC in the ClassRoom", "justice", "nations", "prayer", "unity"]
 
 *[[1:07:34](https://www.youtube.com/watch?v=wUru07qWF1o&t=4054s)]* **How will Armageddon start?** — So now here's the question. Here's the question. How is Armageddon going to start? That is the question everybody always wants to know. The Bible used the terminology Armageddon.
 
-**[Zechariah 12:3](/bible/zechariah/12#v3)**  *[[1:07:54](https://www.youtube.com/watch?v=wUru07qWF1o&t=4074s)]*
+**[Zechariah 12:3](/bible/zechariah/12#v3)**  *[[1:08:22](https://www.youtube.com/watch?v=wUru07qWF1o&t=4102s)]*
 
 > <sup>[3](/bible/zechariah/12#v3)</sup> And in that day will I make Jerusalem a burdensome stone for all people: all that burden themselves with it shall be cut in pieces, though all the people of the earth be gathered together against it.
 

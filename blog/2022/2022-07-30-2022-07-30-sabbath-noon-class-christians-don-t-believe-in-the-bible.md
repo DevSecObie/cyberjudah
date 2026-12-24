@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 
 *[[15:04](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=904s)]* **In The News: A TikTok video, a woman: "When a man cheats he conquers a woman, but when a woman cheats she's being conquered by men."** — I want you sisters to listen to what this woman say. She's not in the truth, she's not an Israelite, but this is how this woman think. So she said when a man commit adultery, or a man go there and deal with another woman, he's conquering that woman. That woman that the man sleep with, he's conquering her.
 
-*[[16:19](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=979s)]* **In The News: The same video: "As a woman, if you really love a man, you're not gonna sleep with another man."** — She said a woman that really love a man, she would not sleep with another man. Because if a woman loves you, she's not gonna open her leg to another man. It's not natural for a woman to go and lay down with another man. Back in the days of our forefathers you were put to death for that, you were stoned for that. If you was in the midst of adultery, was no sacrifice you could do for that sin. When a woman commit adultery, or go out there and sleep around with another man, she allowing herself to be conquered by another man.
+*[[16:41](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1001s)]* **In The News: The same video: "As a woman, if you really love a man, you're not gonna sleep with another man."** — She said a woman that really love a man, she would not sleep with another man. Because if a woman loves you, she's not gonna open her leg to another man. It's not natural for a woman to go and lay down with another man. Back in the days of our forefathers you were put to death for that, you were stoned for that. If you was in the midst of adultery, was no sacrifice you could do for that sin. When a woman commit adultery, or go out there and sleep around with another man, she allowing herself to be conquered by another man.
 
 **[Sirach 36:24-25](/bible/sirach/36#v24)**  *[[18:11](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1091s)]*
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - Where no hedge is, there the possession is spoiled: That possession, that wife, she become a spoil. What's the word that this sister referred to as being spoiled? The sister, the video we just watched, she gonna be conquered. Where no hedge is, your woman gonna be conquered or gonna be spoiled.
 
 
-**[Proverbs 31:11](/bible/proverbs/31#v11)**  *[[19:27](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1167s)]*
+**[Proverbs 31:11](/bible/proverbs/31#v11)**  *[[20:16](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1216s)]*
 
 > <sup>[11](/bible/proverbs/31#v11)</sup> The heart of her husband doth safely trust in her, so that he shall have no need of spoil.
 
@@ -49,9 +49,9 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - so that he shall have no need of spoil: You will have no need of spoil, of her being conquered, of her sneaking around getting phones, secret phones and stuff like that, her disappearing for three days and you don't know where she at. You will have no need of spoil, of another man taking your possession.
 
 
-*[[23:45](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1425s)]* As I said, there is a double standard. If a woman commit adultery, she's allowing herself to be conquered by a man. When brothers go there and sleep with another woman, they are conquering that woman. The Bible also called it humble, because he humbled her.
+*[[23:49](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1429s)]* As I said, there is a double standard. If a woman commit adultery, she's allowing herself to be conquered by a man. When brothers go there and sleep with another woman, they are conquering that woman. The Bible also called it humble, because he humbled her.
 
-**[Deuteronomy 22:23-24](/bible/deuteronomy/22#v23)**  *[[24:32](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1472s)]*
+**[Deuteronomy 22:23-24](/bible/deuteronomy/22#v23)**  *[[24:38](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1478s)]*
 
 > <sup>[23](/bible/deuteronomy/22#v23)</sup> If a damsel that is a virgin be betrothed unto an husband, and a man find her in the city, and lie with her;
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - and the man, because he hath humbled his neighbour's wife: Because she was promised to another man. So he conquered his neighbor wife. He spoiled his neighbor, meaning he took something that did not belong to him. It belonged to his neighbor.
 
 
-**[Jeremiah 3:1](/bible/jeremiah/3#v1)**  *[[26:16](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1576s)]*
+**[Jeremiah 3:1](/bible/jeremiah/3#v1)**  *[[26:22](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1582s)]*
 
 > <sup>[1](/bible/jeremiah/3#v1)</sup> They say, If a man put away his wife, and she go from him, and become another man’s, shall he return unto her again? shall not that land be greatly polluted? but thou hast played the harlot with many lovers; yet return again to me, saith the Lord.
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - shall not that land be greatly polluted: If you're a man of God, if you're a man of Christ, you're gonna know what to do. We ain't raising up no weak men here in IUIC. You brothers gonna get it right or you all could just go man.
 
 
-**[Philippians 3:14](/bible/philippians/3#v14)**  *[[29:50](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1790s)]*
+**[Philippians 3:14](/bible/philippians/3#v14)**  *[[30:13](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1813s)]*
 
 > <sup>[14](/bible/philippians/3#v14)</sup> I press toward the mark for the prize of the high calling of God in Christ Jesus.
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - of the high calling of God: Why that is so important, because understand this brothers, everybody ain't going to get this. We going out there, we blitzing these churches, but everybody ain't go get it. In order to get it, God gotta call you.
 
 
-**[Romans 9:11-16](/bible/romans/9#v11)**  *[[32:01](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1921s)]*
+**[Romans 9:11-16](/bible/romans/9#v11)**  *[[32:12](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=1932s)]*
 
 > <sup>[11](/bible/romans/9#v11)</sup> (For the children being not yet born, neither having done any good or evil, that the purpose of God according to election might stand, not of works, but of him that calleth;)
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - but of God that sheweth mercy: It's God that showed mercy and the Most High God that call us into this truth. Unless the Lord show mercy and call you into this truth, listen brothers, you're not going to get it.
 
 
-**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[37:27](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2247s)]*
+**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[38:21](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2301s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -124,16 +124,16 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - and give them warning from me: Everything IUIC do, we do it through the spirit of the Lord. Every order the Bishop gives is through the scriptures and through the spirit of the Lord, and everything we do is for the benefit of the nation of Israel. Everything we do is to reach and wake up the 12 tribes of Israel, the elect. Our job is to give them warning, that's what God command us to do. And if some people call the warning antagonizing, you don't understand the Bible.
 
 
-**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[44:16](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2656s)]*
+**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[44:25](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2665s)]*
 
 > <sup>[1](/bible/isaiah/58#v1)</sup> Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins.
 
 - and shew my people their transgression, and the house of Jacob their sins: So that's what we have been doing in these Christian church. We have been showing them their transgressions and their sins, where they are breaking God laws. Now guess what, when we do that, they are not going to like it. These Christians is not going to like it, and they going to come for us. It's IUIC against the world, that's the way I see it.
 
 
-*[[45:07](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2707s)]* When you got some Israelite that's speaking up against what we're doing, I want these leaders to look around their congregation and ask their members that's in their congregation, how did you learn this truth? Where did you hear this truth? And I bet you 70 percent of the people in their congregation go and say, I learned from IUIC, I used to be with IUIC. So we are doing our job. Even though you all don't support us, don't say nothing, because what we are doing, we are filling up your congregations with people. The work we doing, we waking Israel up.
+*[[46:23](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2783s)]* When you got some Israelite that's speaking up against what we're doing, I want these leaders to look around their congregation and ask their members that's in their congregation, how did you learn this truth? Where did you hear this truth? And I bet you 70 percent of the people in their congregation go and say, I learned from IUIC, I used to be with IUIC. So we are doing our job. Even though you all don't support us, don't say nothing, because what we are doing, we are filling up your congregations with people. The work we doing, we waking Israel up.
 
-**[Romans 10:16-18](/bible/romans/10#v16)**  *[[48:11](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2891s)]*
+**[Romans 10:16-18](/bible/romans/10#v16)**  *[[48:22](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=2902s)]*
 
 > <sup>[16](/bible/romans/10#v16)</sup> But they have not all obeyed the gospel. For Esaias saith, Lord, who hath believed our report?
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - their sound went into all the earth: Because our teachings is gonna reach, it's gonna grow throughout all the earth. The teachings of the apostles, the teachings of Christ is gonna travel all over the world. The proper teaching of Christ, the Lord is gonna allow it to go out throughout the world.
 
 
-**[Romans 3:1](/bible/romans/3#v1)**  *[[50:52](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3052s)]*
+**[Romans 3:1](/bible/romans/3#v1)**  *[[51:30](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3090s)]*
 
 > <sup>[1](/bible/romans/3#v1)</sup> What advantage then hath the Jew? or what profit is there of circumcision?
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
     So to be circumcised is to be renewed in your mind. You must change inwardly also.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[53:28](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3208s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[53:32](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3212s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -176,7 +176,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - All these evil things come from within, and defile the man: Meaning they come from your mind. That's what defile our people. That's what defile a man. So when the Bible says circumcise, you got to circumcise your heart, it's going into you getting rid of all of these sins that you got inside of you.
 
 
-**[Romans 3:1-2](/bible/romans/3#v1)**  *[[54:12](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3252s)]*
+**[Romans 3:1-2](/bible/romans/3#v1)**  *[[54:53](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3293s)]*
 
 > <sup>[1](/bible/romans/3#v1)</sup> What advantage then hath the Jew? or what profit is there of circumcision?
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - Much every way: There is an advantage of being circumcised. I tell you, pastors be jacking the Bible up man. It says much every way, there's an advantage.
 
 
-**[John 4:22](/bible/john/4#v22)**  *[[55:41](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3341s)]*
+**[John 4:22](/bible/john/4#v22)**  *[[57:00](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3420s)]*
 
 > <sup>[22](/bible/john/4#v22)</sup> Ye worship ye know not what: we know what we worship: for salvation is of the Jews.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - for salvation is of the Jews: So Christ says if you want salvation you got to convert and do what the Jews is doing. Who is he saying this to? A woman of Samaria, a woman of Ephraim. He's telling her, listen, if you want salvation you got to follow what the Jews is doing. They are keeping God laws. You are the 10 tribes, you all don't know what the hell you worshiping, but if you want salvation you gotta follow Judah, because Judah is still under the covenant. Judah is still keeping the laws of the Father.
 
 
-**[Romans 3:2-3](/bible/romans/3#v2)**  *[[58:59](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3539s)]*
+**[Romans 3:2-3](/bible/romans/3#v2)**  *[[59:49](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3589s)]*
 
 > <sup>[2](/bible/romans/3#v2)</sup> Much every way: chiefly, because that unto them were committed the oracles of God.
 >
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - shall their unbelief make the faith of God without effect: Whatever is written in this Bible going to come to pass. We're going to teach this Bible and you're going to see the things that we teach in this book come to pass. But that two-thirds of you all, you're all going to die here in Babylon.
 
 
-**[Romans 11:7](/bible/romans/11#v7)**  *[[1:04:22](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3862s)]*
+**[Romans 11:7](/bible/romans/11#v7)**  *[[1:04:27](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3867s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -222,9 +222,9 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - and the rest were blinded: All you apologetics and you pagan black Christians, you are blinded. You are blinded by Christianity.
 
 
-*[[1:05:27](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3927s)]* You Christians really think we care what the hell you doing, what the hell you saying? Brothers, we don't give a damn. We just laugh at them. They got the Bishop picture up, they got the deacons pictures up, they got captains and officers pictures up, talking crap. They really think they gonna stop the work of God?
+*[[1:05:25](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=3925s)]* You Christians really think we care what the hell you doing, what the hell you saying? Brothers, we don't give a damn. We just laugh at them. They got the Bishop picture up, they got the deacons pictures up, they got captains and officers pictures up, talking crap. They really think they gonna stop the work of God?
 
-**[Acts 5:38-39](/bible/acts/5#v38)**  *[[1:06:48](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4008s)]*
+**[Acts 5:38-39](/bible/acts/5#v38)**  *[[1:06:59](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4019s)]*
 
 > <sup>[38](/bible/acts/5#v38)</sup> And now I say unto you, Refrain from these men, and let them alone: for if this counsel or this work be of men, it will come to nought:
 
@@ -239,7 +239,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - lest haply ye be found even to fight against God: So you are fighting against us, you are fighting against God.
 
 
-**[Romans 3:3-4](/bible/romans/3#v3)**  *[[1:09:07](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4147s)]*
+**[Romans 3:3-4](/bible/romans/3#v3)**  *[[1:09:09](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4149s)]*
 
 > <sup>[3](/bible/romans/3#v3)</sup> For what if some did not believe? shall their unbelief make the faith of God without effect?
 >
@@ -250,7 +250,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - That thou mightest be justified in thy sayings: That's the only time you justify, which Christians don't do. They be jacking the scriptures up. They be saying things that God didn't say.
 
 
-**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:10:59](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4259s)]*
+**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:11:02](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4262s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 
@@ -263,9 +263,9 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - hath blinded the minds of them which believe not: The reason why you all don't believe, because the white men have blinded your eyes. You apologetics, you black Christians, he blinded your eye in Christianity.
 
 
-*[[1:12:41](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4361s)]* **In The News: Pictures of the lynchings** — I want you all to pull up images, you know them images with the lynchings that used to take place. That's the reason why you don't understand this. This gospel is hid from you because the white men have deceived you. Now this right here is how they did to our people.
+*[[1:12:38](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4358s)]* **In The News: Pictures of the lynchings** — I want you all to pull up images, you know them images with the lynchings that used to take place. That's the reason why you don't understand this. This gospel is hid from you because the white men have deceived you. Now this right here is how they did to our people.
 
-**[Galatians 3:13](/bible/galatians/3#v13)**  *[[1:14:11](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4451s)]*
+**[Galatians 3:13](/bible/galatians/3#v13)**  *[[1:14:14](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4454s)]*
 
 > <sup>[13](/bible/galatians/3#v13)</sup> Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree:
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - Christ hath redeemed us from the curse of the law, being made a curse for us: So Christ came to redeem us from these curses, us being oppressed, us being enslaved, us got to serve our enemies. Because he was made a curse for us, to redeem us from under them curses of Deuteronomy 28.
 
 
-**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:18:42](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4722s)]*
+**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:18:47](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4727s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 
@@ -289,16 +289,16 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - hath blinded the minds of them which believe not: Meaning the white men have tricked you and have deceived you. You have been deceived by pagan white supremacy Christianity.
 
 
-*[[1:19:19](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4759s)]* Now remember the topic that I'm going over: Christians don't believe in the Bible. Christians go against everything this Bible say man. Everything this Bible say, Christians go against, and I'm going to show you all that. Now first and foremost, who were the Christians?
+*[[1:19:40](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4780s)]* Now remember the topic that I'm going over: Christians don't believe in the Bible. Christians go against everything this Bible say man. Everything this Bible say, Christians go against, and I'm going to show you all that. Now first and foremost, who were the Christians?
 
-**[Acts 11:26](/bible/acts/11#v26)**  *[[1:20:16](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4816s)]*
+**[Acts 11:26](/bible/acts/11#v26)**  *[[1:20:23](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4823s)]*
 
 > <sup>[26](/bible/acts/11#v26)</sup> And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch.
 
 - And the disciples were called Christians first in Antioch: So the disciples, those 12 disciples, they were called Christians. The 12 disciples, what nationality they was? They were Israelites. The Israelites that believe in Christ, they are the Christians. They are the real Christians. The original Christians and early Christians, they all were Israelites. Even those that Paul taught that were called Gentiles, they were Israelites. They were the other 10 tribes that was brought up in Gentile customs.
 
 
-**[James 1:1](/bible/james/1#v1)**  *[[1:21:53](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4913s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[1:23:13](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=4993s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
@@ -307,14 +307,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - James, a servant of God and of the Lord Jesus Christ: So he greeted the 12 tribes. That's who the Christians was. The early Christians and the first Christians and the only Christians are the Israelites. The word Christian mean anointed, or anointed ones, meaning followers of Christ. That's what the word Christians mean. You know what the word Christ mean? Anointed. Christians, anointed ones.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[1:24:50](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5090s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[1:24:55](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5095s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
 - I am not sent but unto the lost sheep of the house of Israel: This is proven also that the other 10 tribes were Christians, because in the time of Christ there was only Benjamin, Levi and Judah. That's the Jews. So the sheep that he was sent to was who? The house of Israel.
 
 
-**[John 10:15-17](/bible/john/10#v15)**  *[[1:25:25](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5125s)]*
+**[John 10:15-17](/bible/john/10#v15)**  *[[1:25:43](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5143s)]*
 
 > <sup>[15](/bible/john/10#v15)</sup> As the Father knoweth me, even so know I the Father: and I lay down my life for the sheep.
 
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 > <sup>[17](/bible/john/10#v17)</sup> Therefore doth my Father love me, because I lay down my life, that I might take it again.
 
 
-**[John 7:38-39](/bible/john/7#v38)**  *[[1:29:19](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5359s)]*
+**[John 7:38-39](/bible/john/7#v38)**  *[[1:29:21](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5361s)]*
 
 > <sup>[38](/bible/john/7#v38)</sup> He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water.
 
@@ -350,14 +350,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - He that believeth on me, as the scripture hath said: You can't say you believe in Christ and you're not following him the way the scriptures say to follow him. Now I'm going to show you all that Christianity is built on paganism and they do not really believe in Christ.
 
 
-**[Leviticus 11:2](/bible/leviticus/11#v2)**  *[[1:31:52](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5512s)]*
+**[Leviticus 11:2](/bible/leviticus/11#v2)**  *[[1:32:11](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5531s)]*
 
 > <sup>[2](/bible/leviticus/11#v2)</sup> Speak unto the children of Israel, saying, These are the beasts which ye shall eat among all the beasts that are on the earth.
 
 - These are the beasts which ye shall eat among all the beasts that are on the earth: Lord gave us a dietary law, what to eat and what not to eat. Remember what Christ said, he that believeth on me as the scripture said.
 
 
-**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[1:34:00](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5640s)]*
+**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[1:34:12](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=5652s)]*
 
 > <sup>[15](/bible/isaiah/66#v15)</sup> For, behold, the Lord will come with fire, and with his chariots like a whirlwind, to render his anger with fury, and his rebuke with flames of fire.
 
@@ -380,14 +380,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 
 *[[1:43:39](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6219s)]* **In The News: T.D. Jakes, asked whether the LGBT community in the black church can coexist: "Absolutely."** — Brothers, can we in the alphabet game coexist? Hells no. If you are alphabet boy you gotta repent. Stop doing that stuff. Stop putting your thing in doo-doo, that's nasty. You got to repent, you got to change that lifestyle, but we cannot coexist. That's why I tell you that these Christians, they don't believe the Bible.
 
-**[Leviticus 18:22](/bible/leviticus/18#v22)**  *[[1:44:53](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6293s)]*
+**[Leviticus 18:22](/bible/leviticus/18#v22)**  *[[1:44:57](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6297s)]*
 
 > <sup>[22](/bible/leviticus/18#v22)</sup> Thou shalt not lie with mankind, as with womankind: it is abomination.
 
 - it is abomination: So God says it's abomination if a man lie with a man the way how we lie with a woman. It's abomination. It should not be done.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:45:29](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6329s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:45:32](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6332s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -412,26 +412,26 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 
 *[[1:50:54](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6654s)]* **In The News: T.D. Jakes, in the same video: "Every church has a different opinion on the issue and every gay person is different."** — Christianity have separated the church. There's a black church and there's white churches. Because the white churches, as I tell you all, these KKK members and all these racist bastards, they all are Christians. Christianity is built on racism.
 
-*[[1:53:27](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6807s)]* **In The News: A black pastor: "And God said to me, here's the problem."** — You always hear these Christians say God was talking to them. When did God speak to you? That whole Christianity, the black church, is garbage man. Pagan white supremacy Christianity, that's what it is, garbage. And they teach our people to hate themselves, dirty nasty black skin. Brothers, Christ look like you man. Love yourself. That's how Christ look. What we must teach our kids and what we must teach our people, that Christ is a very dark-skinned man. That's why I say skin like fine brass, burnt in a furnace, meaning he was left in the oven too long.
+*[[1:53:32](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=6812s)]* **In The News: A black pastor: "And God said to me, here's the problem."** — You always hear these Christians say God was talking to them. When did God speak to you? That whole Christianity, the black church, is garbage man. Pagan white supremacy Christianity, that's what it is, garbage. And they teach our people to hate themselves, dirty nasty black skin. Brothers, Christ look like you man. Love yourself. That's how Christ look. What we must teach our kids and what we must teach our people, that Christ is a very dark-skinned man. That's why I say skin like fine brass, burnt in a furnace, meaning he was left in the oven too long.
 
-*[[1:59:08](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7148s)]* **In The News: The pastor: "We have done what the slave master did to us: dehumanize us, degrade us, demonize us, but then use them by our advantage."** — So he said that the black Christian church is doing to homosexuals, the LGBTQ community, the same thing that the slave master did to us. These Christians, they don't understand the Bible. What we are telling brothers and sisters that have that mental illness, or that sin they're dealing with, we tell them you have to change, it's wrong. It's like your kid doing something wrong and your kid's saying, Dad, you shouldn't correct me and tell me I'm wrong. Our job is to warn our people and let them know that they are wrong.
+*[[1:59:21](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7161s)]* **In The News: The pastor: "We have done what the slave master did to us: dehumanize us, degrade us, demonize us, but then use them by our advantage."** — So he said that the black Christian church is doing to homosexuals, the LGBTQ community, the same thing that the slave master did to us. These Christians, they don't understand the Bible. What we are telling brothers and sisters that have that mental illness, or that sin they're dealing with, we tell them you have to change, it's wrong. It's like your kid doing something wrong and your kid's saying, Dad, you shouldn't correct me and tell me I'm wrong. Our job is to warn our people and let them know that they are wrong.
 
-*[[2:02:42](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7362s)]* **In The News: The pastor: "On one hand you quote homosexuality is an abomination, it is from Leviticus, but you say that right after you ate some shrimp, some catfish and some lobster."** — That's what I said, pagan Christianity. Brothers and sisters, come out of that. They don't know the Bible, they don't keep God laws, and they pick and choose what laws they gonna keep. He against homosexuality, but guess what, eating pork and shrimp and all of that. You see the hypocrisy? That's why it's our job to warn you brothers and sisters that following these fake leaders.
+*[[2:02:13](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7333s)]* **In The News: The pastor: "On one hand you quote homosexuality is an abomination, it is from Leviticus, but you say that right after you ate some shrimp, some catfish and some lobster."** — That's what I said, pagan Christianity. Brothers and sisters, come out of that. They don't know the Bible, they don't keep God laws, and they pick and choose what laws they gonna keep. He against homosexuality, but guess what, eating pork and shrimp and all of that. You see the hypocrisy? That's why it's our job to warn you brothers and sisters that following these fake leaders.
 
-*[[2:05:58](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7558s)]* **In The News: The pastor: "It's in Leviticus that if your wife is on her cycle that you shouldn't go in the same house with her or even sleep on the same bed with her."** — With the menstrual, the wife was put in another room. Anything which she touched was unclean, meaning you couldn't go to the temple. That was a law in dealing with the holies of holies, the uncleanness. The only thing that still stand is that you brothers can't run the red light, meaning you cannot sleep with her while she's bleeding. Now I bet you these Christians don't teach that. That law is pertaining to the temple, on the law of uncleanness, because when you go into the temple you gotta be clean. You cannot be unclean.
+*[[2:05:52](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7552s)]* **In The News: The pastor: "It's in Leviticus that if your wife is on her cycle that you shouldn't go in the same house with her or even sleep on the same bed with her."** — With the menstrual, the wife was put in another room. Anything which she touched was unclean, meaning you couldn't go to the temple. That was a law in dealing with the holies of holies, the uncleanness. The only thing that still stand is that you brothers can't run the red light, meaning you cannot sleep with her while she's bleeding. Now I bet you these Christians don't teach that. That law is pertaining to the temple, on the law of uncleanness, because when you go into the temple you gotta be clean. You cannot be unclean.
 
-*[[2:06:48](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7608s)]* **In The News: The pastor: "We pick and choose the scriptures that we want to use."** — Gino Jennings, T.D. Jakes, Creflo Dollar, they all choose and use what scripture they choose from the Bible. That's why I tell you all of them is in the same boat. Well you heard what he said, he said you're condemning homosexuality and you just finished eating a pork and shrimp sandwich.
+*[[2:06:24](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7584s)]* **In The News: The pastor: "We pick and choose the scriptures that we want to use."** — Gino Jennings, T.D. Jakes, Creflo Dollar, they all choose and use what scripture they choose from the Bible. That's why I tell you all of them is in the same boat. Well you heard what he said, he said you're condemning homosexuality and you just finished eating a pork and shrimp sandwich.
 
-*[[2:08:47](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7727s)]* **In The News: Pastor Michael Todd of Transformation Church: "People don't go to hell for sin. Jesus already paid for that. They go to hell for unbelief."** — These pastors is stupid man, and they're crazy. So he says people do not go to hell for sin. When you teach that God laws is done away with, that's what Christianity teach, pagan Christians, they teach you don't have to keep God laws no more, that's what you got dumb doctrines like this. You go to hell for unbelief, you don't go to hell for sin?
+*[[2:08:42](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7722s)]* **In The News: Pastor Michael Todd of Transformation Church: "People don't go to hell for sin. Jesus already paid for that. They go to hell for unbelief."** — These pastors is stupid man, and they're crazy. So he says people do not go to hell for sin. When you teach that God laws is done away with, that's what Christianity teach, pagan Christians, they teach you don't have to keep God laws no more, that's what you got dumb doctrines like this. You go to hell for unbelief, you don't go to hell for sin?
 
-**[Romans 6:23](/bible/romans/6#v23)**  *[[2:12:25](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7945s)]*
+**[Romans 6:23](/bible/romans/6#v23)**  *[[2:12:28](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=7948s)]*
 
 > <sup>[23](/bible/romans/6#v23)</sup> For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.
 
 - For the wages of sin is death: The wages of sin is death. And when it says sin, I know some of you all be like, you know, Christ said he that break the least commandment. Least commandment might be, okay, sister don't want to wear skirts, you want to wear pants. Brother destroying his hair on his head, or cutting off his beard. Some people might say that's the least commandment. Now the Lord says, listen, he that break one of these least commandments gonna be called the least in the kingdom of heaven. Everybody gonna be great, meaning you ain't making it.
 
 
-**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[2:15:00](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8100s)]*
+**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[2:15:03](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8103s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
@@ -451,28 +451,28 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - Therefore let us keep the feast: Which feast he talking about? The people in Corinth, they were Israelites. So Paul tell the people in Corinth, let us keep the feast. So Christ kept the Passover and Paul kept the Passover. So why these pagan Christians talking about you don't got to keep the Passover no more, you don't got to keep God laws no more in Jesus? I'm going to tell you why: because they are false religion and they are not following after Christ and they do not understand the Bible.
 
 
-**[1 Corinthians 16:8](/bible/1-corinthians/16#v8)**  *[[2:18:17](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8297s)]*
+**[1 Corinthians 16:8](/bible/1-corinthians/16#v8)**  *[[2:18:28](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8308s)]*
 
 > <sup>[8](/bible/1-corinthians/16#v8)</sup> But I will tarry at Ephesus until Pentecost.
 
 - But I will tarry at Ephesus until Pentecost: So he was in Ephesus. When you read the book of Ephesians, that's what it's talking about, the people that was over there. That's why I tell you the first Christians and original Christians, they are all Israelites. The real Christians are the Israelites that believe in Christ. They didn't went to the temple no more and do animal sacrifice, because they understand Christ was that Passover. But what did they do? They kept the feasts. They kept Passover.
 
 
-**[Acts 16:13](/bible/acts/16#v13)**  *[[2:19:51](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8391s)]*
+**[Acts 16:13](/bible/acts/16#v13)**  *[[2:20:03](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8403s)]*
 
 > <sup>[13](/bible/acts/16#v13)</sup> And on the sabbath we went out of the city by a river side, where prayer was wont to be made; and we sat down, and spake unto the women which resorted thither.
 
 - And on the sabbath we went out of the city by a river side: So on the Sabbath day Paul and them went out of the city. So Paul understood when the Sabbath day fallen. You got some dumb Christians, they say, well, today we don't know which day is the Sabbath day, because the calendar is all messed up. My answer for that is, what calendar is being used today? The Gregorian calendar, which is the Greco-Roman calendar. So guess what, the day is the damn same. The same calendar, the Roman calendar, is the same thing we're using today. On Saturday we always know that was the seventh day of the week. So my point is this: the seventh day of the week, which is the Sabbath day, Paul kept the Sabbath day. What's wrong with these Christians?
 
 
-**[Acts 27:9](/bible/acts/27#v9)**  *[[2:22:27](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8547s)]*
+**[Acts 27:9](/bible/acts/27#v9)**  *[[2:22:31](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8551s)]*
 
 > <sup>[9](/bible/acts/27#v9)</sup> Now when much time was spent, and when sailing was now dangerous, because the fast was now already past, Paul admonished them,
 
 - because the fast was now already past: Which fast is that? So Paul kept the Day of Atonement. So what happened to these dumb Christians? The laws of God is done away with, you don't got to keep the feast days no more? What's wrong with them? Our job is to warn you. You don't want to hear, we dust our foot off and keep it moving.
 
 
-**[Isaiah 56:1-2](/bible/isaiah/56#v1)**  *[[2:24:15](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8655s)]*
+**[Isaiah 56:1-2](/bible/isaiah/56#v1)**  *[[2:24:27](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8667s)]*
 
 > <sup>[1](/bible/isaiah/56#v1)</sup> Thus saith the Lord, Keep ye judgment, and do justice: for my salvation is near to come, and my righteousness to be revealed.
 
@@ -489,7 +489,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - and keepeth his hand from doing any evil: So to hell with these dumb Christians man, they don't understand the Bible. They say that Christ came and died so you could go against, because God said keep the Sabbath, but Christ said, or Paul said, you don't have to do that no more.
 
 
-**[Isaiah 66:22-23](/bible/isaiah/66#v22)**  *[[2:28:02](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8882s)]*
+**[Isaiah 66:22-23](/bible/isaiah/66#v22)**  *[[2:28:45](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8925s)]*
 
 > <sup>[22](/bible/isaiah/66#v22)</sup> For as the new heavens and the new earth, which I will make, shall remain before me, saith the Lord, so shall your seed and your name remain.
 >
@@ -506,7 +506,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - so shall your seed and your name remain: So which seed and which name is going to remain? Israel.
 
 
-**[Jeremiah 31:36-37](/bible/jeremiah/31#v36)**  *[[2:29:42](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8982s)]*
+**[Jeremiah 31:36-37](/bible/jeremiah/31#v36)**  *[[2:29:59](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=8999s)]*
 
 > <sup>[36](/bible/jeremiah/31#v36)</sup> If those ordinances depart from before me, saith the Lord, then the seed of Israel also shall cease from being a nation before me for ever.
 
@@ -526,7 +526,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath", 
 - that ye all speak the same thing: The scripture said we all must say the same thing. Here in IUIC we all say the same thing. If any one of you brothers and sisters don't agree with what we teach, get the hell up out of here. We tell you sisters cover your head, wear these colors. You don't agree with that, just go man. There's many different Israelite camps out there.
 
 
-**[Titus 3:10](/bible/titus/3#v10)**  *[[2:38:36](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=9516s)]*
+**[Titus 3:10](/bible/titus/3#v10)**  *[[2:38:39](https://www.youtube.com/watch?v=Cp8tG8xQ29s&t=9519s)]*
 
 > <sup>[10](/bible/titus/3#v10)</sup> A man that is an heretick after the first and second admonition reject;
 

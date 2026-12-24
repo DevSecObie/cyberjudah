@@ -18,18 +18,18 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 
 ## Introduction
 
-*[[1:00](https://www.youtube.com/watch?v=8IzkF68aBC4&t=60s)]* Today's topic is three trials of faith. A lot of you are starting to wake up, brothers and sisters, but you all have questions: now that I know I'm an Israelite, now what must I do, what's going to happen from now, where do we go from here? There are going to be three levels of temptation in everyone's life: the personal trial, the marital trial, and the congregational trial. Understand that it's going to happen to you.
+*[[1:06](https://www.youtube.com/watch?v=8IzkF68aBC4&t=66s)]* Today's topic is three trials of faith. A lot of you are starting to wake up, brothers and sisters, but you all have questions: now that I know I'm an Israelite, now what must I do, what's going to happen from now, where do we go from here? There are going to be three levels of temptation in everyone's life: the personal trial, the marital trial, and the congregational trial. Understand that it's going to happen to you.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[1:00](https://www.youtube.com/watch?v=8IzkF68aBC4&t=60s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[1:14](https://www.youtube.com/watch?v=8IzkF68aBC4&t=74s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - Black man, Latin man, black woman and Latin woman, if you want to be set free from captivity you must accept the truth that you are an Israelite, and Christ died for you and only you, and is returning to deliver you from your slave masters.
 
 
-**[Luke 4:13](/bible/luke/4#v13)**  *[[1:45](https://www.youtube.com/watch?v=8IzkF68aBC4&t=105s)]*
+**[Luke 4:13](/bible/luke/4#v13)**  *[[2:00](https://www.youtube.com/watch?v=8IzkF68aBC4&t=120s)]*
 
 > <sup>[13](/bible/luke/4#v13)</sup> And when the devil had ended all the temptation, he departed from him for a season.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Temptations come, temptations go. That's what you're all going to find out in your life.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[2:38](https://www.youtube.com/watch?v=8IzkF68aBC4&t=158s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[2:42](https://www.youtube.com/watch?v=8IzkF68aBC4&t=162s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 > <sup>[16](/bible/1-peter/4#v16)</sup> Yet if any man suffer as a Christian, let him not be ashamed; but let him glorify God on this behalf.
 
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[6:32](https://www.youtube.com/watch?v=8IzkF68aBC4&t=392s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[7:18](https://www.youtube.com/watch?v=8IzkF68aBC4&t=438s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 >
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - By you correcting one another you would not suffer sin upon one another. That's the ultimate love you got one for another: you see a brother or sister going off, you're going to correct them in the laws of the Most High.
 
 
-**[Sirach 2:1-10](/bible/sirach/2#v1)**  *[[7:58](https://www.youtube.com/watch?v=8IzkF68aBC4&t=478s)]*
+**[Sirach 2:1-10](/bible/sirach/2#v1)**  *[[8:19](https://www.youtube.com/watch?v=8IzkF68aBC4&t=499s)]*
 
 - Get your pens, papers, your Bibles, your Apocrypha, and take careful notes. There's going to be three levels of temptation in everyone's life: that personal temptation, that personal trial, that personal tribulation; then that marital trial, that marital tribulation, the brother or sister that's married; then you may start to gather together with believers, and you're going to have that congregational trial, problems in the congregation. Personal, marital and congregation.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Look at the generations of old: look at your forefathers, look at Adam, Abraham, Isaac and Jacob, David, Solomon, Isaiah, Ezekiel, Christ, Peter and Paul, James and John. Even our foremothers: Sarah, Rebecca, Esther, Judith, Mary, Martha. Did the Most High confound any of them that trusted in him? The answer is no. He never put none of them to shame, and he never forsook any of our foreparents.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[15:21](https://www.youtube.com/watch?v=8IzkF68aBC4&t=921s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[16:30](https://www.youtube.com/watch?v=8IzkF68aBC4&t=990s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Some of you brothers come in this truth, your wife was of another nation. There are scriptures that deal with that too: we show you Ezra, we show you Nehemiah, where the Most High said put them away. You got to do what the Bible says. That's your way to escape.
 
 
-**[James 1:1-4](/bible/james/1#v1)**  *[[18:13](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1093s)]*
+**[James 1:1-4](/bible/james/1#v1)**  *[[18:28](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1108s)]*
 
 - The Most High is going to make that man out of you, that woman out of you; he's going to make an Israelite indeed out of you.
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 > <sup>[4](/bible/james/1#v4)</sup> But let patience have her perfect work, that ye may be perfect and entire, wanting nothing.
 
 
-**[Romans 5:3-5](/bible/romans/5#v3)**  *[[21:59](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1319s)]*
+**[Romans 5:3-5](/bible/romans/5#v3)**  *[[22:11](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1331s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -197,7 +197,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 > <sup>[5](/bible/romans/5#v5)</sup> And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.
 
 
-**[Sirach 1:23](/bible/sirach/1#v23)**  *[[24:16](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1456s)]*
+**[Sirach 1:23](/bible/sirach/1#v23)**  *[[24:40](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1480s)]*
 
 > <sup>[23](/bible/sirach/1#v23)</sup> A patient man will tear for a time, and afterward joy shall spring up unto him.
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - That patient man is enduring for a time, enduring in whatever comes his or her way, and afterward, when the Most High deems it time for mercy, joy springs up.
 
 
-**[James 1:5-13](/bible/james/1#v5)**  *[[25:06](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1506s)]*
+**[James 1:5-13](/bible/james/1#v5)**  *[[25:17](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1517s)]*
 
 - A lot of us coming out of that low Negro, Latino state of mind, we lack wisdom. Let's call it straight: we coming out of a dumb state of mind, a white man's frame of mind. You got to fall on your knees and ask the Most High to open your understanding to this Bible.
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 > <sup>[13](/bible/james/1#v13)</sup> Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:
 
 
-**[Job 1:6-12](/bible/job/1#v6)**  *[[29:34](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1774s)]*
+**[Job 1:6-12](/bible/job/1#v6)**  *[[29:56](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1796s)]*
 
 > <sup>[6](/bible/job/1#v6)</sup> Now there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them.
 >
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Satan said, you got all these blessings around Job, but let me go in there and touch this guy. The Lord said, go ahead, but don't take his life.
 
 
-**[James 1:12-15](/bible/james/1#v12)**  *[[30:58](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1858s)]*
+**[James 1:12-15](/bible/james/1#v12)**  *[[31:31](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1891s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 >
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Lust conceived bringeth forth sin, because you give into that lust, that temptation. And sin, once you've done it over and over again, bringeth forth death.
 
 
-**[Romans 7:7](/bible/romans/7#v7)**  *[[33:07](https://www.youtube.com/watch?v=8IzkF68aBC4&t=1987s)]*
+**[Romans 7:7](/bible/romans/7#v7)**  *[[33:42](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2022s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Christ said, I didn't come for the righteous, I came for sinners. Until you acknowledge that you're a sinner, this truth is not for you.
 
 
-**[Matthew 19:4-6](/bible/matthew/19#v4)**  *[[34:43](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2083s)]*
+**[Matthew 19:4-6](/bible/matthew/19#v4)**  *[[35:09](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2109s)]*
 
 > <sup>[4](/bible/matthew/19#v4)</sup> And he answered and said unto them, Have ye not read, that he which made them at the beginning made them male and female,
 >
@@ -323,7 +323,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - I'm going to tell you straight: you brothers and sisters that get together and manipulate somebody to become husband and wife, when that spouse finds out you done lied to them, you can't run to the scriptures now and say God joined you together, because you lied, you manipulated one the other.
 
 
-**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[37:01](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2221s)]*
+**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[37:25](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2245s)]*
 
 > <sup>[28](/bible/1-corinthians/7#v28)</sup> But and if thou marry, thou hast not sinned; and if a virgin marry, she hath not sinned. Nevertheless such shall have trouble in the flesh: but I spare you.
 
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Now that you have graduated from your personal temptation, you're going to have temptation with that spouse you joined with, because now you got two minds trying to come together in the Lord. There's going to be trials and tribulations right there in the marriage.
 
 
-**[Ephesians 5:22-23](/bible/ephesians/5#v22)**  *[[38:29](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2309s)]*
+**[Ephesians 5:22-23](/bible/ephesians/5#v22)**  *[[38:56](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2336s)]*
 
 > <sup>[22](/bible/ephesians/5#v22)</sup> Wives, submit yourselves unto your own husbands, as unto the Lord.
 >
@@ -351,7 +351,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Even as Christ is the head of the church: marriage represents the nation of Israel with Christ as the head. Marriage represents Christ and Israel, Christ and the church. The word church is Greek; all it means is assembly, congregation.
 
 
-**[Ephesians 5:27-32](/bible/ephesians/5#v27)**  *[[40:44](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2444s)]*
+**[Ephesians 5:27-32](/bible/ephesians/5#v27)**  *[[41:04](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2464s)]*
 
 > <sup>[27](/bible/ephesians/5#v27)</sup> That he might present it to himself a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish.
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 > <sup>[32](/bible/ephesians/5#v32)</sup> This is a great mystery: but I speak concerning Christ and the church.
 
 
-**[Sirach 25:18-20](/bible/sirach/25#v18)**  *[[44:22](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2662s)]*
+**[Sirach 25:18-20](/bible/sirach/25#v18)**  *[[45:09](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2709s)]*
 
 > <sup>[18](/bible/sirach/25#v18)</sup> Her husband shall sit among his neighbours; and when he heareth it shall sigh bitterly.
 >
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - As the climbing up a sandy way is to the feet of the aged: you got an aged man trying to climb up a sand bank, it's hard. That's compared to a wife full of words; she won't shut the hell up. The quiet man's at home, and you can't endure it.
 
 
-**[Sirach 26:14-16](/bible/sirach/26#v14)**  *[[46:48](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2808s)]*
+**[Sirach 26:14-16](/bible/sirach/26#v14)**  *[[47:34](https://www.youtube.com/watch?v=8IzkF68aBC4&t=2854s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 >
@@ -412,7 +412,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - She understands her role. She's going to take care of her home, make sure it looks nice, make sure when that man comes home from a hard day of work there's food prepared for him. He might come home mad as hell; she going to say, let me run you some water, baby, I'mma put some oil in the bath. She know what to do to calm that man's spirit. She ain't going to be, you left your socks on the floor, I told you about that, and now both of y'all bumping heads in the house and you writing us letters, what do I do? Learn to be a wife, learn to be a woman. Stop trying to be a man.
 
 
-**[Sirach 26:28](/bible/sirach/26#v28)**  *[[50:24](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3024s)]*
+**[Sirach 26:28](/bible/sirach/26#v28)**  *[[50:34](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3034s)]*
 
 > <sup>[28](/bible/sirach/26#v28)</sup> There be two things that grieve my heart; and the third maketh me angry: a man of war that suffereth poverty; and men of understanding that are not set by; and one that returneth from righteousness to sin; the Lord prepareth such an one for the sword.
 
@@ -425,7 +425,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - One that returneth from righteousness to sin: that's the thing that makes the Lord angry. You're going through your trials, and you say, I'm giving up this Bible, I can't take it, and you go back to the world where you were at, back to your old sins. The Most High said he hates that.
 
 
-**[Colossians 3:12-15](/bible/colossians/3#v12)**  *[[51:51](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3111s)]*
+**[Colossians 3:12-15](/bible/colossians/3#v12)**  *[[52:23](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3143s)]*
 
 > <sup>[12](/bible/colossians/3#v12)</sup> Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering;
 >
@@ -461,14 +461,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - When you read this, Paul is making reference to 1 Corinthians chapter 5.
 
 
-**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[53:57](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3237s)]*
+**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[54:23](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3263s)]*
 
 > <sup>[1](/bible/1-corinthians/5#v1)</sup> It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife.
 
 - Fornication: sexual immorality. This brother in Corinth was having sex with his stepmother.
 
 
-**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[54:40](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3280s)]*
+**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[54:44](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3284s)]*
 
 > <sup>[11](/bible/1-corinthians/5#v11)</sup> But now I have written unto you not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.
 >
@@ -485,7 +485,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - So in the congregation, when there's unrepentant sin, they got to go.
 
 
-**[2 Corinthians 2:6-11](/bible/2-corinthians/2#v6)**  *[[55:25](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3325s)]*
+**[2 Corinthians 2:6-11](/bible/2-corinthians/2#v6)**  *[[55:55](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3355s)]*
 
 > <sup>[6](/bible/2-corinthians/2#v6)</sup> Sufficient to such a man is this punishment, which was inflicted of many.
 >
@@ -508,7 +508,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 - Satan can get an advantage of you if you don't forgive.
 
 
-**[Acts 20:28-31](/bible/acts/20#v28)**  *[[56:53](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3413s)]*
+**[Acts 20:28-31](/bible/acts/20#v28)**  *[[57:11](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3431s)]*
 
 - That's dealing with the congregation, and this is what Paul warned us about.
 
@@ -529,7 +529,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "marriage-fam
 
 ## In Closing
 
-*[[58:19](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3499s)]* So brothers and sisters, I pray that you got some understanding out of today's lesson.
+*[[58:14](https://www.youtube.com/watch?v=8IzkF68aBC4&t=3494s)]* So brothers and sisters, I pray that you got some understanding out of today's lesson.
 
 ## Announcements & References
 

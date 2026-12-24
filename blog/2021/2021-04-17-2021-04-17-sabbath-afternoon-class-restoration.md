@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 
 ## Introduction
 
-*[[10:31](https://www.youtube.com/watch?v=p0ny3e1giGU&t=631s)]* Shalom, Israel. All praise to the Most High. You know, many of us that was in Passover, if you was in the mix of it, you might not see what just happened, but in the spirit, we understood what the Lord is doing.
+*[[10:44](https://www.youtube.com/watch?v=p0ny3e1giGU&t=644s)]* Shalom, Israel. All praise to the Most High. You know, many of us that was in Passover, if you was in the mix of it, you might not see what just happened, but in the spirit, we understood what the Lord is doing.
 
 ## Scriptures Opened
 
-**[Galatians 6:1-4](/bible/galatians/6#v1)**  *[[11:00](https://www.youtube.com/watch?v=p0ny3e1giGU&t=660s)]*
+**[Galatians 6:1-4](/bible/galatians/6#v1)**  *[[11:11](https://www.youtube.com/watch?v=p0ny3e1giGU&t=671s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - But let every man prove his own work: Let every man prove his own works. Let every man focus on his own works.
 
 
-**[1 Corinthians 11:28-32](/bible/1-corinthians/11#v28)**  *[[13:47](https://www.youtube.com/watch?v=p0ny3e1giGU&t=827s)]*
+**[1 Corinthians 11:28-32](/bible/1-corinthians/11#v28)**  *[[13:54](https://www.youtube.com/watch?v=p0ny3e1giGU&t=834s)]*
 
 > <sup>[28](/bible/1-corinthians/11#v28)</sup> But let a man examine himself, and so let him eat of that bread, and drink of that cup.
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 
 *[[20:15](https://www.youtube.com/watch?v=p0ny3e1giGU&t=1215s)]* Chastising is of the Lord. So, the Lord don't want you to be a part of this world that is going to be destroyed. That's why you going to go through things. You all remember the class Bishop had? Through trial of faith. You going to go through these things. I mean, you have to understand that you trying to build a nation. So, we building a nation, guess what? We brothers and sisters, we going to go through misunderstood. We going to go through things, but that's all right. As long we understand the principle. The principle is to love yourself, then you going to show that love to the brother and the sister, man. But if you don't love yourself, you ain't going to show me no love.
 
-**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[20:58](https://www.youtube.com/watch?v=p0ny3e1giGU&t=1258s)]*
+**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[21:01](https://www.youtube.com/watch?v=p0ny3e1giGU&t=1261s)]*
 
 > <sup>[6](/bible/hebrews/12#v6)</sup> For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - he chasteneth: That's a charity take no evil, right? So you constantly having evil thought about a brother, so do you have charity? You don't have no charity. But a lot of brothers they coming with their flattering words, taking their flattering words is charity. Flattering words is not charity. Flattering words is to put your arm down where the brother going to stab you or the sister going to stab you. You going to be chastised by this word of God to see if you made right, to see if you are serious about this truth. There you go, every Sabbath you break bread. You break bread, you drink the wine. So have you never considered that that's a promise you made to love your brother, to love your Lord with all your heart? So, you must be chastised. The Lord prove each one of us.
 
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[27:49](https://www.youtube.com/watch?v=p0ny3e1giGU&t=1669s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[27:53](https://www.youtube.com/watch?v=p0ny3e1giGU&t=1673s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - and constantly endure: That's the key. This is a war for you to constantly endure. It's like a doctor. A doctor never finish learning. He's always go back to learning about new medicine. See, you likewise, you never can say that I got this. What? Not while you in this flesh. You don't got nothing while you in this flesh. It's a constantly fight. It say you have to be endure. That's why they said prepare your mind to endure. To endure what? The temptation that's going to come at your way.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[31:50](https://www.youtube.com/watch?v=p0ny3e1giGU&t=1910s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[31:54](https://www.youtube.com/watch?v=p0ny3e1giGU&t=1914s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - If ye endure chastening, God dealeth with you as with sons: You know there's some people, man, as long as they don't go through nothing God is with you. But when they start going through things, I don't think that's the right thing for me. No, brother. That is the right thing. You have to go through the rod. That's it. With much tribulation, you're going to make it in the kingdom. Some of you are thinking this is a easy walk. Like some of us going to be put to death for this. Some of us going go through things. For the Lord to prove each one of us. Look at Abraham for a perfect example. The Lord promised Abraham the whole land, right? But there you go, Abraham have to buy a piece of land. But He promised Abraham everything. Think about it. It's all by faith. Abraham received the kingdom already. But how could the Lord trust you if he cannot put you to the trial and tribulations? That if God only give you wealth, wealth, wealth, then what make God believe that you believe in him?
 
 
-**[Job 4:4-5](/bible/job/4#v4)**  *[[37:02](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2222s)]*
+**[Job 4:4-5](/bible/job/4#v4)**  *[[37:25](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2245s)]*
 
 > <sup>[4](/bible/job/4#v4)</sup> Thy words have upholden him that was falling, and thou hast strengthened the feeble knees.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 
 *[[40:29](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2429s)]* But guess what? How the Lord going to allow you to endure it is what you going to go through earthly. Earthly, you going to go through things. Because we have to understand these things. Don't look what your eyes have seen. What your eyes have seen is nothing. But what your ears have heard is faith that can build your eyes to get spiritual eyes. Look at the work of Christ. He give himself for us. So, we likewise have to give ourselves for a brother, for a sister. Sometimes you have to say, "Lord, forgive the brother. He don't know what he's doing." Cuz we're in the one team. We in the same team. The team we in, man, we want this kingdom here to be destroyed. Thus say the Lord, that we want Jerusalem to establish upon this earth. That's what we want.
 
-**[Mark 4:14-17](/bible/mark/4#v14)**  *[[42:46](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2566s)]*
+**[Mark 4:14-17](/bible/mark/4#v14)**  *[[42:50](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2570s)]*
 
 > <sup>[14](/bible/mark/4#v14)</sup> The sower soweth the word.
 
@@ -149,9 +149,9 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - and so endure but for a time: You see that? You don't want that spirit, brothers and sisters. You just endure for a time.
 
 
-*[[47:08](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2828s)]* Brother not realize that for you to come to this, you got to count the cost. A lot of you don't count the cost, man. You going to lose wife. You going to lose children. You going to lose husband. You going to lose cousin. You going to lose auntie. You going to lose a lot for this truth. You better count the cost. Let me ask you guys a question. How did you all come here? Did you come here with anybody? So, you come here butt naked like a little baby, right? So, how the hell for some reason in your mind you start to adopt like I cannot live without my mother. You come here butt naked. Everything here you made belong to God. Then how the hell you love them more than God? God said, "Let the multitude perish then." He created this. He said, "Let them be dead." Cuz they were born in vain. That's what God said. Listen, man. Let these other nation go.
+*[[47:10](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2830s)]* Brother not realize that for you to come to this, you got to count the cost. A lot of you don't count the cost, man. You going to lose wife. You going to lose children. You going to lose husband. You going to lose cousin. You going to lose auntie. You going to lose a lot for this truth. You better count the cost. Let me ask you guys a question. How did you all come here? Did you come here with anybody? So, you come here butt naked like a little baby, right? So, how the hell for some reason in your mind you start to adopt like I cannot live without my mother. You come here butt naked. Everything here you made belong to God. Then how the hell you love them more than God? God said, "Let the multitude perish then." He created this. He said, "Let them be dead." Cuz they were born in vain. That's what God said. Listen, man. Let these other nation go.
 
-**[Luke 14:28-33](/bible/luke/14#v28)**  *[[48:48](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2928s)]*
+**[Luke 14:28-33](/bible/luke/14#v28)**  *[[48:52](https://www.youtube.com/watch?v=p0ny3e1giGU&t=2932s)]*
 
 > <sup>[28](/bible/luke/14#v28)</sup> For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?
 >
@@ -174,14 +174,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - So likewise, whosoever he be of you that forsaketh not all that he hath: You heard what he just said. You have to forsake all that you have. All that you have where? In the earth. Forsake it all. Whatever you see, whatever your eyes seen, forsake it all. Because you at war. Your kids might be the casualty of war. We in a war. So, we don't have time to be out there messing with people. You don't understand what the hell going on. This is a spiritual warfare.
 
 
-**[Luke 14:33](/bible/luke/14#v33)**  *[[59:37](https://www.youtube.com/watch?v=p0ny3e1giGU&t=3577s)]*
+**[Luke 14:33](/bible/luke/14#v33)**  *[[59:40](https://www.youtube.com/watch?v=p0ny3e1giGU&t=3580s)]*
 
 > <sup>[33](/bible/luke/14#v33)</sup> So likewise, whosoever he be of you that forsaketh not all that he hath, he cannot be my disciple.
 
 - he cannot be my disciple: Y'all see that brothers? You have to be able to have the mindset. That's the mindset I have coming to this truth. If anything happened to me that I can continue. That don't mean it's not going to hurt. But I already set my mind up to this. So whatever going to happen to me, I'm ready to suffer it. I came from a world that I didn't give a damn about. I was willing to do 30 years, 40 years in what I believe in. So now I'm learning this truth, what you think I'm going to do? Whatever the white man choose to do, I'm good with that. We going to go through things, family. But guess what? Remember the mindset. Anything can go down. Don't turn around. Don't go backward. Go forwards, man. These things must happen for the kingdom to be given to each one of us. So don't be a coward when things happen to you willing to bail out.
 
 
-**[Hebrews 12:8-9](/bible/hebrews/12#v8)**  *[[1:02:35](https://www.youtube.com/watch?v=p0ny3e1giGU&t=3755s)]*
+**[Hebrews 12:8-9](/bible/hebrews/12#v8)**  *[[1:02:38](https://www.youtube.com/watch?v=p0ny3e1giGU&t=3758s)]*
 
 > <sup>[8](/bible/hebrews/12#v8)</sup> But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - shall we not much rather be in subjection unto the Father of spirits, and live: You see that thing? He said, "You have father. Father chastise you. You agree to chastisement. Would you not rather submit yourself unto the father of the spirit that is in the flesh?" You want to submit yourself unto the father of the spirit that is in the flesh. Because he know better. He going to have to chastise you because you in the flesh.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:04:10](https://www.youtube.com/watch?v=p0ny3e1giGU&t=3850s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:04:12](https://www.youtube.com/watch?v=p0ny3e1giGU&t=3852s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -205,14 +205,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - All these evil things come from within, and defile the man: You see what's going to defile you? That's what defile you, sin. All these things come where? Sin come where? Within. That's what going to defile you. So, when you know these things, you don't have time to have any gossip, to have any bitterness in your heart for a brother and sister. Look how many demons you going to have to fight that is in your mind daily. But you worry about another sister that's fighting her own demon. The God of the spirit show you where your battle begin. It's inside your mind. Your father of the earth tell you where your battle begin. Don't get outside these door. You know the white man will kill you, boy. That's the battle. Go to school. Make sure you have a good education, son. These are the thing your father in the earth show you, but it never show you how to fight. The spiritual warfare is God, the father of the spirit, show you how to fight within. When you left the body, go outside the body, you in dangerous of the lake of fire. You left the body for foolishness. You left the body because you think you know it all. You left the body because you more righteous than us. You left the body because you think God dealing with you not dealing with us. Welcome to the lake of fire, brother. That's what you working for.
 
 
-**[Hebrews 12:10](/bible/hebrews/12#v10)**  *[[1:07:15](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4035s)]*
+**[Hebrews 12:10](/bible/hebrews/12#v10)**  *[[1:07:18](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4038s)]*
 
 > <sup>[10](/bible/hebrews/12#v10)</sup> For they verily for a few days chastened us after their own pleasure; but he for our profit, that we might be partakers of his holiness.
 
 - but he for our profit: What is the father spirit going to do for us? But he for our profit. The father of the flesh, they're doing it for their pleasure. Don't do this, don't do that for their pleasure. But the father of the spirit is the father when we follow is going to profit us. It's going to profit us in every way.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:08:01](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4081s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:08:04](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4084s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - and then thou shalt have good success: You see that? That's what you want family. You want good success. But for you to have the good success you have to listen to the God of the spirit. He know what you want. He know what you need. If you want to be prosperous in this world listen to the God of the spirit.
 
 
-**[Matthew 6:33](/bible/matthew/6#v33)**  *[[1:10:17](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4217s)]*
+**[Matthew 6:33](/bible/matthew/6#v33)**  *[[1:10:21](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4221s)]*
 
 > <sup>[33](/bible/matthew/6#v33)</sup> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
 
@@ -243,7 +243,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - and all these things shall be added unto you: You see that? Then the Lord will bless you for seeking what is righteousness in the sight of God. House is in the earth. Land is in the earth. Gold belong to the earth. Diamond belong to the earth. Everything your eyes can see the Lord able to bless you with it.
 
 
-**[Mark 10:30](/bible/mark/10#v30)**  *[[1:13:53](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4433s)]*
+**[Mark 10:30](/bible/mark/10#v30)**  *[[1:13:56](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4436s)]*
 
 > <sup>[30](/bible/mark/10#v30)</sup> But he shall receive an hundredfold now in this time, houses, and brethren, and sisters, and mothers, and children, and lands, with persecutions; and in the world to come eternal life.
 
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - and in the world to come eternal life: That mean we have it both ways, brother. We have it both ways. All we have to worry about is a little tribulation. The Lord say seek ye first what is righteousness. And you going to go through little things. Just like a woman that is pregnant. Guess what? Before the baby come out, she went through little pains. Pains, pains, higher pains, higher pains. That's all right. All she focus on is what? The baby. She's not focusing on her pain. She's focusing on having the baby. And when that baby come out, guess what? You think she's thinking about the pain? Hell no. The pain is gone. So is the kingdom of heaven, brother. By the time the last pain is done, you going to be like, "Thank you, Lord." Brothers and sisters, you are gods. That everything you ask of God, you supposed to receive it. It's because of your lack of faith. That's why you don't receive it.
 
 
-**[Hebrews 12:11](/bible/hebrews/12#v11)**  *[[1:20:26](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4826s)]*
+**[Hebrews 12:11](/bible/hebrews/12#v11)**  *[[1:20:30](https://www.youtube.com/watch?v=p0ny3e1giGU&t=4830s)]*
 
 > <sup>[11](/bible/hebrews/12#v11)</sup> Now no chastening for the present seemeth to be joyous, but grievous: nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - them which are exercised thereby: I don't have to wear fringes at my job. God see the fringes in my heart. All these things going to take place. I don't have to come in the Sabbath, I'm going to sit at home. I am in the Sabbath. God know my heart. I don't have to be with these guys. I can sit at home. Surely Satan is messing with you. But you don't know that though. That is a TV congregation. That's a congregate where brother physically can see you. Sisters physically can see you, brother. You sit behind a TV, who know that you dealing with bitterness, malice? Who know that? But this is Satan device. Because you're not wise to see that thing.
 
 
-**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[1:23:51](https://www.youtube.com/watch?v=p0ny3e1giGU&t=5031s)]*
+**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[1:24:09](https://www.youtube.com/watch?v=p0ny3e1giGU&t=5049s)]*
 
 > <sup>[16](/bible/hebrews/12#v16)</sup> Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright.
 >
@@ -285,7 +285,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "endurance", "heaven-hell", "sabbat
 - be ye therefore wise as serpents: You see that? In everything be wise. As serpent. In everything. Don't put your whole hope in the system, man. Then the system going to hurt you. Don't be like Esau. You will lose their kingdom for a little piece of meat. Don't be like Esau.
 
 
-**[Luke 4:5-7](/bible/luke/4#v5)**  *[[1:31:05](https://www.youtube.com/watch?v=p0ny3e1giGU&t=5465s)]*
+**[Luke 4:5-7](/bible/luke/4#v5)**  *[[1:31:08](https://www.youtube.com/watch?v=p0ny3e1giGU&t=5468s)]*
 
 > <sup>[5](/bible/luke/4#v5)</sup> And the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time.
 

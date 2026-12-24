@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 
 ## Scriptures Opened
 
-**[John 15:12-14](/bible/john/15#v12)**  *[[6:38](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=398s)]*
+**[John 15:12-14](/bible/john/15#v12)**  *[[6:47](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=407s)]*
 
 > <sup>[12](/bible/john/15#v12)</sup> This is my commandment, That ye love one another, as I have loved you.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - Ye are my friends, if ye do whatsoever I command you: What does he command you to do? Have love for your brother, unfeigned love and respect. Let me tell you something: in this truth you have brothers that you're cool with, but then you're going to have real friends, and more than just acquaintances. Not everybody's going to be your best friend; that's not what this is about. We're all supposed to apply the laws towards each other, be cordial, but that brotherhood is something different, where you lay down a life. And it's important as you raise up and rank, the men that you come up with, the sisters that you sisters establish relationship with: it's based on these commandments. All the relationships are conditional, like with Christ: he says I love you if you love me.
 
 
-**[Sirach 33:17-18](/bible/sirach/33#v17)**  *[[13:59](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=839s)]*
+**[Sirach 33:17-18](/bible/sirach/33#v17)**  *[[14:22](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=862s)]*
 
 > <sup>[17](/bible/sirach/33#v17)</sup> Consider that I laboured not for myself only, but for all them that seek learning.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - For all them that seek learning: You're going to be patient, you're going to love your brother as you love yourself, because you're building a character. The character you building, guess what, other brothers want that. Oh, I like the way this brother moved. So you have to give. Like Bishop just said earlier, a lot of people, they just want to have; they don't want to give nothing for it. Nothing is free.
 
 
-*[[17:52](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1072s)]* So as we go through this class, I'm trying to color in a picture that hopefully I can paint to make this evidently clear: what the cost of serving Christ, and what true charity is.
+*[[18:28](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1108s)]* So as we go through this class, I'm trying to color in a picture that hopefully I can paint to make this evidently clear: what the cost of serving Christ, and what true charity is.
 
 **[Philippians 2:26-30](/bible/philippians/2#v26)**  *[[18:51](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1131s)]*
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - Not regarding his life, to supply your lack of service toward me: He's saying you guys are falling short, and this guy was not regarding his life to supply the lack of service that was to be Paul. Let me tell you, you got spirits like that around you, man, and all of you moving the same way, great things are going to be built. This is the love that Christ is talking about. This is that sincere love, unfeigned love, that needs to be built. This is how you build a mighty nation.
 
 
-**[1 Corinthians 13:1-4](/bible/1-corinthians/13#v1)**  *[[22:14](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1334s)]*
+**[1 Corinthians 13:1-4](/bible/1-corinthians/13#v1)**  *[[22:56](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1376s)]*
 
 > <sup>[1](/bible/1-corinthians/13#v1)</sup> Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal.
 
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - Charity suffereth long, and is kind; charity envieth not: So let's listen to the attributes of charity. Charity does not move in the spirit of envy. All these things are attributes that if you're walking like this, you are now walking in the pure love of Christ: being long-suffering, when you are short and you have no patience with another brother. If I see brothers like that, I'm like, I pray you got your stuff together, because man, eventually spotlight's going to be on you. That's why it says in Galatians 6:1.
 
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[26:07](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1567s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[26:14](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1574s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -108,14 +108,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - Considering thyself, lest thou also be tempted: Consider yourself. Some you gotta save with fear; there's some with compassion. You have to know how to meet out judgment and how to talk to one another, how to deal with each other. There's a time and place for everything. There's nothing wrong with being kind to people. No, it's not a weakness to be kind, respectful. All these things are the building blocks to building a nation, or to making you good leaders, knowing how to win the love of the people.
 
 
-**[1 Corinthians 13:5](/bible/1-corinthians/13#v5)**  *[[27:02](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1622s)]*
+**[1 Corinthians 13:5](/bible/1-corinthians/13#v5)**  *[[27:28](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1648s)]*
 
 > <sup>[5](/bible/1-corinthians/13#v5)</sup> Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;
 
 - Seeketh not her own: It's not self-will; it's not about yourself. It's about also those that seek learning. And in teaching, sometimes you learn to be patient with certain people, certain spirits. There's certain spirits that's new to the body, that's young; they're not figuring out life. And then you got other people that you guys know, you've been around too long, you should know better at this point. You have to know how to meet out judgment.
 
 
-**[1 Peter 1:22-23](/bible/1-peter/1#v22)**  *[[27:57](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1677s)]*
+**[1 Peter 1:22-23](/bible/1-peter/1#v22)**  *[[28:32](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=1712s)]*
 
 > <sup>[22](/bible/1-peter/1#v22)</sup> Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently:
 
@@ -132,7 +132,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - Being born again, not of corruptible seed, but of incorruptible, by the word of God, which liveth and abideth for ever: Corruptible seed is going to produce a corruptible man. And how you know it's incorruptible? By the word of God. You know it's incorruptible if you are applying the word of God. So if the essence of who you are is corrupted, every fruit and everything you bring to the table is corrupted. There's no good thing could come out of you. Always believe what you see, forget what people say. Which liveth and abideth forever: his word will stand true.
 
 
-**[John 13:29-38](/bible/john/13#v29)**  *[[33:36](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2016s)]*
+**[John 13:29-38](/bible/john/13#v29)**  *[[34:08](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2048s)]*
 
 > <sup>[29](/bible/john/13#v29)</sup> For some of them thought, because Judas had the bag, that Jesus had said unto him, Buy those things that we have need of against the feast; or, that he should give something to the poor.
 >
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - Verily, verily, I say unto thee, The cock shall not crow, till thou hast denied me thrice: He said, truly, I'm gonna tell you, Peter, the won't crow until you deny me three times. That's how much time you gonna deny me, Peter. But it sounded good. He said little children: now he's as a father, he's trying to instruct him, and here you go with something else, Peter. Just learn how to love each other.
 
 
-**[John 13:11-12](/bible/john/13#v11)**  *[[42:42](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2562s)]*
+**[John 13:11-12](/bible/john/13#v11)**  *[[43:20](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2600s)]*
 
 > <sup>[11](/bible/john/13#v11)</sup> For he knew who should betray him; therefore said he, Ye are not all clean.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - So after he had washed their feet: Look what he says after he washed their feet: one of the same ones that's going to give him up. Listen, man, don't play with God in Christ. I'm telling you, they are the master chess players. You think you smart? You just set yourself up for a greater fall. This is his game; this is his chess board; you're his pawn. What makes you think that you're gonna win this? He's looking at Judas, washing his feet: you think I don't know what you're gonna do?
 
 
-**[John 13:21-27](/bible/john/13#v21)**  *[[44:15](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2655s)]*
+**[John 13:21-27](/bible/john/13#v21)**  *[[44:49](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2689s)]*
 
 > <sup>[21](/bible/john/13#v21)</sup> When Jesus had thus said, he was troubled in spirit, and testified, and said, Verily, verily, I say unto you, that one of you shall betray me.
 >
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - That thou doest, do quickly: He said, yeah, what you got to do, go do quickly. Now mind you, Judas know what he's doing, Christ know what he's doing, and now Peter knows what he's doing.
 
 
-**[John 13:33-38](/bible/john/13#v33)**  *[[45:51](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2751s)]*
+**[John 13:33-38](/bible/john/13#v33)**  *[[46:50](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=2810s)]*
 
 > <sup>[33](/bible/john/13#v33)</sup> Little children, yet a little while I am with you. Ye shall seek me: and as I said unto the Jews, Whither I go, ye cannot come; so now I say to you.
 >
@@ -259,7 +259,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - Strengthen thy brethren: It's imperative for us. You would not see this congregation where it's right now if there was not unity amongst leadership. We all have to be saying the same thing, teaching the same thing, not fake and deceit and evil, not an unrighteous mentality of how we deal with each other, conspiring hatred. Not of God.
 
 
-**[1 John 4:20-21](/bible/1-john/4#v20)**  *[[52:11](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3131s)]*
+**[1 John 4:20-21](/bible/1-john/4#v20)**  *[[53:14](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3194s)]*
 
 > <sup>[20](/bible/1-john/4#v20)</sup> If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?
 
@@ -270,14 +270,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - He who loveth God love his brother also: That's simple; that's very straightforward.
 
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[53:24](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3204s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[53:48](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3228s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
 - Beloved, believe not every spirit, but try the spirits whether they are of God: So in the same chapter it says, beloved, believe not every spirit. So you're gonna have spirits that's gonna come around you. It doesn't mean to believe everyone because they got fringes on, but you've got to try the spirit to see if they're about this.
 
 
-**[1 John 4:17-18](/bible/1-john/4#v17)**  *[[54:15](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3255s)]*
+**[1 John 4:17-18](/bible/1-john/4#v17)**  *[[54:21](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3261s)]*
 
 > <sup>[17](/bible/1-john/4#v17)</sup> Herein is our love made perfect, that we may have boldness in the day of judgment: because as he is, so are we in this world.
 
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - But perfect love casteth out fear: When you have a true love for your brother, or true love for your wife, if situations arise, yet that love is going to cast out fear. Love is going to swallow fear up, because you think, that's my brother, I'm not going to let that happen. You're not even going to think about it. We all went out to camp together, we all come back together, or we all don't come back. Perfect love will cast out fear. You think Christ wasn't afraid when he's about to be crucified? His sweat was like blood.
 
 
-**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[56:23](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3383s)]*
+**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[57:22](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3442s)]*
 
 > <sup>[7](/bible/2-timothy/1#v7)</sup> For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.
 
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - And of a sound mind: And of a sound mind: a clear thinking mind.
 
 
-**[Luke 22:42-44](/bible/luke/22#v42)**  *[[58:22](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3502s)]*
+**[Luke 22:42-44](/bible/luke/22#v42)**  *[[59:13](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3553s)]*
 
 > <sup>[42](/bible/luke/22#v42)</sup> Saying, Father, if thou be willing, remove this cup from me: nevertheless not my will, but thine, be done.
 
@@ -320,9 +320,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - And his sweat was as it were great drops of blood: His sweat was like it was blood. He was stressed. He was afraid to die, but not afraid to do the will of God. Nevertheless, it is what it is. So we out there and we're in camp and we got perfect love for each other: yo, we rolling together, we're going to figure this out together. That only comes from unfeigned love that you have to grow within you. No man can give you that. You got to believe these words and live these words and meditate upon these words, and know when that day come that you're going to react a certain way because you truly believe. You got to believe that if they take my life, I lose my life, I gain my life. I'll leave this earth, but I'm going to be rewarded. Only real love of God and real love of the brethren can bring that about. That perfect love: this is the charity, this is a sincere charity that is going to make you right with God. And guess what, if it's not in me or any one of us, it's okay. God is going to try to see if it is. You're going to find out who you are; he's going to bring it to your attention too.
 
 
-*[[1:02:20](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3740s)]* I'm gonna tell you a simple way you know. Brothers ask who's coming to new moon; people ain't coming. If you can't come to the new moon and you don't have a desire to be at the new moon to be around believers, that doesn't make sense. It says prefer one another. This is a teaching environment, but a feast environment is different: that's when you talk to brothers. Brothers and sisters don't understand me? They only see you, then how could they understand you? They don't know nothing about you. You just show up with your bible, sit there, right after class you bounce, but you want good report. You have to establish these relationships.
+*[[1:02:22](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3742s)]* I'm gonna tell you a simple way you know. Brothers ask who's coming to new moon; people ain't coming. If you can't come to the new moon and you don't have a desire to be at the new moon to be around believers, that doesn't make sense. It says prefer one another. This is a teaching environment, but a feast environment is different: that's when you talk to brothers. Brothers and sisters don't understand me? They only see you, then how could they understand you? They don't know nothing about you. You just show up with your bible, sit there, right after class you bounce, but you want good report. You have to establish these relationships.
 
-**[1 John 4:18-19](/bible/1-john/4#v18)**  *[[1:03:40](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3820s)]*
+**[1 John 4:18-19](/bible/1-john/4#v18)**  *[[1:04:10](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3850s)]*
 
 > <sup>[18](/bible/1-john/4#v18)</sup> There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.
 
@@ -333,18 +333,18 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - We love him, because he first loved us: So it's reciprocal. He loved us, so we love him back. I think it's a fair trade-off. He died to give us life; little we could do is love him back. And the way he says and love me is you gotta love your brother. That's how they gonna know you're my disciples.
 
 
-*[[1:05:23](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3923s)]* Don't believe all spirits. Trust me, don't believe all spirits. So what is it trying to tell you? You got people among you that ain't real.
+*[[1:05:37](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3937s)]* Don't believe all spirits. Trust me, don't believe all spirits. So what is it trying to tell you? You got people among you that ain't real.
 
-**[Acts 19:28](/bible/acts/19#v28)**  *[[1:06:24](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3984s)]*
+**[Acts 19:28](/bible/acts/19#v28)**  *[[1:06:38](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=3998s)]*
 
 > <sup>[28](/bible/acts/19#v28)</sup> And when they heard these sayings, they were full of wrath, and cried out, saying, Great is Diana of the Ephesians.
 
 - Great is Diana of the Ephesians: So Paul was out teaching, destroying that pagan god worship of Diana.
 
 
-*[[1:08:52](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4132s)]* Those things make for good history, good relationships, good things that build bonds, when you go to war and everybody got each other back and you come out of them. Brothers, make history your life. Go to war. You able-bodied men don't go to war, I feel bad for you, because when we come back to talk about history and talk about the wars that we fought, you want to be like, I was there.
+*[[1:09:29](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4169s)]* Those things make for good history, good relationships, good things that build bonds, when you go to war and everybody got each other back and you come out of them. Brothers, make history your life. Go to war. You able-bodied men don't go to war, I feel bad for you, because when we come back to talk about history and talk about the wars that we fought, you want to be like, I was there.
 
-**[Acts 19:29-30](/bible/acts/19#v29)**  *[[1:10:23](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4223s)]*
+**[Acts 19:29-30](/bible/acts/19#v29)**  *[[1:10:50](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4250s)]*
 
 > <sup>[29](/bible/acts/19#v29)</sup> And the whole city was filled with confusion: and having caught Gaius and Aristarchus, men of Macedonia, Paul’s companions in travel, they rushed with one accord into the theatre.
 
@@ -357,7 +357,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - The disciples suffered him not: So you understand the confusion of wrath that was going on, and they snatched these two men. Paul wasn't running from it; he was running into the theater. They had to stop Paul from going in there, outnumbered. Why? These are the men he was rolling with. That's that perfect love that cast out fear. You're only going to do that if you all speak the same thing, believe the same thing, unfeigned love. Paul was no joke; he was gonna go up in here. The men had to stop him. That's perfect love.
 
 
-**[Acts 5:40-42](/bible/acts/5#v40)**  *[[1:12:10](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4330s)]*
+**[Acts 5:40-42](/bible/acts/5#v40)**  *[[1:12:55](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4375s)]*
 
 > <sup>[40](/bible/acts/5#v40)</sup> And to him they agreed: and when they had called the apostles, and beaten them, they commanded that they should not speak in the name of Jesus, and let them go.
 
@@ -372,7 +372,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - And daily in the temple, and in every house, they ceased not to teach and preach Jesus Christ: They continue to do the work. But here's the thing: those men that were together, that was beaten for preaching the gospel, do you understand how it strengthened those relationships? That's why later on in life we see Peter: Peter went through what he went through, and he took it, because his faith was built, his faith grew. Imagine those relationships with those men, how they roll together after they suffer those afflictions. Tight. Let me tell you something: in that day for us, it don't matter, you can remove me or anybody, there'll be another man to do the same work. That's what we want to see: men with those kind of minds. There's gonna be a thousand men, ten thousand men that could do the same thing with the same zeal, better, stronger, more discipline. They'll be fighting a body, but they can't break the ideology of how we think.
 
 
-**[Acts 16:20-25](/bible/acts/16#v20)**  *[[1:14:50](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4490s)]*
+**[Acts 16:20-25](/bible/acts/16#v20)**  *[[1:15:46](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4546s)]*
 
 > <sup>[20](/bible/acts/16#v20)</sup> And brought them to the magistrates, saying, These men, being Jews, do exceedingly trouble our city,
 >
@@ -389,16 +389,16 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 - And at midnight Paul and Silas prayed, and sang praises unto God: So these men got stripped and beaten. Now they locked up, sitting there, bruised up, stripped down out their clothes, and Paul and Silas, their relationship was like this. Together they began to praise God, sitting in jail together. Nobody ran and left the other one. Both took their lumps together, and they sang praises to God. That love they have for the Lord, to sit there and praise God, glorified God after going through that type, they move together. That's that unfeigned love. Negroes having today on some ghetto foolishness; how much more in righteousness, these men moving together.
 
 
-*[[1:19:18](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4758s)]* Back to the point: this history of going to war and building this, that's what builds relationships. These are the foundations of making a nation grow. I pray that you're receiving something from it, but this is what makes it work. We are honored to be part of this. At least I'm honored to be part of this and be numbered amongst you men, to see this happen, to see what's being built here. And for your sisters that's put in your bricks, all praises. Continue this fight; don't give up.
+*[[1:20:05](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4805s)]* Back to the point: this history of going to war and building this, that's what builds relationships. These are the foundations of making a nation grow. I pray that you're receiving something from it, but this is what makes it work. We are honored to be part of this. At least I'm honored to be part of this and be numbered amongst you men, to see this happen, to see what's being built here. And for your sisters that's put in your bricks, all praises. Continue this fight; don't give up.
 
-**[Acts 15:22](/bible/acts/15#v22)**  *[[1:20:12](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4812s)]*
+**[Acts 15:22](/bible/acts/15#v22)**  *[[1:20:55](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4855s)]*
 
 > <sup>[22](/bible/acts/15#v22)</sup> Then pleased it the apostles and elders, with the whole church, to send chosen men of their own company to Antioch with Paul and Barnabas; namely, Judas surnamed Barsabas, and Silas, chief men among the brethren:
 
 - Silas, chief men among the brethren: So the reason I want to read that, because Silas is one of the chief men. When you see travel, they take brothers who are more experienced going out. Not that you young men not going to have your time, but you take men that have a little more experience in it. Why? Because they have proven themselves over the time, and they prepared themselves for when these things pop off. You have a young man that has all these scriptures in them, but they don't have the experience, and when this stuff becomes real in their life, there's a lot for them to take in, and it may be hard for many of them. But as you grow and your faith grows and your spirit grows, you start handling things differently. But you never know until the situation happens.
 
 
-**[2 Corinthians 6:1-11](/bible/2-corinthians/6#v1)**  *[[1:22:39](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4959s)]*
+**[2 Corinthians 6:1-11](/bible/2-corinthians/6#v1)**  *[[1:22:36](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=4956s)]*
 
 > <sup>[1](/bible/2-corinthians/6#v1)</sup> We then, as workers together with him, beseech you also that ye receive not the grace of God in vain.
 >
@@ -437,7 +437,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "christ", "faith", "love", "sabbath"
 
 ## In Closing
 
-*[[1:25:42](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=5142s)]* With that I'm going to end right now. I pray that you all receive something from today's class. Meditate on scriptures, brothers and sisters. Make sure you're in sincerity, your charity is pure, unfeigned towards the brethren.
+*[[1:26:30](https://www.youtube.com/watch?v=i6nH4rrhoGc&t=5190s)]* With that I'm going to end right now. I pray that you all receive something from today's class. Meditate on scriptures, brothers and sisters. Make sure you're in sincerity, your charity is pure, unfeigned towards the brethren.
 
 ---
 

@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "the-law"]
 - As also in all his epistles: So verse 16 is the key that we want regarding the letters of Paul. The apostle Peter checked and read the writings of Paul. All right, let me show you the proof.
 
 
-**[Acts 21:18-21](/bible/acts/21#v18)**  *[[2:11](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=131s)]*
+**[Acts 21:18-21](/bible/acts/21#v18)**  *[[2:22](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=142s)]*
 
 > <sup>[18](/bible/acts/21#v18)</sup> And the day following Paul went in with us unto James; and all the elders were present.
 >
@@ -43,14 +43,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "the-law"]
 - and they are informed of thee, that thou teachest all the Jews which are among the Gentiles to forsake Moses: Now I want you to look at verse 21 real carefully. Now this was based upon Paul's letters.
 
 
-**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[3:20](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=200s)]*
+**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[3:32](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=212s)]*
 
 > <sup>[19](/bible/1-corinthians/7#v19)</sup> Circumcision is nothing, and uncircumcision is nothing, but the keeping of the commandments of God.
 
 - Circumcision is nothing, and uncircumcision is nothing: So there was a lot of confusion regarding Paul's writings, like Peter warned you. He said Paul wrote things hard to be understood, which they that are unlearned and unstable wrest. So I gave an example.
 
 
-**[Acts 21:21-24](/bible/acts/21#v21)**  *[[3:54](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=234s)]*
+**[Acts 21:21-24](/bible/acts/21#v21)**  *[[3:58](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=238s)]*
 
 > <sup>[21](/bible/acts/21#v21)</sup> And they are informed of thee, that thou teachest all the Jews which are among the Gentiles to forsake Moses, saying that they ought not to circumcise their children, neither to walk after the customs.
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "the-law"]
 > <sup>[24](/bible/acts/21#v24)</sup> Them take, and purify thyself with them, and be at charges with them, that they may shave their heads: and all may know that those things, whereof they were informed concerning thee, are nothing; but that thou thyself also walkest orderly, and keepest the law.
 
 
-**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[5:11](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=311s)]*
+**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[5:19](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=319s)]*
 
 > <sup>[16](/bible/2-peter/3#v16)</sup> As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "the-law"]
 - unto their own destruction: Why is it unto their own destruction? Because you're reading the Old Testament about, for example, circumcision. Then you read in the New Testament circumcision is nothing. Then you go, I don't got to get circumcised. Hey, forget that, Lord, praise. That's what it means, unto their own destruction, because now you've built a ministry on not keeping God's laws. I'll give another example.
 
 
-**[Romans 6:1-2](/bible/romans/6#v1)**  *[[7:45](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=465s)]*
+**[Romans 6:1-2](/bible/romans/6#v1)**  *[[7:59](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=479s)]*
 
 > <sup>[1](/bible/romans/6#v1)</sup> What shall we say then? Shall we continue in sin, that grace may abound?
 >
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "the-law"]
 - How shall we, that are dead to sin, live any longer therein?: They will use something like that and go, see, we're all dead to sin, so that means we can't sin because we are dead to sin. Stupid stuff like that.
 
 
-**[Romans 6:14](/bible/romans/6#v14)**  *[[8:25](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=505s)]*
+**[Romans 6:14](/bible/romans/6#v14)**  *[[8:32](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=512s)]*
 
 > <sup>[14](/bible/romans/6#v14)</sup> For sin shall not have dominion over you: for ye are not under the law, but under grace.
 
@@ -100,18 +100,18 @@ tags: ["IUIC in the ClassRoom", "deceit", "the-law"]
 - for ye are not under the law, but under grace: See, the law has done away with in Jesus. Forget the law. Just crumb the laws up and toss it in the ocean. Grace, grace, grace. And in these Christian societies, Christian churches, you got every homosexual, every whoremonger, every lesbian, every secret drug addict running up and down in there, pork eating, Christmas serving. Right now, yeah, they're going, today's Halloween. It's for the children. Why? Because these filthy lying Christians twist the letters of Paul like Peter warns you, like Peter warned you.
 
 
-**[Colossians 2:2](/bible/colossians/2#v2)**  *[[9:21](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=561s)]*
+**[Colossians 2:2](/bible/colossians/2#v2)**  *[[9:25](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=565s)]*
 
 > <sup>[2](/bible/colossians/2#v2)</sup> That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ;
 
 - That their hearts might be comforted: So he's writing to the Colossians. Many times Christians say, oh, Paul wrote to the Gentiles. Okay, meaning they'll assume that that means non-Israelites.
 
 
-*[[9:49](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=589s)]* And it's been the books that we bring out: we're not saying that these books have a hundred percent truth. The only thing 100% truth is the Bible. But in these other books there are certain things these, quote unquote, scholars put together that makes reference to scripture, and we will use that to God's advantage.
+*[[9:55](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=595s)]* And it's been the books that we bring out: we're not saying that these books have a hundred percent truth. The only thing 100% truth is the Bible. But in these other books there are certain things these, quote unquote, scholars put together that makes reference to scripture, and we will use that to God's advantage.
 
 <div class="reading">
 
-Reading from A book he had brought out (title not given clearly on air)  *[[11:20](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=680s)]*
+Reading from A book he had brought out (title not given clearly on air)  *[[11:15](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=675s)]*
 
 > This necessitated a further horrible assumption, that the Almighty had withdrawn the promises which he sealed with an oath from the descendants of Jacob
 
@@ -152,7 +152,7 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 </div>
 
 
-**[Colossians 2:2](/bible/colossians/2#v2)**  *[[16:35](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=995s)]*
+**[Colossians 2:2](/bible/colossians/2#v2)**  *[[16:55](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1015s)]*
 
 > <sup>[2](/bible/colossians/2#v2)</sup> That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ;
 
@@ -161,14 +161,14 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 - being knit together in love: So our hearts must be comforted, being knit together in love. And this is what we as a people have not learned. Our hearts are not knit together in love at all. Because this is what love is.
 
 
-**[2 John 1:6](/bible/2-john/1#v6)**  *[[17:05](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1025s)]*
+**[2 John 1:6](/bible/2-john/1#v6)**  *[[17:26](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1046s)]*
 
 > <sup>[6](/bible/2-john/1#v6)</sup> And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
 
 - And this is love, that we walk after his commandments: So our hearts are supposed to be knit together in love, in God's laws, in God's commandments. But that's not so today. We are knit together in evil, knit together in lies. In fact, you know what, we ain't even knit together at all. We are not unified as a people. We're the most divided race you can imagine or find on the planet earth.
 
 
-**[Colossians 2:2-3](/bible/colossians/2#v2)**  *[[17:58](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1078s)]*
+**[Colossians 2:2-3](/bible/colossians/2#v2)**  *[[18:02](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1082s)]*
 
 > <sup>[2](/bible/colossians/2#v2)</sup> That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ;
 
@@ -183,7 +183,7 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 - and of the Father, and of Christ; in whom are hid all the treasures of wisdom and knowledge: So the question is, what is the mystery of God and of the Father and of Christ, in whom are hid all the treasures of wisdom and knowledge? What is the great mystery? The great mystery, for example: you got to know from the Old Testament to the New what happened. You had a split in the nation of Israel, a scattering, okay, only to be identified by the curses recorded in Deuteronomy 28:15-68, which describes nothing but slavery and colonialism and loss of identity. Let me say it again: the curses of Deuteronomy 28:15 through 68 describe slavery, colonialism and a loss of identity. That's what the scholar had put together in that little book he put out. When we lost our identity, what happened? We became Gentiles: African-American, Haitian, Jamaican, Puerto Rican, Dominican, Mexican. Those are Gentile names. We are the Gentiles of the Bible that Paul went to.
 
 
-**[Daniel 7:22](/bible/daniel/7#v22)**  *[[19:57](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1197s)]*
+**[Daniel 7:22](/bible/daniel/7#v22)**  *[[20:12](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1212s)]*
 
 > <sup>[22](/bible/daniel/7#v22)</sup> Until the Ancient of days came, and judgment was given to the saints of the most High; and the time came that the saints possessed the kingdom.
 
@@ -192,14 +192,14 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 - and judgment was given to the saints of the most High: The judgment that's going to be given to the saints is power, spiritual power and glory. That's what it's talking about. Give me who the saints are, because right now there's a filthy Christian watching saying anybody's a saint, anybody could be a saint, Jesus. Oh, shut the hell up. I don't know what you're talking about.
 
 
-**[Psalms 148:14](/bible/psalms/148#v14)**  *[[20:39](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1239s)]*
+**[Psalms 148:14](/bible/psalms/148#v14)**  *[[20:43](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1243s)]*
 
 > <sup>[14](/bible/psalms/148#v14)</sup> He also exalteth the horn of his people, the praise of all his saints; even of the children of Israel, a people near unto him. Praise ye the Lord.
 
 - even of the children of Israel, a people near unto him: So the saints are only the children of Israel. The saints are not, Moabites, Ishmaelites, Philistines or Jebusites. Those are not the saints.
 
 
-**[Daniel 7:22-28](/bible/daniel/7#v22)**  *[[21:03](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1263s)]*
+**[Daniel 7:22-28](/bible/daniel/7#v22)**  *[[21:10](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1270s)]*
 
 > <sup>[22](/bible/daniel/7#v22)</sup> Until the Ancient of days came, and judgment was given to the saints of the most High; and the time came that the saints possessed the kingdom.
 
@@ -250,7 +250,7 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 - Hitherto is the end of the matter: Meaning that's what the whole plan and mystery of God is about. That's the mystery of God right there. That's his plan. Although we were destroyed as a people, we gonna get judged by God given power and worldwide dominion. That's the mystery that no church want to talk about. Oh, we're included with this. Oh no, you're not, my man. You're not included with Israel.
 
 
-**[Colossians 2:3-5](/bible/colossians/2#v3)**  *[[27:26](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1646s)]*
+**[Colossians 2:3-5](/bible/colossians/2#v3)**  *[[27:30](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1650s)]*
 
 > <sup>[3](/bible/colossians/2#v3)</sup> In whom are hid all the treasures of wisdom and knowledge.
 >
@@ -263,14 +263,14 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 - joying and beholding your order: I love that part right there. When Paul and the apostles were establishing the churches, they had set up order. They set up order. It wasn't no everybody's the same, everybody's equal, that garbage of democracy.
 
 
-**[Titus 1:5](/bible/titus/1#v5)**  *[[28:17](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1697s)]*
+**[Titus 1:5](/bible/titus/1#v5)**  *[[28:32](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1712s)]*
 
 > <sup>[5](/bible/titus/1#v5)</sup> For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:
 
 - that thou shouldest set in order the things that are wanting: So that was Titus's job, to set in order the things that are lacking. You see problems in the community, set it in order. Set men in order that can lead and instruct and give solutions. That's what they did back then, that's what we're doing today.
 
 
-**[Colossians 2:5-7](/bible/colossians/2#v5)**  *[[28:53](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1733s)]*
+**[Colossians 2:5-7](/bible/colossians/2#v5)**  *[[28:58](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1738s)]*
 
 > <sup>[5](/bible/colossians/2#v5)</sup> For though I be absent in the flesh, yet am I with you in the spirit, joying and beholding your order, and the stedfastness of your faith in Christ.
 
@@ -285,21 +285,21 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 - Rooted and built up in him: To be rooted and built up in him means we gotta start to study. And we can tell which brothers and sisters study. We hear about y'all with your conversation. We know who's studying, who don't study.
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[30:02](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1802s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[30:13](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1813s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
 - rightly dividing the word of truth: Rightfully dividing the word of truth, meaning what you've learned: to put precept upon precept, here a little and there a little. That's what you learn to do.
 
 
-**[Colossians 2:7](/bible/colossians/2#v7)**  *[[30:33](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1833s)]*
+**[Colossians 2:7](/bible/colossians/2#v7)**  *[[30:39](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1839s)]*
 
 > <sup>[7](/bible/colossians/2#v7)</sup> Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving.
 
 - and stablished in the faith, as ye have been taught: You know it's only black people that say you don't need nobody to teach you, the spirit will come down and show you. Really? Only black people. That's why we're on the bottom of society, noted as the dumbest race on earth. No, you don't need to learn, so the spirit's gonna come on. Really?
 
 
-**[Acts 8:30-31](/bible/acts/8#v30)**  *[[30:54](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1854s)]*
+**[Acts 8:30-31](/bible/acts/8#v30)**  *[[31:15](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1875s)]*
 
 > <sup>[30](/bible/acts/8#v30)</sup> And Philip ran thither to him, and heard him read the prophet Esaias, and said, Understandest thou what thou readest?
 
@@ -310,7 +310,7 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 - How can I, except some man should guide me?: Except some man should guide me. That's why in Colossians 2 and verse 7 it says established in the faith as ye have been taught. Only the ignorant Negro says you don't need nobody to teach you, the spirit gonna come on you. Only dumb black people say stuff like that.
 
 
-**[Colossians 2:7-8](/bible/colossians/2#v7)**  *[[32:08](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1928s)]*
+**[Colossians 2:7-8](/bible/colossians/2#v7)**  *[[32:13](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1933s)]*
 
 > <sup>[7](/bible/colossians/2#v7)</sup> Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving.
 
@@ -325,7 +325,7 @@ Reading from A book he had brought out (title not given clearly on air)  *[[11:2
 
 <div class="reading">
 
-Reading from The definition of rudiment, put on the screen  *[[33:15](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=1995s)]*
+Reading from The definition of rudiment, put on the screen  *[[33:37](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2017s)]*
 
 > The first principles of a subject.
 
@@ -334,14 +334,14 @@ Reading from The definition of rudiment, put on the screen  *[[33:15](https://ww
 </div>
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[33:56](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2036s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[34:00](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2040s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
 - after the tradition of men: Let me show the tradition of men. Matthew 15, just for example. I'm giving you an example. And it's good to know the historical background behind the writings of Paul, what was happening regarding tradition.
 
 
-**[Matthew 15:1-6](/bible/matthew/15#v1)**  *[[34:09](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2049s)]*
+**[Matthew 15:1-6](/bible/matthew/15#v1)**  *[[34:27](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2067s)]*
 
 > <sup>[1](/bible/matthew/15#v1)</sup> Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying,
 >
@@ -372,7 +372,7 @@ Reading from The definition of rudiment, put on the screen  *[[33:15](https://ww
 
 <div class="reading">
 
-Reading from What is emancipation, put on the screen  *[[37:33](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2253s)]*
+Reading from What is emancipation, put on the screen  *[[37:36](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2256s)]*
 
 > Emancipation is a legal process that gives a teenager who is 16 or 17 legal independence from their parents or guardians. Emancipation can be an important legal tool for certain teenagers, but you should give it careful thought before moving ahead.
 
@@ -381,9 +381,9 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 </div>
 
 
-*[[38:09](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2289s)]* **Honor your father and mother** — And I want to say this regarding honor your father and mother. Some of y'all in here are mulattos. You know, mulattos, half breeds. You know, I'm just messing with you. And you ask, well, what about my mama? She's an Edomite. The law doesn't say honor your father and mother except if they're Esau. That stipulation is not there. I'ma tell y'all straight: you still gotta honor them. Ruth the Moabite still had to be honored. She was the great-great-grandmother of Solomon. I don't know if it's the great-great-grandmother, but I know she's in that line somewhere, so don't quote me on that; y'all could look it up. So she still had to be honored. So those of you with Edomite mothers, you still have to honor them. You cannot disrespect them: Mama, you're the devil. Don't do that. Y'all keep that in mind.
+*[[38:10](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2290s)]* **Honor your father and mother** — And I want to say this regarding honor your father and mother. Some of y'all in here are mulattos. You know, mulattos, half breeds. You know, I'm just messing with you. And you ask, well, what about my mama? She's an Edomite. The law doesn't say honor your father and mother except if they're Esau. That stipulation is not there. I'ma tell y'all straight: you still gotta honor them. Ruth the Moabite still had to be honored. She was the great-great-grandmother of Solomon. I don't know if it's the great-great-grandmother, but I know she's in that line somewhere, so don't quote me on that; y'all could look it up. So she still had to be honored. So those of you with Edomite mothers, you still have to honor them. You cannot disrespect them: Mama, you're the devil. Don't do that. Y'all keep that in mind.
 
-**[Colossians 2:8-9](/bible/colossians/2#v8)**  *[[39:37](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2377s)]*
+**[Colossians 2:8-9](/bible/colossians/2#v8)**  *[[39:43](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2383s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -392,7 +392,7 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 > <sup>[9](/bible/colossians/2#v9)</sup> For in him dwelleth all the fulness of the Godhead bodily.
 
 
-**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[40:15](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2415s)]*
+**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[40:29](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2429s)]*
 
 > <sup>[2](/bible/isaiah/65#v2)</sup> I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts;
 
@@ -401,7 +401,7 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 - which walketh in a way that was not good, after their own thoughts: See that? That's what Colossians 2:8 is saying. Our people are so rebellious, we walk after our own thoughts. That's why we're the most disunified race on the earth. We are taught to be self-centered: me, me, me; you do you, I do me. We're not united at all. We don't work as a collective at all. Okay, this is why we are downtrodden. We make up religions based upon what we think. God isn't against homosexuality: we make stuff up like that. There's a church in Atlanta that worships Beyoncé. You see that? I bet it's mostly black. Oh yeah, black women. Walk after your own thoughts. And it says you walk in a way that was not good after your own thoughts.
 
 
-**[Colossians 2:9-10](/bible/colossians/2#v9)**  *[[41:42](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2502s)]*
+**[Colossians 2:9-10](/bible/colossians/2#v9)**  *[[41:46](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2506s)]*
 
 > <sup>[9](/bible/colossians/2#v9)</sup> For in him dwelleth all the fulness of the Godhead bodily.
 
@@ -412,14 +412,14 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 - And ye are complete in him: It said it dwelleth in him, the fullness of the Godhead bodily, and we are complete in him when we walk in Christ, keep those commandments. In Christ we are complete by doing that.
 
 
-**[Isaiah 55:4](/bible/isaiah/55#v4)**  *[[42:24](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2544s)]*
+**[Isaiah 55:4](/bible/isaiah/55#v4)**  *[[42:43](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2563s)]*
 
 > <sup>[4](/bible/isaiah/55#v4)</sup> Behold, I have given him for a witness to the people, a leader and commander to the people.
 
 - a leader and commander to the people: So Christ is the witness, he's the commander and the leader, right? That's why when it calls him the chief cornerstone, that means he's the commander, he's the chief leader, he's the King.
 
 
-**[Colossians 2:11](/bible/colossians/2#v11)**  *[[43:05](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2585s)]*
+**[Colossians 2:11](/bible/colossians/2#v11)**  *[[43:11](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2591s)]*
 
 > <sup>[11](/bible/colossians/2#v11)</sup> In whom also ye are circumcised with the circumcision made without hands, in putting off the body of the sins of the flesh by the circumcision of Christ:
 
@@ -428,7 +428,7 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 - in putting off the body of the sins of the flesh by the circumcision of Christ: So what does that mean? I don't want to get too graphic. Paul is explaining you got to take off the sin. Here's an example in the Old Testament.
 
 
-**[Deuteronomy 10:16-17](/bible/deuteronomy/10#v16)**  *[[43:58](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2638s)]*
+**[Deuteronomy 10:16-17](/bible/deuteronomy/10#v16)**  *[[44:08](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2648s)]*
 
 > <sup>[16](/bible/deuteronomy/10#v16)</sup> Circumcise therefore the foreskin of your heart, and be no more stiffnecked.
 
@@ -450,7 +450,7 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 - by the circumcision of Christ: So when you're in Christ, we gotta have that spiritual circumcision, cutting off from our minds lying, stealing, murder, dishonor, disrespect, adultery, things like that, worshipping other god. You can't just fall into grace. It don't work like that. I don't care what Creflo told y'all.
 
 
-**[1 Corinthians 7:18-19](/bible/1-corinthians/7#v18)**  *[[45:33](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2733s)]*
+**[1 Corinthians 7:18-19](/bible/1-corinthians/7#v18)**  *[[45:51](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2751s)]*
 
 > <sup>[18](/bible/1-corinthians/7#v18)</sup> Is any man called being circumcised? let him not become uncircumcised. Is any called in uncircumcision? let him not be circumcised.
 
@@ -473,7 +473,7 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 - but the keeping of the commandments of God: The point of circumcision and uncircumcision is keeping the commandments. But if you circumcised, why aren't you keeping the commandments? No, them circumcised Israelites were the same ones that said crucify him, crucify him, and let his blood be on us. The same circumcised Israelites are the ones that said you ain't gotta honor your father and mother because of the traditions we made up. Dumb dudes, as wicked as hell. They was wicked. I'm showing about these circumcised Israelites that was brought up in the law.
 
 
-**[Matthew 23:1-3](/bible/matthew/23#v1)**  *[[49:10](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2950s)]*
+**[Matthew 23:1-3](/bible/matthew/23#v1)**  *[[49:23](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2963s)]*
 
 > <sup>[1](/bible/matthew/23#v1)</sup> Then spake Jesus to the multitude, and to his disciples,
 >
@@ -488,7 +488,7 @@ Reading from What is emancipation, put on the screen  *[[37:33](https://www.yout
 - but do not ye after their works: for they say, and do not: See that? They're hypocrites. They'll tell you to do something, but they themselves won't do it.
 
 
-**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[49:56](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=2996s)]*
+**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[50:03](https://www.youtube.com/watch?v=vO-ONHxWBMc&t=3003s)]*
 
 > <sup>[19](/bible/1-corinthians/7#v19)</sup> Circumcision is nothing, and uncircumcision is nothing, but the keeping of the commandments of God.
 

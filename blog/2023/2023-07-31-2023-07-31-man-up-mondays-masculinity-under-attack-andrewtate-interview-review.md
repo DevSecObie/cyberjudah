@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 
 ## Scriptures Opened
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[18:06](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1086s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[18:51](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1131s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -35,7 +35,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - If the woman is over the man, her head must be Satan. The head of that operation a hundred percent of the time is the damn devil.
 
 
-**[Wisdom of Solomon 9:1](/bible/wisdom-of-solomon/9#v1)**  *[[22:24](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1344s)]*
+**[Wisdom of Solomon 9:1](/bible/wisdom-of-solomon/9#v1)**  *[[23:02](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1382s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/9#v1)</sup> O God of my fathers, and Lord of mercy, who hast made all things with thy word,
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     Order the world according to equity and righteousness, and execute judgment with an upright heart.
 
 
-**[Proverbs 8:1](/bible/proverbs/8#v1)**  *[[25:05](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1505s)]*
+**[Proverbs 8:1](/bible/proverbs/8#v1)**  *[[25:51](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1551s)]*
 
 > <sup>[1](/bible/proverbs/8#v1)</sup> Doth not wisdom cry? and understanding put forth her voice?
 
@@ -65,14 +65,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     Unto you, O men, I call; and my voice is to the sons of man.
 
 
-**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[26:59](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1619s)]*
+**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[27:20](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1640s)]*
 
 > <sup>[31](/bible/ezekiel/34#v31)</sup> And ye my flock, the flock of my pasture, are men, and I am your God, saith the Lord God.
 
 - The flock of his pasture are men; that's who the Lord deals directly with, and Satan knows that.
 
 
-**[2 Esdras 10:33](/bible/2-esdras/10#v33)**  *[[26:59](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1619s)]*
+**[2 Esdras 10:33](/bible/2-esdras/10#v33)**  *[[27:59](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1679s)]*
 
 > <sup>[33](/bible/2-esdras/10#v33)</sup> And he said unto me, Stand up manfully, and I will advise thee.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - Then the Lord will advise us according to his wisdom.
 
 
-**[2 Esdras 14:14](/bible/2-esdras/14#v14)**  *[[29:06](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1746s)]*
+**[2 Esdras 14:14](/bible/2-esdras/14#v14)**  *[[29:34](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1774s)]*
 
 > <sup>[14](/bible/2-esdras/14#v14)</sup> Let go from thee mortal thoughts, cast away the burdens of man, put off now the weak nature,
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - The world pushes mental health, therapy and feelings, but when you indulge your feelings and emotions as a man it's a hindrance and a distraction from the true matters at hand, which is your nation.
 
 
-**[2 Esdras 10:15](/bible/2-esdras/10#v15)**  *[[31:05](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1865s)]*
+**[2 Esdras 10:15](/bible/2-esdras/10#v15)**  *[[31:49](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=1909s)]*
 
 > <sup>[15](/bible/2-esdras/10#v15)</sup> Now therefore keep thy sorrow to thyself, and bear with a good courage that which hath befallen thee.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     We all mourn, and thou grievest for one son: selfish, and the agenda to emasculate the Israelite man, the biggest threat to American rulership.
 
 
-**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[34:49](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2089s)]*
+**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[35:33](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2133s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     For men shall be lovers of their own selves.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[36:35](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2195s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[36:41](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2201s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     His coming is after the working of Satan: a race of man doing Satan's bidding, that red hairy nation, Esau.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[46:42](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2802s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[46:58](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2818s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - The simplicity in Christ: God, Christ, man, woman; keep the commandments, set your house in order. Satan comes along and complicates things.
 
 
-**[Genesis 3:1](/bible/genesis/3#v1)**  *[[47:35](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2855s)]*
+**[Genesis 3:1](/bible/genesis/3#v1)**  *[[48:12](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=2892s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -179,16 +179,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     She took of the fruit and gave it to her husband, and he did not resist her: that's how we lost immortality, paradise and dominion over the earth.
 
 
-**[Hosea 10:13](/bible/hosea/10#v13)**  *[[52:21](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3141s)]*
+**[Hosea 10:13](/bible/hosea/10#v13)**  *[[53:20](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3200s)]*
 
 > <sup>[13](/bible/hosea/10#v13)</sup> Ye have plowed wickedness, ye have reaped iniquity; ye have eaten the fruit of lies: because thou didst trust in thy way, in the multitude of thy mighty men.
 
 - The fruit is the fruit of lies: if you eat of their fruit, believe their false doctrine and idolatry, you die. Satan lied, because that's how he has power on earth: through death.
 
 
-*[[57:12](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3432s)]* **In The News: Andrew Tate: the people in charge can only implement their plans if they remove the warrior spirit from every man on the planet** — The real threat is the Israelite man, and Nahum 3:13 shows what they've accomplished with our men.
+*[[58:11](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3491s)]* **In The News: Andrew Tate: the people in charge can only implement their plans if they remove the warrior spirit from every man on the planet** — The real threat is the Israelite man, and Nahum 3:13 shows what they've accomplished with our men.
 
-**[Nahum 3:13](/bible/nahum/3#v13)**  *[[58:03](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3483s)]*
+**[Nahum 3:13](/bible/nahum/3#v13)**  *[[59:29](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3569s)]*
 
 > <sup>[13](/bible/nahum/3#v13)</sup> Behold, thy people in the midst of thee are women: the gates of thy land shall be set wide open unto thine enemies: the fire shall devour thy bars.
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - The Berean Standard Bible: "they are like women." Our men today wear fingernail polish, skirts and tight-ass pants. You can barely tell a damn difference.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:05:18](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3918s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:06:00](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=3960s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -214,7 +214,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 
 *[[1:08:19](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4099s)]* **In The News: Porn agenda, part one: Tate on the powers that be wanting the male populace as docile as possible, and the slave mind** — Propaganda has pushed porn as healthy, and it cuts short the desire driven by masculinity to go out, compete and be the best version of yourself.
 
-**[Sirach 33:27](/bible/sirach/33#v27)**  *[[1:09:48](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4188s)]*
+**[Sirach 33:27](/bible/sirach/33#v27)**  *[[1:11:28](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4288s)]*
 
 > <sup>[27](/bible/sirach/33#v27)</sup> Send him to labour, that he be not idle; for idleness teacheth much evil.
 
@@ -223,9 +223,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - Idleness teacheth much evil: the Devil's playground. You can't watch porn while rebuilding an engine or building a house.
 
 
-*[[1:11:43](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4303s)]* **In The News: Porn agenda, part two: the devil or the Matrix will fill your life with temptations and easy ways out, and men lack the fortitude to say "I'm better than that"** — Tate holds men accountable, but the only way to resist is through God: put on the whole armor of God.
+*[[1:12:07](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4327s)]* **In The News: Porn agenda, part two: the devil or the Matrix will fill your life with temptations and easy ways out, and men lack the fortitude to say "I'm better than that"** — Tate holds men accountable, but the only way to resist is through God: put on the whole armor of God.
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:12:52](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4372s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:13:29](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4409s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - Time you could devote to learning trades for the betterment of your people, you spend jacking off. Esau knows these things.
 
 
-**[Ephesians 6:11](/bible/ephesians/6#v11)**  *[[1:20:24](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4824s)]*
+**[Ephesians 6:11](/bible/ephesians/6#v11)**  *[[1:22:01](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4921s)]*
 
 > <sup>[11](/bible/ephesians/6#v11)</sup> Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.
 
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - The only way to stand against the wiles of the devil is to put on the whole armor of God.
 
 
-**[Wisdom of Solomon 8:1](/bible/wisdom-of-solomon/8#v1)**  *[[1:22:22](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4942s)]*
+**[Wisdom of Solomon 8:1](/bible/wisdom-of-solomon/8#v1)**  *[[1:22:45](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=4965s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/8#v1)</sup> Wisdom reacheth from one end to another mightily: and sweetly doth she order all things.
 
@@ -262,9 +262,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     She teacheth temperance and prudence, justice and fortitude.
 
 
-*[[1:27:15](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=5235s)]* **In The News: How my father raised me: Tate's father predicted the gay people would come for your children, raised him with accountability and discipline, and raised the brothers to be warriors** — The woman can't raise a man because she has no accountability, and there's been an agenda for a long time to exterminate the father from the household.
+*[[1:27:30](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=5250s)]* **In The News: How my father raised me: Tate's father predicted the gay people would come for your children, raised him with accountability and discipline, and raised the brothers to be warriors** — The woman can't raise a man because she has no accountability, and there's been an agenda for a long time to exterminate the father from the household.
 
-**[Wisdom of Solomon 3:11](/bible/wisdom-of-solomon/3#v11)**  *[[1:31:13](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=5473s)]*
+**[Wisdom of Solomon 3:11](/bible/wisdom-of-solomon/3#v11)**  *[[1:32:07](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=5527s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/3#v11)</sup> For whoso despiseth wisdom and nurture, he is miserable, and their hope is vain, their labours unfruitful, and their works unprofitable:
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     Their wives are foolish, and their children wicked.
 
 
-**[Sirach 30:3](/bible/sirach/30#v3)**  *[[1:36:00](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=5760s)]*
+**[Sirach 30:3](/bible/sirach/30#v3)**  *[[1:37:03](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=5823s)]*
 
 > <sup>[3](/bible/sirach/30#v3)</sup> He that teacheth his son grieveth the enemy: and before his friends he shall rejoice of him.
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 
 *[[1:42:37](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6157s)]* **In The News: Candace Owens on what she saw in homosexual couples, and how it bleeds into pornography and the classroom** — God set it up so a relationship has to be more than sex: you have to nourish and cherish your wife.
 
-**[Ephesians 5:28](/bible/ephesians/5#v28)**  *[[1:45:50](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6350s)]*
+**[Ephesians 5:28](/bible/ephesians/5#v28)**  *[[1:46:46](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6406s)]*
 
 > <sup>[28](/bible/ephesians/5#v28)</sup> So ought men to love their wives as their own bodies. He that loveth his wife loveth himself.
 
@@ -313,7 +313,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - Nourish and cherish her: feed her spirit, encourage her, tap into her potential as a woman, lead her. That requires a relationship, work and time.
 
 
-**[Romans 1:26](/bible/romans/1#v26)**  *[[1:47:43](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6463s)]*
+**[Romans 1:26](/bible/romans/1#v26)**  *[[1:49:15](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6555s)]*
 
 > <sup>[26](/bible/romans/1#v26)</sup> For this cause God gave them up unto vile affections: for even their women did change the natural use into that which is against nature:
 
@@ -330,34 +330,34 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     Men with men working that which is unseemly, and receiving in themselves that recompence of their error which was meet.
 
 
-*[[1:51:35](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6695s)]* **In The News: Tate: they're teaching men to act out their feelings, emotional incontinence, so they're easier to control** — He that hath no rule over his own spirit is like a city broken down and without walls.
+*[[1:51:58](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6718s)]* **In The News: Tate: they're teaching men to act out their feelings, emotional incontinence, so they're easier to control** — He that hath no rule over his own spirit is like a city broken down and without walls.
 
-**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[1:53:00](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6780s)]*
+**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[1:53:18](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6798s)]*
 
 > <sup>[28](/bible/proverbs/25#v28)</sup> He that hath no rule over his own spirit is like a city that is broken down, and without walls.
 
 - A man with emotional incontinence is like a city broken down and without walls: no fortification, no guard, no discipline, so he's able to be controlled.
 
 
-**[Proverbs 16:32](/bible/proverbs/16#v32)**  *[[1:53:54](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6834s)]*
+**[Proverbs 16:32](/bible/proverbs/16#v32)**  *[[1:54:05](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6845s)]*
 
 > <sup>[32](/bible/proverbs/16#v32)</sup> He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.
 
 - He that is slow to anger is better than the mighty: mental toughness over physical toughness. If you rule your spirit you're mightier than him that taketh a city, and the enemy cannot control you.
 
 
-*[[1:55:41](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6941s)]* **In The News: Owens: women want a masculine man, and she broke up with a boyfriend who was "just such a flower"** — That's nature, biology: the woman was made to be the ultimate support system of the leader, the neck to the head.
+*[[1:56:10](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=6970s)]* **In The News: Owens: women want a masculine man, and she broke up with a boyfriend who was "just such a flower"** — That's nature, biology: the woman was made to be the ultimate support system of the leader, the neck to the head.
 
-*[[1:59:20](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7160s)]* **In The News: The hypocrisy of feminism: when things get hard, people look for traditional masculinity to protect them** — When the power shuts off and there's a lack of bread, they're going to look to that man.
+*[[1:59:53](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7193s)]* **In The News: The hypocrisy of feminism: when things get hard, people look for traditional masculinity to protect them** — When the power shuts off and there's a lack of bread, they're going to look to that man.
 
-**[Isaiah 32:2](/bible/isaiah/32#v2)**  *[[2:00:57](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7257s)]*
+**[Isaiah 32:2](/bible/isaiah/32#v2)**  *[[2:01:22](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7282s)]*
 
 > <sup>[2](/bible/isaiah/32#v2)</sup> And a man shall be as an hiding place from the wind, and a covert from the tempest; as rivers of water in a dry place, as the shadow of a great rock in a weary land.
 
 - When famine comes, the power shuts off and animals have to be hunted, the same feminists will scream for traditional masculinity: a man shall be as a hiding place from the wind. Satan has you thinking you don't need that man because he's giving you everything.
 
 
-*[[2:02:00](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7320s)]* **In The News: Women rule equals easy to deceive: with a matriarchy you can affect it with emotional arguments, and masculinity in a household makes it harder to psyop** — When the woman is in front, Satan is the head of the operation.
+*[[2:02:47](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7367s)]* **In The News: Women rule equals easy to deceive: with a matriarchy you can affect it with emotional arguments, and masculinity in a household makes it harder to psyop** — When the woman is in front, Satan is the head of the operation.
 
 **[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[2:04:33](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7473s)]*
 
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - A woman shall compass a man: that's the backsliding that gives the enemy full reign. All he has to do is play on her emotions.
 
 
-**[Psalms 82:5](/bible/psalms/82#v5)**  *[[2:05:33](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7533s)]*
+**[Psalms 82:5](/bible/psalms/82#v5)**  *[[2:05:53](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7553s)]*
 
 > <sup>[5](/bible/psalms/82#v5)</sup> They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.
 
@@ -381,16 +381,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
     I have said, Ye are gods.
 
 
-*[[2:06:33](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7593s)]* **In The News: Through women we fall: Tate says virtually every societal ill we face is because of women, and the woman holding the camera agrees** — You can't make this up: of the woman came the beginning of sin.
+*[[2:07:22](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7642s)]* **In The News: Through women we fall: Tate says virtually every societal ill we face is because of women, and the woman holding the camera agrees** — You can't make this up: of the woman came the beginning of sin.
 
-**[Sirach 25:24](/bible/sirach/25#v24)**  *[[2:09:05](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7745s)]*
+**[Sirach 25:24](/bible/sirach/25#v24)**  *[[2:09:49](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7789s)]*
 
 > <sup>[24](/bible/sirach/25#v24)</sup> Of the woman came the beginning of sin, and through her we all die.
 
 - Of the woman came the beginning of sin, and through her we all die: Satan played on her emotions, her lust and desire, not logic. That's the umbrella: when the woman is the head, Satan has full control.
 
 
-**[1 Corinthians 11:11](/bible/1-corinthians/11#v11)**  *[[2:10:07](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7807s)]*
+**[1 Corinthians 11:11](/bible/1-corinthians/11#v11)**  *[[2:11:10](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7870s)]*
 
 > <sup>[11](/bible/1-corinthians/11#v11)</sup> Nevertheless neither is the man without the woman, neither the woman without the man, in the Lord.
 
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 
 *[[2:12:12](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=7932s)]* **In The News: Tate: you build resilience by going through something; when young men tell him something bad happened, he says good, or you end up like Prince Harry** — Tribulation builds character: acceptable men are tried in the furnace of adversity.
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[2:13:45](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8025s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[2:13:57](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8037s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -408,7 +408,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - Like the gym: you break down your muscle fibers so they grow back stronger. Without that fortitude they'll make it so we need AI to police our communities.
 
 
-**[Job 40:7](/bible/job/40#v7)**  *[[2:19:36](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8376s)]*
+**[Job 40:7](/bible/job/40#v7)**  *[[2:20:09](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8409s)]*
 
 > <sup>[7](/bible/job/40#v7)</sup> Gird up thy loins now like a man: I will demand of thee, and declare thou unto me.
 
@@ -417,14 +417,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 - The Lord used insulting language to provoke us to righteousness, and Christ said "O faithless generation." Say that to a brother today and he's offended, because women rule over us.
 
 
-**[Psalms 119:165](/bible/psalms/119#v165)**  *[[2:21:34](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8494s)]*
+**[Psalms 119:165](/bible/psalms/119#v165)**  *[[2:22:13](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8533s)]*
 
 > <sup>[165](/bible/psalms/119#v165)</sup> Great peace have they which love thy law: and nothing shall offend them.
 
 - Great peace have they which love thy law, and nothing shall offend them. God's laws establish fortitude and stoicism, the ability to take criticism, which we lack as a nation.
 
 
-**[1 Maccabees 2:51](/bible/1-maccabees/2#v51)**  *[[2:23:34](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8614s)]*
+**[1 Maccabees 2:51](/bible/1-maccabees/2#v51)**  *[[2:24:21](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8661s)]*
 
 > <sup>[51](/bible/1-maccabees/2#v51)</sup> Call to remembrance what acts our fathers did in their time; so shall ye receive great honour and an everlasting name.
 
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mental-health", "satan", "wisdom",
 
 ## In Closing
 
-*[[2:29:05](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8945s)]* To hell with the glory of this world, the cars and diamonds: you can get all that and drop dead. To order the world according to equity and righteousness as God intended, we have to show ourselves men in behalf of the law, and it behooves us as men to instill that in our sons. Get them off the tablets and smartphones. The interview is still up on Candace Owens' YouTube page.
+*[[2:29:08](https://www.youtube.com/watch?v=Yq_Mis0gMEY&t=8948s)]* To hell with the glory of this world, the cars and diamonds: you can get all that and drop dead. To order the world according to equity and righteousness as God intended, we have to show ourselves men in behalf of the law, and it behooves us as men to instill that in our sons. Get them off the tablets and smartphones. The interview is still up on Candace Owens' YouTube page.
 
 ---
 

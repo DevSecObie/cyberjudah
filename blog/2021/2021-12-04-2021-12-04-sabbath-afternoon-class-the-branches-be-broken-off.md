@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 
 ## Introduction
 
-*[[4:02](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=242s)]* Shalom sisters, happy Sabbath. We're gonna get right to it.
+*[[4:23](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=263s)]* Shalom sisters, happy Sabbath. We're gonna get right to it.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[4:02](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=242s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[5:05](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=305s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -30,16 +30,16 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - that we through patience and comfort of the scriptures might have hope: So our comfort is the scriptures. Our comfort is the scripture.
 
 
-*[[5:07](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=307s)]* I'm gonna go to something simple. Well, not really simple. So just gonna go over Romans again. Romans 11. This is, believe it or not, this is one of the hardest chapter to break down. It's not a easy chapter to break down. And this is one of the hardest chapter for Christians to understand, because they don't have the spirit of Christ in them. They will not understand this chapter. All right, so we're gonna go over it.
+*[[5:30](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=330s)]* I'm gonna go to something simple. Well, not really simple. So just gonna go over Romans again. Romans 11. This is, believe it or not, this is one of the hardest chapter to break down. It's not a easy chapter to break down. And this is one of the hardest chapter for Christians to understand, because they don't have the spirit of Christ in them. They will not understand this chapter. All right, so we're gonna go over it.
 
-**[Jeremiah 31:35-36](/bible/jeremiah/31#v35)**  *[[7:16](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=436s)]*
+**[Jeremiah 31:35-36](/bible/jeremiah/31#v35)**  *[[8:18](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=498s)]*
 
 > <sup>[35](/bible/jeremiah/31#v35)</sup> Thus saith the Lord, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The Lord of hosts is his name:
 >
 > <sup>[36](/bible/jeremiah/31#v36)</sup> If those ordinances depart from before me, saith the Lord, then the seed of Israel also shall cease from being a nation before me for ever.
 
 
-**[Romans 11:1-2](/bible/romans/11#v1)**  *[[8:35](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=515s)]*
+**[Romans 11:1-2](/bible/romans/11#v1)**  *[[8:55](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=535s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 > <sup>[2](/bible/romans/11#v2)</sup> God hath not cast away his people which he foreknew. Wot ye not what the scripture saith of Elias? how he maketh intercession to God against Israel, saying,
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[9:37](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=577s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[10:26](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=626s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 >
@@ -61,12 +61,12 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and as for his judgments, they have not known them: We're the only one. That's why you see the other nation mistreating us. I know, I know some of you still think they love you, until you tell them Jesus is black, and you found that, damn, they didn't really like me like that.
 
 
-**[Romans 11:3](/bible/romans/11#v3)**  *[[11:30](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=690s)]*
+**[Romans 11:3](/bible/romans/11#v3)**  *[[11:54](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=714s)]*
 
 > <sup>[3](/bible/romans/11#v3)</sup> Lord, they have killed thy prophets, and digged down thine altars; and I am left alone, and they seek my life.
 
 
-**[1 Kings 19:13-14](/bible/1-kings/19#v13)**  *[[11:30](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=690s)]*
+**[1 Kings 19:13-14](/bible/1-kings/19#v13)**  *[[12:39](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=759s)]*
 
 > <sup>[13](/bible/1-kings/19#v13)</sup> And it was so, when Elijah heard it, that he wrapped his face in his mantle, and went out, and stood in the entering in of the cave. And, behold, there came a voice unto him, and said, What doest thou here, Elijah?
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and they seek my life, to take it away: So Elijah thought he was the only one left. Elijah said, I'm the only one left, and they tried to kill me too.
 
 
-**[1 Kings 19:18](/bible/1-kings/19#v18)**  *[[16:08](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=968s)]*
+**[1 Kings 19:18](/bible/1-kings/19#v18)**  *[[16:12](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=972s)]*
 
 > <sup>[18](/bible/1-kings/19#v18)</sup> Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal, and every mouth which hath not kissed him.
 
@@ -90,12 +90,12 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - all the knees which have not bowed unto Baal, and every mouth which hath not kissed him: So same thing in these last days, brothers. Same thing these last days. There's a remnant, no matter what, they're not leaving this truth. There's a remnant, no matter what, they're not backing down. They are not backing down. It is what it is. Is the same thing in these last days. Never think that that cannot happen again. It will happen again. The question is when.
 
 
-**[2 Maccabees 6:11](/bible/2-maccabees/6#v11)**  *[[17:02](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1022s)]*
+**[2 Maccabees 6:11](/bible/2-maccabees/6#v11)**  *[[18:10](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1090s)]*
 
 > <sup>[11](/bible/2-maccabees/6#v11)</sup> And others, that had run together into caves near by, to keep the sabbath day secretly, being discovered to Philip, were all burnt together, because they made a conscience to help themselves for the honour of the most sacred day.
 
 
-**[Romans 11:4-5](/bible/romans/11#v4)**  *[[18:58](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1138s)]*
+**[Romans 11:4-5](/bible/romans/11#v4)**  *[[19:27](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1167s)]*
 
 > <sup>[4](/bible/romans/11#v4)</sup> But what saith the answer of God unto him? I have reserved to myself seven thousand men, who have not bowed the knee to the image of Baal.
 >
@@ -104,21 +104,21 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - Even so then at this present time also there is a remnant: Even so at this time, right now, at this present time, there is a remnant. There is a small, there is one third.
 
 
-**[Romans 9:11](/bible/romans/9#v11)**  *[[20:00](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1200s)]*
+**[Romans 9:11](/bible/romans/9#v11)**  *[[20:15](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1215s)]*
 
 > <sup>[11](/bible/romans/9#v11)</sup> (For the children being not yet born, neither having done any good or evil, that the purpose of God according to election might stand, not of works, but of him that calleth;)
 
 - that the purpose of God according to election might stand: So it's talking about Jacob and Esau. According to election.
 
 
-**[Romans 9:15](/bible/romans/9#v15)**  *[[21:05](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1265s)]*
+**[Romans 9:15](/bible/romans/9#v15)**  *[[21:34](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1294s)]*
 
 > <sup>[15](/bible/romans/9#v15)</sup> For he saith to Moses, I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion.
 
 - I will have mercy on whom I will have mercy: Guess what, is nothing that we do. There's nothing special you do. All of us was wicked. But God decided to give us second chance. Guess what, brother and sister, do not throw that second chance away. Some of you had left. You come back, God still show you mercy. God could have put you to death when you left here. You didn't left because you start keeping the law, you was righteous. You left, you went back to wickedness. But God still show mercy. Now you're back. It's a beautiful thing when you see, like, listen, all of us gonna make mistake, but when you see a brother or sister catch himself or herself and they find himself back in the body, that's a joyful thing, man. That's a joyful thing. Some of you come back because you've been going through hell out there. You know what, let me come back home where I belong. Welcome back.
 
 
-**[Zechariah 12:10](/bible/zechariah/12#v10)**  *[[23:08](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1388s)]*
+**[Zechariah 12:10](/bible/zechariah/12#v10)**  *[[23:44](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1424s)]*
 
 > <sup>[10](/bible/zechariah/12#v10)</sup> And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and of supplications: and they shall look upon me whom they have pierced, and they shall mourn for him, as one mourneth for his only son, and shall be in bitterness for him, as one that is in bitterness for his firstborn.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and shall be in bitterness for him, as one that is in bitterness for his firstborn: So you know what, Christ is the spirit of grace. The Mosaic law right now, probably gonna have 15 people in this room. 15. I know I might not be one of the 15. A lot of us will be gone. A lot of us will be gone, because we do things in the world, man. This is death.
 
 
-**[John 1:17](/bible/john/1#v17)**  *[[25:25](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1525s)]*
+**[John 1:17](/bible/john/1#v17)**  *[[25:42](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1542s)]*
 
 > <sup>[17](/bible/john/1#v17)</sup> For the law was given by Moses, but grace and truth came by Jesus Christ.
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - but grace and truth came by Jesus Christ: But grace and truth came by Christ. That's that mercy right there. Because once Christ come back, that grace is over. There's no more grace. That's the grace, that's that mercy we have. We have a chance to get our mind right. There's no excuse. If you're in the middle of homosexuality, guess what, repent. You can repent. If you're in the midst of lesbianism, you can repent. If you're a thief, if you're a liar, you're a murderer, you can repent. That's that beautiful thing that's under Christ. You can change. You can repent. So there's no excuse.
 
 
-**[Romans 11:6](/bible/romans/11#v6)**  *[[26:35](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1595s)]*
+**[Romans 11:6](/bible/romans/11#v6)**  *[[27:02](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1622s)]*
 
 > <sup>[6](/bible/romans/11#v6)</sup> And if by grace, then is it no more of works: otherwise grace is no more grace. But if it be of works, then is it no more grace: otherwise work is no more work.
 
@@ -147,9 +147,9 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - But if it be of works, then is it no more grace: You know what, that simply saying you cannot get the kingdom without Christ. That's what that's simply saying. Works, animal sacrifice cannot get to the kingdom. That's what that simply saying.
 
 
-*[[27:57](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1677s)]* Now I went to Galatians for a reason. Remember, in the church of Galatia, what was going on? What was the argument? That was the argument, to bring Israel back to animal sacrifice. And Paul was telling them, if you bring Israel back, you know, animal sacrifice, then the sacrifice of Christ, the death of God doesn't mean anything. That was the argument.
+*[[28:26](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1706s)]* Now I went to Galatians for a reason. Remember, in the church of Galatia, what was going on? What was the argument? That was the argument, to bring Israel back to animal sacrifice. And Paul was telling them, if you bring Israel back, you know, animal sacrifice, then the sacrifice of Christ, the death of God doesn't mean anything. That was the argument.
 
-**[Galatians 2:16](/bible/galatians/2#v16)**  *[[28:59](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1739s)]*
+**[Galatians 2:16](/bible/galatians/2#v16)**  *[[29:27](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1767s)]*
 
 > <sup>[16](/bible/galatians/2#v16)</sup> Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - for by the works of the law shall no flesh be justified: In other words, by sacrifice animal you cannot get the kingdom. That's what I'm saying. We always tell you brothers, for you to understand the writing of Paul, you have to read the book of Acts. I'm going to repeat that again. The writing of Paul is not easy to understood. Peter told you that. There's a lot of things in the book of Acts you guys need to know before you understand the writing of Paul.
 
 
-**[Romans 11:7](/bible/romans/11#v7)**  *[[31:54](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1914s)]*
+**[Romans 11:7](/bible/romans/11#v7)**  *[[32:27](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=1947s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -169,12 +169,12 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and the rest were blinded: He's going to take more than a couple of scriptures to get him out. He's going to take a miracle of God, a miracle of God to make them change. Leave them alone.
 
 
-**[Sirach 39:24](/bible/sirach/39#v24)**  *[[35:34](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2134s)]*
+**[Sirach 39:24](/bible/sirach/39#v24)**  *[[36:21](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2181s)]*
 
 > <sup>[24](/bible/sirach/39#v24)</sup> As his ways are plain unto the holy; so are they stumblingblocks unto the wicked.
 
 
-**[Romans 11:7](/bible/romans/11#v7)**  *[[36:30](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2190s)]*
+**[Romans 11:7](/bible/romans/11#v7)**  *[[37:04](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2224s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -183,14 +183,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and the rest were blinded: The rest was what? Blinded. The rest, that's the two third. God blind them. They're never going to get that. They're not going to get it. They are not going to get it. I hate to tell you this, some of you is your mother, some of you is your father, is your brother, is your cousin, some of you is your kids, and you're in denial. They don't want to be here. They do not want to be here. You drug them, just like when you used to drug them in the church, in the world, you drug them here.
 
 
-**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[38:13](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2293s)]*
+**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[39:23](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2363s)]*
 
 > <sup>[4](/bible/isaiah/45#v4)</sup> For Jacob my servant’s sake, and Israel mine elect, I have even called thee by thy name: I have surnamed thee, though thou hast not known me.
 
 - I have surnamed thee, though thou hast not known me: You hear that? God say, even though you do not know me. Even, listen, none of us did nothing good for us to be here today. None of us deserve to be here. None of us. He give a second chance.
 
 
-**[Isaiah 29:10](/bible/isaiah/29#v10)**  *[[40:36](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2436s)]*
+**[Isaiah 29:10](/bible/isaiah/29#v10)**  *[[41:25](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2485s)]*
 
 > <sup>[10](/bible/isaiah/29#v10)</sup> For the Lord hath poured out upon you the spirit of deep sleep, and hath closed your eyes: the prophets and your rulers, the seers hath he covered.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - the prophets and your rulers, the seers hath he covered: You hear that? That's your so-called leaders. God has blind them. That's why they don't have no solution. None. No solution. Jesse Jackson was saying the same thing, keep hope alive, for 50 years. They have no solution. Guess what, nobody want to hear it. Nobody want to hear the solution. People want us to sing and dance. The truth must come out. That's the solution right here, that little book right here. The little booklet is going to take America down. That's the solution. And I know some of you don't want to hear that. Oh, why you have to say that? Guess what, the only way is to take it down. This place got to go. That's the only way.
 
 
-**[2 Timothy 2:19](/bible/2-timothy/2#v19)**  *[[44:58](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2698s)]*
+**[2 Timothy 2:19](/bible/2-timothy/2#v19)**  *[[45:12](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2712s)]*
 
 > <sup>[19](/bible/2-timothy/2#v19)</sup> Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.
 
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - And, Let every one that nameth the name of Christ depart from iniquity: When you look at these guys out there got mega church, it's hard for you to believe all these people actually is gonna die. It's hard for you to believe that, if they don't repent. You look at twenty thousand people, you go, wow. That's 28,000 dead soul. That's 28,000 dead soul. If they don't repent, they're gonna die. A lot, a lot of our people is going to die here. A lot, a lot of our people is going to die. Majority of us is no damn good. We don't want to hear nothing. Twenty-eight thousand dead soul. Imagine that. You cannot save all of them.
 
 
-**[2 Esdras 9:13-15](/bible/2-esdras/9#v13)**  *[[49:20](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=2960s)]*
+**[2 Esdras 9:13-15](/bible/2-esdras/9#v13)**  *[[50:22](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3022s)]*
 
 > <sup>[13](/bible/2-esdras/9#v13)</sup> And therefore be thou not curious how the ungodly shall be punished, and when: but enquire how the righteous shall be saved, whose the world is, and for whom the world is created.
 >
@@ -217,14 +217,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 > <sup>[15](/bible/2-esdras/9#v15)</sup> I have said before, and now do speak, and will speak it also hereafter, that there be many more of them which perish, than of them which shall be saved:
 
 
-**[2 Timothy 2:19](/bible/2-timothy/2#v19)**  *[[51:15](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3075s)]*
+**[2 Timothy 2:19](/bible/2-timothy/2#v19)**  *[[51:56](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3116s)]*
 
 > <sup>[19](/bible/2-timothy/2#v19)</sup> Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.
 
 - Let every one that nameth the name of Christ depart from iniquity: In other words, if you say you believe in Christ, remove yourself from your sin. Change. That's what he's saying. Change. Repent and change. Repent and change.
 
 
-**[John 10:27-28](/bible/john/10#v27)**  *[[52:08](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3128s)]*
+**[John 10:27-28](/bible/john/10#v27)**  *[[53:11](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3191s)]*
 
 > <sup>[27](/bible/john/10#v27)</sup> My sheep hear my voice, and I know them, and they follow me:
 
@@ -233,7 +233,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 > <sup>[28](/bible/john/10#v28)</sup> And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of my hand.
 
 
-**[Romans 9:30-33](/bible/romans/9#v30)**  *[[53:45](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3225s)]*
+**[Romans 9:30-33](/bible/romans/9#v30)**  *[[53:52](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3232s)]*
 
 > <sup>[30](/bible/romans/9#v30)</sup> What shall we say then? That the Gentiles, which followed not after righteousness, have attained to righteousness, even the righteousness which is of faith.
 
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and whosoever believeth on him shall not be ashamed: That's Christ. Christ is that stumbling stone, because they did not believe in him. He's actually talking about the Pharisees and the Sadducees.
 
 
-**[Romans 11:8-9](/bible/romans/11#v8)**  *[[55:40](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3340s)]*
+**[Romans 11:8-9](/bible/romans/11#v8)**  *[[56:24](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3384s)]*
 
 > <sup>[8](/bible/romans/11#v8)</sup> (According as it is written, God hath given them the spirit of slumber, eyes that they should not see, and ears that they should not hear;) unto this day.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 > <sup>[9](/bible/romans/11#v9)</sup> And David saith, Let their table be made a snare, and a trap, and a stumblingblock, and a recompence unto them:
 
 
-**[Psalms 69:22-23](/bible/psalms/69#v22)**  *[[56:47](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3407s)]*
+**[Psalms 69:22-23](/bible/psalms/69#v22)**  *[[57:27](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3447s)]*
 
 > <sup>[22](/bible/psalms/69#v22)</sup> Let their table become a snare before them: and that which should have been for their welfare, let it become a trap.
 
@@ -274,16 +274,16 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and make their loins continually to shake: We still have those Israelites today.
 
 
-*[[58:03](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3483s)]* I'm gonna say this for all of you black people out there. You don't have to agree with us. You really don't. But you know what, if you don't like what we do, please, I'm begging you, do better. But when you sit, you criticize what we do, but you're not doing nothing for you people. You just sit there. You know what somebody said? You're a hypocrite. Guess what, the Pharisees was trying to stop Christ from doing the work. That's the same thing these black people out there is doing to us, that they are trying to make IUIC stop doing the work. If, okay, you don't agree with me, I'm fine with that, but do better. At least we're in the street teaching. At least we're teaching our people to prepare, to change. What are you teaching? Please do better. I'm begging you to do better. Do better is what Christ was telling the Pharisees. The work that I do is speak for itself. Whatever, you want to hate us, like us, our work speak for itself. I wish all Israel would have prophesied. I wish all of your success. You ain't doing a damn thing, you on us, you focusing on us. Listen, do better. There's a lot of our people in this dead state out there. You should criticize Creflo Dollar. You should criticize T.D. Jakes, not us. We're doing something. What are you doing? This work is going to continue, and there's not a damn thing you can do about it. You cannot stop IUIC. I'm telling you, your arm is too short. You cannot stop this. We're not going to stop. That's right, we're not going to stop. We will not stop teaching this. Because I know at the end some of you going to go to the white man to try to stop us. Go ahead, fight with Christ.
+*[[58:52](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3532s)]* I'm gonna say this for all of you black people out there. You don't have to agree with us. You really don't. But you know what, if you don't like what we do, please, I'm begging you, do better. But when you sit, you criticize what we do, but you're not doing nothing for you people. You just sit there. You know what somebody said? You're a hypocrite. Guess what, the Pharisees was trying to stop Christ from doing the work. That's the same thing these black people out there is doing to us, that they are trying to make IUIC stop doing the work. If, okay, you don't agree with me, I'm fine with that, but do better. At least we're in the street teaching. At least we're teaching our people to prepare, to change. What are you teaching? Please do better. I'm begging you to do better. Do better is what Christ was telling the Pharisees. The work that I do is speak for itself. Whatever, you want to hate us, like us, our work speak for itself. I wish all Israel would have prophesied. I wish all of your success. You ain't doing a damn thing, you on us, you focusing on us. Listen, do better. There's a lot of our people in this dead state out there. You should criticize Creflo Dollar. You should criticize T.D. Jakes, not us. We're doing something. What are you doing? This work is going to continue, and there's not a damn thing you can do about it. You cannot stop IUIC. I'm telling you, your arm is too short. You cannot stop this. We're not going to stop. That's right, we're not going to stop. We will not stop teaching this. Because I know at the end some of you going to go to the white man to try to stop us. Go ahead, fight with Christ.
 
-**[John 3:19-20](/bible/john/3#v19)**  *[[1:03:11](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3791s)]*
+**[John 3:19-20](/bible/john/3#v19)**  *[[1:04:03](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3843s)]*
 
 > <sup>[19](/bible/john/3#v19)</sup> And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil.
 >
 > <sup>[20](/bible/john/3#v20)</sup> For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved.
 
 
-**[Habakkuk 2:2](/bible/habakkuk/2#v2)**  *[[1:05:53](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=3953s)]*
+**[Habakkuk 2:2](/bible/habakkuk/2#v2)**  *[[1:07:10](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4030s)]*
 
 > <sup>[2](/bible/habakkuk/2#v2)</sup> And the Lord answered me, and said, Write the vision, and make it plain upon tables, that he may run that readeth it.
 
@@ -305,7 +305,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - but rather through their fall salvation is come unto the Gentiles: Salvation has come into the northern kingdom. Northern kingdom.
 
 
-**[1 Peter 2:6](/bible/1-peter/2#v6)**  *[[1:09:12](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4152s)]*
+**[1 Peter 2:6](/bible/1-peter/2#v6)**  *[[1:10:10](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4210s)]*
 
 > <sup>[6](/bible/1-peter/2#v6)</sup> Wherefore also it is contained in the scripture, Behold, I lay in Sion a chief corner stone, elect, precious: and he that believeth on him shall not be confounded.
 
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 
 *[[1:17:35](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4655s)]* Young brothers, I want you guys to get your mind right. There is nothing wrong, I want to make this clear, there is nothing wrong, take your wife out Sunday. You can take your wife out. There's nothing with that. But do not break God's law to make your wife happy. Right? Don't do it. Sisters, do not break God's laws to make your husband happy. I'm telling you, God laws come first. Don't break the laws, neither trim your ways. That's what you guys do. You trim your ways. Trim it to make somebody else happy. Don't trim your way, brothers, especially your future leaders. Do not trim your ways. People, always remember this: somebody is always watching you. Your wife, your children. These brothers, these soldiers, they look up to your officers. How are you gonna correct them if you're doing it yourself?
 
-**[2 Maccabees 6:6-7](/bible/2-maccabees/6#v6)**  *[[1:20:23](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4823s)]*
+**[2 Maccabees 6:6-7](/bible/2-maccabees/6#v6)**  *[[1:20:26](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4826s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -325,28 +325,28 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 > <sup>[7](/bible/2-maccabees/6#v7)</sup> And in the day of the king’s birth every month they were brought by bitter constraint to eat of the sacrifices; and when the feast of Bacchus was kept, the Jews were compelled to go in procession to Bacchus, carrying ivy.
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[1:21:09](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4869s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[1:21:57](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4917s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
 - will he go unto the dispersed among the Gentiles: That's what it's talking about. He said, where is going to go? Would he go among the northern kingdom?
 
 
-**[Romans 10:17-18](/bible/romans/10#v17)**  *[[1:22:08](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4928s)]*
+**[Romans 10:17-18](/bible/romans/10#v17)**  *[[1:22:24](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4944s)]*
 
 > <sup>[17](/bible/romans/10#v17)</sup> So then faith cometh by hearing, and hearing by the word of God.
 >
 > <sup>[18](/bible/romans/10#v18)</sup> But I say, Have they not heard? Yes verily, their sound went into all the earth, and their words unto the ends of the world.
 
 
-**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[1:22:08](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4928s)]*
+**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[1:23:11](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=4991s)]*
 
 > <sup>[21](/bible/deuteronomy/32#v21)</sup> They have moved me to jealousy with that which is not God; they have provoked me to anger with their vanities: and I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.
 
 - and I will move them to jealousy with those which are not a people: That's Israel. That's Israel.
 
 
-**[2 Esdras 14:4-5](/bible/2-esdras/14#v4)**  *[[1:23:20](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5000s)]*
+**[2 Esdras 14:4-5](/bible/2-esdras/14#v4)**  *[[1:23:40](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5020s)]*
 
 > <sup>[4](/bible/2-esdras/14#v4)</sup> And I sent him, and led my people out of Egypt, and brought him up to the mount of Sinai, where I held him by me a long season,
 
@@ -359,7 +359,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and shewed him the secrets of the times, and the end: Moses actually saw this kingdom. God showed this to him. God showed Moses we went to slavery and cargo ship. That's why Moses was able to write them down. Moses was not up there just chilling out. God was showing Moses a lot of stuff. Moses saw it. He was like, okay, I'm fine with it, because he already saw it. Moses saw the kingdom too. He saw himself in the kingdom. That's why he wasn't worried about it. Moses also understand death is not what you think it is. That's why he wasn't worried about it. He understand he ain't really gonna die. He understand the body is gonna go, but he actually not dying. That's why he didn't really care about it. Paul understand that. The apostles understand that. His mindset was, did I actually accomplish what I was sent to accomplish? He wasn't worried about death. He was worried about, did he actually did it? He said, go ask Christ, is he actually the one? That's the spirit. We got to have those same spirit, brothers. If you say you're a follower of Christ, guess what, chances they're going to do the same thing they did to Christ. Can you drink this cup? You said yes. Guess what, you're going to drink that cup. But when that time come, don't run. Some of you, like I said, it's going to be your trial.
 
 
-**[1 Peter 2:9](/bible/1-peter/2#v9)**  *[[1:27:52](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5272s)]*
+**[1 Peter 2:9](/bible/1-peter/2#v9)**  *[[1:28:15](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5295s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 
@@ -372,7 +372,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - who hath called you out of darkness into his marvellous light: Because we was in darkness. To Christ. That's what they're saying.
 
 
-**[Ephesians 2:11-12](/bible/ephesians/2#v11)**  *[[1:29:59](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5399s)]*
+**[Ephesians 2:11-12](/bible/ephesians/2#v11)**  *[[1:30:32](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5432s)]*
 
 > <sup>[11](/bible/ephesians/2#v11)</sup> Wherefore remember, that ye being in time past Gentiles in the flesh, who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands;
 
@@ -389,14 +389,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - having no hope, and without God in the world: So there was a time God cut us off. You don't want to be found out there when Christ come back, been cut off.
 
 
-**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[1:34:22](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5662s)]*
+**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[1:35:10](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5710s)]*
 
 > <sup>[8](/bible/isaiah/7#v8)</sup> For the head of Syria is Damascus, and the head of Damascus is Rezin; and within threescore and five years shall Ephraim be broken, that it be not a people.
 
 - within threescore and five years shall Ephraim be broken, that it be not a people: It's talking about the northern kingdom. Remember, Ephraim is the head of the northern kingdom. He's talking about the whole northern kingdom. He represents the whole northern kingdom. Remember, the northern kingdom was doing some evil stuff, man, in the land. At the end of the day, we all wicked. All of us. He had to get rid of all of us. The whole head is sick.
 
 
-**[Acts 13:46](/bible/acts/13#v46)**  *[[1:36:40](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5800s)]*
+**[Acts 13:46](/bible/acts/13#v46)**  *[[1:37:24](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5844s)]*
 
 > <sup>[46](/bible/acts/13#v46)</sup> Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.
 
@@ -407,14 +407,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - lo, we turn to the Gentiles: We turn to the northern kingdom. Remember, that was the purpose of calling Paul. Paul mission was to go to the northern kingdom. When you read the book of Paul, they all are letters. That's what they are. They are letters Paul sent to those churches. Paul job was to have different churches all over this place. I say that to say this: your officers, when you visit a camp, you don't go to the camp for the food. Do you guys understand that? You're not doing nothing different than what the apostle Paul was doing. You need to talk to the men there, find out what's going on. Not taking pictures, not gossiping. That's your job. That's your job.
 
 
-**[Romans 11:12-13](/bible/romans/11#v12)**  *[[1:39:48](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=5988s)]*
+**[Romans 11:12-13](/bible/romans/11#v12)**  *[[1:40:43](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6043s)]*
 
 > <sup>[12](/bible/romans/11#v12)</sup> Now if the fall of them be the riches of the world, and the diminishing of them the riches of the Gentiles; how much more their fulness?
 >
 > <sup>[13](/bible/romans/11#v13)</sup> For I speak to you Gentiles, inasmuch as I am the apostle of the Gentiles, I magnify mine office:
 
 
-**[Galatians 2:7-9](/bible/galatians/2#v7)**  *[[1:40:46](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6046s)]*
+**[Galatians 2:7-9](/bible/galatians/2#v7)**  *[[1:41:26](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6086s)]*
 
 > <sup>[7](/bible/galatians/2#v7)</sup> But contrariwise, when they saw that the gospel of the uncircumcision was committed unto me, as the gospel of the circumcision was unto Peter;
 
@@ -435,7 +435,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - and they unto the circumcision: So you notice what Paul is doing? Paul was a bad brother. He referred to the northern kingdom as the uncircumcision. He referred to the southern kingdom as the circumcision. The uncircumcision mean what? They was not keeping the law. The circumcision mean they were keeping the law.
 
 
-**[Romans 11:14-15](/bible/romans/11#v14)**  *[[1:45:27](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6327s)]*
+**[Romans 11:14-15](/bible/romans/11#v14)**  *[[1:45:34](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6334s)]*
 
 > <sup>[14](/bible/romans/11#v14)</sup> If by any means I may provoke to emulation them which are my flesh, and might save some of them.
 
@@ -454,19 +454,19 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - For if the casting away of them be the reconciling of the world: Who was they casting away? The northern kingdom. By the way, you see that word reconcile? The only way you can reconcile to something is because he was there already. That's the only way you can. The other nation never, never, never believed in God. How the hell are they going to be reconciled?
 
 
-**[Romans 5:10](/bible/romans/5#v10)**  *[[1:47:33](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6453s)]*
+**[Romans 5:10](/bible/romans/5#v10)**  *[[1:48:16](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6496s)]*
 
 > <sup>[10](/bible/romans/5#v10)</sup> For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life.
 
 - we were reconciled to God by the death of his Son: You know why we reconcile? Remember, God put us away. We reconcile to God through Christ. We cannot reconcile to God to the sacrificial law. That's how we reconcile. So he turned his back on us, so he sent Christ.
 
 
-**[Romans 11:16](/bible/romans/11#v16)**  *[[1:48:38](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6518s)]*
+**[Romans 11:16](/bible/romans/11#v16)**  *[[1:49:02](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6542s)]*
 
 > <sup>[16](/bible/romans/11#v16)</sup> For if the firstfruit be holy, the lump is also holy: and if the root be holy, so are the branches.
 
 
-**[1 Corinthians 15:23](/bible/1-corinthians/15#v23)**  *[[1:48:38](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6518s)]*
+**[1 Corinthians 15:23](/bible/1-corinthians/15#v23)**  *[[1:49:32](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6572s)]*
 
 > <sup>[23](/bible/1-corinthians/15#v23)</sup> But every man in his own order: Christ the firstfruits; afterward they that are Christ’s at his coming.
 
@@ -475,28 +475,28 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - afterward they that are Christ’s at his coming: He said after, it's all about us, because we are the followers of Christ.
 
 
-**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[1:49:45](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6585s)]*
+**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[1:50:18](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6618s)]*
 
 > <sup>[7](/bible/1-corinthians/5#v7)</sup> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
 
 - that ye may be a new lump: That you may be that new creature. So the lump is talking about Israel. The whole Israel. That's what the lump is.
 
 
-**[Revelation 22:16](/bible/revelation/22#v16)**  *[[1:50:48](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6648s)]*
+**[Revelation 22:16](/bible/revelation/22#v16)**  *[[1:50:57](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6657s)]*
 
 > <sup>[16](/bible/revelation/22#v16)</sup> I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star.
 
 - I am the root and the offspring of David: So Christ is that root.
 
 
-**[Romans 11:17](/bible/romans/11#v17)**  *[[1:51:58](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6718s)]*
+**[Romans 11:17](/bible/romans/11#v17)**  *[[1:51:49](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6709s)]*
 
 > <sup>[17](/bible/romans/11#v17)</sup> And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;
 
 - And if some of the branches be broken off: So imagine a tree. Say if some of those branches on the tree be broken off, who is those branches?
 
 
-**[Jeremiah 11:16-17](/bible/jeremiah/11#v16)**  *[[1:51:58](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6718s)]*
+**[Jeremiah 11:16-17](/bible/jeremiah/11#v16)**  *[[1:53:02](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6782s)]*
 
 > <sup>[16](/bible/jeremiah/11#v16)</sup> The Lord called thy name, A green olive tree, fair, and of goodly fruit: with the noise of a great tumult he hath kindled fire upon it, and the branches of it are broken.
 >
@@ -505,14 +505,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "repentance", "sabbath", "t
 - for the evil of the house of Israel and of the house of Judah: Northern kingdom, southern kingdom.
 
 
-**[Ephesians 2:2-3](/bible/ephesians/2#v2)**  *[[1:53:34](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6814s)]*
+**[Ephesians 2:2-3](/bible/ephesians/2#v2)**  *[[1:54:48](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6888s)]*
 
 > <sup>[2](/bible/ephesians/2#v2)</sup> Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience:
 >
 > <sup>[3](/bible/ephesians/2#v3)</sup> Among whom also we all had our conversation in times past in the lusts of our flesh, fulfilling the desires of the flesh and of the mind; and were by nature the children of wrath, even as others.
 
 
-**[Romans 11:17-18](/bible/romans/11#v17)**  *[[1:54:58](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6898s)]*
+**[Romans 11:17-18](/bible/romans/11#v17)**  *[[1:55:24](https://www.youtube.com/watch?v=UHIRh9bC-NY&t=6924s)]*
 
 > <sup>[17](/bible/romans/11#v17)</sup> And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;
 

@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 
 ## Introduction
 
-*[[0:22](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=22s)]* Today's topic, we're going to deal with the beginning of time, the middle of time, and the end of time. Some of you know the beginning of time and some of you know the end of time, but very few of you know the midst of times, meaning the middle of time, and we're going to deal with that on this lesson: what the Lord created on the fifth day, and who Edom was during the Middle Ages.
+*[[0:28](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=28s)]* Today's topic, we're going to deal with the beginning of time, the middle of time, and the end of time. Some of you know the beginning of time and some of you know the end of time, but very few of you know the midst of times, meaning the middle of time, and we're going to deal with that on this lesson: what the Lord created on the fifth day, and who Edom was during the Middle Ages.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:22](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=22s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:42](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=42s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - Repent of your sins as Israelites and accept the one true king, one true savior, Jesus the Christ.
 
 
-**[2 Esdras 14:1-6](/bible/2-esdras/14#v1)**  *[[1:06](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=66s)]*
+**[2 Esdras 14:1-6](/bible/2-esdras/14#v1)**  *[[1:32](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=92s)]*
 
 > <sup>[1](/bible/2-esdras/14#v1)</sup> And it came to pass upon the third day, I sat under an oak, and, behold, there came a voice out of a bush over against me, and said, Esdras, Esdras.
 >
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - These words shalt thou declare, meaning make plain, like the laws of the Most High, for people to understand. But these words shalt thou hide, like the parables in Deuteronomy 32 and Numbers 24; these things are somewhat difficult for the unlearned person to read and understand.
 
 
-**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[3:30](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=210s)]*
+**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[3:51](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=231s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 >
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - That's what we wanted: the beginning, the end and the midst of the time. Very few of you know the midst of times, and we're going to deal with that on this lesson.
 
 
-**[Genesis 1:20-23](/bible/genesis/1#v20)**  *[[5:03](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=303s)]*
+**[Genesis 1:20-23](/bible/genesis/1#v20)**  *[[5:07](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=307s)]*
 
 > <sup>[20](/bible/genesis/1#v20)</sup> And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven.
 >
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - Remember the Lord showed Ezra many wondrous things: I'm going to show you in the Apocrypha how the prophet Ezra expounded on the creation on the fifth day.
 
 
-**[2 Esdras 6:47-52](/bible/2-esdras/6#v47)**  *[[6:27](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=387s)]*
+**[2 Esdras 6:47-52](/bible/2-esdras/6#v47)**  *[[6:37](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=397s)]*
 
 > <sup>[47](/bible/2-esdras/6#v47)</sup> Upon the fifth day thou saidst unto the seventh part, where the waters were gathered that it should bring forth living creatures, fowls and fishes: and so it came to pass.
 >
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 > <sup>[24](/bible/job/40#v24)</sup> He taketh it with his eyes: his nose pierceth through snares.
 
 
-**[Malachi 1:1-3](/bible/malachi/1#v1)**  *[[17:40](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1060s)]*
+**[Malachi 1:1-3](/bible/malachi/1#v1)**  *[[18:03](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1083s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 >
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - When was this? Was this in the beginning, during the time of Jacob and Esau? No. What we're reading about in Malachi is prophetic for the middle of times and not the beginning.
 
 
-**[Genesis 36:6-7](/bible/genesis/36#v6)**  *[[19:54](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1194s)]*
+**[Genesis 36:6-7](/bible/genesis/36#v6)**  *[[19:57](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1197s)]*
 
 > <sup>[6](/bible/genesis/36#v6)</sup> And Esau took his wives, and his sons, and his daughters, and all the persons of his house, and his cattle, and all his beasts, and all his substance, which he had got in the land of Canaan; and went into the country from the face of his brother Jacob.
 >
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - So what we're reading about in Malachi, where he laid his heritage waste, ain't talking about this time.
 
 
-**[Genesis 36:15](/bible/genesis/36#v15)**  *[[20:34](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1234s)]*
+**[Genesis 36:15](/bible/genesis/36#v15)**  *[[20:41](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1241s)]*
 
 > <sup>[15](/bible/genesis/36#v15)</sup> These were dukes of the sons of Esau: the sons of Eliphaz the firstborn son of Esau; duke Teman, duke Omar, duke Zepho, duke Kenaz,
 
@@ -218,7 +218,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - We are impoverished, meaning they're low. Their heritage was loaded with poor dirt, bums, nasty.
 
 
-**[Job 30:1-5](/bible/job/30#v1)**  *[[23:25](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1405s)]*
+**[Job 30:1-5](/bible/job/30#v1)**  *[[23:41](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1421s)]*
 
 > <sup>[1](/bible/job/30#v1)</sup> But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock.
 >
@@ -243,7 +243,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 - The white man was driven forth from among men during the Middle Ages. That's when they were the cavemen, the Neanderthals, the Cro-Magnon man. We chased after them like they stole something.
 
 
-**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[26:59](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1619s)]*
+**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[26:55](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1615s)]*
 
 - I'm giving you precept upon precept, line upon line, here a little and there a little: Obadiah prophesied about the descendants of Esau, the group of people chased up into the caves of the rocks.
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages"]
 
 <div class="reading">
 
-Reading from *The Thirteenth Tribe* by Arthur Koestler, pages 16, 17 and 39  *[[30:42](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1842s)]*
+Reading from *The Thirteenth Tribe* by Arthur Koestler, pages 16, 17 and 39  *[[31:59](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=1919s)]*
 
 > Of a migration of the Khazar tribes and communities in those regions of Eastern Europe, Russia and Poland, where at the dawn of modern age the greatest concentration of Jews were found. This has led several historians to conjecture that a substantial part and perhaps the majority of Eastern Jews, and hence of world Jewry, might be of Khazar and not of Semitic origin.
 
@@ -323,7 +323,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler, pages 16, 17 and 39  *[[
 </div>
 
 
-**[Job 30:5-10](/bible/job/30#v5)**  *[[36:45](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2205s)]*
+**[Job 30:5-10](/bible/job/30#v5)**  *[[37:10](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2230s)]*
 
 - Under the nettles they were gathered together, looking for food, cracking the lice from their drawers.
 
@@ -354,7 +354,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler, pages 16, 17 and 39  *[[
 > <sup>[10](/bible/job/30#v10)</sup> They abhor me, they flee far from me, and spare not to spit in my face.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[39:42](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2382s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[39:59](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2399s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -367,7 +367,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler, pages 16, 17 and 39  *[[
 
 <div class="reading">
 
-Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 76, 78, 83, 84 and 86  *[[41:20](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2480s)]*
+Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 76, 78, 83, 84 and 86  *[[42:54](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2574s)]*
 
 > Negroes in coats of arms of noble families. English.
 
@@ -398,7 +398,7 @@ Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 76, 78, 83, 84 
 </div>
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[47:04](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2824s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[47:25](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2845s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -411,7 +411,7 @@ Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 76, 78, 83, 84 
 - We will call Esau, the white man, the border of wickedness, and the people against whom the Lord hath indignation, meaning righteous hatred, for ever. You ain't learn this in Sunday school or in church.
 
 
-**[Luke 4:5-6](/bible/luke/4#v5)**  *[[49:24](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2964s)]*
+**[Luke 4:5-6](/bible/luke/4#v5)**  *[[49:52](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=2992s)]*
 
 > <sup>[5](/bible/luke/4#v5)</sup> And the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time.
 >
@@ -422,7 +422,7 @@ Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 76, 78, 83, 84 
 - Satan said to Christ, If you worship me, all shall be thine. I just wanted to show you how Satan operates.
 
 
-**[Revelation 13:1-2](/bible/revelation/13#v1)**  *[[50:08](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3008s)]*
+**[Revelation 13:1-2](/bible/revelation/13#v1)**  *[[50:28](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3028s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 >
@@ -443,7 +443,7 @@ Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 76, 78, 83, 84 
     Why is the dragon red? Because it symbolizes one race of people. What race in the Bible is described as red? Edom, the so-called white man.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[53:02](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3182s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[53:25](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3205s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -456,7 +456,7 @@ Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 76, 78, 83, 84 
 
 <div class="reading">
 
-Reading from a book called *Spain, a History in Art*  *[[53:54](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3234s)]*
+Reading from a book called *Spain, a History in Art*  *[[54:46](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3286s)]*
 
 > Early Spanish Christians assisted by angels.
 
@@ -467,7 +467,7 @@ Reading from a book called *Spain, a History in Art*  *[[53:54](https://www.yout
 </div>
 
 
-**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[55:32](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3332s)]*
+**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[55:45](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3345s)]*
 
 > <sup>[9](/bible/2-esdras/6#v9)</sup> For Esau is the end of the world, and Jacob is the beginning of it that followeth.
 
@@ -476,7 +476,7 @@ Reading from a book called *Spain, a History in Art*  *[[53:54](https://www.yout
 - Esau is the end of the world, and Jacob is the beginning of it that follows.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[55:32](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3332s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[56:07](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3367s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -487,7 +487,7 @@ Reading from a book called *Spain, a History in Art*  *[[53:54](https://www.yout
 - There's much evil they have done when they've made us a base people. That's why Job said, Now I'm their song, now they're spitting in my face. Now they're calling us jigaboos and coons, but meanwhile we're the noble families of the earth.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[56:17](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3377s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[57:03](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3423s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -500,7 +500,7 @@ Reading from a book called *Spain, a History in Art*  *[[53:54](https://www.yout
 
 ## In Closing
 
-*[[57:47](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3467s)]* Stay tuned. Write us, call us. Brothers and sisters, we are here for you. We're servants of the Lord; our job is to serve you in bringing you the truth of the Most High God. We give all praise to the Most High and his son Jesus the Christ. Shalom, Israel.
+*[[58:01](https://www.youtube.com/watch?v=tGn4uDRuiYM&t=3481s)]* Stay tuned. Write us, call us. Brothers and sisters, we are here for you. We're servants of the Lord; our job is to serve you in bringing you the truth of the Most High God. We give all praise to the Most High and his son Jesus the Christ. Shalom, Israel.
 
 ## Announcements & References
 

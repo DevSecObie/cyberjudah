@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 
 ## Introduction
 
-*[[10:53](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=653s)]* Look at who they did allow to do fundraising. These people are Satanic Temple, and they allowed them to get donations so that they could fulfill their movement. They didn't block them, but they blocked us. Okay, so the powers that be are the devil, which allowed satanic worshipers to gather together to build their church, but us who's coming together with the word of God will stop. This is a satanic temple, they're allowed to do fundraising there, but us, we're not allowed to do it because they said that we are a hate group.
+*[[11:17](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=677s)]* Look at who they did allow to do fundraising. These people are Satanic Temple, and they allowed them to get donations so that they could fulfill their movement. They didn't block them, but they blocked us. Okay, so the powers that be are the devil, which allowed satanic worshipers to gather together to build their church, but us who's coming together with the word of God will stop. This is a satanic temple, they're allowed to do fundraising there, but us, we're not allowed to do it because they said that we are a hate group.
 
 ## Scriptures Opened
 
-**[Job 9:24](/bible/job/9#v24)**  *[[13:33](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=813s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[13:55](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=835s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 
 *[[16:32](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=992s)]* **In The News: A news article on screen: "Plumber discovers money, checks in the wall of Joel Osteen's church"** — This is the man that when the flood happened he wouldn't let people into his big church that was dry. People were outside, tell them please let us come into your church, and he said no. He had a secret drug dealer stash in a church. The church was the trap house. This devil got half a million stashed in the walls of his church and ain't nobody talking about it. I'm showing you the hypocrisy.
 
-**[Psalms 36:1-6](/bible/psalms/36#v1)**  *[[34:50](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=2090s)]*
+**[Psalms 36:1-6](/bible/psalms/36#v1)**  *[[35:42](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=2142s)]*
 
 > <sup>[1](/bible/psalms/36#v1)</sup> The transgression of the wicked saith within my heart, that there is no fear of God before his eyes.
 
@@ -77,9 +77,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - O Lord, thou preservest man and beast: Preservation depends on God. They showed us at the end of the day they could do all they want. The Lord has a certain number he is going to preserve. So don't get shook when you see that, that's front page of all the news here.
 
 
-*[[1:08:53](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4133s)]* **Why he calls the white man precious** — The reason why I call them precious is because this world sees you as nothing in their eyes. When I say that these white people are precious, they're precious to the eyes of the world. So I'm not wrong. You negras are worthless, good for nothing, nobodies in the eyes of this world. You that come with your emotions and don't know the Bible, shut your black lips. I'm saying it to insult you. I am saying it to upset you. So if you don't belong here, you'll leave. The people who are repenting Israelites that know what the Bible say, they're going to laugh with me and they're gonna stay with me.
+*[[1:10:29](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4229s)]* **Why he calls the white man precious** — The reason why I call them precious is because this world sees you as nothing in their eyes. When I say that these white people are precious, they're precious to the eyes of the world. So I'm not wrong. You negras are worthless, good for nothing, nobodies in the eyes of this world. You that come with your emotions and don't know the Bible, shut your black lips. I'm saying it to insult you. I am saying it to upset you. So if you don't belong here, you'll leave. The people who are repenting Israelites that know what the Bible say, they're going to laugh with me and they're gonna stay with me.
 
-**[Isaiah 13:11-13](/bible/isaiah/13#v11)**  *[[1:10:31](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4231s)]*
+**[Isaiah 13:11-13](/bible/isaiah/13#v11)**  *[[1:11:02](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4262s)]*
 
 > <sup>[11](/bible/isaiah/13#v11)</sup> And I will punish the world for their evil, and the wicked for their iniquity; and I will cause the arrogancy of the proud to cease, and will lay low the haughtiness of the terrible.
 
@@ -102,9 +102,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - And in the day of his fierce anger: You're going to see God's anger. We're leading up to it now. So right now, yes, the white man is precious. Stop acting like and become that man that God is making more precious than fine gold.
 
 
-*[[1:14:21](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4461s)]* **Do we still cut off the foreskin?** — It's a law, you're supposed to do it. There's a scripture where Paul says circumcision profited nothing, because they were saying that that was necessary for you to get salvation. The people who rejected Christ was saying that that was the primary thing that you needed to be saved. Because the Greeks had stopped us from doing circumcision. The Greek stopped us for hundreds of years. So he had a 300-year reign of oppression where the Israelites were not circumcising themselves. So Paul was like, look, don't make that your primary focus. Your primary focus is to return back to Christ as your savior, to understand that he's the savior. Are we supposed to do it? Yes. I got mine at 20-something years old because my parents didn't do it, but when I read in the Bible I went and got it done. So if you don't do it, God is not gonna be like, oh, you're not coming into the kingdom. So if you do have the ability to do it, if you do have the money to do it, go and do it.
+*[[1:14:42](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4482s)]* **Do we still cut off the foreskin?** — It's a law, you're supposed to do it. There's a scripture where Paul says circumcision profited nothing, because they were saying that that was necessary for you to get salvation. The people who rejected Christ was saying that that was the primary thing that you needed to be saved. Because the Greeks had stopped us from doing circumcision. The Greek stopped us for hundreds of years. So he had a 300-year reign of oppression where the Israelites were not circumcising themselves. So Paul was like, look, don't make that your primary focus. Your primary focus is to return back to Christ as your savior, to understand that he's the savior. Are we supposed to do it? Yes. I got mine at 20-something years old because my parents didn't do it, but when I read in the Bible I went and got it done. So if you don't do it, God is not gonna be like, oh, you're not coming into the kingdom. So if you do have the ability to do it, if you do have the money to do it, go and do it.
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:19:17](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4757s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:19:30](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4770s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - And I will bring the third part through the fire: Because a nuclear fire is coming to the earth. That's where Armageddon is, that's what the lake of fire. The one third that got delivered from the fire, those men and women are precious in God's eyes. God says I'm going to pull you through the fire because you've deemed yourself precious by repenting. You grew your beard, you put your fringes on, you stopped eating shrimp, crab, lobster, you honored the Sabbath and kept it holy, you started to love your brother, you started to love your sister, you started to treat your wife as the Bible says. The scriptures say give honor to your wife, she's a weaker vessel. My job is to tell you, you wicked, we need to repent. My job is not to lie to you.
 
 
-**[Isaiah 30:8-10](/bible/isaiah/30#v8)**  *[[1:22:33](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4953s)]*
+**[Isaiah 30:8-10](/bible/isaiah/30#v8)**  *[[1:22:28](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=4948s)]*
 
 > <sup>[8](/bible/isaiah/30#v8)</sup> Now go, write it before them in a table, and note it in a book, that it may be for the time to come for ever and ever:
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 
 *[[1:39:40](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=5980s)]* **In The News: The school superintendent, in the report: "There's been a lot of talk about the student that was apprehended, that he was, you know, called up to the office."** — No discipline. No discipline because he was white. He was precious and white. Let it have been a child, this whole school would have been on lockdown, SWAT team, his house, everything. Why did the school do nothing? Why did the parents do nothing? Because he's precious and white. That's why the Lord is allowing these things to unfold before us. The righteous are gonna wake up and see what's going on.
 
-**[Sirach 30:7-12](/bible/sirach/30#v7)**  *[[1:46:19](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=6379s)]*
+**[Sirach 30:7-12](/bible/sirach/30#v7)**  *[[1:46:21](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=6381s)]*
 
 > <sup>[7](/bible/sirach/30#v7)</sup> He that maketh too much of his son shall bind up his wounds; and his bowels will be troubled at every cry.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - Bow down his neck while he is young: While he's young. Don't start squaring off for him when he's old. If you have to fight your child at 12, 13, 14, you were a horrible parent. If your child is squaring off with you as a teenager, you fail that child, and the child needs to get out your house.
 
 
-**[Proverbs 22:15](/bible/proverbs/22#v15)**  *[[2:08:55](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=7735s)]*
+**[Proverbs 22:15](/bible/proverbs/22#v15)**  *[[2:09:57](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=7797s)]*
 
 > <sup>[15](/bible/proverbs/22#v15)</sup> Foolishness is bound in the heart of a child; but the rod of correction shall drive it far from him.
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - Shall drive it far from him: That's the only way to correct them. You can't be like, oh, I don't hit my child. I've seen the kids that don't get whooping. They're in prison now, they're in the street with the Glocks, they're the drug dealers, they're the ones that's running the show. You got to show them the right way. You got to correct them.
 
 
-**[Psalms 78:17-22](/bible/psalms/78#v17)**  *[[2:11:03](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=7863s)]*
+**[Psalms 78:17-22](/bible/psalms/78#v17)**  *[[2:11:59](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=7919s)]*
 
 > <sup>[17](/bible/psalms/78#v17)</sup> And they sinned yet more against him by provoking the most High in the wilderness.
 
@@ -237,7 +237,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - And trusted not in his salvation: They didn't believe that God had their best interests at heart, and that's the way your children are. They don't believe you have their best interests at heart.
 
 
-**[Psalms 78:29-37](/bible/psalms/78#v29)**  *[[2:17:56](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=8276s)]*
+**[Psalms 78:29-37](/bible/psalms/78#v29)**  *[[2:18:08](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=8288s)]*
 
 > <sup>[29](/bible/psalms/78#v29)</sup> So they did eat, and were well filled: for he gave them their own desire;
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - Neither were they stedfast in his covenant: You're not steadfast in the covenant. You're fake. Some of you are married to actors. They're not steadfast in this truth. God made an agreement with us and you don't want to keep it. Your mind is not right, so you cannot be in the truth. You flatter, you lie, you try to run game.
 
 
-**[Deuteronomy 21:18-21](/bible/deuteronomy/21#v18)**  *[[2:37:20](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=9440s)]*
+**[Deuteronomy 21:18-21](/bible/deuteronomy/21#v18)**  *[[2:38:08](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=9488s)]*
 
 > <sup>[18](/bible/deuteronomy/21#v18)</sup> If a man have a stubborn and rebellious son, which will not obey the voice of his father, or the voice of his mother, and that, when they have chastened him, will not hearken unto them:
 
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - That he die: My job is to teach you the commandments, and you follow what the Bible says, and the Bible just said with the wicked child, to kill them. Why? Because they'll grow up, they'll shoot up a school, they'll rob, they'll kill, they'll be violent.
 
 
-**[Psalms 58:1-9](/bible/psalms/58#v1)**  *[[2:51:20](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=10280s)]*
+**[Psalms 58:1-9](/bible/psalms/58#v1)**  *[[2:51:57](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=10317s)]*
 
 > <sup>[1](/bible/psalms/58#v1)</sup> Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men?
 
@@ -352,7 +352,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 
 *[[3:07:50](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=11270s)]* **In The News: A news report on a young mother gunned down three months after giving birth to premature twins; her boyfriend is charged with murder** — She would not put this wicked man out of her life. You can't tell me nobody didn't see that he was a and tell her her life was in danger. He was able to do that because there was no real men around there telling her, yo, you need to move, you need to leave, I don't like this guy. That's why the scriptures explain to you that there's always a covering over a woman. If it's not, when she leave her father house, her father give it to a man. If she's not in her father's house and she's not with a man, it's the church.
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[3:38:54](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=13134s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[3:40:16](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=13216s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -369,7 +369,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 
 *[[3:47:37](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=13657s)]* **In The News: A commentator on the Waukesha Christmas parade attack: "There's some preliminary reports that he was also a Black Israelite."** — Did y'all see this coming? Now reports are he's a Black Hebrew Israelite, and that's going to be the primary focus now. Y'all ain't never hear me call for the death of nobody. That's why I tell you all the time we're not affiliated with any other Israelite group, and now we don't condone that behavior here, and we make it clear there's a difference between an Israelite and. We don't condone behavior.
 
-**[Romans 12:1-3](/bible/romans/12#v1)**  *[[3:56:07](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=14167s)]*
+**[Romans 12:1-3](/bible/romans/12#v1)**  *[[3:56:22](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=14182s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -394,7 +394,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - According as God hath dealt to every man the measure of faith: Because God gave me the faith to bring me here to communicate to you. This ain't the Deacon Asaph show. This ain't the IUIC show. We know why we're here, because God called us.
 
 
-**[Romans 12:9-19](/bible/romans/12#v9)**  *[[4:00:13](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=14413s)]*
+**[Romans 12:9-19](/bible/romans/12#v9)**  *[[4:00:55](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=14455s)]*
 
 > <sup>[9](/bible/romans/12#v9)</sup> Let love be without dissimulation. Abhor that which is evil; cleave to that which is good.
 
@@ -445,17 +445,17 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - Vengeance is mine: Vengeance comes from God. So we're going to stop there. We don't teach that. We don't teach the behavior I showed tonight.
 
 
-*[[4:17:43](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15463s)]* **Do we keep candles for eight days?** — That's not in the Bible. You're following what the white men do to celebrate Hanukkah. That's the menorah that's lit, and it's seven candlesticks. You don't read nothing about no eight candlesticks or nine. That's something white people made up. And the Europeans made up some foolishness about having no oil. You don't read that in the Bible. That's a fictitious story that they made up. The instructions for Hanukkah is on our website, israelunite.org, and go to High Holy Days, and you read everything you're supposed to do.
+*[[4:18:22](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15502s)]* **Do we keep candles for eight days?** — That's not in the Bible. You're following what the white men do to celebrate Hanukkah. That's the menorah that's lit, and it's seven candlesticks. You don't read nothing about no eight candlesticks or nine. That's something white people made up. And the Europeans made up some foolishness about having no oil. You don't read that in the Bible. That's a fictitious story that they made up. The instructions for Hanukkah is on our website, israelunite.org, and go to High Holy Days, and you read everything you're supposed to do.
 
-*[[4:21:37](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15697s)]* **Do you call the vaccine the mosquito bite because it's a plague?** — They say that because if you say the actual name, they ban us. That's why they said that we're putting out misinformation about it. If you say anything about the vaccine, they say you're spreading misinformation, so we cannot say it. So that's why we replace it with that. They have software that they search our videos and wait till we say a word, and then it's a trigger word, and they use that to ban a video or pull it down.
+*[[4:21:40](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15700s)]* **Do you call the vaccine the mosquito bite because it's a plague?** — They say that because if you say the actual name, they ban us. That's why they said that we're putting out misinformation about it. If you say anything about the vaccine, they say you're spreading misinformation, so we cannot say it. So that's why we replace it with that. They have software that they search our videos and wait till we say a word, and then it's a trigger word, and they use that to ban a video or pull it down.
 
-*[[4:22:26](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15746s)]* **Would it be okay to attend the wedding on the Sabbath?** — We don't do that here. Anytime we deal with a wedding, it's on Sunday. The Sabbath is for what? Is the Lord's day. You got six days to do all your stuff. If they don't do their wedding on a day to accommodate you, then don't go.
+*[[4:22:42](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15762s)]* **Would it be okay to attend the wedding on the Sabbath?** — We don't do that here. Anytime we deal with a wedding, it's on Sunday. The Sabbath is for what? Is the Lord's day. You got six days to do all your stuff. If they don't do their wedding on a day to accommodate you, then don't go.
 
-*[[4:23:22](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15802s)]* **Isn't the woman supposed to be saved by childbirth, if she continues in the truth?** — Yes, and the salvation is when the kingdom, the Most High is going to save the woman to bring children into the world after the destruction.
+*[[4:23:24](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=15804s)]* **Isn't the woman supposed to be saved by childbirth, if she continues in the truth?** — Yes, and the salvation is when the kingdom, the Most High is going to save the woman to bring children into the world after the destruction.
 
-*[[4:27:35](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16055s)]* **Can I put the kettle for my mom, 80 years old?** — No, I would not. You're helping your mom to break the Sabbath. I will not assist her in breaking the Sabbath. Your mother's not gonna die if the kettle's not on on the Sabbath day.
+*[[4:27:48](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16068s)]* **Can I put the kettle for my mom, 80 years old?** — No, I would not. You're helping your mom to break the Sabbath. I will not assist her in breaking the Sabbath. Your mother's not gonna die if the kettle's not on on the Sabbath day.
 
-**[Matthew 10:34-37](/bible/matthew/10#v34)**  *[[4:28:24](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16104s)]*
+**[Matthew 10:34-37](/bible/matthew/10#v34)**  *[[4:29:28](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16168s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -482,9 +482,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - And he that loveth son or daughter more than me is not worthy of me: I'll never tell you to side with your children and go against God.
 
 
-*[[4:30:51](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16251s)]* **Can you explain more on 144,000?** — The Bible says it's a literal number, 12,000 from each of the tribes. Read Revelations chapter seven, it says it there.
+*[[4:31:22](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16282s)]* **Can you explain more on 144,000?** — The Bible says it's a literal number, 12,000 from each of the tribes. Read Revelations chapter seven, it says it there.
 
-**[Matthew 7:6](/bible/matthew/7#v6)**  *[[4:31:38](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16298s)]*
+**[Matthew 7:6](/bible/matthew/7#v6)**  *[[4:31:51](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16311s)]*
 
 > <sup>[6](/bible/matthew/7#v6)</sup> Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them under their feet, and turn again and rend you.
 
@@ -497,7 +497,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - And turn again and rend you: And they attack you. You get what you deserve.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[4:36:21](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16581s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[4:36:33](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16593s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -506,7 +506,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - Prepare thy soul for temptation: You're gonna get tempted in this truth.
 
 
-**[Sirach 40:28](/bible/sirach/40#v28)**  *[[4:38:10](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16690s)]*
+**[Sirach 40:28](/bible/sirach/40#v28)**  *[[4:38:47](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16727s)]*
 
 > <sup>[28](/bible/sirach/40#v28)</sup> My son, lead not a beggar’s life; for better it is to die than to beg.
 
@@ -515,9 +515,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "war"]
 - For better it is to die than to beg: I will not come before you and beg. If y'all don't want to help, don't help. I don't care one way or the other. The Most High is going to make sure that we get taken care of.
 
 
-*[[4:39:30](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16770s)]* **Why Christians say God gave us grace and he did away with the law?** — If you have car insurance, if you have a cell phone, let's say you have to pay it on the first. The first comes, you don't pay it. They don't cut off your cell phone that day, they don't cut off your car insurance that day. That's called a grace period. That's why when Christ comes there will be judgment. You're under grace now, because we went into captivity and we got disconnected from the Father, so we're just learning the laws. So God is saying I'm going to give grace to you until judgment day. It says grace and truth came through Jesus Christ. Why? Because before Christ came we were put to death for our sins, but God made us a new covenant where we're washed in Jesus' blood, so we don't do animal sacrifice, puts us under grace from Christ.
+*[[4:40:03](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16803s)]* **Why Christians say God gave us grace and he did away with the law?** — If you have car insurance, if you have a cell phone, let's say you have to pay it on the first. The first comes, you don't pay it. They don't cut off your cell phone that day, they don't cut off your car insurance that day. That's called a grace period. That's why when Christ comes there will be judgment. You're under grace now, because we went into captivity and we got disconnected from the Father, so we're just learning the laws. So God is saying I'm going to give grace to you until judgment day. It says grace and truth came through Jesus Christ. Why? Because before Christ came we were put to death for our sins, but God made us a new covenant where we're washed in Jesus' blood, so we don't do animal sacrifice, puts us under grace from Christ.
 
-**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[4:42:01](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16921s)]*
+**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[4:42:20](https://www.youtube.com/watch?v=y_yLUuwK0Ho&t=16940s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[9:16](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=556s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[9:39](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=579s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - Study, pray, apply. The bishop has been saying that for years, and we are yet this day in our captivity not sober: still gossiping, still murmuring, still committing fornication, still getting drunk.
 
 
-**[John 5:39](/bible/john/5#v39)**  *[[11:08](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=668s)]*
+**[John 5:39](/bible/john/5#v39)**  *[[11:27](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=687s)]*
 
 > <sup>[39](/bible/john/5#v39)</sup> Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - If we were searching, we would not still be dabbling in the things we know to be wrong.
 
 
-**[2 Corinthians 1:1-3](/bible/2-corinthians/1#v1)**  *[[13:49](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=829s)]*
+**[2 Corinthians 1:1-3](/bible/2-corinthians/1#v1)**  *[[13:52](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=832s)]*
 
 > <sup>[1](/bible/2-corinthians/1#v1)</sup> Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints which are in all Achaia:
 >
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - Searching the scriptures is seeing ourselves in the Bible. We do not like to read, and that is why the classes that hold us accountable have the fewest views of anything out there.
 
 
-**[Psalms 119:76-77](/bible/psalms/119#v76)**  *[[15:42](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=942s)]*
+**[Psalms 119:76-77](/bible/psalms/119#v76)**  *[[16:55](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1015s)]*
 
 > <sup>[76](/bible/psalms/119#v76)</sup> Let, I pray thee, thy merciful kindness be for my comfort, according to thy word unto thy servant.
 >
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - And you still sit here wanting to get drunk, still wanting to lie, to steal, to envy, to hate your brother, your sister, your husband. How can two people who have nothing hate anything about each other?
 
 
-**[Matthew 5:4](/bible/matthew/5#v4)**  *[[20:38](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1238s)]*
+**[Matthew 5:4](/bible/matthew/5#v4)**  *[[21:01](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1261s)]*
 
 > <sup>[4](/bible/matthew/5#v4)</sup> Blessed are they that mourn: for they shall be comforted.
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - And all you brothers who cannot lose weight: it is the alcohol. That is the fat you cannot see, on your liver, your heart and your kidneys. You are drinking because you are fat and you are fat because you drink.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[28:09](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1689s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[28:30](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1710s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - I have to overcome this thing, prove myself to the Lord, and be that example to my brethren.
 
 
-*[[29:48](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1788s)]* **In The News: The class thumbnail: "I can't keep doing this. I got to stop. But I just can't."** — He played it after asking why we use alcohol for comfort. He wanted the why, not the habit.
+*[[30:27](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1827s)]* **In The News: The class thumbnail: "I can't keep doing this. I got to stop. But I just can't."** — He played it after asking why we use alcohol for comfort. He wanted the why, not the habit.
 
 *[[32:09](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=1929s)]* **In The News: Stage one of an alcoholism stages chart, the pre-alcoholic stage: drinking socially but beginning to use alcohol for relief of stress, sleep and anxiety; tolerance gradually increasing; reaching for alcohol after a stressful day; drinking more than peers but still appearing normal; thinking about alcohol often and using it as a coping mechanism** — Many of us fall into one of these stages. You may not be stage four, but you may be at the beginning of stage one. I had a stressful day, I deserve this bottle, I deserve getting a buzz -- that is the behaviour.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 
 *[[41:20](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=2480s)]* **In The News: Stage four, the late chronic stage: serious physical and mental damage; drinking to function, not to get drunk; drinking in the morning to stop the shaking; neglecting hygiene, nutrition and responsibilities; loss of interest in everything except alcohol** — Now you are a functioning alcoholic, up at six and in bed at eleven and drinking the whole time, a pint or a fifth a day. You are fasting while you sleep, so your body goes through withdrawal and you wake up with the shakes. And nothing interests you: not the Bible, not the school, not the camp, not the blitzes, not your wife, not your husband. People who stop coming to the school -- do not put it past them.
 
-**[Proverbs 20:1](/bible/proverbs/20#v1)**  *[[46:55](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=2815s)]*
+**[Proverbs 20:1](/bible/proverbs/20#v1)**  *[[47:45](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=2865s)]*
 
 > <sup>[1](/bible/proverbs/20#v1)</sup> Wine is a mocker, strong drink is raging: and whosoever is deceived thereby is not wise.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 
 *[[53:59](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=3239s)]* **In The News: The dictionary entry for a chain: a series of links used for support, restraint or the transmission of power; something that confines, restrains or secures** — That is the class. When the cup becomes a chain you cannot break from it. That is what a chain does: it confines and it restrains.
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[54:49](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=3289s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[54:56](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=3296s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -139,7 +139,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - This is the chapter all of us should know, and in a class the other Sabbath brothers could not say what tribe Joshua was. Brothers, we have to read. We have to study.
 
 
-**[2 Chronicles 34:24](/bible/2-chronicles/34#v24)**  *[[59:35](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=3575s)]*
+**[2 Chronicles 34:24](/bible/2-chronicles/34#v24)**  *[[1:00:36](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=3636s)]*
 
 > <sup>[24](/bible/2-chronicles/34#v24)</sup> Thus saith the Lord, Behold, I will bring evil upon this place, and upon the inhabitants thereof, even all the curses that are written in the book which they have read before the king of Judah:
 
@@ -148,7 +148,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - They were written in the book and read before the king of Judah, so they are not a mystery to anybody who will read them.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:00:44](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=3644s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:01:07](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=3667s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 
 *[[1:12:05](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4325s)]* **In The News: A news segment on White Clay, Nebraska -- a town of twenty-two people with four liquor stores, a few yards from the dry Pine Ridge Indian Reservation, where alcoholism is put as high as 80 per cent and almost 99 per cent of some thirteen thousand crimes were connected to alcohol** — The nations are making billions off us not being able to find solutions to our problems. We have been to that reservation and the people say there is nothing to do but drink. Our land was stolen, drink. Our chiefs were murdered, drink. Our women were stolen and raped, drink. And when I drink I become the white man -- the robber, the murderer -- and that brings me comfort.
 
-**[Proverbs 31:6-7](/bible/proverbs/31#v6)**  *[[1:16:10](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4570s)]*
+**[Proverbs 31:6-7](/bible/proverbs/31#v6)**  *[[1:16:43](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4603s)]*
 
 > <sup>[6](/bible/proverbs/31#v6)</sup> Give strong drink unto him that is ready to perish, and wine unto those that be of heavy hearts.
 >
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - Alcoholism is an issue in our nation and we cannot look over it. We have to go to the scriptures for comfort, go to God for comfort, take accountability and do what the Bible says. We can give you scriptures all day; what are you going to do with them?
 
 
-**[Ecclesiastes 7:4](/bible/ecclesiastes/7#v4)**  *[[1:17:49](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4669s)]*
+**[Ecclesiastes 7:4](/bible/ecclesiastes/7#v4)**  *[[1:18:11](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4691s)]*
 
 > <sup>[4](/bible/ecclesiastes/7#v4)</sup> The heart of the wise is in the house of mourning; but the heart of fools is in the house of mirth.
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - Why do you drink? The why is your fear. I was raped when I was three. I was stressed out at work. That is the fear kicking in, because you think you are not strong enough to deal with it sober -- and you are stronger than you think.
 
 
-**[Proverbs 23:29-34](/bible/proverbs/23#v29)**  *[[1:18:39](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4719s)]*
+**[Proverbs 23:29-34](/bible/proverbs/23#v29)**  *[[1:19:08](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4748s)]*
 
 - Who hath woe, who hath sorrow, who hath contention, who hath babbling, who hath wounds without cause, who hath redness of eyes: they that tarry long at the wine, they that go to seek mixed wine. All of those are the attributes of a drunkard.
 
@@ -218,7 +218,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 
 *[[1:22:56](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=4976s)]* **In The News: A clip of a man who had one drink too many stumbling down the street, swaying like a leaf in a hurricane** — That is the man lying on the top of a mast, like you are on a ship in the ocean. And some of you are sitting there right now saying you are good, you do not get drunk.
 
-**[1 Esdras 3:1-2](/bible/1-esdras/3#v1)**  *[[1:23:42](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5022s)]*
+**[1 Esdras 3:1-2](/bible/1-esdras/3#v1)**  *[[1:24:02](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5042s)]*
 
 > <sup>[1](/bible/1-esdras/3#v1)</sup> Now when Darius reigned, he made a great feast unto all his subjects, and unto all his household, and unto all the princes of Media and Persia,
 >
@@ -238,14 +238,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - So they all gave their wise sentences, and what the first one wrote is where this class lives.
 
 
-**[1 Esdras 3:10](/bible/1-esdras/3#v10)**  *[[1:24:23](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5063s)]*
+**[1 Esdras 3:10](/bible/1-esdras/3#v10)**  *[[1:24:46](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5086s)]*
 
 > <sup>[10](/bible/1-esdras/3#v10)</sup> The first wrote, Wine is the strongest.
 
 - The first wrote, Wine is the strongest. That is what he put down out of everything he could have named.
 
 
-**[1 Esdras 3:18-24](/bible/1-esdras/3#v18)**  *[[1:25:22](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5122s)]*
+**[1 Esdras 3:18-24](/bible/1-esdras/3#v18)**  *[[1:25:12](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5112s)]*
 
 > <sup>[18](/bible/1-esdras/3#v18)</sup> And he said thus, O ye men, how exceeding strong is wine! it causeth all men to err that drink it:
 
@@ -270,7 +270,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 > <sup>[24](/bible/1-esdras/3#v24)</sup> O ye men, is not wine the strongest, that enforceth to do thus? And when he had so spoken, he held his peace.
 
 
-**[Sirach 31:27](/bible/sirach/31#v27)**  *[[1:26:58](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5218s)]*
+**[Sirach 31:27](/bible/sirach/31#v27)**  *[[1:27:29](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5249s)]*
 
 > <sup>[27](/bible/sirach/31#v27)</sup> Wine is as good as life to a man, if it be drunk moderately: what life is then to a man that is without wine? for it was made to make men glad.
 
@@ -283,9 +283,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 
 *[[1:27:54](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5274s)]* **In The News: The dictionary entry for moderate: avoiding extremes of behaviour or expression, observing reasonable limits, calm and temperate** — That first one is the one. We put a feeling on moderation instead of a pattern: I am drinking in moderation because I do not get drunk. Moderation involves a pattern of behaviour.
 
-*[[1:29:58](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5398s)]* **In The News: An article on alcohol dependence and mental health: anxiety, depression and suicidal feelings develop because heavy drinking interferes with the chemicals the brain needs; it affects your partner, your family and friends, your work and your finances, makes you more aggressive, and using alcohol to improve your mood starts a vicious cycle** — You always see this in the people who are really drunk: anxiety, depression, suicidal thoughts. Now you cannot go to work, or you are at work getting drunk -- you need a shot to get up and go.
+*[[1:30:12](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5412s)]* **In The News: An article on alcohol dependence and mental health: anxiety, depression and suicidal feelings develop because heavy drinking interferes with the chemicals the brain needs; it affects your partner, your family and friends, your work and your finances, makes you more aggressive, and using alcohol to improve your mood starts a vicious cycle** — You always see this in the people who are really drunk: anxiety, depression, suicidal thoughts. Now you cannot go to work, or you are at work getting drunk -- you need a shot to get up and go.
 
-**[Sirach 30:23](/bible/sirach/30#v23)**  *[[1:31:24](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5484s)]*
+**[Sirach 30:23](/bible/sirach/30#v23)**  *[[1:31:48](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5508s)]*
 
 > <sup>[23](/bible/sirach/30#v23)</sup> Love thine own soul, and comfort thy heart, remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein.
 
@@ -298,14 +298,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - One sister said she did not want to bring her issues to the body. That is like saying I know I have cancer but I do not want to plague the doctor with my problems. That is what leadership is there for: to help you, to counsel you, to take you through the scriptures.
 
 
-**[Sirach 38:18](/bible/sirach/38#v18)**  *[[1:32:12](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5532s)]*
+**[Sirach 38:18](/bible/sirach/38#v18)**  *[[1:33:34](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5614s)]*
 
 > <sup>[18](/bible/sirach/38#v18)</sup> For of heaviness cometh death, and the heaviness of the heart breaketh strength.
 
 - For of heaviness cometh death, and the heaviness of the heart breaketh strength. Heaviness can kill you, and carrying it takes your strength away.
 
 
-**[Sirach 31:28-30](/bible/sirach/31#v28)**  *[[1:33:55](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5635s)]*
+**[Sirach 31:28-30](/bible/sirach/31#v28)**  *[[1:34:17](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5657s)]*
 
 > <sup>[28](/bible/sirach/31#v28)</sup> Wine measurably drunk and in season bringeth gladness of the heart, and cheerfulness of the mind:
 >
@@ -324,7 +324,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - And the first person who sees the pattern is your wife. You cannot hide the true you from your wife; she finds the bottles in the car, and deep down you know she knows.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:38:41](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5921s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:39:24](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=5964s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - Vigilance comes with being sober. You cannot be drunk and vigilant at the same time. It is like the man who gets drunk and drives: you cross that line once and you stick out like a sore thumb.
 
 
-**[Titus 2:1-2](/bible/titus/2#v1)**  *[[1:41:31](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6091s)]*
+**[Titus 2:1-2](/bible/titus/2#v1)**  *[[1:41:54](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6114s)]*
 
 > <sup>[1](/bible/titus/2#v1)</sup> But speak thou the things which become sound doctrine:
 >
@@ -350,7 +350,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - I am not saying drinking is a sin. Over-consumption and getting drunk is, and so is using alcohol as a crutch to blanket the trauma and the issues you do not want to deal with. Get below the surface, heal that, and it will take the alcoholism with it.
 
 
-**[Psalms 34:4](/bible/psalms/34#v4)**  *[[1:43:28](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6208s)]*
+**[Psalms 34:4](/bible/psalms/34#v4)**  *[[1:45:49](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6349s)]*
 
 > <sup>[4](/bible/psalms/34#v4)</sup> I sought the Lord, and he heard me, and delivered me from all my fears.
 
@@ -359,7 +359,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - And if you cannot understand that alcoholism is an issue in our community, you are contributing to the problem. You are in denial -- you are at stage three.
 
 
-**[Psalms 42:11](/bible/psalms/42#v11)**  *[[1:45:34](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6334s)]*
+**[Psalms 42:11](/bible/psalms/42#v11)**  *[[1:46:31](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6391s)]*
 
 > <sup>[11](/bible/psalms/42#v11)</sup> Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God.
 
@@ -368,7 +368,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - Hope thou in God, for I shall yet praise him. That is the answer the psalm gives, and we shall yet praise the Lord -- he is the health of my countenance and my God.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:46:36](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6396s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:47:06](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6426s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 
 *[[1:47:21](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6441s)]* **In The News: The entry for an alcogenic environment, or drinking culture: a social setting where drinking alcohol is normalized, encouraged and heavily promoted, with accessibility, affordability, marketing and social pressure** — This is America. You do not even have to go to a bar any more: you can buy a machine, put your tequila, your vodka and your scotch in it, tell it what you want, and it makes your drink.
 
-**[Luke 21:34](/bible/luke/21#v34)**  *[[1:49:04](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6544s)]*
+**[Luke 21:34](/bible/luke/21#v34)**  *[[1:49:21](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6561s)]*
 
 > <sup>[34](/bible/luke/21#v34)</sup> And take heed to yourselves, lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life, and so that day come upon you unawares.
 
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - And so that day come upon you unawares. That day is destruction, and it comes on you unawares because drunkenness takes away your perception of time and your judgment.
 
 
-**[Psalms 34:17](/bible/psalms/34#v17)**  *[[1:49:53](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6593s)]*
+**[Psalms 34:17](/bible/psalms/34#v17)**  *[[1:50:02](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6602s)]*
 
 > <sup>[17](/bible/psalms/34#v17)</sup> The righteous cry, and the Lord heareth, and delivereth them out of all their troubles.
 
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "endurance", "mental-health", "pray
 - Fast, pray, study, apply, accountability. Take a self-evaluation: am I being overly consumed with this thing? Am I hiding it? If the answer is yes, say I have a problem and deal with it instead of arranging things so nobody sees it. That is what men and women of the Lord do.
 
 
-**[2 Esdras 6:20-28](/bible/2-esdras/6#v20)**  *[[1:52:30](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6750s)]*
+**[2 Esdras 6:20-28](/bible/2-esdras/6#v20)**  *[[1:50:02](https://www.youtube.com/watch?v=gF8ALt0DzR4&t=6602s)]*
 
 > <sup>[20](/bible/2-esdras/6#v20)</sup> And when the world, that shall begin to vanish away, shall be finished, then will I shew these tokens: the books shall be opened before the firmament, and they shall see all together:
 >

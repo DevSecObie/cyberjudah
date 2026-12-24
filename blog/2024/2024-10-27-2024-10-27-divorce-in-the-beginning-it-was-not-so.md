@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 
 ## Introduction
 
-*[[5:33](https://www.youtube.com/watch?v=lConlp6tQ7o&t=333s)]* It's good to be here. Always, this is always home for me. This is where I came up at, this where I learned at, where I born and raised. Ladies, Most High and Christ bless you all. Men, Most High Christ bless you all. For those listening online, Most High and Christ bless you. I want to make this plain first: what you heard taught last week is nothing new. We've been teaching that. We just start to remind people, refresh their minds and enforce a little more, so we can move to the next level. After that we going to lay down this law and we're not bending it. We don't care about your situation or what it might be. It is what it is.
+*[[6:11](https://www.youtube.com/watch?v=lConlp6tQ7o&t=371s)]* It's good to be here. Always, this is always home for me. This is where I came up at, this where I learned at, where I born and raised. Ladies, Most High and Christ bless you all. Men, Most High Christ bless you all. For those listening online, Most High and Christ bless you. I want to make this plain first: what you heard taught last week is nothing new. We've been teaching that. We just start to remind people, refresh their minds and enforce a little more, so we can move to the next level. After that we going to lay down this law and we're not bending it. We don't care about your situation or what it might be. It is what it is.
 
 ## Scriptures Opened
 
-**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[9:35](https://www.youtube.com/watch?v=lConlp6tQ7o&t=575s)]*
+**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[10:02](https://www.youtube.com/watch?v=lConlp6tQ7o&t=602s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -38,14 +38,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - That the man of God may be perfect, throughly furnished unto all good works: So the scriptures are made, or is there, the laws are for us to correct ourselves, so we can be made perfect for the coming of Christ. I've heard people say in the past before that they believe that in that day, when the Messiah returns, that then we're going to be made perfect. No. We have to overcome sin to get that eternal life. Any of us have the capability of stop sinning. We just got to stop doing it. It is profitable to us to apply the laws in our lives, that we might be found perfect in that day. And there is no vagina, or there's no penis, worth losing eternal life.
 
 
-**[Exodus 18:20](/bible/exodus/18#v20)**  *[[14:14](https://www.youtube.com/watch?v=lConlp6tQ7o&t=854s)]*
+**[Exodus 18:20](/bible/exodus/18#v20)**  *[[14:31](https://www.youtube.com/watch?v=lConlp6tQ7o&t=871s)]*
 
 > <sup>[20](/bible/exodus/18#v20)</sup> And thou shalt teach them ordinances and laws, and shalt shew them the way wherein they must walk, and the work that they must do.
 
 - And thou shalt teach them ordinances and laws: We have to show our people the laws of God. Well, here's the first step: we must be keeping the laws of God. We cannot be hypocritical as teachers. Today's class is entitled Divorce, In The Beginning It Was Not So. For us to level up as individuals and as a body in Christ, we have to do things different from what the world is doing. This is the building back of Christ's Kingdom. So we can't be subject to our own lust in our hearts that we can't control.
 
 
-**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[15:58](https://www.youtube.com/watch?v=lConlp6tQ7o&t=958s)]*
+**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[16:40](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1000s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 >
@@ -54,9 +54,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - keep the commandments: That's straight. If you want eternal life, we have to do what? Keep the Commandments. Very simple. We have to observe what the laws are, plain and simple, and then we have to remove our emotions out of it and just do what it says God said for us.
 
 
-*[[16:56](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1016s)]* When I came to this Truth, we taught multiple wives. That's what we taught, and I believed it. And I was looking for a second wife. And then I start reading the scriptures, and I had to reason with myself. Well, it says one wife. And then I find every scripture on multiple marriages in the Bible. I look for every single one, and I found something wrong with every one. And I had to come to myself, and I said, self, either you're going to live in denial to fulfill your lust, or you're going to be honest. Thank the Lord, 'cause I would have ruined and wrecked a marriage and wrecked my life 30 years ago behind that stuff. So I'm telling you, man, get yourself a wife. Lay off the porn. Leave it alone. It's destroying your minds.
+*[[17:30](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1050s)]* When I came to this Truth, we taught multiple wives. That's what we taught, and I believed it. And I was looking for a second wife. And then I start reading the scriptures, and I had to reason with myself. Well, it says one wife. And then I find every scripture on multiple marriages in the Bible. I look for every single one, and I found something wrong with every one. And I had to come to myself, and I said, self, either you're going to live in denial to fulfill your lust, or you're going to be honest. Thank the Lord, 'cause I would have ruined and wrecked a marriage and wrecked my life 30 years ago behind that stuff. So I'm telling you, man, get yourself a wife. Lay off the porn. Leave it alone. It's destroying your minds.
 
-**[2 Esdras 7:20-23](/bible/2-esdras/7#v20)**  *[[19:16](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1156s)]*
+**[2 Esdras 7:20-23](/bible/2-esdras/7#v20)**  *[[20:11](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1211s)]*
 
 > <sup>[20](/bible/2-esdras/7#v20)</sup> For there be many that perish in this life, because they despise the law of God that is set before them.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and said of the most High, that he is not: That's like a Christian: God knows my heart. Yes, he knows your heart. Your heart is evil. I don't listen to my wife and I don't listen to myself. I listen to what the Bible says.
 
 
-**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[25:04](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1504s)]*
+**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[25:53](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1553s)]*
 
 > <sup>[2](/bible/proverbs/4#v2)</sup> For I give you good doctrine, forsake ye not my law.
 
@@ -91,18 +91,18 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - Keep thy heart with all diligence: You know how you keep your heart with all diligence? Observing the Commandments. The Commandments are straight.
 
 
-*[[26:54](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1614s)]* I was saying, when I teach, a lot of times I'm at a place: how do I save a soul? Because it's easy to cut somebody and tell them what they're doing wrong, but how do you convey God's message to turn their minds around to observing of God's laws? You men, you on this internet looking at things you shouldn't be looking at, and I'm like, what is the amazement? But damn it, it's only two breasts. It's just the same two you've been seeing for years.
+*[[27:48](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1668s)]* I was saying, when I teach, a lot of times I'm at a place: how do I save a soul? Because it's easy to cut somebody and tell them what they're doing wrong, but how do you convey God's message to turn their minds around to observing of God's laws? You men, you on this internet looking at things you shouldn't be looking at, and I'm like, what is the amazement? But damn it, it's only two breasts. It's just the same two you've been seeing for years.
 
-**[Proverbs 4:25](/bible/proverbs/4#v25)**  *[[29:15](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1755s)]*
+**[Proverbs 4:25](/bible/proverbs/4#v25)**  *[[29:41](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1781s)]*
 
 > <sup>[25](/bible/proverbs/4#v25)</sup> Let thine eyes look right on, and let thine eyelids look straight before thee.
 
 - Let thine eyes look right on, and let thine eyelids look straight before thee: So you're on a straight path. Don't get distracted to the left and the right. Don't look, because your eyes, you make a covenant with your eyes and you get led away.
 
 
-*[[30:05](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1805s)]* No more backdoor marriages. We're still finding back marriages going on that is all lust driven. If a dude is trying to deal with you on the low, he doesn't value you. He's going to say all the things you think he means, but the one thing that really matters is openly admitted to the world that he is taking you for his wife, and he's proud to have you. And men, if you do that, it shows you that your spirit is very low.
+*[[30:21](https://www.youtube.com/watch?v=lConlp6tQ7o&t=1821s)]* No more backdoor marriages. We're still finding back marriages going on that is all lust driven. If a dude is trying to deal with you on the low, he doesn't value you. He's going to say all the things you think he means, but the one thing that really matters is openly admitted to the world that he is taking you for his wife, and he's proud to have you. And men, if you do that, it shows you that your spirit is very low.
 
-**[Proverbs 4:26-27](/bible/proverbs/4#v26)**  *[[39:46](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2386s)]*
+**[Proverbs 4:26-27](/bible/proverbs/4#v26)**  *[[40:14](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2414s)]*
 
 > <sup>[26](/bible/proverbs/4#v26)</sup> Ponder the path of thy feet, and let all thy ways be established.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - Turn not to the right hand nor to the left: Straight Commandments. What does this have to do with divorce? We're establishing the laws of God.
 
 
-**[Proverbs 19:2-3](/bible/proverbs/19#v2)**  *[[43:06](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2586s)]*
+**[Proverbs 19:2-3](/bible/proverbs/19#v2)**  *[[43:50](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2630s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
@@ -124,14 +124,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - The foolishness of man perverteth his way: And his heart fretteth against the Lord. He's grieved to keep God's Commandments. It frets a man that don't want to be corrected. He wants to do things his way.
 
 
-**[Proverbs 18:2](/bible/proverbs/18#v2)**  *[[46:47](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2807s)]*
+**[Proverbs 18:2](/bible/proverbs/18#v2)**  *[[47:21](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2841s)]*
 
 > <sup>[2](/bible/proverbs/18#v2)</sup> A fool hath no delight in understanding, but that his heart may discover itself.
 
 - A fool hath no delight in understanding, but that his heart may discover itself: Whatever his heart wants, he gives into it. He'll make exceptions. The Commandments are straight, but we in our mind start convincing ourselves that it's all right to do what we want to do.
 
 
-**[Malachi 2:15](/bible/malachi/2#v15)**  *[[48:58](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2938s)]*
+**[Malachi 2:15](/bible/malachi/2#v15)**  *[[49:28](https://www.youtube.com/watch?v=lConlp6tQ7o&t=2968s)]*
 
 > <sup>[15](/bible/malachi/2#v15)</sup> And did not he make one? Yet had he the residue of the spirit. And wherefore one? That he might seek a godly seed. Therefore take heed to your spirit, and let none deal treacherously against the wife of his youth.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - Therefore take heed to your spirit: Consider yourself, that you do not deal treacherously with your wife. I'm talking to you men now. You are supposed to be a god. You have to move like a god. You have to speak like a god. You have to conduct yourself like a god. The minute she know that she can control you with her body, she knows you a simp. But one thing, you never going to have me subjection to no vagina.
 
 
-**[Malachi 2:14](/bible/malachi/2#v14)**  *[[52:41](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3161s)]*
+**[Malachi 2:14](/bible/malachi/2#v14)**  *[[52:59](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3179s)]*
 
 > <sup>[14](/bible/malachi/2#v14)</sup> Yet ye say, Wherefore? Because the Lord hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.
 
@@ -149,20 +149,20 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 
 *[[54:42](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3282s)]* **In The News: A speaker on brain research: "Your brain is moldable, adaptable like everything you do. It is not rigid."** — Our minds have been molded either to do right or to do wrong. If we want to mold a mind to do right, we can find it and apply of the scripture. Simple.
 
-*[[58:27](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3507s)]* **In The News: The speaker on dopamine: "It makes you feel good. We call the reward chemical."** — Now what she saying is right, but we're gonna give you the scriptures.
+*[[57:33](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3453s)]* **In The News: The speaker on dopamine: "It makes you feel good. We call the reward chemical."** — Now what she saying is right, but we're gonna give you the scriptures.
 
-**[Wisdom of Solomon 7:2](/bible/wisdom-of-solomon/7#v2)**  *[[59:36](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3576s)]*
+**[Wisdom of Solomon 7:2](/bible/wisdom-of-solomon/7#v2)**  *[[59:58](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3598s)]*
 
 > <sup>[2](/bible/wisdom-of-solomon/7#v2)</sup> And in my mother’s womb was fashioned to be flesh in the time of ten months, being compacted in blood, of the seed of man, and the pleasure that came with sleep.
 
 - and the pleasure that came with sleep: And the pleasure that came with sleep, and that's sex. That's the dopamine. That's what Solomon understood. There's a pleasure with it, there's a gratification, and when you get that, you want it again and again. You start doing that, that dopamine, you're hooked, and that's why some of you dudes be up all night scrolling uncontrollably.
 
 
-*[[1:00:31](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3631s)]* **In The News: The speaker: "If you have sex with somebody outside of marriage, you're to have the same reward. Now here's the problem."** — He have a whole wife upstairs, and he downstairs watching porn. You downstairs on porn, because you in a relationship with Pornhub. I'm tell you something, your mind is fried, and the only thing that's going to disconnect that is the application of God's laws.
+*[[1:01:21](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3681s)]* **In The News: The speaker: "If you have sex with somebody outside of marriage, you're to have the same reward. Now here's the problem."** — He have a whole wife upstairs, and he downstairs watching porn. You downstairs on porn, because you in a relationship with Pornhub. I'm tell you something, your mind is fried, and the only thing that's going to disconnect that is the application of God's laws.
 
-*[[1:02:24](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3744s)]* **In The News: The speaker: "Your brain is supposed to form longterm bonding relationships with somebody you're married to, but your behavior, your experience is actually forming and changing the brain."** — If you had sexual partners prior to your marriage, you have formed a bond with these people. It was always supposed to be one man and one woman. That's what the scripture says. The first man was the last man in her life, and the first woman was the last one in your life, so you wouldn't have no recall of somebody else to even entertain.
+*[[1:02:54](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3774s)]* **In The News: The speaker: "Your brain is supposed to form longterm bonding relationships with somebody you're married to, but your behavior, your experience is actually forming and changing the brain."** — If you had sexual partners prior to your marriage, you have formed a bond with these people. It was always supposed to be one man and one woman. That's what the scripture says. The first man was the last man in her life, and the first woman was the last one in your life, so you wouldn't have no recall of somebody else to even entertain.
 
-**[Sirach 7:26](/bible/sirach/7#v26)**  *[[1:04:37](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3877s)]*
+**[Sirach 7:26](/bible/sirach/7#v26)**  *[[1:05:07](https://www.youtube.com/watch?v=lConlp6tQ7o&t=3907s)]*
 
 > <sup>[26](/bible/sirach/7#v26)</sup> Hast thou a wife after thy mind? forsake her not: but give not thyself over to a light woman.
 
@@ -171,11 +171,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - forsake her not: But give not thyself over to a light woman. If you have a wife that's after your mind, that you link with, don't give yourself over to that.
 
 
-*[[1:07:15](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4035s)]* **In The News: The speaker on oxytocin: "When a woman has sexual intercourse with a man and the two become one, her brain is flooded with oxytocin, and oxytocin makes her feel close to you."** — When you deal with a woman sexually, you humble her. So that's what she's talking about scientifically, but the Bible says you humble her. Your mentality is directly tied into your body, your physical. It's all one.
+*[[1:07:56](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4076s)]* **In The News: The speaker on oxytocin: "When a woman has sexual intercourse with a man and the two become one, her brain is flooded with oxytocin, and oxytocin makes her feel close to you."** — When you deal with a woman sexually, you humble her. So that's what she's talking about scientifically, but the Bible says you humble her. Your mentality is directly tied into your body, your physical. It's all one.
 
-*[[1:09:11](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4151s)]* **In The News: The speaker: "Now we know that in 20 seconds, 20 seconds, if a guy is hugging a girl..."** — It's scriptural.
+*[[1:09:43](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4183s)]* **In The News: The speaker: "Now we know that in 20 seconds, 20 seconds, if a guy is hugging a girl..."** — It's scriptural.
 
-**[Sirach 9:9](/bible/sirach/9#v9)**  *[[1:09:56](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4196s)]*
+**[Sirach 9:9](/bible/sirach/9#v9)**  *[[1:10:19](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4219s)]*
 
 > <sup>[9](/bible/sirach/9#v9)</sup> Sit not at all with another man’s wife, nor sit down with her in thine arms, and spend not thy money with her at the wine; lest thine heart incline unto her, and so through thy desire thou fall into destruction.
 
@@ -188,9 +188,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 
 *[[1:13:21](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4401s)]* **In The News: The speaker: "If you marry a woman that's been with 10 different men, that's a lot of imprinting, because for a woman sex changes your DNA."** — And again, they could be healed with the word of God. But there's a spiritual part of that that connects you.
 
-*[[1:14:19](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4459s)]* **In The News: The speaker: "A lot of times you wonder why relationships are not working, because they're comparing you with other lovers."** — In the beginning it was not so. It was one man to one woman. There was no divorce. Divorce was brought into the scriptures because we were bitter with the women. We were not moving right with the women.
+*[[1:14:28](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4468s)]* **In The News: The speaker: "A lot of times you wonder why relationships are not working, because they're comparing you with other lovers."** — In the beginning it was not so. It was one man to one woman. There was no divorce. Divorce was brought into the scriptures because we were bitter with the women. We were not moving right with the women.
 
-**[Acts 24:16](/bible/acts/24#v16)**  *[[1:21:33](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4893s)]*
+**[Acts 24:16](/bible/acts/24#v16)**  *[[1:22:16](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4936s)]*
 
 > <sup>[16](/bible/acts/24#v16)</sup> And herein do I exercise myself, to have always a conscience void of offence toward God, and toward men.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 
 <div class="reading">
 
-Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6tQ7o&t=4999s)]*
+Reading from On the screen  *[[1:23:55](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5035s)]*
 
 > Stop using God to get married but won't use him to stay married.
 
@@ -208,7 +208,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 </div>
 
 
-**[Sirach 50:28-29](/bible/sirach/50#v28)**  *[[1:24:11](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5051s)]*
+**[Sirach 50:28-29](/bible/sirach/50#v28)**  *[[1:24:43](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5083s)]*
 
 > <sup>[28](/bible/sirach/50#v28)</sup> Blessed is he that shall be exercised in these things; and he that layeth them up in his heart shall become wise.
 
@@ -223,7 +223,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - who giveth wisdom to the godly: God is going to give you exactly who you are. He's going to give you the mirror view. That's why I said, sister, if you see him trying to, on a low, back door you, he's thinking little of you.
 
 
-**[Matthew 19:3](/bible/matthew/19#v3)**  *[[1:31:43](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5503s)]*
+**[Matthew 19:3](/bible/matthew/19#v3)**  *[[1:32:14](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5534s)]*
 
 > <sup>[3](/bible/matthew/19#v3)</sup> The Pharisees also came unto him, tempting him, and saying unto him, Is it lawful for a man to put away his wife for every cause?
 
@@ -232,7 +232,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - Is it lawful for a man to put away his wife for every cause: In other words, they knew that that's not how it was from the beginning. They understood that from the beginning there was no divorce, even though there was a law. They understood divorce was written in there, and they was trying to use that to trap him.
 
 
-**[Matthew 19:7-8](/bible/matthew/19#v7)**  *[[1:33:32](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5612s)]*
+**[Matthew 19:7-8](/bible/matthew/19#v7)**  *[[1:33:56](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5636s)]*
 
 > <sup>[7](/bible/matthew/19#v7)</sup> They say unto him, Why did Moses then command to give a writing of divorcement, and to put her away?
 
@@ -245,14 +245,14 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - but from the beginning it was not so: That but is to tell you, whatever was written in Deuteronomy 24 concerning divorce does not stand. Christ came to take away the cloak of Sin from us. In the beginning it was man and woman, and that's it.
 
 
-**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:35:25](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5725s)]*
+**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:36:08](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5768s)]*
 
 > <sup>[19](/bible/colossians/3#v19)</sup> Husbands, love your wives, and be not bitter against them.
 
 - Husbands, love your wives, and be not bitter against them: That was the problem. We were against the wives, and many times without any cause. We just wanted a new woman. Had we stayed Godly, we would have had a woman, that would have been it. Had the woman stayed Godly, she would have known no man. We're not going to go in there on adultery and fornication and porn and all that foolishness.
 
 
-**[Genesis 2:18-20](/bible/genesis/2#v18)**  *[[1:37:22](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5842s)]*
+**[Genesis 2:18-20](/bible/genesis/2#v18)**  *[[1:38:23](https://www.youtube.com/watch?v=lConlp6tQ7o&t=5903s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -265,33 +265,33 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - And Adam gave names to all cattle: All these cattle, all these fowls, they all had a mate. So I'm going to make him a help that is meet for him, a woman that's fashioned just for him. So if you're a righteous man, God got a woman just made right for you, and if you a evil man, God got woman fashioned just for you.
 
 
-**[Genesis 2:24](/bible/genesis/2#v24)**  *[[1:45:17](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6317s)]*
+**[Genesis 2:24](/bible/genesis/2#v24)**  *[[1:45:41](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6341s)]*
 
 > <sup>[24](/bible/genesis/2#v24)</sup> Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.
 
 
-**[Matthew 19:6](/bible/matthew/19#v6)**  *[[1:45:17](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6317s)]*
+**[Matthew 19:6](/bible/matthew/19#v6)**  *[[1:46:03](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6363s)]*
 
 > <sup>[6](/bible/matthew/19#v6)</sup> Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
 
 - let not man put asunder: Let no man split. In marriages, we understand there's going to be trouble in the flesh. Men, you going to have some of these women ain't going to be right, but you can't leave them, unless it's fornication. As wise master builders, we have to be able to mold them into the woman that they need to be for us. Do you pray with your wife? Do you study with your wife? Are you only using the Bible when you weaponizing it to correct her, or you guiding her and molding her?
 
 
-**[Sirach 26:23](/bible/sirach/26#v23)**  *[[1:47:34](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6454s)]*
+**[Sirach 26:23](/bible/sirach/26#v23)**  *[[1:48:08](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6488s)]*
 
 > <sup>[23](/bible/sirach/26#v23)</sup> A wicked woman is given as a portion to a wicked man: but a godly woman is given to him that feareth the Lord.
 
 - A wicked woman is given as a portion to a wicked man: What is the word, one word I want there? Given. Given from who? God. That's why I said, don't come to me and tell me your wife is wicked. But why did he give me that portion? 'Cause you're wicked. That's what the Bible just said. It takes two. If he's wicked, fix him. You men, you got problems with your wives, be the wise master builder and fix it. Even with problems with your wives, there was no divorce.
 
 
-**[Genesis 5:5](/bible/genesis/5#v5)**  *[[1:50:47](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6647s)]*
+**[Genesis 5:5](/bible/genesis/5#v5)**  *[[1:51:57](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6717s)]*
 
 > <sup>[5](/bible/genesis/5#v5)</sup> And all the days that Adam lived were nine hundred and thirty years: and he died.
 
 - And all the days that Adam lived were nine hundred and thirty years: So his whole life he was with the woman he had. But he never told him break up. That's why Christ said, in the beginning was not so. This is Genesis. This the beginning. This is before Deuteronomy. In the beginning there's no reference of just leave her.
 
 
-**[Job 2:9-10](/bible/job/2#v9)**  *[[1:53:07](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6787s)]*
+**[Job 2:9-10](/bible/job/2#v9)**  *[[1:53:28](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6808s)]*
 
 > <sup>[9](/bible/job/2#v9)</sup> Then said his wife unto him, Dost thou still retain thine integrity? curse God, and die.
 
@@ -302,14 +302,14 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - Thou speakest as one of the foolish women speaketh: He didn't listen to her. In your mind, if you hear that, you're like, yo, I got to get away from this woman. Nobody want to hear that.
 
 
-**[Job 42:13](/bible/job/42#v13)**  *[[1:54:48](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6888s)]*
+**[Job 42:13](/bible/job/42#v13)**  *[[1:55:43](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6943s)]*
 
 > <sup>[13](/bible/job/42#v13)</sup> He had also seven sons and three daughters.
 
 - He had also seven sons and three daughters: So after he went through his affliction, he had children. He regrew everything.
 
 
-**[Job 31:1-2](/bible/job/31#v1)**  *[[1:55:54](https://www.youtube.com/watch?v=lConlp6tQ7o&t=6954s)]*
+**[Job 31:1-2](/bible/job/31#v1)**  *[[1:56:47](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7007s)]*
 
 > <sup>[1](/bible/job/31#v1)</sup> I made a covenant with mine eyes; why then should I think upon a maid?
 
@@ -320,7 +320,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - For what portion of God is there from above: Well, the one you got, that's your portion.
 
 
-**[Job 31:10-12](/bible/job/31#v10)**  *[[1:57:40](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7060s)]*
+**[Job 31:10-12](/bible/job/31#v10)**  *[[1:58:32](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7112s)]*
 
 > <sup>[10](/bible/job/31#v10)</sup> Then let my wife grind unto another, and let others bow down upon her.
 
@@ -333,30 +333,30 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - and would root out all mine increase: You get a wife, you begin with a possession, you grow your family. Now she said something was stupid, you correct her, you get her mind right, and then you go to make babies with her. You keep your family. So if it's good enough for Job, why is not good enough for us? It's forever. One man, one woman, forever.
 
 
-**[Job 31:33](/bible/job/31#v33)**  *[[2:01:14](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7274s)]*
+**[Job 31:33](/bible/job/31#v33)**  *[[2:01:22](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7282s)]*
 
 > <sup>[33](/bible/job/31#v33)</sup> If I covered my transgressions as Adam, by hiding mine iniquity in my bosom:
 
 - If I covered my transgressions as Adam: Take accountability. As good as a man Job was, he had problems. His wife spoke unadvisedly. But guess what? Don't use that as a reason to leave, except it be for what? She has to go sleep with somebody else, commit sexual immorality. I ain't talking about physical. She was not discreet. She showed her nakedness to another man.
 
 
-**[Sirach 13:16](/bible/sirach/13#v16)**  *[[2:04:06](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7446s)]*
+**[Sirach 13:16](/bible/sirach/13#v16)**  *[[2:04:38](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7478s)]*
 
 > <sup>[16](/bible/sirach/13#v16)</sup> All flesh consorteth according to kind, and a man will cleave to his like.
 
 - and a man will cleave to his like: You're going to cleave to the people that's just like you. So if that the case, and you saying that you want to be right, then we need to work on this, babe. Let me first start with me and be the better example of what a man of God is supposed to be, for you to see, and then let me guide you along the way.
 
 
-*[[2:06:40](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7600s)]* Now I'm married 30 years. My wife was with me when I had nothing. There should be a sense of loyalty, even with your problems. God will frown on me to be that kind of man.
+*[[2:07:19](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7639s)]* Now I'm married 30 years. My wife was with me when I had nothing. There should be a sense of loyalty, even with your problems. God will frown on me to be that kind of man.
 
-**[Deuteronomy 22:23](/bible/deuteronomy/22#v23)**  *[[2:09:13](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7753s)]*
+**[Deuteronomy 22:23](/bible/deuteronomy/22#v23)**  *[[2:09:23](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7763s)]*
 
 > <sup>[23](/bible/deuteronomy/22#v23)</sup> If a damsel that is a virgin be betrothed unto an husband, and a man find her in the city, and lie with her;
 
 - If a damsel that is a virgin be betrothed unto an husband: So now we know a betrothal is what you call engagement today. Even though that man has not slept with her at that point, they are promised. That agreement was created. It stands. Now if you break that bond, you're an adulterer.
 
 
-**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[2:10:01](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7801s)]*
+**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[2:10:24](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7824s)]*
 
 > <sup>[16](/bible/exodus/22#v16)</sup> And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife.
 
@@ -367,7 +367,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - If her father utterly refuse to give her unto him: He said, now you got to pay, because the father, his daughter is his investment. He's growing her up, preparing her as a virgin to give her to a man. But in some cases the father can refuse.
 
 
-**[Numbers 30:4-5](/bible/numbers/30#v4)**  *[[2:12:47](https://www.youtube.com/watch?v=lConlp6tQ7o&t=7967s)]*
+**[Numbers 30:4-5](/bible/numbers/30#v4)**  *[[2:13:39](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8019s)]*
 
 > <sup>[4](/bible/numbers/30#v4)</sup> And her father hear her vow, and her bond wherewith she hath bound her soul, and her father shall hold his peace at her: then all her vows shall stand, and every bond wherewith she hath bound her soul shall stand.
 
@@ -378,23 +378,23 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - But if her father disallow her in the day that he heareth: The first time he hears it, if he says, oh no, no, I don't agree with that, it does not stand. So I'm telling you in here: if you all are betrothed and we don't say nothing, it stands. Young men, if you have a father in truth, those are ones that make the decision. If we hear that and we say no, this does not stand, it does not stand.
 
 
-**[Tobit 7:14](/bible/tobit/7#v14)**  *[[2:17:41](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8261s)]*
+**[Tobit 7:14](/bible/tobit/7#v14)**  *[[2:18:45](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8325s)]*
 
 > <sup>[14](/bible/tobit/7#v14)</sup> And called Edna his wife, and took paper, and did write an instrument of covenants, and sealed it.
 
 - and took paper, and did write an instrument of covenants: That's one of the steps in coming together. Now mind you, this is before you consummate, before you have sex, that the agreement is signed. So ladies, let me help you out. If he's not going to openly profess that he's taking you, and give you a piece of paper prior to you sleep with him, that he's not serious. Men, we will say whatever we want. We want sex. It's not until after we get the sex then you find out who we really are.
 
 
-*[[2:21:08](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8468s)]* Here's the thing: without that paperwork, ladies, you can get played. You done let that man swell up your belly, and then you stuck.
+*[[2:21:57](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8517s)]* Here's the thing: without that paperwork, ladies, you can get played. You done let that man swell up your belly, and then you stuck.
 
-**[Sirach 42:7](/bible/sirach/42#v7)**  *[[2:25:52](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8752s)]*
+**[Sirach 42:7](/bible/sirach/42#v7)**  *[[2:26:24](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8784s)]*
 
 > <sup>[7](/bible/sirach/42#v7)</sup> Deliver all things in number and weight; and put all in writing that thou givest out, or receivest in.
 
 - and put all in writing that thou givest out, or receivest in: Whatever you going to give out, whatever you going to receive, you better make sure it's writing. A man ain't going to have no problem with that if he's right. I want you all come in and celebrate with me.
 
 
-**[Tobit 8:17-19](/bible/tobit/8#v17)**  *[[2:27:41](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8861s)]*
+**[Tobit 8:17-19](/bible/tobit/8#v17)**  *[[2:27:58](https://www.youtube.com/watch?v=lConlp6tQ7o&t=8878s)]*
 
 > <sup>[17](/bible/tobit/8#v17)</sup> Thou art to be praised, because thou hast had mercy of two that were the only begotten children of their fathers: grant them mercy, O Lord, and finish their life in health with joy and mercy.
 
@@ -407,14 +407,14 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - And he kept the wedding feast fourteen days: It was a open sign of the union of a marriage, of a family come together. Why would you want to cheat us, as fathers, out of that experience, seeing you all come together? Why would you come to us to grieve us with adultery? Why would you come and grieve us with a divorce?
 
 
-**[Tobit 8:7](/bible/tobit/8#v7)**  *[[2:30:13](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9013s)]*
+**[Tobit 8:7](/bible/tobit/8#v7)**  *[[2:30:22](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9022s)]*
 
 > <sup>[7](/bible/tobit/8#v7)</sup> And now, O Lord, I take not this my sister for lust, but uprightly: therefore mercifully ordain that we may become aged together.
 
 - I take not this my sister for lust, but uprightly: Yeah, I want sex, of course. But I do it because I want to become aged with her. I want to build a family. I want to have righteous children. We making it work, with all our problems we had, but we're still here. Because why? We fear God.
 
 
-**[Ecclesiastes 9:9-10](/bible/ecclesiastes/9#v9)**  *[[2:33:58](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9238s)]*
+**[Ecclesiastes 9:9-10](/bible/ecclesiastes/9#v9)**  *[[2:34:41](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9281s)]*
 
 > <sup>[9](/bible/ecclesiastes/9#v9)</sup> Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that is thy portion in this life, and in thy labour which thou takest under the sun.
 
@@ -427,7 +427,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - Whatsoever thy hand findeth to do, do it with thy might: Endeavor to keep the unity. Fight for the relationship. Ladies, fight for your relationship. I said it before: you woman will protect your cell phone with all these passwords, but you won't protect your marriage.
 
 
-**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[2:38:24](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9504s)]*
+**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[2:39:22](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9562s)]*
 
 > <sup>[1](/bible/1-corinthians/7#v1)</sup> Now concerning the things whereof ye wrote unto me: It is good for a man not to touch a woman.
 
@@ -440,16 +440,16 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - Nevertheless, to avoid fornication, let every man have his own wife: That's what Paul's message is, is to focus on God, but avoid fornication, take a wife. But take her honorably. Get marriage papers. Have a wedding feast. Let us celebrate it.
 
 
-*[[2:41:20](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9680s)]* I'm saying for you as a man, that you need a woman to maintain you, that's not wife, that's a mother. If a woman maintain a man, she's full of reproach.
+*[[2:42:14](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9734s)]* I'm saying for you as a man, that you need a woman to maintain you, that's not wife, that's a mother. If a woman maintain a man, she's full of reproach.
 
-**[1 Corinthians 7:8](/bible/1-corinthians/7#v8)**  *[[2:44:27](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9867s)]*
+**[1 Corinthians 7:8](/bible/1-corinthians/7#v8)**  *[[2:44:53](https://www.youtube.com/watch?v=lConlp6tQ7o&t=9893s)]*
 
 > <sup>[8](/bible/1-corinthians/7#v8)</sup> I say therefore to the unmarried and widows, It is good for them if they abide even as I.
 
 - It is good for them if they abide even as I: Paul said, I was single. I didn't have a wife. Did Paul burn? Yeah, but he contained it. These guys will spend their whole life, their whole doctrine is a multiple wife doctrine.
 
 
-**[1 Corinthians 7:9-11](/bible/1-corinthians/7#v9)**  *[[2:52:05](https://www.youtube.com/watch?v=lConlp6tQ7o&t=10325s)]*
+**[1 Corinthians 7:9-11](/bible/1-corinthians/7#v9)**  *[[2:53:02](https://www.youtube.com/watch?v=lConlp6tQ7o&t=10382s)]*
 
 > <sup>[9](/bible/1-corinthians/7#v9)</sup> But if they cannot contain, let them marry: for it is better to marry than to burn.
 
@@ -468,7 +468,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - and let not the husband put away his wife: Husband, do not put away your wife. Preserve the marriage.
 
 
-**[1 Corinthians 7:12-15](/bible/1-corinthians/7#v12)**  *[[2:57:33](https://www.youtube.com/watch?v=lConlp6tQ7o&t=10653s)]*
+**[1 Corinthians 7:12-15](/bible/1-corinthians/7#v12)**  *[[2:57:29](https://www.youtube.com/watch?v=lConlp6tQ7o&t=10649s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 
@@ -485,21 +485,21 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - But if the unbelieving depart, let him depart: So now, if that unbelieving spouse leaves, or you said enough because they're hindering your walk, then you're free. That's for people coming in and giving that spouse time to get their mind right. But if you in here serving and your wife isn't here serving God, that doesn't apply to you.
 
 
-**[1 Corinthians 7:17](/bible/1-corinthians/7#v17)**  *[[3:02:43](https://www.youtube.com/watch?v=lConlp6tQ7o&t=10963s)]*
+**[1 Corinthians 7:17](/bible/1-corinthians/7#v17)**  *[[3:03:09](https://www.youtube.com/watch?v=lConlp6tQ7o&t=10989s)]*
 
 > <sup>[17](/bible/1-corinthians/7#v17)</sup> But as God hath distributed to every man, as the Lord hath called every one, so let him walk. And so ordain I in all churches.
 
 - But as God hath distributed to every man, as the Lord hath called every one, so let him walk: This is the key point right here. You came with a wife, don't seek to get rid of your wife. You came single, don't seek to get married. Keep the union together first and foremost. This ain't like no deep understanding. It's the application of what we read, because it's straight commandment.
 
 
-**[1 Corinthians 7:27](/bible/1-corinthians/7#v27)**  *[[3:04:55](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11095s)]*
+**[1 Corinthians 7:27](/bible/1-corinthians/7#v27)**  *[[3:05:15](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11115s)]*
 
 > <sup>[27](/bible/1-corinthians/7#v27)</sup> Art thou bound unto a wife? seek not to be loosed. Art thou loosed from a wife? seek not a wife.
 
 - Art thou loosed from a wife? seek not a wife: So if you don't have a wife, don't seek a wife.
 
 
-**[Matthew 19:9](/bible/matthew/19#v9)**  *[[3:06:38](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11198s)]*
+**[Matthew 19:9](/bible/matthew/19#v9)**  *[[3:06:33](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11193s)]*
 
 > <sup>[9](/bible/matthew/19#v9)</sup> And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.
 
@@ -508,7 +508,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - and shall marry another, committeth adultery: You cause her to commit adultery, and the man that slept with her, you cause him commit adultery. So now you got three strikes on adultery right there.
 
 
-**[Matthew 5:31-32](/bible/matthew/5#v31)**  *[[3:08:11](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11291s)]*
+**[Matthew 5:31-32](/bible/matthew/5#v31)**  *[[3:08:29](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11309s)]*
 
 > <sup>[31](/bible/matthew/5#v31)</sup> It hath been said, Whosoever shall put away his wife, let him give her a writing of divorcement:
 >
@@ -519,7 +519,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - and whosoever shall marry her that is divorced committeth adultery: Why is it written twice in the book of Matthew? To make sure these ignorant Black Hebrew Israelite people can understand you cannot do it. You cannot stand before God in that day and be justified in your actions.
 
 
-**[Matthew 19:10-11](/bible/matthew/19#v10)**  *[[3:09:50](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11390s)]*
+**[Matthew 19:10-11](/bible/matthew/19#v10)**  *[[3:10:25](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11425s)]*
 
 > <sup>[10](/bible/matthew/19#v10)</sup> His disciples say unto him, If the case of the man be so with his wife, it is not good to marry.
 
@@ -530,23 +530,23 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - All men cannot receive this saying, save they to whom it is given: That's why it's better to marry than to burn. It has to be given by gift of God. That means you got self-control. You rule your mind.
 
 
-*[[3:13:21](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11601s)]* It's one shot deal, bro. So when you have that, that's the one you have, you better make the most out of it. Do your wife like that. Take care of her.
+*[[3:13:37](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11617s)]* It's one shot deal, bro. So when you have that, that's the one you have, you better make the most out of it. Do your wife like that. Take care of her.
 
-**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[3:13:56](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11636s)]*
+**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[3:14:29](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11669s)]*
 
 > <sup>[28](/bible/1-corinthians/7#v28)</sup> But and if thou marry, thou hast not sinned; and if a virgin marry, she hath not sinned. Nevertheless such shall have trouble in the flesh: but I spare you.
 
 - Nevertheless such shall have trouble in the flesh: Because that's what's going to happen in marriage. When it says the twain shall be one flesh, everybody read that and think it's just like a miracle. No, it's a process of time. And whenever you have problems, guess what? At the end, the Bible's always going to be the playing field.
 
 
-**[1 Corinthians 7:33](/bible/1-corinthians/7#v33)**  *[[3:16:10](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11770s)]*
+**[1 Corinthians 7:33](/bible/1-corinthians/7#v33)**  *[[3:16:43](https://www.youtube.com/watch?v=lConlp6tQ7o&t=11803s)]*
 
 > <sup>[33](/bible/1-corinthians/7#v33)</sup> But he that is married careth for the things that are of the world, how he may please his wife.
 
 - how he may please his wife: When you have a wife, you want to please her. I tell you, sisters, I've said this a thousand times in class: y'all possessed a power that if you use it righteously, nothing we won't do for you. It could only be used for evil if the man is a simp.
 
 
-**[1 Corinthians 7:34-35](/bible/1-corinthians/7#v34)**  *[[3:21:59](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12119s)]*
+**[1 Corinthians 7:34-35](/bible/1-corinthians/7#v34)**  *[[3:22:18](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12138s)]*
 
 > <sup>[34](/bible/1-corinthians/7#v34)</sup> There is difference also between a wife and a virgin. The unmarried woman careth for the things of the Lord, that she may be holy both in body and in spirit: but she that is married careth for the things of the world, how she may please her husband.
 
@@ -557,7 +557,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - not that I may cast a snare upon you: Paul said, man, I'm dedicating my whole life to the Lord. I burn, I go through, but I have to overcome that. These BHI, these dudes is driven by their rod. They can't digest wisdom, because they're not looking at from that perspective.
 
 
-**[1 Corinthians 7:36-38](/bible/1-corinthians/7#v36)**  *[[3:25:07](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12307s)]*
+**[1 Corinthians 7:36-38](/bible/1-corinthians/7#v36)**  *[[3:25:05](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12305s)]*
 
 > <sup>[36](/bible/1-corinthians/7#v36)</sup> But if any man think that he behaveth himself uncomely toward his virgin, if she pass the flower of her age, and need so require, let him do what he will, he sinneth not: let them marry.
 
@@ -572,16 +572,16 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - but he that giveth her not in marriage doeth better: You're better. That's what God said. I would go with what God said, because so far, the reason why we in a condition, because we didn't listen to God before.
 
 
-**[1 Corinthians 7:39](/bible/1-corinthians/7#v39)**  *[[3:28:34](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12514s)]*
+**[1 Corinthians 7:39](/bible/1-corinthians/7#v39)**  *[[3:28:49](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12529s)]*
 
 > <sup>[39](/bible/1-corinthians/7#v39)</sup> The wife is bound by the law as long as her husband liveth; but if her husband be dead, she is at liberty to be married to whom she will; only in the Lord.
 
 - The wife is bound by the law as long as her husband liveth: So how long is she bound? You're bound to him as long as he liveth. Oh, he's in jail. How long you bound him? But you know he committed murder. How long you bound him? That's simple. He gave a straight Commandments and said you bound as long as he liveth. Don't try to find a way around it. Yeah, it might be hard, but guess what? Nobody cares.
 
 
-*[[3:30:26](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12626s)]* In your best interest is that you take your time. You come, you do your investigation, you ask questions.
+*[[3:30:31](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12631s)]* In your best interest is that you take your time. You come, you do your investigation, you ask questions.
 
-**[2 Esdras 10:15](/bible/2-esdras/10#v15)**  *[[3:32:59](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12779s)]*
+**[2 Esdras 10:15](/bible/2-esdras/10#v15)**  *[[3:33:54](https://www.youtube.com/watch?v=lConlp6tQ7o&t=12834s)]*
 
 > <sup>[15](/bible/2-esdras/10#v15)</sup> Now therefore keep thy sorrow to thyself, and bear with a good courage that which hath befallen thee.
 
@@ -590,23 +590,23 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - and bear with a good courage that which hath befallen thee: Keep it to yourself. It's between you and the Lord. Bible says you bound to him as long as he liveth. Choose wisely, ladies.
 
 
-*[[3:43:35](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13415s)]* That's the point: we trust in the Most High. We say God join us together. And if you tell me God didn't join you together, then you got joined together by Satan. But if he dies, then you're free. That's the only time you're free.
+*[[3:43:29](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13409s)]* That's the point: we trust in the Most High. We say God join us together. And if you tell me God didn't join you together, then you got joined together by Satan. But if he dies, then you're free. That's the only time you're free.
 
-**[Romans 7:2](/bible/romans/7#v2)**  *[[3:44:29](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13469s)]*
+**[Romans 7:2](/bible/romans/7#v2)**  *[[3:44:24](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13464s)]*
 
 > <sup>[2](/bible/romans/7#v2)</sup> For the woman which hath an husband is bound by the law to her husband so long as he liveth; but if the husband be dead, she is loosed from the law of her husband.
 
 - but if the husband be dead, she is loosed from the law of her husband: That's very basic. The law is the law.
 
 
-**[Romans 7:12](/bible/romans/7#v12)**  *[[3:44:29](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13469s)]*
+**[Romans 7:12](/bible/romans/7#v12)**  *[[3:44:44](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13484s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
 - Wherefore the law is holy, and the commandment holy, and just, and good: There should be no of the daughters of Israel. There should be no whoremongers amongst us. There should be no divorce amongst us. There should be no fornication. Know for certainty that what we do in this body, we will answer to God for it.
 
 
-**[1 Corinthians 5:12-13](/bible/1-corinthians/5#v12)**  *[[3:45:19](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13519s)]*
+**[1 Corinthians 5:12-13](/bible/1-corinthians/5#v12)**  *[[3:45:45](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13545s)]*
 
 > <sup>[12](/bible/1-corinthians/5#v12)</sup> For what have I to do to judge them also that are without? do not ye judge them that are within?
 
@@ -617,7 +617,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 - But them that are without God judgeth: So if you were married in the world, outside out there, and you divorce out in the world, God is going to judge that. It has nothing to do with here. But in here, we judge what's in here.
 
 
-**[Wisdom of Solomon 7:2](/bible/wisdom-of-solomon/7#v2)**  *[[4:24:31](https://www.youtube.com/watch?v=lConlp6tQ7o&t=15871s)]*
+**[Wisdom of Solomon 7:2](/bible/wisdom-of-solomon/7#v2)**  *[[3:45:45](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13545s)]*
 
 > <sup>[2](/bible/wisdom-of-solomon/7#v2)</sup> And in my mother’s womb was fashioned to be flesh in the time of ten months, being compacted in blood, of the seed of man, and the pleasure that came with sleep.
 
@@ -633,7 +633,7 @@ Reading from On the screen  *[[1:23:19](https://www.youtube.com/watch?v=lConlp6t
 
 ## In Closing
 
-*[[3:47:26](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13646s)]* So I'm asking, who's confused concerning marriage, divorce? Online, if you watched last week and this week, it's impossible, unless you just don't want to hear it. But at the end of the day, remember, the laws of God must stand. For those online watching, pray that you learn something today. Give all praise to the Most High.
+*[[3:47:55](https://www.youtube.com/watch?v=lConlp6tQ7o&t=13675s)]* So I'm asking, who's confused concerning marriage, divorce? Online, if you watched last week and this week, it's impossible, unless you just don't want to hear it. But at the end of the day, remember, the laws of God must stand. For those online watching, pray that you learn something today. Give all praise to the Most High.
 
 ---
 

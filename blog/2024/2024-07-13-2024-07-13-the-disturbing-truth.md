@@ -28,11 +28,11 @@ tags: ["IUIC in the ClassRoom", "false-religion", "obedience", "substance-abuse"
 - I therefore become your enemy: So the goal is not to become the enemy of any of our people, but our goal is to tell you the truth. And the truth is that our people, we love them, and we must come on one accord.
 
 
-*[[7:21](https://www.youtube.com/watch?v=msamflsJMAs&t=441s)]* But before I do that, let me touch on a little history, beginning with my favorite latest book on history, archaeology, that I got from the brother in the Netherlands. All praises to the Lord.
+*[[7:39](https://www.youtube.com/watch?v=msamflsJMAs&t=459s)]* But before I do that, let me touch on a little history, beginning with my favorite latest book on history, archaeology, that I got from the brother in the Netherlands. All praises to the Lord.
 
 <div class="reading">
 
-Reading from *Bulgarian Monasteries*  *[[9:07](https://www.youtube.com/watch?v=msamflsJMAs&t=547s)]*
+Reading from *Bulgarian Monasteries*  *[[9:19](https://www.youtube.com/watch?v=msamflsJMAs&t=559s)]*
 
 > The river of fire in the form of a huge snake dragon emerging from the mouth of hell and making for the figure of Christ the righteous judge seated on a throne.
 
@@ -47,7 +47,7 @@ Reading from *Bulgarian Monasteries*  *[[9:07](https://www.youtube.com/watch?v=m
 
 <div class="reading">
 
-Reading from *Who's Who in Philadelphia* by Charles Fred White (1912), p. 195  *[[13:17](https://www.youtube.com/watch?v=msamflsJMAs&t=797s)]*
+Reading from *Who's Who in Philadelphia* by Charles Fred White (1912), p. 195  *[[13:36](https://www.youtube.com/watch?v=msamflsJMAs&t=816s)]*
 
 > that King Solomon, the wise man of our Bible, proudly acknowledged that he was black,
 
@@ -60,7 +60,7 @@ Reading from *Who's Who in Philadelphia* by Charles Fred White (1912), p. 195  *
 </div>
 
 
-*[[18:51](https://www.youtube.com/watch?v=msamflsJMAs&t=1131s)]* So the title of the class today, as we said, is The Disturbing Truth. We're going to disturb a lot of people today, and the truth will become uncomfortable. The truth is like medicine. Medicine don't taste good, but it's good for you. Everybody understand that?
+*[[19:26](https://www.youtube.com/watch?v=msamflsJMAs&t=1166s)]* So the title of the class today, as we said, is The Disturbing Truth. We're going to disturb a lot of people today, and the truth will become uncomfortable. The truth is like medicine. Medicine don't taste good, but it's good for you. Everybody understand that?
 
 *[[19:59](https://www.youtube.com/watch?v=msamflsJMAs&t=1199s)]* So write this down: Ariel. Ari, A-R-I, means lion. El means God. Lion of God. So the word Ariel translates to Lion of God.
 
@@ -104,7 +104,7 @@ Strong's Hebrew dictionary
 - will lay siege against: That's the key.
 
 
-**[Deuteronomy 28:49-50](/bible/deuteronomy/28#v49)**  *[[22:14](https://www.youtube.com/watch?v=msamflsJMAs&t=1334s)]*
+**[Deuteronomy 28:49-50](/bible/deuteronomy/28#v49)**  *[[23:15](https://www.youtube.com/watch?v=msamflsJMAs&t=1395s)]*
 
 > <sup>[49](/bible/deuteronomy/28#v49)</sup> The Lord shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand;
 
@@ -119,14 +119,14 @@ Strong's Hebrew dictionary
 - which shall not regard: So Rome didn't care if you were an old Israelite or a young Israelite. They slaughtered us and enslaved us.
 
 
-**[Deuteronomy 28:58](/bible/deuteronomy/28#v58)**  *[[26:39](https://www.youtube.com/watch?v=msamflsJMAs&t=1599s)]*
+**[Deuteronomy 28:58](/bible/deuteronomy/28#v58)**  *[[26:47](https://www.youtube.com/watch?v=msamflsJMAs&t=1607s)]*
 
 > <sup>[58](/bible/deuteronomy/28#v58)</sup> If thou wilt not observe to do all the words of this law that are written in this book, that thou mayest fear this glorious and fearful name, THE LORD THY GOD;
 
 - If thou wilt not observe: So the prophecy was that if we did not observe to do all the laws of God, that would happen to us.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[27:36](https://www.youtube.com/watch?v=msamflsJMAs&t=1656s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[28:00](https://www.youtube.com/watch?v=msamflsJMAs&t=1680s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -141,7 +141,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.youtube.com/watch?v=msamflsJMAs&t=1905s)]*
+Reading from *Britannica* (a screenshot of the article)  *[[32:58](https://www.youtube.com/watch?v=msamflsJMAs&t=1978s)]*
 
 > In April 70 CE, about the time of Passover,
 
@@ -154,7 +154,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 </div>
 
 
-**[Isaiah 29:4](/bible/isaiah/29#v4)**  *[[33:12](https://www.youtube.com/watch?v=msamflsJMAs&t=1992s)]*
+**[Isaiah 29:4](/bible/isaiah/29#v4)**  *[[34:25](https://www.youtube.com/watch?v=msamflsJMAs&t=2065s)]*
 
 > <sup>[4](/bible/isaiah/29#v4)</sup> And thou shalt be brought down, and shalt speak out of the ground, and thy speech shall be low out of the dust, and thy voice shall be, as of one that hath a familiar spirit, out of the ground, and thy speech shall whisper out of the dust.
 
@@ -171,7 +171,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 
 *[[37:04](https://www.youtube.com/watch?v=msamflsJMAs&t=2224s)]* **In The News: A preacher in a church: "The sons of God, the sons of God, hallelujah, hallelujah."** — My people thought Gino Jennings didn't do this stuff. Oh, y'all watch this guy. This is how, when we got destroyed, we really got destroyed.
 
-**[Isaiah 8:19-20](/bible/isaiah/8#v19)**  *[[39:07](https://www.youtube.com/watch?v=msamflsJMAs&t=2347s)]*
+**[Isaiah 8:19-20](/bible/isaiah/8#v19)**  *[[39:33](https://www.youtube.com/watch?v=msamflsJMAs&t=2373s)]*
 
 > <sup>[19](/bible/isaiah/8#v19)</sup> And when they shall say unto you, Seek unto them that have familiar spirits, and unto wizards that peep, and that mutter: should not a people seek unto their God? for the living to the dead?
 
@@ -190,7 +190,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - it is because there is no: There's no light in the churches. Our brothers and sisters in Christianity have familiar spirits on them. They have evil spirits on them.
 
 
-**[Isaiah 51:23](/bible/isaiah/51#v23)**  *[[40:03](https://www.youtube.com/watch?v=msamflsJMAs&t=2403s)]*
+**[Isaiah 51:23](/bible/isaiah/51#v23)**  *[[40:51](https://www.youtube.com/watch?v=msamflsJMAs&t=2451s)]*
 
 > <sup>[23](/bible/isaiah/51#v23)</sup> But I will put it into the hand of them that afflict thee; which have said to thy soul, Bow down, that we may go over: and thou hast laid thy body as the ground, and as the street, to them that went over.
 
@@ -201,7 +201,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - and thou hast laid: And what did we do? We laid our body on the ground.
 
 
-**[Isaiah 52:2](/bible/isaiah/52#v2)**  *[[40:59](https://www.youtube.com/watch?v=msamflsJMAs&t=2459s)]*
+**[Isaiah 52:2](/bible/isaiah/52#v2)**  *[[41:39](https://www.youtube.com/watch?v=msamflsJMAs&t=2499s)]*
 
 > <sup>[2](/bible/isaiah/52#v2)</sup> Shake thyself from the dust; arise, and sit down, O Jerusalem: loose thyself from the bands of thy neck, O captive daughter of Zion.
 
@@ -212,7 +212,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - loose thyself from the bands: So the bands of our neck is this mental slavery that our people is in.
 
 
-**[Psalms 137:3-5](/bible/psalms/137#v3)**  *[[41:51](https://www.youtube.com/watch?v=msamflsJMAs&t=2511s)]*
+**[Psalms 137:3-5](/bible/psalms/137#v3)**  *[[42:34](https://www.youtube.com/watch?v=msamflsJMAs&t=2554s)]*
 
 > <sup>[3](/bible/psalms/137#v3)</sup> For there they that carried us away captive required of us a song; and they that wasted us required of us mirth, saying, Sing us one of the songs of Zion.
 
@@ -250,7 +250,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - and shalt not be to them a reprover: Meaning they can't reprove the people according to God's word, cuz they don't know God's word. They've been wasted.
 
 
-**[Isaiah 29:5](/bible/isaiah/29#v5)**  *[[46:57](https://www.youtube.com/watch?v=msamflsJMAs&t=2817s)]*
+**[Isaiah 29:5](/bible/isaiah/29#v5)**  *[[47:28](https://www.youtube.com/watch?v=msamflsJMAs&t=2848s)]*
 
 > <sup>[5](/bible/isaiah/29#v5)</sup> Moreover the multitude of thy strangers shall be like small dust, and the multitude of the terrible ones shall be as chaff that passeth away: yea, it shall be at an instant suddenly.
 
@@ -259,7 +259,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - yea, it shall be at an instant: You see that? So it says the destruction is going to come suddenly.
 
 
-**[Isaiah 34:2](/bible/isaiah/34#v2)**  *[[49:36](https://www.youtube.com/watch?v=msamflsJMAs&t=2976s)]*
+**[Isaiah 34:2](/bible/isaiah/34#v2)**  *[[49:43](https://www.youtube.com/watch?v=msamflsJMAs&t=2983s)]*
 
 > <sup>[2](/bible/isaiah/34#v2)</sup> For the indignation of the Lord is upon all nations, and his fury upon all their armies: he hath utterly destroyed them, he hath delivered them to the slaughter.
 
@@ -270,14 +270,14 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - he hath delivered them to the slaughter: He delivered them to the slaughter.
 
 
-**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[49:36](https://www.youtube.com/watch?v=msamflsJMAs&t=2976s)]*
+**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[50:55](https://www.youtube.com/watch?v=msamflsJMAs&t=3055s)]*
 
 > <sup>[10](/bible/2-esdras/13#v10)</sup> But only I saw that he sent out of his mouth as it had been a blast of fire, and out of his lips a flaming breath, and out of his tongue he cast out sparks and tempests.
 
 - But only I saw: What did he send out of his mouth? So the prophet Ezra said, I saw out of his mouth a blast of fire.
 
 
-**[Matthew 3:11-12](/bible/matthew/3#v11)**  *[[51:41](https://www.youtube.com/watch?v=msamflsJMAs&t=3101s)]*
+**[Matthew 3:11-12](/bible/matthew/3#v11)**  *[[52:33](https://www.youtube.com/watch?v=msamflsJMAs&t=3153s)]*
 
 > <sup>[11](/bible/matthew/3#v11)</sup> I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:
 
@@ -292,9 +292,9 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - but he will burn: That's the fire. Destruction. That's what he's talking about.
 
 
-*[[53:31](https://www.youtube.com/watch?v=msamflsJMAs&t=3211s)]* So the multitude of strangers shall be like small dust, the multitude of the terrible ones, it's all same thing. The strangers are the terrible ones. It says shall be as chaff that passes away. That's what John the Baptist was talking about.
+*[[53:52](https://www.youtube.com/watch?v=msamflsJMAs&t=3232s)]* So the multitude of strangers shall be like small dust, the multitude of the terrible ones, it's all same thing. The strangers are the terrible ones. It says shall be as chaff that passes away. That's what John the Baptist was talking about.
 
-**[Nahum 1:1-3](/bible/nahum/1#v1)**  *[[53:31](https://www.youtube.com/watch?v=msamflsJMAs&t=3211s)]*
+**[Nahum 1:1-3](/bible/nahum/1#v1)**  *[[54:36](https://www.youtube.com/watch?v=msamflsJMAs&t=3276s)]*
 
 > <sup>[1](/bible/nahum/1#v1)</sup> The burden of Nineveh. The book of the vision of Nahum the Elkoshite.
 
@@ -311,7 +311,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - and will not at all acquit: Somebody tell the white man. Not just the white man, the Arabs too, who think they've been acquitted of all the slavery and oppression they've done to us. God says he will not at all acquit the wicked. To acquit means to forgive. Oh hell no.
 
 
-**[Nahum 1:9](/bible/nahum/1#v9)**  *[[58:14](https://www.youtube.com/watch?v=msamflsJMAs&t=3494s)]*
+**[Nahum 1:9](/bible/nahum/1#v9)**  *[[58:31](https://www.youtube.com/watch?v=msamflsJMAs&t=3511s)]*
 
 > <sup>[9](/bible/nahum/1#v9)</sup> What do ye imagine against the Lord? he will make an utter end: affliction shall not rise up the second time.
 
@@ -326,7 +326,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - So they're not, the nations are not going to rise up and afflict us again. The Lord said, once I'll finish with them, that's it.
 
 
-**[Nahum 1:11-13](/bible/nahum/1#v11)**  *[[1:00:07](https://www.youtube.com/watch?v=msamflsJMAs&t=3607s)]*
+**[Nahum 1:11-13](/bible/nahum/1#v11)**  *[[1:00:20](https://www.youtube.com/watch?v=msamflsJMAs&t=3620s)]*
 
 > <sup>[11](/bible/nahum/1#v11)</sup> There is one come out of thee, that imagineth evil against the Lord, a wicked counsellor.
 
@@ -343,7 +343,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - and will burst thy bonds: Cuz we're not in physical bonds right now. It's going into those mental slave bonds.
 
 
-**[Isaiah 29:8](/bible/isaiah/29#v8)**  *[[1:01:05](https://www.youtube.com/watch?v=msamflsJMAs&t=3665s)]*
+**[Isaiah 29:8](/bible/isaiah/29#v8)**  *[[1:02:29](https://www.youtube.com/watch?v=msamflsJMAs&t=3749s)]*
 
 > <sup>[8](/bible/isaiah/29#v8)</sup> It shall even be as when an hungry man dreameth, and, behold, he eateth; but he awaketh, and his soul is empty: or as when a thirsty man dreameth, and, behold, he drinketh; but he awaketh, and, behold, he is faint, and his soul hath appetite: so shall the multitude of all the nations be, that fight against mount Zion.
 
@@ -354,7 +354,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - so shall the multitude: So God said all the nations that fight against the Israelites going to be just like that.
 
 
-**[Job 20:7-8](/bible/job/20#v7)**  *[[1:03:34](https://www.youtube.com/watch?v=msamflsJMAs&t=3814s)]*
+**[Job 20:7-8](/bible/job/20#v7)**  *[[1:05:59](https://www.youtube.com/watch?v=msamflsJMAs&t=3959s)]*
 
 > <sup>[7](/bible/job/20#v7)</sup> Yet he shall perish for ever like his own dung: they which have seen him shall say, Where is he?
 
@@ -380,7 +380,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - thou shalt despise their image: Thou shalt despise the white man's image. That's some good stuff right there. See, white folks been teaching us that God loved them for centuries. As a matter of fact, when the Lord gets ready, he's going to despise their very image. Everything about them he going to hate. He going to despise.
 
 
-**[Job 5:11-12](/bible/job/5#v11)**  *[[1:08:36](https://www.youtube.com/watch?v=msamflsJMAs&t=4116s)]*
+**[Job 5:11-12](/bible/job/5#v11)**  *[[1:09:19](https://www.youtube.com/watch?v=msamflsJMAs&t=4159s)]*
 
 > <sup>[11](/bible/job/5#v11)</sup> To set up on high those that be low; that those which mourn may be exalted to safety.
 
@@ -395,7 +395,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - so that their hands: Put that dollar bill up. The pyramid on the back. It's not finished yet. The bottom, you got 1776. Annuit coeptis, enterprise success. Novus ordo seclorum, New World Order. It's not going to happen, ever.
 
 
-**[Isaiah 29:9-10](/bible/isaiah/29#v9)**  *[[1:11:17](https://www.youtube.com/watch?v=msamflsJMAs&t=4277s)]*
+**[Isaiah 29:9-10](/bible/isaiah/29#v9)**  *[[1:11:45](https://www.youtube.com/watch?v=msamflsJMAs&t=4305s)]*
 
 > <sup>[9](/bible/isaiah/29#v9)</sup> Stay yourselves, and wonder; cry ye out, and cry: they are drunken, but not with wine; they stagger, but not with strong drink.
 
@@ -441,18 +441,18 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - and should be converted: So what is he saying? He's saying, I don't want them to wake up. There's a remnant of the Israelites I don't want to wake up, cuz those are the same spirits from the time of Genesis 6 that the Lord reserved in darkness. Some of them among us, he said, they can never wake up.
 
 
-*[[1:18:28](https://www.youtube.com/watch?v=msamflsJMAs&t=4708s)]* **A few disturbing truths** — So now we're going to discuss a few disturbing truths. Just a few. I'm going to start with our people first, talking about religion. 1935. Remembering Leonard P. Howell. He is the father of the Rastafari. So Leonard P. Howell, 1935, created the Rastafarian religion. It still took us away from the truth that we must keep God's commandments, his laws. So they said, oh, that must be Haile Selassie. That is Haile Selassie the First. They call him the lion of the tribe of Judah. But if he is Christ, zoom in on his photo on his desk. Shame. So that's a disturbing truth. He worshiped white Jesus. Haile Selassie worshiped white Jesus. So it's a disturbing truth, but they need this medicine.
+*[[1:18:40](https://www.youtube.com/watch?v=msamflsJMAs&t=4720s)]* **A few disturbing truths** — So now we're going to discuss a few disturbing truths. Just a few. I'm going to start with our people first, talking about religion. 1935. Remembering Leonard P. Howell. He is the father of the Rastafari. So Leonard P. Howell, 1935, created the Rastafarian religion. It still took us away from the truth that we must keep God's commandments, his laws. So they said, oh, that must be Haile Selassie. That is Haile Selassie the First. They call him the lion of the tribe of Judah. But if he is Christ, zoom in on his photo on his desk. Shame. So that's a disturbing truth. He worshiped white Jesus. Haile Selassie worshiped white Jesus. So it's a disturbing truth, but they need this medicine.
 
-*[[1:23:09](https://www.youtube.com/watch?v=msamflsJMAs&t=4989s)]* Our people are drunken but not with wine, they stagger but not with strong drink. Christianity, modern day Christianity, is the white man's religion. It is based upon white supremacy. The white man has had his little hands in everything. He ain't got his hands in the Nation of Islam? There is Elijah Muhammad, and above you have the white man, Fard Muhammad. That is Wallace D. Fard. Some say he may have been East Indians, but he looked like Edomite. Don't get mad at me. I'm your brother. I do love you all.
+*[[1:24:08](https://www.youtube.com/watch?v=msamflsJMAs&t=5048s)]* Our people are drunken but not with wine, they stagger but not with strong drink. Christianity, modern day Christianity, is the white man's religion. It is based upon white supremacy. The white man has had his little hands in everything. He ain't got his hands in the Nation of Islam? There is Elijah Muhammad, and above you have the white man, Fard Muhammad. That is Wallace D. Fard. Some say he may have been East Indians, but he looked like Edomite. Don't get mad at me. I'm your brother. I do love you all.
 
-**[Matthew 13:16](/bible/matthew/13#v16)**  *[[1:27:11](https://www.youtube.com/watch?v=msamflsJMAs&t=5231s)]*
+**[Matthew 13:16](/bible/matthew/13#v16)**  *[[1:29:12](https://www.youtube.com/watch?v=msamflsJMAs&t=5352s)]*
 
 > <sup>[16](/bible/matthew/13#v16)</sup> But blessed are your eyes, for they see: and your ears, for they hear.
 
 - But blessed are your eyes: What Christ said about us. Blessed are your eyes, you men and women who believe this truth, that we're the Israelites and we got to keep the commandments. So our spiritual eyes are open. Our spiritual ears are open.
 
 
-**[Ephesians 1:22-23](/bible/ephesians/1#v22)**  *[[1:31:48](https://www.youtube.com/watch?v=msamflsJMAs&t=5508s)]*
+**[Ephesians 1:22-23](/bible/ephesians/1#v22)**  *[[1:31:40](https://www.youtube.com/watch?v=msamflsJMAs&t=5500s)]*
 
 > <sup>[22](/bible/ephesians/1#v22)</sup> And hath put all things under his feet, and gave him to be the head over all things to the church,
 
@@ -463,7 +463,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - Which is his body: When I say we a part of Christ, I mean that thing. I'm telling you, we come from Christ. We are literally a part of his body. That's what is being revealed to us right here. There's many deep levels in this Bible.
 
 
-*[[1:32:40](https://www.youtube.com/watch?v=msamflsJMAs&t=5560s)]* **In The News: The New Orleans Blitz: "Captain, are you ready? Always ready."** — So is the Lord, we've been praying for wisdom, and this is what the Lord is doing.
+*[[1:32:59](https://www.youtube.com/watch?v=msamflsJMAs&t=5579s)]* **In The News: The New Orleans Blitz: "Captain, are you ready? Always ready."** — So is the Lord, we've been praying for wisdom, and this is what the Lord is doing.
 
 *[[1:33:49](https://www.youtube.com/watch?v=msamflsJMAs&t=5629s)]* **In The News: The 2022 Detroit Men's Conference: "Not as a Christian, not as a Methodist, not as a Baptist, not as a Witness. We are the Israelites."** — I just love that thing. I get chills every time I see it.
 
@@ -478,7 +478,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - which men deliver to one: So the one that's learned, brothers and sisters, is the theologian. The theology men and women, those that went to cemetery school, those that went to theology school from way back then. None of them know the Bible. They all went to the white man seminary schools. They're reading the Bible through Eurocentric eyes. That's their problem. The decline of African-American theology, and thank God, because African-American theology is garbage. There nothing but white supremacy. Theology, 1966, one black man, Otis Turner of Albany, Georgia.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:36:58](https://www.youtube.com/watch?v=msamflsJMAs&t=5818s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:37:51](https://www.youtube.com/watch?v=msamflsJMAs&t=5871s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -493,7 +493,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 - and in want of all things: If you want to know about God, guess who we had to go to? The white man. If we wanted to learn about God, we had to go to the same man that robbed, killed and destroyed us. That's how we know 100% sure they don't know the Bible. But to know that we're the Israelites, they don't know that. To know that Christ is our King, our God, they don't know that.
 
 
-**[Isaiah 29:12](/bible/isaiah/29#v12)**  *[[1:39:37](https://www.youtube.com/watch?v=msamflsJMAs&t=5977s)]*
+**[Isaiah 29:12](/bible/isaiah/29#v12)**  *[[1:40:23](https://www.youtube.com/watch?v=msamflsJMAs&t=6023s)]*
 
 > <sup>[12](/bible/isaiah/29#v12)</sup> And the book is delivered to him that is not learned, saying, Read this, I pray thee: and he saith, I am not learned.
 
@@ -515,7 +515,7 @@ Reading from *Britannica* (a screenshot of the article)  *[[31:45](https://www.y
 
 <div class="reading">
 
-Reading from On-screen list of who founded the churches  *[[1:49:39](https://www.youtube.com/watch?v=msamflsJMAs&t=6579s)]*
+Reading from On-screen list of who founded the churches  *[[1:50:12](https://www.youtube.com/watch?v=msamflsJMAs&t=6612s)]*
 
 > 1901, the Pentecostal religion was made up by a white man named Charles Parham. 1830, the Mormon religion was made up by a white man named Joseph Smith. 1872, the Jehovah Witness religion was made up by a white man named Charles T. Russell. 1863, the Seventh Day Adventist religion was made up by a white man named William Miller.
 
@@ -524,7 +524,7 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 </div>
 
 
-**[Matthew 15:2-3](/bible/matthew/15#v2)**  *[[1:50:31](https://www.youtube.com/watch?v=msamflsJMAs&t=6631s)]*
+**[Matthew 15:2-3](/bible/matthew/15#v2)**  *[[1:51:11](https://www.youtube.com/watch?v=msamflsJMAs&t=6671s)]*
 
 > <sup>[2](/bible/matthew/15#v2)</sup> Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.
 
@@ -535,7 +535,7 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - Why do ye also transgress: Traditions contradict God's commandments. Traditions go against God's commandments. Our people today hold traditions of men over God's commandments. Everything throughout the Christian church is based upon traditions passed down to us, passed ultimately from the slave traders. Y'all understand that?
 
 
-**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[1:53:15](https://www.youtube.com/watch?v=msamflsJMAs&t=6795s)]*
+**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[1:54:06](https://www.youtube.com/watch?v=msamflsJMAs&t=6846s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -552,14 +552,14 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - ye might well bear: We bear with them by teaching them, by reproving them. That's how we bear with them.
 
 
-**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[1:57:11](https://www.youtube.com/watch?v=msamflsJMAs&t=7031s)]*
+**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[1:57:19](https://www.youtube.com/watch?v=msamflsJMAs&t=7039s)]*
 
 > <sup>[14](/bible/isaiah/29#v14)</sup> Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
 
 - Therefore, behold, I will proceed: So the Lord said, I will proceed to do a marvelous work among this people. The people is the Israelites.
 
 
-**[Matthew 21:42](/bible/matthew/21#v42)**  *[[1:57:11](https://www.youtube.com/watch?v=msamflsJMAs&t=7031s)]*
+**[Matthew 21:42](/bible/matthew/21#v42)**  *[[1:57:58](https://www.youtube.com/watch?v=msamflsJMAs&t=7078s)]*
 
 > <sup>[42](/bible/matthew/21#v42)</sup> Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord’s doing, and it is marvellous in our eyes?
 
@@ -568,14 +568,14 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - the same is become: Christ is the one that is become the head, meaning the leader, the king of the corner.
 
 
-**[Isaiah 8:18](/bible/isaiah/8#v18)**  *[[1:59:08](https://www.youtube.com/watch?v=msamflsJMAs&t=7148s)]*
+**[Isaiah 8:18](/bible/isaiah/8#v18)**  *[[1:59:23](https://www.youtube.com/watch?v=msamflsJMAs&t=7163s)]*
 
 > <sup>[18](/bible/isaiah/8#v18)</sup> Behold, I and the children whom the Lord hath given me are for signs and for wonders in Israel from the Lord of hosts, which dwelleth in mount Zion.
 
 - Behold, I and the children: The I is Christ. So Christ and the apostles were for signs and wonders.
 
 
-**[John 7:15](/bible/john/7#v15)**  *[[2:00:12](https://www.youtube.com/watch?v=msamflsJMAs&t=7212s)]*
+**[John 7:15](/bible/john/7#v15)**  *[[2:00:40](https://www.youtube.com/watch?v=msamflsJMAs&t=7240s)]*
 
 > <sup>[15](/bible/john/7#v15)</sup> And the Jews marvelled, saying, How knoweth this man letters, having never learned?
 
@@ -586,7 +586,7 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - having never learned?: He didn't learn in our schools, cuz there were theology school set up back then.
 
 
-**[Acts 4:13](/bible/acts/4#v13)**  *[[2:01:06](https://www.youtube.com/watch?v=msamflsJMAs&t=7266s)]*
+**[Acts 4:13](/bible/acts/4#v13)**  *[[2:01:26](https://www.youtube.com/watch?v=msamflsJMAs&t=7286s)]*
 
 > <sup>[13](/bible/acts/4#v13)</sup> Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus.
 
@@ -595,21 +595,21 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - and they took knowledge: They could tell the spirit that was on them. They said, this guy been with Jesus, with Christ. I could tell by the way they teach. Cuz you could not confound Peter and John.
 
 
-**[Luke 21:15](/bible/luke/21#v15)**  *[[2:01:59](https://www.youtube.com/watch?v=msamflsJMAs&t=7319s)]*
+**[Luke 21:15](/bible/luke/21#v15)**  *[[2:02:28](https://www.youtube.com/watch?v=msamflsJMAs&t=7348s)]*
 
 > <sup>[15](/bible/luke/21#v15)</sup> For I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist.
 
 - which all your adversaries: That's why all these religions have a problem with the Israelites. They said, we cannot gainsay what these guys are saying. Not only do they know the scriptures, they know history too, and they can tie both together, something we've never been able to do. They can't gainsay or confound us.
 
 
-**[Obadiah 1:8](/bible/obadiah/1#v8)**  *[[2:03:46](https://www.youtube.com/watch?v=msamflsJMAs&t=7426s)]*
+**[Obadiah 1:8](/bible/obadiah/1#v8)**  *[[2:03:59](https://www.youtube.com/watch?v=msamflsJMAs&t=7439s)]*
 
 > <sup>[8](/bible/obadiah/1#v8)</sup> Shall I not in that day, saith the Lord, even destroy the wise men out of Edom, and understanding out of the mount of Esau?
 
 - even destroy the wise: The wise men out of what? Out of Edom. Edom is the wise men the Bible prophesies about. That's why our people get their wisdom from Esau.
 
 
-**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[2:04:52](https://www.youtube.com/watch?v=msamflsJMAs&t=7492s)]*
+**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[2:04:40](https://www.youtube.com/watch?v=msamflsJMAs&t=7480s)]*
 
 > <sup>[14](/bible/isaiah/29#v14)</sup> Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
 
@@ -618,7 +618,7 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - and the understanding of their prudent: That's Esau. That's Edom.
 
 
-**[1 Corinthians 1:19](/bible/1-corinthians/1#v19)**  *[[2:04:52](https://www.youtube.com/watch?v=msamflsJMAs&t=7492s)]*
+**[1 Corinthians 1:19](/bible/1-corinthians/1#v19)**  *[[2:05:14](https://www.youtube.com/watch?v=msamflsJMAs&t=7514s)]*
 
 > <sup>[19](/bible/1-corinthians/1#v19)</sup> For it is written, I will destroy the wisdom of the wise, and will bring to nothing the understanding of the prudent.
 
@@ -627,7 +627,7 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - and will bring to nothing: The prudent is Esau. He's going to bring that to nothing.
 
 
-**[1 Corinthians 1:26-27](/bible/1-corinthians/1#v26)**  *[[2:06:39](https://www.youtube.com/watch?v=msamflsJMAs&t=7599s)]*
+**[1 Corinthians 1:26-27](/bible/1-corinthians/1#v26)**  *[[2:07:15](https://www.youtube.com/watch?v=msamflsJMAs&t=7635s)]*
 
 > <sup>[26](/bible/1-corinthians/1#v26)</sup> For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:
 
@@ -642,7 +642,7 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - and God hath chosen: We are the weak, brothers and sisters. All the theology institutions, that's mighty. We can confound every last one of them.
 
 
-**[1 Corinthians 3:18-19](/bible/1-corinthians/3#v18)**  *[[2:09:45](https://www.youtube.com/watch?v=msamflsJMAs&t=7785s)]*
+**[1 Corinthians 3:18-19](/bible/1-corinthians/3#v18)**  *[[2:09:53](https://www.youtube.com/watch?v=msamflsJMAs&t=7793s)]*
 
 > <sup>[18](/bible/1-corinthians/3#v18)</sup> Let no man deceive himself. If any man among you seemeth to be wise in this world, let him become a fool, that he may be wise.
 
@@ -655,9 +655,9 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 - He taketh the wise: That's back, we read earlier today in Job 5:12. They were so crafty, not realizing that is a God who would send out his holy spirit, and send back Elijah the prophet, and Elijah the prophet would teach them same low life nobody base fools out there: you're the children of Israel, you're the Israelites.
 
 
-*[[2:12:19](https://www.youtube.com/watch?v=msamflsJMAs&t=7939s)]* **1952** — Now let me tell you something that happened around 1952. That man on the right, that's Abba Bivens. That's who I was taught, and I believe it too: I believe that was Elijah come back. Why? He came from the Commandment Keepers, but he did not agree with us being converts to Judaism. So now what happened, 1975, Bivens started to teach that. He left the Commandment Keepers. He started the Torah School of Knowledge. What Bivens taught was that the blacks and Native Indians, Latinos are Israelites. He didn't know the tribe breakdown. The spirit showed Arya that.
+*[[2:12:30](https://www.youtube.com/watch?v=msamflsJMAs&t=7950s)]* **1952** — Now let me tell you something that happened around 1952. That man on the right, that's Abba Bivens. That's who I was taught, and I believe it too: I believe that was Elijah come back. Why? He came from the Commandment Keepers, but he did not agree with us being converts to Judaism. So now what happened, 1975, Bivens started to teach that. He left the Commandment Keepers. He started the Torah School of Knowledge. What Bivens taught was that the blacks and Native Indians, Latinos are Israelites. He didn't know the tribe breakdown. The spirit showed Arya that.
 
-**[Psalms 64:2](/bible/psalms/64#v2)**  *[[2:18:06](https://www.youtube.com/watch?v=msamflsJMAs&t=8286s)]*
+**[Psalms 64:2](/bible/psalms/64#v2)**  *[[2:18:59](https://www.youtube.com/watch?v=msamflsJMAs&t=8339s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -668,7 +668,7 @@ Reading from On-screen list of who founded the churches  *[[1:49:39](https://www
 
 <div class="reading">
 
-Reading from Letter from King Leopold II of Belgium to colonial missionaries, 1883  *[[2:19:10](https://www.youtube.com/watch?v=msamflsJMAs&t=8350s)]*
+Reading from Letter from King Leopold II of Belgium to colonial missionaries, 1883  *[[2:19:57](https://www.youtube.com/watch?v=msamflsJMAs&t=8397s)]*
 
 > Your principal objective in our mission in the Congo is never to teach the to know God. This they know already.
 
@@ -695,7 +695,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 </div>
 
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[2:27:23](https://www.youtube.com/watch?v=msamflsJMAs&t=8843s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[2:28:07](https://www.youtube.com/watch?v=msamflsJMAs&t=8887s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
@@ -712,7 +712,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
     So we turn it right side up.
 
 
-**[Isaiah 45:9](/bible/isaiah/45#v9)**  *[[2:31:20](https://www.youtube.com/watch?v=msamflsJMAs&t=9080s)]*
+**[Isaiah 45:9](/bible/isaiah/45#v9)**  *[[2:32:17](https://www.youtube.com/watch?v=msamflsJMAs&t=9137s)]*
 
 > <sup>[9](/bible/isaiah/45#v9)</sup> Woe unto him that striveth with his Maker! Let the potsherd strive with the potsherds of the earth. Shall the clay say to him that fashioneth it, What makest thou? or thy work, He hath no hands?
 
@@ -723,7 +723,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - What makest thou?: The white man says, what makest thou?
 
 
-**[Isaiah 47:10](/bible/isaiah/47#v10)**  *[[2:32:25](https://www.youtube.com/watch?v=msamflsJMAs&t=9145s)]*
+**[Isaiah 47:10](/bible/isaiah/47#v10)**  *[[2:33:02](https://www.youtube.com/watch?v=msamflsJMAs&t=9182s)]*
 
 > <sup>[10](/bible/isaiah/47#v10)</sup> For thou hast trusted in thy wickedness: thou hast said, None seeth me. Thy wisdom and thy knowledge, it hath perverted thee; and thou hast said in thine heart, I am, and none else beside me.
 
@@ -734,7 +734,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - I am, and none: So that's the white man's wisdom.
 
 
-**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[2:33:22](https://www.youtube.com/watch?v=msamflsJMAs&t=9202s)]*
+**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[2:33:37](https://www.youtube.com/watch?v=msamflsJMAs&t=9217s)]*
 
 > <sup>[16](/bible/isaiah/29#v16)</sup> Surely your turning of things upside down shall be esteemed as the potter’s clay: for shall the work say of him that made it, He made me not? or shall the thing framed say of him that framed it, He had no understanding?
 
@@ -743,23 +743,23 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - He had no understanding?: God has no understanding. What's that little white man in the wheelchair? Stephen Hawking. God had to kill him. There is no Stephen Hawking now. Little devil. And all white society, oh, he is so smart, he's so great. He's the devil the Bible spoke of.
 
 
-**[Isaiah 35:2](/bible/isaiah/35#v2)**  *[[2:34:14](https://www.youtube.com/watch?v=msamflsJMAs&t=9254s)]*
+**[Isaiah 35:2](/bible/isaiah/35#v2)**  *[[2:35:11](https://www.youtube.com/watch?v=msamflsJMAs&t=9311s)]*
 
 > <sup>[2](/bible/isaiah/35#v2)</sup> It shall blossom abundantly, and rejoice even with joy and singing: the glory of Lebanon shall be given unto it, the excellency of Carmel and Sharon, they shall see the glory of the Lord, and the excellency of our God.
 
 - the glory of Lebanon: So it's telling you also that Lebanon is going to be fruitful and grow and flourish. What is that implying? It's implying that something would happen to Lebanon.
 
 
-*[[2:36:13](https://www.youtube.com/watch?v=msamflsJMAs&t=9373s)]* **In The News: Headlines on screen: "Israeli military says it hit Hezbollah site in central Lebanon" and "Israeli strike kills eight people in southern Lebanon"** — May 26, 2024. These so-called Ashkenazis are attacking Lebanon, blowing them to kingdom come over there.
+*[[2:36:31](https://www.youtube.com/watch?v=msamflsJMAs&t=9391s)]* **In The News: Headlines on screen: "Israeli military says it hit Hezbollah site in central Lebanon" and "Israeli strike kills eight people in southern Lebanon"** — May 26, 2024. These so-called Ashkenazis are attacking Lebanon, blowing them to kingdom come over there.
 
-**[Isaiah 33:9](/bible/isaiah/33#v9)**  *[[2:37:14](https://www.youtube.com/watch?v=msamflsJMAs&t=9434s)]*
+**[Isaiah 33:9](/bible/isaiah/33#v9)**  *[[2:37:35](https://www.youtube.com/watch?v=msamflsJMAs&t=9455s)]*
 
 > <sup>[9](/bible/isaiah/33#v9)</sup> The earth mourneth and languisheth: Lebanon is ashamed and hewn down: Sharon is like a wilderness; and Bashan and Carmel shake off their fruits.
 
 - Lebanon is ashamed and hewn: So the Lord is letting you know destruction is going to happen in Lebanon, Carmel and Sharon, and that's what we're seeing today. These Ashkenazis are attacking the various lands. They are the devil the Bible speaks of. Make no mistakes.
 
 
-**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[2:38:09](https://www.youtube.com/watch?v=msamflsJMAs&t=9489s)]*
+**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[2:39:39](https://www.youtube.com/watch?v=msamflsJMAs&t=9579s)]*
 
 > <sup>[12](/bible/1-corinthians/13#v12)</sup> For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.
 
@@ -772,21 +772,21 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - but then shall I know: Meaning the Lord knew us from the beginning. He's going to reveal our true name to us. He going to reveal everything to us.
 
 
-**[Isaiah 29:20](/bible/isaiah/29#v20)**  *[[2:42:18](https://www.youtube.com/watch?v=msamflsJMAs&t=9738s)]*
+**[Isaiah 29:20](/bible/isaiah/29#v20)**  *[[2:42:43](https://www.youtube.com/watch?v=msamflsJMAs&t=9763s)]*
 
 > <sup>[20](/bible/isaiah/29#v20)</sup> For the terrible one is brought to nought, and the scorner is consumed, and all that watch for iniquity are cut off:
 
 - For the terrible one: Now the terrible one is brought to nought. Who is the terrible one?
 
 
-**[Jeremiah 49:17](/bible/jeremiah/49#v17)**  *[[2:42:18](https://www.youtube.com/watch?v=msamflsJMAs&t=9738s)]*
+**[Jeremiah 49:17](/bible/jeremiah/49#v17)**  *[[2:43:59](https://www.youtube.com/watch?v=msamflsJMAs&t=9839s)]*
 
 > <sup>[17](/bible/jeremiah/49#v17)</sup> Also Edom shall be a desolation: every one that goeth by it shall be astonished, and shall hiss at all the plagues thereof.
 
 - Also Edom shall be a desolation: And he's letting you know it's talking about the.
 
 
-**[Isaiah 13:11](/bible/isaiah/13#v11)**  *[[2:44:05](https://www.youtube.com/watch?v=msamflsJMAs&t=9845s)]*
+**[Isaiah 13:11](/bible/isaiah/13#v11)**  *[[2:44:19](https://www.youtube.com/watch?v=msamflsJMAs&t=9859s)]*
 
 > <sup>[11](/bible/isaiah/13#v11)</sup> And I will punish the world for their evil, and the wicked for their iniquity; and I will cause the arrogancy of the proud to cease, and will lay low the haughtiness of the terrible.
 
@@ -806,7 +806,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - and I will save: And he's going to save our children.
 
 
-*[[2:45:52](https://www.youtube.com/watch?v=msamflsJMAs&t=9952s)]* This is Jonathan Greenblatt right here, head of the Anti-Defamation League. He says he's working with the FBI to stop what he calls anti-Semitism. If you criticize Israel, oh, I got to get the FBI after you. If you say that they're not the real Jews, I got to get the FBI after you. You're creating a hostile atmosphere.
+*[[2:46:09](https://www.youtube.com/watch?v=msamflsJMAs&t=9969s)]* This is Jonathan Greenblatt right here, head of the Anti-Defamation League. He says he's working with the FBI to stop what he calls anti-Semitism. If you criticize Israel, oh, I got to get the FBI after you. If you say that they're not the real Jews, I got to get the FBI after you. You're creating a hostile atmosphere.
 
 **[Wisdom of Solomon 2:11-12](/bible/wisdom-of-solomon/2#v11)**  *[[2:46:44](https://www.youtube.com/watch?v=msamflsJMAs&t=10004s)]*
 
@@ -838,7 +838,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - and to know that I have loved: That's Bible. That is Bible that no church wants to ever teach. But we going to teach it. Get mad if you want.
 
 
-**[Isaiah 29:21](/bible/isaiah/29#v21)**  *[[2:51:47](https://www.youtube.com/watch?v=msamflsJMAs&t=10307s)]*
+**[Isaiah 29:21](/bible/isaiah/29#v21)**  *[[2:52:51](https://www.youtube.com/watch?v=msamflsJMAs&t=10371s)]*
 
 > <sup>[21](/bible/isaiah/29#v21)</sup> That make a man an offender for a word, and lay a snare for him that reproveth in the gate, and turn aside the just for a thing of nought.
 
@@ -847,7 +847,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - and lay a snare: See that? That's against us. God is prophesying what their goals, what their plans, what the ambitions are against the sons of God.
 
 
-**[Amos 5:10](/bible/amos/5#v10)**  *[[2:53:25](https://www.youtube.com/watch?v=msamflsJMAs&t=10405s)]*
+**[Amos 5:10](/bible/amos/5#v10)**  *[[2:53:31](https://www.youtube.com/watch?v=msamflsJMAs&t=10411s)]*
 
 > <sup>[10](/bible/amos/5#v10)</sup> They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly.
 
@@ -856,7 +856,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - and they abhor him that speaketh: They hate him that speaks the words of God.
 
 
-**[Luke 20:20](/bible/luke/20#v20)**  *[[2:53:25](https://www.youtube.com/watch?v=msamflsJMAs&t=10405s)]*
+**[Luke 20:20](/bible/luke/20#v20)**  *[[2:54:03](https://www.youtube.com/watch?v=msamflsJMAs&t=10443s)]*
 
 > <sup>[20](/bible/luke/20#v20)</sup> And they watched him, and sent forth spies, which should feign themselves just men, that they might take hold of his words, that so they might deliver him unto the power and authority of the governor.
 
@@ -867,7 +867,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 - that so they might: Meaning Rome, but now we know it's America. We just going to teach you Bible. That's all we going to teach, is Bible.
 
 
-**[Isaiah 29:22-23](/bible/isaiah/29#v22)**  *[[2:55:00](https://www.youtube.com/watch?v=msamflsJMAs&t=10500s)]*
+**[Isaiah 29:22-23](/bible/isaiah/29#v22)**  *[[2:55:08](https://www.youtube.com/watch?v=msamflsJMAs&t=10508s)]*
 
 > <sup>[22](/bible/isaiah/29#v22)</sup> Therefore thus saith the Lord, who redeemed Abraham, concerning the house of Jacob, Jacob shall not now be ashamed, neither shall his face now wax pale.
 
@@ -884,7 +884,7 @@ Reading from Letter from King Leopold II of Belgium to colonial missionaries, 18
 
 ## In Closing
 
-*[[2:55:45](https://www.youtube.com/watch?v=msamflsJMAs&t=10545s)]* 12 tribes, 12 tribes, 12 tribes. And with that, shalom. All praises, brothers and sisters.
+*[[2:56:04](https://www.youtube.com/watch?v=msamflsJMAs&t=10564s)]* 12 tribes, 12 tribes, 12 tribes. And with that, shalom. All praises, brothers and sisters.
 
 ---
 

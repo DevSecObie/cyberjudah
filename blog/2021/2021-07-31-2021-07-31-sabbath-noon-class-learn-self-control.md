@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "christ", "obedience", "sabbath", "satan", "the-
 
 ## Introduction
 
-*[[2:32](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=152s)]* Shalom, Israel. Happy Sabbath to brothers and sisters online as well. And we're gonna start with my favorite scripture, Romans 7 verse 25.
+*[[3:06](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=186s)]* Shalom, Israel. Happy Sabbath to brothers and sisters online as well. And we're gonna start with my favorite scripture, Romans 7 verse 25.
 
 ## Scriptures Opened
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[2:32](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=152s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[3:33](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=213s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
 - I thank God through Jesus Christ our Lord: So the Bible is telling us that we have to thank the Father for Jesus Christ. Why we have to thank the Father for Jesus Christ? Let's read verse 15.
 
 
-**[Romans 7:15](/bible/romans/7#v15)**  *[[3:52](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=232s)]*
+**[Romans 7:15](/bible/romans/7#v15)**  *[[4:01](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=241s)]*
 
 > <sup>[15](/bible/romans/7#v15)</sup> For that which I do I allow not: for what I would, that do I not; but what I hate, that do I.
 
@@ -37,7 +37,7 @@ tags: ["IUIC in the ClassRoom", "christ", "obedience", "sabbath", "satan", "the-
 - Now through Jesus Christ we're able to acknowledge the things we used to do in the world was evil. Now we're able to see clearly what's going on, because Jesus Christ is the law.
 
 
-**[Romans 7:7](/bible/romans/7#v7)**  *[[4:45](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=285s)]*
+**[Romans 7:7](/bible/romans/7#v7)**  *[[5:06](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=306s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "christ", "obedience", "sabbath", "satan", "the-
 - We're able to see what's wrong. We're able to see the thing we was doing that was wrong all these times. All these religions we was practicing, worshiping the Sunday church, that's all was wrong. How are we able to see it? Jesus Christ is the law. Jesus Christ is that light that's come in darkness.
 
 
-**[John 3:20-21](/bible/john/3#v20)**  *[[5:32](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=332s)]*
+**[John 3:20-21](/bible/john/3#v20)**  *[[6:16](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=376s)]*
 
 > <sup>[20](/bible/john/3#v20)</sup> For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved.
 
@@ -65,11 +65,11 @@ tags: ["IUIC in the ClassRoom", "christ", "obedience", "sabbath", "satan", "the-
     You see that, the law is the truth. You have to keep the law; that's how you're able to see Christ. A lot of us don't want to change. Why? Because they refuse to be reproved. You have to understand why we harsh upon our sisters.
 
 
-*[[9:38](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=578s)]* Because we have to understand the condition of our sisters. They're being programmed to go against the black men. So our job as the elect, we're gonna break the program. Our job is to destroy the program. But it's gonna seem harsh.
+*[[10:14](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=614s)]* Because we have to understand the condition of our sisters. They're being programmed to go against the black men. So our job as the elect, we're gonna break the program. Our job is to destroy the program. But it's gonna seem harsh.
 
 <div class="reading">
 
-Reading from The Willie Lynch letter  *[[10:36](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=636s)]*
+Reading from The Willie Lynch letter  *[[10:42](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=642s)]*
 
 > Both females being without the influence of the image
 
@@ -86,7 +86,7 @@ Reading from The Willie Lynch letter  *[[10:36](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[12:14](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=734s)]*
+**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[13:08](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=788s)]*
 
 > <sup>[26](/bible/proverbs/31#v26)</sup> She openeth her mouth with wisdom; and in her tongue is the law of kindness.
 
@@ -97,7 +97,7 @@ Reading from The Willie Lynch letter  *[[10:36](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from The Willie Lynch letter, read again  *[[14:38](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=878s)]*
+Reading from The Willie Lynch letter, read again  *[[15:22](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=922s)]*
 
 > Both females being without the influence of the image
 
@@ -106,7 +106,7 @@ Reading from The Willie Lynch letter, read again  *[[14:38](https://www.youtube.
 </div>
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[15:24](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=924s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[15:49](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=949s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -115,7 +115,7 @@ Reading from The Willie Lynch letter, read again  *[[14:38](https://www.youtube.
 
 <div class="reading">
 
-Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=1020s)]*
+Reading from The Willie Lynch letter, read again  *[[17:15](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=1035s)]*
 
 > Both females being without the influence of the image
 
@@ -152,7 +152,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 </div>
 
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[24:09](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=1449s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[24:43](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=1483s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
@@ -169,7 +169,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - I have to learn how to be that man, and I'm still going through the struggle, because I'm a man in the flesh. That's what Paul trying to let you acknowledge: is something in you that's going against you. It's sin. We all have it in us. It's going against what we're trying to upload.
 
 
-**[Romans 7:15-16](/bible/romans/7#v15)**  *[[30:22](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=1822s)]*
+**[Romans 7:15-16](/bible/romans/7#v15)**  *[[31:12](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=1872s)]*
 
 > <sup>[15](/bible/romans/7#v15)</sup> For that which I do I allow not: for what I would, that do I not; but what I hate, that do I.
 
@@ -182,7 +182,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - In these flesh you got to learn how to love your brother as you love yourself, because he is from you, he is you. You got to love your wife as you love yourself, because she's a part of you. That's what God trying to teach us: we coming from each other. So if we treat each other evil, that means we don't love ourselves.
 
 
-**[Romans 7:20-21](/bible/romans/7#v20)**  *[[33:48](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2028s)]*
+**[Romans 7:20-21](/bible/romans/7#v20)**  *[[34:26](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2066s)]*
 
 > <sup>[20](/bible/romans/7#v20)</sup> Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me.
 
@@ -193,7 +193,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - I find then a law, that, when I would do good, evil is present with me: Now you know who you are. You know you are the sons of God. So now you're facing good and evil. Which element you're gonna let rule over you, the element of good or element of evil? Because you know the element of evil already. Now you wanna learn the element that is good. That's what's going to keep you alive. The laws of God going to keep you alive.
 
 
-**[Ephesians 2:1-2](/bible/ephesians/2#v1)**  *[[35:36](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2136s)]*
+**[Ephesians 2:1-2](/bible/ephesians/2#v1)**  *[[36:06](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2166s)]*
 
 > <sup>[1](/bible/ephesians/2#v1)</sup> And you hath he quickened, who were dead in trespasses and sins;
 
@@ -208,7 +208,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - The spirit that now worketh in the children of disobedience: You see that, the spirit of Satan that work in all of us. When we disobey God's laws we receive the spirit of Satan.
 
 
-**[Zechariah 3:1-8](/bible/zechariah/3#v1)**  *[[38:00](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2280s)]*
+**[Zechariah 3:1-8](/bible/zechariah/3#v1)**  *[[38:16](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2296s)]*
 
 > <sup>[1](/bible/zechariah/3#v1)</sup> And he shewed me Joshua the high priest standing before the angel of the Lord, and Satan standing at his right hand to resist him.
 
@@ -249,21 +249,21 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - For, behold, I will bring forth my servant the BRANCH: Christ. We must repent.
 
 
-**[Romans 7:21](/bible/romans/7#v21)**  *[[42:43](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2563s)]*
+**[Romans 7:21](/bible/romans/7#v21)**  *[[43:07](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2587s)]*
 
 > <sup>[21](/bible/romans/7#v21)</sup> I find then a law, that, when I would do good, evil is present with me.
 
 - I find then a law, that, when I would do good, evil is present with me: We have to acknowledge that, brother. When we would do good, evil is present as well. That's why we cannot sleep upon ourselves. Good and evil walk together; that's what we have to acknowledge. We have to constantly check ourselves, if we're in that faith. We have to constantly check ourselves, are we walking according to what God is giving us. Because there is a good in us, there is an evil in us. They both come from the same machine.
 
 
-**[Mark 7:21](/bible/mark/7#v21)**  *[[43:30](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2610s)]*
+**[Mark 7:21](/bible/mark/7#v21)**  *[[44:17](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2657s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
 - Out of the heart of men, proceed evil thoughts: You see where evil come from, brother. So is the good. For example, you have a thought of building a house for brother. You want to help brothers; these are good thoughts. Good and evil coming from the same fleshly mind, but you have to control it. So now we know where evil thoughts come from: it coming from within the heart of men.
 
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[45:08](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2708s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[45:41](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2741s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
@@ -272,21 +272,21 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - So then with the mind I myself serve the law of God: Why is very important? With that mind you serve the laws of God.
 
 
-**[Romans 8:7](/bible/romans/8#v7)**  *[[45:58](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2758s)]*
+**[Romans 8:7](/bible/romans/8#v7)**  *[[47:03](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2823s)]*
 
 > <sup>[7](/bible/romans/8#v7)</sup> Because the carnal mind is enmity against God: for it is not subject to the law of God, neither indeed can be.
 
 - Because the carnal mind is enmity against God: You see it clear. We all have a carnal mind, but we got to change it, by feeding it with the spiritual word, which is the law.
 
 
-**[Romans 7:23](/bible/romans/7#v23)**  *[[47:07](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2827s)]*
+**[Romans 7:23](/bible/romans/7#v23)**  *[[48:03](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2883s)]*
 
 > <sup>[23](/bible/romans/7#v23)</sup> But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members.
 
 - But I see another law in my members, warring against the law of my mind: What is the law that was in your mind? God's law. Hey brother, you can do it, don't nobody gonna see you: that's the evil mind, that's the evil thought. Everything is inside you, brother. When you know that, guess where your focus gonna be? It's gonna be within. Outside is a vision of things you're not supposed to be, but the inside is thing that you're supposed to be. You're supposed to be a god; then you're supposed to control good and evil within. That's what make you a god.
 
 
-**[Genesis 3:22](/bible/genesis/3#v22)**  *[[49:02](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2942s)]*
+**[Genesis 3:22](/bible/genesis/3#v22)**  *[[49:45](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=2985s)]*
 
 > <sup>[22](/bible/genesis/3#v22)</sup> And the Lord God said, Behold, the man is become as one of us, to know good and evil: and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever:
 
@@ -297,9 +297,9 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - So we must conquer the earth, then Christ is gonna give it back to the Father.
 
 
-*[[51:31](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3091s)]* Let me tell you something about a god. When you're looking at Moses law, we was off and on: evil, good, evil, good. Was never a god under Moses law. We were just children; we act like children.
+*[[51:43](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3103s)]* Let me tell you something about a god. When you're looking at Moses law, we was off and on: evil, good, evil, good. Was never a god under Moses law. We were just children; we act like children.
 
-**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[51:31](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3091s)]*
+**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[52:22](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3142s)]*
 
 > <sup>[14](/bible/hebrews/5#v14)</sup> But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil.
 
@@ -308,7 +308,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - We have the spirit of discern to know what is good and evil. That's what make you a god, where you can discern who you are, what nation you come from, what people you are, what is your culture. You are godly people. You are the sons of the living God. The children of Israel are God's chosen people. We're not regular human beings, brothers. We are gods in the flesh. The flesh is only a vehicle.
 
 
-**[Romans 7:23-25](/bible/romans/7#v23)**  *[[53:28](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3208s)]*
+**[Romans 7:23-25](/bible/romans/7#v23)**  *[[54:24](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3264s)]*
 
 > <sup>[23](/bible/romans/7#v23)</sup> But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members.
 
@@ -327,9 +327,9 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - But with the flesh the law of sin: You're in the flesh, fam. Think about it, brother. You see Peter saw Christ walk in the water, right? Then Peter start walking on the water. Christ was his strength. He saw Christ do it.
 
 
-*[[1:03:08](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3788s)]* You know what is the bottom feeder? The bottom feeder is a person that works from nine to five, never can think to go above himself. He said, nah, I can only work for people. You know how you programmed to think like that? When you was a child your mother tell you, better find yourself a job, young man. Dependent and weak. Then you really condition yourself to say, I just have to work nine to five. You have to start creating things for yourself, make things work for you. You come here with wealth. Time is wealth.
+*[[1:03:21](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=3801s)]* You know what is the bottom feeder? The bottom feeder is a person that works from nine to five, never can think to go above himself. He said, nah, I can only work for people. You know how you programmed to think like that? When you was a child your mother tell you, better find yourself a job, young man. Dependent and weak. Then you really condition yourself to say, I just have to work nine to five. You have to start creating things for yourself, make things work for you. You come here with wealth. Time is wealth.
 
-**[Romans 6:5-7](/bible/romans/6#v5)**  *[[1:10:11](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4211s)]*
+**[Romans 6:5-7](/bible/romans/6#v5)**  *[[1:10:51](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4251s)]*
 
 > <sup>[5](/bible/romans/6#v5)</sup> For if we have been planted together in the likeness of his death, we shall be also in the likeness of his resurrection:
 
@@ -356,21 +356,21 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - For he that is dead is freed from sin: You see that, we no longer serve sin, because we dead to sin. Sin is done gone. It's easy for the spirit to jump in any one of us. But remember, we're supposed to know sin. When we're in a mix of it, we're supposed to acknowledge it and repent from it.
 
 
-**[Romans 6:8](/bible/romans/6#v8)**  *[[1:18:20](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4700s)]*
+**[Romans 6:8](/bible/romans/6#v8)**  *[[1:18:50](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4730s)]*
 
 > <sup>[8](/bible/romans/6#v8)</sup> Now if we be dead with Christ, we believe that we shall also live with him:
 
 - Now if we be dead with Christ, we believe that we shall also live with him: Wherever Christ is, that's where we at, brothers. Wherever Christ is, we right there sitting with him in the right hands of God, as long we apply these commandments. When he give Christ the kingdom, he give us the kingdom, because we inherit the kingdom with Christ. So why you all are here playing game? What you see is not what it is. This is temporary.
 
 
-**[Ezekiel 14:14](/bible/ezekiel/14#v14)**  *[[1:21:26](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4886s)]*
+**[Ezekiel 14:14](/bible/ezekiel/14#v14)**  *[[1:21:46](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4906s)]*
 
 > <sup>[14](/bible/ezekiel/14#v14)</sup> Though these three men, Noah, Daniel, and Job, were in it, they should deliver but their own souls by their righteousness, saith the Lord God.
 
 - Though these three men, Noah, Daniel, and Job, were in it: These men was in the world.
 
 
-**[Ezekiel 14:20](/bible/ezekiel/14#v20)**  *[[1:22:16](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4936s)]*
+**[Ezekiel 14:20](/bible/ezekiel/14#v20)**  *[[1:22:20](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=4940s)]*
 
 > <sup>[20](/bible/ezekiel/14#v20)</sup> Though Noah, Daniel, and Job, were in it, as I live, saith the Lord God, they shall deliver neither son nor daughter; they shall but deliver their own souls by their righteousness.
 
@@ -381,7 +381,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - They shall but deliver their own souls by their righteousness: They're gonna be delivered their own soul by their own righteousness. So we have to understand one thing about this truth: you must deliver your soul by your own righteousness. How you gonna deliver your soul out of this body is by you doing what's right in the sight of God.
 
 
-**[Romans 6:8-13](/bible/romans/6#v8)**  *[[1:27:24](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5244s)]*
+**[Romans 6:8-13](/bible/romans/6#v8)**  *[[1:28:05](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5285s)]*
 
 > <sup>[8](/bible/romans/6#v8)</sup> Now if we be dead with Christ, we believe that we shall also live with him:
 
@@ -412,7 +412,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - And your members as instruments of righteousness unto God: Now we are alive in Christ, we're gonna press on on righteous life. What is it to live a righteous life? I'm going to show you, when you live in a righteous life you don't have to worry about these things anymore.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[1:30:46](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5446s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[1:31:37](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5497s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -427,9 +427,9 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - Therefore shalt thou serve thine enemies: You see that, because you didn't want to serve God, he said you're going to serve your enemy.
 
 
-*[[1:36:26](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5786s)]* Your earthly father, you notice that he never tell you that sky is the limit. Now you have to talk to your son: listen, the sky is the limit. Then you tell them how much you want to get paid. Don't let them tell you how much you're going to get paid. It's a different mindset. The Lord already gave you a job; you have to claim the job.
+*[[1:36:58](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5818s)]* Your earthly father, you notice that he never tell you that sky is the limit. Now you have to talk to your son: listen, the sky is the limit. Then you tell them how much you want to get paid. Don't let them tell you how much you're going to get paid. It's a different mindset. The Lord already gave you a job; you have to claim the job.
 
-**[Matthew 6:33](/bible/matthew/6#v33)**  *[[1:37:08](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5828s)]*
+**[Matthew 6:33](/bible/matthew/6#v33)**  *[[1:37:41](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=5861s)]*
 
 > <sup>[33](/bible/matthew/6#v33)</sup> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
 
@@ -440,7 +440,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - And all these things shall be added unto you: All these things you hope for, because these are the things we see in the world. We hope to have stuff in the world. You see that, that come with keeping their commandments. Wealth come with keeping commandments.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:42:57](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=6177s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:43:08](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=6188s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -451,7 +451,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 - And then thou shalt have good success: When you search out things, they're gonna be successful in your hands. Business is gonna be successful. Everything you touch gonna be successful, like Job was a successful man. Abraham was a successful man, Jacob successful men, because they have kept their commandment. Isaac, successful men in this earth. Our forefathers were successful men; they were not bums. What make you a bum is your mindset. You're a son of God.
 
 
-**[Luke 18:29-30](/bible/luke/18#v29)**  *[[1:46:30](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=6390s)]*
+**[Luke 18:29-30](/bible/luke/18#v29)**  *[[1:46:57](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=6417s)]*
 
 > <sup>[29](/bible/luke/18#v29)</sup> And he said unto them, Verily I say unto you, There is no man that hath left house, or parents, or brethren, or wife, or children, for the kingdom of God’s sake,
 
@@ -499,7 +499,7 @@ Reading from The Willie Lynch letter, read again  *[[17:00](https://www.youtube.
 
 <div class="reading">
 
-Reading from The word servant, on screen  *[[1:55:03](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=6903s)]*
+Reading from The word servant, on screen  *[[1:55:46](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=6946s)]*
 
 > Servant: a person who performs duties for others.
 
@@ -544,9 +544,9 @@ Reading from The word servant, on screen  *[[1:55:03](https://www.youtube.com/wa
 > <sup>[23](/bible/romans/6#v23)</sup> For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.
 
 
-*[[2:16:26](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=8186s)]* All these demonic spirits, stop trouble your home. Be very mindful, man. Stay in the spirit, then you're gonna be all right. But when you trouble your house, demon is coming inside your home. That's why we must understand that being a servant of God, we have to submit ourselves to be the servant to God. We no longer can submit ourselves to be the servant to sin. Now we have to humble ourselves to be the servant to God.
+*[[2:16:37](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=8197s)]* All these demonic spirits, stop trouble your home. Be very mindful, man. Stay in the spirit, then you're gonna be all right. But when you trouble your house, demon is coming inside your home. That's why we must understand that being a servant of God, we have to submit ourselves to be the servant to God. We no longer can submit ourselves to be the servant to sin. Now we have to humble ourselves to be the servant to God.
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[2:17:15](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=8235s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[2:17:26](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=8246s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
@@ -555,7 +555,7 @@ Reading from The word servant, on screen  *[[1:55:03](https://www.youtube.com/wa
 
 ## In Closing
 
-*[[2:18:17](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=8297s)]* Now you have to say: self, listen, we used to do all type of wicked things together; now we're no longer going to do it no more. You're able to control your thoughts, brothers. When you can control your thoughts, you the most powerful men on earth. So let's operate within the element, brothers. Everything is already here. The kingdom here already. All you have to do: play your part. Every eye shall see the son of God. If we are the heir of Christ, brothers, the kingdom is here. So meditate on this, search out daily, and get yourself in the spirit of humbleness in the sight of God. Brothers and sisters, happy Sabbath. Stay in the spirit.
+*[[2:18:36](https://www.youtube.com/watch?v=OSDJ3_FeKaw&t=8316s)]* Now you have to say: self, listen, we used to do all type of wicked things together; now we're no longer going to do it no more. You're able to control your thoughts, brothers. When you can control your thoughts, you the most powerful men on earth. So let's operate within the element, brothers. Everything is already here. The kingdom here already. All you have to do: play your part. Every eye shall see the son of God. If we are the heir of Christ, brothers, the kingdom is here. So meditate on this, search out daily, and get yourself in the spirit of humbleness in the sight of God. Brothers and sisters, happy Sabbath. Stay in the spirit.
 
 ---
 

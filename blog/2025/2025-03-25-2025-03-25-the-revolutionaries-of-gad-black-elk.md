@@ -18,25 +18,25 @@ tags: ["IUIC in the ClassRoom"]
 
 ## Introduction
 
-*[[0:14](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=14s)]* The Revolutionaries of Gad, from IUIC Raleigh, on Black Elk: an Oglala Lakota warrior, holy man, healer and prophet, who at nine years old was shown by the star people, the thunder beings, whom God calls the angels, the suffering his people would go through at the hands of the so-called white man. Everything they told him came to pass, as Deuteronomy 28 says.
+*[[0:19](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=19s)]* The Revolutionaries of Gad, from IUIC Raleigh, on Black Elk: an Oglala Lakota warrior, holy man, healer and prophet, who at nine years old was shown by the star people, the thunder beings, whom God calls the angels, the suffering his people would go through at the hands of the so-called white man. Everything they told him came to pass, as Deuteronomy 28 says.
 
 ## Scriptures Opened
 
-**[Amos 2:11](/bible/amos/2#v11)**  *[[1:18](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=78s)]*
+**[Amos 2:11](/bible/amos/2#v11)**  *[[1:16](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=76s)]*
 
 > <sup>[11](/bible/amos/2#v11)</sup> And I raised up of your sons for prophets, and of your young men for Nazarites. Is it not even thus, O ye children of Israel? saith the Lord.
 
 - I raised up of your sons for prophets: God's prophets are the children of Israel, which is exactly what Black Elk was. That's how we know who the Israelites are.
 
 
-**[Deuteronomy 28:49](/bible/deuteronomy/28#v49)**  *[[2:18](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=138s)]*
+**[Deuteronomy 28:49](/bible/deuteronomy/28#v49)**  *[[2:48](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=168s)]*
 
 > <sup>[49](/bible/deuteronomy/28#v49)</sup> The Lord shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand;
 
 - The star people foretold the loss of their land and traditions at the arrival of the so-called white men, so-called because they're really red. The Lord shall bring a nation against thee from far: the Europeans, the conquistadors. A nation whose tongue thou shalt not understand: they spoke Spanish; we spoke Hebrew.
 
 
-**[Job 38:31](/bible/job/38#v31)**  *[[4:19](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=259s)]*
+**[Job 38:31](/bible/job/38#v31)**  *[[4:31](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=271s)]*
 
 > <sup>[31](/bible/job/38#v31)</sup> Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion?
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom"]
 
 <div class="reading">
 
-Reading from Black Elk's account of his vision  *[[5:30](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=330s)]*
+Reading from Black Elk's account of his vision  *[[5:27](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=327s)]*
 
 > When we had camped again I was lying in our teepee and my mother and father was sitting beside me. I could see out through the opening, and there two men were coming from the clouds, head first.
 >
@@ -58,7 +58,7 @@ Reading from Black Elk's account of his vision  *[[5:30](https://www.youtube.com
 </div>
 
 
-**[Psalms 104:3](/bible/psalms/104#v3)**  *[[7:33](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=453s)]*
+**[Psalms 104:3](/bible/psalms/104#v3)**  *[[7:29](https://www.youtube.com/watch?v=Uztvw3SRufQ&t=449s)]*
 
 > <sup>[3](/bible/psalms/104#v3)</sup> Who layeth the beams of his chambers in the waters: who maketh the clouds his chariot: who walketh upon the wings of the wind:
 

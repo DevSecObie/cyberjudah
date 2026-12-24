@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 
 ## Scriptures Opened
 
-**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[7:55](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=475s)]*
+**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[7:59](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=479s)]*
 
 > <sup>[14](/bible/2-chronicles/7#v14)</sup> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - And pray, and seek my face: So in order for our people to even get to this point of looking for the Lord, of humbling themselves and seeking the face of God, a prophet must be sent to them.
 
 
-**[Romans 10:13-14](/bible/romans/10#v13)**  *[[11:13](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=673s)]*
+**[Romans 10:13-14](/bible/romans/10#v13)**  *[[11:21](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=681s)]*
 
 > <sup>[13](/bible/romans/10#v13)</sup> For whosoever shall call upon the name of the Lord shall be saved.
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 
 *[[18:48](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1128s)]* **In The News: Malcolm X, in the same speech: "Who taught you to hate being what God gave you?"** — Did y'all get that? He said, before you go off and ask about if we're teaching hate, you should ask yourself who taught you to hate what God has given you. That's the point that he said there. So our people ain't never going to come to the real reality until they get white supremacy out of their heads.
 
-**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[22:26](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1346s)]*
+**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[22:29](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1349s)]*
 
 > <sup>[14](/bible/2-chronicles/7#v14)</sup> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
 
@@ -60,9 +60,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - Then will I hear from heaven: Our enemies don't want the Lord to hear from us. The enemy don't want that, because if God starts listening to our cries, our enemies are in trouble. That's what it says in Psalms, that the name of Israel may be no more in remembrance. So that's their objective.
 
 
-*[[26:10](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1570s)]* **The class** — The name of today's topic is God's Senses to Salvation from Tribulation. Okay, now I want to draw emphasis on senses, because the scriptures talks about how we have senses. You know, you got your five senses, right: hearing, sight, touch, taste and smell. And then the Bible also talks about a sixth sense, which is the commandments of God. I want to go through this thing just a little bit, just to illuminate how the proper application of God's senses in us is going to help us endure the tribulation, and it's going to bring us to salvation. That's what I want to talk about today. Christianity is the worst thing that could have happened to our people. It actually makes them hate their own people. They make them hate liberation.
+*[[26:09](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1569s)]* **The class** — The name of today's topic is God's Senses to Salvation from Tribulation. Okay, now I want to draw emphasis on senses, because the scriptures talks about how we have senses. You know, you got your five senses, right: hearing, sight, touch, taste and smell. And then the Bible also talks about a sixth sense, which is the commandments of God. I want to go through this thing just a little bit, just to illuminate how the proper application of God's senses in us is going to help us endure the tribulation, and it's going to bring us to salvation. That's what I want to talk about today. Christianity is the worst thing that could have happened to our people. It actually makes them hate their own people. They make them hate liberation.
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[29:29](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1769s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[29:48](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1788s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - And destruction of the enemies: And we also accept the destruction of our enemies.
 
 
-**[2 Thessalonians 1:6](/bible/2-thessalonians/1#v6)**  *[[30:50](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1850s)]*
+**[2 Thessalonians 1:6](/bible/2-thessalonians/1#v6)**  *[[30:52](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1852s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 
@@ -80,9 +80,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - To recompense tribulation to them that trouble you: How crystal clear can that be? If you read this, they're gonna throw you out the church. You're learning complete lies. You ain't learned the Lord yet.
 
 
-*[[32:04](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1924s)]* **Five senses and a sixth** — The sixth sense is the knowledge and understanding of God, and the five senses is what God gave us that gives us intelligence on how to operate your bodies. So if you understand the proper operations of the senses that God gave you, you can keep yourselves out of a lot of danger, and that's just on a simple level. So if we learn how to operate these senses properly underneath the authority of that sixth sense, which is the commandments of God, we're on our way. We will triumph through tribulation and we'll be into the kingdom, to salvation. But the objective of an enemy is for you to not use your senses properly. Whenever we don't have the sixth sense, we end up abusing the five senses, and we end up serving evil against our own souls.
+*[[32:00](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=1920s)]* **Five senses and a sixth** — The sixth sense is the knowledge and understanding of God, and the five senses is what God gave us that gives us intelligence on how to operate your bodies. So if you understand the proper operations of the senses that God gave you, you can keep yourselves out of a lot of danger, and that's just on a simple level. So if we learn how to operate these senses properly underneath the authority of that sixth sense, which is the commandments of God, we're on our way. We will triumph through tribulation and we'll be into the kingdom, to salvation. But the objective of an enemy is for you to not use your senses properly. Whenever we don't have the sixth sense, we end up abusing the five senses, and we end up serving evil against our own souls.
 
-**[Daniel 7:9](/bible/daniel/7#v9)**  *[[36:50](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2210s)]*
+**[Daniel 7:9](/bible/daniel/7#v9)**  *[[36:54](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2214s)]*
 
 > <sup>[9](/bible/daniel/7#v9)</sup> I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - Like the pure wool: The texture, the pure wool. That's the head of God.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[39:19](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2359s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[39:24](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2364s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - And man became a living soul: So God fashioned him after his own image.
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[41:42](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2502s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[41:46](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2506s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - After our likeness: So what does that mean? As we describe God sitting on the throne, God had to have a body.
 
 
-**[Daniel 10:5-6](/bible/daniel/10#v5)**  *[[43:01](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2581s)]*
+**[Daniel 10:5-6](/bible/daniel/10#v5)**  *[[43:58](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2638s)]*
 
 > <sup>[5](/bible/daniel/10#v5)</sup> Then I lifted up mine eyes, and looked, and behold a certain man clothed in linen, whose loins were girded with fine gold of Uphaz:
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - Like in colour to polished brass: How was brass polished in the old days? You had to burn it. The way you polish brass is burning it, to get the impurities out of it. In Revelation it says as if they burned in a furnace. So it's letting you know what polish really means: burned. So here you have a man with burnt black skin, his arms and his feet, burnt black skin, with woolly hair.
 
 
-**[Ezekiel 1:5](/bible/ezekiel/1#v5)**  *[[47:41](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2861s)]*
+**[Ezekiel 1:5](/bible/ezekiel/1#v5)**  *[[47:53](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=2873s)]*
 
 > <sup>[5](/bible/ezekiel/1#v5)</sup> Also out of the midst thereof came the likeness of four living creatures. And this was their appearance; they had the likeness of a man.
 
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - They had the likeness of a man: The likeness of these angels had the likeness of a man, just like Jesus Christ, just like God. The likeness of a man. Let us create man in our image.
 
 
-**[John 1:1-2](/bible/john/1#v1)**  *[[50:24](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3024s)]*
+**[John 1:1-2](/bible/john/1#v1)**  *[[50:27](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3027s)]*
 
 > <sup>[1](/bible/john/1#v1)</sup> In the beginning was the Word, and the Word was with God, and the Word was God.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - The same was in the beginning with God: The same was in the beginning with the powers. Who was in the beginning with the powers? The Word. Who was the Word?
 
 
-**[Genesis 1:1-2](/bible/genesis/1#v1)**  *[[52:18](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3138s)]*
+**[Genesis 1:1-2](/bible/genesis/1#v1)**  *[[52:20](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3140s)]*
 
 > <sup>[1](/bible/genesis/1#v1)</sup> In the beginning God created the heaven and the earth.
 
@@ -178,7 +178,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - Of him come we all: It means literally that everybody came out of Adam. Of Adam came everybody. Adam was made lord over all of this creation. Heavy, brother.
 
 
-**[Amos 5:21-22](/bible/amos/5#v21)**  *[[1:00:20](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3620s)]*
+**[Amos 5:21-22](/bible/amos/5#v21)**  *[[1:00:22](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3622s)]*
 
 > <sup>[21](/bible/amos/5#v21)</sup> I hate, I despise your feast days, and I will not smell in your solemn assemblies.
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - I will not accept them: So does God have a nose? Yes.
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[1:03:02](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3782s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[1:03:07](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=3787s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 - Male and female created he them: That's because they all came out of Adam, like we read in Second Esdras.
 
 
-**[Hebrews 1:2-3](/bible/hebrews/1#v2)**  *[[1:09:01](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4141s)]*
+**[Hebrews 1:2-3](/bible/hebrews/1#v2)**  *[[1:09:13](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4153s)]*
 
 > <sup>[2](/bible/hebrews/1#v2)</sup> Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
 
@@ -230,7 +230,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "sabbath", "salvation"
 
 <div class="reading">
 
-Reading from *The Unknown Catacomb: A Unique Discovery of Early Christian Art* by Antonio Ferrua  *[[1:14:23](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4463s)]*
+Reading from *The Unknown Catacomb: A Unique Discovery of Early Christian Art* by Antonio Ferrua  *[[1:15:04](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4504s)]*
 
 > The Unknown Catacomb. A unique discovery of early Christian art.
 
@@ -239,14 +239,14 @@ Reading from *The Unknown Catacomb: A Unique Discovery of Early Christian Art* b
 </div>
 
 
-**[Acts 11:26](/bible/acts/11#v26)**  *[[1:15:34](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4534s)]*
+**[Acts 11:26](/bible/acts/11#v26)**  *[[1:15:39](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4539s)]*
 
 > <sup>[26](/bible/acts/11#v26)</sup> And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch.
 
 - And the disciples were called Christians first in Antioch: So that's where that name Christian was put on our people. The Israelites was called Christians, the anointed. That's what the word mean, because they were rolling like Christ. That's what the word Christ means: the anointed savior. But the subtitle is where you really want to draw your attention to: it is a unique discovery of early Christian, or early disciples, or early Jewish art, meaning the art of the Jews. So in these catacombs you'll find these paintings.
 
 
-**[Luke 21:20-24](/bible/luke/21#v20)**  *[[1:17:17](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4637s)]*
+**[Luke 21:20-24](/bible/luke/21#v20)**  *[[1:17:26](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=4646s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -273,14 +273,14 @@ Reading from *The Unknown Catacomb: A Unique Discovery of Early Christian Art* b
 - Until the times of the Gentiles be fulfilled: When their time is up, they're going into slavery. That's where they're going. He that leadeth into captivity shall go into captivity. Christ himself saying this.
 
 
-**[Revelation 13:9](/bible/revelation/13#v9)**  *[[1:23:30](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5010s)]*
+**[Revelation 13:9](/bible/revelation/13#v9)**  *[[1:23:38](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5018s)]*
 
 > <sup>[9](/bible/revelation/13#v9)</sup> If any man have an ear, let him hear.
 
 - If any man have an ear, let him hear: This is God talking. God says if any man has an ear. He said, although you have ears, I want you to listen with your ears now. I want you to pay attention to what I'm about to say in the 10th verse.
 
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:24:28](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5068s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:24:34](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5074s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
@@ -289,7 +289,7 @@ Reading from *The Unknown Catacomb: A Unique Discovery of Early Christian Art* b
 - Prepare slaughter for his children: God says prepare slaughter for the white man's children. This whole chapter in Isaiah 14 is condemnation of him. He got Obadiah and he got Isaiah 14. Both of those are his scriptures. Don't worry, we're going to discriminate against you. You in this Bible too. We got you.
 
 
-**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:25:52](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5152s)]*
+**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:25:55](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5155s)]*
 
 > <sup>[7](/bible/revelation/1#v7)</sup> Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen.
 
@@ -300,14 +300,14 @@ Reading from *The Unknown Catacomb: A Unique Discovery of Early Christian Art* b
 - And they also which pierced him: Whoa, wait a minute. The ones that stuck that sword in Christ's side, they're going to be on this earth with their eyeballs, seeing Christ come back. So the ones that pierced Jesus Christ, they themselves are going to be on the earth when Christ come back. So yes, the regeneration is in the Bible.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:27:37](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5257s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:27:41](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5261s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
 - And the Lord shall bring thee into Egypt again with ships: And the Lord shall bring you Israelites into captivity again with ships. We never went back to Egypt in ships, the physical Egypt. We went into bondage on cargo slave ships. That's where we're at right now. Who was Moses speaking to? Not only was he speaking to Israel, but he was speaking to that particular generation. So how did that come to pass? In the third and the fourth generation, many times, like Exodus say. We kept coming back, kept coming back, until that prophecy came to pass. And when Christ comes back, that same generation that stuck that sword in the side, they're going to be here to get that judgment.
 
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[1:29:18](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5358s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[1:29:21](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5361s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
@@ -316,11 +316,11 @@ Reading from *The Unknown Catacomb: A Unique Discovery of Early Christian Art* b
 - He that leadeth into captivity shall go into captivity: So no matter how many so-called churches that they pray in, don't mean a damn thing. They're praying to Satan, actually. You're going to end up dying with your enemy. I have easily accepted the salvation of the righteous and the destruction of my enemies. I accept that. That's where you need to be.
 
 
-*[[1:32:32](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5552s)]* **Rome and the catacombs** — Rome took us into captivity. Did you know that the gladiators was us, was our people? All of the gladiators were black men. They were making us fight in the arenas. And while we were doing that, we were winning, but we were doing it as slaves. So Severus Septimius, a black man, along with other black Jew gladiators, got together and thought to themselves, well hell, if we can defeat these tigers, we could just overthrow the whole damn empire. And in 193 A.D. Rome fell to black Jews, and that's what began the Dark Ages. So we ruled Rome all the way up to 1453, with the battle at Constantinople.
+*[[1:32:28](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5548s)]* **Rome and the catacombs** — Rome took us into captivity. Did you know that the gladiators was us, was our people? All of the gladiators were black men. They were making us fight in the arenas. And while we were doing that, we were winning, but we were doing it as slaves. So Severus Septimius, a black man, along with other black Jew gladiators, got together and thought to themselves, well hell, if we can defeat these tigers, we could just overthrow the whole damn empire. And in 193 A.D. Rome fell to black Jews, and that's what began the Dark Ages. So we ruled Rome all the way up to 1453, with the battle at Constantinople.
 
 <div class="reading">
 
-Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catacombs of San Gennaro, Naples  *[[1:38:58](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5938s)]*
+Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catacombs of San Gennaro, Naples  *[[1:39:32](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=5972s)]*
 
 > Adam and Eve on a fresco from the catacomb at Naples.
 
@@ -341,21 +341,21 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 </div>
 
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[1:47:20](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6440s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[1:47:24](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6444s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
 - The man that wandereth out of the way of understanding shall remain in the congregation of the dead: The man that wandereth out of the sixth sense, the commandments of God, the laws of God, the man that wandereth out of the way of where he's supposed to be, God calls him the dead.
 
 
-**[Exodus 20:2](/bible/exodus/20#v2)**  *[[1:49:46](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6586s)]*
+**[Exodus 20:2](/bible/exodus/20#v2)**  *[[1:49:50](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6590s)]*
 
 > <sup>[2](/bible/exodus/20#v2)</sup> I am the Lord thy God, which have brought thee out of the land of Egypt, out of the house of bondage.
 
 - Which have brought thee out of the land of Egypt, out of the house of bondage: That's what the word Egypt really means: bondage. When the so-called white man was renaming the lands, the Greeks did this. They renamed the land of Mizraim, they called it Egypt, which means restraint, distress, bondage. So the Bible is telling you that Egypt means bondage. So they took that out. They don't want you to connect that.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:50:49](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6649s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:50:53](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6653s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -366,7 +366,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - Where also our Lord was crucified: Jesus Christ wasn't crucified over here physically, but his truth and his message, you don't even know anything about it with all these churches. So the truth about Christ in these churches is completely crucified.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:53:45](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6825s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:53:53](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6833s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -377,7 +377,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - And great fear fell upon them which saw them: So the nations hate to see you rise, and great fear, because they know that when you wake up, salvation is on the way.
 
 
-**[Ezekiel 37:10-11](/bible/ezekiel/37#v10)**  *[[1:55:31](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6931s)]*
+**[Ezekiel 37:10-11](/bible/ezekiel/37#v10)**  *[[1:55:45](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=6945s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -390,7 +390,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - These bones are the whole house of Israel: That's the dead bodies that we was reading about in Revelation.
 
 
-**[Revelation 11:12-13](/bible/revelation/11#v12)**  *[[1:59:44](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7184s)]*
+**[Revelation 11:12-13](/bible/revelation/11#v12)**  *[[2:00:50](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7250s)]*
 
 > <sup>[12](/bible/revelation/11#v12)</sup> And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them.
 
@@ -407,7 +407,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - And the remnant were affrighted: That's us, because we're gonna be seeing all of that destruction, and we're gonna be scared ourselves.
 
 
-**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[2:02:36](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7356s)]*
+**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[2:02:42](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7362s)]*
 
 > <sup>[5](/bible/psalms/91#v5)</sup> Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;
 
@@ -426,9 +426,9 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - Only with thine eyes shalt thou behold and see the reward of the wicked: Only with our eyes we shall behold and see the reward of the wicked, meaning getting their behinds destroyed. So yes, we accept the destruction of our enemies while we're being saved. People in the church come out, they're saved. You ain't saved until you get past this. Saved with the D is past tense. How in the world you run around talking about something you saved, and you were still in captivity?
 
 
-*[[2:04:36](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7476s)]* So that was man's role. Man became a living soul to keep God's commandments, to operate with the proper senses.
+*[[2:04:48](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7488s)]* So that was man's role. Man became a living soul to keep God's commandments, to operate with the proper senses.
 
-**[Genesis 2:18-24](/bible/genesis/2#v18)**  *[[2:04:54](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7494s)]*
+**[Genesis 2:18-24](/bible/genesis/2#v18)**  *[[2:05:02](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7502s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -459,7 +459,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - And they shall be one flesh: And this is the reason why the two of y'all have to come together properly, because you belong to us. That's what woman actually means: of man. Woe man means of man. Then after that, everybody else came through you, but your beginning comes from man. Who's saying this? God. You know, I love saying that this comes from God, because you know what I say after that? I don't give a living rat's ass who has a disagreement with it. Once God said it, you could drop dead if you got a disagreement with it.
 
 
-**[Sirach 17:3-5](/bible/sirach/17#v3)**  *[[2:10:21](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7821s)]*
+**[Sirach 17:3-5](/bible/sirach/17#v3)**  *[[2:10:42](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=7842s)]*
 
 > <sup>[3](/bible/sirach/17#v3)</sup> He endued them with strength by themselves, and made them according to his image,
 
@@ -480,7 +480,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - They received the use of the five operations of the Lord: God gave you the sense. For you women, he didn't put your vagina on your arm. He put your vagina underneath, where it's going to take some work for a man to get to. He put a dress code on you. He told you how to dress. Walking down the street without the laws of God, with your ass and titties out, and you wonder why every dog is hollering at you. That's because you lost your mind. He put that private part up underneath you for a purpose, because it's not meant for just anybody to get to, with your sick selves. The sixth sense, the commandments, will tell you how to operate.
 
 
-**[Baruch 4:2-3](/bible/baruch/4#v2)**  *[[2:21:06](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=8466s)]*
+**[Baruch 4:2-3](/bible/baruch/4#v2)**  *[[2:21:09](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=8469s)]*
 
 > <sup>[2](/bible/baruch/4#v2)</sup> Turn thee, O Jacob, and take hold of it: walk in the presence of the light thereof, that thou mayest be illuminated.
 
@@ -497,7 +497,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - Nor the things that are profitable unto thee to a strange nation: Don't give your goods unto a strange nation.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[2:22:34](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=8554s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[2:23:35](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=8615s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -506,7 +506,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - A city that is set on an hill: You are a city. Do you realize that all of these things have a connectivity to them, just like your body? Your arms, your hands have a connectivity to the eyes. If you understand how to use your body properly, you'll understand how to run a city. So there's a relationship between your senses. There's a relationship between all of the aspects of a city. That's why God is saying it that way. Not only are you the light of the world with your five senses alone, you also represent a city.
 
 
-**[Sirach 21:18-21](/bible/sirach/21#v18)**  *[[2:32:20](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9140s)]*
+**[Sirach 21:18-21](/bible/sirach/21#v18)**  *[[2:32:55](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9175s)]*
 
 > <sup>[18](/bible/sirach/21#v18)</sup> As is a house that is destroyed, so is wisdom to a fool: and the knowledge of the unwise is as talk without sense.
 
@@ -540,7 +540,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - Give therefore thy servant an understanding heart: So this is what we ask for. Like Solomon asks, we're asking the same thing. We said, Lord, give us the understanding heart to properly judge the people, to properly put the people in order, so that the city can be built properly. That's the reason why the Bible was using words like you are a city.
 
 
-**[Luke 16:10-11](/bible/luke/16#v10)**  *[[2:39:35](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9575s)]*
+**[Luke 16:10-11](/bible/luke/16#v10)**  *[[2:39:40](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9580s)]*
 
 > <sup>[10](/bible/luke/16#v10)</sup> He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.
 
@@ -553,7 +553,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - Who will commit to your trust the true riches: How can we get into the kingdom if we are not even getting the practice now? God got his hand on us.
 
 
-**[Revelation 7:14-15](/bible/revelation/7#v14)**  *[[2:41:12](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9672s)]*
+**[Revelation 7:14-15](/bible/revelation/7#v14)**  *[[2:41:32](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9692s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
@@ -568,7 +568,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 - And he that sitteth on the throne shall dwell among them: And Christ is going to dwell with us. So we're going to have that spiritual power again.
 
 
-**[2 Thessalonians 1:6-10](/bible/2-thessalonians/1#v6)**  *[[2:42:43](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9763s)]*
+**[2 Thessalonians 1:6-10](/bible/2-thessalonians/1#v6)**  *[[2:42:52](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9772s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 
@@ -593,7 +593,7 @@ Reading from *The Unknown Catacomb* by Antonio Ferrua, and pictures of the Catac
 
 ## In Closing
 
-*[[2:43:43](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9823s)]* All praises to the Most High. All praise to the Most High. Our senses are going to be employed, and we're going to learn how to move from tribulation into salvation. So that's why I named the class God's Senses to Salvation from Tribulation. It's going to take us to have the proper sense to get through all of this. So all praise to the Most High.
+*[[2:44:09](https://www.youtube.com/watch?v=J7Ie1VW2PAc&t=9849s)]* All praises to the Most High. All praise to the Most High. Our senses are going to be employed, and we're going to learn how to move from tribulation into salvation. So that's why I named the class God's Senses to Salvation from Tribulation. It's going to take us to have the proper sense to get through all of this. So all praise to the Most High.
 
 ---
 

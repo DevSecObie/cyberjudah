@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
 
 ## Scriptures Opened
 
-**[John 7:31](/bible/john/7#v31)**  *[[6:42](https://www.youtube.com/watch?v=aRTWuD2pOek&t=402s)]*
+**[John 7:31](/bible/john/7#v31)**  *[[6:49](https://www.youtube.com/watch?v=aRTWuD2pOek&t=409s)]*
 
 > <sup>[31](/bible/john/7#v31)</sup> And many of the people believed on him, and said, When Christ cometh, will he do more miracles than these which this man hath done?
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
 - Many believed on him and said, when Christ cometh, will he do more miracles than these? They believed on him as a prophet with spiritual power, not as the Christ. We take for granted that our Bibles print his words in red.
 
 
-**[Matthew 16:13](/bible/matthew/16#v13)**  *[[10:57](https://www.youtube.com/watch?v=aRTWuD2pOek&t=657s)]*
+**[Matthew 16:13](/bible/matthew/16#v13)**  *[[11:19](https://www.youtube.com/watch?v=aRTWuD2pOek&t=679s)]*
 
 > <sup>[13](/bible/matthew/16#v13)</sup> When Jesus came into the coasts of Cesarea Philippi, he asked his disciples, saying, Whom do men say that I the Son of man am?
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 
 
-**[John 3:27](/bible/john/3#v27)**  *[[15:08](https://www.youtube.com/watch?v=aRTWuD2pOek&t=908s)]*
+**[John 3:27](/bible/john/3#v27)**  *[[15:40](https://www.youtube.com/watch?v=aRTWuD2pOek&t=940s)]*
 
 > <sup>[27](/bible/john/3#v27)</sup> John answered and said, A man can receive nothing, except it be given him from heaven.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
 - Some play church: they swapped Sunday for Saturday and the three-piece suit for the border of blue and fringes, but haven't received it from heaven. Until the kingdom is delivered, don't rest on your laurels.
 
 
-**[Matthew 16:19](/bible/matthew/16#v19)**  *[[16:50](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1010s)]*
+**[Matthew 16:19](/bible/matthew/16#v19)**  *[[17:27](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1047s)]*
 
 > <sup>[19](/bible/matthew/16#v19)</sup> And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven.
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     Then charged he his disciples that they should tell no man that he was Jesus the Christ.
 
 
-**[Mark 3:7](/bible/mark/3#v7)**  *[[19:03](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1143s)]*
+**[Mark 3:7](/bible/mark/3#v7)**  *[[19:51](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1191s)]*
 
 > <sup>[7](/bible/mark/3#v7)</sup> But Jesus withdrew himself with his disciples to the sea: and a great multitude from Galilee followed him, and from Judea,
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And he straitly charged them that they should not make him known.
 
 
-**[Mark 1:23](/bible/mark/1#v23)**  *[[19:56](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1196s)]*
+**[Mark 1:23](/bible/mark/1#v23)**  *[[20:37](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1237s)]*
 
 > <sup>[23](/bible/mark/1#v23)</sup> And there was in their synagogue a man with an unclean spirit; and he cried out,
 
@@ -124,21 +124,21 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And they were all amazed, insomuch that they questioned among themselves, saying, What thing is this? what new doctrine is this? for with authority commandeth he even the unclean spirits, and they do obey him.
 
 
-**[Luke 4:41](/bible/luke/4#v41)**  *[[26:16](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1576s)]*
+**[Luke 4:41](/bible/luke/4#v41)**  *[[26:48](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1608s)]*
 
 > <sup>[41](/bible/luke/4#v41)</sup> And devils also came out of many, crying out, and saying, Thou art Christ the Son of God. And he rebuking them suffered them not to speak: for they knew that he was Christ.
 
 - Devils came out crying thou art Christ the Son of God, and he rebuking them suffered them not to speak, for they knew that he was Christ. There was no New Testament yet; they had only their understanding.
 
 
-**[John 5:30](/bible/john/5#v30)**  *[[28:01](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1681s)]*
+**[John 5:30](/bible/john/5#v30)**  *[[28:08](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1688s)]*
 
 > <sup>[30](/bible/john/5#v30)</sup> I can of mine own self do nothing: as I hear, I judge: and my judgment is just; because I seek not mine own will, but the will of the Father which hath sent me.
 
 - I can of my own self do nothing; I seek the will of the Father: he was under orders not to reveal himself.
 
 
-**[Matthew 12:15](/bible/matthew/12#v15)**  *[[28:56](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1736s)]*
+**[Matthew 12:15](/bible/matthew/12#v15)**  *[[29:11](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1751s)]*
 
 > <sup>[15](/bible/matthew/12#v15)</sup> But when Jesus knew it, he withdrew himself from thence: and great multitudes followed him, and he healed them all;
 
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     Behold my servant, whom I have chosen; my beloved, in whom my soul is well pleased: I will put my spirit upon him, and he shall shew judgment to the Gentiles.
 
 
-**[Isaiah 42:1](/bible/isaiah/42#v1)**  *[[32:11](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1931s)]*
+**[Isaiah 42:1](/bible/isaiah/42#v1)**  *[[32:29](https://www.youtube.com/watch?v=aRTWuD2pOek&t=1949s)]*
 
 > <sup>[1](/bible/isaiah/42#v1)</sup> Behold my servant, whom I uphold; mine elect, in whom my soul delighteth; I have put my spirit upon him: he shall bring forth judgment to the Gentiles.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth.
 
 
-**[Matthew 2:13](/bible/matthew/2#v13)**  *[[35:22](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2122s)]*
+**[Matthew 2:13](/bible/matthew/2#v13)**  *[[36:16](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2176s)]*
 
 > <sup>[13](/bible/matthew/2#v13)</sup> And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him.
 
@@ -199,21 +199,21 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And was there until the death of Herod: that it might be fulfilled which was spoken of the Lord by the prophet, saying, Out of Egypt have I called my son.
 
 
-**[Matthew 8:17](/bible/matthew/8#v17)**  *[[37:07](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2227s)]*
+**[Matthew 8:17](/bible/matthew/8#v17)**  *[[37:05](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2225s)]*
 
 > <sup>[17](/bible/matthew/8#v17)</sup> That it might be fulfilled which was spoken by Esaias the prophet, saying, Himself took our infirmities, and bare our sicknesses.
 
 - Himself took our infirmities and bare our sicknesses: his healing was fulfillment. Search the phrase "that it might be fulfilled" and study each one in context.
 
 
-**[Matthew 2:23](/bible/matthew/2#v23)**  *[[37:55](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2275s)]*
+**[Matthew 2:23](/bible/matthew/2#v23)**  *[[38:33](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2313s)]*
 
 > <sup>[23](/bible/matthew/2#v23)</sup> And he came and dwelt in a city called Nazareth: that it might be fulfilled which was spoken by the prophets, He shall be called a Nazarene.
 
 - He dwelt in Nazareth, that it might be fulfilled, he shall be called a Nazarene: he didn't wake up and decide; he communed with the Father.
 
 
-**[Mark 4:38](/bible/mark/4#v38)**  *[[39:29](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2369s)]*
+**[Mark 4:38](/bible/mark/4#v38)**  *[[39:33](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2373s)]*
 
 > <sup>[38](/bible/mark/4#v38)</sup> And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?
 
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And they feared exceedingly, and said one to another, What manner of man is this, that even the wind and the sea obey him?
 
 
-**[Matthew 14:29](/bible/matthew/14#v29)**  *[[43:10](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2590s)]*
+**[Matthew 14:29](/bible/matthew/14#v29)**  *[[43:29](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2609s)]*
 
 > <sup>[29](/bible/matthew/14#v29)</sup> And he said, Come. And when Peter was come down out of the ship, he walked on the water, to go to Jesus.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
 - Study to show yourself approved: you know you're approved when God opens more understanding to you. You won't be six years in asking how do I get right.
 
 
-**[John 6:35](/bible/john/6#v35)**  *[[48:35](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2915s)]*
+**[John 6:35](/bible/john/6#v35)**  *[[48:50](https://www.youtube.com/watch?v=aRTWuD2pOek&t=2930s)]*
 
 > <sup>[35](/bible/john/6#v35)</sup> And Jesus said unto them, I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst.
 
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     But I said unto you, That ye also have seen me, and believe not.
 
 
-**[John 10:9](/bible/john/10#v9)**  *[[51:46](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3106s)]*
+**[John 10:9](/bible/john/10#v9)**  *[[52:09](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3129s)]*
 
 > <sup>[9](/bible/john/10#v9)</sup> I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture.
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     I am the good shepherd, and know my sheep, and am known of mine.
 
 
-**[Romans 9:6](/bible/romans/9#v6)**  *[[53:24](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3204s)]*
+**[Romans 9:6](/bible/romans/9#v6)**  *[[54:01](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3241s)]*
 
 > <sup>[6](/bible/romans/9#v6)</sup> Not as though the word of God hath taken none effect. For they are not all Israel, which are of Israel:
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     That is, They which are the children of the flesh, these are not the children of God: but the children of the promise are counted for the seed.
 
 
-**[Mark 12:28](/bible/mark/12#v28)**  *[[55:05](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3305s)]*
+**[Mark 12:28](/bible/mark/12#v28)**  *[[55:32](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3332s)]*
 
 > <sup>[28](/bible/mark/12#v28)</sup> And one of the scribes came, and having heard them reasoning together, and perceiving that he had answered them well, asked him, Which is the first commandment of all?
 
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And when Jesus saw that he answered discreetly, he said unto him, Thou art not far from the kingdom of God. And no man after that durst ask him any question.
 
 
-**[John 11:25](/bible/john/11#v25)**  *[[58:19](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3499s)]*
+**[John 11:25](/bible/john/11#v25)**  *[[59:10](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3550s)]*
 
 > <sup>[25](/bible/john/11#v25)</sup> Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:
 
@@ -373,14 +373,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     She saith unto him, Yea, Lord: I believe that thou art the Christ, the Son of God, which should come into the world.
 
 
-**[John 14:6](/bible/john/14#v6)**  *[[1:00:47](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3647s)]*
+**[John 14:6](/bible/john/14#v6)**  *[[1:00:56](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3656s)]*
 
 > <sup>[6](/bible/john/14#v6)</sup> Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
 
 - I am the way, the truth and the life: printed on journals by people who don't know what it means. He did a class on it once; many of his early Phoenix classes were lost.
 
 
-**[John 15:1](/bible/john/15#v1)**  *[[1:01:32](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3692s)]*
+**[John 15:1](/bible/john/15#v1)**  *[[1:01:54](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3714s)]*
 
 > <sup>[1](/bible/john/15#v1)</sup> I am the true vine, and my Father is the husbandman.
 
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.
 
 
-**[John 8:12](/bible/john/8#v12)**  *[[1:03:04](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3784s)]*
+**[John 8:12](/bible/john/8#v12)**  *[[1:03:15](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3795s)]*
 
 > <sup>[12](/bible/john/8#v12)</sup> Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.
 
@@ -406,14 +406,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     The Pharisees therefore said unto him, Thou bearest record of thyself; thy record is not true.
 
 
-**[John 5:31](/bible/john/5#v31)**  *[[1:03:57](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3837s)]*
+**[John 5:31](/bible/john/5#v31)**  *[[1:04:05](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3845s)]*
 
 > <sup>[31](/bible/john/5#v31)</sup> If I bear witness of myself, my witness is not true.
 
 - If I bear witness of myself my witness is not true: if I say I'm the Christ, I need witnesses, and his witnesses were the scriptures, his miracles and John the Baptist.
 
 
-**[John 8:21](/bible/john/8#v21)**  *[[1:04:50](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3890s)]*
+**[John 8:21](/bible/john/8#v21)**  *[[1:04:54](https://www.youtube.com/watch?v=aRTWuD2pOek&t=3894s)]*
 
 > <sup>[21](/bible/john/8#v21)</sup> Then said Jesus again unto them, I go my way, and ye shall seek me, and shall die in your sins: whither I go, ye cannot come.
 
@@ -444,7 +444,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     They understood not that he spake to them of the Father.
 
 
-**[Isaiah 44:18](/bible/isaiah/44#v18)**  *[[1:07:56](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4076s)]*
+**[Isaiah 44:18](/bible/isaiah/44#v18)**  *[[1:08:18](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4098s)]*
 
 > <sup>[18](/bible/isaiah/44#v18)</sup> They have not known nor understood: for he hath shut their eyes, that they cannot see; and their hearts, that they cannot understand.
 
@@ -453,7 +453,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
 - A brother: Galatians 6, you deceive yourself; we're here to serve the people.
 
 
-**[Isaiah 29:9](/bible/isaiah/29#v9)**  *[[1:10:10](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4210s)]*
+**[Isaiah 29:9](/bible/isaiah/29#v9)**  *[[1:10:26](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4226s)]*
 
 > <sup>[9](/bible/isaiah/29#v9)</sup> Stay yourselves, and wonder; cry ye out, and cry: they are drunken, but not with wine; they stagger, but not with strong drink.
 
@@ -466,14 +466,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     For the Lord hath poured out upon you the spirit of deep sleep, and hath closed your eyes: the prophets and your rulers, the seers hath he covered.
 
 
-**[Romans 11:8](/bible/romans/11#v8)**  *[[1:11:03](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4263s)]*
+**[Romans 11:8](/bible/romans/11#v8)**  *[[1:11:37](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4297s)]*
 
 > <sup>[8](/bible/romans/11#v8)</sup> (According as it is written, God hath given them the spirit of slumber, eyes that they should not see, and ears that they should not hear;) unto this day.
 
 - God hath given them the spirit of slumber, eyes that they should not see, unto this day: in Isaiah's time, Paul's time and still today.
 
 
-**[Isaiah 6:9](/bible/isaiah/6#v9)**  *[[1:11:59](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4319s)]*
+**[Isaiah 6:9](/bible/isaiah/6#v9)**  *[[1:12:15](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4335s)]*
 
 > <sup>[9](/bible/isaiah/6#v9)</sup> And he said, Go, and tell this people, Hear ye indeed, but understand not; and see ye indeed, but perceive not.
 
@@ -486,7 +486,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     Make the heart of this people fat, and make their ears heavy, and shut their eyes; lest they see with their eyes, and hear with their ears, and understand with their heart, and convert, and be healed.
 
 
-**[Matthew 13:11](/bible/matthew/13#v11)**  *[[1:13:43](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4423s)]*
+**[Matthew 13:11](/bible/matthew/13#v11)**  *[[1:14:25](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4465s)]*
 
 > <sup>[11](/bible/matthew/13#v11)</sup> He answered and said unto them, Because it is given unto you to know the mysteries of the kingdom of heaven, but to them it is not given.
 
@@ -499,14 +499,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And the disciples came, and said unto him, Why speakest thou unto them in parables?
 
 
-**[Luke 8:10](/bible/luke/8#v10)**  *[[1:16:00](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4560s)]*
+**[Luke 8:10](/bible/luke/8#v10)**  *[[1:16:19](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4579s)]*
 
 > <sup>[10](/bible/luke/8#v10)</sup> And he said, Unto you it is given to know the mysteries of the kingdom of God: but to others in parables; that seeing they might not see, and hearing they might not understand.
 
 - That seeing they might not see: it was not for everybody to receive that he was Christ then, and it's not now. Knowing Christ is a black man isn't the end of it.
 
 
-**[John 12:37](/bible/john/12#v37)**  *[[1:16:49](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4609s)]*
+**[John 12:37](/bible/john/12#v37)**  *[[1:17:21](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4641s)]*
 
 > <sup>[37](/bible/john/12#v37)</sup> But though he had done so many miracles before them, yet they believed not on him:
 
@@ -531,7 +531,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     For they loved the praise of men more than the praise of God.
 
 
-**[John 8:28](/bible/john/8#v28)**  *[[1:19:15](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4755s)]*
+**[John 8:28](/bible/john/8#v28)**  *[[1:19:33](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4773s)]*
 
 > <sup>[28](/bible/john/8#v28)</sup> Then said Jesus unto them, When ye have lifted up the Son of man, then shall ye know that I am he, and that I do nothing of myself; but as my Father hath taught me, I speak these things.
 
@@ -548,7 +548,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     As he spake these words, many believed on him.
 
 
-**[John 3:25](/bible/john/3#v25)**  *[[1:20:55](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4855s)]*
+**[John 3:25](/bible/john/3#v25)**  *[[1:21:30](https://www.youtube.com/watch?v=aRTWuD2pOek&t=4890s)]*
 
 > <sup>[25](/bible/john/3#v25)</sup> Then there arose a question between some of John’s disciples and the Jews about purifying.
 
@@ -569,7 +569,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     He must increase, but I must decrease.
 
 
-**[John 5:36](/bible/john/5#v36)**  *[[1:24:33](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5073s)]*
+**[John 5:36](/bible/john/5#v36)**  *[[1:24:27](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5067s)]*
 
 > <sup>[36](/bible/john/5#v36)</sup> But I have greater witness than that of John: for the works which the Father hath given me to finish, the same works that I do, bear witness of me, that the Father hath sent me.
 
@@ -596,14 +596,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     But if ye believe not his writings, how shall ye believe my words?
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:27:54](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5274s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:28:20](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5300s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - Examine yourselves, whether ye be in the faith; know ye not that Jesus Christ is in you, except ye be reprobates? Five or six years in fringes and the border of blue isn't enough; your righteousness must exceed the scribes and Pharisees.
 
 
-**[1 John 2:3](/bible/1-john/2#v3)**  *[[1:28:56](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5336s)]*
+**[1 John 2:3](/bible/1-john/2#v3)**  *[[1:29:35](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5375s)]*
 
 > <sup>[3](/bible/1-john/2#v3)</sup> And hereby we do know that we know him, if we keep his commandments.
 
@@ -622,14 +622,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     But whoso keepeth his word, in him verily is the love of God perfected: hereby know we that we are in him.
 
 
-**[Psalms 55:17](/bible/psalms/55#v17)**  *[[1:30:38](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5438s)]*
+**[Psalms 55:17](/bible/psalms/55#v17)**  *[[1:32:18](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5538s)]*
 
 > <sup>[17](/bible/psalms/55#v17)</sup> Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.
 
 - About a month ago Bishop Nathanyel started messaging the deacons, then the captains: morning, noon and evening prayers. We're in the contractions; prophecy is being fulfilled. Ishmael takes his break to pray at his job; truckers can pull over.
 
 
-**[Luke 18:1](/bible/luke/18#v1)**  *[[1:33:08](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5588s)]*
+**[Luke 18:1](/bible/luke/18#v1)**  *[[1:33:45](https://www.youtube.com/watch?v=aRTWuD2pOek&t=5625s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 
@@ -666,7 +666,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     I tell you that he will avenge them speedily. Nevertheless when the Son of man cometh, shall he find faith on the earth?
 
 
-**[Sirach 43:28](/bible/sirach/43#v28)**  *[[1:40:03](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6003s)]*
+**[Sirach 43:28](/bible/sirach/43#v28)**  *[[1:40:30](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6030s)]*
 
 > <sup>[28](/bible/sirach/43#v28)</sup> How shall we be able to magnify him? for he is great above all his works.
 
@@ -683,7 +683,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     When ye glorify the Lord, exalt him as much as ye can; for even yet will he far exceed: and when ye exalt him, put forth all your strength, and be not weary; for ye can never go far enough.
 
 
-**[Romans 8:26](/bible/romans/8#v26)**  *[[1:42:23](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6143s)]*
+**[Romans 8:26](/bible/romans/8#v26)**  *[[1:43:10](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6190s)]*
 
 > <sup>[26](/bible/romans/8#v26)</sup> Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.
 
@@ -702,7 +702,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     And we know that all things work together for good to them that love God, to them who are the called according to his purpose.
 
 
-**[1 Corinthians 9:16](/bible/1-corinthians/9#v16)**  *[[1:46:37](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6397s)]*
+**[1 Corinthians 9:16](/bible/1-corinthians/9#v16)**  *[[1:46:47](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6407s)]*
 
 > <sup>[16](/bible/1-corinthians/9#v16)</sup> For though I preach the gospel, I have nothing to glory of: for necessity is laid upon me; yea, woe is unto me, if I preach not the gospel!
 
@@ -715,7 +715,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "leadership", "prayer"]
     For if I do this thing willingly, I have a reward: but if against my will, a dispensation of the gospel is committed unto me.
 
 
-**[Psalms 127:1](/bible/psalms/127#v1)**  *[[1:48:08](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6488s)]*
+**[Psalms 127:1](/bible/psalms/127#v1)**  *[[1:49:18](https://www.youtube.com/watch?v=aRTWuD2pOek&t=6558s)]*
 
 > <sup>[1](/bible/psalms/127#v1)</sup> Except the Lord build the house, they labour in vain that build it: except the Lord keep the city, the watchman waketh but in vain.
 

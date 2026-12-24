@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 
 ## Introduction
 
-*[[33:00](https://www.youtube.com/watch?v=BGwGXmH6emg&t=1980s)]* Shalom, shalom family. We went into a little traffic. We're gonna start at Psalm 119 and verse 47.
+*[[33:58](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2038s)]* Shalom, shalom family. We went into a little traffic. We're gonna start at Psalm 119 and verse 47.
 
 ## Scriptures Opened
 
-**[Psalms 119:47-48](/bible/psalms/119#v47)**  *[[34:13](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2053s)]*
+**[Psalms 119:47-48](/bible/psalms/119#v47)**  *[[34:34](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2074s)]*
 
 > <sup>[47](/bible/psalms/119#v47)</sup> And I will delight myself in thy commandments, which I have loved.
 
@@ -30,14 +30,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 > <sup>[48](/bible/psalms/119#v48)</sup> My hands also will I lift up unto thy commandments, which I have loved; and I will meditate in thy statutes.
 
 
-**[Isaiah 43:15](/bible/isaiah/43#v15)**  *[[35:25](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2125s)]*
+**[Isaiah 43:15](/bible/isaiah/43#v15)**  *[[36:04](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2164s)]*
 
 > <sup>[15](/bible/isaiah/43#v15)</sup> I am the Lord, your Holy One, the creator of Israel, your King.
 
 - I am the Lord, your Holy One, the creator of Israel: You see that, God say he is your creator. We're here for a reason; we are live here for a reason, but we can never be slack or lazy and pushing this truth. You have to ask yourself, what have you done for the Lord saving your life? Each one of us could have been put to death, but guess what, your life will spare for a reason.
 
 
-**[Isaiah 43:21](/bible/isaiah/43#v21)**  *[[36:28](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2188s)]*
+**[Isaiah 43:21](/bible/isaiah/43#v21)**  *[[37:05](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2225s)]*
 
 > <sup>[21](/bible/isaiah/43#v21)</sup> This people have I formed for myself; they shall shew forth my praise.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - This people have I formed for myself: But our people refuse the law. They want to praise the Lord. Then you tell them, do you know anything about the Sabbath? No. Do you know the day the Lord gave us? No, oh no, he gave a Sunday. No, you have not read your history yet. Their foolishness on Sunday, that's what the white men giving us coming out of slavery. But God give us a day: it's the Sabbath day. That's what he says, between us and thee. He will be the one to cleanse us.
 
 
-**[Amos 3:1-2](/bible/amos/3#v1)**  *[[38:23](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2303s)]*
+**[Amos 3:1-2](/bible/amos/3#v1)**  *[[39:07](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2347s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 >
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - You only have I known of all the families of the earth: You see that, so God said we the only nation he know. God said we the only nation he know. Think about that. What the hell wrong with us? Something wrong with us. We the only family on the earth God deal with, you understand.
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[39:20](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2360s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[40:23](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2423s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - As for his judgments, they have not known them: You see that, God gave us laws, statutes and commandments to judge his people, you understand, to guide these people the right way to go. But the world said, no, you cannot judge me.
 
 
-**[Sirach 6:36-37](/bible/sirach/6#v36)**  *[[41:19](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2479s)]*
+**[Sirach 6:36-37](/bible/sirach/6#v36)**  *[[42:15](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2535s)]*
 
 > <sup>[36](/bible/sirach/6#v36)</sup> And if thou seest a man of understanding, get thee betimes unto him, and let thy foot wear the steps of his door.
 >
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - He shall establish thine heart, and give thee wisdom at thine own desire: Because a lot of people, they don't want to do that. When God gives you wisdom, guess what, is to judge his people. God don't just give you wisdom to just sit upon wisdom. Wisdom is for you to guide his people the right way, to instruct his people the right way. But we have not learned wisdom yet in these dumb Christian churches, because if we had, we would have learned the commandment, because the only thing that can change us is the commandment.
 
 
-**[Acts 3:19](/bible/acts/3#v19)**  *[[42:28](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2548s)]*
+**[Acts 3:19](/bible/acts/3#v19)**  *[[43:24](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2604s)]*
 
 > <sup>[19](/bible/acts/3#v19)</sup> Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;
 
@@ -90,14 +90,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - And be converted: What's going to change us? The laws of God, his statute, his commandment is going to change us, the way we think, the way we live.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[45:28](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2728s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[45:51](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2751s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
 - That ye may prove what is that good, and acceptable, and perfect, will of God: When your mind is renewed, now you know what is the perfect will of God, what's God expect from you. In Christian church we never know what God expects from us. No, God expects something from us.
 
 
-**[Deuteronomy 10:12-13](/bible/deuteronomy/10#v12)**  *[[46:32](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2792s)]*
+**[Deuteronomy 10:12-13](/bible/deuteronomy/10#v12)**  *[[46:55](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2815s)]*
 
 > <sup>[12](/bible/deuteronomy/10#v12)</sup> And now, Israel, what doth the Lord thy God require of thee, but to fear the Lord thy God, to walk in all his ways, and to love him, and to serve the Lord thy God with all thy heart and with all thy soul,
 
@@ -110,14 +110,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - To keep the commandments of the Lord: That's why I say if you want to serve the Lord, you have to serve the Lord by keeping his commandment. That's how you serve him. Leviticus 23 is giving us the feast days. I want to serve the Lord the way I want to serve the Lord; I just want to clap my hand and dance. One precept, one verse, I'm good for the whole sermon, I'm good. That's not the way to serve the Lord. If you want to serve the Lord, you have to keep the commandment in the faith of Christ. That's the only way you're going to change.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[48:14](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2894s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[48:58](https://www.youtube.com/watch?v=BGwGXmH6emg&t=2938s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
 - And be not conformed to this world: But now we're coming to serve the Lord now: no, no, I don't have to keep nothing, I have to do nothing, Christ died, we don't have to do nothing. Just continue being a homo, continue disobey God's laws, then it's all good with the Lord. Continue clubbing, it's okay with the Lord. Why do you think that black community is the way it is? Because we reject the laws of God. That's what's going on.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[50:01](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3001s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[50:10](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3010s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -130,14 +130,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - In their affliction they will seek me early: Then the Lord said you're gonna seek him early when you are in your affliction. So you have to put your trust upon God. Then how do we put our trust upon God? By keeping his commandments. The commandment is a shield from evil, brothers. That's what God give commandment for: to protect you from evil.
 
 
-**[Proverbs 28:4](/bible/proverbs/28#v4)**  *[[55:47](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3347s)]*
+**[Proverbs 28:4](/bible/proverbs/28#v4)**  *[[56:39](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3399s)]*
 
 > <sup>[4](/bible/proverbs/28#v4)</sup> They that forsake the law praise the wicked: but such as keep the law contend with them.
 
 - They that forsake the law praise the wicked: You see that. If you don't know nothing about God's laws, you praise the wicked, meaning that you praise Satan, for plain words.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[56:46](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3406s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[57:16](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3436s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
     You see that, if you forsake God's laws, you praise the wicked. You're a dumb Christian, you have been praised the white man all your life, because the white man is the wicked. That's who the earth is giving to, to do all type of wicked things on earth.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[58:30](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3510s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[59:20](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3560s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -159,14 +159,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - The people against whom the Lord hath indignation for ever: You see that, it's going to be their judgment that day, you understand. That's what the Lord said.
 
 
-**[Isaiah 44:3](/bible/isaiah/44#v3)**  *[[1:01:12](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3672s)]*
+**[Isaiah 44:3](/bible/isaiah/44#v3)**  *[[1:01:37](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3697s)]*
 
 > <sup>[3](/bible/isaiah/44#v3)</sup> For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour my spirit upon thy seed, and my blessing upon thine offspring:
 
 - I will pour my spirit upon thy seed: So God said to the children of Israel, I will do what? I will pour my spirit upon thy seed. Okay, so if God say he gonna put his spirit upon us.
 
 
-**[Joel 2:28](/bible/joel/2#v28)**  *[[1:02:11](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3731s)]*
+**[Joel 2:28](/bible/joel/2#v28)**  *[[1:02:33](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3753s)]*
 
 > <sup>[28](/bible/joel/2#v28)</sup> And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
     So God gonna put his spirit upon us. What we're gonna prophesy? We're gonna prophesy Christ upon this earth: who Christ died for, what color was Christ, who are the children of Israel. Because we got the spirit of Christ, so we're going to prophesy about Christ. We're gonna speak as Christ will speak, because the spirit we have on us is the spirit of Christ.
 
 
-**[Acts 2:16-22](/bible/acts/2#v16)**  *[[1:05:01](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3901s)]*
+**[Acts 2:16-22](/bible/acts/2#v16)**  *[[1:05:22](https://www.youtube.com/watch?v=BGwGXmH6emg&t=3922s)]*
 
 > <sup>[16](/bible/acts/2#v16)</sup> But this is that which was spoken by the prophet Joel;
 >
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - Whosoever shall call on the name of the Lord shall be saved. Ye men of Israel, hear these words: Because you see how clear the thing is. Whosoever out of the nation of Israel who's gonna call upon God, they're gonna be saved. It's clean crystal. They're gonna be doing the prophecy, they're going to bring the prophecy out. How are we supposed to serve the Lord? Not with the clap your hand and dance. You were to serve the Lord by keeping his commandments in the faith of Christ.
 
 
-**[Acts 3:22-26](/bible/acts/3#v22)**  *[[1:08:42](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4122s)]*
+**[Acts 3:22-26](/bible/acts/3#v22)**  *[[1:08:50](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4130s)]*
 
 > <sup>[22](/bible/acts/3#v22)</sup> For Moses truly said unto the fathers, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you.
 
@@ -241,21 +241,21 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
     A governor for who? That shall rule my people Israel. That's plain and simple. How clear I have to be, your dumb Christian? Because you know why? Because you still look at the Bible through the white man eyes. Now you look at yourself as a Gentile. No, no, brother: the time is now. Your simple behind need to wake up and acknowledge that you are from the 12th tribe of the house of Israel. Because you break God's commandments, that was your punishment. That's why we are here.
 
 
-**[Deuteronomy 18:19](/bible/deuteronomy/18#v19)**  *[[1:16:06](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4566s)]*
+**[Deuteronomy 18:19](/bible/deuteronomy/18#v19)**  *[[1:16:48](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4608s)]*
 
 > <sup>[19](/bible/deuteronomy/18#v19)</sup> And it shall come to pass, that whosoever will not hearken unto my words which he shall speak in my name, I will require it of him.
 
 - Whosoever will not hearken unto my words which he shall speak in my name, I will require it of him: Now let's go to the New Testament. I'm going to show you some Israelite brothers, they don't believe in Christ.
 
 
-**[1 Timothy 3:2](/bible/1-timothy/3#v2)**  *[[1:17:01](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4621s)]*
+**[1 Timothy 3:2](/bible/1-timothy/3#v2)**  *[[1:17:35](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4655s)]*
 
 > <sup>[2](/bible/1-timothy/3#v2)</sup> A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;
 
 - The husband of one wife: Not a husband of many wives: the husband of one wife. No, many wife; one wife. You see that, thing is clear. If you are a leader under Christ, a husband of one wife. Guess what, if the bishop is one wife, what about you? One wife. That's what Moses said: I will require that out of your hands. That means they're going to be judged, you understand.
 
 
-**[1 Corinthians 11:7-8](/bible/1-corinthians/11#v7)**  *[[1:18:57](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4737s)]*
+**[1 Corinthians 11:7-8](/bible/1-corinthians/11#v7)**  *[[1:19:20](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4760s)]*
 
 > <sup>[7](/bible/1-corinthians/11#v7)</sup> For a man indeed ought not to cover his head, forasmuch as he is the image and glory of God: but the woman is the glory of the man.
 
@@ -264,14 +264,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[1:19:57](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4797s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[1:20:40](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4840s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
 - Marriage is honourable in all: The Bible is clear: marriage is honourable. That's what marriage is. You giving it your whole life, so you cannot take this thing lightly.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:20:54](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4854s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:21:18](https://www.youtube.com/watch?v=BGwGXmH6emg&t=4878s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -282,7 +282,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - For they watch for your souls: You see that, God said for you to submit yourself under those men that's going to rule over you. But I'm going to assure you, the brothers, they understand that in Genesis though, about the woman. They understand that clear. But when they get to obey them, no, no, no, no. You know how people say it: I don't want you to get in my business. Do you have a business? What business? Because you refuse to obey what the scripture said. You don't have a damn business, and be quiet.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:26:41](https://www.youtube.com/watch?v=BGwGXmH6emg&t=5201s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:27:03](https://www.youtube.com/watch?v=BGwGXmH6emg&t=5223s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - And thy desire shall be to thy husband: When you go outside their marriage, want to call somebody else about your husband, if the person in the spirit, guess who is gonna call? He's gonna call your husband. What the scripture say about one witness? Common sense wouldn't tell you, what the hell she calling me for? Your sis, go fix your house.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:33:51](https://www.youtube.com/watch?v=BGwGXmH6emg&t=5631s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:34:06](https://www.youtube.com/watch?v=BGwGXmH6emg&t=5646s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - That they may do it with joy, and not with grief: So brother will come to say, yo, I'm interested in this sister. Yo, she ain't ready yet. What do you mean she ain't ready yet? I'm telling you she ain't ready yet. You really have to tell brother, don't talk to her, you understand. That's how simple brothers are. Don't say nothing to her, leave her alone, she ain't ready yet.
 
 
-**[2 Esdras 15:1-3](/bible/2-esdras/15#v1)**  *[[1:38:10](https://www.youtube.com/watch?v=BGwGXmH6emg&t=5890s)]*
+**[2 Esdras 15:1-3](/bible/2-esdras/15#v1)**  *[[1:38:26](https://www.youtube.com/watch?v=BGwGXmH6emg&t=5906s)]*
 
 > <sup>[1](/bible/2-esdras/15#v1)</sup> Behold, speak thou in the ears of my people the words of prophecy, which I will put in thy mouth, saith the Lord:
 
@@ -323,7 +323,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - Fear not the imaginations against thee, let not the incredulity of them trouble thee, that speak against thee: You see that, when we bring the word with prophecy, people are going to speak against us. These dumb pastors going to speak against us, because they have not teach the people the right way for these people to repent and change their lives. No, brother: Christ is black, Christ only come for the nation of Israel, then we must repent unto Christ, keeping the law in Christ. That's the only way we're going to have salvation. These dumb pastors talking about clap your hand and dance, and don't forget to drop the dollar.
 
 
-**[Luke 4:18-20](/bible/luke/4#v18)**  *[[1:41:40](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6100s)]*
+**[Luke 4:18-20](/bible/luke/4#v18)**  *[[1:42:11](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6131s)]*
 
 > <sup>[18](/bible/luke/4#v18)</sup> The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,
 
@@ -354,7 +354,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
     So when he read, John 3:16, God so loved the world, that he gave his only begotten son, to save the nation of Israel, right. The world is referring to is the nation of Israel. He said he taught in a synagogue. At that time, who was in the synagogue? The children of Israel. This is crazy, man, because we've been reading the Bible with the eyes of the white men, the oppressor. Now, all praise to the Most High, now we're able to read the Bible to the eyes of Christ and have perfect understanding. And in secret have I said nothing: You see that, because he speak openly to the world of the nation of Israel. You know, they say he was sent to the nation of Israel. These dumb churches, those are graveyard.
 
 
-**[Hebrews 4:2-4](/bible/hebrews/4#v2)**  *[[1:47:15](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6435s)]*
+**[Hebrews 4:2-4](/bible/hebrews/4#v2)**  *[[1:47:54](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6474s)]*
 
 > <sup>[2](/bible/hebrews/4#v2)</sup> For unto us was the gospel preached, as well as unto them: but the word preached did not profit them, not being mixed with faith in them that heard it.
 
@@ -367,7 +367,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 > <sup>[4](/bible/hebrews/4#v4)</sup> For he spake in a certain place of the seventh day on this wise, And God did rest the seventh day from all his works.
 
 
-**[Ephesians 2:1-2](/bible/ephesians/2#v1)**  *[[1:50:00](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6600s)]*
+**[Ephesians 2:1-2](/bible/ephesians/2#v1)**  *[[1:50:24](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6624s)]*
 
 > <sup>[1](/bible/ephesians/2#v1)</sup> And you hath he quickened, who were dead in trespasses and sins;
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - The spirit that now worketh in the children of disobedience: You see that thing: the spirit we rolling with is the spirit we disobey God's laws. When you see your people kill one another, they're in the spirit of reject the law; they'll reject God's laws. They're killing their own; they don't see themselves in their own people. They're able to call that black woman all type of names in the book. These are your sisters, man, these are your mother, man, you stupid idiot.
 
 
-**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:55:24](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6924s)]*
+**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:56:15](https://www.youtube.com/watch?v=BGwGXmH6emg&t=6975s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 
@@ -395,7 +395,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - Should shine unto them: You see that thing: the glory of God to his son Jesus Christ shall shine upon us, the 12th tribe of the house of Israel.
 
 
-**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[2:05:13](https://www.youtube.com/watch?v=BGwGXmH6emg&t=7513s)]*
+**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[2:06:42](https://www.youtube.com/watch?v=BGwGXmH6emg&t=7602s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - That they may add sin to sin: Why we cover with the spirit that is not of God? That they may add sin to sin. You see that. Every year, talking about happy new year. You ain't letting off your oppression by happy new year. Something wrong with you, bro. We cover with a spirit that is not of God. Why we cover with the spirit of the white man is to add sin upon sin.
 
 
-**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[2:07:58](https://www.youtube.com/watch?v=BGwGXmH6emg&t=7678s)]*
+**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[2:08:17](https://www.youtube.com/watch?v=BGwGXmH6emg&t=7697s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 
@@ -432,7 +432,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - And forgiveness of sins: You see that, Christ death was the forgiveness of sin for the nation of Israel.
 
 
-**[1 Chronicles 2:1-2](/bible/1-chronicles/2#v1)**  *[[2:14:29](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8069s)]*
+**[1 Chronicles 2:1-2](/bible/1-chronicles/2#v1)**  *[[2:14:48](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8088s)]*
 
 > <sup>[1](/bible/1-chronicles/2#v1)</sup> These are the sons of Israel; Reuben, Simeon, Levi, and Judah, Issachar, and Zebulun,
 
@@ -441,7 +441,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 > <sup>[2](/bible/1-chronicles/2#v2)</sup> Dan, Joseph, and Benjamin, Naphtali, Gad, and Asher.
 
 
-**[Acts 3:19](/bible/acts/3#v19)**  *[[2:15:28](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8128s)]*
+**[Acts 3:19](/bible/acts/3#v19)**  *[[2:15:53](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8153s)]*
 
 > <sup>[19](/bible/acts/3#v19)</sup> Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;
 
@@ -460,7 +460,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - When the times of refreshing shall come from the presence of the Lord: You see that, is our chance now for us to repent and keep back the commandment we once broke. That's why in religion they refuse us to keep the commandment: why? Because we can stay in our sin. We cover with a spirit that is not of God, so we may add sin unto sin, which is the spirit of the white folks. Wow, that's interesting. All these times we've thinking that religion was the way, but all these religions we've been serving is to keep us in sin.
 
 
-**[Psalms 119:1](/bible/psalms/119#v1)**  *[[2:19:07](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8347s)]*
+**[Psalms 119:1](/bible/psalms/119#v1)**  *[[2:20:03](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8403s)]*
 
 > <sup>[1](/bible/psalms/119#v1)</sup> Blessed are the undefiled in the way, who walk in the law of the Lord.
 
@@ -469,7 +469,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - Who walk in the law of the Lord: Christmas, you defile in Christmas, you defile in Thanksgiving, you defile in America democracy, you defile. But us, we have not been defiled, because we keeping God's commandments. Blessed is their soul that keep God's commandments.
 
 
-**[Leviticus 23:1-3](/bible/leviticus/23#v1)**  *[[2:21:00](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8460s)]*
+**[Leviticus 23:1-3](/bible/leviticus/23#v1)**  *[[2:21:51](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8511s)]*
 
 > <sup>[1](/bible/leviticus/23#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -488,7 +488,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - It is the sabbath of the Lord in all your dwellings: You see that, in every place we gonna be dwell, we must keep the Sabbath day. We must congregate on the Sabbath day.
 
 
-**[Matthew 28:1](/bible/matthew/28#v1)**  *[[2:24:02](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8642s)]*
+**[Matthew 28:1](/bible/matthew/28#v1)**  *[[2:24:43](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8683s)]*
 
 > <sup>[1](/bible/matthew/28#v1)</sup> In the end of the sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the sepulchre.
 
@@ -497,14 +497,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - Came Mary Magdalene and the other Mary to see the sepulchre: You're out here trying to get a dollar while you destroy your own people. What's the difference between you and a pimp? That's what pimp does: destroy their own people. You ain't no different than a pimp; you just a pimp in the churches. That's all you are, pimping your own people for the dollar. God did not give us Sunday; God gave us a Sabbath.
 
 
-**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[2:28:36](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8916s)]*
+**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[2:28:42](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8922s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
 - That the Lord thy God will set thee on high above all nations of the earth: You see, the Lord gonna set us on high: the 12 tribe of Israel gonna be on high, above all nations.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:29:31](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8971s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:29:58](https://www.youtube.com/watch?v=BGwGXmH6emg&t=8998s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -513,7 +513,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - With ships: With what? With ships. That's how you get in America, you understand. You think the Lord did not know how he was going to get there?
 
 
-**[Jeremiah 11:8](/bible/jeremiah/11#v8)**  *[[2:30:21](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9021s)]*
+**[Jeremiah 11:8](/bible/jeremiah/11#v8)**  *[[2:30:59](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9059s)]*
 
 > <sup>[8](/bible/jeremiah/11#v8)</sup> Yet they obeyed not, nor inclined their ear, but walked every one in the imagination of their evil heart: therefore I will bring upon them all the words of this covenant, which I commanded them to do; but they did them not.
 
@@ -522,7 +522,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - Therefore I will bring upon them all the words of this covenant: You see that, the children of Israel make covenant with God.
 
 
-**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[2:31:16](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9076s)]*
+**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[2:32:01](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9121s)]*
 
 > <sup>[8](/bible/hebrews/8#v8)</sup> For finding fault with them, he saith, Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah:
 
@@ -539,7 +539,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - And I will be to them a God, and they shall be to me a people: You see that thing is referring to the nation of Israel.
 
 
-**[Jeremiah 9:23-24](/bible/jeremiah/9#v23)**  *[[2:33:46](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9226s)]*
+**[Jeremiah 9:23-24](/bible/jeremiah/9#v23)**  *[[2:34:02](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9242s)]*
 
 > <sup>[23](/bible/jeremiah/9#v23)</sup> Thus saith the Lord, Let not the wise man glory in his wisdom, neither let the mighty man glory in his might, let not the rich man glory in his riches:
 >
@@ -558,7 +558,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - But let him that glorieth glory in this: You see how clear it is. It's clear and simple. Your brothers, your sisters, man, you got to overcome the temptation that come at you every day. Now you know the Lord, what you gonna do? You're gonna apply the commandment in the faith of Christ. You're gonna apply the love your neighbor as you love yourself. You're gonna apply these things, man. I just hope that your guys get these class in and you'll start to meditate within God's laws and understand what we're trying to give you guys. At the end of the day, we there for you guys. That's what we will send to you: to give you the right instruction.
 
 
-**[Proverbs 23:12](/bible/proverbs/23#v12)**  *[[2:37:33](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9453s)]*
+**[Proverbs 23:12](/bible/proverbs/23#v12)**  *[[2:37:43](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9463s)]*
 
 > <sup>[12](/bible/proverbs/23#v12)</sup> Apply thine heart unto instruction, and thine ears to the words of knowledge.
 
@@ -567,7 +567,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 - And thine ears to the words of knowledge: You see that, that's what God said: humble your ears to the word of knowledge. Now you know God. You know how many people don't want to know God, they don't have a chance. But thank God you know him, then you're able to apply it into your kids, into your life.
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[2:38:36](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9516s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[2:38:45](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9525s)]*
 
 > <sup>[7](/bible/malachi/2#v7)</sup> For the priest’s lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the Lord of hosts.
 
@@ -576,7 +576,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "prophecy", "repentance", "sabbath"
 
 ## In Closing
 
-*[[2:38:36](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9516s)]* Thank God, now we apply our ears to learn knowledge, to understand what God was saying all these times. Now we're not looking at the Bible through the white man's eyes; we're looking at the Bible through Christ's eyes, and understand that what God has promised us to his son Jesus the Christ. With that we say shalom.
+*[[2:39:01](https://www.youtube.com/watch?v=BGwGXmH6emg&t=9541s)]* Thank God, now we apply our ears to learn knowledge, to understand what God was saying all these times. Now we're not looking at the Bible through the white man's eyes; we're looking at the Bible through Christ's eyes, and understand that what God has promised us to his son Jesus the Christ. With that we say shalom.
 
 ---
 

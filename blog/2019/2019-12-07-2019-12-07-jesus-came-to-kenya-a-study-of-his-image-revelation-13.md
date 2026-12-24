@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 
 ## Introduction
 
-*[[8:30](https://www.youtube.com/watch?v=xIOC-FqANsA&t=510s)]* Shalom, brothers. Shalom, sisters. How you doing this Sabbath day? Shalom to our brothers and sisters online; we say shalom to our enemies online as well. They are many. Good to be back. I think I haven't been in New York for a month and a half, so it is good to be back, good to be home, see the brothers and sisters. All right, so today we want to discuss: Jesus came to Kenya, a study of his image. We were in Sierra Leone for a month, and we were in Uganda for two weeks, doing work. Let's open up with Matthew the 24th chapter, and these are some descriptions we went through while we've been out there.
+*[[8:22](https://www.youtube.com/watch?v=xIOC-FqANsA&t=502s)]* Shalom, brothers. Shalom, sisters. How you doing this Sabbath day? Shalom to our brothers and sisters online; we say shalom to our enemies online as well. They are many. Good to be back. I think I haven't been in New York for a month and a half, so it is good to be back, good to be home, see the brothers and sisters. All right, so today we want to discuss: Jesus came to Kenya, a study of his image. We were in Sierra Leone for a month, and we were in Uganda for two weeks, doing work. Let's open up with Matthew the 24th chapter, and these are some descriptions we went through while we've been out there.
 
 ## Scriptures Opened
 
-**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[14:09](https://www.youtube.com/watch?v=xIOC-FqANsA&t=849s)]*
+**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[14:28](https://www.youtube.com/watch?v=xIOC-FqANsA&t=868s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 >
@@ -47,14 +47,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and his voice as the: As he spoke, very, very loud.
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[17:35](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1055s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[18:19](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1099s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
 - For if he that cometh: Now, we read about the description of Jesus in the Bible, Revelation chapter 1 verse 14 and 15. You can also reference Daniel 10 verse 5 and 6; those are the two popular scriptures that describe the Messiah. So here Paul is saying, if he that comes preaching another Jesus.
 
 
-**[1 John 4:3](/bible/1-john/4#v3)**  *[[18:29](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1109s)]*
+**[1 John 4:3](/bible/1-john/4#v3)**  *[[19:04](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1144s)]*
 
 > <sup>[3](/bible/1-john/4#v3)</sup> And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God: and this is that spirit of antichrist, whereof ye have heard that it should come; and even now already is it in the world.
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and this is that spirit: That's the spirit of Antichrist. When the Europeans went throughout Africa teaching, that was the spirit of Antichrist. Why? Because they rejected the biblical description of him, with white wool hair and skin like it burned in the furnace, and it gave you a European Jesus with red pink skin and yellow thin hair. That's what they wanted. That's the spirit of Antichrist.
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[20:10](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1210s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[21:10](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1270s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
     Giving heed to seducing spirits. So the spirit that's in the world today, this Christianity spirit, is a seducing spirit. It seduces us to break God's laws; that's what it does.
 
 
-**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[20:58](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1258s)]*
+**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[21:36](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1296s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and would pervert the gospel: That's what they were doing with descriptions: perverting the gospel, perverting it. So like when you read the scriptures on color, they'll go, oh no, no, no, that's his emotions, that's his inner feelings. The wool hair? Oh, that represents righteousness, that's not really what he looked like. That's what they do.
 
 
-**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[23:21](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1401s)]*
+**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[24:11](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1451s)]*
 
 > <sup>[26](/bible/daniel/9#v26)</sup> And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined.
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and that determined shall be: What was determined upon us occurred: we were destroyed as a nation. So Daniel was prophesying about Rome.
 
 
-**[Matthew 24:15-16](/bible/matthew/24#v15)**  *[[25:00](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1500s)]*
+**[Matthew 24:15-16](/bible/matthew/24#v15)**  *[[25:16](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1516s)]*
 
 > <sup>[15](/bible/matthew/24#v15)</sup> When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - Then let them which be: Run for your lives, leave Jerusalem, run deeper into Africa. That's what he was telling him.
 
 
-**[Deuteronomy 28:49](/bible/deuteronomy/28#v49)**  *[[26:37](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1597s)]*
+**[Deuteronomy 28:49](/bible/deuteronomy/28#v49)**  *[[26:48](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1608s)]*
 
 > <sup>[49](/bible/deuteronomy/28#v49)</sup> The Lord shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand;
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - a nation whose tongue thou: The language of Rome was Latin. L-A-T-I-N, not Spanish: Latin.
 
 
-**[Deuteronomy 28:53](/bible/deuteronomy/28#v53)**  *[[27:41](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1661s)]*
+**[Deuteronomy 28:53](/bible/deuteronomy/28#v53)**  *[[28:10](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1690s)]*
 
 > <sup>[53](/bible/deuteronomy/28#v53)</sup> And thou shalt eat the fruit of thine own body, the flesh of thy sons and of thy daughters, which the Lord thy God hath given thee, in the siege, and in the straitness, wherewith thine enemies shall distress thee:
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and upon thy seed for: So a lot of these things, more than one fold or two fold, some were three, four fold, because many of these things occurred from captivity to captivity to captivity. So I showed you that the famine, the siege, happened during the time of Babylon; it also happened during the time of Rome.
 
 
-**[Matthew 24:20-21](/bible/matthew/24#v20)**  *[[30:08](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1808s)]*
+**[Matthew 24:20-21](/bible/matthew/24#v20)**  *[[30:27](https://www.youtube.com/watch?v=xIOC-FqANsA&t=1827s)]*
 
 > <sup>[20](/bible/matthew/24#v20)</sup> But pray ye that your flight be not in the winter, neither on the sabbath day:
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 
 *[[37:05](https://www.youtube.com/watch?v=xIOC-FqANsA&t=2225s)]* **In The News: A video on the Kenyan pastor: "parading a white man in Kenya at the moment saying this is Jesus Christ who has descended from heaven"** — His whole church and half the city, when you see the news articles on it, half the city believe that that dude was Jesus the Christ, with his Greek toga, and nobody ever peeps that he's wearing a Greek toga. So you had half the city believed that that was Christ. I tell you, that Revelation 1:14, it shuts down all his lies. Even the dumb urban apologetics, they don't speak against this. That's how you know they all full of it.
 
-**[Matthew 24:23-24](/bible/matthew/24#v23)**  *[[40:39](https://www.youtube.com/watch?v=xIOC-FqANsA&t=2439s)]*
+**[Matthew 24:23-24](/bible/matthew/24#v23)**  *[[41:26](https://www.youtube.com/watch?v=xIOC-FqANsA&t=2486s)]*
 
 > <sup>[23](/bible/matthew/24#v23)</sup> Then if any man shall say unto you, Lo, here is Christ, or there; believe it not.
 >
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 
 *[[44:08](https://www.youtube.com/watch?v=xIOC-FqANsA&t=2648s)]* **In The News: A film on the bombing of Hiroshima: "after falling for 43 seconds the time and barometric triggers started the firing mechanism"** — Okay, got that right there. So Hiroshima and Nagasaki, August 6, August 9th of 1945, after World War II. In Hiroshima it was a hundred and twenty nine thousand people killed; Nagasaki was two hundred and twenty six thousand people killed.
 
-**[Revelation 12:3](/bible/revelation/12#v3)**  *[[47:55](https://www.youtube.com/watch?v=xIOC-FqANsA&t=2875s)]*
+**[Revelation 12:3](/bible/revelation/12#v3)**  *[[48:09](https://www.youtube.com/watch?v=xIOC-FqANsA&t=2889s)]*
 
 > <sup>[3](/bible/revelation/12#v3)</sup> And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - having seven heads and ten: So this is talking about Esau, this is talking about Esau coming up in power. The ten horns: the ten common markets. Write this down, I'm gonna give them to you: ten common market, also called the EU, the European Economic Community, also called NATO. NATO is the military side of it; the EU is the economic side of it. Write this down: Belgium, France, Germany, Italy, Luxembourg, L-U-X-E-M-B-O-U-R-G, Netherlands, Denmark, Ireland, UK stands for United Kingdom, and Greece. So the ten common markets; there's more than that, but these are their main ones.
 
 
-**[Revelation 13:1](/bible/revelation/13#v1)**  *[[51:26](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3086s)]*
+**[Revelation 13:1](/bible/revelation/13#v1)**  *[[51:48](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3108s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
     What's interesting about that, what I always take notice of, is the first word says mystery. It says mystery because you would never believe in your wildest dreams that this white man, who everybody loves, is the devil on earth. You go, no, not them, they give us foreign aid, they give us public assistance. Impossible. God is saying no, it's them. Mystery Babylon the Great, the mother of harlots, the abominations of the earth: didn't Christ call him that in Matthew 24? He called Rome the abomination of desolation. So here John is calling them the abominations of the earth: same thing, same group, same people.
 
 
-**[Revelation 13:2](/bible/revelation/13#v2)**  *[[54:27](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3267s)]*
+**[Revelation 13:2](/bible/revelation/13#v2)**  *[[55:10](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3310s)]*
 
 > <sup>[2](/bible/revelation/13#v2)</sup> And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.
 
@@ -259,7 +259,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
     See what Satan said to Christ: he said, I'll give you all the kingdoms of the world if you will bow down and worship me. Why? Because that power was given to Satan, to make you a ruling king, a leader. So he obviously gave it to Rome. Rome at this time, that's the Empire that was ruling during the time of Christ, and they've held on to it from the time of Renaissance.
 
 
-**[Revelation 13:3-5](/bible/revelation/13#v3)**  *[[58:05](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3485s)]*
+**[Revelation 13:3-5](/bible/revelation/13#v3)**  *[[58:22](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3502s)]*
 
 > <sup>[3](/bible/revelation/13#v3)</sup> And I saw one of his heads as it were wounded to death; and his deadly wound was healed: and all the world wondered after the beast.
 
@@ -285,7 +285,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - For the king had sent: This is gonna give you an idea of a mouth speaking great things and blasphemies.
 
 
-**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:01:22](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3682s)]*
+**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:02:11](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3731s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -298,21 +298,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - Yea, many also of the: So what we're showing you, what the Greeks did, Rome did the same thing, and as the Renaissance began to go underway, they also followed the same thing.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:02:16](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3736s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:03:06](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3786s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 - And laid open the book: So the Greeks started to paint themselves as Adam, as Jacob, as the 12 tribes, as Jeremiah, as Isaiah; that's what the Greeks started to do. As Micah, Daniel. They started putting their images in the scriptures as our forefathers. That's why it was paramount for them to take the book of the Apocrypha from the regular Bible. That's what they did.
 
 
-**[Job 11:6](/bible/job/11#v6)**  *[[1:04:17](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3857s)]*
+**[Job 11:6](/bible/job/11#v6)**  *[[1:04:23](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3863s)]*
 
 > <sup>[6](/bible/job/11#v6)</sup> And that he would shew thee the secrets of wisdom, that they are double to that which is! Know therefore that God exacteth of thee less than thine iniquity deserveth.
 
 - the secrets of wisdom, that: So the secrets of wisdom have double meanings, many times.
 
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:04:17](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3857s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:04:52](https://www.youtube.com/watch?v=xIOC-FqANsA&t=3892s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - so that he as God: Now I'ma show the duality of that verse right there. When the Greeks took over the temple, what did they put in the temple? They set up idols. They showed themselves that they are God. Guess what: Rome did the same thing. So when it says so that he as God sitteth in the temple of God, the first meaning is exactly what it's saying: they set themselves up in the temple, showing themselves that they are God. So now, when y'all hear us bring it out, we often bring it up for this day and age, but remember, Paul was making reference to what they would do in 70 AD, what Rome would do, and that is exactly what they did as they were destroying it.
 
 
-**[Daniel 7:11](/bible/daniel/7#v11)**  *[[1:06:49](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4009s)]*
+**[Daniel 7:11](/bible/daniel/7#v11)**  *[[1:07:16](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4036s)]*
 
 > <sup>[11](/bible/daniel/7#v11)</sup> I beheld then because of the voice of the great words which the horn spake: I beheld even till the beast was slain, and his body destroyed, and given to the burning flame.
 
@@ -338,7 +338,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - I beheld even till the: Babylon was not burned. Okay, Babylon was not burnt. That little horn being America. Daniel saw the exact same thing that the Lord showed to John: a little horn speaking great things. Same exact thing.
 
 
-**[Revelation 13:5-6](/bible/revelation/13#v5)**  *[[1:07:58](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4078s)]*
+**[Revelation 13:5-6](/bible/revelation/13#v5)**  *[[1:08:24](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4104s)]*
 
 > <sup>[5](/bible/revelation/13#v5)</sup> And there was given unto him a mouth speaking great things and blasphemies; and power was given unto him to continue forty and two months.
 >
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and them that dwell in: So what they did was paint themselves as God, Christ, the angels. They set themselves up as God. So what we're reading about from 3 down is what Esau did as they started conquering systematically. America has not come into power as yet in this chapter.
 
 
-**[Revelation 13:7](/bible/revelation/13#v7)**  *[[1:09:47](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4187s)]*
+**[Revelation 13:7](/bible/revelation/13#v7)**  *[[1:10:11](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4211s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -364,7 +364,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 
 *[[1:11:42](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4302s)]* **In The News: Columbus in a film of 1492: "there are only two ways of reaching it by sea sailing around the African continent"** — This is for you Israelites out there that don't believe our so-called Indian brothers and Latino brothers on this side of the world. Pay close attention: he used the book of Second Esdras. So he references 13 verse 40 through 45, and he gave the time: he said to go around Africa takes a year.
 
-**[Revelation 13:7](/bible/revelation/13#v7)**  *[[1:13:07](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4387s)]*
+**[Revelation 13:7](/bible/revelation/13#v7)**  *[[1:14:10](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4450s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -383,7 +383,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and power was given him: So from 1453, he got a very few of us; he cast us out. He got the Northern Kingdom, he made war against them; that was 1492. Then around the 1600s, actually before that, he went into Africa and started making deals with the Arabs and the Hamitic nations there regarding the southern kingdom: get them out of there, we're gonna pay off. And what do they do? They brought us all over here to serve chattel, what they call chattel slavery. Chattel slavery is just another word for cattle. So they treated us like animals; that's what they did. Those of us that had knowledge, wisdom and understanding, they destroyed us, they killed us, they murdered us, but they left the children alive, and he raised the children up like brute beasts, unable to read, unable to write. Those of us that remain behind in Africa, they colonized us.
 
 
-**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[1:16:37](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4597s)]*
+**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[1:16:35](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4595s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -396,7 +396,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - The fruit of thy land: This is colonialism now; this is those that remained behind. That's the Berlin Conference of the late 1800s, when they divided Africa up between the Dutch, the British, the Portuguese, the Germans, the French.
 
 
-**[Revelation 13:7-10](/bible/revelation/13#v7)**  *[[1:19:12](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4752s)]*
+**[Revelation 13:7-10](/bible/revelation/13#v7)**  *[[1:20:05](https://www.youtube.com/watch?v=xIOC-FqANsA&t=4805s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -419,7 +419,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - Here is the patience and: That's back to verse 7 again.
 
 
-**[Revelation 13:11-12](/bible/revelation/13#v11)**  *[[1:23:28](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5008s)]*
+**[Revelation 13:11-12](/bible/revelation/13#v11)**  *[[1:23:22](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5002s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -440,7 +440,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
     Now, Rome took this from Greece. So the Senate: Greece established it, Rome followed it, and America got that from Rome.
 
 
-**[Revelation 13:12-14](/bible/revelation/13#v12)**  *[[1:26:49](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5209s)]*
+**[Revelation 13:12-14](/bible/revelation/13#v12)**  *[[1:27:17](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5237s)]*
 
 > <sup>[12](/bible/revelation/13#v12)</sup> And he exerciseth all the power of the first beast before him, and causeth the earth and them which dwell therein to worship the first beast, whose deadly wound was healed.
 
@@ -457,7 +457,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - that they should make an: So make an image in honor of Rome. Because once they conquered us, it was easy for them to put that image of Cesare Borgia as Christ, and he forced us during the time of slavery and colonialism to worship him. So the image of Cesare Borgia: that image comes from Rome. Leonardo da Vinci was hired to paint Cesare Borgia, who was the second son of Alexander the Sixth of Rome, as Jesus the Christ.
 
 
-**[Revelation 13:14-15](/bible/revelation/13#v14)**  *[[1:34:17](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5657s)]*
+**[Revelation 13:14-15](/bible/revelation/13#v14)**  *[[1:34:20](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5660s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 
@@ -470,11 +470,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - that the image of the: Now, how does that image speak? Give me the next video. This is how that image speaks.
 
 
-*[[1:35:05](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5705s)]* **In The News: A film of Jesus: "The Spirit of the Lord is upon me because he has anointed me to give good tidings to the poor"** — With his British accent. So we go back to Revelation 13: this is how this image speaks. They find an actor who looks similar to Cesare Borgia and put him in their movies, and quotes the words of Christ.
+*[[1:35:47](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5747s)]* **In The News: A film of Jesus: "The Spirit of the Lord is upon me because he has anointed me to give good tidings to the poor"** — With his British accent. So we go back to Revelation 13: this is how this image speaks. They find an actor who looks similar to Cesare Borgia and put him in their movies, and quotes the words of Christ.
 
 *[[1:37:35](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5855s)]* **In The News: A trailer for a video game: "a game where you play through Jesus life"** — They got a new video game coming out. They're trying to get our sons and daughters for sure. This is why what you read is so, so important. This is war, if y'all don't realize. This is war.
 
-**[Revelation 13:15](/bible/revelation/13#v15)**  *[[1:38:36](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5916s)]*
+**[Revelation 13:15](/bible/revelation/13#v15)**  *[[1:39:45](https://www.youtube.com/watch?v=xIOC-FqANsA&t=5985s)]*
 
 > <sup>[15](/bible/revelation/13#v15)</sup> And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed.
 
@@ -485,7 +485,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and cause that as many: Go back to verse seven and eight. He made war against the 12 tribes of Israel, and he overcame us, as slavery and colonialism. So what happened if we didn't worship? That's how we became Christians. That is how it became, modern day Christians, worshipping this false image. That's what happened to us.
 
 
-**[Revelation 13:16](/bible/revelation/13#v16)**  *[[1:41:35](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6095s)]*
+**[Revelation 13:16](/bible/revelation/13#v16)**  *[[1:41:41](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6101s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -496,7 +496,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - to receive a mark in: What's in your forehead? Your brain. Meaning what: they would teach a philosophy to us for us to believe in. And when it says our right hands, we would support whatever they taught us. So this mark is going into their policies; that's what it's going into. Their policies are written in what's called articles.
 
 
-**[1 Maccabees 8:24-26](/bible/1-maccabees/8#v24)**  *[[1:42:29](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6149s)]*
+**[1 Maccabees 8:24-26](/bible/1-maccabees/8#v24)**  *[[1:43:22](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6202s)]*
 
 > <sup>[24](/bible/1-maccabees/8#v24)</sup> If there come first any war upon the Romans or any of their confederates throughout all their dominion,
 
@@ -511,14 +511,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - or aid them with victuals: Don't aid them with weapons, money. Now, that's what I'm getting to right now.
 
 
-**[1 Maccabees 8:29](/bible/1-maccabees/8#v29)**  *[[1:44:09](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6249s)]*
+**[1 Maccabees 8:29](/bible/1-maccabees/8#v29)**  *[[1:44:21](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6261s)]*
 
 > <sup>[29](/bible/1-maccabees/8#v29)</sup> According to these articles did the Romans make a covenant with the people of the Jews.
 
 - According to these articles did: So now the Jews, when you read the next chapter, Judah and them didn't believe in Rome. I believe it's chapter 9, Judah Maccabee dies, if I'm not mistaken, because when Greece came against them, Rome didn't come help. Rome did not help the Jews against Greece. They had these articles written up, and it was all fluff, it was all lies, it was all deceit, and Judah Maccabee knew that thing, so they didn't fall for the lies. Just like when you see with the American Indians, and they said, sign this treaty, and sign this treaty. Remember, Reuben didn't believe nothing. The Seminoles didn't believe nothing the white man wrote down. Gad kept falling for it over and over and getting jacked up.
 
 
-**[Revelation 13:17](/bible/revelation/13#v17)**  *[[1:44:54](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6294s)]*
+**[Revelation 13:17](/bible/revelation/13#v17)**  *[[1:46:17](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6377s)]*
 
 > <sup>[17](/bible/revelation/13#v17)</sup> And that no man might buy or sell, save he that had the mark, or the name of the beast, or the number of his name.
 
@@ -529,7 +529,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 
 *[[1:50:07](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6607s)]* **The list of America's sanctions** — So these are all the places that America put sanctions on. So y'all see all these things: what we're reading in the Bible, we're witnessing it on the news, in the media, where America gets mad at a nation who will not abide by their policies, and it will put sanctions and/or an embargo on them.
 
-**[Revelation 14:9-11](/bible/revelation/14#v9)**  *[[1:52:07](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6727s)]*
+**[Revelation 14:9-11](/bible/revelation/14#v9)**  *[[1:52:45](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6765s)]*
 
 > <sup>[9](/bible/revelation/14#v9)</sup> And the third angel followed them, saying with a loud voice, If any man worship the beast and his image, and receive his mark in his forehead, or in his hand,
 
@@ -552,7 +552,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and whosoever receiveth the mark: You believe all that America puts out.
 
 
-**[2 Thessalonians 2:9-12](/bible/2-thessalonians/2#v9)**  *[[1:53:47](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6827s)]*
+**[2 Thessalonians 2:9-12](/bible/2-thessalonians/2#v9)**  *[[1:54:29](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6869s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
@@ -579,7 +579,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - but had pleasure in unrighteousness: You gonna be damned. You, mama, daddy, y'all gonna be damned.
 
 
-**[Revelation 13:16-18](/bible/revelation/13#v16)**  *[[1:56:10](https://www.youtube.com/watch?v=xIOC-FqANsA&t=6970s)]*
+**[Revelation 13:16-18](/bible/revelation/13#v16)**  *[[1:57:06](https://www.youtube.com/watch?v=xIOC-FqANsA&t=7026s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -604,7 +604,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and his number is Six: So 666 represents Esau. That is Esau's number. It's a number of destruction: six seal, sixth trumpet, six vial. We went over that another class.
 
 
-**[Revelation 12:9-11](/bible/revelation/12#v9)**  *[[2:02:53](https://www.youtube.com/watch?v=xIOC-FqANsA&t=7373s)]*
+**[Revelation 12:9-11](/bible/revelation/12#v9)**  *[[2:03:15](https://www.youtube.com/watch?v=xIOC-FqANsA&t=7395s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -623,7 +623,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - and by the word of: When it talks about the word of their testimony, this is talking about God's testimony, not your personal testimony. God don't want to hear that. Everybody and their testimonies: malarkey. You know why it's malarkey? Because today you believe, tomorrow you mad, and you leave. So our personal testimonies are garbage.
 
 
-**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[2:05:21](https://www.youtube.com/watch?v=xIOC-FqANsA&t=7521s)]*
+**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[2:06:06](https://www.youtube.com/watch?v=xIOC-FqANsA&t=7566s)]*
 
 > <sup>[11](/bible/psalms/132#v11)</sup> The Lord hath sworn in truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne.
 
@@ -638,7 +638,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "greece", "rome"
 - their children shall also sit: Oh yeah, our children will sit upon the throne forevermore.
 
 
-**[Revelation 18:11](/bible/revelation/18#v11)**  *[[2:06:57](https://www.youtube.com/watch?v=xIOC-FqANsA&t=7617s)]*
+**[Revelation 18:11](/bible/revelation/18#v11)**  *[[2:07:25](https://www.youtube.com/watch?v=xIOC-FqANsA&t=7645s)]*
 
 > <sup>[11](/bible/revelation/18#v11)</sup> And the merchants of the earth shall weep and mourn over her; for no man buyeth their merchandise any more:
 

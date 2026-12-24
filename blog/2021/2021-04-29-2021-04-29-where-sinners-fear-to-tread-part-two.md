@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
 
 ## Introduction
 
-*[[2:08](https://www.youtube.com/watch?v=P-YJMnefSSc&t=128s)]* Y'all be channel surfing and all that, and you sisters too. Window shopping, we call it. You're gonna get this thing and get it sucked up into whatever you're lusting. You're gonna find a video. They say that the harlots will get in the kingdom before you. That's the scripture they use.
+*[[2:19](https://www.youtube.com/watch?v=P-YJMnefSSc&t=139s)]* Y'all be channel surfing and all that, and you sisters too. Window shopping, we call it. You're gonna get this thing and get it sucked up into whatever you're lusting. You're gonna find a video. They say that the harlots will get in the kingdom before you. That's the scripture they use.
 
 ## Scriptures Opened
 
-**[Genesis 34:1-2](/bible/genesis/34#v1)**  *[[2:47](https://www.youtube.com/watch?v=P-YJMnefSSc&t=167s)]*
+**[Genesis 34:1-2](/bible/genesis/34#v1)**  *[[3:12](https://www.youtube.com/watch?v=P-YJMnefSSc&t=192s)]*
 
 > <sup>[1](/bible/genesis/34#v1)</sup> And Dinah the daughter of Leah, which she bare unto Jacob, went out to see the daughters of the land.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
 > <sup>[2](/bible/genesis/34#v2)</sup> And when Shechem the son of Hamor the Hivite, prince of the country, saw her, he took her, and lay with her, and defiled her.
 
 
-**[Sirach 26:9-12](/bible/sirach/26#v9)**  *[[3:37](https://www.youtube.com/watch?v=P-YJMnefSSc&t=217s)]*
+**[Sirach 26:9-12](/bible/sirach/26#v9)**  *[[4:19](https://www.youtube.com/watch?v=P-YJMnefSSc&t=259s)]*
 
 > <sup>[9](/bible/sirach/26#v9)</sup> The whoredom of a woman may be known in her haughty looks and eyelids.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
     Look at Proverbs 30 and 20. Says the same thing. See, same thing. You eat it, wipe off your mouth and say, I don't know wickedness. What I do? What's wrong with what I do? What's wrong with what I'm doing? Nothing. Same thing exactly.
 
 
-**[Ezekiel 16:49](/bible/ezekiel/16#v49)**  *[[20:51](https://www.youtube.com/watch?v=P-YJMnefSSc&t=1251s)]*
+**[Ezekiel 16:49](/bible/ezekiel/16#v49)**  *[[21:18](https://www.youtube.com/watch?v=P-YJMnefSSc&t=1278s)]*
 
 > <sup>[49](/bible/ezekiel/16#v49)</sup> Behold, this was the iniquity of thy sister Sodom, pride, fulness of bread, and abundance of idleness was in her and in her daughters, neither did she strengthen the hand of the poor and needy.
 
@@ -92,11 +92,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
 - abundance of idleness was in her and in her daughters: But then it adds to that, abundance of idleness was in her and in her daughters. Idle, idle, idle time. Never have time for the Lord. Never at all. And some of you brothers marry some of these types of sisters.
 
 
-*[[22:19](https://www.youtube.com/watch?v=P-YJMnefSSc&t=1339s)]* **In The News: A teen mother's video: "Mistakes happen as parents, and I'm a teen mother. Teen moms are terrible parents."** — Now I'm gonna show you a video about a young woman. Teens make terrible mothers. Now I'm gonna say this thing right here: Black Hebrew Israelites say that teenagers are the best mothers. They say Mary was a young girl, she might have been 13, which I don't believe that at all. All these young girls, they say all of the girls was young. Here's a teenager. Let's watch this video.
+*[[22:47](https://www.youtube.com/watch?v=P-YJMnefSSc&t=1367s)]* **In The News: A teen mother's video: "Mistakes happen as parents, and I'm a teen mother. Teen moms are terrible parents."** — Now I'm gonna show you a video about a young woman. Teens make terrible mothers. Now I'm gonna say this thing right here: Black Hebrew Israelites say that teenagers are the best mothers. They say Mary was a young girl, she might have been 13, which I don't believe that at all. All these young girls, they say all of the girls was young. Here's a teenager. Let's watch this video.
 
 *[[23:12](https://www.youtube.com/watch?v=P-YJMnefSSc&t=1392s)]* **In The News: The teen mother, in the clip: "Constantly flirting with my boyfriend, and she did it for literally months. Like, he would change her diaper, she would be flirting with him."** — Pause it. I want you to understand, she's talking about her little baby daughter flirting with her boy. The baby, she'll say, is like, I believe, four months old. And her mind is, I think my child is flirting with my boyfriend. It's a teenage girl. Now, mentally jacked up, this girl.
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[37:21](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2241s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[38:19](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2299s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -105,9 +105,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
 - but whoremongers and adulterers God will judge: You know what falls under whoremongers? Prostitutes. What is wrong with these brothers saying prostitution is good?
 
 
-*[[43:17](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2597s)]* **Take your time** — So the point is, when you brothers or sisters, when y'all decide to get married, take your time. Prove the person. Get to know them. Get to learn them, their ups and downs. Get to know their character. Get to know what kind of skills they got, because, believe it or not, all women don't got skills. Some women, the only skill they got is making a clap. That's it. What do you know how to do? I can make it clap. What the hell is this? That's all you know to do. If she has no senior sister that's guiding her as a single woman, red flags right there. If her whole crew is teeny boppers, She's not around the senior women at all. She don't talk with them. It's just shalom, how you doing, and that's it. Don't marry those women. Don't marry those young girls like that. I'm telling, all I could do is warn y'all, because she's carrying a lot of baggage of evil in her.
+*[[43:26](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2606s)]* **Take your time** — So the point is, when you brothers or sisters, when y'all decide to get married, take your time. Prove the person. Get to know them. Get to learn them, their ups and downs. Get to know their character. Get to know what kind of skills they got, because, believe it or not, all women don't got skills. Some women, the only skill they got is making a clap. That's it. What do you know how to do? I can make it clap. What the hell is this? That's all you know to do. If she has no senior sister that's guiding her as a single woman, red flags right there. If her whole crew is teeny boppers, She's not around the senior women at all. She don't talk with them. It's just shalom, how you doing, and that's it. Don't marry those women. Don't marry those young girls like that. I'm telling, all I could do is warn y'all, because she's carrying a lot of baggage of evil in her.
 
-**[Sirach 22:1-5](/bible/sirach/22#v1)**  *[[44:48](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2688s)]*
+**[Sirach 22:1-5](/bible/sirach/22#v1)**  *[[45:20](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2720s)]*
 
 > <sup>[1](/bible/sirach/22#v1)</sup> A slothful man is compared to a filthy stone, and every one will hiss him out to his disgrace.
 
@@ -143,14 +143,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
 - a man and a wife that agree together: See, and the first thing the man and wife got agree upon is the word of God. If you can't agree with that, then don't marry her, or don't marry him.
 
 
-**[Matthew 19:5](/bible/matthew/19#v5)**  *[[48:38](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2918s)]*
+**[Matthew 19:5](/bible/matthew/19#v5)**  *[[49:12](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2952s)]*
 
 > <sup>[5](/bible/matthew/19#v5)</sup> And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?
 
 - and they twain shall be one flesh: I'm laughing, because in a prostitute video they try to say that it's talking about idolatry, where it says the two shall be one flesh. I said these dudes is stupid as hell. Y'all gotta be on one accord. That's what it's saying.
 
 
-**[Matthew 12:25](/bible/matthew/12#v25)**  *[[49:24](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2964s)]*
+**[Matthew 12:25](/bible/matthew/12#v25)**  *[[49:55](https://www.youtube.com/watch?v=P-YJMnefSSc&t=2995s)]*
 
 > <sup>[25](/bible/matthew/12#v25)</sup> And Jesus knew their thoughts, and said unto them, Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand:
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
 - every city or house divided against itself shall not stand: So what we want to focus on now is that part about house. Every house divided against itself shall not stand. Some of you brothers are divided against your wife. Some of you wives are divided against your husband. You're not on one accord. That marriage is not going to stand, no matter how much you try to hide her. Notice only two brothers raised their hand and said they got unbelieving wives, but there's more. There's more in here. We ain't dumb. These are things we discuss, because how your wife is will give us a better understanding of how you are. Like when I met the deacons, I said I want to meet your wives. Why? I said, cause brothers talk a good talk, but the wife will reveal the real you. If you meet some brother's wife, you gotta say shh when you get there. Don't talk. Why? Cause she gonna say some stuff and it's gonna open the Pandora's box with you. But anyway, a house, if your family is divided, it's going to fall. That's the point. The husband and wife must be on one accord, what the word of God says.
 
 
-**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[51:48](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3108s)]*
+**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[52:23](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3143s)]*
 
 > <sup>[1](/bible/proverbs/14#v1)</sup> Every wise woman buildeth her house: but the foolish plucketh it down with her hands.
 
@@ -168,14 +168,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "unity", "women"]
 - but the foolish plucketh it down with her hands: The foolish. Imagine, here you putting brick upon brick, trying to get your house together. Here comes this foolish woman. For every two bricks you put up, imma take down three. That's a foolish woman. She is destroying the house from within.
 
 
-**[Proverbs 11:29](/bible/proverbs/11#v29)**  *[[54:07](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3247s)]*
+**[Proverbs 11:29](/bible/proverbs/11#v29)**  *[[54:37](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3277s)]*
 
 > <sup>[29](/bible/proverbs/11#v29)</sup> He that troubleth his own house shall inherit the wind: and the fool shall be servant to the wise of heart.
 
 - He that troubleth his own house shall inherit the wind: Some of you brothers with unbelieving wives, you are afraid to put your foot down, because you're looking at this: see, if I tell my wife to keep the commandments, I'm going to inherit the wind. That's not the trouble that this is talking about. Now the one for you brothers who have unbelieving wives, the answer for you: I know what you're afraid of.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[55:40](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3340s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[56:26](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3386s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -220,16 +220,16 @@ Reading from The definition of odious  *[[58:53](https://www.youtube.com/watch?v
 </div>
 
 
-*[[1:01:02](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3662s)]* **An odious woman** — So that's a backdoor marriage wife. You bring that in here and it disquiets everything. It disrupts things, or you can't control your wife. That's what that is. Also, she's arguing with sisters back and forth. They hold on to things. They file everything. That's a odious woman. The earth is disquieted by that.
+*[[1:00:51](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3651s)]* **An odious woman** — So that's a backdoor marriage wife. You bring that in here and it disquiets everything. It disrupts things, or you can't control your wife. That's what that is. Also, she's arguing with sisters back and forth. They hold on to things. They file everything. That's a odious woman. The earth is disquieted by that.
 
-**[Sirach 42:1](/bible/sirach/42#v1)**  *[[1:01:44](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3704s)]*
+**[Sirach 42:1](/bible/sirach/42#v1)**  *[[1:02:39](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3759s)]*
 
 > <sup>[1](/bible/sirach/42#v1)</sup> Of these things be not thou ashamed, and accept no person to sin thereby:
 
 - Of these things be not thou ashamed: This goes back to an odious woman again, for those who try to hide it because you're ashamed of it. So you try to hide it. You're ashamed of it.
 
 
-**[Sirach 42:6](/bible/sirach/42#v6)**  *[[1:02:32](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3752s)]*
+**[Sirach 42:6](/bible/sirach/42#v6)**  *[[1:02:54](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3774s)]*
 
 > <sup>[6](/bible/sirach/42#v6)</sup> Sure keeping is good, where an evil wife is; and shut up, where many hands are.
 
@@ -238,7 +238,7 @@ Reading from The definition of odious  *[[58:53](https://www.youtube.com/watch?v
 - and shut up, where many hands are: She's not around sisters. You gotta check them first. Some of you brothers are married to sisters and they're out of control. No, that ain't our job. That's your job. And we try to step in, then all of a sudden, guess what, you turn against us because you can't handle your woman. We've seen it happen to an elder in here. It happens to captains in here who are no longer in the body for that same reason. They can't handle her, and they get mad. If I can't handle her, no one else can handle her. Leave her alone. She's holy. We're all holy. We're all safe as long as we leave her alone, because she's scary at home.
 
 
-**[Sirach 27:3](/bible/sirach/27#v3)**  *[[1:05:13](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3913s)]*
+**[Sirach 27:3](/bible/sirach/27#v3)**  *[[1:05:24](https://www.youtube.com/watch?v=P-YJMnefSSc&t=3924s)]*
 
 > <sup>[3](/bible/sirach/27#v3)</sup> Unless a man hold himself diligently in the fear of the Lord, his house shall soon be overthrown.
 
@@ -247,7 +247,7 @@ Reading from The definition of odious  *[[58:53](https://www.youtube.com/watch?v
 
 ## In Closing
 
-*[[1:07:44](https://www.youtube.com/watch?v=P-YJMnefSSc&t=4064s)]* Now sometimes, brothers and sis, you destroy your marriage is when you introduce new things into the relationship. You might introduce new people, places or things into the relationship and destroy everything.
+*[[1:07:49](https://www.youtube.com/watch?v=P-YJMnefSSc&t=4069s)]* Now sometimes, brothers and sis, you destroy your marriage is when you introduce new things into the relationship. You might introduce new people, places or things into the relationship and destroy everything.
 
 ---
 

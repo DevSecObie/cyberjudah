@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## Introduction
 
-*[[12:38](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=758s)]* Shalom family. Happy Sabbath. All right, so today's class is entitled The Frustration of the Gods. Damn, I'm tired of captivity. I'm tired of this world. I've been stuck in Second Esdras for a minute now, and I just got frustrated, like, frustrated with this place that we're in, and we're in captivity when I'm a son of God, and I'm here dealing with this stuff, this world. That has been the question from the beginning of time, from the time we went to captivity: when are we going to get back our rightful place? But at the end we win. We just have to keep the commandments. So as I'm driving in and I'm thinking about, you know, just our captivity, this came up, and it just frustrated me even more.
+*[[13:18](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=798s)]* Shalom family. Happy Sabbath. All right, so today's class is entitled The Frustration of the Gods. Damn, I'm tired of captivity. I'm tired of this world. I've been stuck in Second Esdras for a minute now, and I just got frustrated, like, frustrated with this place that we're in, and we're in captivity when I'm a son of God, and I'm here dealing with this stuff, this world. That has been the question from the beginning of time, from the time we went to captivity: when are we going to get back our rightful place? But at the end we win. We just have to keep the commandments. So as I'm driving in and I'm thinking about, you know, just our captivity, this came up, and it just frustrated me even more.
 
 ## Scriptures Opened
 
 *[[15:48](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=948s)]* **In The News: A video he played of a little sister** — We got a little sister like this that is destroyed before she even gets started. How did we fall so low? That's what stresses me out.
 
-**[Psalms 82:5-7](/bible/psalms/82#v5)**  *[[18:10](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=1090s)]*
+**[Psalms 82:5-7](/bible/psalms/82#v5)**  *[[19:07](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=1147s)]*
 
 > <sup>[5](/bible/psalms/82#v5)</sup> They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.
 
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - But ye shall die like men: We are children of the Most High God. But he said, you know what, even though I made you and I told you you're gods, but because you're out of course with my commandments, you're gonna die like the average man. That was Adam. He died like just anybody else. We were never supposed to die. We were never supposed to have other nations ruling over us. We weren't supposed to know what fear was, other than fearing God.
 
 
-**[John 10:34-35](/bible/john/10#v34)**  *[[24:19](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=1459s)]*
+**[John 10:34-35](/bible/john/10#v34)**  *[[24:45](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=1485s)]*
 
 > <sup>[34](/bible/john/10#v34)</sup> Jesus answered them, Is it not written in your law, I said, Ye are gods?
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and the scripture cannot be broken: God said, you know what, you are god, and those words don't come back void to him. So let's just establish: the scriptures cannot be broken. We are gods. Here's the thing: the other nations know that. They know that we're gods. We don't know that. That's why they fear us. That's why they kill us in the streets, because they know there's a special power that's with us. We just got to tap into the power.
 
 
-**[1 Samuel 4:8-9](/bible/1-samuel/4#v8)**  *[[28:52](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=1732s)]*
+**[1 Samuel 4:8-9](/bible/1-samuel/4#v8)**  *[[30:26](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=1826s)]*
 
 > <sup>[8](/bible/1-samuel/4#v8)</sup> Woe unto us! who shall deliver us out of the hand of these mighty Gods? these are the Gods that smote the Egyptians with all the plagues in the wilderness.
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Be strong, and quit yourselves like men: These men were afraid. When it says quit yourself, it means to behave yourself like men. We had these nations quaking at us, and I'm gonna tell you right now, in this time period right now, when you in order with God, trust me, you are a peculiar thing to them.
 
 
-**[Exodus 11:7](/bible/exodus/11#v7)**  *[[36:02](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2162s)]*
+**[Exodus 11:7](/bible/exodus/11#v7)**  *[[36:45](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2205s)]*
 
 > <sup>[7](/bible/exodus/11#v7)</sup> But against any of the children of Israel shall not a dog move his tongue, against man or beast: that ye may know how that the Lord doth put a difference between the Egyptians and Israel.
 
@@ -81,14 +81,14 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - I'm supposed to be ruling this earth, and I'm over here stressed out. He driving past me, he's not even stopping me. Oh,, I'm worried. Lord, when are you going to deliver us? That's the question we want to know.
 
 
-**[Genesis 1:27](/bible/genesis/1#v27)**  *[[38:08](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2288s)]*
+**[Genesis 1:27](/bible/genesis/1#v27)**  *[[38:48](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2328s)]*
 
 > <sup>[27](/bible/genesis/1#v27)</sup> So God created man in his own image, in the image of God created he him; male and female created he them.
 
 - So God created man in his own image: We're created after his likeness, the power, the true power on earth. There's nothing above him. He said, I'm gonna make you after my similitude. I'm gonna give you my feature, my color, my hue, my hair. I'm gonna make you special like me. And what do we do? We go bleach your hair, straighten our hair, bleach your skin. He said, I'm gonna make you after my image. I'm the author of beauty. I made you perfect.
 
 
-**[1 John 3:1-3](/bible/1-john/3#v1)**  *[[39:06](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2346s)]*
+**[1 John 3:1-3](/bible/1-john/3#v1)**  *[[40:04](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2404s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 
@@ -105,14 +105,14 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - it doth not yet appear what we shall be: We can't even fully, with our earthly mind, understand the glory and honor and exactly how this is going to be. But we at least know that if we purify ourselves, we'll be like him. And I can certainly say, from what I read, God ain't answering to no man. He ain't cowering, and he says you're going to be like me. It got to vex you. It has to vex your spirit that we have fallen so far down on this totem pole.
 
 
-**[Genesis 1:28](/bible/genesis/1#v28)**  *[[44:02](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2642s)]*
+**[Genesis 1:28](/bible/genesis/1#v28)**  *[[45:01](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2701s)]*
 
 > <sup>[28](/bible/genesis/1#v28)</sup> And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.
 
 - and replenish the earth, and subdue it: Subdue, bring under control, under subjection, underneath our hands. I talk like this because I believe it. I know my job is to subdue the earth. Lord, I want that back. I want to subdue all things underneath me, all nations. I want to jump in the ocean and the shark swims away from me.
 
 
-**[Psalms 47:2-4](/bible/psalms/47#v2)**  *[[45:18](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2718s)]*
+**[Psalms 47:2-4](/bible/psalms/47#v2)**  *[[46:36](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=2796s)]*
 
 > <sup>[2](/bible/psalms/47#v2)</sup> For the Lord most high is terrible; he is a great King over all the earth.
 >
@@ -127,7 +127,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - He shall choose our inheritance for us, the excellency of Jacob whom he loved: You know, he chose for inheritance the whole earth. That's right. He said, I made the world for your sake and everything on it.
 
 
-**[2 Esdras 6:54-59](/bible/2-esdras/6#v54)**  *[[50:31](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=3031s)]*
+**[2 Esdras 6:54-59](/bible/2-esdras/6#v54)**  *[[50:48](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=3048s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - why do we not possess an inheritance with the world? how long shall this endure?: That was the question. How long are we going to endure this? Remember, we was in captivity then. How long shall we endure? How long, Father, shall we endure?
 
 
-**[Ecclesiastes 10:6-7](/bible/ecclesiastes/10#v6)**  *[[1:00:41](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=3641s)]*
+**[Ecclesiastes 10:6-7](/bible/ecclesiastes/10#v6)**  *[[1:02:21](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=3741s)]*
 
 > <sup>[6](/bible/ecclesiastes/10#v6)</sup> Folly is set in great dignity, and the rich sit in low place.
 
@@ -175,14 +175,14 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - I have seen servants upon horses, and princes walking as servants upon the earth: This was the vision he saw. I've seen servants upon horses. We've seen the other nations above us riding the horses, and we, the sons of God, is what? Walking as servants upon the earth. That was an astonishment. Imagine seeing this in the vision, and you see yourself back then picking cotton, somebody taking your child from you, and there's nothing you could do.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:10:28](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4228s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:10:35](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4235s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
 - I know thy works, and tribulation, and poverty, (but thou art rich): It says he knows the poverty that we've been to, but thou art rich. What are we rich in? This word was committed unto us. The oracles of God belongs to us. The commonwealth of Israel is the source for us, which is this Bible. Christ dying for us. But we are the ones rich.
 
 
-**[Romans 3:1-2](/bible/romans/3#v1)**  *[[1:11:20](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4280s)]*
+**[Romans 3:1-2](/bible/romans/3#v1)**  *[[1:11:30](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4290s)]*
 
 > <sup>[1](/bible/romans/3#v1)</sup> What advantage then hath the Jew? or what profit is there of circumcision?
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - chiefly, because that unto them were committed the oracles of God: Mainly because unto us was the laws of God committed.
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:14:09](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4449s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:14:24](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4464s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - the kingdom of God is within you: The kingdom of God is within us. So we have to get frustrated as gods on the earth in our situation and make the change. We have to convince, exhort, convince all people how great they are, and what the benefit is in keeping God's commandment, faith in Christ, so we could come back to our state.
 
 
-**[Acts 1:6-7](/bible/acts/1#v6)**  *[[1:15:55](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4555s)]*
+**[Acts 1:6-7](/bible/acts/1#v6)**  *[[1:17:15](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4635s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
@@ -217,21 +217,21 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - It is not for you to know the times or the seasons: He says, but it's not for you know the time nor the season that the Lord had put in his own power.
 
 
-**[2 Esdras 4:35](/bible/2-esdras/4#v35)**  *[[1:17:48](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4668s)]*
+**[2 Esdras 4:35](/bible/2-esdras/4#v35)**  *[[1:18:08](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4688s)]*
 
 > <sup>[35](/bible/2-esdras/4#v35)</sup> Did not the souls also of the righteous ask question of these things in their chambers, saying, How long shall I hope on this fashion? when cometh the fruit of the floor of our reward?
 
 - How long shall I hope on this fashion? when cometh the fruit of the floor of our reward?: How long am I supposed to hope and wait for the kingdom? When are we going to get back the kingdom? Ezra asked, the Pharisees, as the apostles asked, everybody. That's the question at hand. When do we get back rulership, when we come back to our natural state as gods?
 
 
-**[Matthew 24:36](/bible/matthew/24#v36)**  *[[1:18:45](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4725s)]*
+**[Matthew 24:36](/bible/matthew/24#v36)**  *[[1:19:22](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4762s)]*
 
 > <sup>[36](/bible/matthew/24#v36)</sup> But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only.
 
 - But of that day and hour knoweth no man: Only God knows when that time is going to be, but he will leave signs and tokens for us to put together the puzzle on his coming and our redemption.
 
 
-**[2 Esdras 3:3-7](/bible/2-esdras/3#v3)**  *[[1:20:05](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4805s)]*
+**[2 Esdras 3:3-7](/bible/2-esdras/3#v3)**  *[[1:21:18](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=4878s)]*
 
 > <sup>[3](/bible/2-esdras/3#v3)</sup> And my spirit was sore moved, so that I began to speak words full of fear to the most High, and said,
 
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - of whom came nations, tribes, people, and kindreds, out of number: We read that, remember, in Second Esdras 6, about all nations came out of Adam.
 
 
-**[2 Esdras 3:15-16](/bible/2-esdras/3#v15)**  *[[1:29:19](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=5359s)]*
+**[2 Esdras 3:15-16](/bible/2-esdras/3#v15)**  *[[1:30:50](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=5450s)]*
 
 > <sup>[15](/bible/2-esdras/3#v15)</sup> And madest an everlasting covenant with him, promising him that thou wouldest never forsake his seed.
 
@@ -275,7 +275,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - As for Jacob, thou didst choose him to thee, and put by Esau: So now, out of Isaac, which was the son of Abraham, came Jacob and Esau, and out of that he chose Jacob, where he put aside Esau.
 
 
-**[Romans 9:12-17](/bible/romans/9#v12)**  *[[1:32:25](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=5545s)]*
+**[Romans 9:12-17](/bible/romans/9#v12)**  *[[1:33:29](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=5609s)]*
 
 > <sup>[12](/bible/romans/9#v12)</sup> It was said unto her, The elder shall serve the younger.
 
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Even for this same purpose have I raised thee up: He raised up Pharaoh and didn't let him go, that he could show his power.
 
 
-**[2 Esdras 3:17-21](/bible/2-esdras/3#v17)**  *[[1:39:03](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=5943s)]*
+**[2 Esdras 3:17-21](/bible/2-esdras/3#v17)**  *[[1:39:31](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=5971s)]*
 
 > <sup>[17](/bible/2-esdras/3#v17)</sup> And it came to pass, that when thou leddest his seed out of Egypt, thou broughtest them up to the mount Sinai.
 
@@ -333,21 +333,21 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - For the first Adam bearing a wicked heart transgressed, and was overcome: How did the first Adam transgress?
 
 
-**[Genesis 3:6](/bible/genesis/3#v6)**  *[[1:44:35](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=6275s)]*
+**[Genesis 3:6](/bible/genesis/3#v6)**  *[[1:46:04](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=6364s)]*
 
 > <sup>[6](/bible/genesis/3#v6)</sup> And when the woman saw that the tree was good for food, and that it was pleasant to the eyes, and a tree to be desired to make one wise, she took of the fruit thereof, and did eat, and gave also unto her husband with her; and he did eat.
 
 - she took of the fruit thereof, and did eat, and gave also unto her husband with her; and he did eat: So this is going to idolatry. Wisdom of Solomon 14 goes into it. That's the first sin, was idolatry, and they envied what the other nations were doing, and she was able to persuade her husband to do it also. So that's what ushered in death. Notice the death wasn't ushered in when Eve did it. The death was ushered in when he did it, because God said, I made you to be a god, and you let a woman take you away into idolatry, away from me. No, no, no, you ain't worthy of immortality.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:47:01](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=6421s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:47:16](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=6436s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
 - and thy desire shall be to thy husband, and he shall rule over thee: He says your husband is supposed to rule over you. You think he wasn't telling Adam same thing, and you're supposed to be ruling over her? You let her take you away. You lost your godlike qualities when you let somebody have dominion over you to move you. Gods don't move like that. Gods make decisions. Ain't no woman going to move you. You're tapped into the one true only power. God said, you ain't no god, you gotta die like a man. And that should frustrate us as gods, that damn, we fell that low.
 
 
-**[2 Esdras 3:28-36](/bible/2-esdras/3#v28)**  *[[1:57:51](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=7071s)]*
+**[2 Esdras 3:28-36](/bible/2-esdras/3#v28)**  *[[1:57:31](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=7051s)]*
 
 > <sup>[28](/bible/2-esdras/3#v28)</sup> Are their deeds then any better that inhabit Babylon, that they should therefore have the dominion over Sion?
 
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Thou shalt find that Israel by name hath kept thy precepts; but not the heathen: We are named after you, Father. That's why the heathens hate us, because they know that he's the God of Israel. He's over God.
 
 
-**[2 Esdras 4:1-2](/bible/2-esdras/4#v1)**  *[[2:08:07](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=7687s)]*
+**[2 Esdras 4:1-2](/bible/2-esdras/4#v1)**  *[[2:08:26](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=7706s)]*
 
 > <sup>[1](/bible/2-esdras/4#v1)</sup> And the angel that was sent unto me, whose name was Uriel, gave me an answer,
 >
@@ -415,7 +415,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
     All right, bomb precept. Imagine this,, we would dag on implode.
 
 
-**[2 Esdras 4:5](/bible/2-esdras/4#v5)**  *[[2:17:32](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=8252s)]*
+**[2 Esdras 4:5](/bible/2-esdras/4#v5)**  *[[2:18:28](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=8308s)]*
 
 > <sup>[5](/bible/2-esdras/4#v5)</sup> And I said, Tell on, my lord. Then said he unto me, Go thy way, weigh me the weight of the fire, or measure me the blast of the wind, or call me again the day that is past.
 
@@ -434,7 +434,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
     So when he asked him those questions, you know, man, you know you can't answer them things, and I already know you can't answer them.
 
 
-**[2 Esdras 4:11-12](/bible/2-esdras/4#v11)**  *[[2:21:54](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=8514s)]*
+**[2 Esdras 4:11-12](/bible/2-esdras/4#v11)**  *[[2:22:52](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=8572s)]*
 
 > <sup>[11](/bible/2-esdras/4#v11)</sup> How should thy vessel then be able to comprehend the way of the Highest, and, the world being now outwardly corrupted, to understand the corruption that is evident in my sight?
 >
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
     He's worried about how the ungodly should be punished, or when they should be punished, but what you should be worrying about is how we get saved. Not when, but how. Trust the Lord. His time is coming, but it's going to be his time, not man's time. But be prepared for that day. Get your garments white, so when that day does come, you could be numbered amongst them. I know you're frustrated, but that's the whole point. I want you frustrated, because the kingdom cometh not by observation. You're gonna have to work for it. Do your job, and guess what, he'll do his.
 
 
-**[2 Esdras 4:18-21](/bible/2-esdras/4#v18)**  *[[2:25:36](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=8736s)]*
+**[2 Esdras 4:18-21](/bible/2-esdras/4#v18)**  *[[2:27:24](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=8844s)]*
 
 > <sup>[18](/bible/2-esdras/4#v18)</sup> If thou wert judge now betwixt these two, whom wouldest thou begin to justify? or whom wouldest thou condemn?
 
@@ -466,7 +466,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - even so they that dwell upon the earth may understand nothing but that which is upon the earth: But it's not fair? Who said anything was supposed to be fair? I made you, you didn't make me. The fear you should be looking for is not F-A-I-R but F-E-A-R. I'm your God, I decide. You just supposed to do. And that's the problem with man. They got their own mind of what they want to do.
 
 
-**[2 Esdras 4:24-27](/bible/2-esdras/4#v24)**  *[[2:32:32](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=9152s)]*
+**[2 Esdras 4:24-27](/bible/2-esdras/4#v24)**  *[[2:34:42](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=9282s)]*
 
 > <sup>[24](/bible/2-esdras/4#v24)</sup> And we pass away out of the world as grasshoppers, and our life is astonishment and fear, and we are not worthy to obtain mercy.
 
@@ -493,7 +493,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
     That's where he got it from. And that's what he wants us to do. Wait for me. Just be patient, endure. He that endureth in the end, the same shall be saved. But you have to wait. We can't rush the time. We can't complain. What we have to do is do the work. Go do the work and seal the people. There's no other way.
 
 
-**[2 Esdras 4:28-30](/bible/2-esdras/4#v28)**  *[[2:40:10](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=9610s)]*
+**[2 Esdras 4:28-30](/bible/2-esdras/4#v28)**  *[[2:40:22](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=9622s)]*
 
 > <sup>[28](/bible/2-esdras/4#v28)</sup> But as concerning the things whereof thou askest me, I will tell thee; for the evil is sown, but the destruction thereof is not yet come.
 
@@ -516,7 +516,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - For the grain of evil seed hath been sown in the heart of Adam from the beginning: You see that sin of Adam, what it has turned in.
 
 
-**[2 Esdras 4:33-34](/bible/2-esdras/4#v33)**  *[[2:47:15](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=10035s)]*
+**[2 Esdras 4:33-34](/bible/2-esdras/4#v33)**  *[[2:47:38](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=10058s)]*
 
 > <sup>[33](/bible/2-esdras/4#v33)</sup> Then I answered and said, How, and when shall these things come to pass? wherefore are our years few and evil?
 >
@@ -552,7 +552,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - By measure hath he measured the times: That's it. God is not going to be moving till the numbers fulfilled.
 
 
-**[2 Esdras 4:40-42](/bible/2-esdras/4#v40)**  *[[2:58:19](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=10699s)]*
+**[2 Esdras 4:40-42](/bible/2-esdras/4#v40)**  *[[2:59:07](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=10747s)]*
 
 > <sup>[40](/bible/2-esdras/4#v40)</sup> So he answered me, and said, Go thy way to a woman with child, and ask of her when she hath fulfilled her nine months, if her womb may keep the birth any longer within her.
 >
@@ -565,7 +565,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - even so do these places haste to deliver those things that are committed unto them: So the earth wants to release those that have died in Christ. They want to come out so they can come back and rule. And the same way, like a woman in travail, she's not going to have the baby before her time. You can't hasten it to happen. It's going to happen when it's supposed to happen, and not before then. So stop trying to rush it.
 
 
-**[2 Esdras 4:45-46](/bible/2-esdras/4#v45)**  *[[2:59:54](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=10794s)]*
+**[2 Esdras 4:45-46](/bible/2-esdras/4#v45)**  *[[3:00:14](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=10814s)]*
 
 > <sup>[45](/bible/2-esdras/4#v45)</sup> Shew me then whether there be more to come than is past, or more past than is to come.
 
@@ -576,7 +576,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - What is past I know, but what is for to come I know not: So now the angel said, what has passed I can tell you, but what is to come, he said, God hasn't revealed that to me, because if God revealed it to him, then he would know when the end is coming, and nobody knows that but him. So even he has a cutoff on how much God is giving him.
 
 
-**[2 Esdras 4:50-52](/bible/2-esdras/4#v50)**  *[[3:03:37](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=11017s)]*
+**[2 Esdras 4:50-52](/bible/2-esdras/4#v50)**  *[[3:04:01](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=11041s)]*
 
 > <sup>[50](/bible/2-esdras/4#v50)</sup> Then said he unto me, Consider with thyself; as the rain is more than the drops, and as the fire is greater than the smoke; but the drops and the smoke remain behind: so the quantity which is past did more exceed.
 
@@ -601,7 +601,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## In Closing
 
-*[[3:07:33](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=11253s)]* So I hope with that class you got something from it. Go back over your notes. Again, for those online, I hope you enjoyed and got something from this lesson. As Bishop always says, study, pray and apply.
+*[[3:08:20](https://www.youtube.com/watch?v=zL6l0jQIMM4&t=11300s)]* So I hope with that class you got something from it. Go back over your notes. Again, for those online, I hope you enjoyed and got something from this lesson. As Bishop always says, study, pray and apply.
 
 ---
 

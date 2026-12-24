@@ -18,18 +18,18 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 
 ## Introduction
 
-*[[0:08](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=8s)]* Today's topic is Gentiles grafted in. We open with the history the ministers omitted, then go through Romans 11 verse by verse with the precepts: Romans 11 is about the two kingdoms of Israel, the kingdom of Judah and the northern kingdom under Ephraim, which the New Testament calls the Gentiles, and the grafting in is the stick of Judah and the stick of Ephraim made one.
+*[[0:49](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=49s)]* Today's topic is Gentiles grafted in. We open with the history the ministers omitted, then go through Romans 11 verse by verse with the precepts: Romans 11 is about the two kingdoms of Israel, the kingdom of Judah and the northern kingdom under Ephraim, which the New Testament calls the Gentiles, and the grafting in is the stick of Judah and the stick of Ephraim made one.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:08](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=8s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:57](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=57s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - The truth according to the Bible, brothers and sisters, will set us as a people free, make us as a people free.
 
 
-**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:28](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=88s)]*
+**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:41](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=101s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient fasts, or to profess himself at all to be a Jew.
 >
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - When you read that history you find the kingdom of Judah was fervent against the Greeks, fighting against them, but you had many Israelites of the kingdom of Israel who gave in to the will of the Greeks.
 
 
-**[Romans 11:1-5](/bible/romans/11#v1)**  *[[2:19](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=139s)]*
+**[Romans 11:1-5](/bible/romans/11#v1)**  *[[3:01](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=181s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 >
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     The proof of that election: the remnant shall return, even the remnant of Jacob, unto the mighty God.
 
 
-**[Romans 11:6-7](/bible/romans/11#v6)**  *[[5:34](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=334s)]*
+**[Romans 11:6-7](/bible/romans/11#v6)**  *[[5:43](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=343s)]*
 
 > <sup>[6](/bible/romans/11#v6)</sup> And if by grace, then is it no more of works: otherwise grace is no more grace. But if it be of works, then is it no more grace: otherwise work is no more work.
 >
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - The elect of Israel obtained salvation, and the rest of Israel was blinded.
 
 
-**[Matthew 23:15-17](/bible/matthew/23#v15)**  *[[7:05](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=425s)]*
+**[Matthew 23:15-17](/bible/matthew/23#v15)**  *[[7:30](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=450s)]*
 
 > <sup>[15](/bible/matthew/23#v15)</sup> Woe unto you, scribes and Pharisees, hypocrites! for ye compass sea and land to make one proselyte, and when he is made, ye make him twofold more the child of hell than yourselves.
 >
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     Ye blind guides: Christ kept calling them blind, blind, blind.
 
 
-**[Romans 11:7-10](/bible/romans/11#v7)**  *[[7:55](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=475s)]*
+**[Romans 11:7-10](/bible/romans/11#v7)**  *[[8:37](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=517s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 >
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     Where's the visions of God written? The Holy Bible. The Bible is the tables of God.
 
 
-**[Romans 11:11](/bible/romans/11#v11)**  *[[10:30](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=630s)]*
+**[Romans 11:11](/bible/romans/11#v11)**  *[[10:39](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=639s)]*
 
 > <sup>[11](/bible/romans/11#v11)</sup> I say then, Have they stumbled that they should fall? God forbid: but rather through their fall salvation is come unto the Gentiles, for to provoke them to jealousy.
 
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     The precept that explains certain of Israel falling: this child, which is Christ, is set for the fall and rising again of many in Israel.
 
 
-**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[12:49](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=769s)]*
+**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[13:08](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=788s)]*
 
 > <sup>[21](/bible/deuteronomy/32#v21)</sup> They have moved me to jealousy with that which is not God; they have provoked me to anger with their vanities: and I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.
 
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - What was Moses prophesying about? That's a hard saying right there.
 
 
-**[Romans 10:19](/bible/romans/10#v19)**  *[[13:36](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=816s)]*
+**[Romans 10:19](/bible/romans/10#v19)**  *[[14:09](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=849s)]*
 
 > <sup>[19](/bible/romans/10#v19)</sup> But I say, Did not Israel know? First Moses saith, I will provoke you to jealousy by them that are no people, and by a foolish nation I will anger you.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Is that talking about God going to provoke the Israelites by the Chinese, or the Japanese, or the white man? Who is God talking about through Moses?
 
 
-**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[14:20](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=860s)]*
+**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[15:00](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=900s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 >
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Who is this talking about? Ephraim and the northern kingdom: which in time past were not a people, but are now the people of God, referring to Ephraim and the other tribes of Israel.
 
 
-**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[15:06](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=906s)]*
+**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[15:45](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=945s)]*
 
 > <sup>[8](/bible/isaiah/7#v8)</sup> For the head of Syria is Damascus, and the head of Damascus is Rezin; and within threescore and five years shall Ephraim be broken, that it be not a people.
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Ephraim is the head of the northern kingdom.
 
 
-**[Romans 11:11-12](/bible/romans/11#v11)**  *[[16:49](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1009s)]*
+**[Romans 11:11-12](/bible/romans/11#v11)**  *[[16:53](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1013s)]*
 
 > <sup>[11](/bible/romans/11#v11)</sup> I say then, Have they stumbled that they should fall? God forbid: but rather through their fall salvation is come unto the Gentiles, for to provoke them to jealousy.
 >
@@ -230,7 +230,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     How Christ used the word world when it came to him teaching: Christ spoke to the world of the Jews, wherewith all the Jews always resorted.
 
 
-**[Romans 11:13](/bible/romans/11#v13)**  *[[19:13](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1153s)]*
+**[Romans 11:13](/bible/romans/11#v13)**  *[[19:36](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1176s)]*
 
 > <sup>[13](/bible/romans/11#v13)</sup> For I speak to you Gentiles, inasmuch as I am the apostle of the Gentiles, I magnify mine office:
 
@@ -243,7 +243,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Paul was the apostle of the Gentiles. That term Gentiles keeps coming up in the New Testament, and many times a lot of you at home stumble at it.
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[19:56](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1196s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[20:01](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1201s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - What did they call the northern kingdom of Israel? Gentiles.
 
 
-**[Acts 13:46](/bible/acts/13#v46)**  *[[20:41](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1241s)]*
+**[Acts 13:46](/bible/acts/13#v46)**  *[[20:55](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1255s)]*
 
 > <sup>[46](/bible/acts/13#v46)</sup> Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - You of the kingdom of Judah put it from you and judged yourselves unworthy of everlasting life: lo, we turn to the Gentiles. So you stuck on stupid right there.
 
 
-**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[21:29](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1289s)]*
+**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[21:52](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1312s)]*
 
 > <sup>[7](/bible/zechariah/12#v7)</sup> The Lord also shall save the tents of Judah first, that the glory of the house of David and the glory of the inhabitants of Jerusalem do not magnify themselves against Judah.
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - In the New Testament they're not calling them what we just read there, referring to the other tribes: it's using another word, Gentiles.
 
 
-**[Romans 11:13-15](/bible/romans/11#v13)**  *[[22:15](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1335s)]*
+**[Romans 11:13-15](/bible/romans/11#v13)**  *[[22:46](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1366s)]*
 
 > <sup>[13](/bible/romans/11#v13)</sup> For I speak to you Gentiles, inasmuch as I am the apostle of the Gentiles, I magnify mine office:
 >
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     Another precept to explain the word world in the Bible: Israel is the world without end.
 
 
-**[2 Chronicles 29:23-24](/bible/2-chronicles/29#v23)**  *[[24:42](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1482s)]*
+**[2 Chronicles 29:23-24](/bible/2-chronicles/29#v23)**  *[[25:23](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1523s)]*
 
 > <sup>[23](/bible/2-chronicles/29#v23)</sup> And they brought forth the he goats for the sin offering before the king and the congregation; and they laid their hands upon them:
 >
@@ -314,7 +314,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - What made an atonement for all Israel? The sacrifice of the animals. That was the reconciliation in the Old Testament.
 
 
-**[Romans 5:10](/bible/romans/5#v10)**  *[[25:41](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1541s)]*
+**[Romans 5:10](/bible/romans/5#v10)**  *[[25:59](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1559s)]*
 
 > <sup>[10](/bible/romans/5#v10)</sup> For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life.
 
@@ -325,7 +325,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - No longer are we reconciled through the goat, the ox, the bull, the lamb. We are reconciled to God by the death of his son, called Jesus the Christ.
 
 
-**[Romans 11:15-16](/bible/romans/11#v15)**  *[[26:27](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1587s)]*
+**[Romans 11:15-16](/bible/romans/11#v15)**  *[[26:39](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1599s)]*
 
 > <sup>[15](/bible/romans/11#v15)</sup> For if the casting away of them be the reconciling of the world, what shall the receiving of them be, but life from the dead?
 >
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     Who are the branches? I am the vine, ye are the branches: he's speaking to the apostles and the Israelites that followed him.
 
 
-**[Romans 11:17](/bible/romans/11#v17)**  *[[29:10](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1750s)]*
+**[Romans 11:17](/bible/romans/11#v17)**  *[[29:47](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1787s)]*
 
 > <sup>[17](/bible/romans/11#v17)</sup> And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;
 
@@ -367,7 +367,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - All of the New Testament scriptures are based upon the Old Testament writings. I'm going to say it again: all of the New Testament scriptures are based upon the Old Testament writings.
 
 
-**[Jeremiah 11:16-17](/bible/jeremiah/11#v16)**  *[[30:03](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1803s)]*
+**[Jeremiah 11:16-17](/bible/jeremiah/11#v16)**  *[[30:42](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1842s)]*
 
 > <sup>[16](/bible/jeremiah/11#v16)</sup> The Lord called thy name, A green olive tree, fair, and of goodly fruit: with the noise of a great tumult he hath kindled fire upon it, and the branches of it are broken.
 >
@@ -384,7 +384,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - In Jeremiah 11:16 he said I called your name a good olive tree, but we became a wild olive tree. Why? Because of our sin.
 
 
-**[Acts 15:7-8](/bible/acts/15#v7)**  *[[32:40](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1960s)]*
+**[Acts 15:7-8](/bible/acts/15#v7)**  *[[33:13](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=1993s)]*
 
 > <sup>[7](/bible/acts/15#v7)</sup> And when there had been much disputing, Peter rose up, and said unto them, Men and brethren, ye know how that a good while ago God made choice among us, that the Gentiles by my mouth should hear the word of the gospel, and believe.
 >
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - This is what it means when Paul said they were made partakers of the fatness of the olive tree: God gave them the Holy Ghost even as he did unto us.
 
 
-**[Acts 15:15-16](/bible/acts/15#v15)**  *[[33:29](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2009s)]*
+**[Acts 15:15-16](/bible/acts/15#v15)**  *[[34:08](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2048s)]*
 
 > <sup>[15](/bible/acts/15#v15)</sup> And to this agree the words of the prophets; as it is written,
 >
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Cornelius of the Italian band was of the northern kingdom of Israel. You forgot about them.
 
 
-**[Romans 11:17-18](/bible/romans/11#v17)**  *[[34:56](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2096s)]*
+**[Romans 11:17-18](/bible/romans/11#v17)**  *[[35:04](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2104s)]*
 
 > <sup>[17](/bible/romans/11#v17)</sup> And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;
 >
@@ -435,7 +435,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     That's why Paul said in Acts 13:46 it was necessary that the word of God should first have been preached unto you, you kingdom of Judah: that the other tribes of Israel do not magnify themselves, boast, against Judah.
 
 
-**[Romans 11:18-21](/bible/romans/11#v18)**  *[[36:28](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2188s)]*
+**[Romans 11:18-21](/bible/romans/11#v18)**  *[[36:41](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2201s)]*
 
 - If you magnify yourself, if you boast, you don't bear Christ up: the root, the Christ, is the one that holds you up. Christ is the one that died for your sins so that you could be grafted back into this truth. That's the message Paul gave to the northern kingdom of Israel.
 
@@ -458,7 +458,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 > <sup>[21](/bible/romans/11#v21)</sup> For if God spared not the natural branches, take heed lest he also spare not thee.
 
 
-**[1 Corinthians 12:2](/bible/1-corinthians/12#v2)**  *[[38:43](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2323s)]*
+**[1 Corinthians 12:2](/bible/1-corinthians/12#v2)**  *[[39:21](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2361s)]*
 
 > <sup>[2](/bible/1-corinthians/12#v2)</sup> Ye know that ye were Gentiles, carried away unto these dumb idols, even as ye were led.
 
@@ -477,7 +477,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
     All 12 tribes were a green olive tree, and the branches were broken for the evil of the house of Israel and of the house of Judah, in offering incense unto Baal: that is idolatry, dumb idols.
 
 
-**[Romans 11:21-23](/bible/romans/11#v21)**  *[[40:29](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2429s)]*
+**[Romans 11:21-23](/bible/romans/11#v21)**  *[[41:08](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2468s)]*
 
 > <sup>[21](/bible/romans/11#v21)</sup> For if God spared not the natural branches, take heed lest he also spare not thee.
 >
@@ -496,7 +496,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Paul is using an example of wood: grafting in pieces of wood with a tree, where they take one branch from one tree and graft it to another tree.
 
 
-**[Ezekiel 37:15-19](/bible/ezekiel/37#v15)**  *[[42:50](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2570s)]*
+**[Ezekiel 37:15-19](/bible/ezekiel/37#v15)**  *[[43:16](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2596s)]*
 
 - Where is Paul getting the analogy from? Ezekiel explains the grafting in right here. Write these scriptures down, brothers and sisters.
 
@@ -521,7 +521,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 > <sup>[19](/bible/ezekiel/37#v19)</sup> Say unto them, Thus saith the Lord God; Behold, I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel his fellows, and will put them with him, even with the stick of Judah, and make them one stick, and they shall be one in mine hand.
 
 
-**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[46:48](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2808s)]*
+**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[47:18](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2838s)]*
 
 > <sup>[13](/bible/isaiah/11#v13)</sup> The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Ephraim shall not envy Judah, and Judah shall not vex Ephraim.
 
@@ -536,7 +536,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Judah, you shall not vex Ephraim with your mouth, always speaking, look at them, they too light-skinned. I remember coming up, if you was a high yellow black some Israelite camps didn't accept you. You simple as hell: it's the seed of your father that the Most High is looking for.
 
 
-**[Romans 11:23-25](/bible/romans/11#v23)**  *[[49:16](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2956s)]*
+**[Romans 11:23-25](/bible/romans/11#v23)**  *[[49:41](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=2981s)]*
 
 > <sup>[23](/bible/romans/11#v23)</sup> And they also, if they abide not still in unbelief, shall be graffed in: for God is able to graff them in again.
 >
@@ -557,7 +557,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - Blindness in part is happened to Israel: who was blinded of Judah? The scribes, the Pharisees, the Sadducees. Until the fullness of the Gentiles, meaning the rest of Israel of the northern kingdom under Ephraim, be come in: until they repent and come into this truth.
 
 
-**[Romans 11:26-36](/bible/romans/11#v26)**  *[[51:28](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=3088s)]*
+**[Romans 11:26-36](/bible/romans/11#v26)**  *[[51:36](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=3096s)]*
 
 > <sup>[26](/bible/romans/11#v26)</sup> And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob:
 
@@ -594,7 +594,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 > <sup>[36](/bible/romans/11#v36)</sup> For of him, and through him, and to him, are all things: to whom be glory for ever. Amen.
 
 
-**[Malachi 3:6](/bible/malachi/3#v6)**  *[[55:17](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=3317s)]*
+**[Malachi 3:6](/bible/malachi/3#v6)**  *[[55:41](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=3341s)]*
 
 > <sup>[6](/bible/malachi/3#v6)</sup> For I am the Lord, I change not; therefore ye sons of Jacob are not consumed.
 
@@ -603,7 +603,7 @@ tags: ["IUIC in the ClassRoom", "christ", "idolatry", "mercy", "purpose", "the-a
 - The Lord say he don't change, so he ain't dealing with another nation of people. He has only dealt with the Israelites from Genesis to Revelation.
 
 
-**[Jeremiah 31:35-37](/bible/jeremiah/31#v35)**  *[[56:04](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=3364s)]*
+**[Jeremiah 31:35-37](/bible/jeremiah/31#v35)**  *[[56:14](https://www.youtube.com/watch?v=Fj_EW4mMTzQ&t=3374s)]*
 
 > <sup>[35](/bible/jeremiah/31#v35)</sup> Thus saith the Lord, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The Lord of hosts is his name:
 >

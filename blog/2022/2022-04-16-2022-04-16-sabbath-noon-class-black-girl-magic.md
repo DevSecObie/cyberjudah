@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "sabbath", "satan", "women"]
 
 ## Introduction
 
-*[[2:56](https://www.youtube.com/watch?v=yLfiJq0moys&t=176s)]* Shalom, brothers and sisters. Sabbath to those of you online, happy Sabbath. All praises to the Most High for giving us another Sabbath. There's been a lot going on in the news, unbeknownst to a lot of our brothers and sisters out there. We got a good topic for you today. Hopefully it's well received. Sisters, take heed to this message. To our sisters who watch us online who have not repented: hold on to your wigs, hold on to that hair hat. Today is your day. We're going to start off in the New Testament. We're going to go through the book of Acts and follow the footsteps of our forefathers.
+*[[3:57](https://www.youtube.com/watch?v=yLfiJq0moys&t=237s)]* Shalom, brothers and sisters. Sabbath to those of you online, happy Sabbath. All praises to the Most High for giving us another Sabbath. There's been a lot going on in the news, unbeknownst to a lot of our brothers and sisters out there. We got a good topic for you today. Hopefully it's well received. Sisters, take heed to this message. To our sisters who watch us online who have not repented: hold on to your wigs, hold on to that hair hat. Today is your day. We're going to start off in the New Testament. We're going to go through the book of Acts and follow the footsteps of our forefathers.
 
 ## Scriptures Opened
 
-**[Acts 17:6](/bible/acts/17#v6)**  *[[4:13](https://www.youtube.com/watch?v=yLfiJq0moys&t=253s)]*
+**[Acts 17:6](/bible/acts/17#v6)**  *[[5:01](https://www.youtube.com/watch?v=yLfiJq0moys&t=301s)]*
 
 > <sup>[6](/bible/acts/17#v6)</sup> And when they found them not, they drew Jason and certain brethren unto the rulers of the city, crying, These that have turned the world upside down are come hither also;
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "sabbath", "satan", "women"]
 - We're not turning the world, we're turning Esau's world upside down. That's what we're doing. You'll never see a CNN or whatever reach out to Bishop Nathanyel, say hey, come on this platform.
 
 
-**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[7:36](https://www.youtube.com/watch?v=yLfiJq0moys&t=456s)]*
+**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[8:17](https://www.youtube.com/watch?v=yLfiJq0moys&t=497s)]*
 
 > <sup>[16](/bible/isaiah/29#v16)</sup> Surely your turning of things upside down shall be esteemed as the potter’s clay: for shall the work say of him that made it, He made me not? or shall the thing framed say of him that framed it, He had no understanding?
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "sabbath", "satan", "women"]
 - for shall the work say of him that made it, He made me not: So the Most High made all these nations. The Most High made us to be the righteous; the Most High made Esau to be the wicked. The seed of Jacob is supposed to be the righteous and the seed of Esau is supposed to be the wicked. The Most High said, I'm going to use you Israelites to turn the world right side up. Why? Because Esau turned it upside down.
 
 
-**[Revelation 17:3](/bible/revelation/17#v3)**  *[[10:54](https://www.youtube.com/watch?v=yLfiJq0moys&t=654s)]*
+**[Revelation 17:3](/bible/revelation/17#v3)**  *[[11:20](https://www.youtube.com/watch?v=yLfiJq0moys&t=680s)]*
 
 > <sup>[3](/bible/revelation/17#v3)</sup> So he carried me away in the spirit into the wilderness: and I saw a woman sit upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns.
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "sabbath", "satan", "women"]
 - Wilderness is a dry place. Death. In the wilderness, that's all there is. There's a lack of water, brings forth what? Death.
 
 
-**[Wisdom of Solomon 5:7](/bible/wisdom-of-solomon/5#v7)**  *[[12:37](https://www.youtube.com/watch?v=yLfiJq0moys&t=757s)]*
+**[Wisdom of Solomon 5:7](/bible/wisdom-of-solomon/5#v7)**  *[[13:24](https://www.youtube.com/watch?v=yLfiJq0moys&t=804s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/5#v7)</sup> We wearied ourselves in the way of wickedness and destruction: yea, we have gone through deserts, where there lay no way: but as for the way of the Lord, we have not known it.
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "sabbath", "satan", "women"]
 - but as for the way of the Lord, we have not known it: What is the way of the Lord? Follow Christ. We have not known Christ. We have not known the gospel, the true gospel. That's why the whole planet earth, wherever we go, wherever our people are scattered, what are they following? The white image of Jesus Christ, even on a black continent of Africa. Why? Because the whole world was turned upside down, and is our job to turn it right side up.
 
 
-**[Revelation 17:3-5](/bible/revelation/17#v3)**  *[[15:47](https://www.youtube.com/watch?v=yLfiJq0moys&t=947s)]*
+**[Revelation 17:3-5](/bible/revelation/17#v3)**  *[[16:11](https://www.youtube.com/watch?v=yLfiJq0moys&t=971s)]*
 
 > <sup>[3](/bible/revelation/17#v3)</sup> So he carried me away in the spirit into the wilderness: and I saw a woman sit upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "sabbath", "satan", "women"]
 - THE MOTHER OF HARLOTS AND ABOMINATIONS OF THE EARTH: I mean all the wickedness that you see on this planet earth starts with one man, starts with Esau. Everybody is following after the so-called white man, even our people.
 
 
-**[Micah 2:11](/bible/micah/2#v11)**  *[[21:38](https://www.youtube.com/watch?v=yLfiJq0moys&t=1298s)]*
+**[Micah 2:11](/bible/micah/2#v11)**  *[[22:16](https://www.youtube.com/watch?v=yLfiJq0moys&t=1336s)]*
 
 > <sup>[11](/bible/micah/2#v11)</sup> If a man walking in the spirit and falsehood do lie, saying, I will prophesy unto thee of wine and of strong drink; he shall even be the prophet of this people.
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "sabbath", "satan", "women"]
 
 <div class="reading">
 
-Reading from the definition of *bewitch*  *[[23:27](https://www.youtube.com/watch?v=yLfiJq0moys&t=1407s)]*
+Reading from the definition of *bewitch*  *[[24:18](https://www.youtube.com/watch?v=yLfiJq0moys&t=1458s)]*
 
 > Bewitch: enchant and delight.
 >
@@ -112,7 +112,7 @@ Reading from the definition of *bewitch*  *[[23:27](https://www.youtube.com/watc
 </div>
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[24:28](https://www.youtube.com/watch?v=yLfiJq0moys&t=1468s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[24:47](https://www.youtube.com/watch?v=yLfiJq0moys&t=1487s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -123,7 +123,7 @@ Reading from the definition of *bewitch*  *[[23:27](https://www.youtube.com/watc
 - doth undermine the simple mind: Because now you've become simple, and that simple mind has become what? An impudent mind.
 
 
-**[Sirach 23:6](/bible/sirach/23#v6)**  *[[26:13](https://www.youtube.com/watch?v=yLfiJq0moys&t=1573s)]*
+**[Sirach 23:6](/bible/sirach/23#v6)**  *[[26:55](https://www.youtube.com/watch?v=yLfiJq0moys&t=1615s)]*
 
 > <sup>[6](/bible/sirach/23#v6)</sup> Let not the greediness of the belly nor lust of the flesh take hold of me; and give not over me thy servant into an impudent mind.
 
@@ -134,7 +134,7 @@ Reading from the definition of *bewitch*  *[[23:27](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from the definition of *impudent*  *[[27:05](https://www.youtube.com/watch?v=yLfiJq0moys&t=1625s)]*
+Reading from the definition of *impudent*  *[[27:59](https://www.youtube.com/watch?v=yLfiJq0moys&t=1679s)]*
 
 > Impudent: not showing due respect for another person.
 
@@ -147,7 +147,7 @@ Reading from the definition of *impudent*  *[[27:05](https://www.youtube.com/wat
 </div>
 
 
-**[Sirach 19:2](/bible/sirach/19#v2)**  *[[28:57](https://www.youtube.com/watch?v=yLfiJq0moys&t=1737s)]*
+**[Sirach 19:2](/bible/sirach/19#v2)**  *[[29:37](https://www.youtube.com/watch?v=yLfiJq0moys&t=1777s)]*
 
 > <sup>[2](/bible/sirach/19#v2)</sup> Wine and women will make men of understanding to fall away: and he that cleaveth to harlots will become impudent.
 
@@ -156,7 +156,7 @@ Reading from the definition of *impudent*  *[[27:05](https://www.youtube.com/wat
 - and he that cleaveth to harlots will become impudent: Turn into that simple mind. But this right here is really talking about the literal wine and woman, but I want to give you the metaphor. So Micah 2 and 11 says the wine is lies, lies and vain philosophies. Now let's get the woman part.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[30:43](https://www.youtube.com/watch?v=yLfiJq0moys&t=1843s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[30:47](https://www.youtube.com/watch?v=yLfiJq0moys&t=1847s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -167,7 +167,7 @@ Reading from the definition of *impudent*  *[[27:05](https://www.youtube.com/wat
 - being the firstfruits unto God and to the Lamb: Meaning the best, the creme de la creme, right? The best of the best.
 
 
-**[Sirach 19:2](/bible/sirach/19#v2)**  *[[31:35](https://www.youtube.com/watch?v=yLfiJq0moys&t=1895s)]*
+**[Sirach 19:2](/bible/sirach/19#v2)**  *[[32:02](https://www.youtube.com/watch?v=yLfiJq0moys&t=1922s)]*
 
 > <sup>[2](/bible/sirach/19#v2)</sup> Wine and women will make men of understanding to fall away: and he that cleaveth to harlots will become impudent.
 
@@ -176,7 +176,7 @@ Reading from the definition of *impudent*  *[[27:05](https://www.youtube.com/wat
 - and he that cleaveth to harlots will become impudent: So when you cleave to a harlot, like our people been cleaving to the doctrines of America, what happens to your mind? What's the word that it uses? It becomes an impudent mind. And then guess what, you got the simple brothers that follow right after that. We have the brothers that have fallen to women. Why? Because they've been following, they fell to an impudent mind.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[33:16](https://www.youtube.com/watch?v=yLfiJq0moys&t=1996s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[33:54](https://www.youtube.com/watch?v=yLfiJq0moys&t=2034s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -187,7 +187,7 @@ Reading from the definition of *impudent*  *[[27:05](https://www.youtube.com/wat
 - whoso pleaseth God shall escape from her: And it's the same category of brothers in Revelation chapter 14 verse 4. Shall escape from her traps, from her bewitching, from her naughtiness.
 
 
-**[Wisdom of Solomon 14:12](/bible/wisdom-of-solomon/14#v12)**  *[[34:57](https://www.youtube.com/watch?v=yLfiJq0moys&t=2097s)]*
+**[Wisdom of Solomon 14:12](/bible/wisdom-of-solomon/14#v12)**  *[[35:36](https://www.youtube.com/watch?v=yLfiJq0moys&t=2136s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/14#v12)</sup> For the devising of idols was the beginning of spiritual fornication, and the invention of them the corruption of life.
 
@@ -196,7 +196,7 @@ Reading from the definition of *impudent*  *[[27:05](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from the definition of *beguile*  *[[36:46](https://www.youtube.com/watch?v=yLfiJq0moys&t=2206s)]*
+Reading from the definition of *beguile*  *[[37:11](https://www.youtube.com/watch?v=yLfiJq0moys&t=2231s)]*
 
 > Beguile: charm or enchant someone, sometimes in a deceptive way.
 
@@ -209,7 +209,7 @@ Reading from the definition of *beguile*  *[[36:46](https://www.youtube.com/watc
 </div>
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[37:51](https://www.youtube.com/watch?v=yLfiJq0moys&t=2271s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[38:20](https://www.youtube.com/watch?v=yLfiJq0moys&t=2300s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -218,7 +218,7 @@ Reading from the definition of *beguile*  *[[36:46](https://www.youtube.com/watc
 - so your minds should be corrupted from the simplicity that is in Christ: It's a simple thing to understand that Jesus Christ came and died only for the nation of Israel. It's a simple thing to understand that Christ is black. So what does that say about all our people in the Christian church? They have been beguiled, they have been bewitched, they have been what? Charmed. So Paul gave us a warning. He said be careful that you're not beguiled from the serpent. We know the serpent was who? A nation of people on the earth that came to Eve with what? Subtlety, craftiness, that he was able to charm her into what? Breaking the commandments of God and disobeying her husband.
 
 
-**[Genesis 3:1-6](/bible/genesis/3#v1)**  *[[39:35](https://www.youtube.com/watch?v=yLfiJq0moys&t=2375s)]*
+**[Genesis 3:1-6](/bible/genesis/3#v1)**  *[[40:15](https://www.youtube.com/watch?v=yLfiJq0moys&t=2415s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -249,11 +249,11 @@ Reading from the definition of *beguile*  *[[36:46](https://www.youtube.com/watc
 - and gave also unto her husband with her; and he did eat: Adam was supposed to check that spirit, but he didn't. He gave into it. He was enticed and seduced by his wife, and he gave into it.
 
 
-*[[43:57](https://www.youtube.com/watch?v=yLfiJq0moys&t=2637s)]* **Black Girl Magic** — So the title of today's class is called Black Girl Magic, and no, is not what you think. Ain't about no black empowerment, although if you do repent you should feel empowered in a certain way. But this is the term that was coined in society by a black woman. Those of you, you have sisters that probably heard of this term before.
+*[[43:49](https://www.youtube.com/watch?v=yLfiJq0moys&t=2629s)]* **Black Girl Magic** — So the title of today's class is called Black Girl Magic, and no, is not what you think. Ain't about no black empowerment, although if you do repent you should feel empowered in a certain way. But this is the term that was coined in society by a black woman. Those of you, you have sisters that probably heard of this term before.
 
 <div class="reading">
 
-Reading from the Wikipedia article on *Black Girl Magic*  *[[43:57](https://www.youtube.com/watch?v=yLfiJq0moys&t=2637s)]*
+Reading from the Wikipedia article on *Black Girl Magic*  *[[44:15](https://www.youtube.com/watch?v=yLfiJq0moys&t=2655s)]*
 
 > Black Girl Magic is an entertainment broadcaster and apparel brand with a TV show and podcast of the same name created in 2014 by Beverly Bond.
 
@@ -274,7 +274,7 @@ Reading from the Wikipedia article on *Black Girl Magic*  *[[43:57](https://www.
 </div>
 
 
-**[2 Esdras 4:28-30](/bible/2-esdras/4#v28)**  *[[55:26](https://www.youtube.com/watch?v=yLfiJq0moys&t=3326s)]*
+**[2 Esdras 4:28-30](/bible/2-esdras/4#v28)**  *[[55:54](https://www.youtube.com/watch?v=yLfiJq0moys&t=3354s)]*
 
 > <sup>[28](/bible/2-esdras/4#v28)</sup> But as concerning the things whereof thou askest me, I will tell thee; for the evil is sown, but the destruction thereof is not yet come.
 
@@ -295,7 +295,7 @@ Reading from the Wikipedia article on *Black Girl Magic*  *[[43:57](https://www.
 - until the time of threshing come: What is that time of threshing? When Christ come back. That's the harvest.
 
 
-**[Daniel 2:34-35](/bible/daniel/2#v34)**  *[[58:58](https://www.youtube.com/watch?v=yLfiJq0moys&t=3538s)]*
+**[Daniel 2:34-35](/bible/daniel/2#v34)**  *[[59:11](https://www.youtube.com/watch?v=yLfiJq0moys&t=3551s)]*
 
 > <sup>[34](/bible/daniel/2#v34)</sup> Thou sawest till that a stone was cut out without hands, which smote the image upon his feet that were of iron and clay, and brake them to pieces.
 
@@ -308,7 +308,7 @@ Reading from the Wikipedia article on *Black Girl Magic*  *[[43:57](https://www.
 - and became like the chaff of the summer threshingfloors: Meaning Christ is going to destroy this kingdom, in America. America has pieces of the other kingdoms within it. Christ said he's going to destroy this place.
 
 
-**[Isaiah 47:9](/bible/isaiah/47#v9)**  *[[1:01:40](https://www.youtube.com/watch?v=yLfiJq0moys&t=3700s)]*
+**[Isaiah 47:9](/bible/isaiah/47#v9)**  *[[1:02:18](https://www.youtube.com/watch?v=yLfiJq0moys&t=3738s)]*
 
 > <sup>[9](/bible/isaiah/47#v9)</sup> But these two things shall come to thee in a moment in one day, the loss of children, and widowhood: they shall come upon thee in their perfection for the multitude of thy sorceries, and for the great abundance of thine enchantments.
 
@@ -331,7 +331,7 @@ Reading from the Wikipedia article on *Black Girl Magic*  *[[43:57](https://www.
 
 <div class="reading">
 
-Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watch?v=yLfiJq0moys&t=3930s)]*
+Reading from the definition of *media*  *[[1:05:58](https://www.youtube.com/watch?v=yLfiJq0moys&t=3958s)]*
 
 > Media: the main means of mass communication, broadcasting, publishing and the internet, regarded collectively.
 
@@ -340,14 +340,14 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 </div>
 
 
-**[Revelation 16:13](/bible/revelation/16#v13)**  *[[1:08:30](https://www.youtube.com/watch?v=yLfiJq0moys&t=4110s)]*
+**[Revelation 16:13](/bible/revelation/16#v13)**  *[[1:09:15](https://www.youtube.com/watch?v=yLfiJq0moys&t=4155s)]*
 
 > <sup>[13](/bible/revelation/16#v13)</sup> And I saw three unclean spirits like frogs come out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet.
 
 - And I saw three unclean spirits like frogs come out of the mouth of the dragon: Keep in mind what we just read: communication. Media is the communication medium. He uses his spirits to what? Communicate. First and foremost, what is the mouth of the dragon? Communication. Have we not been reading about this?
 
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:10:17](https://www.youtube.com/watch?v=yLfiJq0moys&t=4217s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:11:18](https://www.youtube.com/watch?v=yLfiJq0moys&t=4278s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -358,7 +358,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 - and he spake as a dragon: They give you what? Freedom of speech, freedom of religion, which is what? Contrary to God's laws. Ain't no freedom of speech. There's consequences for that. Ain't no freedom of speech with God, but America tells you freedom of speech, freedom of religion. When Moses came down from Mount Sinai, he had what? He had the commandments in his hand. He didn't say hey, follow this religion. He said follow the laws, statutes and commandments. Our people who are stuck in religion, they're gonna die in this religion if they don't repent. Why? Because they have been seduced, beguiled, bewitched, enchanted by what? The mouth of the dragon.
 
 
-**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[1:15:17](https://www.youtube.com/watch?v=yLfiJq0moys&t=4517s)]*
+**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[1:15:29](https://www.youtube.com/watch?v=yLfiJq0moys&t=4529s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -371,7 +371,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 - save he that had the mark: You must follow America's what? Protocol, philosophies and doctrine. You got to be in bed with the harlot in order to make money with the harlot. You got to fornicate with America in order to continue to do big trading and commerce. That's why America, what do they do? Once you go against them, they sanction the hell out of you.
 
 
-**[Revelation 6:5-6](/bible/revelation/6#v5)**  *[[1:16:54](https://www.youtube.com/watch?v=yLfiJq0moys&t=4614s)]*
+**[Revelation 6:5-6](/bible/revelation/6#v5)**  *[[1:17:00](https://www.youtube.com/watch?v=yLfiJq0moys&t=4620s)]*
 
 > <sup>[5](/bible/revelation/6#v5)</sup> And when he had opened the third seal, I heard the third beast say, Come and see. And I beheld, and lo a black horse; and he that sat on him had a pair of balances in his hand.
 
@@ -382,7 +382,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 - A measure of wheat for a penny: So America deals with what? Unjust balances, an unjust system. Why? Because America controls what's called the International Monetary Fund, IMF, and also the World Banks, and he dictates how much your money is worth. All of these countries where there's plentiful resources, their money is trash when you compare it to the US dollar.
 
 
-**[Revelation 13:14-15](/bible/revelation/13#v14)**  *[[1:20:13](https://www.youtube.com/watch?v=yLfiJq0moys&t=4813s)]*
+**[Revelation 13:14-15](/bible/revelation/13#v14)**  *[[1:20:26](https://www.youtube.com/watch?v=yLfiJq0moys&t=4826s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 
@@ -397,7 +397,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 - as many as would not worship the image of the beast should be killed: And that's what happened to our brothers and sisters during the transatlantic, during the era when the conquistadors came over here, slaughtered the natives, pushed white Jesus on him. That's the time period is going into.
 
 
-**[Revelation 16:13-14](/bible/revelation/16#v13)**  *[[1:23:31](https://www.youtube.com/watch?v=yLfiJq0moys&t=5011s)]*
+**[Revelation 16:13-14](/bible/revelation/16#v13)**  *[[1:23:35](https://www.youtube.com/watch?v=yLfiJq0moys&t=5015s)]*
 
 > <sup>[13](/bible/revelation/16#v13)</sup> And I saw three unclean spirits like frogs come out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet.
 
@@ -410,7 +410,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 - which go forth unto the kings of the earth and of the whole world: How does it go forth unto the kings of the whole world? Through the media, through her communication. The whole planet earth is worshiping this so-called white man because of his what? Because of his unclean communication.
 
 
-**[Exodus 8:7](/bible/exodus/8#v7)**  *[[1:25:04](https://www.youtube.com/watch?v=yLfiJq0moys&t=5104s)]*
+**[Exodus 8:7](/bible/exodus/8#v7)**  *[[1:25:24](https://www.youtube.com/watch?v=yLfiJq0moys&t=5124s)]*
 
 > <sup>[7](/bible/exodus/8#v7)</sup> And the magicians did so with their enchantments, and brought up frogs upon the land of Egypt.
 
@@ -419,7 +419,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 - and brought up frogs upon the land of Egypt: Which is a representation of unclean spirits. Upon the land of Egypt: where is Egypt today? This is spiritual Egypt.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:26:39](https://www.youtube.com/watch?v=yLfiJq0moys&t=5199s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:27:34](https://www.youtube.com/watch?v=yLfiJq0moys&t=5254s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -428,7 +428,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 - which spiritually is called Sodom and Egypt: Spiritually America is called Sodom and Egypt. Sodom because of what? The homosexuality, the lesbian laws that they have, the transgender laws that they have. And Egypt, why? We were, back then during ancient Egypt, we were held captives as well. That's why Jeremiah 50 verse 33, what did it say? Judah and Israel were captives together. So America, spiritually Egypt.
 
 
-**[Daniel 4:7](/bible/daniel/4#v7)**  *[[1:29:09](https://www.youtube.com/watch?v=yLfiJq0moys&t=5349s)]*
+**[Daniel 4:7](/bible/daniel/4#v7)**  *[[1:29:45](https://www.youtube.com/watch?v=yLfiJq0moys&t=5385s)]*
 
 > <sup>[7](/bible/daniel/4#v7)</sup> Then came in the magicians, the astrologers, the Chaldeans, and the soothsayers: and I told the dream before them; but they did not make known unto me the interpretation thereof.
 
@@ -439,7 +439,7 @@ Reading from the definition of *media*  *[[1:05:30](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from an article on Ronald Reagan's astrologer  *[[1:30:01](https://www.youtube.com/watch?v=yLfiJq0moys&t=5401s)]*
+Reading from an article on Ronald Reagan's astrologer  *[[1:30:31](https://www.youtube.com/watch?v=yLfiJq0moys&t=5431s)]*
 
 > Ronald Reagan actually used this San Francisco astrologer to make presidential decisions.
 
@@ -452,7 +452,7 @@ Reading from an article on Ronald Reagan's astrologer  *[[1:30:01](https://www.y
 </div>
 
 
-**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[1:32:47](https://www.youtube.com/watch?v=yLfiJq0moys&t=5567s)]*
+**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[1:33:33](https://www.youtube.com/watch?v=yLfiJq0moys&t=5613s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -478,7 +478,7 @@ Reading from an article on Cardi B and Offset  *[[1:35:23](https://www.youtube.c
 
 <div class="reading">
 
-Reading from an article on Cardi B and Offset  *[[1:36:56](https://www.youtube.com/watch?v=yLfiJq0moys&t=5816s)]*
+Reading from an article on Cardi B and Offset  *[[1:38:01](https://www.youtube.com/watch?v=yLfiJq0moys&t=5881s)]*
 
 > But her husband Offset has revealed that the rapper does actually help tidy up her home after all.
 
@@ -489,7 +489,7 @@ Reading from an article on Cardi B and Offset  *[[1:36:56](https://www.youtube.c
 
 <div class="reading">
 
-Reading from an article on Nicki Minaj  *[[1:41:27](https://www.youtube.com/watch?v=yLfiJq0moys&t=6087s)]*
+Reading from an article on Nicki Minaj  *[[1:41:58](https://www.youtube.com/watch?v=yLfiJq0moys&t=6118s)]*
 
 > Romantic relationships: know your worth, do not settle for less, Nicki Minaj tells women.
 
@@ -504,7 +504,7 @@ Reading from an article on Nicki Minaj  *[[1:41:27](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=yLfiJq0moys&t=6368s)]*
+Reading from tweets on Cam Newton  *[[1:46:36](https://www.youtube.com/watch?v=yLfiJq0moys&t=6396s)]*
 
 > NFL quarterback Cam Newton complained about women who can't cook and don't know when to be quiet.
 >
@@ -521,7 +521,7 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 </div>
 
 
-*[[1:55:14](https://www.youtube.com/watch?v=yLfiJq0moys&t=6914s)]* **In The News: A woman's response video to Cam Newton's interview: "If you think I am doing things for a grown-ass man that he is fully capable of doing himself, I married a man, not a baby, thank you very much. I will be a great wife someday."** — This is the kind of woman you have to stay away from. You got to flee from them until they repent. Now you might make a great wife for a simp. But look how she's talking. She's not even married yet. No, unless you repent.
+*[[1:55:06](https://www.youtube.com/watch?v=yLfiJq0moys&t=6906s)]* **In The News: A woman's response video to Cam Newton's interview: "If you think I am doing things for a grown-ass man that he is fully capable of doing himself, I married a man, not a baby, thank you very much. I will be a great wife someday."** — This is the kind of woman you have to stay away from. You got to flee from them until they repent. Now you might make a great wife for a simp. But look how she's talking. She's not even married yet. No, unless you repent.
 
 *[[1:57:39](https://www.youtube.com/watch?v=yLfiJq0moys&t=7059s)]* **In The News: A woman in a second video: "You know I'm non-traditional, so I don't feel like I have to cook for you. For what? Cook for your damn self."** — So I just wanted to show you how far this enchantment has spread. It's not just the two that we showed before, with Nicki and Cardi B, the celebrities, but their message has gone out there. There's a huge vibration on this earth. It's witchcraft.
 
@@ -531,14 +531,14 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 
 *[[2:02:54](https://www.youtube.com/watch?v=yLfiJq0moys&t=7374s)]* **In The News: The woman in the second video: "Let's just start our own traditions."** — Start your own traditions. Let's see what the Bible says about that.
 
-**[Matthew 15:3](/bible/matthew/15#v3)**  *[[2:02:54](https://www.youtube.com/watch?v=yLfiJq0moys&t=7374s)]*
+**[Matthew 15:3](/bible/matthew/15#v3)**  *[[2:03:30](https://www.youtube.com/watch?v=yLfiJq0moys&t=7410s)]*
 
 > <sup>[3](/bible/matthew/15#v3)</sup> But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition?
 
 - Why do ye also transgress the commandment of God by your tradition?: Most people would be like, well, the commandments of God doesn't say you gotta cater to your man and you gotta be submissive. Is that written in the law of God, brothers? Where was that first implemented? Genesis chapter 3.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:03:44](https://www.youtube.com/watch?v=yLfiJq0moys&t=7424s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:04:10](https://www.youtube.com/watch?v=yLfiJq0moys&t=7450s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -549,9 +549,9 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 - and he shall rule over thee: The black woman don't want that. But you sisters out there, especially you sisters online that are watching who have not joined a congregation near you, you put away your man, you divorce your man for reasons that you could have been fixed, just because you don't want him to rule over you. You got the damn devil on you, and you'll not inherit the kingdom of God that way.
 
 
-*[[2:07:07](https://www.youtube.com/watch?v=yLfiJq0moys&t=7627s)]* **In The News: Cam Newton: "Now a woman for me is handling your own, but knowing how to cater to a man's needs."** — It says handling your own and knowing how to cater. So you handle your own by what? By being responsible, right? Let's start with what he said: catering.
+*[[2:07:40](https://www.youtube.com/watch?v=yLfiJq0moys&t=7660s)]* **In The News: Cam Newton: "Now a woman for me is handling your own, but knowing how to cater to a man's needs."** — It says handling your own and knowing how to cater. So you handle your own by what? By being responsible, right? Let's start with what he said: catering.
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[2:08:07](https://www.youtube.com/watch?v=yLfiJq0moys&t=7687s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[2:08:19](https://www.youtube.com/watch?v=yLfiJq0moys&t=7699s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -564,7 +564,7 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
     So that was Adam's job, to dress the garden and to keep it. Adam was a god, right? He was a god. Eve was supposed to be what? A goddess, because it was supposed to be immortal. His job was to dress and keep the garden. So what was her job? She was supposed to help him in whatever he desired. You brothers understand that?
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[2:09:56](https://www.youtube.com/watch?v=yLfiJq0moys&t=7796s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[2:10:04](https://www.youtube.com/watch?v=yLfiJq0moys&t=7804s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 
@@ -575,7 +575,7 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 - but the woman for the man: You were created for man.
 
 
-**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:11:40](https://www.youtube.com/watch?v=yLfiJq0moys&t=7900s)]*
+**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:11:46](https://www.youtube.com/watch?v=yLfiJq0moys&t=7906s)]*
 
 > <sup>[15](/bible/1-timothy/2#v15)</sup> Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.
 
@@ -590,9 +590,9 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 - if they continue in faith and charity and holiness with sobriety: They, plural: man and woman, husband and wife. If, two-letter word, humongous, meaning if they continue together in what? In faith and charity, and holiness, with sobriety.
 
 
-*[[2:12:31](https://www.youtube.com/watch?v=yLfiJq0moys&t=7951s)]* **In The News: Cam Newton: "And I think a lot of times when you get that aesthetic of like, I'm a boss, but you can't cook."** — He said but you can't cook. The part where he was getting on the brothers, they left that out, but the part where he was saying what he desires in his future wife, or what he would like to see in the black woman, they took that and they say misogyny.
+*[[2:13:02](https://www.youtube.com/watch?v=yLfiJq0moys&t=7982s)]* **In The News: Cam Newton: "And I think a lot of times when you get that aesthetic of like, I'm a boss, but you can't cook."** — He said but you can't cook. The part where he was getting on the brothers, they left that out, but the part where he was saying what he desires in his future wife, or what he would like to see in the black woman, they took that and they say misogyny.
 
-**[Proverbs 31:14-15](/bible/proverbs/31#v14)**  *[[2:13:28](https://www.youtube.com/watch?v=yLfiJq0moys&t=8008s)]*
+**[Proverbs 31:14-15](/bible/proverbs/31#v14)**  *[[2:14:19](https://www.youtube.com/watch?v=yLfiJq0moys&t=8059s)]*
 
 > <sup>[14](/bible/proverbs/31#v14)</sup> She is like the merchants’ ships; she bringeth her food from afar.
 
@@ -605,16 +605,16 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 - She riseth also while it is yet night, and giveth meat to her household: She rises, so that means she's cooking.
 
 
-**[Tobit 2:1](/bible/tobit/2#v1)**  *[[2:14:22](https://www.youtube.com/watch?v=yLfiJq0moys&t=8062s)]*
+**[Tobit 2:1](/bible/tobit/2#v1)**  *[[2:15:08](https://www.youtube.com/watch?v=yLfiJq0moys&t=8108s)]*
 
 > <sup>[1](/bible/tobit/2#v1)</sup> Now when I was come home again, and my wife Anna was restored unto me, with my son Tobias, in the feast of Pentecost, which is the holy feast of the seven weeks, there was a good dinner prepared me, in the which I sat down to eat.
 
 - there was a good dinner prepared me: So who made this dinner? Anna, the wife. There was a good dinner, not death in the pot. There was a good dinner prepared for me.
 
 
-*[[2:15:14](https://www.youtube.com/watch?v=yLfiJq0moys&t=8114s)]* **In The News: Cam Newton: "You don't know when to be quiet. You don't know how to allow a man to lead."** — Allow a man to lead, meaning don't usurp authority over the man. Allow him to make decisions. Of course you could chime in, but at the end of the day the man is going to do what the man is going to do, because the man runs their house.
+*[[2:15:41](https://www.youtube.com/watch?v=yLfiJq0moys&t=8141s)]* **In The News: Cam Newton: "You don't know when to be quiet. You don't know how to allow a man to lead."** — Allow a man to lead, meaning don't usurp authority over the man. Allow him to make decisions. Of course you could chime in, but at the end of the day the man is going to do what the man is going to do, because the man runs their house.
 
-**[Sirach 26:14](/bible/sirach/26#v14)**  *[[2:16:04](https://www.youtube.com/watch?v=yLfiJq0moys&t=8164s)]*
+**[Sirach 26:14](/bible/sirach/26#v14)**  *[[2:16:17](https://www.youtube.com/watch?v=yLfiJq0moys&t=8177s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 
@@ -625,14 +625,14 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 - and there is nothing so much worth as a mind well instructed: And a mind well instructed on God's laws.
 
 
-**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[2:16:57](https://www.youtube.com/watch?v=yLfiJq0moys&t=8217s)]*
+**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[2:17:24](https://www.youtube.com/watch?v=yLfiJq0moys&t=8244s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 
 - that, if any obey not the word, they also may without the word be won by the conversation of the wives: So a lot of times, sisters, when your mouth is blessed with grace and goodness of sound doctrine, you know exactly what to tell your husband. And we've seen that happen in Israel United in Christ. A lot of times sisters been with us for a couple of years, but their husbands are still non-believers, but through the examples of the sisters they're like, you know what, this truth right here, this Bible that you've been reading, guess what, that changed you. And now those men have become what? Soldiers, officers and so forth.
 
 
-**[1 Timothy 2:9-10](/bible/1-timothy/2#v9)**  *[[2:18:33](https://www.youtube.com/watch?v=yLfiJq0moys&t=8313s)]*
+**[1 Timothy 2:9-10](/bible/1-timothy/2#v9)**  *[[2:19:10](https://www.youtube.com/watch?v=yLfiJq0moys&t=8350s)]*
 
 > <sup>[9](/bible/1-timothy/2#v9)</sup> In like manner also, that women adorn themselves in modest apparel, with shamefacedness and sobriety; not with broided hair, or gold, or pearls, or costly array;
 
@@ -649,7 +649,7 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 
 *[[2:21:07](https://www.youtube.com/watch?v=yLfiJq0moys&t=8467s)]* **In The News: A woman in the report: "If you come to me with pleasantries, you being respectful, you'll get Glinda the good witch of the suburbs."** — So there's been an influx of our sisters leaving the Christian church, which is good, leave the Christian church, but they're going into witchcraft. So they leaving the devil to go play with another devil.
 
-**[Ezekiel 13:18-19](/bible/ezekiel/13#v18)**  *[[2:24:16](https://www.youtube.com/watch?v=yLfiJq0moys&t=8656s)]*
+**[Ezekiel 13:18-19](/bible/ezekiel/13#v18)**  *[[2:24:24](https://www.youtube.com/watch?v=yLfiJq0moys&t=8664s)]*
 
 > <sup>[18](/bible/ezekiel/13#v18)</sup> And say, Thus saith the Lord God; Woe to the women that sew pillows to all armholes, and make kerchiefs upon the head of every stature to hunt souls! Will ye hunt the souls of my people, and will ye save the souls alive that come unto you?
 
@@ -664,14 +664,14 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 - to slay the souls that should not die: Because remember what she said: she said I could put a curse on you if you come to me incorrect.
 
 
-**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[2:26:41](https://www.youtube.com/watch?v=yLfiJq0moys&t=8801s)]*
+**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[2:26:48](https://www.youtube.com/watch?v=yLfiJq0moys&t=8808s)]*
 
 > <sup>[17](/bible/ezekiel/13#v17)</sup> Likewise, thou son of man, set thy face against the daughters of thy people, which prophesy out of their own heart; and prophesy thou against them,
 
 - set thy face against the daughters of thy people: That's what the Most High is commanding us to do. Who cares if they call us misogynist, toxic masculinity? No, we're gonna speak what the Bible says. The Bible says to set your face against the daughters of thine people.
 
 
-**[Psalms 110:3](/bible/psalms/110#v3)**  *[[2:26:41](https://www.youtube.com/watch?v=yLfiJq0moys&t=8801s)]*
+**[Psalms 110:3](/bible/psalms/110#v3)**  *[[2:27:37](https://www.youtube.com/watch?v=yLfiJq0moys&t=8857s)]*
 
 > <sup>[3](/bible/psalms/110#v3)</sup> Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth.
 
@@ -680,7 +680,7 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 
 *[[2:28:20](https://www.youtube.com/watch?v=yLfiJq0moys&t=8900s)]* **In The News: A clip of Vlad the Impaler** — When Christ come back, ain't no games. Game time is over, play time is over, rehearsal is over. Usurping authority over the man is over. Witchcraft, sorcery is over. Vlad the Impaler during the Dark Ages was a black man. Christ is going to do the same. Christ is not playing with us. There ain't going to be no Miriams in the wilderness.
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:31:01](https://www.youtube.com/watch?v=yLfiJq0moys&t=9061s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:31:10](https://www.youtube.com/watch?v=yLfiJq0moys&t=9070s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -696,7 +696,7 @@ Reading from tweets on Cam Newton  *[[1:46:08](https://www.youtube.com/watch?v=y
 
 ## In Closing
 
-*[[2:31:47](https://www.youtube.com/watch?v=yLfiJq0moys&t=9107s)]* So we're gonna end it on that. I pray you brothers and sisters online was edified with today's class. Shabbat shalom.
+*[[2:31:49](https://www.youtube.com/watch?v=yLfiJq0moys&t=9109s)]* So we're gonna end it on that. I pray you brothers and sisters online was edified with today's class. Shabbat shalom.
 
 ---
 

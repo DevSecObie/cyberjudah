@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "faith", "sabbath"]
 
 ## Introduction
 
-*[[16:33](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=993s)]* Shalom, shalom, brothers and sisters. Shalom, brothers and sisters online. I'm Deac Malachi. Today we're gonna talk about Two Parts Will Die. That's the name of the class: two parts, with an S, two parts will die, and there is nothing you can do to save them. The two parts that include my mama, your mama, my father, your father, my brothers, your brothers, aunt, auntie, cousin, son, wife, husband. Two parts will die, that's what we're going to talk about today. Yes, it's going to be a scary class, but it's a must.
+*[[16:42](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1002s)]* Shalom, shalom, brothers and sisters. Shalom, brothers and sisters online. I'm Deac Malachi. Today we're gonna talk about Two Parts Will Die. That's the name of the class: two parts, with an S, two parts will die, and there is nothing you can do to save them. The two parts that include my mama, your mama, my father, your father, my brothers, your brothers, aunt, auntie, cousin, son, wife, husband. Two parts will die, that's what we're going to talk about today. Yes, it's going to be a scary class, but it's a must.
 
 ## Scriptures Opened
 
-*[[17:49](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1069s)]* **Malcolm X** — Malcolm X, I think he's one of the greatest black leaders that's ever lived, and he don't get enough credit. When you look at men like Malcolm X, Martin Luther King, yes, they didn't know. These men show you they was ready to give their life, and they did give their lives for their people. So you will never find me speak evil of none of these men. You got Malcolm X, Sojourner Truth, Medgar Evers, Marcus Garvey. How many of you are ready to give your lives like these men do? These men talk, they walk the walk.
+*[[18:18](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1098s)]* **Malcolm X** — Malcolm X, I think he's one of the greatest black leaders that's ever lived, and he don't get enough credit. When you look at men like Malcolm X, Martin Luther King, yes, they didn't know. These men show you they was ready to give their life, and they did give their lives for their people. So you will never find me speak evil of none of these men. You got Malcolm X, Sojourner Truth, Medgar Evers, Marcus Garvey. How many of you are ready to give your lives like these men do? These men talk, they walk the walk.
 
 <div class="reading">
 
-Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1178s)]*
+Reading from A quote from Malcolm X, shown on screen  *[[20:05](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1205s)]*
 
 > Sometimes a fruit falls from a tree and rolls so far away from its roots that it's no longer of the tree. The hard fall and long journey bruises the fruit so much that it totally changes it. It's the same way for some of our people. This is why some can't be awakened regardless of how much truth you present to them. This journey has totally brainwashed them to such a degree that they're no longer of the original tree.
 
@@ -36,7 +36,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 
 *[[21:21](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1281s)]* **The little bird** — Let me tell you a little story, this story called the little bird. There was a bird on top of a tree. He got a nest, so he had a bunch of little baby birds. That little bird, by the way, is an Israelite. So one of the birds fall from the tree and he landed among a bunch of pigs. The pigs raised that little bird. The little bird grow up thinking he's a pig. One day the little bird looked up and saw a bird look like him in a tree. The bird say, hey, what you doing down there? The little bird said, what you mean? I'm home. The big bird said, no, you're not a pig, you're a bird. You got wings, you can fly just like me. The little bird said, no I can't, I never fly before. The big bird said, try it. The little bird start flapping his wing, and the little bird end up flying. The little bird realized he was never a pig. He was raised by pigs, but he was never a pig. He was a bird. That's what I'm gonna say about that. You guys go and figure the rest out. The little bird is an Israelite. The pig is America.
 
-**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[23:32](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1412s)]*
+**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[23:44](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1424s)]*
 
 > <sup>[14](/bible/isaiah/22#v14)</sup> And it was revealed in mine ears by the Lord of hosts, Surely this iniquity shall not be purged from you till ye die, saith the Lord God of hosts.
 
@@ -47,7 +47,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - Surely this iniquity shall not be purged from you till ye die: Some of you, it's your mama. You love mama so much you will break the laws for mama because you want to save mama. I got news for you: you cannot save big mama. Big mama will die, and big mama going to die, it's a fact. You crazy. You are crazy.
 
 
-**[Judges 7:2-7](/bible/judges/7#v2)**  *[[25:45](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1545s)]*
+**[Judges 7:2-7](/bible/judges/7#v2)**  *[[26:14](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=1574s)]*
 
 > <sup>[2](/bible/judges/7#v2)</sup> And the Lord said unto Gideon, The people that are with thee are too many for me to give the Midianites into their hands, lest Israel vaunt themselves against me, saying, Mine own hand hath saved me.
 
@@ -74,7 +74,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - By the three hundred men that lapped will I save you: God do not believe in numbers. He delivered the children of Israel with 300 men. He picked 300 out of 32,000 to deliver the children of Israel. 300. He don't believe in numbers. This is why two out of three is going to die. Two out of three of us, that's 70, if I'm not mistaken, that 70 of us will die.
 
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[33:23](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2003s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[33:55](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2035s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -91,7 +91,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - and they shall say, The LORD is my God: You see that? It's gonna be one out of three who's gonna say the Lord is my God. One out of three is ready to do what these Bibles say. Because when you look at social media, man, listen, we are some crazy people. We are some crazy people.
 
 
-**[Numbers 32:11-13](/bible/numbers/32#v11)**  *[[35:34](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2134s)]*
+**[Numbers 32:11-13](/bible/numbers/32#v11)**  *[[36:01](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2161s)]*
 
 > <sup>[11](/bible/numbers/32#v11)</sup> Surely none of the men that came up out of Egypt, from twenty years old and upward, shall see the land which I sware unto Abraham, unto Isaac, and unto Jacob; because they have not wholly followed me:
 
@@ -112,7 +112,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - until all the generation, that had done evil in the sight of the LORD, was consumed: You see that? He make sure they all consumed, they all die. Even Moses. So when the scripture in Zechariah say two third, now you know the Most High serious about that thing.
 
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[41:21](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2481s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[42:03](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2523s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
@@ -121,7 +121,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - but few are chosen: Only a few is gonna be chosen. Only one out of three is gonna be chosen. Only one out of three.
 
 
-**[Mark 4:14-20](/bible/mark/4#v14)**  *[[42:30](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2550s)]*
+**[Mark 4:14-20](/bible/mark/4#v14)**  *[[43:01](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=2581s)]*
 
 > <sup>[14](/bible/mark/4#v14)</sup> The sower soweth the word.
 
@@ -166,7 +166,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - some thirtyfold, some sixty, and some an hundred: So let's pray we are the ones that's fallen on good ground.
 
 
-**[Ezekiel 47:1-5](/bible/ezekiel/47#v1)**  *[[55:32](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=3332s)]*
+**[Ezekiel 47:1-5](/bible/ezekiel/47#v1)**  *[[56:09](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=3369s)]*
 
 > <sup>[1](/bible/ezekiel/47#v1)</sup> Afterward he brought me again unto the door of the house; and, behold, waters issued out from under the threshold of the house eastward: for the forefront of the house stood toward the east, and the waters came down from under from the right side of the house, at the south side of the altar.
 
@@ -191,7 +191,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - for the waters were risen: This truth is going to cover the whole earth, brothers. My prayer is I see it. That's my prayer, that I see it. Because listen, I want you to think about it. You go through all the things you go through, and you don't see your enemy pay? Shame on you. You're going to be a two-time loser. With everything that puts you through, and you're not gonna see this man pay for what he did to you, to your family, to your children? Shame on you. Nothing greater than that, to see your enemy fall, your enemy beg for mercy.
 
 
-**[Luke 10:1-2](/bible/luke/10#v1)**  *[[1:03:08](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=3788s)]*
+**[Luke 10:1-2](/bible/luke/10#v1)**  *[[1:03:35](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=3815s)]*
 
 > <sup>[1](/bible/luke/10#v1)</sup> After these things the Lord appointed other seventy also, and sent them two and two before his face into every city and place, whither he himself would come.
 
@@ -202,7 +202,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - The harvest truly is great, but the labourers are few: You know why he say that, brothers? There's not a lot of us, and there is a lot of unrepented Israelites. That's why we keep telling you you're not here to be a professional student. If you just know how to break down Deuteronomy 28, go out there and wake up your people. Man, we need you. Go out there, wake up your people, because that's what you was called for. Some of you coming here, you have no idea why you were here, and I'm telling you why you're here: you're here to learn and go out there and wake Israel up.
 
 
-**[Luke 10:12](/bible/luke/10#v12)**  *[[1:06:50](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4010s)]*
+**[Luke 10:12](/bible/luke/10#v12)**  *[[1:06:39](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=3999s)]*
 
 > <sup>[12](/bible/luke/10#v12)</sup> But I say unto you, that it shall be more tolerable in that day for Sodom, than for that city.
 
@@ -211,12 +211,12 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 - it shall be more tolerable in that day for Sodom, than for that city: You want me to give your husband a scripture? Deacon, I got my husband on the line, can you give him a scripture? No. I ain't giving him a damn thing. Can you talk to my wife? No, I'm not talking to your wife. I got nothing to say to your wife. That means your wife is rebellious, your wife is evil. Because the same thing, at the same time, you told her the same thing. Why she believe me? She don't believe you because she's evil. She hates your guts. Holding on to a serpent. Let her go.
 
 
-**[Matthew 11:6](/bible/matthew/11#v6)**  *[[1:10:31](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4231s)]*
+**[Matthew 11:6](/bible/matthew/11#v6)**  *[[1:10:36](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4236s)]*
 
 > <sup>[6](/bible/matthew/11#v6)</sup> And blessed is he, whosoever shall not be offended in me.
 
 
-**[Job 12:16](/bible/job/12#v16)**  *[[1:10:31](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4231s)]*
+**[Job 12:16](/bible/job/12#v16)**  *[[1:10:59](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4259s)]*
 
 > <sup>[16](/bible/job/12#v16)</sup> With him is strength and wisdom: the deceived and the deceiver are his.
 
@@ -232,7 +232,7 @@ Reading from A quote from Malcolm X, shown on screen  *[[19:38](https://www.yout
 
 <div class="reading">
 
-Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4357s)]*
+Reading from Definitions of heresy, shown on screen  *[[1:13:22](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4402s)]*
 
 > Heresy: adherence to a religious opinion contrary to church dogma; denial of a revealed truth by a baptized member of the Roman Catholic Church.
 
@@ -245,7 +245,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 </div>
 
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[1:14:48](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4488s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[1:14:50](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4490s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
@@ -256,7 +256,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - may be made manifest among you: So what he's saying is the men that actually believe, they're gonna manifest, because they're not gonna fall for the heresies. They're not gonna fall for the Sabbath is morning to morning. They're not gonna fall for, you can eat whatever you want at Passover. They are not going to fall for it. Now if the new doctrine is, you don't have to keep Passover at all because you got Jesus, that's the new doctrine, that sounds like Christianity to me. The weak is going to fall for that. The believer is not going to fall for that.
 
 
-**[Acts 20:28-31](/bible/acts/20#v28)**  *[[1:16:40](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4600s)]*
+**[Acts 20:28-31](/bible/acts/20#v28)**  *[[1:16:54](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=4614s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -279,14 +279,14 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - by the space of three years I ceased not to warn every one night and day with tears: Paul said, I spent three years warning you guys night and day with tears, those things is going to happen. What you see happen in 2018, I got news for you, is going to happen again and again and again. Some of you're going to get tried like that, just to see where you stand. Are you here for men? Are you here for your wife? Are you here for your husband? Last week we was talking about the strait gate. Time will tell who you here for. Only time will tell.
 
 
-**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[1:24:40](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5080s)]*
+**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[1:25:18](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5118s)]*
 
 > <sup>[7](/bible/zechariah/12#v7)</sup> The Lord also shall save the tents of Judah first, that the glory of the house of David and the glory of the inhabitants of Jerusalem do not magnify themselves against Judah.
 
 - The LORD also shall save the tents of Judah first: The tribe of Judah is going to rise up first, because, whether you want to believe it or not, every little single right we got, so-called rights we got here, is because of what Judah did. Men like Malcolm X, that's what I was talking about earlier, men like Martin Luther King, Malcolm X, Sojourner Truth, Marcus Garvey, Medgar Evers, Harriet Tubman. Those little rights we got here, these men fought, these men gave their life for. And those were Judah. The Lord's gonna save the tents of Judah first.
 
 
-**[Proverbs 14:15](/bible/proverbs/14#v15)**  *[[1:25:53](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5153s)]*
+**[Proverbs 14:15](/bible/proverbs/14#v15)**  *[[1:26:53](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5213s)]*
 
 > <sup>[15](/bible/proverbs/14#v15)</sup> The simple believeth every word: but the prudent man looketh well to his going.
 
@@ -295,7 +295,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - but the prudent man looketh well to his going: But the righteous man, the believer, do what? Looketh well to his going. He know what's going on. He know what he's supposed to do to get the kingdom. That's that one third.
 
 
-**[Hebrews 12:14-17](/bible/hebrews/12#v14)**  *[[1:29:16](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5356s)]*
+**[Hebrews 12:14-17](/bible/hebrews/12#v14)**  *[[1:29:48](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5388s)]*
 
 > <sup>[14](/bible/hebrews/12#v14)</sup> Follow peace with all men, and holiness, without which no man shall see the Lord:
 
@@ -320,7 +320,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - though he sought it carefully with tears: Some of us, listen, when you look at Christianity today, we look at our people today, some of us gonna beg Christ, please let me in, and Christ gonna say, I never knew you. You're gonna cry, please let me in. No. Christ gonna say, no, I never knew you, depart from me, get the hell away from me. Two out of three. You're talking about millions of people.
 
 
-**[Matthew 7:21](/bible/matthew/7#v21)**  *[[1:36:53](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5813s)]*
+**[Matthew 7:21](/bible/matthew/7#v21)**  *[[1:37:44](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=5864s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -329,14 +329,14 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - but he that doeth the will of my Father which is in heaven: Some of you sold your birthright for bread and America. Some of you sold your birthright for a position. Some of you sold your birthright for punani. Yeah, I'm sorry, I got to put it out there. Some of you sold your birthright for that thing. Some of you sold your birthright for a house, a car, a job. Those things gonna burn here. You sold your birthright for nothing. Esau sold his birthright for a plate of food. How low can you go? That plate of food is your wife, your husband, your children. Yes, some of you gonna lose the kingdom for your children. Your job. You got more excuses than a crackhead.
 
 
-**[Matthew 10:36-37](/bible/matthew/10#v36)**  *[[1:40:05](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=6005s)]*
+**[Matthew 10:36-37](/bible/matthew/10#v36)**  *[[1:40:42](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=6042s)]*
 
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 >
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
 
-**[Jude 1:12-13](/bible/jude/1#v12)**  *[[1:41:27](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=6087s)]*
+**[Jude 1:12-13](/bible/jude/1#v12)**  *[[1:41:53](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=6113s)]*
 
 > <sup>[12](/bible/jude/1#v12)</sup> These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;
 
@@ -357,7 +357,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - wandering stars, to whom is reserved the blackness of darkness for ever: You hear that? Darkness forever. Two third is gonna get that darkness forever. And brothers and sisters, I'm begging you, do not be one of them. Whatever thing you go through right here, it's temporary, man. There is a light at the end of the tunnel. That's what you got to know. Just don't give up. No matter what, do not give up.
 
 
-**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[1:49:23](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=6563s)]*
+**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[1:50:30](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=6630s)]*
 
 > <sup>[10](/bible/2-timothy/4#v10)</sup> For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.
 
@@ -372,31 +372,31 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia: The scripture said, Christ said, all manner of sin is forgiven. If all manner of sin is forgiven, I make a mistake, you left the truth because of my mistake, who's the stupid one, you or me? That make no sense. If you left the truth because of something I did, that means you don't believe in that scripture that said all manner of sin can be forgiven. If I'm sincere, I come back to the Most High, I repent, I apologize, I can be forgiven. So what are you saying? You're saying that Christ is lying? All of us is entitled to make mistakes, because we still human.
 
 
-**[1 Corinthians 5:6](/bible/1-corinthians/5#v6)**  *[[1:57:19](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7039s)]*
+**[1 Corinthians 5:6](/bible/1-corinthians/5#v6)**  *[[1:58:22](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7102s)]*
 
 > <sup>[6](/bible/1-corinthians/5#v6)</sup> Your glorying is not good. Know ye not that a little leaven leaveneth the whole lump?
 
 - Know ye not that a little leaven leaveneth the whole lump: That's why we tell you guys, stay the hell away from those wicked family members in the world.
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:59:19](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7159s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:59:33](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7173s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
 - but the way of the wicked seduceth them: Now listen, I'm not telling you not to talk to your mom. I'm not saying not to talk to your dad. I will never tell you that. But when you're talking to your mom and your dad, keep that scripture in mind. I'm giving example. Let's say you have an old friend you're in contact with all the time, and he always bring up the past. What he's doing is he bringing your mind back, and you're thinking, I can handle it. Never think like that. Next thing you know, you find yourself in a strip club, and you have no idea how you get there. That's because you're in contact with that old friend.
 
 
-**[2 Timothy 3:13](/bible/2-timothy/3#v13)**  *[[2:01:38](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7298s)]*
+**[2 Timothy 3:13](/bible/2-timothy/3#v13)**  *[[2:02:29](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7349s)]*
 
 > <sup>[13](/bible/2-timothy/3#v13)</sup> But evil men and seducers shall wax worse and worse, deceiving, and being deceived.
 
 
-**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[2:03:13](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7393s)]*
+**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[2:04:10](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7450s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
 
-**[2 Esdras 14:13-15](/bible/2-esdras/14#v13)**  *[[2:04:14](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7454s)]*
+**[2 Esdras 14:13-15](/bible/2-esdras/14#v13)**  *[[2:05:05](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7505s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 
@@ -423,7 +423,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - and haste thee to flee from these times: Quick to run from these things. Run. He didn't say walk. Run.
 
 
-**[Sirach 2:12](/bible/sirach/2#v12)**  *[[2:10:33](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7833s)]*
+**[Sirach 2:12](/bible/sirach/2#v12)**  *[[2:11:30](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7890s)]*
 
 > <sup>[12](/bible/sirach/2#v12)</sup> Woe be to fearful hearts, and faint hands, and the sinner that goeth two ways!
 
@@ -432,14 +432,14 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - and the sinner that goeth two ways: And the sinner that's going two ways, in and out, the scripture says destruction. You're not going to make it. If you lukewarm, you're not going to make it. You in or you're out. You choose.
 
 
-**[Sirach 17:16](/bible/sirach/17#v16)**  *[[2:11:54](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7914s)]*
+**[Sirach 17:16](/bible/sirach/17#v16)**  *[[2:12:29](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7949s)]*
 
 > <sup>[16](/bible/sirach/17#v16)</sup> Every man from his youth is given to evil; neither could they make to themselves fleshy hearts for stony.
 
 - Every man from his youth is given to evil: So the scripture said every one of us, from our youth, we're given to evil. Every one of us, because of what Adam did. But don't let that keep you from the kingdom. We must repent, come back to the Most High.
 
 
-**[Ephesians 4:14](/bible/ephesians/4#v14)**  *[[2:13:05](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7985s)]*
+**[Ephesians 4:14](/bible/ephesians/4#v14)**  *[[2:13:19](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=7999s)]*
 
 > <sup>[14](/bible/ephesians/4#v14)</sup> That we henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive;
 
@@ -452,7 +452,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 - whereby they lie in wait to deceive: You see that? They lie in wait. Some of you thinking that lying in wait is one day, two days. No.
 
 
-**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[2:15:05](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8105s)]*
+**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[2:15:50](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8150s)]*
 
 > <sup>[21](/bible/jeremiah/2#v21)</sup> Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?
 
@@ -461,7 +461,7 @@ Reading from Definitions of heresy, shown on screen  *[[1:12:37](https://www.you
 
 <div class="reading">
 
-Reading from Definitions of noble, shown on screen  *[[2:15:05](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8105s)]*
+Reading from Definitions of noble, shown on screen  *[[2:16:31](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8191s)]*
 
 > A hereditary class with high social or political status; aristocratic.
 >
@@ -484,7 +484,7 @@ Reading from Definitions of noble, shown on screen  *[[2:15:05](https://www.yout
 </div>
 
 
-**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[2:17:48](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8268s)]*
+**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[2:18:20](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8300s)]*
 
 > <sup>[21](/bible/jeremiah/2#v21)</sup> Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?
 
@@ -495,7 +495,7 @@ Reading from Definitions of noble, shown on screen  *[[2:15:05](https://www.yout
 
 <div class="reading">
 
-Reading from Definition of degenerate, shown on screen  *[[2:19:02](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8342s)]*
+Reading from Definition of degenerate, shown on screen  *[[2:18:20](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8300s)]*
 
 > Degenerate: having lost the physical, mental, or moral qualities considered normal and desirable.
 
@@ -504,7 +504,7 @@ Reading from Definition of degenerate, shown on screen  *[[2:19:02](https://www.
 </div>
 
 
-**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[2:20:18](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8418s)]*
+**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[2:18:20](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8300s)]*
 
 > <sup>[21](/bible/jeremiah/2#v21)</sup> Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?
 
@@ -513,7 +513,7 @@ Reading from Definition of degenerate, shown on screen  *[[2:19:02](https://www.
 - of a strange vine unto me: A strange vine. We become strange to the Most High. Most of us, he look at us, it's like, I don't even know who the hell you are. You become strange. That's not what I planted. I planted a noble seed. What the hell is going on here?
 
 
-**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[2:21:18](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8478s)]*
+**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[2:21:55](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8515s)]*
 
 > <sup>[14](/bible/isaiah/22#v14)</sup> And it was revealed in mine ears by the Lord of hosts, Surely this iniquity shall not be purged from you till ye die, saith the Lord God of hosts.
 
@@ -522,7 +522,7 @@ Reading from Definition of degenerate, shown on screen  *[[2:19:02](https://www.
 
 ## In Closing
 
-*[[2:22:16](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8536s)]* 70 of our people in this land, in this part of the world, will die, is going to die, and there is nothing me or you can do about them to save them. Let them drop dead. With that I say shalom, brothers and sisters.
+*[[2:22:12](https://www.youtube.com/watch?v=qiL2CT-qqSs&t=8532s)]* 70 of our people in this land, in this part of the world, will die, is going to die, and there is nothing me or you can do about them to save them. Let them drop dead. With that I say shalom, brothers and sisters.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 
 ## Introduction
 
-*[[12:56](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=776s)]* Happy Sabbath, brothers and sisters. Happy Sabbath, sisters online. Today we're gonna talk about the sin of our forefathers. As we see what's going on in the world, we have to look at ourselves. Are we preparing for the second return of our Lord and Savior, the Black Messiah, Jesus Christ? So this class is to look at, as you're reading these scriptures, as you put yourself in the scriptures, is to look at yourself and look at the scripture. That we may look at the sin of our fathers and we make sure we don't repeat them. And as we go over this, what you're gonna notice is that our forefathers, yes, they make mistake, but they always come back. A lot of the majority of them come back and looking at their mistake and they change it.
+*[[12:54](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=774s)]* Happy Sabbath, brothers and sisters. Happy Sabbath, sisters online. Today we're gonna talk about the sin of our forefathers. As we see what's going on in the world, we have to look at ourselves. Are we preparing for the second return of our Lord and Savior, the Black Messiah, Jesus Christ? So this class is to look at, as you're reading these scriptures, as you put yourself in the scriptures, is to look at yourself and look at the scripture. That we may look at the sin of our fathers and we make sure we don't repeat them. And as we go over this, what you're gonna notice is that our forefathers, yes, they make mistake, but they always come back. A lot of the majority of them come back and looking at their mistake and they change it.
 
 ## Scriptures Opened
 
-**[Numbers 20:1-12](/bible/numbers/20#v1)**  *[[14:10](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=850s)]*
+**[Numbers 20:1-12](/bible/numbers/20#v1)**  *[[14:42](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=882s)]*
 
 > <sup>[1](/bible/numbers/20#v1)</sup> Then came the children of Israel, even the whole congregation, into the desert of Zin in the first month: and the people abode in Kadesh; and Miriam died there, and was buried there.
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - therefore ye shall not bring this congregation into the land: You see what a little anger can cost you. The little anger Moses caused him not to see the promised land. After he went through all that, Pharaoh tried to kill him, Israel put him to hell in the wilderness, he didn't make it. He didn't see the promised land. That's why I bring this class out in these last days. Are we ready for the second coming of the Black Messiah? Are you?
 
 
-**[Ephesians 4:26](/bible/ephesians/4#v26)**  *[[28:29](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=1709s)]*
+**[Ephesians 4:26](/bible/ephesians/4#v26)**  *[[28:49](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=1729s)]*
 
 > <sup>[26](/bible/ephesians/4#v26)</sup> Be ye angry, and sin not: let not the sun go down upon your wrath:
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - Be ye angry, and sin not: Be angry, sin not. It's okay to be angry, but brother, know your limit. Know your limit.
 
 
-**[Numbers 12:3-8](/bible/numbers/12#v3)**  *[[32:19](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=1939s)]*
+**[Numbers 12:3-8](/bible/numbers/12#v3)**  *[[32:30](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=1950s)]*
 
 > <sup>[3](/bible/numbers/12#v3)</sup> (Now the man Moses was very meek, above all the men which were upon the face of the earth.)
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - wherefore then were ye not afraid to speak against my servant Moses: My servant Moses, my prophet Moses. You don't know who the hell these men are, but you're not afraid to speak against them. And let me tell you something: judgment is coming for you. Some of you think you'll get away with it. Why? Because the scriptures say judgment don't come swiftly, speedily. Most High God only giving you time to repent.
 
 
-**[Deuteronomy 4:21-22](/bible/deuteronomy/4#v21)**  *[[38:09](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2289s)]*
+**[Deuteronomy 4:21-22](/bible/deuteronomy/4#v21)**  *[[38:30](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2310s)]*
 
 > <sup>[21](/bible/deuteronomy/4#v21)</sup> Furthermore the Lord was angry with me for your sakes, and sware that I should not go over Jordan, and that I should not go in unto that good land, which the Lord thy God giveth thee for an inheritance:
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - but I must die in this land: He said, I'm going to die here, brothers and sisters. I'm not going to see the promised land. But you know what Moses did right here? He did something called repenting. That's what a lot of us don't want to do. A lot of us think we get away with disrespecting leaders, but little did you know Most High God give us time to repent. Moses repent. He admitted his fault. In other words, the way you repent is by accepted what you did was wrong. That's what repentance is. He accepted what he did was wrong.
 
 
-**[Acts 13:22-23](/bible/acts/13#v22)**  *[[42:54](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2574s)]*
+**[Acts 13:22-23](/bible/acts/13#v22)**  *[[42:58](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2578s)]*
 
 > <sup>[22](/bible/acts/13#v22)</sup> And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will.
 
@@ -130,9 +130,9 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - Of this man's seed hath God according to his promise raised unto Israel a Saviour, Jesus: David was a mighty man. David was a mighty prophet. God chose David to raise his seed to be the savior to Israel. That's some powerful stuff right there. But who is this man? Who was this man David?
 
 
-*[[46:16](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2776s)]* Brothers, sisters, as we reading this, this also should come in your mind. Remember, the scriptures say, do not let your sin wear you down. Don't let your past dictate your future. Do not let Satan play in your mind saying that you're so wicked that you cannot repent. So do not let your sin keep you from repenting. All of us here, there are something great in us. We all have some type of greatness in us. You know what the proof is? The proof is you here. The proof is right now you're online, you're in class. Never let nobody tell you you're nobody. We all are somebody, because we are the son of the living God. Yes, you're going to make mistake, but there is repentance. Always remember that.
+*[[46:49](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2809s)]* Brothers, sisters, as we reading this, this also should come in your mind. Remember, the scriptures say, do not let your sin wear you down. Don't let your past dictate your future. Do not let Satan play in your mind saying that you're so wicked that you cannot repent. So do not let your sin keep you from repenting. All of us here, there are something great in us. We all have some type of greatness in us. You know what the proof is? The proof is you here. The proof is right now you're online, you're in class. Never let nobody tell you you're nobody. We all are somebody, because we are the son of the living God. Yes, you're going to make mistake, but there is repentance. Always remember that.
 
-**[2 Samuel 11:1-6](/bible/2-samuel/11#v1)**  *[[48:24](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2904s)]*
+**[2 Samuel 11:1-6](/bible/2-samuel/11#v1)**  *[[48:46](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=2926s)]*
 
 > <sup>[1](/bible/2-samuel/11#v1)</sup> And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbah. But David tarried still at Jerusalem.
 
@@ -171,14 +171,14 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - Send me Uriah the Hittite: David end up telling the general to put Uriah in front of the battle and they kill him. Not only David commit adultery, David commit murder. Now keep in mind, this is the man, this is the same man God say he's a man after my own heart. What you're going to found out is there's only one man in this whole Bible who ever walked the earth was perfect. His name is Jesus Christ, the Black Messiah. None of our fathers was perfect. But the difference between our forefathers and us today: they know what repentance was. Today we don't. Today we justify ourself in our sin. Today we love our sin. That's the difference. You think you're gonna get the kingdom with that spirit? I don't think so, my friend. That's not gonna happen unless we repent.
 
 
-**[2 Samuel 12:10](/bible/2-samuel/12#v10)**  *[[58:08](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3488s)]*
+**[2 Samuel 12:10](/bible/2-samuel/12#v10)**  *[[58:19](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3499s)]*
 
 > <sup>[10](/bible/2-samuel/12#v10)</sup> Now therefore the sword shall never depart from thine house; because thou hast despised me, and hast taken the wife of Uriah the Hittite to be thy wife.
 
 - Now therefore the sword shall never depart from thine house: The sword shall not depart from that house. What you did, David, it's so evil, that sword is going to stay in your house. Remember what the scriptures say: those who kill by the sword must be killed with the sword. But guess what, he let that lust overtake him. Now there's consequences. There's a payment.
 
 
-**[2 Samuel 12:16-20](/bible/2-samuel/12#v16)**  *[[59:08](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3548s)]*
+**[2 Samuel 12:16-20](/bible/2-samuel/12#v16)**  *[[1:00:03](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3603s)]*
 
 > <sup>[16](/bible/2-samuel/12#v16)</sup> David therefore besought God for the child; and David fasted, and went in, and lay all night upon the earth.
 
@@ -197,9 +197,9 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - Then David arose from the earth, and washed: He do something called repent. David understand his sin. He understand what he did was wrong. He get up, he washed himself, he went in, worship. He understand why the baby have to die. His hope was Most High show mercy towards the baby, but he understand why Most High killed the baby. So David get up, he washed himself, and he went and worshipped Most High.
 
 
-*[[1:04:08](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3848s)]* Let's talk about our forefathers Solomon. Solomon, one of the greatest king that's ever walked the planet. Solomon was one of the richest king that ever stepped foot on the planet. Christ said in the kingdom we're going to be greater than Solomon. That's some heavy stuff. Solomon was a bad dude, man.
+*[[1:04:07](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3847s)]* Let's talk about our forefathers Solomon. Solomon, one of the greatest king that's ever walked the planet. Solomon was one of the richest king that ever stepped foot on the planet. Christ said in the kingdom we're going to be greater than Solomon. That's some heavy stuff. Solomon was a bad dude, man.
 
-**[1 Kings 3:12-14](/bible/1-kings/3#v12)**  *[[1:05:06](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3906s)]*
+**[1 Kings 3:12-14](/bible/1-kings/3#v12)**  *[[1:05:09](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=3909s)]*
 
 > <sup>[12](/bible/1-kings/3#v12)</sup> Behold, I have done according to thy words: lo, I have given thee a wise and an understanding heart; so that there was none like thee before thee, neither after thee shall any arise like unto thee.
 
@@ -218,7 +218,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - as thy father David did walk: But he was not perfect. He was not perfect. God want us to walk perfectly the same way. Brothers, that perfection, we should seek perfection daily. Clean your damn house first before you look at my house. God want us to walk in the footsteps of our forefathers. And what does that mean? That also means we don't make the same mistake of our forefathers. That's what the purpose are bringing the class today, because in these last days we all must examine ourselves. Are you in the spirit of the devil or you're in the spirit of Christ? Which one are you?
 
 
-**[1 Kings 8:44-47](/bible/1-kings/8#v44)**  *[[1:16:54](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=4614s)]*
+**[1 Kings 8:44-47](/bible/1-kings/8#v44)**  *[[1:17:12](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=4632s)]*
 
 > <sup>[44](/bible/1-kings/8#v44)</sup> If thy people go out to battle against their enemy, whithersoever thou shalt send them, and shall pray unto the Lord toward the city which thou hast chosen, and toward the house that I have built for thy name:
 
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - Yet if they shall bethink themselves: You're not Haitian. You're not Jamaican. You're not West Indies. You're not African-American. You are Judah, Benjamin, Levi, Ephraim, Simeon, Naphtali, Asher, Reuben. Those are your name. You cannot repent as a Haitian. You cannot repent as an African-American.
 
 
-**[1 Kings 9:4-7](/bible/1-kings/9#v4)**  *[[1:20:37](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=4837s)]*
+**[1 Kings 9:4-7](/bible/1-kings/9#v4)**  *[[1:20:50](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=4850s)]*
 
 > <sup>[4](/bible/1-kings/9#v4)</sup> And if thou wilt walk before me, as David thy father walked, in integrity of heart, and in uprightness, to do according to all that I have commanded thee, and wilt keep my statutes and my judgments:
 
@@ -262,7 +262,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - Then will I cut off Israel out of the land which I have given them: Did that happen? That did happen. You see, God cannot lie. He told us what was going to happen. You here today is the proof God has cut us off out of the land. Now it's time to repent and come back. It's time to come back, Israel. It's time to come back. Don't you sick and tired of this place? I hate this place with a passion. I cannot stand this place, the stinkness, their filth. I gotta go back home. Some of you need to go. Some of you need to die. We sick and tired of this place. We've been in captivity too damn long. It's time for this captivity to end.
 
 
-**[1 Kings 10:23-25](/bible/1-kings/10#v23)**  *[[1:25:27](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=5127s)]*
+**[1 Kings 10:23-25](/bible/1-kings/10#v23)**  *[[1:26:12](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=5172s)]*
 
 > <sup>[23](/bible/1-kings/10#v23)</sup> So king Solomon exceeded all the kings of the earth for riches and for wisdom.
 >
@@ -275,7 +275,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - And they brought every man his present: Remember the scripture that said in the kingdom, the Gentile is going to bring us the riches? That's what this is talking about. In the kingdom, that's what we're going to do. They all going to pay tax to us. That's right. That's what he said: our gates shall never shut. We're gonna tax the whole earth. That's the same thing. This is when we was in our right mind. Oh, not today, though. Today we kill each other. It's okay, it's going to be a time all that's going to stop.
 
 
-**[1 Kings 11:1-6](/bible/1-kings/11#v1)**  *[[1:29:12](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=5352s)]*
+**[1 Kings 11:1-6](/bible/1-kings/11#v1)**  *[[1:29:36](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=5376s)]*
 
 > <sup>[1](/bible/1-kings/11#v1)</sup> But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites;
 
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - And Solomon did evil in the sight of the Lord: Solomon did evil. So Solomon break God's laws.
 
 
-**[Ecclesiastes 12:13-14](/bible/ecclesiastes/12#v13)**  *[[1:39:09](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=5949s)]*
+**[Ecclesiastes 12:13-14](/bible/ecclesiastes/12#v13)**  *[[1:40:06](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6006s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - For God shall bring every work into judgment: Solomon admitted. So Solomon repented. He catch himself. Brothers, I bring this class to show you we all gotta catch ourselves. Solomon, the greatest king, make mistake, but he admitted. We're all entitled to make mistake. But there is repentance. There is repentance. Always remember that, brothers, sisters.
 
 
-**[Mark 14:66-72](/bible/mark/14#v66)**  *[[1:41:34](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6094s)]*
+**[Mark 14:66-72](/bible/mark/14#v66)**  *[[1:42:29](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6149s)]*
 
 > <sup>[66](/bible/mark/14#v66)</sup> And as Peter was beneath in the palace, there cometh one of the maids of the high priest:
 >
@@ -340,14 +340,14 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - And when he thought thereon, he wept: So Peter denied Christ. Peter worked with Christ for three years. He saw all the miracles Christ do. He denied the Messiah. He denied Christ that he loved so much. He deny him because of fear. He feared what they was gonna do to him.
 
 
-**[John 21:17](/bible/john/21#v17)**  *[[1:45:58](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6358s)]*
+**[John 21:17](/bible/john/21#v17)**  *[[1:45:52](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6352s)]*
 
 > <sup>[17](/bible/john/21#v17)</sup> He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep.
 
 - Peter was grieved because he said unto him the third time: So Peter was mad. That's the third time. But Peter denied Christ. Peter was not a perfect man. All of us here, one way or the other, sometimes fear jump on us. But don't let your fear cause you to sin. That's the message. In other words, if you know you're afraid, don't go to camp. Wait until you build your spirit. Build your spirit up. Build yourself up with what? With the scriptures. David was a mighty man. These men, they have no fear.
 
 
-**[2 Peter 1:13-14](/bible/2-peter/1#v13)**  *[[1:48:30](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6510s)]*
+**[2 Peter 1:13-14](/bible/2-peter/1#v13)**  *[[1:48:41](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6521s)]*
 
 > <sup>[13](/bible/2-peter/1#v13)</sup> Yea, I think it meet, as long as I am in this tabernacle, to stir you up by putting you in remembrance;
 >
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - even as our Lord Jesus Christ hath shewed me: None of us here know the time we're going to check out. That's the message. You see war popping left and right, but what you're doing? You playing game. Now you're looking at what's going on with Russia and Ukraine. You're thinking that can never happen here in the United States, America got power. You lost your mind. You dumb Christians. Yes, America is Babylon the Great, and this place is going to get burned to the ground. That's the prophecy.
 
 
-**[Sirach 37:10-12](/bible/sirach/37#v10)**  *[[1:50:33](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6633s)]*
+**[Sirach 37:10-12](/bible/sirach/37#v10)**  *[[1:51:55](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=6715s)]*
 
 > <sup>[10](/bible/sirach/37#v10)</sup> Consult not with one that suspecteth thee: and hide thy counsel from such as envy thee.
 
@@ -375,7 +375,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - whose mind is according to thy mind: You know how you know that person mind's according to yours? Because of this. This is what bring us together. Only the Bible can bring black people, Hispanic people together. Nothing in the earth can. We know this is my brother, this is my sister. I cannot pick a gun, kill my own brother, because if I kill my brother, I kill myself. I cannot hit my wife, because she's the flesh of my flesh. The Bible can do that. There's no other book in the earth can do that. They spent billions of dollars to keep you from knowing what I just said: the unity of brotherhood. We must keep the unity of brotherhood no matter what, by any mean necessary.
 
 
-**[Sirach 32:19](/bible/sirach/32#v19)**  *[[1:59:24](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7164s)]*
+**[Sirach 32:19](/bible/sirach/32#v19)**  *[[2:00:06](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7206s)]*
 
 > <sup>[19](/bible/sirach/32#v19)</sup> Do nothing without advice; and when thou hast once done, repent not.
 
@@ -384,7 +384,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - and when thou hast once done, repent not: In other word, when you make a decision, stick by. That's what that's saying. But damn it, make one. Some of you are wishy-washy. Make a decision. That's what a leader do. Make a damn decision. And brothers, as leaders, everybody is not going to like you. If you in this for people to like you, you are in the wrong place. There's always going to be somebody against the decision you made. But if the decision is based on this, hell with them. That's what Bishop always say: your leaders should not pass decision based on emotion. A leader should not be emotional about everything. Emotion blocks your judgment. Lust block your judgment. Sin block your judgment. Some of you, you know what's going to block your judgment? Your wife, your children, your job, your emotion.
 
 
-**[Hebrews 3:13](/bible/hebrews/3#v13)**  *[[2:02:30](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7350s)]*
+**[Hebrews 3:13](/bible/hebrews/3#v13)**  *[[2:03:41](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7421s)]*
 
 > <sup>[13](/bible/hebrews/3#v13)</sup> But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.
 
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - lest any of you be hardened through the deceitfulness of sin: So you call me, you say, Deacon, I want to ask you a question. I have this situation, that situation. I give you a counsel. You went, you did the opposite. Why you call me in the first place anyway? That made no sense, if you wasn't gonna listen to what I said.
 
 
-**[Job 40:7](/bible/job/40#v7)**  *[[2:07:54](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7674s)]*
+**[Job 40:7](/bible/job/40#v7)**  *[[2:08:02](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7682s)]*
 
 > <sup>[7](/bible/job/40#v7)</sup> Gird up thy loins now like a man: I will demand of thee, and declare thou unto me.
 
@@ -402,7 +402,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - I will demand of thee, and declare thou unto me: How the hell are you going to build a nation if you're not a man? If your wife is disrespecting you, brother, I hate to tell you this, you're not a man. Your children disrespecting you, not a man. God wants you to become a man. You cannot make the kingdom of heaven if you're not a man. That's what God asks of you. What you're gonna do?
 
 
-**[1 Peter 1:13](/bible/1-peter/1#v13)**  *[[2:12:04](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7924s)]*
+**[1 Peter 1:13](/bible/1-peter/1#v13)**  *[[2:12:15](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=7935s)]*
 
 > <sup>[13](/bible/1-peter/1#v13)</sup> Wherefore gird up the loins of your mind, be sober, and hope to the end for the grace that is to be brought unto you at the revelation of Jesus Christ;
 
@@ -413,7 +413,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - and hope to the end for the grace that is to be brought unto you at the revelation of Jesus Christ: We're almost at the end. He's talking about the kingdom. You're not going to get the kingdom are you always drunk, you're always high. What the hell is wrong with you, brother? Repent and leave this thing behind. You really gonna lose the kingdom because you cannot stop smoking weed? You're gonna lose the kingdom for crack? You gotta be kidding me. Come on, bro. Come on, sis.
 
 
-**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[2:14:13](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8053s)]*
+**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[2:14:54](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8094s)]*
 
 > <sup>[25](/bible/hebrews/10#v25)</sup> Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.
 
@@ -422,7 +422,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - and so much the more, as ye see the day approaching: As you see that time, the end is coming. Brother, you're doing the good work. Thank you, sister, for the food. Sis, thank you, you did a good job in the kitchen. Strengthen each other's spirit. This is not the time to talk down on each other. This is the time to exhort each other. This is the time of unity. Some of you, you only come here on Saturday. We haven't heard from you all week. How is that possible? You on your way out. I'm telling you, you need that brother, that sister to strengthen you during the week. All of us dealing with some wickedness people in the world.
 
 
-**[Proverbs 12:7](/bible/proverbs/12#v7)**  *[[2:18:51](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8331s)]*
+**[Proverbs 12:7](/bible/proverbs/12#v7)**  *[[2:19:15](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8355s)]*
 
 > <sup>[7](/bible/proverbs/12#v7)</sup> The wicked are overthrown, and are not: but the house of the righteous shall stand.
 
@@ -431,7 +431,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - but the house of the righteous shall stand: Are you the righteous or are you the wicked? Which one you want to pick? You pick. That's what Moses said: God put life or death. Which one you're going to choose? The Bible says the righteous gonna stand in these last days. Brothers, let's be the righteous. Sisters, let's be the righteous. Let's stand together and fight against the evil that's going on in this world.
 
 
-**[Acts 8:3](/bible/acts/8#v3)**  *[[2:19:51](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8391s)]*
+**[Acts 8:3](/bible/acts/8#v3)**  *[[2:20:42](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8442s)]*
 
 > <sup>[3](/bible/acts/8#v3)</sup> As for Saul, he made havock of the church, entering into every house, and haling men and women committed them to prison.
 
@@ -440,9 +440,9 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 - committed them to prison: You hear that? Committed them to prison. And he was killing them. The high priest gave Paul a license to kill. But you already know what Paul did. Majority of the book in the New Testament was written by Paul. Paul become a mighty Benjamin in Israel, mighty men. You forgot Paul was a Pharisee. Paul know the law. Paul was taught by the best teacher in Israel. What his name? Gamaliel. But Paul at the end gave all that up for this.
 
 
-*[[2:25:20](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8720s)]* Brothers, sisters, in these last days, we as believers of Christ, examine ourselves. Are we ready for the second coming? Let's close with Leviticus 26. Leviticus 26 say the same thing, First Kings 8. This is what you call repentance. So if you're not ready, this is what your prayer should be like right here.
+*[[2:25:34](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8734s)]* Brothers, sisters, in these last days, we as believers of Christ, examine ourselves. Are we ready for the second coming? Let's close with Leviticus 26. Leviticus 26 say the same thing, First Kings 8. This is what you call repentance. So if you're not ready, this is what your prayer should be like right here.
 
-**[Leviticus 26:40-44](/bible/leviticus/26#v40)**  *[[2:25:20](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8720s)]*
+**[Leviticus 26:40-44](/bible/leviticus/26#v40)**  *[[2:26:27](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=8787s)]*
 
 > <sup>[40](/bible/leviticus/26#v40)</sup> If they shall confess their iniquity, and the iniquity of their fathers, with their trespass which they trespassed against me, and that also they have walked contrary unto me;
 
@@ -479,7 +479,7 @@ tags: ["IUIC in the ClassRoom", "anger", "justice", "repentance", "sabbath", "wo
 
 ## In Closing
 
-*[[2:32:41](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=9161s)]* Brothers and sisters, with that, happy Sabbath. Never give up. Never give up. Never give up. Happy Sabbath, brothers, sisters. We love you. Shalom.
+*[[2:33:27](https://www.youtube.com/watch?v=NSWBrjwHA1c&t=9207s)]* Brothers and sisters, with that, happy Sabbath. Never give up. Never give up. Never give up. Happy Sabbath, brothers, sisters. We love you. Shalom.
 
 ---
 

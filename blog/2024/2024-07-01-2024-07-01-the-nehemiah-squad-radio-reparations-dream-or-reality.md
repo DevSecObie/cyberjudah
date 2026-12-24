@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "money", "reparations", "the-americas"]
 
 <div class="reading">
 
-Reading from An article on African-American railroad workers  *[[21:27](https://www.youtube.com/watch?v=DO6KijJECVI&t=1287s)]*
+Reading from An article on African-American railroad workers  *[[21:44](https://www.youtube.com/watch?v=DO6KijJECVI&t=1304s)]*
 
 > Prior to the Civil War nearly every railroad in the American South was built using slave labor. During the Civil War, 1861 to 65, US military railroads employed thousands of African Americans in a strategically important effort of moving men and materials, enabling the North to achieve victory.
 
@@ -35,7 +35,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 </div>
 
 
-**[Isaiah 60:10-12](/bible/isaiah/60#v10)**  *[[37:42](https://www.youtube.com/watch?v=DO6KijJECVI&t=2262s)]*
+**[Isaiah 60:10-12](/bible/isaiah/60#v10)**  *[[38:33](https://www.youtube.com/watch?v=DO6KijJECVI&t=2313s)]*
 
 - When our people left Egypt we didn't leave empty-handed, and in prophecy it's going to be the same thing again. For them to turn over all the money would make us equal to them, and that's something they're not going to allow to happen.
 
@@ -52,7 +52,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 > <sup>[12](/bible/isaiah/60#v12)</sup> For the nation and kingdom that will not serve thee shall perish; yea, those nations shall be utterly wasted.
 
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[47:09](https://www.youtube.com/watch?v=DO6KijJECVI&t=2829s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[47:58](https://www.youtube.com/watch?v=DO6KijJECVI&t=2878s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -63,7 +63,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - None saith restore. And the fact that ending slavery in the prisons actually has to be voted on: they've got our people destroyed.
 
 
-**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[56:28](https://www.youtube.com/watch?v=DO6KijJECVI&t=3388s)]*
+**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[57:22](https://www.youtube.com/watch?v=DO6KijJECVI&t=3442s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -82,7 +82,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - We are the hidden ones because they stole our nationality from us. Let us cut them off from being a nation: when you take a man's nationality, culture, language and land, he has nothing left. That's why they call you black, because they took everything away from you. We've got to get our nationality back first, and then everything will work.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:00:08](https://www.youtube.com/watch?v=DO6KijJECVI&t=3608s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:00:27](https://www.youtube.com/watch?v=DO6KijJECVI&t=3627s)]*
 
 - Woe means destruction to them that devise sin, a particular people: they wake up every day thinking about new ways to keep us in that sin.
 
@@ -97,7 +97,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - They oppress a man and his heritage: that's why we don't know who we are, African American, black, Afro-American. Without our nationality, once we get this money we won't be able to move like a unit, and what stops a realtor from raising the houses to $3 million?
 
 
-**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[1:02:52](https://www.youtube.com/watch?v=DO6KijJECVI&t=3772s)]*
+**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[1:03:32](https://www.youtube.com/watch?v=DO6KijJECVI&t=3812s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/2#v10)</sup> Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient gray hairs of the aged.
 >
@@ -119,7 +119,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - In the early 1900s into 1921 we had Black Wall Street in Tulsa, and about a hundred more like it, and they all got blown to smithereens, because when we work together things happen. That's why we have to come back as the Israelites.
 
 
-**[Jeremiah 29:5-6](/bible/jeremiah/29#v5)**  *[[1:23:37](https://www.youtube.com/watch?v=DO6KijJECVI&t=5017s)]*
+**[Jeremiah 29:5-6](/bible/jeremiah/29#v5)**  *[[1:23:58](https://www.youtube.com/watch?v=DO6KijJECVI&t=5038s)]*
 
 > <sup>[5](/bible/jeremiah/29#v5)</sup> Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them;
 >
@@ -128,7 +128,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - Day one I'm putting my money into my people, my nation, building my people back from the ground up and making my community great again.
 
 
-**[Jeremiah 29:28](/bible/jeremiah/29#v28)**  *[[1:24:30](https://www.youtube.com/watch?v=DO6KijJECVI&t=5070s)]*
+**[Jeremiah 29:28](/bible/jeremiah/29#v28)**  *[[1:24:53](https://www.youtube.com/watch?v=DO6KijJECVI&t=5093s)]*
 
 > <sup>[28](/bible/jeremiah/29#v28)</sup> For therefore he sent unto us in Babylon, saying, This captivity is long: build ye houses, and dwell in them; and plant gardens, and eat the fruit of them.
 
@@ -139,7 +139,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - The Negro Leagues beat the major leagues about two out of three games for some fifty years, so they took one player here and one there until the Negro Leagues were broken down and the black owners had no power. When we're separate we're stronger; the Lord said to separate yourself.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:36:09](https://www.youtube.com/watch?v=DO6KijJECVI&t=5769s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:37:14](https://www.youtube.com/watch?v=DO6KijJECVI&t=5834s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -152,14 +152,14 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - Out of billions of people the Most High God chose only one nation, and that's us. If we looked at each other as above all people on the face of the earth, black-on-black crime would dissolve.
 
 
-**[Philippians 2:2](/bible/philippians/2#v2)**  *[[1:37:35](https://www.youtube.com/watch?v=DO6KijJECVI&t=5855s)]*
+**[Philippians 2:2](/bible/philippians/2#v2)**  *[[1:38:19](https://www.youtube.com/watch?v=DO6KijJECVI&t=5899s)]*
 
 > <sup>[2](/bible/philippians/2#v2)</sup> Fulfil ye my joy, that ye be likeminded, having the same love, being of one accord, of one mind.
 
 - This is the Lord's joy that we're trying to fulfill: likeminded, the same love, one accord. If we're not on one accord, when we hit our peak it's all going to come crumbling down.
 
 
-**[Joel 3:2-8](/bible/joel/3#v2)**  *[[1:42:39](https://www.youtube.com/watch?v=DO6KijJECVI&t=6159s)]*
+**[Joel 3:2-8](/bible/joel/3#v2)**  *[[1:43:21](https://www.youtube.com/watch?v=DO6KijJECVI&t=6201s)]*
 
 > <sup>[2](/bible/joel/3#v2)</sup> I will also gather all nations, and will bring them down into the valley of Jehoshaphat, and will plead with them there for my people and for my heritage Israel, whom they have scattered among the nations, and parted my land.
 >
@@ -186,7 +186,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - The children of Judah and of Jerusalem are the twelve tribes. Sold unto the Grecians, removed far from their border, and I will raise them out of the place whither ye have sold them: that's why the Israelites are coming together now. I will return your recompense upon your own head: that's the reparations we're waiting for.
 
 
-**[Ezekiel 35:8-10](/bible/ezekiel/35#v8)**  *[[1:44:37](https://www.youtube.com/watch?v=DO6KijJECVI&t=6277s)]*
+**[Ezekiel 35:8-10](/bible/ezekiel/35#v8)**  *[[1:45:03](https://www.youtube.com/watch?v=DO6KijJECVI&t=6303s)]*
 
 > <sup>[8](/bible/ezekiel/35#v8)</sup> And I will fill his mountains with his slain men: in thy hills, and in thy valleys, and in all thy rivers, shall they fall that are slain with the sword.
 >
@@ -201,7 +201,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - Vengeance is mine, saith the Lord. We're not going to go out there and do anything; we hold on and wait for him.
 
 
-**[Deuteronomy 8:13-14](/bible/deuteronomy/8#v13)**  *[[1:52:02](https://www.youtube.com/watch?v=DO6KijJECVI&t=6722s)]*
+**[Deuteronomy 8:13-14](/bible/deuteronomy/8#v13)**  *[[1:52:21](https://www.youtube.com/watch?v=DO6KijJECVI&t=6741s)]*
 
 > <sup>[13](/bible/deuteronomy/8#v13)</sup> And when thy herds and thy flocks multiply, and thy silver and thy gold is multiplied, and all that thou hast is multiplied;
 >
@@ -212,7 +212,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - You've got to find the Lord before you get reparations. When we've got what we want and we're living it up, we always forget about the Lord, and he'll put a hole in your pocket.
 
 
-**[Psalms 58:3-6](/bible/psalms/58#v3)**  *[[1:53:42](https://www.youtube.com/watch?v=DO6KijJECVI&t=6822s)]*
+**[Psalms 58:3-6](/bible/psalms/58#v3)**  *[[1:53:57](https://www.youtube.com/watch?v=DO6KijJECVI&t=6837s)]*
 
 - If this entity of people had a conscience this thing might work, but God knows what he made: they go astray as soon as they be born, speaking lies.
 
@@ -231,7 +231,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 > <sup>[6](/bible/psalms/58#v6)</sup> Break their teeth, O God, in their mouth: break out the great teeth of the young lions, O Lord.
 
 
-**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[1:56:08](https://www.youtube.com/watch?v=DO6KijJECVI&t=6968s)]*
+**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[1:56:59](https://www.youtube.com/watch?v=DO6KijJECVI&t=7019s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 >
@@ -244,7 +244,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - He buys one grape from you and says by our laws we now own the entire land; you didn't read the fine print. In the Caribbean he spoke to them in Spanish, and when they didn't do it he killed them and chopped off hands. We can't trust this man.
 
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:59:02](https://www.youtube.com/watch?v=DO6KijJECVI&t=7142s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:59:39](https://www.youtube.com/watch?v=DO6KijJECVI&t=7179s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -253,7 +253,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - We're not going to rise to the top and share the top with the enemy. The head man right now is Edom: the salvation of the righteous and the destruction of the enemies. That's the faith and patience of the saints.
 
 
-**[2 Esdras 6:54-55](/bible/2-esdras/6#v54)**  *[[2:01:03](https://www.youtube.com/watch?v=DO6KijJECVI&t=7263s)]*
+**[2 Esdras 6:54-55](/bible/2-esdras/6#v54)**  *[[2:01:29](https://www.youtube.com/watch?v=DO6KijJECVI&t=7289s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 >
@@ -262,7 +262,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - The whole world belongs to us: God made the world for our sakes. For this man to give back what he owes, he has to give back everything and move back to the Caucasus Mountains of Georgia and Russia. That's not happening.
 
 
-**[Revelation 11:1-2](/bible/revelation/11#v1)**  *[[2:02:37](https://www.youtube.com/watch?v=DO6KijJECVI&t=7357s)]*
+**[Revelation 11:1-2](/bible/revelation/11#v1)**  *[[2:02:45](https://www.youtube.com/watch?v=DO6KijJECVI&t=7365s)]*
 
 > <sup>[1](/bible/revelation/11#v1)</sup> And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein.
 >
@@ -273,7 +273,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 - The 144,000 ruling the world: it sounds crazy, but we believe it because we've seen everything else unfolding in front of our eyes.
 
 
-**[Nehemiah 13:21](/bible/nehemiah/13#v21)**  *[[2:03:19](https://www.youtube.com/watch?v=DO6KijJECVI&t=7399s)]*
+**[Nehemiah 13:21](/bible/nehemiah/13#v21)**  *[[2:04:03](https://www.youtube.com/watch?v=DO6KijJECVI&t=7443s)]*
 
 > <sup>[21](/bible/nehemiah/13#v21)</sup> Then I testified against them, and said unto them, Why lodge ye about the wall? if ye do so again, I will lay hands on you. From that time forth came they no more on the sabbath.
 
@@ -293,7 +293,7 @@ Reading from An article on African-American railroad workers  *[[21:27](https://
 
 ## In Closing
 
-*[[1:59:43](https://www.youtube.com/watch?v=DO6KijJECVI&t=7183s)]* The Lord said that's not the way we're going to get it. In order for us to come up, somebody has got to go, and the head man right now is Edom: so of thy people was accepted both the salvation of the righteous and the destruction of the enemies. That's the faith and patience of the saints. The whole world belongs to us; God made the world for our sakes.
+*[[2:04:03](https://www.youtube.com/watch?v=DO6KijJECVI&t=7443s)]* The Lord said that's not the way we're going to get it. In order for us to come up, somebody has got to go, and the head man right now is Edom: so of thy people was accepted both the salvation of the righteous and the destruction of the enemies. That's the faith and patience of the saints. The whole world belongs to us; God made the world for our sakes.
 
 ## Announcements & References
 

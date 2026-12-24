@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "the-word", "women
 
 ## Introduction
 
-*[[10:29](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=629s)]* Shalom family, Most High Christ bless you all. Happy Sabbath. For those listening online, Most High Christ bless you all too, happy Sabbath. Today's class is entitled Proverbs 31 or 31 Problems, what's called the Marriage Matrix Reloaded. Either they're about to experience Proverbs 31, or they're about to get 31 problems. Deacon, you said something in your prayer that struck me, about the word of healing, and I wasn't going to start here, but being that you said it, it struck me on a chord. Let's find out if we love God.
+*[[11:28](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=688s)]* Shalom family, Most High Christ bless you all. Happy Sabbath. For those listening online, Most High Christ bless you all too, happy Sabbath. Today's class is entitled Proverbs 31 or 31 Problems, what's called the Marriage Matrix Reloaded. Either they're about to experience Proverbs 31, or they're about to get 31 problems. Deacon, you said something in your prayer that struck me, about the word of healing, and I wasn't going to start here, but being that you said it, it struck me on a chord. Let's find out if we love God.
 
 ## Scriptures Opened
 
-**[Matthew 11:5-6](/bible/matthew/11#v5)**  *[[12:13](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=733s)]*
+**[Matthew 11:5-6](/bible/matthew/11#v5)**  *[[12:46](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=766s)]*
 
 > <sup>[5](/bible/matthew/11#v5)</sup> The blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, the dead are raised up, and the poor have the gospel preached to them.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "the-word", "women
 - And blessed is he, whosoever shall not be offended in me: So when these classes come out, I'm directing to you sisters right now, because the class is going to be talking to you. If you find in your spirit, and this is for you to reconcile within yourselves, when you hear the word of God come out, if it in any way irritates you, oh, you got a problem with God. You cannot be offended. And you brothers too, we cannot be offended when these scriptures come out. They're there to heal us.
 
 
-**[Psalms 119:164-168](/bible/psalms/119#v164)**  *[[13:18](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=798s)]*
+**[Psalms 119:164-168](/bible/psalms/119#v164)**  *[[14:14](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=854s)]*
 
 > <sup>[164](/bible/psalms/119#v164)</sup> Seven times a day do I praise thee because of thy righteous judgments.
 
@@ -57,21 +57,21 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "the-word", "women
 - for all my ways are before thee: Look what he says: for all my ways is before thee. What is he asking the Lord to look at? Look at his integrity, or her integrity. Lord, you know all my ways are before you, you know I love you. Why? Because I'm not offended in what comes out. Many people get offended in the word of God, and then you see who you're dealing with.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[17:58](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1078s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[19:06](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1146s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
 - Marriage is honourable in all: This is the go-to scripture. Many times we establish our foundation in marriage based on this scripture.
 
 
-**[Hebrews 13:1](/bible/hebrews/13#v1)**  *[[18:58](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1138s)]*
+**[Hebrews 13:1](/bible/hebrews/13#v1)**  *[[19:25](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1165s)]*
 
 > <sup>[1](/bible/hebrews/13#v1)</sup> Let brotherly love continue.
 
 - Let brotherly love continue: So look what it says: let brotherly love continue, and in the same chapter we jump down to marriage. Why am I connecting those dots, brotherly love and marriage?
 
 
-**[1 Peter 3:8](/bible/1-peter/3#v8)**  *[[20:01](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1201s)]*
+**[1 Peter 3:8](/bible/1-peter/3#v8)**  *[[20:46](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1246s)]*
 
 > <sup>[8](/bible/1-peter/3#v8)</sup> Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous:
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "the-word", "women
 - love as brethren: The love of brethren: we brothers that hang out with each other, spend time together because they genuinely care for each other. It's saying, woman, you better get his love that way, that he just likes to be around you, just because. You understand that? So you women, your mind after his mind. You got to find, and we will go through the scriptures, the way that you move yourself in accordance to how he's moving, that he just wants to be around you, and it just ain't because of sex. He likes to kick it with you.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[22:56](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1376s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[23:14](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1394s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "the-word", "women
 
 <div class="reading">
 
-Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1432s)]*
+Reading from Dictionary: honorable  *[[23:50](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1430s)]*
 
 > Bringing or worthy of honor.
 
@@ -98,7 +98,7 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 </div>
 
 
-**[1 Corinthians 6:16-20](/bible/1-corinthians/6#v16)**  *[[24:59](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1499s)]*
+**[1 Corinthians 6:16-20](/bible/1-corinthians/6#v16)**  *[[25:31](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1531s)]*
 
 > <sup>[16](/bible/1-corinthians/6#v16)</sup> What? know ye not that he which is joined to an harlot is one body? for two, saith he, shall be one flesh.
 
@@ -121,7 +121,7 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 - therefore glorify God in your body, and in your spirit: You glorify God in your body. What do you mean, in your body? In your actions you're going to glorify God. And in your spirit, with your mind. So the way you think, the way you behave is going to be to glorify God.
 
 
-**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[31:10](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1870s)]*
+**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[31:22](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1882s)]*
 
 > <sup>[1](/bible/1-corinthians/7#v1)</sup> Now concerning the things whereof ye wrote unto me: It is good for a man not to touch a woman.
 
@@ -134,7 +134,7 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 - Nevertheless, to avoid fornication, let every man have his own wife: He said nevertheless, even though it ain't good to have him, but boy, we need him. And for us married men, we know exactly what that scripture mean.
 
 
-**[Matthew 19:7-11](/bible/matthew/19#v7)**  *[[33:19](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=1999s)]*
+**[Matthew 19:7-11](/bible/matthew/19#v7)**  *[[34:02](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2042s)]*
 
 > <sup>[7](/bible/matthew/19#v7)</sup> They say unto him, Why did Moses then command to give a writing of divorcement, and to put her away?
 
@@ -157,16 +157,16 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 - All men cannot receive this saying, save they to whom it is given: He said, yeah, yeah, yeah, but all men, you don't have that self restraint. That's a gift from God. When you can live a life without having the need of a woman sexually, you are special. I haven't met the man yet personally. If you're here, let me touch the hem of your garment.
 
 
-**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[37:57](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2277s)]*
+**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[38:44](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2324s)]*
 
 > <sup>[2](/bible/1-corinthians/7#v2)</sup> Nevertheless, to avoid fornication, let every man have his own wife, and let every woman have her own husband.
 
 - and let every woman have her own husband: So he came back and said nevertheless, let every man have his own wife, and every woman her own husband. That multiple wife stuff, that's ridiculous. That's another dumb doctrine. You got brothers with multiple wives right now, and is begging online for help financially.
 
 
-*[[40:45](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2445s)]* Sisters, put some value to that stuff, please. Value yourselves. And men too, you value yourself too.
+*[[40:47](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2447s)]* Sisters, put some value to that stuff, please. Value yourselves. And men too, you value yourself too.
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[41:49](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2509s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[42:13](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2533s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -175,7 +175,7 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 - I will make him an help meet for him: God said out of all the creations on the earth, I chose you men, and I'm gonna give you a woman for you, and you're the woman that was chosen to be for the sons of God. That's no honor, to be called the wife of so-and-so and such-and-such that's out here laboring? I'm trying to get you to process this in your mind, that you are the wives, daughters, sisters of the sons of God. That in itself is prestige. You was made to be a help meet, right for him.
 
 
-**[1 Corinthians 7:27](/bible/1-corinthians/7#v27)**  *[[43:52](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2632s)]*
+**[1 Corinthians 7:27](/bible/1-corinthians/7#v27)**  *[[44:15](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2655s)]*
 
 > <sup>[27](/bible/1-corinthians/7#v27)</sup> Art thou bound unto a wife? seek not to be loosed. Art thou loosed from a wife? seek not a wife.
 
@@ -184,21 +184,21 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 - Art thou loosed from a wife? seek not a wife: Why is Paul giving that instruction? If you don't have one, don't seek one. Why?
 
 
-**[1 Corinthians 7:35](/bible/1-corinthians/7#v35)**  *[[44:51](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2691s)]*
+**[1 Corinthians 7:35](/bible/1-corinthians/7#v35)**  *[[45:20](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2720s)]*
 
 > <sup>[35](/bible/1-corinthians/7#v35)</sup> And this I speak for your own profit; not that I may cast a snare upon you, but for that which is comely, and that ye may attend upon the Lord without distraction.
 
 - that ye may attend upon the Lord without distraction: We don't get out of here until we raise up 144,000 men. Our concern is doing the job that we were hired to do. Doesn't mean that we don't love the woman. That's not what I'm saying. What I'm saying, our focus first and foremost is loving God and doing what he told us to do, and in that it's going to trickle down on how we deal with them. But the point was to serve the Lord without distraction.
 
 
-**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[46:06](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2766s)]*
+**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[46:18](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2778s)]*
 
 > <sup>[28](/bible/1-corinthians/7#v28)</sup> But and if thou marry, thou hast not sinned; and if a virgin marry, she hath not sinned. Nevertheless such shall have trouble in the flesh: but I spare you.
 
 - Nevertheless such shall have trouble in the flesh: He says, but know for certainly you're going to have trouble in the flesh. Why? And the two shall be one flesh. You think it just happens, you get married? No, that's not how it works. That's when the work begins, when your minds have to be in sync. Becoming one flesh is not an overnight thing.
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[48:09](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2889s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[48:33](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=2913s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 >
@@ -207,21 +207,21 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 - Neither was the man created for the woman; but the woman for the man: Sisters, you better wrap that around your mind. And for you simp brothers, you better wrap that around your mind. Man was not created for the woman, but woman was created for the man. Why did Paul have to tell the church of Corinth that? Because the women wouldn't shut up. They were running it, and a lot of these men sat back and let the women run the show. You brothers understand that? That's why it says a silent and loving wife is a gift from God.
 
 
-**[1 Corinthians 7:37](/bible/1-corinthians/7#v37)**  *[[50:34](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3034s)]*
+**[1 Corinthians 7:37](/bible/1-corinthians/7#v37)**  *[[51:26](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3086s)]*
 
 > <sup>[37](/bible/1-corinthians/7#v37)</sup> Nevertheless he that standeth stedfast in his heart, having no necessity, but hath power over his own will, and hath so decreed in his heart that he will keep his virgin, doeth well.
 
 - he that standeth stedfast in his heart, having no necessity: So do you understand what it's saying there? That if you get betrothed to your virgin, you're betrothed in a relationship and you don't sleep with her, she can grow old past the age of her reproduction, and you did not sin. That's let you know the woman was made for the man. But if needs be, you get that feeling now and you want to have sex, it says take her. The woman was made for the man. She was made for him.
 
 
-**[1 Corinthians 7:38](/bible/1-corinthians/7#v38)**  *[[53:39](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3219s)]*
+**[1 Corinthians 7:38](/bible/1-corinthians/7#v38)**  *[[53:36](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3216s)]*
 
 > <sup>[38](/bible/1-corinthians/7#v38)</sup> So then he that giveth her in marriage doeth well; but he that giveth her not in marriage doeth better.
 
 - but he that giveth her not in marriage doeth better: But the ones that don't sleep with her, you do it better. You understand how serious this is? So now for the ones that you do take, that you do sleep with, that you take on, it is a privilege for her to serve you. Her mind, your sister should be working from that mind: it's a privilege to serve this man.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[53:39](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3219s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[54:42](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3282s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -230,7 +230,7 @@ Reading from Dictionary: honorable  *[[23:52](https://www.youtube.com/watch?v=3_
 
 <div class="reading">
 
-Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3290s)]*
+Reading from Dictionary: desire  *[[54:42](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3282s)]*
 
 > A strong feeling of wanting to have something or wishing for something.
 >
@@ -241,7 +241,7 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 </div>
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[54:50](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3290s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[54:42](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3282s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -254,7 +254,7 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - and he shall rule over thee: Whatever his wants are becomes your desire. You can't see nothing else but to please this man. Rhetorical, women: how many of you women feel like that? Think about that. God wants you women in subjection. He want that. It has to be a burning desire in you to please that man.
 
 
-**[Sirach 7:26](/bible/sirach/7#v26)**  *[[56:39](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3399s)]*
+**[Sirach 7:26](/bible/sirach/7#v26)**  *[[57:35](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3455s)]*
 
 > <sup>[26](/bible/sirach/7#v26)</sup> Hast thou a wife after thy mind? forsake her not: but give not thyself over to a light woman.
 
@@ -263,7 +263,7 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - but give not thyself over to a light woman: What is it telling you there? If you got a wife after your mind, don't leave her for some stupid broad. But if you don't have a wife after your mind, it's time to forsake her, meaning she's not moving like you're moving. Let's see how you're supposed to be moving now.
 
 
-**[Tobit 4:5](/bible/tobit/4#v5)**  *[[58:56](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3536s)]*
+**[Tobit 4:5](/bible/tobit/4#v5)**  *[[59:23](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3563s)]*
 
 > <sup>[5](/bible/tobit/4#v5)</sup> My son, be mindful of the Lord our God all thy days, and let not thy will be set to sin, or to transgress his commandments: do uprightly all thy life long, and follow not the ways of unrighteousness.
 
@@ -272,14 +272,14 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - and let not thy will be set to sin, or to transgress his commandments: So your mind is supposed to be after the Lord, and her mind after your mind. So if your mind is after the Lord and her mind ain't after the Lord, is there going to be peace in the house? It's not going to work. So for us as men, we got to have that example. Our mind got to be right. You can't demand something if you're not putting it out. First Peter chapter three tells you that you still have to be right.
 
 
-**[2 Samuel 6:16](/bible/2-samuel/6#v16)**  *[[1:01:27](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3687s)]*
+**[2 Samuel 6:16](/bible/2-samuel/6#v16)**  *[[1:01:30](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3690s)]*
 
 > <sup>[16](/bible/2-samuel/6#v16)</sup> And as the ark of the Lord came into the city of David, Michal Saul’s daughter looked through a window, and saw king David leaping and dancing before the Lord; and she despised him in her heart.
 
 - and she despised him in her heart: What does the word despise mean? She hated him. He's leaping and dancing to his Lord. His mind was after what? The Lord. And he was dancing, praising, but in her heart she despised him. She hated him. Damn, how can you hate this man? The man is for the Lord.
 
 
-**[2 Samuel 6:20](/bible/2-samuel/6#v20)**  *[[1:02:15](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3735s)]*
+**[2 Samuel 6:20](/bible/2-samuel/6#v20)**  *[[1:02:39](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3759s)]*
 
 > <sup>[20](/bible/2-samuel/6#v20)</sup> Then David returned to bless his household. And Michal the daughter of Saul came out to meet David, and said, How glorious was the king of Israel to day, who uncovered himself to day in the eyes of the handmaids of his servants, as one of the vain fellows shamelessly uncovereth himself!
 
@@ -288,9 +288,9 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - How glorious was the king of Israel to day, who uncovered himself to day in the eyes of the handmaids: Imagine you coming home and that's what you're coming home to. You walking in, it's a good day, things was good, and there's not words of comfort to greet you.
 
 
-*[[1:03:04](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3784s)]* If you do this, sisters, I guarantee you get your nails done: when you know your husband's coming home, you greet him at the door. If you greet him at the door and say shalom my lord, and really mean it. Shalom my lord. How was your day? I pray to God, and you gotta mean it, I pray to God that you made home safe. Praise God it brought home my lord to me. Are you hungry? Do you want me to leave you alone? You want me quiet? And that's what the elder sister is supposed to be teaching a younger woman, but I guess I'll just teach myself.
+*[[1:03:30](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=3810s)]* If you do this, sisters, I guarantee you get your nails done: when you know your husband's coming home, you greet him at the door. If you greet him at the door and say shalom my lord, and really mean it. Shalom my lord. How was your day? I pray to God, and you gotta mean it, I pray to God that you made home safe. Praise God it brought home my lord to me. Are you hungry? Do you want me to leave you alone? You want me quiet? And that's what the elder sister is supposed to be teaching a younger woman, but I guess I'll just teach myself.
 
-**[2 Samuel 6:21-23](/bible/2-samuel/6#v21)**  *[[1:08:19](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4099s)]*
+**[2 Samuel 6:21-23](/bible/2-samuel/6#v21)**  *[[1:09:03](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4143s)]*
 
 > <sup>[21](/bible/2-samuel/6#v21)</sup> And David said unto Michal, It was before the Lord, which chose me before thy father, and before all his house, to appoint me ruler over the people of the Lord, over Israel: therefore will I play before the Lord.
 
@@ -303,7 +303,7 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - Therefore Michal the daughter of Saul had no child unto the day of her death: He abandoned her. Sit her right there, sit up in that corner right there. Damn, she married to the king, David, and she didn't know how to operate. How about you just smile at the door, happy to see him, praise God? Now you go run your big mouth, got yourself put in the box.
 
 
-**[1 Samuel 18:20-21](/bible/1-samuel/18#v20)**  *[[1:11:46](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4306s)]*
+**[1 Samuel 18:20-21](/bible/1-samuel/18#v20)**  *[[1:11:54](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4314s)]*
 
 > <sup>[20](/bible/1-samuel/18#v20)</sup> And Michal Saul’s daughter loved David: and they told Saul, and the thing pleased him.
 
@@ -316,14 +316,14 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - and that the hand of the Philistines may be against him: But it says that the hand of the Philistines might be against him. She's going to be such a problem to him, it's going to cause his enemies to have the upper hand. That's what he was hoping. Damn, some of you women, man, y'all be trying to give your husband over to the enemy, trying to get these dudes locked up.
 
 
-**[Sirach 36:23](/bible/sirach/36#v23)**  *[[1:14:43](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4483s)]*
+**[Sirach 36:23](/bible/sirach/36#v23)**  *[[1:15:47](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4547s)]*
 
 > <sup>[23](/bible/sirach/36#v23)</sup> If there be kindness, meekness, and comfort, in her tongue, then is not her husband like other men.
 
 - then is not her husband like other men: Might be a hard pill to swallow, but either you're going to be a Proverbs 31 woman or you're going to bring 31 problems. I just get, then is not her husband like other men. That's what I get out of it. That means all of us got a wife that ain't like that. There's one woman out there that's special. Damn, all of us got the regular ones, the other ones. This one got something nice. Damn, ain't that a punch in the mouth to women?
 
 
-**[Proverbs 31:3](/bible/proverbs/31#v3)**  *[[1:17:59](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4679s)]*
+**[Proverbs 31:3](/bible/proverbs/31#v3)**  *[[1:18:38](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4718s)]*
 
 > <sup>[3](/bible/proverbs/31#v3)</sup> Give not thy strength unto women, nor thy ways to that which destroyeth kings.
 
@@ -337,21 +337,21 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - In all thy works keep to thyself the preeminence; leave not a stain in thine honour: You understand that? You leave a stain in your honor when you don't keep to yourself the preeminence. That was the instruction that a mother was giving her son. She's like, son, don't have no woman rule you. That's what the elder woman is supposed to be teaching their sons. You're a son of God, don't have no woman ruling you.
 
 
-**[Sirach 33:19](/bible/sirach/33#v19)**  *[[1:20:12](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4812s)]*
+**[Sirach 33:19](/bible/sirach/33#v19)**  *[[1:19:17](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4757s)]*
 
 > <sup>[19](/bible/sirach/33#v19)</sup> Give not thy son and wife, thy brother and friend, power over thee while thou livest, and give not thy goods to another: lest it repent thee, and thou intreat for the same again.
 
 - Give not thy son and wife, thy brother and friend, power over thee: I'm gonna tell you, the greatest of Jezebels are not the ones that rule their husbands. Is the ones that rule their husbands and their husbands don't even realize they're being ruled by them. They got you so programmed, they ruling you, you don't even realize they're ruling you, they're moving you. That's how good the finesse game is.
 
 
-**[1 Kings 21:4](/bible/1-kings/21#v4)**  *[[1:21:04](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4864s)]*
+**[1 Kings 21:4](/bible/1-kings/21#v4)**  *[[1:22:44](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=4964s)]*
 
 > <sup>[4](/bible/1-kings/21#v4)</sup> And Ahab came into his house heavy and displeased because of the word which Naboth the Jezreelite had spoken to him: for he had said, I will not give thee the inheritance of my fathers. And he laid him down upon his bed, and turned away his face, and would eat no bread.
 
 - And Ahab came into his house heavy and displeased: Here we go, an overly emotional man. He told him, listen, I can't give it to you, I can't sell to you, because I'll be disobeying God. This is my inheritance. And he came home and he was pouting. Then you come home emotional, I couldn't get what I want, like a big baby crying. He's a king.
 
 
-**[1 Kings 21:7](/bible/1-kings/21#v7)**  *[[1:24:50](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5090s)]*
+**[1 Kings 21:7](/bible/1-kings/21#v7)**  *[[1:24:47](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5087s)]*
 
 > <sup>[7](/bible/1-kings/21#v7)</sup> And Jezebel his wife said unto him, Dost thou now govern the kingdom of Israel? arise, and eat bread, and let thine heart be merry: I will give thee the vineyard of Naboth the Jezreelite.
 
@@ -360,14 +360,14 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - I will give thee the vineyard of Naboth the Jezreelite: Gosh, what a smack in the face. She said rise and eat, I got this, I got this, negro. Eat, get some supper.
 
 
-**[1 Kings 21:25](/bible/1-kings/21#v25)**  *[[1:25:52](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5152s)]*
+**[1 Kings 21:25](/bible/1-kings/21#v25)**  *[[1:26:11](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5171s)]*
 
 > <sup>[25](/bible/1-kings/21#v25)</sup> But there was none like unto Ahab, which did sell himself to work wickedness in the sight of the Lord, whom Jezebel his wife stirred up.
 
 - whom Jezebel his wife stirred up: His wife stirred him up, had him worked up into a frenzy. She had control of his thoughts, his mind, moved him the way she wanted to move. And why? She saw weakness in him. She said now, you know what, I'm in control, don't worry, I got this, and stirred up his spirit, moved him.
 
 
-**[Judges 16:16-18](/bible/judges/16#v16)**  *[[1:26:58](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5218s)]*
+**[Judges 16:16-18](/bible/judges/16#v16)**  *[[1:27:16](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5236s)]*
 
 > <sup>[16](/bible/judges/16#v16)</sup> And it came to pass, when she pressed him daily with her words, and urged him, so that his soul was vexed unto death;
 
@@ -390,7 +390,7 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 - Then the lords of the Philistines came up unto her: The nagging and complaining, you leave us vulnerable for our enemies. We go out there and we deal with the world every single day, and we come home, and what do we get? We want peace. We want you pliable. We want you comforting. That's what we want. We don't want to hear nagging and complaining. We're like, damn, you weaken us. We come home to get recharged to go back out there. And it's in your best interest to make sure we're fully charged, that we can combat the world.
 
 
-**[Proverbs 9:13](/bible/proverbs/9#v13)**  *[[1:32:12](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5532s)]*
+**[Proverbs 9:13](/bible/proverbs/9#v13)**  *[[1:32:29](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5549s)]*
 
 > <sup>[13](/bible/proverbs/9#v13)</sup> A foolish woman is clamorous: she is simple, and knoweth nothing.
 
@@ -399,7 +399,7 @@ Reading from Dictionary: desire  *[[54:50](https://www.youtube.com/watch?v=3_cQ-
 
 <div class="reading">
 
-Reading from Dictionary: clamorous  *[[1:32:12](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5532s)]*
+Reading from Dictionary: clamorous  *[[1:32:51](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5571s)]*
 
 > Making a loud and confused noise.
 >
@@ -417,7 +417,7 @@ Reading from Dictionary: clamorous  *[[1:32:12](https://www.youtube.com/watch?v=
 - she is simple, and knoweth nothing: It says she's an idiot. What it means: she doesn't know, she has not learned yet how to work her man. You don't work him by being clamorous. That's not how it works. You're not going to receive the desired results that you're looking for. In that, you're destroying him and destroying your relationship.
 
 
-**[Sirach 26:13](/bible/sirach/26#v13)**  *[[1:33:19](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5599s)]*
+**[Sirach 26:13](/bible/sirach/26#v13)**  *[[1:34:19](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5659s)]*
 
 > <sup>[13](/bible/sirach/26#v13)</sup> The grace of a wife delighteth her husband, and her discretion will fatten his bones.
 
@@ -426,7 +426,7 @@ Reading from Dictionary: clamorous  *[[1:32:12](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from Dictionary: grace  *[[1:33:19](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5599s)]*
+Reading from Dictionary: grace  *[[1:34:34](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5674s)]*
 
 > Simple elegance or refinement of movement.
 >
@@ -437,7 +437,7 @@ Reading from Dictionary: grace  *[[1:33:19](https://www.youtube.com/watch?v=3_cQ
 </div>
 
 
-**[Esther 5:3-8](/bible/esther/5#v3)**  *[[1:34:42](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5682s)]*
+**[Esther 5:3-8](/bible/esther/5#v3)**  *[[1:36:08](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=5768s)]*
 
 > <sup>[3](/bible/esther/5#v3)</sup> Then said the king unto her, What wilt thou, queen Esther? and what is thy request? it shall be even given thee to the half of the kingdom.
 
@@ -460,21 +460,21 @@ Reading from Dictionary: grace  *[[1:33:19](https://www.youtube.com/watch?v=3_cQ
 - If I have found favour in the sight of the king, and if it please the king to grant my petition: She's still giving him the preeminence. He's asking what you want; she said what I want is, if it's okay with you. She laying him down flat. I want you to understand, she's asking questions. If I find favor, do I find favor with you, king? Yes. If it please you, king? Yes.
 
 
-**[Esther 7:3](/bible/esther/7#v3)**  *[[1:41:12](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6072s)]*
+**[Esther 7:3](/bible/esther/7#v3)**  *[[1:42:08](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6128s)]*
 
 > <sup>[3](/bible/esther/7#v3)</sup> Then Esther the queen answered and said, If I have found favour in thy sight, O king, and if it please the king, let my life be given me at my petition, and my people at my request:
 
 - let my life be given me at my petition, and my people at my request: This woman bad. She had him ripe. She set him up ripe.
 
 
-**[Esther 7:6](/bible/esther/7#v6)**  *[[1:43:15](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6195s)]*
+**[Esther 7:6](/bible/esther/7#v6)**  *[[1:43:42](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6222s)]*
 
 > <sup>[6](/bible/esther/7#v6)</sup> And Esther said, The adversary and enemy is this wicked Haman. Then Haman was afraid before the king and the queen.
 
 - The adversary and enemy is this wicked Haman: Lord Jesus. I know right at that moment Haman got diarrhea. I know at that moment his stomach just turned.
 
 
-**[Esther 7:8](/bible/esther/7#v8)**  *[[1:44:09](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6249s)]*
+**[Esther 7:8](/bible/esther/7#v8)**  *[[1:44:35](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6275s)]*
 
 > <sup>[8](/bible/esther/7#v8)</sup> Then the king returned out of the palace garden into the place of the banquet of wine; and Haman was fallen upon the bed whereon Esther was. Then said the king, Will he force the queen also before me in the house? As the word went out of the king’s mouth, they covered Haman’s face.
 
@@ -483,7 +483,7 @@ Reading from Dictionary: grace  *[[1:33:19](https://www.youtube.com/watch?v=3_cQ
 
 <div class="reading">
 
-Reading from Dictionary: discretion  *[[1:46:45](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6405s)]*
+Reading from Dictionary: discretion  *[[1:47:22](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6442s)]*
 
 > The quality of behaving or speaking in such a way as to avoid causing offense or revealing private information.
 
@@ -492,7 +492,7 @@ Reading from Dictionary: discretion  *[[1:46:45](https://www.youtube.com/watch?v
 </div>
 
 
-**[Sirach 26:13-14](/bible/sirach/26#v13)**  *[[1:48:31](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6511s)]*
+**[Sirach 26:13-14](/bible/sirach/26#v13)**  *[[1:48:40](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6520s)]*
 
 > <sup>[13](/bible/sirach/26#v13)</sup> The grace of a wife delighteth her husband, and her discretion will fatten his bones.
 
@@ -503,7 +503,7 @@ Reading from Dictionary: discretion  *[[1:46:45](https://www.youtube.com/watch?v
 - A silent and loving woman is a gift of the Lord: Some women could be silent, but they ain't loving, and their spirit ain't meek and quiet.
 
 
-**[1 Peter 3:4](/bible/1-peter/3#v4)**  *[[1:49:27](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6567s)]*
+**[1 Peter 3:4](/bible/1-peter/3#v4)**  *[[1:49:29](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6569s)]*
 
 > <sup>[4](/bible/1-peter/3#v4)</sup> But let it be the hidden man of the heart, in that which is not corruptible, even the ornament of a meek and quiet spirit, which is in the sight of God of great price.
 
@@ -521,7 +521,7 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Sirach 26:14-15](/bible/sirach/26#v14)**  *[[1:51:31](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6691s)]*
+**[Sirach 26:14-15](/bible/sirach/26#v14)**  *[[1:51:54](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6714s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 
@@ -532,21 +532,21 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
 - her continent mind cannot be valued: A continent mind: she can exercise, she has control of her thoughts, how to move, how to navigate. There's no value on a woman that can. To us there's no value. You're irreplaceable to us when you have discretion, grace, a continent mind. There's no woman like you. You're very rare. You that real woman that's out there, that we're going to take care of, that we want. These are the attributes that we're looking for.
 
 
-**[Proverbs 31:10](/bible/proverbs/31#v10)**  *[[1:53:25](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6805s)]*
+**[Proverbs 31:10](/bible/proverbs/31#v10)**  *[[1:53:28](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6808s)]*
 
 > <sup>[10](/bible/proverbs/31#v10)</sup> Who can find a virtuous woman? for her price is far above rubies.
 
 - Who can find a virtuous woman? for her price is far above rubies: Look what the king's mother's telling him: who can find a virtuous woman, because her price is above rubies. You know what they're trying to say? You're invaluable, to have a woman like this.
 
 
-**[Proverbs 12:4](/bible/proverbs/12#v4)**  *[[1:53:25](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6805s)]*
+**[Proverbs 12:4](/bible/proverbs/12#v4)**  *[[1:54:12](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6852s)]*
 
 > <sup>[4](/bible/proverbs/12#v4)</sup> A virtuous woman is a crown to her husband: but she that maketh ashamed is as rottenness in his bones.
 
 - A virtuous woman is a crown to her husband: A crown, something that's seen on a man's head, right? That's seen to let him know that, okay, he's a king. It says a virtuous woman, it's going to make us look good amongst other men. They're gonna know, oh, he got a wife with discretion, how she carry herself. You make us look good. Hey, sisters, if you make us look good, we're going to take care of... you're going to be precious to us.
 
 
-**[Proverbs 31:28-30](/bible/proverbs/31#v28)**  *[[1:55:09](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6909s)]*
+**[Proverbs 31:28-30](/bible/proverbs/31#v28)**  *[[1:55:43](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=6943s)]*
 
 > <sup>[28](/bible/proverbs/31#v28)</sup> Her children arise up, and call her blessed; her husband also, and he praiseth her.
 
@@ -563,7 +563,7 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
 - Her children arise up, and call her blessed; her husband also: So when it comes back and says favor is deceitful and beauty is vain, is because the favor, it's not real, and it deceives them, making you think they got their stuff together, because somebody's from the outside looking in. Your praise comes from your lord, your children calling you blessed, not from nobody out there. To hell with anybody, what any other sister think about you, any brother. Is what your husband thinks about you, is what your children think about you. That's where your praise is at. That's where your honor. All that other stuff don't mean nothing if it ain't coming from your lord, because your desire's to him and he shall rule over you. So don't get fooled. All that is fugazi.
 
 
-**[Sirach 26:16-17](/bible/sirach/26#v16)**  *[[1:58:01](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7081s)]*
+**[Sirach 26:16-17](/bible/sirach/26#v16)**  *[[1:58:51](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7131s)]*
 
 > <sup>[16](/bible/sirach/26#v16)</sup> As the sun when it ariseth in the high heaven; so is the beauty of a good wife in the ordering of her house.
 >
@@ -580,7 +580,7 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
     So it's not all about lust. Sex is a big part of it, but yo, when you order the house aright and you start to age, your beauty, it's still there to us. We see the value in what you brought to the table consistently over the years.
 
 
-**[Proverbs 31:12](/bible/proverbs/31#v12)**  *[[2:03:44](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7424s)]*
+**[Proverbs 31:12](/bible/proverbs/31#v12)**  *[[2:04:14](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7454s)]*
 
 > <sup>[12](/bible/proverbs/31#v12)</sup> She will do him good and not evil all the days of her life.
 
@@ -595,7 +595,7 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
 - She will do him good and not evil all the days of her life: If your wife ever called the cops on you... I mean, if you're trying to murder, that's something different, whatever, lock him up. But if there's some argument and you're trying to use the police, man, please, I will never rest my head down in that house again. I'll never trust you. Hell no, you won't call the police and possibly have him put to death, take the source that's maintaining the family out the house. You're an enemy to your own self. You're crazy. You hate him.
 
 
-**[Proverbs 31:13](/bible/proverbs/31#v13)**  *[[2:05:34](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7534s)]*
+**[Proverbs 31:13](/bible/proverbs/31#v13)**  *[[2:05:51](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7551s)]*
 
 > <sup>[13](/bible/proverbs/31#v13)</sup> She seeketh wool, and flax, and worketh willingly with her hands.
 
@@ -604,7 +604,7 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
 - and worketh willingly with her hands: Men's today's expectation has dropped so much. All you care about, if she got Instagram views or whatever y'all do this generation. When I see sisters on social media all day, especially married ones, I'm like, yo, there's no way you maintain that house and you on social media. It is impossible. How can you be on Clubhouse for 13 hours? Impossible. Don't they got babies? There's no dishes to wash? That man come through the door, the house is trash, he's discouraged. He's like, oh damn, yo, that sock has been sitting here for three days in the same corner. You wonder why he'd be hardened.
 
 
-**[1 Timothy 5:11-14](/bible/1-timothy/5#v11)**  *[[2:09:10](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7750s)]*
+**[1 Timothy 5:11-14](/bible/1-timothy/5#v11)**  *[[2:09:24](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7764s)]*
 
 > <sup>[11](/bible/1-timothy/5#v11)</sup> But the younger widows refuse: for when they have begun to wax wanton against Christ, they will marry;
 
@@ -623,14 +623,14 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
 - give none occasion to the adversary to speak reproachfully: Her hand was willing to want to work, willing to help build. They're building together, building a family. God said he's seeking godly seed. We got to break that generational curse.
 
 
-**[1 Timothy 6:1](/bible/1-timothy/6#v1)**  *[[2:12:46](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=7966s)]*
+**[1 Timothy 6:1](/bible/1-timothy/6#v1)**  *[[2:13:29](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=8009s)]*
 
 > <sup>[1](/bible/1-timothy/6#v1)</sup> Let as many servants as are under the yoke count their own masters worthy of all honour, that the name of God and his doctrine be not blasphemed.
 
 - that the name of God and his doctrine be not blasphemed: That's the same thing. Don't take that lightly, that the name of God be not blasphemed, because that was the purpose you was here for.
 
 
-**[Titus 2:4-5](/bible/titus/2#v4)**  *[[2:13:53](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=8033s)]*
+**[Titus 2:4-5](/bible/titus/2#v4)**  *[[2:14:11](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=8051s)]*
 
 > <sup>[4](/bible/titus/2#v4)</sup> That they may teach the young women to be sober, to love their husbands, to love their children,
 
@@ -641,7 +641,7 @@ Reading from Dictionary: continent  *[[1:51:31](https://www.youtube.com/watch?v=
 
 ## In Closing
 
-*[[2:14:45](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=8085s)]* Now if you don't like these scriptures and you heard it, then you got to reconcile yourself that you don't love God. All right, so with that we're gonna stop today. I hope the class was edifying, that you received something from it.
+*[[2:15:03](https://www.youtube.com/watch?v=3_cQ-RLSW_I&t=8103s)]* Now if you don't like these scriptures and you heard it, then you got to reconcile yourself that you don't love God. All right, so with that we're gonna stop today. I hope the class was edifying, that you received something from it.
 
 ---
 

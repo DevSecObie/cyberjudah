@@ -17,27 +17,27 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 
 ## Introduction
 
-*[[7:20](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=440s)]* Most High in Christ bless you, happy Sabbath. It's the last Friday of the month, we fast. We do our voluntary fast. For those of you who are new, every last Friday of the month we fast, because Christ commanded that when he left, that we will have to fast often. Okay? And the fasting consists of from sundown Friday night to sundown Saturday night, 24 hours, no food, no drink. And yes, like I said before, your brothers and sisters who can't, who sent me requests, I'll fast on your behalf and carry your prayers to the Lord. Okay? We fast for healing, we fast for strength, we fast for our safety, we fast for our loved ones, and our brothers and sisters who are just not strong enough to do it. That's why I try my best to make sure no month goes by without me fasting for our brothers and sisters who are in need of help.
+*[[7:42](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=462s)]* Most High in Christ bless you, happy Sabbath. It's the last Friday of the month, we fast. We do our voluntary fast. For those of you who are new, every last Friday of the month we fast, because Christ commanded that when he left, that we will have to fast often. Okay? And the fasting consists of from sundown Friday night to sundown Saturday night, 24 hours, no food, no drink. And yes, like I said before, your brothers and sisters who can't, who sent me requests, I'll fast on your behalf and carry your prayers to the Lord. Okay? We fast for healing, we fast for strength, we fast for our safety, we fast for our loved ones, and our brothers and sisters who are just not strong enough to do it. That's why I try my best to make sure no month goes by without me fasting for our brothers and sisters who are in need of help.
 
 ## Scriptures Opened
 
-*[[11:48](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=708s)]* Last week I was going over the evil in New York, and while I did that class and I was telling you about the wickedness in the first three months, the wickedness just intensified. They shot two New York City police officers. One died that night after the class, and the other one died this Wednesday. So we got two more cops killed in New York.
+*[[12:14](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=734s)]* Last week I was going over the evil in New York, and while I did that class and I was telling you about the wickedness in the first three months, the wickedness just intensified. They shot two New York City police officers. One died that night after the class, and the other one died this Wednesday. So we got two more cops killed in New York.
 
-*[[13:02](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=782s)]* I know there's a lot of, especially in the Israelite community, a lot of people who hate the police. And police are necessary evil. You got Israelite groups that glorify if a cop gets killed, okay, and we don't do that here. We're not anti-police here. But we leave it up to the Most High to deal with those that mistreat us and do us harm. But other than that, it's a necessary evil, because our people are evil. And the two cops they got killed, I don't care what y'all want to say about them, they were helping a black woman who couldn't control her son, and she called her cops because she couldn't control her son, and as soon as the two cops stepped on the scene, he just shot them up.
+*[[13:14](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=794s)]* I know there's a lot of, especially in the Israelite community, a lot of people who hate the police. And police are necessary evil. You got Israelite groups that glorify if a cop gets killed, okay, and we don't do that here. We're not anti-police here. But we leave it up to the Most High to deal with those that mistreat us and do us harm. But other than that, it's a necessary evil, because our people are evil. And the two cops they got killed, I don't care what y'all want to say about them, they were helping a black woman who couldn't control her son, and she called her cops because she couldn't control her son, and as soon as the two cops stepped on the scene, he just shot them up.
 
 *[[20:20](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=1220s)]* **In The News: CBS 2 News: two NYPD officers shot responding to a domestic incident involving a mother and her son on 135th Street in Harlem** — I just wanted to say our heart goes out to the families of the police officers that was gunned down by that animal, because that's what he is. He was an animal. His own mother couldn't take care of him, and she called the police on him because they were fighting over food in the house, and when the police came up, like the coward that he is, he gunned them down.
 
-*[[23:51](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=1431s)]* So what's crazy is, this was the night that we were doing the class, and I was showing you the evil in New York, and I was showing you how just three weeks into the year police officers were shot up, and two got killed as I was bringing the class out. And like I said, you Black Hebrew Israelites that glorify something like this, to hell with you. I'm not worried about cops when they pull me over, because the scriptures say that they are the sword of God for them that don't keep the command. Paraphrase it. But I'm not worried about them, and I don't got hatred for them. We don't glorify things like this. We wish we could have brought those northern kingdom men to repentance. Okay? You're gonna have people who repent from all walks of life, and that's what our ministry is for: to bring people to the understanding of God, to see if we could get them to see the world through God's eyes. There's people who will glorify them, and there's people be happy that they got killed, because those are some wicked, ungodly with Bibles.
+*[[23:48](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=1428s)]* So what's crazy is, this was the night that we were doing the class, and I was showing you the evil in New York, and I was showing you how just three weeks into the year police officers were shot up, and two got killed as I was bringing the class out. And like I said, you Black Hebrew Israelites that glorify something like this, to hell with you. I'm not worried about cops when they pull me over, because the scriptures say that they are the sword of God for them that don't keep the command. Paraphrase it. But I'm not worried about them, and I don't got hatred for them. We don't glorify things like this. We wish we could have brought those northern kingdom men to repentance. Okay? You're gonna have people who repent from all walks of life, and that's what our ministry is for: to bring people to the understanding of God, to see if we could get them to see the world through God's eyes. There's people who will glorify them, and there's people be happy that they got killed, because those are some wicked, ungodly with Bibles.
 
 *[[26:30](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=1590s)]* **In The News: Eyewitness News: Officer Wilbert Mora, the second officer shot on that domestic call in Harlem, taken from NYU Langone** — Cops came all over the United States because of the shooting, in support of them. So people's attitude, the mindset of law enforcement is, they know what I say as far as New York being the belly of the beast. This is where Satan's seat is. Okay?
 
 *[[30:46](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=1846s)]* **In The News: Eyewitness News: the rise of violent crime in New York City, and the calls for coordinated investigations** — What this means is everybody's a suspect now. Everybody here. Okay? This type of talk and the strategies that are put in place, it's going to cause more people who are just trying to live their day-to-day lives, because of these animals, these dogs that we have amongst us, and the reform that they're putting in place just mean more people are going to get searched as they cross bridges, as they come from state to state.
 
-*[[36:05](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=2165s)]* **In The News: CBS 2 News: another unprovoked subway shove, a man pushed off a subway platform onto the tracks** — You will hear about this in New York maybe once for the year, every other year. A full month has not passed, and this is the fifth incident.
+*[[36:49](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=2209s)]* **In The News: CBS 2 News: another unprovoked subway shove, a man pushed off a subway platform onto the tracks** — You will hear about this in New York maybe once for the year, every other year. A full month has not passed, and this is the fifth incident.
 
-*[[38:28](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=2308s)]* Everybody's trying to come up with strategies to combat the evil, and nobody is looking at to see that this is Bible prophecy.
+*[[39:08](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=2348s)]* Everybody's trying to come up with strategies to combat the evil, and nobody is looking at to see that this is Bible prophecy.
 
-**[Matthew 24:10-12](/bible/matthew/24#v10)**  *[[38:28](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=2308s)]*
+**[Matthew 24:10-12](/bible/matthew/24#v10)**  *[[39:50](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=2390s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - the love of many shall wax cold: A lot of people are cold-hearted, cold-hearted. That's what you're seeing. Okay? I don't worry about these things, because the Most High going to handle all of them. Eventually God is going to deal with them, but these things have to happen, because it's biblical prophecy.
 
 
-**[Sirach 37:19](/bible/sirach/37#v19)**  *[[1:15:59](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=4559s)]*
+**[Sirach 37:19](/bible/sirach/37#v19)**  *[[1:17:39](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=4659s)]*
 
 - If you want to know who the greatest hatred for us is coming from, it's not the white man. It's them. It's them. They feel a hatred for us. And then the proof is, just watch their videos. Every single week it's the same thing.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - and yet is unprofitable to himself: You are unprofitable to yourself, because where you should be, after all this time that you put in, you're not there, and your only hindrance is you. All you harming is yourself. All you're known for in the Israelite community is evil and gossip.
 
 
-**[Philippians 1:15-18](/bible/philippians/1#v15)**  *[[1:19:58](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=4798s)]*
+**[Philippians 1:15-18](/bible/philippians/1#v15)**  *[[1:20:20](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=4820s)]*
 
 > <sup>[15](/bible/philippians/1#v15)</sup> Some indeed preach Christ even of envy and strife; and some also of good will:
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - Christ is preached: So we don't care. We're not telling anybody don't watch them. I would never tell people stay away from a camp, because you're not affecting us. They've been coming at us since before we put purple on, and nothing that they've done has worked. We are not worried about you.
 
 
-*[[1:27:12](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=5232s)]* **Why Biden wants a black woman on the Supreme Court** — This is what made me come up with the topic of why Biden wants to put a black woman on the Supreme Court justice: a job that you don't lose. You have to retire from. These are the men that are there now. Clarence Thomas is the token negro. At the time when the black woman is being so vocal, the Black Lives Matter, with the music, with Hollywood, okay, the government needs to keep up the charade like they care about the people.
+*[[1:27:18](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=5238s)]* **Why Biden wants a black woman on the Supreme Court** — This is what made me come up with the topic of why Biden wants to put a black woman on the Supreme Court justice: a job that you don't lose. You have to retire from. These are the men that are there now. Clarence Thomas is the token negro. At the time when the black woman is being so vocal, the Black Lives Matter, with the music, with Hollywood, okay, the government needs to keep up the charade like they care about the people.
 
 *[[1:29:01](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=5341s)]* **In The News: Tucker Carlson, in the clip: "It says Breyer retire, it's time for a black woman Supreme Court justice. There's no time to waste."** — Why do we need a black woman on there? It's just to fill a status quo. Why? It was like, look, we look at the picture, this doesn't fit what we're trying to tell America. That's what's going on, and that's what Tucker Carlson is explaining.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 
 *[[1:39:21](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=5961s)]* **In The News: A commentator on CNN, in the clip: "It is a history making moment. It will change the way the court looks."** — Blah blah blah blah. Get that foolishness off. And it's just what he said: to keep up the charade. That's all it is. To make y'all think that y'all got paid, because y'all think if she there, we there, and they don't care. That's how black people are.
 
-**[Genesis 3:1](/bible/genesis/3#v1)**  *[[1:40:09](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6009s)]*
+**[Genesis 3:1](/bible/genesis/3#v1)**  *[[1:42:01](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6121s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
     Even Christ, when he spoke in parabolic form, he referred to the gathering of the people as a harvest. He referred to us as fruits. What are your harvest? Agriculture, plants.
 
 
-**[Matthew 13:38-39](/bible/matthew/13#v38)**  *[[1:46:55](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6415s)]*
+**[Matthew 13:38-39](/bible/matthew/13#v38)**  *[[1:47:44](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6464s)]*
 
 > <sup>[38](/bible/matthew/13#v38)</sup> The field is the world; the good seed are the children of the kingdom; but the tares are the children of the wicked one;
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - The enemy that sowed them is the devil: The enemy that planted in this good field and this good crop. It's the devil. It's the devil. So Satan is in the garden. That's why it's referred to as the Garden of Eden. It's referred to as a garden because, again, it's an analogy for how God deals with us. We're like plants being watered with the word.
 
 
-**[Genesis 3:1-3](/bible/genesis/3#v1)**  *[[1:47:56](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6476s)]*
+**[Genesis 3:1-3](/bible/genesis/3#v1)**  *[[1:48:43](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6523s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - neither shall ye touch it: And that's how the nation of Israel fell. God told us to stay separate from the other nations. We didn't want to listen. First he told you about individuals, Adam and Eve. Then the Bible speaks about us as a nation not following God's instructions and going on taking on the philosophies and the ideologies and the thought processes of the other nations, and then we fell, and then we died. It's all through the Bible. God gives us instructions, tell us to stay away from the other nations. We don't listen. We take on their belief systems, and then death is brought into our community. That's what was going on in the garden.
 
 
-**[Deuteronomy 7:1-4](/bible/deuteronomy/7#v1)**  *[[1:50:24](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6624s)]*
+**[Deuteronomy 7:1-4](/bible/deuteronomy/7#v1)**  *[[1:51:21](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6681s)]*
 
 > <sup>[1](/bible/deuteronomy/7#v1)</sup> When the Lord thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou;
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - and destroy thee suddenly: Death. So that's what was being explained to Adam and Eve. Same thing he told Adam and Eve as individuals, he told us as a nation the same thing: stay away from the other nations. It's just in Genesis it was in a parable that you don't understand until you read further into the Bible.
 
 
-**[Genesis 3:3-5](/bible/genesis/3#v3)**  *[[1:53:05](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6785s)]*
+**[Genesis 3:3-5](/bible/genesis/3#v3)**  *[[1:53:19](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6799s)]*
 
 > <sup>[3](/bible/genesis/3#v3)</sup> But of the fruit of the tree which is in the midst of the garden, God hath said, Ye shall not eat of it, neither shall ye touch it, lest ye die.
 
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - knowing good and evil: Because all they knew was good. The other nations had evil. So a lot of times we believe once we know evil will be on another level.
 
 
-**[Jeremiah 4:22](/bible/jeremiah/4#v22)**  *[[1:56:39](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=6999s)]*
+**[Jeremiah 4:22](/bible/jeremiah/4#v22)**  *[[1:58:04](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7084s)]*
 
 - Because Satan promised her, once you know good and evil, you'll be as a god, because you can do whatever you want. That's why God told you to stay away from them.
 
@@ -218,7 +218,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - but to do good they have no knowledge: Forget about what God is showing you, because doing evil feels good. Going against God feels good. You don't do sin because it's just so bad; it feels good. It feels good to commit adultery, it feels good to steal, it feels good to lie, it feels good to have hatred in your heart, it feels good to harm somebody else, to take advantage of somebody else. God gave us rules and regulations that govern how we interact with each other.
 
 
-**[Genesis 3:5-6](/bible/genesis/3#v5)**  *[[1:58:54](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7134s)]*
+**[Genesis 3:5-6](/bible/genesis/3#v5)**  *[[1:59:34](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7174s)]*
 
 > <sup>[5](/bible/genesis/3#v5)</sup> For God doth know that in the day ye eat thereof, then your eyes shall be opened, and ye shall be as gods, knowing good and evil.
 
@@ -231,9 +231,9 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - and that it was pleasant to the eyes: It's pleasant to the eyes to commit adultery, whoredom. So for one flaw in men, they don't like to be restricted. They don't like to be told what to do. So God was teaching us in the garden: yes, you have free will, but when you use your free will to go against me, you introduce death into the world. And Satan knew that, and that's what Satan uses to entice us. So we need restrictions. We need restrictions. We need to be told what to do as human beings.
 
 
-*[[2:06:41](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7601s)]* Now I understand where I went wrong, and I understand why the Bible was so important. The number one instruction we need, we didn't have. And that's the same thing they're doing with the Supreme Court justice office. I don't give a damn if you put a black woman on that bench, she ain't changing nothing. She's gonna walk around with power that she does not have. You ain't changing nothing for black people. Barack Obama couldn't do it. It's all a delusion, illusion, just to make you feel in that place of, oh, we've made it, a black woman is here, y'all, yay.
+*[[2:07:12](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7632s)]* Now I understand where I went wrong, and I understand why the Bible was so important. The number one instruction we need, we didn't have. And that's the same thing they're doing with the Supreme Court justice office. I don't give a damn if you put a black woman on that bench, she ain't changing nothing. She's gonna walk around with power that she does not have. You ain't changing nothing for black people. Barack Obama couldn't do it. It's all a delusion, illusion, just to make you feel in that place of, oh, we've made it, a black woman is here, y'all, yay.
 
-**[Genesis 3:6-7](/bible/genesis/3#v6)**  *[[2:08:43](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7723s)]*
+**[Genesis 3:6-7](/bible/genesis/3#v6)**  *[[2:09:04](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7744s)]*
 
 > <sup>[6](/bible/genesis/3#v6)</sup> And when the woman saw that the tree was good for food, and that it was pleasant to the eyes, and a tree to be desired to make one wise, she took of the fruit thereof, and did eat, and gave also unto her husband with her; and he did eat.
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - and they knew that they were naked: It's a parable. Okay? They repeat it numerous times in other places in the Bible.
 
 
-**[Exodus 32:21-26](/bible/exodus/32#v21)**  *[[2:09:50](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7790s)]*
+**[Exodus 32:21-26](/bible/exodus/32#v21)**  *[[2:11:18](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=7878s)]*
 
 - Moses went to get the commandments from God, and the people thought he wasn't coming back.
 
@@ -277,7 +277,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - Who is on the Lord's side: Who is on God's side? When you're naked, you're without the covering of God.
 
 
-**[Revelation 3:17-18](/bible/revelation/3#v17)**  *[[2:14:03](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8043s)]*
+**[Revelation 3:17-18](/bible/revelation/3#v17)**  *[[2:15:00](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8100s)]*
 
 > <sup>[17](/bible/revelation/3#v17)</sup> Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked:
 
@@ -296,7 +296,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - that thou mayest be clothed: You may be clothed. Once you take on the understanding of God, it's a covering. You'll be clothed. I'm counseling you now to put on this white raiment and be clothed with God. So naked means that you are not under the covering of the Most High God.
 
 
-**[Revelation 16:15](/bible/revelation/16#v15)**  *[[2:16:32](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8192s)]*
+**[Revelation 16:15](/bible/revelation/16#v15)**  *[[2:17:33](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8253s)]*
 
 > <sup>[15](/bible/revelation/16#v15)</sup> Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame.
 
@@ -307,11 +307,11 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "satan", "women"]
 - lest he walk naked: Just as Adam and Eve, when they removed the spiritual covering of God and took on the philosophies of the nations. So a lot of y'all read the beginning and you don't understand the mysteries of this book, so you just assumed they were walking around butt naked. No, no, that's not what was going on. That parable is Satan coming and enticing the woman to put her in a position of power to bring down the whole nation, and that's what's happening now. Now, if I felt like a black woman could go in office and push the agenda of God, all praises. But that's not what's going to happen.
 
 
-*[[2:19:19](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8359s)]* Who did they say was the most powerful black woman in the world? Oprah ain't got no power. She got money. But the most powerful black woman they said in the world was Condoleezza Rice, because she was in a position of office in the government. Y'all don't even know her. The same way you're not gonna know who they play. It's gonna be some name.
+*[[2:19:39](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8379s)]* Who did they say was the most powerful black woman in the world? Oprah ain't got no power. She got money. But the most powerful black woman they said in the world was Condoleezza Rice, because she was in a position of office in the government. Y'all don't even know her. The same way you're not gonna know who they play. It's gonna be some name.
 
 <div class="reading">
 
-Reading from the page on Condoleezza Rice shown on screen  *[[2:20:17](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8417s)]*
+Reading from the page on Condoleezza Rice shown on screen  *[[2:21:36](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8496s)]*
 
 > Rice served as the 66th United States Secretary of State from 2005 to 2009.
 
@@ -326,7 +326,7 @@ Reading from the page on Condoleezza Rice shown on screen  *[[2:20:17](https://w
 </div>
 
 
-**[Exodus 1:5-17](/bible/exodus/1#v5)**  *[[2:23:06](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8586s)]*
+**[Exodus 1:5-17](/bible/exodus/1#v5)**  *[[2:24:10](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=8650s)]*
 
 > <sup>[5](/bible/exodus/1#v5)</sup> And all the souls that came out of the loins of Jacob were seventy souls: for Joseph was in Egypt already.
 
@@ -375,7 +375,7 @@ Reading from the page on Condoleezza Rice shown on screen  *[[2:20:17](https://w
 - but saved the men children alive: They said, we're saving these boys.
 
 
-**[Exodus 1:16-17](/bible/exodus/1#v16)**  *[[2:35:44](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=9344s)]*
+**[Exodus 1:16-17](/bible/exodus/1#v16)**  *[[2:36:06](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=9366s)]*
 
 > <sup>[16](/bible/exodus/1#v16)</sup> And he said, When ye do the office of a midwife to the Hebrew women, and see them upon the stools; if it be a son, then ye shall kill him: but if it be a daughter, then she shall live.
 
@@ -401,7 +401,7 @@ Reading from the page on Condoleezza Rice shown on screen  *[[2:20:17](https://w
 - A woman shall compass a man: That's a part of the curse. The enemy know what they doing by raising these women up in positions of power. It is for the betterment of them, because now your allegiance is to them. That's why he said, when I get in office, I'm going to put a black woman on the Supreme Court. We don't care. We don't care.
 
 
-**[Isaiah 3:1-10](/bible/isaiah/3#v1)**  *[[2:42:53](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=9773s)]*
+**[Isaiah 3:1-10](/bible/isaiah/3#v1)**  *[[2:43:42](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=9822s)]*
 
 > <sup>[1](/bible/isaiah/3#v1)</sup> For, behold, the Lord, the Lord of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water,
 
@@ -466,9 +466,9 @@ Reading from the page on Condoleezza Rice shown on screen  *[[2:20:17](https://w
 - for they shall eat the fruit of their doings: You're gonna pay for the behavior that you're doing now. The end of result of what you're doing is death and destruction. That's why the Bible says two-thirds of my people shall be cut off and die, and I'm only gonna pull one third through the fire.
 
 
-*[[2:58:04](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=10684s)]* I wanted to be known that I met the evil head on with no fear. When the attacks come, all I ask for is for the Lord to keep me strong enough to fight that battle so I can make him proud. And that's how all y'all should be. Stop asking for things to be easier, because God is not going to make things easier. Ask God for the strength to fight whatever comes your way.
+*[[2:58:18](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=10698s)]* I wanted to be known that I met the evil head on with no fear. When the attacks come, all I ask for is for the Lord to keep me strong enough to fight that battle so I can make him proud. And that's how all y'all should be. Stop asking for things to be easier, because God is not going to make things easier. Ask God for the strength to fight whatever comes your way.
 
-**[Luke 22:31-32](/bible/luke/22#v31)**  *[[2:58:58](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=10738s)]*
+**[Luke 22:31-32](/bible/luke/22#v31)**  *[[2:59:52](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=10792s)]*
 
 > <sup>[31](/bible/luke/22#v31)</sup> And the Lord said, Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat:
 
@@ -485,7 +485,7 @@ Reading from the page on Condoleezza Rice shown on screen  *[[2:20:17](https://w
 
 ## In Closing
 
-*[[3:03:57](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=11037s)]* So look, I just wanted y'all to ponder on that. I got to get these men home. It's four o'clock in the morning, that snow is coming down. I want to stay in this spirit. I love you brothers and sisters. I want you to pray for me. Pray for me to stay strong for you, pray for me to fight for you, pray for me not to back down. As long as you exist, I exist. As long as there's war, we at the forefront, and we're going to let the world know the purple is a problem. Most High in Christ blessed you, and shalom you.
+*[[3:04:16](https://www.youtube.com/watch?v=RMYCLhrbuWc&t=11056s)]* So look, I just wanted y'all to ponder on that. I got to get these men home. It's four o'clock in the morning, that snow is coming down. I want to stay in this spirit. I love you brothers and sisters. I want you to pray for me. Pray for me to stay strong for you, pray for me to fight for you, pray for me not to back down. As long as you exist, I exist. As long as there's war, we at the forefront, and we're going to let the world know the purple is a problem. Most High in Christ blessed you, and shalom you.
 
 ---
 

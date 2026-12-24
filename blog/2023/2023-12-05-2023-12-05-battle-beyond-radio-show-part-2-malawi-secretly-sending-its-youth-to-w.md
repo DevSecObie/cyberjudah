@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
 
 *[[0:00](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=0s)]* **In The News: A man telling the young Malawians: I will be your home for the next 5 years, your father, your mother, your aunt** — That's where the money's going: smooth talk to make them comfortable.
 
-**[Psalms 55:21](/bible/psalms/55#v21)**  *[[0:00](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=0s)]*
+**[Psalms 55:21](/bible/psalms/55#v21)**  *[[0:47](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=47s)]*
 
 > <sup>[21](/bible/psalms/55#v21)</sup> The words of his mouth were smoother than butter, but war was in his heart: his words were softer than oil, yet were they drawn swords.
 
@@ -35,21 +35,21 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
 - But war was in his heart, drawn swords: once you land, somebody else is your boss, waking you at a certain time to go in the farm. Your whole life changed.
 
 
-**[Sirach 6:13](/bible/sirach/6#v13)**  *[[2:08](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=128s)]*
+**[Sirach 6:13](/bible/sirach/6#v13)**  *[[2:30](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=150s)]*
 
 > <sup>[13](/bible/sirach/6#v13)</sup> Separate thyself from thine enemies, and take heed of thy friends.
 
 - Separate thyself from thine enemies, and take heed of thy friends. Deuteronomy 28:48: the enemy put a yoke of iron upon our neck in Africa, the United States and wherever the Israelites were scattered, and our people still trust their enemies.
 
 
-**[1 Maccabees 1:29](/bible/1-maccabees/1#v29)**  *[[3:00](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=180s)]*
+**[1 Maccabees 1:29](/bible/1-maccabees/1#v29)**  *[[3:37](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=217s)]*
 
 > <sup>[29](/bible/1-maccabees/1#v29)</sup> And after two years fully expired the king sent his chief collector of tribute unto the cities of Juda, who came unto Jerusalem with a great multitude,
 
 - The king's chief collector of tribute spake peaceable words, but all was deceit, and he fell suddenly upon the city and destroyed much people of Israel. Any white man talking smooth words, just know it is deceit.
 
 
-**[Acts 6:3](/bible/acts/6#v3)**  *[[4:50](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=290s)]*
+**[Acts 6:3](/bible/acts/6#v3)**  *[[5:18](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=318s)]*
 
 > <sup>[3](/bible/acts/6#v3)</sup> Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
 
 *[[6:42](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=402s)]* **In The News: A commentator: why now, and not in 2021 when Malawi opened an embassy in Jerusalem? Israel's economy is taking a beating and its farms have a labor gap; aid to Africa always has chains attached; Malawi's currency was just devalued 44%** — It never comes without an agenda behind it, and now you're sending them to a war zone.
 
-**[Isaiah 56:10](/bible/isaiah/56#v10)**  *[[8:35](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=515s)]*
+**[Isaiah 56:10](/bible/isaiah/56#v10)**  *[[9:04](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=544s)]*
 
 > <sup>[10](/bible/isaiah/56#v10)</sup> His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
 
 *[[12:15](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=735s)]* **In The News: A documentary on Israel's treatment of African asylum seekers: protesters calling them infiltrators, "I'm proud to be a racist", Eli Yishai vowing that not a single infiltrator will remain, an Israeli woman told "may you be raped" and "you're married to a …", "go back to Sudan"** — Those are the people the president of Malawi sends his young men to. That's not the people of God, that's blasphemy. They're doing that in 2013; you think they're not doing it now?
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[16:39](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=999s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[17:43](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1063s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
 - They tell somebody from Sudan go back to your country, and they're strangers in that country themselves. But they want somebody to farm their land.
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[18:32](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1112s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[19:28](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1168s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
@@ -87,18 +87,18 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
 
 *[[21:55](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1315s)]* **In The News: Netanyahu on halting "infiltrators" from Africa with the Sinai fence and moving to returning them; the anti-infiltration law allowing non-Jewish migrants to be jailed without trial for three years; the detention center in the Negev; ultra-nationalists marching through South Tel Aviv** — A government that cared would not put his people among these people. The government of Malawi should be ashamed: they put those children's lives at risk for money.
 
-*[[26:13](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1573s)]* **In The News: A rabbi in his weekly sermon: we don't say a blessing for every Negro, and a black man is like a family having a monkey for a son** — Negroes don't want your blessing; our prayer is for judgment on those who held our people in slavery. They sponsored the slave ships.
+*[[27:35](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1655s)]* **In The News: A rabbi in his weekly sermon: we don't say a blessing for every Negro, and a black man is like a family having a monkey for a son** — Negroes don't want your blessing; our prayer is for judgment on those who held our people in slavery. They sponsored the slave ships.
 
-*[[29:22](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1762s)]* **In The News: A racist Israeli spits on and hits black women in Tel Aviv at Eurovision** — That's what they view us as, and we're sending our children to work for them.
+*[[30:06](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1806s)]* **In The News: A racist Israeli spits on and hits black women in Tel Aviv at Eurovision** — That's what they view us as, and we're sending our children to work for them.
 
-**[Genesis 27:42](/bible/genesis/27#v42)**  *[[30:18](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1818s)]*
+**[Genesis 27:42](/bible/genesis/27#v42)**  *[[31:01](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1861s)]*
 
 > <sup>[42](/bible/genesis/27#v42)</sup> And these words of Esau her elder son were told to Rebekah: and she sent and called Jacob her younger son, and said unto him, Behold, thy brother Esau, as touching thee, doth comfort himself, purposing to kill thee.
 
 - Esau doth comfort himself, purposing to kill thee: from the beginning the so-called white man always wanted to kill his brother, the so-called black. That's the perpetual hatred in him.
 
 
-**[Genesis 36:8](/bible/genesis/36#v8)**  *[[31:18](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1878s)]*
+**[Genesis 36:8](/bible/genesis/36#v8)**  *[[32:01](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1921s)]*
 
 > <sup>[8](/bible/genesis/36#v8)</sup> Thus dwelt Esau in mount Seir: Esau is Edom.
 
@@ -115,21 +115,21 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
     Duke Korah, duke Gatam, and duke Amalek.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[32:24](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1944s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[33:02](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=1982s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
 - A perpetual hatred, shedding the blood of the children of Israel: that's why they're comfortable spitting on our sister and calling us monkeys. I will prepare thee unto blood, and blood shall pursue thee: that's their destiny.
 
 
-**[Obadiah 1:10](/bible/obadiah/1#v10)**  *[[34:10](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=2050s)]*
+**[Obadiah 1:10](/bible/obadiah/1#v10)**  *[[34:13](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=2053s)]*
 
 > <sup>[10](/bible/obadiah/1#v10)</sup> For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever.
 
 - For thy violence against thy brother Jacob, shame shall cover thee, and thou shalt be cut off for ever: not a couple of years, forever.
 
 
-**[Numbers 24:20](/bible/numbers/24#v20)**  *[[34:10](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=2050s)]*
+**[Numbers 24:20](/bible/numbers/24#v20)**  *[[35:04](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=2104s)]*
 
 > <sup>[20](/bible/numbers/24#v20)</sup> And when he looked on Amalek, he took up his parable, and said, Amalek was the first of the nations; but his latter end shall be that he perish for ever.
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "so-called-jews", "war",
 
 ## In Closing
 
-*[[36:00](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=2160s)]* We can only give you thus saith the Lord, whether you forbear or not. This is Battle Beyond Radio Show, where we give you the truth the news media won't put on the front: the show is focused on what is being done to our people in Africa. Donations to improve the show go to IUIC Columbus, Ohio's PayPal, noted Battle Beyond Radio Show. Shalom.
+*[[36:48](https://www.youtube.com/watch?v=XEyx4cmLrCE&t=2208s)]* We can only give you thus saith the Lord, whether you forbear or not. This is Battle Beyond Radio Show, where we give you the truth the news media won't put on the front: the show is focused on what is being done to our people in Africa. Donations to improve the show go to IUIC Columbus, Ohio's PayPal, noted Battle Beyond Radio Show. Shalom.
 
 ---
 

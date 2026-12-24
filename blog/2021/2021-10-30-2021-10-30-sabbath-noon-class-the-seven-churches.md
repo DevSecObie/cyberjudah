@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "false-religion", "repent
 
 ## Introduction
 
-*[[2:02](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=122s)]* Shalom Israel. Shalom leadership, shalom brothers, shalom sisters, happy Sabbath, good to be back. Today we're going to cover the seven churches. I might finish, I might not, because it's a lot. What I want to show you in the seven churches is that IUIC is a church. We got many camps out there; yes, they are a church, believe it or not, Most High God is also working with them. However, understand there is different level. The seven churches, Christ was dealing with all of them, but there is different level. Most High God is not dealing with all of us the same way.
+*[[2:35](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=155s)]* Shalom Israel. Shalom leadership, shalom brothers, shalom sisters, happy Sabbath, good to be back. Today we're going to cover the seven churches. I might finish, I might not, because it's a lot. What I want to show you in the seven churches is that IUIC is a church. We got many camps out there; yes, they are a church, believe it or not, Most High God is also working with them. However, understand there is different level. The seven churches, Christ was dealing with all of them, but there is different level. Most High God is not dealing with all of us the same way.
 
 ## Scriptures Opened
 
@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "false-religion", "repent
 
 <div class="reading">
 
-Reading from Definition of Asia Minor, shown on screen  *[[5:23](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=323s)]*
+Reading from Definition of Asia Minor, shown on screen  *[[5:53](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=353s)]*
 
 > Asia Minor, a peninsula, also called Anatolia.
 >
@@ -36,9 +36,9 @@ Reading from Definition of Asia Minor, shown on screen  *[[5:23](https://www.you
 </div>
 
 
-*[[6:22](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=382s)]* Another thing you're going to notice when we go over those seven churches: you're not going to find nowhere where Christ put the order out in any of the churches to shut down because they were so evil. That's not in the Bible. Yes, was there problem in these churches? Absolutely, absolutely. But Christ tell them to what? Repent, repent, repent, and get it right. That's what Christ ordered them. That's how we know Most High God is also working with his other camp.
+*[[6:51](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=411s)]* Another thing you're going to notice when we go over those seven churches: you're not going to find nowhere where Christ put the order out in any of the churches to shut down because they were so evil. That's not in the Bible. Yes, was there problem in these churches? Absolutely, absolutely. But Christ tell them to what? Repent, repent, repent, and get it right. That's what Christ ordered them. That's how we know Most High God is also working with his other camp.
 
-**[Daniel 12:10](/bible/daniel/12#v10)**  *[[8:09](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=489s)]*
+**[Daniel 12:10](/bible/daniel/12#v10)**  *[[8:32](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=512s)]*
 
 > <sup>[10](/bible/daniel/12#v10)</sup> Many shall be purified, and made white, and tried; but the wicked shall do wickedly: and none of the wicked shall understand; but the wise shall understand.
 
@@ -53,7 +53,7 @@ Reading from Definition of Asia Minor, shown on screen  *[[5:23](https://www.you
 - but the wise shall understand: The wise, the righteous, is going open the Bible, they're going to understand, because this is spiritual.
 
 
-**[Revelation 2:1-3](/bible/revelation/2#v1)**  *[[9:17](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=557s)]*
+**[Revelation 2:1-3](/bible/revelation/2#v1)**  *[[9:53](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=593s)]*
 
 > <sup>[1](/bible/revelation/2#v1)</sup> Unto the angel of the church of Ephesus write; These things saith he that holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks;
 
@@ -109,7 +109,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
 </div>
 
 
-**[Revelation 2:4-7](/bible/revelation/2#v4)**  *[[15:41](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=941s)]*
+**[Revelation 2:4-7](/bible/revelation/2#v4)**  *[[16:25](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=985s)]*
 
 > <sup>[4](/bible/revelation/2#v4)</sup> Nevertheless I have somewhat against thee, because thou hast left thy first love.
 
@@ -150,7 +150,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
 - To him that overcometh will I give to eat of the tree of life: Christ said the kingdom is only going to give to those that overcome. You must overcome your personal sin. All of us here, brothers and sisters, have something we battling with. If you sitting here, you say you're not battling with nothing, you might not be an Israelite. You got to overcome the wickedness of this place called Babylon the Great, America. Guess what: if you don't overcome it, you're going to die here. I always say this: never give up, never give in. If Paul can overcome it, you can overcome it too. And the Bible say Most High going to give you nothing you cannot overcome, you cannot handle.
 
 
-**[Revelation 2:8-11](/bible/revelation/2#v8)**  *[[30:34](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=1834s)]*
+**[Revelation 2:8-11](/bible/revelation/2#v8)**  *[[30:30](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=1830s)]*
 
 > <sup>[8](/bible/revelation/2#v8)</sup> And unto the angel of the church in Smyrna write; These things saith the first and the last, which was dead, and is alive;
 
@@ -235,7 +235,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
     This verse is telling you it's going to get real bad in here. It's talking about the Book of Life.
 
 
-**[Revelation 2:12-17](/bible/revelation/2#v12)**  *[[54:07](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=3247s)]*
+**[Revelation 2:12-17](/bible/revelation/2#v12)**  *[[54:10](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=3250s)]*
 
 > <sup>[12](/bible/revelation/2#v12)</sup> And to the angel of the church in Pergamos write; These things saith he which hath the sharp sword with two edges;
 
@@ -298,7 +298,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
     When a brother or sister make a mistake, some sin, you have to blast it before all. Why? Because others may see it. When you did something in IUIC, we suspended you, we did not do that to destroy you. We're not in the business of destroying soul. Our hope is you catch yourself and you fix it; that's the purpose, because we want you to show that godly sorrow.
 
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:08:37](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=4117s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:08:58](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=4138s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -311,7 +311,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
 - lest thou also be tempted: Be careful when you pass judgment. Tomorrow might be your turn, and then you're going to ask for mercy. Be careful with that spirit. If you put somebody out because of violence, be careful with that spirit also. Be very careful how you bring them back to the body.
 
 
-**[Revelation 2:18-29](/bible/revelation/2#v18)**  *[[1:13:24](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=4404s)]*
+**[Revelation 2:18-29](/bible/revelation/2#v18)**  *[[1:14:09](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=4449s)]*
 
 > <sup>[18](/bible/revelation/2#v18)</sup> And unto the angel of the church in Thyatira write; These things saith the Son of God, who hath his eyes like unto a flame of fire, and his feet are like fine brass;
 
@@ -406,7 +406,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
 > <sup>[29](/bible/revelation/2#v29)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches.
 
 
-**[Revelation 3:1-6](/bible/revelation/3#v1)**  *[[1:47:44](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=6464s)]*
+**[Revelation 3:1-6](/bible/revelation/3#v1)**  *[[1:48:09](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=6489s)]*
 
 > <sup>[1](/bible/revelation/3#v1)</sup> And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead.
 
@@ -501,7 +501,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
     
 
 
-**[Revelation 3:7-10](/bible/revelation/3#v7)**  *[[2:13:25](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=8005s)]*
+**[Revelation 3:7-10](/bible/revelation/3#v7)**  *[[2:13:45](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=8025s)]*
 
 > <sup>[7](/bible/revelation/3#v7)</sup> And to the angel of the church in Philadelphia write; These things saith he that is holy, he that is true, he that hath the key of David, he that openeth, and no man shutteth; and shutteth, and no man openeth;
 
@@ -556,7 +556,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
 - We here in our IUIC leadership, we try to prepare your mind for what's coming. Death is coming. Never give up, never give in. It's going to get bad.
 
 
-**[Revelation 3:11-12](/bible/revelation/3#v11)**  *[[2:28:40](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=8920s)]*
+**[Revelation 3:11-12](/bible/revelation/3#v11)**  *[[2:29:07](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=8947s)]*
 
 > <sup>[11](/bible/revelation/3#v11)</sup> Behold, I come quickly: hold that fast which thou hast, that no man take thy crown.
 
@@ -587,7 +587,7 @@ Reading from Definition of faint, shown on screen  *[[14:28](https://www.youtube
 
 ## In Closing
 
-*[[2:31:57](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=9117s)]* I'm not going to take time from Bishop Kani class. When I teach again, I'm going to do part two. I only got one church left, but I'm going to put it with another class. All right, so Israel, thank you for tuning. Again, happy Sabbath, brothers and sisters.
+*[[2:32:30](https://www.youtube.com/watch?v=JVKU9dWWv2k&t=9150s)]* I'm not going to take time from Bishop Kani class. When I teach again, I'm going to do part two. I only got one church left, but I'm going to put it with another class. All right, so Israel, thank you for tuning. Again, happy Sabbath, brothers and sisters.
 
 ---
 

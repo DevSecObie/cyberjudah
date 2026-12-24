@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
 
 ## Introduction
 
-*[[6:59](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=419s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Josiah with Officer John and two other officers (Captain G couldn't make it), on guided or blinded: learn to listen before you learn the hard way. The righteous rant takes on Ted Cruz and the dispensationalist heresy that makes the modern state of Israel God's people. The lesson is for the youth: honor your father and mother in word and deed, take correction as love, gather instruction from your youth up, and remember you are not regular but above all people. Choose life: be guided into the way of truth, or be blinded and learn the hard way.
+*[[7:28](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=448s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Josiah with Officer John and two other officers (Captain G couldn't make it), on guided or blinded: learn to listen before you learn the hard way. The righteous rant takes on Ted Cruz and the dispensationalist heresy that makes the modern state of Israel God's people. The lesson is for the youth: honor your father and mother in word and deed, take correction as love, gather instruction from your youth up, and remember you are not regular but above all people. Choose life: be guided into the way of truth, or be blinded and learn the hard way.
 
 ## Scriptures Opened
 
-**[Psalms 71:2](/bible/psalms/71#v2)**  *[[8:28](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=508s)]*
+**[Psalms 71:2](/bible/psalms/71#v2)**  *[[8:31](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=511s)]*
 
 > <sup>[2](/bible/psalms/71#v2)</sup> Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.
 
@@ -33,7 +33,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
 
 *[[11:59](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=719s)]* **In The News: Candace Owens: the 1948 state of Israel has been involved in demonic behavior since its creation, and the dispensationalist heresy was funded by the World Zionist Congress and spread through the Scofield Bible** — That heresy was funded by Esau, Amalek, the so-called white man.
 
-**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[11:59](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=719s)]*
+**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[12:47](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=767s)]*
 
 > <sup>[2](/bible/ezekiel/35#v2)</sup> Son of man, set thy face against mount Seir, and prophesy against it,
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[13:39](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=819s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[14:12](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=852s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -55,14 +55,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
 
 *[[16:05](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=965s)]* **In The News: A black Christian defends dispensationalism against Candace Owens as just reading the Bible literally, with the church saved through Christ and Israel saved in the end** — In that doctrine they separate the two: Israel is the white people, and the church is everybody else. They use the scriptures but twist who it's talking about.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[21:07](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1267s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[21:46](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1306s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
 - They say they read the Bible literally, but anytime we pull this scripture out, they say it doesn't mean that. With ships means cargo slave ships: the Israelites didn't take ships from Egypt to Jerusalem. Sold unto our enemies for bondmen and bondwomen, and no man shall buy you. Whosoever blesseth thee is talking about the people who went into slavery on ships, scattered to the four corners of the earth.
 
 
-**[Acts 7:37](/bible/acts/7#v37)**  *[[23:24](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1404s)]*
+**[Acts 7:37](/bible/acts/7#v37)**  *[[23:51](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1431s)]*
 
 > <sup>[37](/bible/acts/7#v37)</sup> This is that Moses, which said unto the children of Israel, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear.
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     This is he, that was in the church in the wilderness with the angel which spake to him in the mount Sina, and with our fathers: who received the lively oracles to give unto us:
 
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[24:54](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1494s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[25:19](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1519s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -88,14 +88,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[29:18](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1758s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[29:23](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1763s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
 - When he enslaved us, the so-called white man taught us Christmas, Easter, birthdays, Thanksgiving, Sunday worship, a white Jesus and every denomination. Dispensationalism is just another branch of it to confuse our people; non-denominational is the same white supremacist garbage by another name. Its founders, Philip Mauro, John Nelson Darby, James Hall Brooks and Cyrus Scofield, were all so-called white men. Anywhere there's evil and confusion, you'll find the white man.
 
 
-**[Revelation 1:14](/bible/revelation/1#v14)**  *[[30:05](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1805s)]*
+**[Revelation 1:14](/bible/revelation/1#v14)**  *[[30:54](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1854s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -108,21 +108,21 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     And his feet like unto fine brass, as if they burned in a furnace; and his voice as the sound of many waters.
 
 
-**[James 1:1](/bible/james/1#v1)**  *[[31:25](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1885s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[32:17](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1937s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
 - Christians pray for Israel, but the twelve tribes are scattered abroad, not in the land. Where's Benjamin, Levi, Ephraim and Manasseh? Black Christians, you don't understand the Bible.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[32:59](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=1979s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[33:38](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2018s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
 - The Israelites led away captive into all nations, and Jerusalem trodden down of the Gentiles: the people in the land now are Gentiles, until the times of the Gentiles be fulfilled. That's why I like to see that devil-on-devil argument about the Bible.
 
 
-**[Jeremiah 30:10](/bible/jeremiah/30#v10)**  *[[34:32](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2072s)]*
+**[Jeremiah 30:10](/bible/jeremiah/30#v10)**  *[[35:11](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2111s)]*
 
 > <sup>[10](/bible/jeremiah/30#v10)</sup> Therefore fear thou not, O my servant Jacob, saith the Lord; neither be dismayed, O Israel: for, lo, I will save thee from afar, and thy seed from the land of their captivity; and Jacob shall return, and shall be in rest, and be quiet, and none shall make him afraid.
 
@@ -139,9 +139,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Therefore all they that devour thee shall be devoured; and all thine adversaries, every one of them, shall go into captivity; and they that spoil thee shall be a spoil, and all that prey upon thee will I give for a prey.
 
 
-*[[38:32](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2312s)]* **In The News: Joe Biden: if there were not an Israel we'd have to invent one; it's the best three-billion-dollar investment we make, to protect America's interests in the region** — That's what happened: they invented the state of Israel, put those Caucasian people there in 1948, and misuse scriptures to say they're God's chosen people.
+*[[39:13](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2353s)]* **In The News: Joe Biden: if there were not an Israel we'd have to invent one; it's the best three-billion-dollar investment we make, to protect America's interests in the region** — That's what happened: they invented the state of Israel, put those Caucasian people there in 1948, and misuse scriptures to say they're God's chosen people.
 
-**[2 Esdras 7:57](/bible/2-esdras/7#v57)**  *[[40:51](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2451s)]*
+**[2 Esdras 7:57](/bible/2-esdras/7#v57)**  *[[41:27](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2487s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     For this is the life whereof Moses spake unto the people while he lived, saying, Choose thee life, that thou mayest live.
 
 
-**[Sirach 3:1](/bible/sirach/3#v1)**  *[[43:18](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2598s)]*
+**[Sirach 3:1](/bible/sirach/3#v1)**  *[[44:03](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2643s)]*
 
 > <sup>[1](/bible/sirach/3#v1)</sup> Hear me your father, O children, and do thereafter, that ye may be safe.
 
@@ -175,14 +175,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Whoso honoureth his father maketh an atonement for his sins:
 
 
-**[Sirach 3:7](/bible/sirach/3#v7)**  *[[47:43](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2863s)]*
+**[Sirach 3:7](/bible/sirach/3#v7)**  *[[47:38](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=2858s)]*
 
 > <sup>[7](/bible/sirach/3#v7)</sup> He that feareth the Lord will honour his father, and will do service unto his parents, as to his masters.
 
 - Teens with jobs don't complain to the boss; they do what they're told because they get something in return. Do the same for your parents, because there's treasure in heaven. In the Cosby Show clip, Theo says babysitting is a girl's job and he's irresponsible: that's an excuse. You might have a good point, but still do what your parents asked; they're teaching you a skill. A request from your parents, however easy they make it sound, is a commandment.
 
 
-**[Luke 17:9](/bible/luke/17#v9)**  *[[53:30](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3210s)]*
+**[Luke 17:9](/bible/luke/17#v9)**  *[[54:19](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3259s)]*
 
 > <sup>[9](/bible/luke/17#v9)</sup> Doth he thank that servant because he did the things that were commanded him? I trow not.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     So likewise ye, when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do.
 
 
-**[Colossians 3:17](/bible/colossians/3#v17)**  *[[55:07](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3307s)]*
+**[Colossians 3:17](/bible/colossians/3#v17)**  *[[55:58](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3358s)]*
 
 > <sup>[17](/bible/colossians/3#v17)</sup> And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him.
 
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Children, obey your parents in all things: for this is well pleasing unto the Lord.
 
 
-**[Ephesians 6:1](/bible/ephesians/6#v1)**  *[[57:27](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3447s)]*
+**[Ephesians 6:1](/bible/ephesians/6#v1)**  *[[57:34](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3454s)]*
 
 > <sup>[1](/bible/ephesians/6#v1)</sup> Children, obey your parents in the Lord: for this is right.
 
@@ -225,14 +225,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     That it may be well with thee, and thou mayest live long on the earth.
 
 
-**[Proverbs 17:25](/bible/proverbs/17#v25)**  *[[58:07](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3487s)]*
+**[Proverbs 17:25](/bible/proverbs/17#v25)**  *[[58:53](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3533s)]*
 
 > <sup>[25](/bible/proverbs/17#v25)</sup> A foolish son is a grief to his father, and bitterness to her that bare him.
 
 - An officer: a foolish son is a grief to his father, who wonders where he went wrong, and bitterness to the mother. As a new father, I can't love my child more than I love God. A fool is one who isn't studying or applying what his parents taught him.
 
 
-**[Sirach 3:8](/bible/sirach/3#v8)**  *[[1:00:19](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3619s)]*
+**[Sirach 3:8](/bible/sirach/3#v8)**  *[[1:00:45](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3645s)]*
 
 > <sup>[8](/bible/sirach/3#v8)</sup> Honour thy father and mother both in word and deed, that a blessing may come upon thee from them.
 
@@ -253,14 +253,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Glory not in the dishonour of thy father; for thy father’s dishonour is no glory unto thee.
 
 
-**[Leviticus 19:11](/bible/leviticus/19#v11)**  *[[1:05:45](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3945s)]*
+**[Leviticus 19:11](/bible/leviticus/19#v11)**  *[[1:06:00](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=3960s)]*
 
 > <sup>[11](/bible/leviticus/19#v11)</sup> Ye shall not steal, neither deal falsely, neither lie one to another.
 
 - In the clip, the boy hit another boy out of jealousy and then lied about a report card. Lying to your parents is sin; children and young adults have to repent of it. Don't hide your report card: your parents need to see it so you can be safe. The parents worked it out and apologized: that's Matthew 18.
 
 
-**[Sirach 6:18](/bible/sirach/6#v18)**  *[[1:08:12](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4092s)]*
+**[Sirach 6:18](/bible/sirach/6#v18)**  *[[1:08:23](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4103s)]*
 
 > <sup>[18](/bible/sirach/6#v18)</sup> My son, gather instruction from thy youth up: so shalt thou find wisdom till thine old age.
 
@@ -277,42 +277,42 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Come unto her as one that ploweth and soweth, and wait for her good fruits: for thou shalt not toil much in labouring about her, but thou shalt eat of her fruits right soon.
 
 
-**[Tobit 10:12](/bible/tobit/10#v12)**  *[[1:10:37](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4237s)]*
+**[Tobit 10:12](/bible/tobit/10#v12)**  *[[1:11:38](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4298s)]*
 
 > <sup>[12](/bible/tobit/10#v12)</sup> And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee of special trust; where are do not entreat her evil.
 
 - An officer: the Bible has report cards. When fathers and mothers are at work or out doing the work of the Lord, you want a good report, even after you marry and your in-laws become your parents. The father seals the instruction in his children so he can hear a good report of them.
 
 
-**[Deuteronomy 10:15](/bible/deuteronomy/10#v15)**  *[[1:16:26](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4586s)]*
+**[Deuteronomy 10:15](/bible/deuteronomy/10#v15)**  *[[1:17:09](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4629s)]*
 
 > <sup>[15](/bible/deuteronomy/10#v15)</sup> Only the Lord had a delight in thy fathers to love them, and he chose their seed after them, even you above all people, as it is this day.
 
 - Theo said he'd just get through high school and be regular, working at a gas station. We are the seed God chose above all people: black, Hispanic, Native American and the diaspora. Act like it: go to school and show the nations you're above them. A clean room is the same lesson: adults with filthy rooms didn't learn responsibility in their youth.
 
 
-**[Ecclesiastes 9:10](/bible/ecclesiastes/9#v10)**  *[[1:17:58](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4678s)]*
+**[Ecclesiastes 9:10](/bible/ecclesiastes/9#v10)**  *[[1:18:16](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4696s)]*
 
 > <sup>[10](/bible/ecclesiastes/9#v10)</sup> Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.
 
 - An officer: whatever your hand finds to do, in sixth grade or college, do it with your might, because there's no work or wisdom in the grave. Let your record say you did everything your father and mother asked you to do.
 
 
-**[2 Esdras 14:14](/bible/2-esdras/14#v14)**  *[[1:22:43](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4963s)]*
+**[2 Esdras 14:14](/bible/2-esdras/14#v14)**  *[[1:23:15](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=4995s)]*
 
 > <sup>[14](/bible/2-esdras/14#v14)</sup> Let go from thee mortal thoughts, cast away the burdens of man, put off now the weak nature,
 
 - Theo asked his dad to accept him as regular and love him anyway, and Cliff called it the dumbest thing he ever heard. You're not regular; you're God's chosen people. Let go from mortal thoughts and put off the weak nature: just average, just coasting. Haste to flee from these times by doing what God and your parents tell you.
 
 
-**[Proverbs 12:24](/bible/proverbs/12#v24)**  *[[1:24:14](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=5054s)]*
+**[Proverbs 12:24](/bible/proverbs/12#v24)**  *[[1:24:45](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=5085s)]*
 
 > <sup>[24](/bible/proverbs/12#v24)</sup> The hand of the diligent shall bear rule: but the slothful shall be under tribute.
 
 - An officer: the doctor didn't get there with a regular mindset; he was diligent. We're not undermining those occupations, but the children of God are supposed to bear rule, and it takes hard work.
 
 
-**[Proverbs 3:5](/bible/proverbs/3#v5)**  *[[1:25:00](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=5100s)]*
+**[Proverbs 3:5](/bible/proverbs/3#v5)**  *[[1:25:45](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=5145s)]*
 
 > <sup>[5](/bible/proverbs/3#v5)</sup> Trust in the Lord with all thine heart; and lean not unto thine own understanding.
 
@@ -332,7 +332,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
 - Some of our daughters don't have courage or emotional control. The mother of the seven sons stirred up her womanish thoughts, the soft, nurturing, weaker vessel, with a manly stomach: courage and emotional control. Put off the weak nature and endure; she endured the troubles of education too. Stirring up doesn't mean bringing those thoughts forward; it means putting them aside and putting on the word of God.
 
 
-**[Mark 3:31](/bible/mark/3#v31)**  *[[1:32:59](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=5579s)]*
+**[Mark 3:31](/bible/mark/3#v31)**  *[[1:33:42](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=5622s)]*
 
 > <sup>[31](/bible/mark/3#v31)</sup> There came then his brethren and his mother, and, standing without, sent unto him, calling him.
 
@@ -345,14 +345,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     For whosoever shall do the will of God, the same is my brother, and my sister, and mother.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:40:15](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6015s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:41:01](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6061s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - Laura blamed her mother for embarrassing her instead of taking accountability: I lost track of time is a lie. Saying I'll never forgive you is hatred, and holding on to it is a root of bitterness. Examine yourself: am I doing what my parents asked? A reprobate is void of judgment and can no longer see himself.
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:44:57](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6297s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:45:17](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6317s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
@@ -365,7 +365,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Be not deceived: evil communications corrupt good manners.
 
 
-**[Deuteronomy 23:17](/bible/deuteronomy/23#v17)**  *[[1:47:06](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6426s)]*
+**[Deuteronomy 23:17](/bible/deuteronomy/23#v17)**  *[[1:47:33](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6453s)]*
 
 > <sup>[17](/bible/deuteronomy/23#v17)</sup> There shall be no whore of the daughters of Israel, nor a sodomite of the sons of Israel.
 
@@ -382,14 +382,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     In like manner also, that women adorn themselves in modest apparel, with shamefacedness and sobriety; not with broided hair, or gold, or pearls, or costly array;
 
 
-**[Jude 1:23](/bible/jude/1#v23)**  *[[1:50:19](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6619s)]*
+**[Jude 1:23](/bible/jude/1#v23)**  *[[1:50:35](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6635s)]*
 
 > <sup>[23](/bible/jude/1#v23)</sup> And others save with fear, pulling them out of the fire; hating even the garment spotted by the flesh.
 
 - Sometimes salvation comes through fear: your parents have to yell and pull you out of the fire, like Laura's mother did at the party.
 
 
-**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[1:51:06](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6666s)]*
+**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[1:51:38](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6698s)]*
 
 > <sup>[6](/bible/hebrews/12#v6)</sup> For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.
 
@@ -406,35 +406,35 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     Now no chastening for the present seemeth to be joyous, but grievous: nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby.
 
 
-**[Sirach 26:10](/bible/sirach/26#v10)**  *[[1:53:25](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6805s)]*
+**[Sirach 26:10](/bible/sirach/26#v10)**  *[[1:53:55](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=6835s)]*
 
 > <sup>[10](/bible/sirach/26#v10)</sup> If thy daughter be shameless, keep her in straitly, lest she abuse herself through overmuch liberty.
 
 - An officer: the whole scene is written in the Bible. If thy daughter be shameless, keep her in straitly, lest she abuse herself through overmuch liberty. Liberty is given when we know you can handle it and discern good and evil.
 
 
-**[Deuteronomy 23:2](/bible/deuteronomy/23#v2)**  *[[2:00:13](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7213s)]*
+**[Deuteronomy 23:2](/bible/deuteronomy/23#v2)**  *[[2:00:38](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7238s)]*
 
 > <sup>[2](/bible/deuteronomy/23#v2)</sup> A bastard shall not enter into the congregation of the Lord; even to his tenth generation shall he not enter into the congregation of the Lord.
 
 - This is talking about the nations, but the word bastard is never positive: a bastard shall not enter into the congregation of the Lord. Without parents correcting you and nurturing you in thus saith the Lord, it's slim to none you get the kingdom. And God says don't bring them nations around my people.
 
 
-**[Psalms 34:18](/bible/psalms/34#v18)**  *[[2:04:34](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7474s)]*
+**[Psalms 34:18](/bible/psalms/34#v18)**  *[[2:05:20](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7520s)]*
 
 > <sup>[18](/bible/psalms/34#v18)</sup> The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.
 
 - A woman in a clip said she didn't learn accountability until a man taught it to her: accountability is like kryptonite to the black woman, because you didn't learn it from your fathers. Have a broken heart and a contrite spirit, and listen to your parents.
 
 
-**[2 Corinthians 10:12](/bible/2-corinthians/10#v12)**  *[[2:05:22](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7522s)]*
+**[2 Corinthians 10:12](/bible/2-corinthians/10#v12)**  *[[2:06:00](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7560s)]*
 
 > <sup>[12](/bible/2-corinthians/10#v12)</sup> For we dare not make ourselves of the number, or compare ourselves with some that commend themselves: but they measuring themselves by themselves, and comparing themselves among themselves, are not wise.
 
 - Children complain about their parents to their siblings or the youth in the congregation. Measuring yourselves by yourselves is not wise; of course they'll take your side.
 
 
-**[2 Esdras 9:11](/bible/2-esdras/9#v11)**  *[[2:06:48](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7608s)]*
+**[2 Esdras 9:11](/bible/2-esdras/9#v11)**  *[[2:07:26](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7646s)]*
 
 > <sup>[11](/bible/2-esdras/9#v11)</sup> And they that have loathed my law, while they had yet liberty, and, when as yet place of repentance was open unto them, understood not, but despised it;
 
@@ -447,7 +447,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "false-religion", "marriage-family"
     The same must know it after death by pain.
 
 
-**[Matthew 8:11](/bible/matthew/8#v11)**  *[[2:07:40](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7660s)]*
+**[Matthew 8:11](/bible/matthew/8#v11)**  *[[2:08:20](https://www.youtube.com/watch?v=wwNcY-HZMzk&t=7700s)]*
 
 > <sup>[11](/bible/matthew/8#v11)</sup> And I say unto you, That many shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven.
 

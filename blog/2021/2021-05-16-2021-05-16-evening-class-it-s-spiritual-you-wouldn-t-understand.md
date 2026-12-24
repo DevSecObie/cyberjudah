@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 
 ## Introduction
 
-*[[12:15](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=735s)]* Well, it's a blessing to be in Little Rock, Arkansas. And our prayer is that this place and location grows exponentially. Let's open up with First Corinthians chapter two. The lesson today is: It's spiritual, you wouldn't understand.
+*[[12:50](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=770s)]* Well, it's a blessing to be in Little Rock, Arkansas. And our prayer is that this place and location grows exponentially. Let's open up with First Corinthians chapter two. The lesson today is: It's spiritual, you wouldn't understand.
 
 ## Scriptures Opened
 
-**[1 Corinthians 2:1-3](/bible/1-corinthians/2#v1)**  *[[14:08](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=848s)]*
+**[1 Corinthians 2:1-3](/bible/1-corinthians/2#v1)**  *[[14:17](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=857s)]*
 
 > <sup>[1](/bible/1-corinthians/2#v1)</sup> And I, brethren, when I came to you, came not with excellency of speech or of wisdom, declaring unto you the testimony of God.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - And I was with you in weakness, and in fear, and in much trembling: When was Paul with them in weakness and fear and much trembling? Watch this.
 
 
-**[Acts 18:4-6](/bible/acts/18#v4)**  *[[21:37](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=1297s)]*
+**[Acts 18:4-6](/bible/acts/18#v4)**  *[[22:57](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=1377s)]*
 
 > <sup>[4](/bible/acts/18#v4)</sup> And he reasoned in the synagogue every sabbath, and persuaded the Jews and the Greeks.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - And you ain't got to spend all day with a Christian. If the spirit come on them, their eyes will be open, they'll see it, 'cause it's not hard. But if they want to argue and fuss and fight, let them go. You gotta shake the dust.
 
 
-**[1 Corinthians 2:4-5](/bible/1-corinthians/2#v4)**  *[[27:55](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=1675s)]*
+**[1 Corinthians 2:4-5](/bible/1-corinthians/2#v4)**  *[[28:33](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=1713s)]*
 
 > <sup>[4](/bible/1-corinthians/2#v4)</sup> And my speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power:
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - That your faith should not stand in the wisdom of men: Louis Farrakhan's a great orator, but he speaks the wisdom of men. Dr. Claude Anderson, he's economically sound. Dr. Umar Johnson speaks excellent. But that's the wisdom of man, that's the wisdom of this world. Paul didn't roll like that. He came with the power of God, meaning the gospel of Christ, and nobody can confound this power.
 
 
-**[1 Corinthians 2:6](/bible/1-corinthians/2#v6)**  *[[31:01](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=1861s)]*
+**[1 Corinthians 2:6](/bible/1-corinthians/2#v6)**  *[[31:12](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=1872s)]*
 
 > <sup>[6](/bible/1-corinthians/2#v6)</sup> Howbeit we speak wisdom among them that are perfect: yet not the wisdom of this world, nor of the princes of this world, that come to nought:
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
     It's impossible, people, you can't be perfect? Oh yes we can. See that word unity? You have many people on Facebook, on social media, talk about unity, but it's not being seen until you come into Israel. Now you see the schools popping up, brothers and sisters unified in the faith. Okay, now the nation starts: "Hey, hey, hey, this group right here, watch them." That makes nations nervous. What that is saying is bringing us, like we just read in 1 Kings 8:61, the application of God's commandments: that's what the knowledge of the Son of God is, unto a perfect man. The Lord still wants to see us growing to the measure of the stature of Christ.
 
 
-**[Colossians 1:27-28](/bible/colossians/1#v27)**  *[[34:23](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2063s)]*
+**[Colossians 1:27-28](/bible/colossians/1#v27)**  *[[34:57](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2097s)]*
 
 > <sup>[27](/bible/colossians/1#v27)</sup> To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Christ in you, the hope of glory:
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - that we may present every man perfect in Christ Jesus: Our job is to present one another perfect in Christ Jesus. This means we must learn the entirety of the Bible without leaving anything out, no matter how small a topic may seem at the moment; it might be big to somebody else.
 
 
-**[1 Corinthians 2:6-7](/bible/1-corinthians/2#v6)**  *[[38:38](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2318s)]*
+**[1 Corinthians 2:6-7](/bible/1-corinthians/2#v6)**  *[[39:26](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2366s)]*
 
 > <sup>[6](/bible/1-corinthians/2#v6)</sup> Howbeit we speak wisdom among them that are perfect: yet not the wisdom of this world, nor of the princes of this world, that come to nought:
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 > <sup>[7](/bible/1-corinthians/2#v7)</sup> But we speak the wisdom of God in a mystery, even the hidden wisdom, which God ordained before the world unto our glory:
 
 
-**[Luke 1:68-69](/bible/luke/1#v68)**  *[[43:22](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2602s)]*
+**[Luke 1:68-69](/bible/luke/1#v68)**  *[[43:48](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2628s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - And hath raised up an horn of salvation for us: A horn of salvation represents a leader, a king. Like for example if you read Daniel 8, where it said the great horn of Grecia was its first king, when it talks about Alexander the Greek. So the representation of a horn represents a king. So here in Luke is telling you the horn of salvation, which is a king, is Christ.
 
 
-**[1 Corinthians 2:8-9](/bible/1-corinthians/2#v8)**  *[[45:48](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2748s)]*
+**[1 Corinthians 2:8-9](/bible/1-corinthians/2#v8)**  *[[46:23](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2783s)]*
 
 > <sup>[8](/bible/1-corinthians/2#v8)</sup> Which none of the princes of this world knew: for had they known it, they would not have crucified the Lord of glory.
 
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
     Wow, that's a heavy verse. And cannot comprehend, meaning understand, the things that are promised to the righteous in time to come. This world that we live in right now, from then till now, this world is filled with unrighteousness and infirmity: sin and sickness.
 
 
-**[1 Corinthians 2:10](/bible/1-corinthians/2#v10)**  *[[49:52](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=2992s)]*
+**[1 Corinthians 2:10](/bible/1-corinthians/2#v10)**  *[[50:16](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3016s)]*
 
 > <sup>[10](/bible/1-corinthians/2#v10)</sup> But God hath revealed them unto us by his Spirit: for the Spirit searcheth all things, yea, the deep things of God.
 
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
     That's why when we teach the Bible, people often say, "What book are you reading? Where is that?" "It's the Bible." So as we begin to study and apply God's laws, the Lord opens our spiritual eyes. You ask people about the kingdom of heaven, they go, "Yeah, up in the sky." Then when we show them the kingdom of heaven on earth, they are shocked.
 
 
-**[Revelation 4:2-3](/bible/revelation/4#v2)**  *[[52:19](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3139s)]*
+**[Revelation 4:2-3](/bible/revelation/4#v2)**  *[[53:12](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3192s)]*
 
 > <sup>[2](/bible/revelation/4#v2)</sup> And immediately I was in the spirit: and, behold, a throne was set in heaven, and one sat on the throne.
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - and there was a rainbow round about the throne: I thought there's no color in heaven. And there's a rainbow, and not the LGBT crap either. People, we've been lied to for centuries. Now the lies gots to stop, and we're gonna stop them using the word of God.
 
 
-**[1 Corinthians 2:11](/bible/1-corinthians/2#v11)**  *[[55:18](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3318s)]*
+**[1 Corinthians 2:11](/bible/1-corinthians/2#v11)**  *[[55:28](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3328s)]*
 
 > <sup>[11](/bible/1-corinthians/2#v11)</sup> For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God.
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
     That's the same thing Paul was saying. The angel said to Ezra, you think you know, you've gone too far now in your questions, and you think you can understand the Most High. The Most High gives an understanding based on the scriptures that he has revealed to us.
 
 
-**[2 Esdras 4:5-11](/bible/2-esdras/4#v5)**  *[[56:52](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3412s)]*
+**[2 Esdras 4:5-11](/bible/2-esdras/4#v5)**  *[[57:26](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3446s)]*
 
 > <sup>[5](/bible/2-esdras/4#v5)</sup> And I said, Tell on, my lord. Then said he unto me, Go thy way, weigh me the weight of the fire, or measure me the blast of the wind, or call me again the day that is past.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - How should thy vessel then be able to comprehend the way of the Highest: How could you comprehend God? You can't explain fire, wind or yesterday, but you want to understand God. Wow.
 
 
-**[1 Corinthians 2:11-12](/bible/1-corinthians/2#v11)**  *[[1:00:48](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3648s)]*
+**[1 Corinthians 2:11-12](/bible/1-corinthians/2#v11)**  *[[1:01:05](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3665s)]*
 
 > <sup>[11](/bible/1-corinthians/2#v11)</sup> For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - but the spirit which is of God: That's this Bible.
 
 
-**[Daniel 7:27-28](/bible/daniel/7#v27)**  *[[1:01:34](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3694s)]*
+**[Daniel 7:27-28](/bible/daniel/7#v27)**  *[[1:02:11](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3731s)]*
 
 > <sup>[27](/bible/daniel/7#v27)</sup> And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the most High, whose kingdom is an everlasting kingdom, and all dominions shall serve and obey him.
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - Hitherto is the end of the matter: That's God's entire plan. That's what the whole Bible's about: the earth being given back to the Israelites. That's God's plan; there's no other plan. No, Mr. White Man, we don't care about your little books by Joel Osteen, T.D. Jakes. God's plan is to give the earth to the 12 tribes of Israel, and all people on the earth shall serve and obey the King of kings.
 
 
-**[1 Corinthians 2:13](/bible/1-corinthians/2#v13)**  *[[1:03:55](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3835s)]*
+**[1 Corinthians 2:13](/bible/1-corinthians/2#v13)**  *[[1:04:07](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=3847s)]*
 
 > <sup>[13](/bible/1-corinthians/2#v13)</sup> Which things also we speak, not in the words which man’s wisdom teacheth, but which the Holy Ghost teacheth; comparing spiritual things with spiritual.
 
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
     Comparing spiritual things with spiritual: that's what we do. It's spiritual, you wouldn't understand. It's the spirit that converts you, that changes you. The words of Christ, the law: that's what we do.
 
 
-**[1 Corinthians 2:14-15](/bible/1-corinthians/2#v14)**  *[[1:10:44](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4244s)]*
+**[1 Corinthians 2:14-15](/bible/1-corinthians/2#v14)**  *[[1:11:29](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4289s)]*
 
 > <sup>[14](/bible/1-corinthians/2#v14)</sup> But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned.
 
@@ -323,7 +323,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - yet he himself is judged of no man: Why? Because we are not only studying God's law, we are applying them to the best of our ability.
 
 
-**[1 Corinthians 6:1-2](/bible/1-corinthians/6#v1)**  *[[1:13:03](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4383s)]*
+**[1 Corinthians 6:1-2](/bible/1-corinthians/6#v1)**  *[[1:13:20](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4400s)]*
 
 > <sup>[1](/bible/1-corinthians/6#v1)</sup> Dare any of you, having a matter against another, go to law before the unjust, and not before the saints?
 
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - are ye unworthy to judge the smallest matters: Y'all got little issues amongst you, judge that stuff, Paul was saying. You know these Christians: "You can't judge me." These same sisters will take you to court for your child support, and they'll let the white man judge your black ass. They don't tell a white man, "You can't judge me, Mr. White Man." But when it comes to us, all we're doing is reading the Bible. We ain't throwing you in jail, we ain't taxing you with your money, we ain't taking nothing from you. We're reading a book.
 
 
-**[Isaiah 41:21-24](/bible/isaiah/41#v21)**  *[[1:18:26](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4706s)]*
+**[Isaiah 41:21-24](/bible/isaiah/41#v21)**  *[[1:18:54](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4734s)]*
 
 > <sup>[21](/bible/isaiah/41#v21)</sup> Produce your cause, saith the Lord; bring forth your strong reasons, saith the King of Jacob.
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - an abomination is he that chooseth you: Anybody that chooses them religions are an abomination, thus saith the Lord.
 
 
-**[2 Esdras 15:10](/bible/2-esdras/15#v10)**  *[[1:20:55](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4855s)]*
+**[2 Esdras 15:10](/bible/2-esdras/15#v10)**  *[[1:21:13](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4873s)]*
 
 > <sup>[10](/bible/2-esdras/15#v10)</sup> Behold, my people is led as a flock to the slaughter: I will not suffer them now to dwell in the land of Egypt:
 
@@ -368,7 +368,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
     Comparing spiritual things with spiritual: it's spiritual, you wouldn't understand. So Egypt biblically is synonymous for slavery, is synonymous for the house of bondage.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:22:44](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4964s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:23:06](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=4986s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -381,14 +381,14 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - where also our Lord was crucified: Christ's image and teaching is crucified here, put to death.
 
 
-**[2 Esdras 15:11](/bible/2-esdras/15#v11)**  *[[1:24:30](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5070s)]*
+**[2 Esdras 15:11](/bible/2-esdras/15#v11)**  *[[1:25:09](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5109s)]*
 
 > <sup>[11](/bible/2-esdras/15#v11)</sup> But I will bring them with a mighty hand and a stretched out arm, and smite Egypt with plagues, as before, and will destroy all the land thereof.
 
 - But I will bring them with a mighty hand and a stretched out arm: He's going to bring a deliverance to us. See, this ain't talking about during the time of Moses. This is way thousands of years after Moses. This ain't even talking about during the time of Esdras.
 
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[1:25:21](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5121s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[1:26:18](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5178s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -401,7 +401,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 > <sup>[12](/bible/revelation/11#v12)</sup> And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them.
 
 
-**[2 Esdras 15:12](/bible/2-esdras/15#v12)**  *[[1:27:39](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5259s)]*
+**[2 Esdras 15:12](/bible/2-esdras/15#v12)**  *[[1:28:30](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5310s)]*
 
 > <sup>[12](/bible/2-esdras/15#v12)</sup> Egypt shall mourn, and the foundation of it shall be smitten with the plague and punishment that God shall bring upon it.
 
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
     Here is calling this place Babylon. People trying to figure out, what's this Egypt talking about, what is this Babylon talking about, not realizing that just as Egypt in the past was this world superpower, just as ancient Babylon was a world superpower, so is America today the world's superpower, with the Israelites in captivity.
 
 
-**[2 Esdras 15:15-16](/bible/2-esdras/15#v15)**  *[[1:29:12](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5352s)]*
+**[2 Esdras 15:15-16](/bible/2-esdras/15#v15)**  *[[1:30:07](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5407s)]*
 
 > <sup>[15](/bible/2-esdras/15#v15)</sup> For the sword and their destruction draweth nigh, and one people shall stand up to fight against another, and swords in their hands.
 
@@ -431,7 +431,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 - and the course of their actions shall stand in their power: We see that right there.
 
 
-**[Jeremiah 49:20](/bible/jeremiah/49#v20)**  *[[1:32:31](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5551s)]*
+**[Jeremiah 49:20](/bible/jeremiah/49#v20)**  *[[1:33:18](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5598s)]*
 
 > <sup>[20](/bible/jeremiah/49#v20)</sup> Therefore hear the counsel of the Lord, that he hath taken against Edom; and his purposes, that he hath purposed against the inhabitants of Teman: Surely the least of the flock shall draw them out: surely he shall make their habitations desolate with them.
 
@@ -446,7 +446,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 
 *[[1:34:12](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5652s)]* **In The News: A news report on Israeli airstrikes into Gaza: "Israel warned occupants in advance to evacuate and said it was targeting..."** — Wait, pause right there. You know that's a lie. They said they want them to leave. If they're targeting Hamas, why would you give a "we're going to bomb that building"? That's a lie. They didn't want nobody. Everybody in that building is dead. Watch these so-called Israel. Y'all be thinking these people are so holy; Christians go, they're so right. Oh, they're the devil.
 
-*[[1:36:40](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5800s)]* **In The News: The same report: "Many woke up shaken after a night of siren sounding in Tel Aviv as interceptor missiles streaked into the sky."** — You know what they said: those rockets was being blown out the sky. Israel got something called the Iron Dome, where it targets other missiles and blows them up before they reach their target. Where they get that technology from? The United States of America. That's what happens.
+*[[1:36:18](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=5778s)]* **In The News: The same report: "Many woke up shaken after a night of siren sounding in Tel Aviv as interceptor missiles streaked into the sky."** — You know what they said: those rockets was being blown out the sky. Israel got something called the Iron Dome, where it targets other missiles and blows them up before they reach their target. Where they get that technology from? The United States of America. That's what happens.
 
 *[[1:47:37](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=6457s)]* **In The News: A video from East Jerusalem, a settler to the Palestinian woman who says "You are stealing my house": "And if I don't steal it, someone else is going to steal it."** — Do you hear that? Do you hear this? He said if I don't steal, someone else... They're trying to claim; they already know they're going to wipe them out, so "I'll claim this one, it's going to be mine." That's what they're doing.
 
@@ -459,7 +459,7 @@ tags: ["IUIC in the ClassRoom", "egypt"]
 
 <div class="reading">
 
-Reading from Article on screen: "Israel to expel Black Hebrew Israelites" · read by Captain Gedaliah  *[[1:52:04](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=6724s)]*
+Reading from Article on screen: "Israel to expel Black Hebrew Israelites" · read by Captain Gedaliah  *[[1:53:15](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=6795s)]*
 
 > Despite living in Israel for decades, Black Hebrew Israelites are being judged as not being authentically Jewish and face deportation as a result.
 
@@ -472,7 +472,7 @@ Reading from Article on screen: "Israel to expel Black Hebrew Israelites" · rea
 </div>
 
 
-**[2 Esdras 15:17](/bible/2-esdras/15#v17)**  *[[2:00:24](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=7224s)]*
+**[2 Esdras 15:17](/bible/2-esdras/15#v17)**  *[[2:01:06](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=7266s)]*
 
 > <sup>[17](/bible/2-esdras/15#v17)</sup> A man shall desire to go into a city, and shall not be able.
 
@@ -481,7 +481,7 @@ Reading from Article on screen: "Israel to expel Black Hebrew Israelites" · rea
 
 <div class="reading">
 
-Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian homes" · read by Captain Gedaliah  *[[2:04:39](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=7479s)]*
+Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian homes" · read by Captain Gedaliah  *[[2:05:24](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=7524s)]*
 
 > Israeli airstrikes damaged 500 Palestinian homes: Palestinian public works minister says 30 houses were completely destroyed in latest attack on Gaza Strip.
 
@@ -490,7 +490,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
 </div>
 
 
-**[2 Esdras 15:19-20](/bible/2-esdras/15#v19)**  *[[2:08:03](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=7683s)]*
+**[2 Esdras 15:19-20](/bible/2-esdras/15#v19)**  *[[2:08:31](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=7711s)]*
 
 > <sup>[19](/bible/2-esdras/15#v19)</sup> A man shall have no pity upon his neighbour, but shall destroy their houses with the sword, and spoil their goods, because of the lack of bread, and for great tribulation.
 
@@ -503,7 +503,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
 - from the east, and Libanus: Libanus is Lebanon. Write that down.
 
 
-**[Joel 3:1-6](/bible/joel/3#v1)**  *[[2:18:02](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=8282s)]*
+**[Joel 3:1-6](/bible/joel/3#v1)**  *[[2:18:39](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=8319s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 
@@ -538,7 +538,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
 - have ye sold unto the Grecians: The children of Judah and the children of Jerusalem, the elect, have you sold to the white man. That's what Grecians means: the white man.
 
 
-**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:29:26](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=8966s)]*
+**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:29:56](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=8996s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -555,7 +555,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
 - and they shall come up out of the land: So it's a mistake for you to ever say, yeah, that's the fulfillment, when we go back in 1967. That's not Bible prophecy. The prophecy is the Lord's going to gather us together and bring us up out of the land.
 
 
-**[Joel 3:7](/bible/joel/3#v7)**  *[[2:31:32](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9092s)]*
+**[Joel 3:7](/bible/joel/3#v7)**  *[[2:32:08](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9128s)]*
 
 > <sup>[7](/bible/joel/3#v7)</sup> Behold, I will raise them out of the place whither ye have sold them, and will return your recompence upon your own head:
 
@@ -568,7 +568,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
     So guess what, brothers, sisters: we got to patiently wait for that. We've got to faithfully wait for that thing, because it's going to happen.
 
 
-**[2 Esdras 15:24-29](/bible/2-esdras/15#v24)**  *[[2:33:55](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9235s)]*
+**[2 Esdras 15:24-29](/bible/2-esdras/15#v24)**  *[[2:34:29](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9269s)]*
 
 > <sup>[24](/bible/2-esdras/15#v24)</sup> Woe to them that sin, and keep not my commandments! saith the Lord.
 
@@ -591,7 +591,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
 - Where the nations of the dragons of Arabia shall come out with many chariots: The whole Arab world is witnessing what the Israelis are doing to the Palestinians with America's consent. They call it the Arab League, and right now it seems like they are very passive, but there's workings behind the scene.
 
 
-**[2 Esdras 15:30-31](/bible/2-esdras/15#v30)**  *[[2:38:14](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9494s)]*
+**[2 Esdras 15:30-31](/bible/2-esdras/15#v30)**  *[[2:38:48](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9528s)]*
 
 > <sup>[30](/bible/2-esdras/15#v30)</sup> Also the Carmanians raging in wrath shall go forth as the wild boars of the wood, and with great power shall they come, and join battle with them, and shall waste a portion of the land of the Assyrians.
 
@@ -602,7 +602,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
 - And then shall the dragons have the upper hand, remembering their nature: Remembering their nature, given in Genesis 16:11 and 12.
 
 
-**[Genesis 16:11-12](/bible/genesis/16#v11)**  *[[2:39:54](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9594s)]*
+**[Genesis 16:11-12](/bible/genesis/16#v11)**  *[[2:40:25](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=9625s)]*
 
 > <sup>[11](/bible/genesis/16#v11)</sup> And the angel of the Lord said unto her, Behold, thou art with child, and shalt bear a son, and shalt call his name Ishmael; because the Lord hath heard thy affliction.
 
@@ -636,7 +636,7 @@ Reading from Article on screen: "Israeli airstrikes damaged 500 Palestinian home
 
 ## In Closing
 
-*[[2:53:30](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=10410s)]* All praises. So brothers, sisters, I pray that you glean something from today's brief lesson.
+*[[2:54:18](https://www.youtube.com/watch?v=NfrP0vzKLNM&t=10458s)]* All praises. So brothers, sisters, I pray that you glean something from today's brief lesson.
 
 ---
 

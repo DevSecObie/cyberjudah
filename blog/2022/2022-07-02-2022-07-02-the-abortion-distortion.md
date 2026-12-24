@@ -21,11 +21,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 
 ## Scriptures Opened
 
-*[[7:29](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=449s)]* I'm going to give you my analogy. A woman who will go and have an abortion is worse than a crackhead, a gangbanger, a criminal, a career criminal that robs stores and kills somebody. A woman now making decision to kill the most defenseless human being that there is, is a child that's supposed to be safe inside her body, because God designed her body with fluid, with tissue, with an umbilical cord, with everything for that child to have the comforts of home. Okay, but she turns that into a death chamber, by knowing that it's alive in there. He can't fight back, he can't talk, he can't make any decisions, and she goes and sits down and allows a doctor to go and open it up and pull the child out and dismember it. That's a demonic evil. You're a monster. You are a monster.
+*[[7:31](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=451s)]* I'm going to give you my analogy. A woman who will go and have an abortion is worse than a crackhead, a gangbanger, a criminal, a career criminal that robs stores and kills somebody. A woman now making decision to kill the most defenseless human being that there is, is a child that's supposed to be safe inside her body, because God designed her body with fluid, with tissue, with an umbilical cord, with everything for that child to have the comforts of home. Okay, but she turns that into a death chamber, by knowing that it's alive in there. He can't fight back, he can't talk, he can't make any decisions, and she goes and sits down and allows a doctor to go and open it up and pull the child out and dismember it. That's a demonic evil. You're a monster. You are a monster.
 
-*[[10:26](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=626s)]* You made the decision to go and lay down and spread your legs, get pregnant, and you already came in with the preconceived notion of, if I get pregnant I'm gonna kill it. You know if you have sex that there's a possibility that life could come, and you already planned that if the life comes, I'm gonna execute it in the most violent way possible. So that's first degree murder.
+*[[10:33](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=633s)]* You made the decision to go and lay down and spread your legs, get pregnant, and you already came in with the preconceived notion of, if I get pregnant I'm gonna kill it. You know if you have sex that there's a possibility that life could come, and you already planned that if the life comes, I'm gonna execute it in the most violent way possible. So that's first degree murder.
 
-**[Psalms 16:8-11](/bible/psalms/16#v8)**  *[[12:04](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=724s)]*
+**[Psalms 16:8-11](/bible/psalms/16#v8)**  *[[12:23](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=743s)]*
 
 > <sup>[8](/bible/psalms/16#v8)</sup> I have set the Lord always before me: because he is at my right hand, I shall not be moved.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 - at thy right hand there are pleasures for evermore: At God's right hand, which is truth and righteousness, there are pleasures evermore.
 
 
-**[Isaiah 5:18-19](/bible/isaiah/5#v18)**  *[[21:29](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=1289s)]*
+**[Isaiah 5:18-19](/bible/isaiah/5#v18)**  *[[21:42](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=1302s)]*
 
 > <sup>[18](/bible/isaiah/5#v18)</sup> Woe unto them that draw iniquity with cords of vanity, and sin as it were with a cart rope:
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 - that we may know it: Tell us what that Bible says, because a lot of y'all roll up and y'all ask us and you don't like the answers. You won't read the Bible yourself, but when man of God go into the Bible and read it and bring it to you every week, you're coming back. You're in a haste to hear the word of God, but you're not in a haste to apply what God says.
 
 
-**[Luke 21:19](/bible/luke/21#v19)**  *[[32:12](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=1932s)]*
+**[Luke 21:19](/bible/luke/21#v19)**  *[[32:37](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=1957s)]*
 
 > <sup>[19](/bible/luke/21#v19)</sup> In your patience possess ye your souls.
 
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 - possess ye your souls: Because your soul is impatient and your soul wants everything right now, and your soul don't want to work for nothing, your soul don't care about nothing or no one else. And that mindset is what brings you to the point, male or female, when the decision comes for you, should another life come into the world, and you just eradicate it just like that, with no conscience, with no thought, and it doesn't even bother you, it doesn't even affect you.
 
 
-**[Isaiah 5:19-25](/bible/isaiah/5#v19)**  *[[37:07](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=2227s)]*
+**[Isaiah 5:19-25](/bible/isaiah/5#v19)**  *[[37:24](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=2244s)]*
 
 > <sup>[19](/bible/isaiah/5#v19)</sup> That say, Let him make speed, and hasten his work, that we may see it: and let the counsel of the Holy One of Israel draw nigh and come, that we may know it!
 
@@ -137,11 +137,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 
 *[[55:03](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=3303s)]* This is a testimony of a former abortion provider, Dr. Anthony Levatino. Okay, he used to do abortions, and he's testifying at the House Judiciary Committee in the Rayburn Office Building, and he's giving his depiction of what he experienced when he was a murderer.
 
-*[[56:24](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=3384s)]* **In The News: Dr. Anthony Levatino, a former abortion provider, testifying at the House Judiciary Committee: "For the first time in my life I really looked at that pile of body parts on the side of the table, and I didn't see her wonderful right to choose, and I didn't see all the money I just made. All I could see was somebody's son or daughter."** — Okay, this is crazy, man. He said only because he lost his child, he finally looked at the piles of body parts on the table, because an abortion, you literally rip the child to pieces,. Prior to his child dying he had no problem ripping. He ripped apart 1200 babies. But then when his child died, he looked at the dead babies on the table and he looked at the money he was making, and he realized, to hell with this woman's my body my choice.
+*[[55:59](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=3359s)]* **In The News: Dr. Anthony Levatino, a former abortion provider, testifying at the House Judiciary Committee: "For the first time in my life I really looked at that pile of body parts on the side of the table, and I didn't see her wonderful right to choose, and I didn't see all the money I just made. All I could see was somebody's son or daughter."** — Okay, this is crazy, man. He said only because he lost his child, he finally looked at the piles of body parts on the table, because an abortion, you literally rip the child to pieces,. Prior to his child dying he had no problem ripping. He ripped apart 1200 babies. But then when his child died, he looked at the dead babies on the table and he looked at the money he was making, and he realized, to hell with this woman's my body my choice.
 
-*[[1:02:00](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=3720s)]* That's why the Most High, he would say, when judgment came to Israel, he said leave the bodies up for the people to see it. When he told Moses to kill those rebellious souls, he said leave them up so that Israel could see it. They need to wake those women up and let them see the body on the table like that white man saw. That's the science of the white man.
+*[[1:02:11](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=3731s)]* That's why the Most High, he would say, when judgment came to Israel, he said leave the bodies up for the people to see it. When he told Moses to kill those rebellious souls, he said leave them up so that Israel could see it. They need to wake those women up and let them see the body on the table like that white man saw. That's the science of the white man.
 
-**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[1:04:20](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=3860s)]*
+**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[1:05:15](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=3915s)]*
 
 > <sup>[20](/bible/1-timothy/6#v20)</sup> O Timothy, keep that which is committed to thy trust, avoiding profane and vain babblings, and oppositions of science falsely so called:
 
@@ -152,15 +152,15 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 - and oppositions of science falsely so called: Your science is in opposition to God. And what they need to do: put the woman to sleep, yeah, but record the video and then give her a copy of the baby that you just ripped up and let her take it home.
 
 
-*[[1:06:44](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4004s)]* He killed 1200 with no problem, but once he felt the loss of life, and he said he held his child in his arms, then he started to look at those bodies that he ripped apart like they matter. All I was taught growing up was lies, man. Every single person around me lied.
+*[[1:06:55](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4015s)]* He killed 1200 with no problem, but once he felt the loss of life, and he said he held his child in his arms, then he started to look at those bodies that he ripped apart like they matter. All I was taught growing up was lies, man. Every single person around me lied.
 
 *[[1:08:23](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4103s)]* **In The News: A second doctor, describing a first-trimester suction abortion: "This is the most frequently performed abortion technique and is usually typically performed between 5 and 13 weeks of pregnancy."** — He said between five and eleven weeks, because the first four weeks, what, the woman realized, oh, my friend didn't come this month, and she probably says, you know, we'll wait, there's probably a week late. So it's easy for you to get from that 5 to that 11 week point. So he's describing what happens on the normal circumstances. This is what you're doing to that child.
 
-*[[1:14:14](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4454s)]* **In The News: The same doctor: "I stopped doing abortions because I realized this is not right. This is not what I should be doing."** — So the white man has a heart after all. You mothers with children, with young girls, with young sons, you need to show them this, because I never got to see this growing up.
+*[[1:14:07](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4447s)]* **In The News: The same doctor: "I stopped doing abortions because I realized this is not right. This is not what I should be doing."** — So the white man has a heart after all. You mothers with children, with young girls, with young sons, you need to show them this, because I never got to see this growing up.
 
 *[[1:15:17](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4517s)]* **In The News: Dr. Anthony Levatino, describing a third-trimester induced abortion: "While the woman waits for the laminaria to dilate her cervix, she carries her dead baby inside of her for two to three days."** — Yo, how you walk around with a dead baby inside of you that you know you just executed, when you let the injection come in, and now you have to go to sleep, wake up, go to sleep, wake up? But this woman, that feel comfortable, they wake up that day, for 24 hours they watch TV, they go to the store, whatever, and there's a dead child inside of them that they killed. This is sick, man. This is sick.
 
-**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[1:20:56](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4856s)]*
+**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[1:22:00](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=4920s)]*
 
 > <sup>[16](/bible/isaiah/29#v16)</sup> Surely your turning of things upside down shall be esteemed as the potter’s clay: for shall the work say of him that made it, He made me not? or shall the thing framed say of him that framed it, He had no understanding?
 
@@ -173,9 +173,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 - He had no understanding: And that's what y'all trying to say, that God don't know nothing, and all these liberties, these freedoms that have been granted to me to do whatever I want with my body is all that matters. When you're invading the privacy of that child to rip it apart and inject poison into it, you are the devil that the Bible speaks of.
 
 
-*[[1:24:43](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5083s)]* You know, I don't care what the government says, I don't care what the law says, because y'all just repeating what the most evilest people on the face of the planet wrote into law. Their laws go against God.
+*[[1:24:48](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5088s)]* You know, I don't care what the government says, I don't care what the law says, because y'all just repeating what the most evilest people on the face of the planet wrote into law. Their laws go against God.
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:24:53](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5093s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:25:10](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5110s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "repentance"]
 
 <div class="reading">
 
-Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5205s)]*
+Reading from The article on Dick's Sporting Goods  *[[1:27:50](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5270s)]*
 
 > Dick's Sporting Goods. CEO announces travel expenses reimbursement to employees seeking abortions in other states.
 
@@ -209,7 +209,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 </div>
 
 
-**[1 Corinthians 7:4](/bible/1-corinthians/7#v4)**  *[[1:30:55](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5455s)]*
+**[1 Corinthians 7:4](/bible/1-corinthians/7#v4)**  *[[1:31:08](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5468s)]*
 
 > <sup>[4](/bible/1-corinthians/7#v4)</sup> The wife hath not power of her own body, but the husband: and likewise also the husband hath not power of his own body, but the wife.
 
@@ -218,7 +218,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - The wife hath not power of her own body: So the Bible don't say that it's your body your choice, black woman. The white man told you that, and the Bible says that he rules with the spirit of Satan.
 
 
-**[1 Corinthians 6:18-19](/bible/1-corinthians/6#v18)**  *[[1:31:58](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5518s)]*
+**[1 Corinthians 6:18-19](/bible/1-corinthians/6#v18)**  *[[1:32:07](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5527s)]*
 
 > <sup>[18](/bible/1-corinthians/6#v18)</sup> Flee fornication. Every sin that a man doeth is without the body; but he that committeth fornication sinneth against his own body.
 
@@ -237,7 +237,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - and ye are not your own: You're not your own. God gave you life temporary. God used that dust to make your body, and he sent a soul into it, and you go right back to God. You don't go and do your own thing. You do your own thing in that body while you're on earth, but you got to answer to God in that body and come back before him. In the end you are going to pay. You're gonna have to stand before God. That's why the scriptures tell you, repent, for the kingdom of heaven is at hand.
 
 
-**[Revelation 20:11-12](/bible/revelation/20#v11)**  *[[1:38:27](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5907s)]*
+**[Revelation 20:11-12](/bible/revelation/20#v11)**  *[[1:38:51](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=5931s)]*
 
 > <sup>[11](/bible/revelation/20#v11)</sup> And I saw a great white throne, and him that sat on it, from whose face the earth and the heaven fled away; and there was found no place for them.
 
@@ -260,7 +260,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - and the dead were judged: Did the white man tell you that you're going to be judged? Did the white man tell you that you're going to stand before the God of heaven and earth, the creator? White man been telling you lies, and y'all been listening to them because they sound good. You better repent. You better realize what you did was wrong and ask God for forgiveness.
 
 
-**[1 Corinthians 7:23-24](/bible/1-corinthians/7#v23)**  *[[1:46:19](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=6379s)]*
+**[1 Corinthians 7:23-24](/bible/1-corinthians/7#v23)**  *[[1:46:23](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=6383s)]*
 
 > <sup>[23](/bible/1-corinthians/7#v23)</sup> Ye are bought with a price; be not ye the servants of men.
 
@@ -279,7 +279,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - therein abide with God: Abide with God. Don't go with society, don't go with the lies, don't go with the deception, don't go with the evil. Abide with God.
 
 
-**[Luke 12:1-9](/bible/luke/12#v1)**  *[[1:48:05](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=6485s)]*
+**[Luke 12:1-9](/bible/luke/12#v1)**  *[[1:48:17](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=6497s)]*
 
 > <sup>[1](/bible/luke/12#v1)</sup> In the mean time, when there were gathered together an innumerable multitude of people, insomuch that they trode one upon another, he began to say unto his disciples first of all, Beware ye of the leaven of the Pharisees, which is hypocrisy.
 
@@ -338,7 +338,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - shall be denied before the angels of God: Because you got to go into that courtroom and the angels are going to be there, and you're going to realize that you are guilty, you're going to realize that you have to pay. You're not off the hook if you took your woman to an abortion clinic, if you gave her the money to kill the baby.
 
 
-**[2 Corinthians 7:9-11](/bible/2-corinthians/7#v9)**  *[[2:01:10](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7270s)]*
+**[2 Corinthians 7:9-11](/bible/2-corinthians/7#v9)**  *[[2:01:35](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7295s)]*
 
 > <sup>[9](/bible/2-corinthians/7#v9)</sup> Now I rejoice, not that ye were made sorry, but that ye sorrowed to repentance: for ye were made sorry after a godly manner, that ye might receive damage by us in nothing.
 
@@ -369,7 +369,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - to be clear in this matter: You're clear in the matter because you repented to God. You said, I'm never going to do this again, and I'm going to try to preserve life.
 
 
-**[Luke 12:10](/bible/luke/12#v10)**  *[[2:08:12](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7692s)]*
+**[Luke 12:10](/bible/luke/12#v10)**  *[[2:08:20](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7700s)]*
 
 > <sup>[10](/bible/luke/12#v10)</sup> And whosoever shall speak a word against the Son of man, it shall be forgiven him: but unto him that blasphemeth against the Holy Ghost it shall not be forgiven.
 
@@ -378,7 +378,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - but unto him that blasphemeth against the Holy Ghost: The Holy Ghost is the law. There's no forgiveness for you, because the laws of God governs this world. It molds relationships, it teaches us to have compassion, it teaches us to appreciate life. With us lawless, we're not human. That's why it says with Adam, the breath of life was put into him, which is these laws, and the breath of life teaches us to appreciate life and care.
 
 
-**[Ephesians 6:11-12](/bible/ephesians/6#v11)**  *[[2:09:17](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7757s)]*
+**[Ephesians 6:11-12](/bible/ephesians/6#v11)**  *[[2:09:33](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7773s)]*
 
 > <sup>[11](/bible/ephesians/6#v11)</sup> Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.
 
@@ -389,7 +389,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - against spiritual wickedness in high places: Mr. is spiritual wickedness in high places: I'm gonna pay, I'm gonna give you four thousand dollars as an incentive to kill, and then tell you I respect your right to choose. How you respect someone's right to kill another life that didn't do nothing to you?
 
 
-**[Hosea 9:1-16](/bible/hosea/9#v1)**  *[[2:11:36](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7896s)]*
+**[Hosea 9:1-16](/bible/hosea/9#v1)**  *[[2:12:11](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=7931s)]*
 
 > <sup>[1](/bible/hosea/9#v1)</sup> Rejoice not, O Israel, for joy, as other people: for thou hast gone a whoring from thy God, thou hast loved a reward upon every cornfloor.
 
@@ -472,7 +472,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - the beloved fruit of their womb: So you need to repent, because the Most High will, when you do attach yourself to something you love, because you never repent, the Most High will take it from you.
 
 
-**[Matthew 20:28](/bible/matthew/20#v28)**  *[[2:27:06](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=8826s)]*
+**[Matthew 20:28](/bible/matthew/20#v28)**  *[[2:27:26](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=8846s)]*
 
 > <sup>[28](/bible/matthew/20#v28)</sup> Even as the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.
 
@@ -481,7 +481,7 @@ Reading from The article on Dick's Sporting Goods  *[[1:26:45](https://www.youtu
 - and to give his life a ransom for many: Christ gave up his life to ransom your life. So what you should get from this class is you need to change. You need to do some soul searching. You need to see that this is wrong, and don't let society or the evils of this world or the wicked forces in high places make you feel that God's way is wrong.
 
 
-**[2 Corinthians 5:17-18](/bible/2-corinthians/5#v17)**  *[[2:28:16](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=8896s)]*
+**[2 Corinthians 5:17-18](/bible/2-corinthians/5#v17)**  *[[2:28:31](https://www.youtube.com/watch?v=qTXwgUAqcL4&t=8911s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 

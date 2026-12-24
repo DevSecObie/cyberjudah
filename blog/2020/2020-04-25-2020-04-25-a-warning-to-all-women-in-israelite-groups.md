@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 
 ## Introduction
 
-*[[4:59](https://www.youtube.com/watch?v=J7RaBKZubhk&t=299s)]* Shalom, Shalom Israel. Happy Sabbath, glad to be able to bring in another Sabbath with you. So I don't want to waste no time, I want to get right into my topic. Every week I announce here we're not affiliated with any other Israelite group, and the people who are new, who don't understand nothing about the Israelite movement, they just bumped on them in social media or online something and get upset: why, why, why, why you causing division? Y'all gonna see tonight why I've been saying what I've been saying about not being affiliated with any other Israelite group. There was a video circulated on YouTube by someone that was with another Israelite group, and they gave their account of being in that other Israelite group. I don't have to target anybody to put us in a position to spread the gospel and wake our people up. I don't have to target anybody, but sometimes people come in the line of fire, and sometimes people are try to stop us from pushing this gospel the way we need to, and we got to pump their brakes and set the record straight. So this is only to set the record straight, okay.
+*[[5:07](https://www.youtube.com/watch?v=J7RaBKZubhk&t=307s)]* Shalom, Shalom Israel. Happy Sabbath, glad to be able to bring in another Sabbath with you. So I don't want to waste no time, I want to get right into my topic. Every week I announce here we're not affiliated with any other Israelite group, and the people who are new, who don't understand nothing about the Israelite movement, they just bumped on them in social media or online something and get upset: why, why, why, why you causing division? Y'all gonna see tonight why I've been saying what I've been saying about not being affiliated with any other Israelite group. There was a video circulated on YouTube by someone that was with another Israelite group, and they gave their account of being in that other Israelite group. I don't have to target anybody to put us in a position to spread the gospel and wake our people up. I don't have to target anybody, but sometimes people come in the line of fire, and sometimes people are try to stop us from pushing this gospel the way we need to, and we got to pump their brakes and set the record straight. So this is only to set the record straight, okay.
 
 ## Scriptures Opened
 
@@ -25,13 +25,13 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 
 *[[31:47](https://www.youtube.com/watch?v=J7RaBKZubhk&t=1907s)]* **In The News: The woman in the video: "go listen to how the sisters get treated at the other places"** — Now this is the key reason why we are watching this video tonight. Pause it first. She says, I wasn't gonna name it, okay, but we know what's on the tip of her tongue. Let's see what name she's gonna give.
 
-*[[34:25](https://www.youtube.com/watch?v=J7RaBKZubhk&t=2065s)]* We can take her off the screen now. I just had to let y'all watch the whole thing so that it could be clear that her only reference to the evil that she experienced there, the only reference she had, was the IUIC. Don't call her no names, let's not make this about her. I just want you to understand why it's so important for me to put the disclaimer, we're not affiliated with any other group. I don't know if she's telling the truth, I don't know if she's lying, I don't know.
+*[[34:23](https://www.youtube.com/watch?v=J7RaBKZubhk&t=2063s)]* We can take her off the screen now. I just had to let y'all watch the whole thing so that it could be clear that her only reference to the evil that she experienced there, the only reference she had, was the IUIC. Don't call her no names, let's not make this about her. I just want you to understand why it's so important for me to put the disclaimer, we're not affiliated with any other group. I don't know if she's telling the truth, I don't know if she's lying, I don't know.
 
-*[[37:07](https://www.youtube.com/watch?v=J7RaBKZubhk&t=2227s)]* If you're experiencing any of the stuff that that woman just said, I will pay for your plane ticket to New York to Friday Night Raw. I'm paying for your plane ticket to come here so that you speak your own testimony here with me side by side. So if any of you sisters in the sound of my voice are experiencing one of the leaders putting pressure on you to have one of your little daughters as their wives, let me know.
+*[[37:43](https://www.youtube.com/watch?v=J7RaBKZubhk&t=2263s)]* If you're experiencing any of the stuff that that woman just said, I will pay for your plane ticket to New York to Friday Night Raw. I'm paying for your plane ticket to come here so that you speak your own testimony here with me side by side. So if any of you sisters in the sound of my voice are experiencing one of the leaders putting pressure on you to have one of your little daughters as their wives, let me know.
 
-*[[44:04](https://www.youtube.com/watch?v=J7RaBKZubhk&t=2644s)]* Has any of you women in Israel United in Christ experienced that or is going through that? I only want to hear from the women, not from the men. Have any of you sisters in any of the schools experiencing pressure, when you turn 12 years old, of being married off to a 50 year old man? Even if it didn't happen to you, have you heard in Israel United in Christ of us lining up twelve-year-old girls to marry anybody, any age?
+*[[44:07](https://www.youtube.com/watch?v=J7RaBKZubhk&t=2647s)]* Has any of you women in Israel United in Christ experienced that or is going through that? I only want to hear from the women, not from the men. Have any of you sisters in any of the schools experiencing pressure, when you turn 12 years old, of being married off to a 50 year old man? Even if it didn't happen to you, have you heard in Israel United in Christ of us lining up twelve-year-old girls to marry anybody, any age?
 
-**[Malachi 3:8](/bible/malachi/3#v8)**  *[[49:41](https://www.youtube.com/watch?v=J7RaBKZubhk&t=2981s)]*
+**[Malachi 3:8](/bible/malachi/3#v8)**  *[[50:25](https://www.youtube.com/watch?v=J7RaBKZubhk&t=3025s)]*
 
 > <sup>[8](/bible/malachi/3#v8)</sup> Will a man rob God? Yet ye have robbed me. But ye say, Wherein have we robbed thee? In tithes and offerings.
 
@@ -42,9 +42,9 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - So nobody can say in Israel United in Christ we use this to take people money. We gave the sense of what the scripture mean.
 
 
-*[[55:19](https://www.youtube.com/watch?v=J7RaBKZubhk&t=3319s)]* Have you ever heard Israel United in Christ call people an antichrist? Because when people want to go, we'd be like goodbye, we don't care. Well, one thing we've established here tonight, that that don't fly in IUIC, okay. But I'm just letting y'all know, I gotta be clear with you, to show you that there is a campaign out to destroy us and what we worked so hard to build.
+*[[55:21](https://www.youtube.com/watch?v=J7RaBKZubhk&t=3321s)]* Have you ever heard Israel United in Christ call people an antichrist? Because when people want to go, we'd be like goodbye, we don't care. Well, one thing we've established here tonight, that that don't fly in IUIC, okay. But I'm just letting y'all know, I gotta be clear with you, to show you that there is a campaign out to destroy us and what we worked so hard to build.
 
-*[[1:00:52](https://www.youtube.com/watch?v=J7RaBKZubhk&t=3652s)]* And they were calling the leader there the comforter that the Bible speaks of. The Bible speaks that God will set a comforter; it's not no man, okay. If you're in an organization where you're saying a man is a comforter, you better off going to Creflo Dollar, go deal with Creflo Dollar, okay. You get better treatment there, cuz at least Creflo Dollar, you're not gonna hear about them going after you when you're 12 years old.
+*[[1:01:04](https://www.youtube.com/watch?v=J7RaBKZubhk&t=3664s)]* And they were calling the leader there the comforter that the Bible speaks of. The Bible speaks that God will set a comforter; it's not no man, okay. If you're in an organization where you're saying a man is a comforter, you better off going to Creflo Dollar, go deal with Creflo Dollar, okay. You get better treatment there, cuz at least Creflo Dollar, you're not gonna hear about them going after you when you're 12 years old.
 
 **[Exodus 22:16](/bible/exodus/22#v16)**  *[[1:02:26](https://www.youtube.com/watch?v=J7RaBKZubhk&t=3746s)]*
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - If he loves you and cares about you, he will have proof that this is my wife. You got a title for your house, you got a title for your car, you got paperwork for your dog, but you don't have paperwork to show that you're in a committed loving relationship: you are a fool.
 
 
-**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[1:21:48](https://www.youtube.com/watch?v=J7RaBKZubhk&t=4908s)]*
+**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[1:22:16](https://www.youtube.com/watch?v=J7RaBKZubhk&t=4936s)]*
 
 - A lot of Israelite groups hate Paul's letters. They hate Paul's letters because Paul said stuff like this.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - and let every woman have her own husband: And now husband is yours and you ain't sharing him, okay. So a lot of people hate Paul because when the argument comes up about multiple wives, we go to this right here, okay, and they say I'm not listening to Paul.
 
 
-**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[1:23:31](https://www.youtube.com/watch?v=J7RaBKZubhk&t=5011s)]*
+**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[1:23:55](https://www.youtube.com/watch?v=J7RaBKZubhk&t=5035s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - This ain't no attack on you, but we're gonna defend ourself, because that was evil what the woman said.
 
 
-**[1 Timothy 1:1-4](/bible/1-timothy/1#v1)**  *[[1:27:08](https://www.youtube.com/watch?v=J7RaBKZubhk&t=5228s)]*
+**[1 Timothy 1:1-4](/bible/1-timothy/1#v1)**  *[[1:27:41](https://www.youtube.com/watch?v=J7RaBKZubhk&t=5261s)]*
 
 > <sup>[1](/bible/1-timothy/1#v1)</sup> Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope;
 
@@ -116,9 +116,9 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - rather than godly edifying which is in faith: When you come to a place to learn, you shouldn't have a whole bunch of questions. Don't just believe because everybody is that feel-good religion, but that's what that girl did there, okay.
 
 
-*[[1:34:18](https://www.youtube.com/watch?v=J7RaBKZubhk&t=5658s)]* Before she went to social media, where she should have went? If you're in a place that calls himself a church and little girls 12 years old being forced into relationships, I'm not going to anybody inside the church, because they're all evil. I'm not going to the leadership; if I see this with my own eyes, the leadership is corrupt. I'm telling y'all right now, if you are hearing a twelve-year-old girl getting ready to be with a 50 year old man, that's against the laws of the land. Don't let them pull no bible scriptures to tell you it's okay. 12 years old, I don't know nothing, okay. Even the age that we give, 21, you still don't know nothing. I've told grown woman, stay by yourself right now.
+*[[1:34:16](https://www.youtube.com/watch?v=J7RaBKZubhk&t=5656s)]* Before she went to social media, where she should have went? If you're in a place that calls himself a church and little girls 12 years old being forced into relationships, I'm not going to anybody inside the church, because they're all evil. I'm not going to the leadership; if I see this with my own eyes, the leadership is corrupt. I'm telling y'all right now, if you are hearing a twelve-year-old girl getting ready to be with a 50 year old man, that's against the laws of the land. Don't let them pull no bible scriptures to tell you it's okay. 12 years old, I don't know nothing, okay. Even the age that we give, 21, you still don't know nothing. I've told grown woman, stay by yourself right now.
 
-**[1 Timothy 1:5-10](/bible/1-timothy/1#v5)**  *[[1:39:43](https://www.youtube.com/watch?v=J7RaBKZubhk&t=5983s)]*
+**[1 Timothy 1:5-10](/bible/1-timothy/1#v5)**  *[[1:40:35](https://www.youtube.com/watch?v=J7RaBKZubhk&t=6035s)]*
 
 > <sup>[5](/bible/1-timothy/1#v5)</sup> Now the end of the commandment is charity out of a pure heart, and of a good conscience, and of faith unfeigned:
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - For whoremongers: And they're using you women to do it, and you women don't know the law, so they take advantage of you, and they move from woman to woman to woman to woman and say God said. No, God didn't say that. We can't build a nation like that.
 
 
-**[Titus 1:1-4](/bible/titus/1#v1)**  *[[1:49:30](https://www.youtube.com/watch?v=J7RaBKZubhk&t=6570s)]*
+**[Titus 1:1-4](/bible/titus/1#v1)**  *[[1:49:55](https://www.youtube.com/watch?v=J7RaBKZubhk&t=6595s)]*
 
 > <sup>[1](/bible/titus/1#v1)</sup> Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God’s elect, and the acknowledging of the truth which is after godliness;
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - from God the Father and the Lord Jesus Christ our Saviour: Because he sent his son down to be a mediator between us and him.
 
 
-**[Titus 1:5-16](/bible/titus/1#v5)**  *[[1:58:05](https://www.youtube.com/watch?v=J7RaBKZubhk&t=7085s)]*
+**[Titus 1:5-16](/bible/titus/1#v5)**  *[[1:58:07](https://www.youtube.com/watch?v=J7RaBKZubhk&t=7087s)]*
 
 > <sup>[5](/bible/titus/1#v5)</sup> For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:
 
@@ -261,7 +261,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - and unto every good work reprobate: Meaning they're clueless, they don't know right from wrong. You can't take them from the wickedness of the world and then make their life worse.
 
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[2:27:58](https://www.youtube.com/watch?v=J7RaBKZubhk&t=8878s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[2:28:38](https://www.youtube.com/watch?v=J7RaBKZubhk&t=8918s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - Because when we saw our first case of a husband and wife that didn't agree together, it's in the very beginning of the book, and that's called the fall of man. Once they disagreed, or they didn't come to the proper understanding of what the Most High wants, he said get out.
 
 
-**[Hebrews 13:1-4](/bible/hebrews/13#v1)**  *[[2:31:42](https://www.youtube.com/watch?v=J7RaBKZubhk&t=9102s)]*
+**[Hebrews 13:1-4](/bible/hebrews/13#v1)**  *[[2:32:25](https://www.youtube.com/watch?v=J7RaBKZubhk&t=9145s)]*
 
 > <sup>[1](/bible/hebrews/13#v1)</sup> Let brotherly love continue.
 
@@ -301,7 +301,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - but whoremongers and adulterers God will judge: Certain things we just got to leave for God to judge. You cannot fix it, you can't make it better, you just have to leave it where it is and let God deal with them.
 
 
-**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[2:38:05](https://www.youtube.com/watch?v=J7RaBKZubhk&t=9485s)]*
+**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[2:38:40](https://www.youtube.com/watch?v=J7RaBKZubhk&t=9520s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 - You should be clear that the world is gonna come to an end, and I don't want to die with the world. Let go of all the evil that you're attached to and change your life to what the scriptures say, and align yourself with people that want what God wants: a husband and wife that agree together, Brotherhood and unity and peace and mercy and grace.
 
 
-**[Sirach 42:9-10](/bible/sirach/42#v9)**  *[[2:44:36](https://www.youtube.com/watch?v=J7RaBKZubhk&t=9876s)]*
+**[Sirach 42:9-10](/bible/sirach/42#v9)**  *[[2:46:07](https://www.youtube.com/watch?v=J7RaBKZubhk&t=9967s)]*
 
 > <sup>[9](/bible/sirach/42#v9)</sup> The father waketh for the daughter, when no man knoweth; and the care for her taketh away sleep: when she is young, lest she pass away the flower of her age; and being married, lest she should be hated:
 
@@ -331,7 +331,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "unity", "women"]
 
 <div class="reading">
 
-Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[[2:53:03](https://www.youtube.com/watch?v=J7RaBKZubhk&t=10383s)]*
+Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[[2:54:36](https://www.youtube.com/watch?v=J7RaBKZubhk&t=10476s)]*
 
 > A marriage in ancient Rome was strictly monogamous institution. A Roman citizen by law could have only one spouse at the time. The practice of monogamy distinguished the Greeks and the Romans from the other ancient civilizations.
 
@@ -352,7 +352,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 </div>
 
 
-**[1 Corinthians 7:12-17](/bible/1-corinthians/7#v12)**  *[[2:58:17](https://www.youtube.com/watch?v=J7RaBKZubhk&t=10697s)]*
+**[1 Corinthians 7:12-17](/bible/1-corinthians/7#v12)**  *[[2:59:31](https://www.youtube.com/watch?v=J7RaBKZubhk&t=10771s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 
@@ -387,7 +387,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 - as the Lord hath called every one: Cuz God called you here, not IUIC, not this camp or that camp. You're here because the Most High called you here.
 
 
-**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[3:19:08](https://www.youtube.com/watch?v=J7RaBKZubhk&t=11948s)]*
+**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[3:19:45](https://www.youtube.com/watch?v=J7RaBKZubhk&t=11985s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -412,7 +412,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 - let him be unto thee as an heathen man: Treat him like the way you would treat the heathen. They're not getting salvation, they're ungodly.
 
 
-**[1 Corinthians 10:25-28](/bible/1-corinthians/10#v25)**  *[[3:28:06](https://www.youtube.com/watch?v=J7RaBKZubhk&t=12486s)]*
+**[1 Corinthians 10:25-28](/bible/1-corinthians/10#v25)**  *[[3:29:00](https://www.youtube.com/watch?v=J7RaBKZubhk&t=12540s)]*
 
 > <sup>[25](/bible/1-corinthians/10#v25)</sup> Whatsoever is sold in the shambles, that eat, asking no question for conscience sake:
 
@@ -435,7 +435,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 - eat not: So don't eat with him, because now he's trying to get you to follow his belief. So Paul was telling you how to deal with the people with these multiple different beliefs and gods. You're trying to win them over, but they trying to push their God on you.
 
 
-**[1 Corinthians 7:10-11](/bible/1-corinthians/7#v10)**  *[[3:36:28](https://www.youtube.com/watch?v=J7RaBKZubhk&t=12988s)]*
+**[1 Corinthians 7:10-11](/bible/1-corinthians/7#v10)**  *[[3:37:57](https://www.youtube.com/watch?v=J7RaBKZubhk&t=13077s)]*
 
 - No woman should stay here and take no crap from no man. If the guy is not keeping the laws and he's putting you in harm's way, leave. We're not telling no woman here to stay and take no abuse from no man.
 
@@ -452,7 +452,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 - or be reconciled to her husband: So we don't force people to stay, women to stay in abusive relationships. If the man is putting you in harm's way and he's being abusive, leave.
 
 
-**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[3:43:30](https://www.youtube.com/watch?v=J7RaBKZubhk&t=13410s)]*
+**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[3:44:17](https://www.youtube.com/watch?v=J7RaBKZubhk&t=13457s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
@@ -469,7 +469,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 - In that day shall the branch of the Lord be beautiful: The branch of the Lord is the Israelites, and they not beautiful now. The branch of the Lord is not beautiful now.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:45:41](https://www.youtube.com/watch?v=J7RaBKZubhk&t=13541s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:46:26](https://www.youtube.com/watch?v=J7RaBKZubhk&t=13586s)]*
 
 - We lost the kingdom because a man fell.
 
@@ -484,7 +484,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 - being the firstfruits: Meaning these men are the best.
 
 
-**[Matthew 10:11-14](/bible/matthew/10#v11)**  *[[3:49:19](https://www.youtube.com/watch?v=J7RaBKZubhk&t=13759s)]*
+**[Matthew 10:11-14](/bible/matthew/10#v11)**  *[[3:49:52](https://www.youtube.com/watch?v=J7RaBKZubhk&t=13792s)]*
 
 > <sup>[11](/bible/matthew/10#v11)</sup> And into whatsoever city or town ye shall enter, enquire who in it is worthy; and there abide till ye go thence.
 
@@ -523,7 +523,7 @@ Reading from How marriage was in ancient Rome, a history sent in by a deacon  *[
 
 ## In Closing
 
-*[[3:56:50](https://www.youtube.com/watch?v=J7RaBKZubhk&t=14210s)]* There's no person that I've had a conflict with that I can't resolve it, but if they keep attacking, I'm gonna keep smacking. You keep attacking, I'mma keep smacking, okay. It's time to say Shalom now. Most High in Christ bless, and Shalom.
+*[[3:56:52](https://www.youtube.com/watch?v=J7RaBKZubhk&t=14212s)]* There's no person that I've had a conflict with that I can't resolve it, but if they keep attacking, I'm gonna keep smacking. You keep attacking, I'mma keep smacking, okay. It's time to say Shalom now. Most High in Christ bless, and Shalom.
 
 ---
 

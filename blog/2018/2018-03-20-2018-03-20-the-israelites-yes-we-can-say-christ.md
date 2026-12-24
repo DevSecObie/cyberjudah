@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "false-religion", "greece", "
 
 ## Introduction
 
-*[[0:43](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=43s)]* Yes, we can say Christ. Now the argument is this: your argument is that we cannot say Christ. Christ is another God, that's the doctrine now trying to make his way into Israel. Why, I don't know.
+*[[0:47](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=47s)]* Yes, we can say Christ. Now the argument is this: your argument is that we cannot say Christ. Christ is another God, that's the doctrine now trying to make his way into Israel. Why, I don't know.
 
 ## Scriptures Opened
 
-**[Psalms 2:1-2](/bible/psalms/2#v1)**  *[[0:43](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=43s)]*
+**[Psalms 2:1-2](/bible/psalms/2#v1)**  *[[1:29](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=89s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -32,9 +32,9 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "false-religion", "greece", "
 - Against the LORD, and against his anointed: That's all one. Against the Lord and against his anointed. Let's get that same scripture in Acts 4:25. Against the Lord and against his anointed.
 
 
-*[[1:45](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=105s)]* Luke wrote Acts, that's the second letter.
+*[[2:05](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=125s)]* Luke wrote Acts, that's the second letter.
 
-**[Acts 4:25-26](/bible/acts/4#v25)**  *[[1:45](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=105s)]*
+**[Acts 4:25-26](/bible/acts/4#v25)**  *[[2:13](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=133s)]*
 
 > <sup>[25](/bible/acts/4#v25)</sup> Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things?
 >
@@ -43,37 +43,37 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "false-religion", "greece", "
 - Against the Lord, and against his Christ: Against his what? And against his Christ. So Christ and anointed, guess what, are synonymous. Synonymous.
 
 
-**[Daniel 9:25](/bible/daniel/9#v25)**  *[[2:37](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=157s)]*
+**[Daniel 9:25](/bible/daniel/9#v25)**  *[[2:51](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=171s)]*
 
 > <sup>[25](/bible/daniel/9#v25)</sup> Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times.
 
 - Even in troublous times: 400 years later Christ showed up on the scene. So Messiah the Prince.
 
 
-*[[3:28](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=208s)]* See, that just that simple. Christos, that's in Greek. So he's called the Messiah in Daniel, and Christ, which is, we'll see, John 19.
+*[[3:30](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=210s)]* See, that just that simple. Christos, that's in Greek. So he's called the Messiah in Daniel, and Christ, which is, we'll see, John 19.
 
-**[John 19:19-20](/bible/john/19#v19)**  *[[3:28](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=208s)]*
+**[John 19:19-20](/bible/john/19#v19)**  *[[3:59](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=239s)]*
 
 > <sup>[19](/bible/john/19#v19)</sup> And Pilate wrote a title, and put it on the cross. And the writing was, JESUS OF NAZARETH THE KING OF THE JEWS.
 >
 > <sup>[20](/bible/john/19#v20)</sup> This title then read many of the Jews: for the place where Jesus was crucified was nigh to the city: and it was written in Hebrew, and Greek, and Latin.
 
 
-**[Luke 2:11](/bible/luke/2#v11)**  *[[4:29](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=269s)]*
+**[Luke 2:11](/bible/luke/2#v11)**  *[[4:49](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=289s)]*
 
 > <sup>[11](/bible/luke/2#v11)</sup> For unto you is born this day in the city of David a Saviour, which is Christ the Lord.
 
 - A Saviour, which is Christ the Lord: Oh no, that's evil. A Saviour, which is Christ, what? The Lord.
 
 
-**[Luke 2:26](/bible/luke/2#v26)**  *[[4:29](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=269s)]*
+**[Luke 2:26](/bible/luke/2#v26)**  *[[5:10](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=310s)]*
 
 > <sup>[26](/bible/luke/2#v26)</sup> And it was revealed unto him by the Holy Ghost, that he should not see death, before he had seen the Lord’s Christ.
 
 - Before he had seen the Lord's Christ: Oh boy, evil.
 
 
-**[Luke 3:15](/bible/luke/3#v15)**  *[[4:29](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=269s)]*
+**[Luke 3:15](/bible/luke/3#v15)**  *[[5:24](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=324s)]*
 
 > <sup>[15](/bible/luke/3#v15)</sup> And as the people were in expectation, and all men mused in their hearts of John, whether he were the Christ, or not;
 
@@ -87,27 +87,27 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "false-religion", "greece", "
 - And devils also came out of many: Evil, evil.
 
 
-*[[5:40](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=340s)]* Now let's get John 1:41. Let's see what the Bible translate words for us without us having to go to a concordance like I'm doing now.
+*[[6:14](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=374s)]* Now let's get John 1:41. Let's see what the Bible translate words for us without us having to go to a concordance like I'm doing now.
 
-**[John 1:41](/bible/john/1#v41)**  *[[5:40](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=340s)]*
+**[John 1:41](/bible/john/1#v41)**  *[[6:29](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=389s)]*
 
 > <sup>[41](/bible/john/1#v41)</sup> He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.
 
 - Which is, being interpreted, the Christ: So they interpreted for us. Messias, being interpreted, the Christ.
 
 
-**[John 4:25](/bible/john/4#v25)**  *[[6:36](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=396s)]*
+**[John 4:25](/bible/john/4#v25)**  *[[6:57](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=417s)]*
 
 > <sup>[25](/bible/john/4#v25)</sup> The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things.
 
 - Which is called Christ: I don't understand it. I don't understand the problem with this.
 
 
-*[[6:36](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=396s)]* Christ is an English word. I keep hearing Christ as a Greek word. Christos is Greek. Christ is English.
+*[[7:22](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=442s)]* Christ is an English word. I keep hearing Christ as a Greek word. Christos is Greek. Christ is English.
 
 <div class="reading">
 
-Reading from Google definition of Christ  *[[7:38](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=458s)]*
+Reading from Google definition of Christ  *[[8:21](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=501s)]*
 
 > the title, also treated as the name given to Jesus of Nazareth
 
@@ -124,7 +124,7 @@ Reading from Google definition of Christ  *[[7:38](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from Etymology of Christ, Online Etymology Dictionary  *[[9:36](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=576s)]*
+Reading from Etymology of Christ, Online Etymology Dictionary  *[[9:54](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=594s)]*
 
 > title given to Jesus of Nazareth
 
@@ -147,9 +147,9 @@ Reading from Etymology of Christ, Online Etymology Dictionary  *[[9:36](https://
 </div>
 
 
-*[[12:18](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=738s)]* About how they added that nonsense commentary in Job, remember that from last class, or a few classes ago. The Apocrypha came out of the Latin Vulgate. It was translated into English by the King James translators.
+*[[12:11](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=731s)]* About how they added that nonsense commentary in Job, remember that from last class, or a few classes ago. The Apocrypha came out of the Latin Vulgate. It was translated into English by the King James translators.
 
-**[2 Esdras 7:28-29](/bible/2-esdras/7#v28)**  *[[12:18](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=738s)]*
+**[2 Esdras 7:28-29](/bible/2-esdras/7#v28)**  *[[12:45](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=765s)]*
 
 > <sup>[28](/bible/2-esdras/7#v28)</sup> For my son Jesus shall be revealed with those that be with him, and they that remain shall rejoice within four hundred years.
 
@@ -162,13 +162,13 @@ Reading from Etymology of Christ, Online Etymology Dictionary  *[[9:36](https://
 - And all men that have life: The disciples, the apostles.
 
 
-*[[13:06](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=786s)]* Now let's go to the Latin Vulgate. Let's see what the translators translated. Remember, in Greek is Christos, in Latin is what? Christus. Christus in Latin, and the English transliteration of that is Christ, you understand. English is Christ. Christos is Greek, that's all one.
+*[[13:36](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=816s)]* Now let's go to the Latin Vulgate. Let's see what the translators translated. Remember, in Greek is Christos, in Latin is what? Christus. Christus in Latin, and the English transliteration of that is Christ, you understand. English is Christ. Christos is Greek, that's all one.
 
-*[[15:03](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=903s)]* They called Serapis, the old Egyptian god, Christ, so you can't say it no more. Okay. Make sure you check your sources before you bring it out. Make yourself look stupid.
+*[[15:06](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=906s)]* They called Serapis, the old Egyptian god, Christ, so you can't say it no more. Okay. Make sure you check your sources before you bring it out. Make yourself look stupid.
 
 <div class="reading">
 
-Reading from Serapis, Wikipedia  *[[15:03](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=903s)]*
+Reading from Serapis, Wikipedia  *[[15:21](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=921s)]*
 
 > The cult of Serapis was introduced during the 3rd century BC
 >
@@ -238,7 +238,7 @@ Reading from Serapis, Tour Egypt (touregypt.net)  *[[19:16](https://www.youtube.
 
 <div class="reading">
 
-Reading from The letter of Hadrian to Servianus, University of Chicago (penelope.uchicago.edu)  *[[22:18](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1338s)]*
+Reading from The letter of Hadrian to Servianus, University of Chicago (penelope.uchicago.edu)  *[[22:42](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1362s)]*
 
 > Hadrian Augustus to Servianus the consul greeting the land of Egypt the praises of which you have been recounting to me my dear Servianus I have found to be wholly light minded unstable blown about by every breath of rumor there those who worship Serapis are in fact Christians and those who call themselves bishops of Christ are in fact devotees of Serapis
 
@@ -253,11 +253,11 @@ Reading from The letter of Hadrian to Servianus, University of Chicago (penelope
 </div>
 
 
-*[[25:31](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1531s)]* So according to him, in Egypt you had people, Egyptians, who worship Serapis, called themselves Christians. So you say Christ, so say you're a Christian, you're worshipping Serapis. That's the doctrine. Okay, we're gonna read that.
+*[[25:42](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1542s)]* So according to him, in Egypt you had people, Egyptians, who worship Serapis, called themselves Christians. So you say Christ, so say you're a Christian, you're worshipping Serapis. That's the doctrine. Okay, we're gonna read that.
 
 <div class="reading">
 
-Reading from Historia Augusta, Wikipedia  *[[25:31](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1531s)]*
+Reading from Historia Augusta, Wikipedia  *[[26:11](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1571s)]*
 
 > of the Roman emperors their junior colleagues designated heirs and usurpers of the period 117 to 284
 
@@ -294,9 +294,9 @@ Reading from Historia Augusta, Wikipedia  *[[25:31](https://www.youtube.com/watc
 </div>
 
 
-*[[32:55](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1975s)]* So there's no such thing as people worshipping Serapis calling themselves Christians. It's never happened. It's completely fabricated. They'll go to the greatest lengths to quote sites that cite false information.
+*[[33:08](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1988s)]* So there's no such thing as people worshipping Serapis calling themselves Christians. It's never happened. It's completely fabricated. They'll go to the greatest lengths to quote sites that cite false information.
 
-**[Acts 11:20-26](/bible/acts/11#v20)**  *[[32:55](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=1975s)]*
+**[Acts 11:20-26](/bible/acts/11#v20)**  *[[33:35](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2015s)]*
 
 > <sup>[20](/bible/acts/11#v20)</sup> And some of them were men of Cyprus and Cyrene, which, when they were come to Antioch, spake unto the Grecians, preaching the Lord Jesus.
 >
@@ -315,9 +315,9 @@ Reading from Historia Augusta, Wikipedia  *[[25:31](https://www.youtube.com/watc
 - And the disciples were called Christians first in Antioch: Called Christians first in Antioch. Not in Egypt. Called Christians in Antioch first. Originally first called Christians in Antioch, you understand.
 
 
-*[[34:37](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2077s)]* Christianos. Christian, a follower of Christ. In English is Christians. In English, a Christian, a follower of Christ. They were called Christians, but they were teaching Jesus, not teaching Serapis, like I said in verse 20. They were teaching Jesus the Lord, not teaching Serapis. Morons.
+*[[35:06](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2106s)]* Christianos. Christian, a follower of Christ. In English is Christians. In English, a Christian, a follower of Christ. They were called Christians, but they were teaching Jesus, not teaching Serapis, like I said in verse 20. They were teaching Jesus the Lord, not teaching Serapis. Morons.
 
-**[Acts 26:22-28](/bible/acts/26#v22)**  *[[35:38](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2138s)]*
+**[Acts 26:22-28](/bible/acts/26#v22)**  *[[35:53](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2153s)]*
 
 > <sup>[22](/bible/acts/26#v22)</sup> Having therefore obtained help of God, I continue unto this day, witnessing both to small and great, saying none other things than those which the prophets and Moses did say should come:
 >
@@ -340,7 +340,7 @@ Reading from Historia Augusta, Wikipedia  *[[25:31](https://www.youtube.com/watc
 - Almost thou persuadest me to be a Christian: No, he was not. He was preaching the Lord and Savior raised from the dead, preaching the prophets, like he said back in verse 22. None other things than those which the prophets and Moses did say should come. The Messiah should come.
 
 
-**[1 Peter 4:16](/bible/1-peter/4#v16)**  *[[37:15](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2235s)]*
+**[1 Peter 4:16](/bible/1-peter/4#v16)**  *[[37:35](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2255s)]*
 
 > <sup>[16](/bible/1-peter/4#v16)</sup> Yet if any man suffer as a Christian, let him not be ashamed; but let him glorify God on this behalf.
 
@@ -364,14 +364,14 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 </div>
 
 
-**[1 Peter 3:6](/bible/1-peter/3#v6)**  *[[38:11](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2291s)]*
+**[1 Peter 3:6](/bible/1-peter/3#v6)**  *[[39:04](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2344s)]*
 
 > <sup>[6](/bible/1-peter/3#v6)</sup> Even as Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement.
 
 - Even as Sara obeyed Abraham, calling him lord: Calling him Lord.
 
 
-**[Genesis 18:12](/bible/genesis/18#v12)**  *[[39:11](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2351s)]*
+**[Genesis 18:12](/bible/genesis/18#v12)**  *[[39:28](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2368s)]*
 
 > <sup>[12](/bible/genesis/18#v12)</sup> Therefore Sarah laughed within herself, saying, After I am waxed old shall I have pleasure, my lord being old also?
 
@@ -380,7 +380,7 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 - According to that doctrine, I mean, the same brother that's pushing that doctrine about Serapis, he will be guilty also, because in their form of Hebrew they use Adonai. So he'll be guilty too. It's the same thing. Is the same exact thing.
 
 
-**[Acts 2:5-11](/bible/acts/2#v5)**  *[[40:11](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2411s)]*
+**[Acts 2:5-11](/bible/acts/2#v5)**  *[[41:07](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2467s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 >
@@ -401,9 +401,9 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 - We do hear them speak in our tongues the wonderful works of God: They taught the Word of God in multiple languages.
 
 
-*[[42:06](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2526s)]* We could do this all day. Same thing with the semantics. That letter was fake, number one. Sarah said Lord, who she's referring to? The Lord knows, he understands.
+*[[42:40](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2560s)]* We could do this all day. Same thing with the semantics. That letter was fake, number one. Sarah said Lord, who she's referring to? The Lord knows, he understands.
 
-**[Revelation 9:11](/bible/revelation/9#v11)**  *[[42:59](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2579s)]*
+**[Revelation 9:11](/bible/revelation/9#v11)**  *[[43:33](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2613s)]*
 
 > <sup>[11](/bible/revelation/9#v11)</sup> And they had a king over them, which is the angel of the bottomless pit, whose name in the Hebrew tongue is Abaddon, but in the Greek tongue hath his name Apollyon.
 
@@ -414,7 +414,7 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 - Like for example, Christopher Columbus. My name, I'm Cristóbal Colón. That's his actual name. His name was changed in another language.
 
 
-**[Isaiah 28:11](/bible/isaiah/28#v11)**  *[[44:27](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2667s)]*
+**[Isaiah 28:11](/bible/isaiah/28#v11)**  *[[44:45](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2685s)]*
 
 > <sup>[11](/bible/isaiah/28#v11)</sup> For with stammering lips and another tongue will he speak to this people.
 
@@ -425,9 +425,9 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 - And another tongue: That part lets you know that this piece is gonna be in other languages. So it's not gonna be spoken in Hebrew. But what language will it be spoken? In other tongues.
 
 
-*[[46:12](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2772s)]* The breakdown for that stammering is to make fun of people. Let's see if the word stammer means to make fun of people. He told his idiot followers that stammering means, you see, when we go outside we make fun of people, we have nicknames for people that we laugh at. Let's see. You read the precept.
+*[[46:26](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2786s)]* The breakdown for that stammering is to make fun of people. Let's see if the word stammer means to make fun of people. He told his idiot followers that stammering means, you see, when we go outside we make fun of people, we have nicknames for people that we laugh at. Let's see. You read the precept.
 
-**[Isaiah 33:19](/bible/isaiah/33#v19)**  *[[47:01](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2821s)]*
+**[Isaiah 33:19](/bible/isaiah/33#v19)**  *[[47:06](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2826s)]*
 
 > <sup>[19](/bible/isaiah/33#v19)</sup> Thou shalt not see a fierce people, a people of a deeper speech than thou canst perceive; of a stammering tongue, that thou canst not understand.
 
@@ -436,9 +436,9 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 - Of a stammering tongue, that thou canst not understand: Because he sits down every day trying to make himself relevant, he says IUIC doesn't know what that stammering mean. That stammering means the way we go out and make mockery of people and curse them out and put stupid names, that they're clowns. Now here we show precepts to show you the stammer means you don't understand the language, you idiot.
 
 
-*[[47:50](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2870s)]* For with stammering lips, meaning lips outside of the Hebrew language, right? The point that I made before: where on earth is our people understanding Hebrew? They don't exist, because everywhere we go we speak something else. There's none of our people speaking Hebrew as a collective.
+*[[47:57](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2877s)]* For with stammering lips, meaning lips outside of the Hebrew language, right? The point that I made before: where on earth is our people understanding Hebrew? They don't exist, because everywhere we go we speak something else. There's none of our people speaking Hebrew as a collective.
 
-**[1 Corinthians 14:21](/bible/1-corinthians/14#v21)**  *[[49:30](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2970s)]*
+**[1 Corinthians 14:21](/bible/1-corinthians/14#v21)**  *[[49:53](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=2993s)]*
 
 > <sup>[21](/bible/1-corinthians/14#v21)</sup> In the law it is written, With men of other tongues and other lips will I speak unto this people; and yet for all that will they not hear me, saith the Lord.
 
@@ -447,7 +447,7 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 - And yet for all that will they not hear me, saith the Lord: Clear and precise, plain in English.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[50:26](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3026s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[50:37](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3037s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -456,9 +456,9 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 - Clothed with white robes, and palms in their hands: Meaning that they repented in Christ. So my question is, in all of these places where they're gonna come from, which one of those areas are a Hebrew speaking community? None. So that's why it said what it said in Isaiah, for with stammering lips.
 
 
-*[[52:37](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3157s)]* They say, how come you guys give yourself Hebrew names but you say Jesus? That's the argument. Well, I can throw it backwards. Your name is Atkins, Brown, Ortiz. That's your name, right? Jesus is an English name, that's why we use it. Why not give it up, the King James Bible altogether, and use a Hebrew Bible entirely? But the problem is, nobody understood. Nobody speaks it. So all these things, we have to give ourselves our temporary names. And the Most High knows what our real names are.
+*[[52:33](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3153s)]* They say, how come you guys give yourself Hebrew names but you say Jesus? That's the argument. Well, I can throw it backwards. Your name is Atkins, Brown, Ortiz. That's your name, right? Jesus is an English name, that's why we use it. Why not give it up, the King James Bible altogether, and use a Hebrew Bible entirely? But the problem is, nobody understood. Nobody speaks it. So all these things, we have to give ourselves our temporary names. And the Most High knows what our real names are.
 
-**[1 Timothy 6:3-5](/bible/1-timothy/6#v3)**  *[[54:05](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3245s)]*
+**[1 Timothy 6:3-5](/bible/1-timothy/6#v3)**  *[[54:18](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3258s)]*
 
 > <sup>[3](/bible/1-timothy/6#v3)</sup> If any man teach otherwise, and consent not to wholesome words, even the words of our Lord Jesus Christ, and to the doctrine which is according to godliness;
 
@@ -487,7 +487,7 @@ Reading from Adonis, Wikipedia  *[[38:11](https://www.youtube.com/watch?v=l9LTvY
 
 ## In Closing
 
-*[[56:28](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3388s)]* The one who you ignorantly call Christ. That's all you keep hearing. How many times you gonna have to say that? If you're such great teachers, you have to keep repeating that over and over and over, the one who you ignorantly call Christ, to make themselves look like they deep. If it's ignorant, then the Bible's of ignorance. Use something else, doesn't use the word Christ in it. That's all. So we're ending on that.
+*[[56:52](https://www.youtube.com/watch?v=l9LTvYlKRBo&t=3412s)]* The one who you ignorantly call Christ. That's all you keep hearing. How many times you gonna have to say that? If you're such great teachers, you have to keep repeating that over and over and over, the one who you ignorantly call Christ, to make themselves look like they deep. If it's ignorant, then the Bible's of ignorance. Use something else, doesn't use the word Christ in it. That's all. So we're ending on that.
 
 ---
 

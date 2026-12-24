@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "faith", "sabbath"]
 
 ## Introduction
 
-*[[6:14](https://www.youtube.com/watch?v=GlqLw9eS32o&t=374s)]* Men of Israel, sons of God, patient saints, sons of God. Sisters, to all the mothers and daughters of Sarah, we say shalom, oh Israel. Good to be back, good to be back. We in New York. This is always good, come to New York, but not winter time. But anyway, I'm not here to talk about New York. We're going to talk about something today. I don't know how many of you watching the news about that Whoopi Goldberg stuff. Listen, the class today is called Unapologetic. We as a people, man, it's time we grow some balls. I'm telling you, I'm sick and tired of our people apologizing for being right. Never apologize for being right. Never apologize for telling the truth. Listen, I don't have no status, I don't have no money, I don't even have no name. Guess what, you know what that means? I got nothing to lose. Telling you straight, especially when I know I'm right. Never apologize.
+*[[6:25](https://www.youtube.com/watch?v=GlqLw9eS32o&t=385s)]* Men of Israel, sons of God, patient saints, sons of God. Sisters, to all the mothers and daughters of Sarah, we say shalom, oh Israel. Good to be back, good to be back. We in New York. This is always good, come to New York, but not winter time. But anyway, I'm not here to talk about New York. We're going to talk about something today. I don't know how many of you watching the news about that Whoopi Goldberg stuff. Listen, the class today is called Unapologetic. We as a people, man, it's time we grow some balls. I'm telling you, I'm sick and tired of our people apologizing for being right. Never apologize for being right. Never apologize for telling the truth. Listen, I don't have no status, I don't have no money, I don't even have no name. Guess what, you know what that means? I got nothing to lose. Telling you straight, especially when I know I'm right. Never apologize.
 
 ## Scriptures Opened
 
 *[[8:30](https://www.youtube.com/watch?v=GlqLw9eS32o&t=510s)]* **In The News: Whoopi Goldberg, then a news report: "The Holocaust isn't about race. It's not about race, because it's about man's inhumanity to man." "Whoopi Goldberg has been suspended from ABC's The View for two weeks after those controversial comments about the Holocaust."** — Listen, Whoopi Goldberg was not wrong. I'm gonna repeat that again: Whoopi Goldberg was not wrong. Now some people stupid, they actually don't know what she's saying. And I'm gonna show you through the scriptures she's a hundred percent right.
 
-*[[10:30](https://www.youtube.com/watch?v=GlqLw9eS32o&t=630s)]* For those of you don't know, Hitler is actually the one who start World War II. Germany, he actually want to start it. Now I'm going to show you what was his purpose, what exactly did he wanted to do. Hitler have the same mindset with Alexander the Great. Hitler have the same mindset, and he's not only Hitler: every single white people have their same mindset with Hitler. Oh, I know they're going to be mad. Every single white person have the same mindset with Hitler. You don't know why? Because they are the same people. Don't let nobody fool you. Some of them, they just know how to mask it. But don't make no mistake about it: every single one of them, they got the same mindset. Why? Because they got the same father, which is the devil. Listen, don't get fooled by these people.
+*[[10:41](https://www.youtube.com/watch?v=GlqLw9eS32o&t=641s)]* For those of you don't know, Hitler is actually the one who start World War II. Germany, he actually want to start it. Now I'm going to show you what was his purpose, what exactly did he wanted to do. Hitler have the same mindset with Alexander the Great. Hitler have the same mindset, and he's not only Hitler: every single white people have their same mindset with Hitler. Oh, I know they're going to be mad. Every single white person have the same mindset with Hitler. You don't know why? Because they are the same people. Don't let nobody fool you. Some of them, they just know how to mask it. But don't make no mistake about it: every single one of them, they got the same mindset. Why? Because they got the same father, which is the devil. Listen, don't get fooled by these people.
 
 <div class="reading">
 
-Reading from On Adolf Hitler's purpose, shown on screen  *[[11:58](https://www.youtube.com/watch?v=GlqLw9eS32o&t=718s)]*
+Reading from On Adolf Hitler's purpose, shown on screen  *[[12:07](https://www.youtube.com/watch?v=GlqLw9eS32o&t=727s)]*
 
 > Adolf Hitler came to power with the goal of establishing a new racial order in Europe dominated by the German master race.
 
@@ -38,7 +38,7 @@ Reading from On Adolf Hitler's purpose, shown on screen  *[[11:58](https://www.y
 </div>
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[13:46](https://www.youtube.com/watch?v=GlqLw9eS32o&t=826s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[13:54](https://www.youtube.com/watch?v=GlqLw9eS32o&t=834s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -49,18 +49,18 @@ Reading from On Adolf Hitler's purpose, shown on screen  *[[11:58](https://www.y
 - So now they want the world to believe, oh, I'm Jewish, that's my race. No it's not. The Bible call you Esau, Edom, Idumea. That's your race. Call yourself a Jewish is not a race.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[15:36](https://www.youtube.com/watch?v=GlqLw9eS32o&t=936s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[15:41](https://www.youtube.com/watch?v=GlqLw9eS32o&t=941s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
 - Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not: Who call themselves Jewish today in the land of Israel, God said they are the devil. The Bible speak of that. That's what Christ said, that's not my word. This is for you dumb Christians, for you dumb black Christians.
 
 
-*[[16:06](https://www.youtube.com/watch?v=GlqLw9eS32o&t=966s)]* A lot, believe it or not, a lot of come against Whoopi Goldberg for what she said. Because why? They're stupid. That's why we tell you all your so-called superstars, listen, let us do the talk for you. God has chosen special people to do the talking. Let us do the talk for you. Because listen, I would tell them: okay, you want me to apologize? Who's going to apologize for the 100 million slaves they're killed? Why don't you apologize for that? You're talking about Holocaust? We are the true Holocaust. What about 6 million? What about 100 million? Who's going to apologize for that? And let me tell you something: we don't want to hear I'm sorry either. The two, three hundred years of labor will never get paid for.
+*[[16:11](https://www.youtube.com/watch?v=GlqLw9eS32o&t=971s)]* A lot, believe it or not, a lot of come against Whoopi Goldberg for what she said. Because why? They're stupid. That's why we tell you all your so-called superstars, listen, let us do the talk for you. God has chosen special people to do the talking. Let us do the talk for you. Because listen, I would tell them: okay, you want me to apologize? Who's going to apologize for the 100 million slaves they're killed? Why don't you apologize for that? You're talking about Holocaust? We are the true Holocaust. What about 6 million? What about 100 million? Who's going to apologize for that? And let me tell you something: we don't want to hear I'm sorry either. The two, three hundred years of labor will never get paid for.
 
-*[[17:38](https://www.youtube.com/watch?v=GlqLw9eS32o&t=1058s)]* Let's prove to you Whoopi Goldberg is absolutely right. The so-called Holocaust, it was not about race. It was not about race. That's what she was trying to say, but guess what, she didn't know how to prove it in the Bible. Guess what, that's our job to prove it in the Bible.
+*[[17:42](https://www.youtube.com/watch?v=GlqLw9eS32o&t=1062s)]* Let's prove to you Whoopi Goldberg is absolutely right. The so-called Holocaust, it was not about race. It was not about race. That's what she was trying to say, but guess what, she didn't know how to prove it in the Bible. Guess what, that's our job to prove it in the Bible.
 
-**[Genesis 25:23-25](/bible/genesis/25#v23)**  *[[18:46](https://www.youtube.com/watch?v=GlqLw9eS32o&t=1126s)]*
+**[Genesis 25:23-25](/bible/genesis/25#v23)**  *[[19:02](https://www.youtube.com/watch?v=GlqLw9eS32o&t=1142s)]*
 
 > <sup>[23](/bible/genesis/25#v23)</sup> And the Lord said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.
 
@@ -88,7 +88,7 @@ Reading from On Adolf Hitler's purpose, shown on screen  *[[11:58](https://www.y
 - Thus dwelt Esau in mount Seir: Esau is Edom. Edom mean red.
 
 
-**[Genesis 36:15-16](/bible/genesis/36#v15)**  *[[27:57](https://www.youtube.com/watch?v=GlqLw9eS32o&t=1677s)]*
+**[Genesis 36:15-16](/bible/genesis/36#v15)**  *[[28:11](https://www.youtube.com/watch?v=GlqLw9eS32o&t=1691s)]*
 
 > <sup>[15](/bible/genesis/36#v15)</sup> These were dukes of the sons of Esau: the sons of Eliphaz the firstborn son of Esau; duke Teman, duke Omar, duke Zepho, duke Kenaz,
 
@@ -105,11 +105,11 @@ Reading from On Adolf Hitler's purpose, shown on screen  *[[11:58](https://www.y
 
 *[[31:42](https://www.youtube.com/watch?v=GlqLw9eS32o&t=1902s)]* **In The News: A video of a newborn white baby, held in a white blanket** — This is how Esau look when he was born. You see this? This is how he looked when he was born. He's red. You see how red that baby is? That's the color of them. You see that blanket? That blanket is white. A red baby. We're gonna bring the Bible the way he's actually is. We ain't gonna sugarcoat nothing. That's a red baby. You never met a man that color of that blanket. Does not exist on the earth. Stop playing with words. You see the woman between there too? Eventually that baby is going to be pink just like her.
 
-*[[33:49](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2029s)]* Let me set up this stage for you, for those of you who refuse to open a damn book and read it. All of you should read by this by now. After the flood they were the only eight people that survive in the whole planet earth. I don't give a damn what you African, whatever you want to call them, say. That's what the Bible say, that's what we're going to teach. Out of those three sons everybody on the earth was populated. Everybody come from those three sons. I'm going to read to you about one of them, because the so-called white man saying we come from him. That's the biggest lie that's ever been taught to us, and I'm gonna prove that. And this dictionary was not written by the so-called Negros either.
+*[[33:53](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2033s)]* Let me set up this stage for you, for those of you who refuse to open a damn book and read it. All of you should read by this by now. After the flood they were the only eight people that survive in the whole planet earth. I don't give a damn what you African, whatever you want to call them, say. That's what the Bible say, that's what we're going to teach. Out of those three sons everybody on the earth was populated. Everybody come from those three sons. I'm going to read to you about one of them, because the so-called white man saying we come from him. That's the biggest lie that's ever been taught to us, and I'm gonna prove that. And this dictionary was not written by the so-called Negros either.
 
 <div class="reading">
 
-Reading from *Zondervan Compact Bible Dictionary*, definition of Ham  *[[35:14](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2114s)]*
+Reading from *Zondervan Compact Bible Dictionary*, definition of Ham  *[[35:39](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2139s)]*
 
 > The youngest son of Noah, born probably about 96 years before the flood
 
@@ -138,7 +138,7 @@ Reading from *Zondervan Compact Bible Dictionary*, definition of Ham  *[[35:14](
 
 <div class="reading">
 
-Reading from *New York Post* article on Whoopi Goldberg's name  *[[42:04](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2524s)]*
+Reading from *New York Post* article on Whoopi Goldberg's name  *[[42:09](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2529s)]*
 
 > she knew that by becoming Whoopi Goldberg she would be choosing to flaunt in every way possible the fact that she was a minority person in a majority white country
 
@@ -147,9 +147,9 @@ Reading from *New York Post* article on Whoopi Goldberg's name  *[[42:04](https:
 </div>
 
 
-*[[43:17](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2597s)]* Now I was gonna say this for those of you who don't know: Amalek, the so-called white man who called himself Jewish, after what happened with Hitler a lot of them change their name. A lot of people don't know that. There's a history behind it. They all pick up those names to hide. That's why they do that. That wasn't their name either. So don't let these white devils fool you. That wasn't their name either. They chose those names to hide. There is books about that.
+*[[43:09](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2589s)]* Now I was gonna say this for those of you who don't know: Amalek, the so-called white man who called himself Jewish, after what happened with Hitler a lot of them change their name. A lot of people don't know that. There's a history behind it. They all pick up those names to hide. That's why they do that. That wasn't their name either. So don't let these white devils fool you. That wasn't their name either. They chose those names to hide. There is books about that.
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[44:14](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2654s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[44:30](https://www.youtube.com/watch?v=GlqLw9eS32o&t=2670s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -172,7 +172,7 @@ Reading from *New York Post* article on Whoopi Goldberg's name  *[[42:04](https:
 - and thou shalt tread upon their high places: The spirit of God is back on the earth. That's why today we can stand up and say, listen, I'm great. That's why we are brothers. We are gods in the earth. Never let nobody forget that you are gods. The earth was given to us.
 
 
-**[Habakkuk 2:2-3](/bible/habakkuk/2#v2)**  *[[52:44](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3164s)]*
+**[Habakkuk 2:2-3](/bible/habakkuk/2#v2)**  *[[52:48](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3168s)]*
 
 > <sup>[2](/bible/habakkuk/2#v2)</sup> And the Lord answered me, and said, Write the vision, and make it plain upon tables, that he may run that readeth it.
 
@@ -191,7 +191,7 @@ Reading from *New York Post* article on Whoopi Goldberg's name  *[[42:04](https:
 - because it will surely come, it will not tarry: It will surely happen.
 
 
-**[Isaiah 46:8-9](/bible/isaiah/46#v8)**  *[[55:30](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3330s)]*
+**[Isaiah 46:8-9](/bible/isaiah/46#v8)**  *[[56:43](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3403s)]*
 
 > <sup>[8](/bible/isaiah/46#v8)</sup> Remember this, and shew yourselves men: bring it again to mind, O ye transgressors.
 
@@ -208,7 +208,7 @@ Reading from *New York Post* article on Whoopi Goldberg's name  *[[42:04](https:
 
 <div class="reading">
 
-Reading from On the death toll from the slave trade, shown on screen  *[[59:20](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3560s)]*
+Reading from On the death toll from the slave trade, shown on screen  *[[59:24](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3564s)]*
 
 > Death toll from the slave trade. The African holocaust: 60 million dead at the hands of white christian imperialism.
 
@@ -223,7 +223,7 @@ Reading from On the death toll from the slave trade, shown on screen  *[[59:20](
 </div>
 
 
-**[Isaiah 46:9-10](/bible/isaiah/46#v9)**  *[[1:03:29](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3809s)]*
+**[Isaiah 46:9-10](/bible/isaiah/46#v9)**  *[[1:03:32](https://www.youtube.com/watch?v=GlqLw9eS32o&t=3812s)]*
 
 > <sup>[9](/bible/isaiah/46#v9)</sup> Remember the former things of old: for I am God, and there is none else; I am God, and there is none like me,
 
@@ -259,7 +259,7 @@ Reading from On the death toll from the slave trade, shown on screen  *[[59:20](
 
 <div class="reading">
 
-Reading from Article on a history of Jewish names, shown on screen  *[[1:18:54](https://www.youtube.com/watch?v=GlqLw9eS32o&t=4734s)]*
+Reading from Article on a history of Jewish names, shown on screen  *[[1:19:02](https://www.youtube.com/watch?v=GlqLw9eS32o&t=4742s)]*
 
 > A century and a half earlier, when Jews were forced to pay money to Germany and Austrian government officials for a privilege of obtaining a fine sounding name
 
@@ -272,14 +272,14 @@ Reading from Article on a history of Jewish names, shown on screen  *[[1:18:54](
 
 <div class="reading">
 
-Reading from Freedom From Religion Foundation letter to hotel chains, shown on screen  *[[1:24:49](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5089s)]*
+Reading from Freedom From Religion Foundation letter to hotel chains, shown on screen  *[[1:24:50](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5090s)]*
 
 > not only that, the Bible calls for killing non-believers, apostates, gays, stubborn sons and women who transgress biblical double standards
 
 </div>
 
 
-**[Acts 13:38-39](/bible/acts/13#v38)**  *[[1:26:14](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5174s)]*
+**[Acts 13:38-39](/bible/acts/13#v38)**  *[[1:26:30](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5190s)]*
 
 > <sup>[38](/bible/acts/13#v38)</sup> Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:
 
@@ -292,7 +292,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 
 <div class="reading">
 
-Reading from Freedom From Religion Foundation letter to hotel chains, shown on screen  *[[1:28:25](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5305s)]*
+Reading from Freedom From Religion Foundation letter to hotel chains, shown on screen  *[[1:28:16](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5296s)]*
 
 > not only that, the Bible calls for killing non-believers, apostates, gays, stubborn sons and women who transgress biblical double standards
 
@@ -303,7 +303,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 
 *[[1:30:40](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5440s)]* A lot of time we overlook the white woman. A lot of you don't realize something about the white woman. Let's talk about the KKK. There is books about that. The white woman, and by the way, the person who was calling about making those meetings, setting up those things, it was the white woman was doing that. Believe it or not, the white woman is worse than the white man. The white women know she will not have no respect if the white man is not in charge. The white women know that, and the white women live by that code. They will not tell you that, but they know: if my white man is not in place, nobody will bow down to me.
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[1:34:50](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5690s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[1:35:00](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5700s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
@@ -333,9 +333,9 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - shall their unbelief make the faith of God without effect?: America is falling, and America is falling fast, whether we believe it or not. I'm talking to the sisters: one day the black man is going to take over the earth. That's right, believe that. That's what God is telling you. Believe that.
 
 
-*[[1:38:26](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5906s)]* So now you wanna apologize for being the choosing people? You wanna apologize for being the king of the earth? You wanna apologize for being god? You're crazy.
+*[[1:38:34](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5914s)]* So now you wanna apologize for being the choosing people? You wanna apologize for being the king of the earth? You wanna apologize for being god? You're crazy.
 
-**[Romans 1:16](/bible/romans/1#v16)**  *[[1:39:35](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5975s)]*
+**[Romans 1:16](/bible/romans/1#v16)**  *[[1:39:40](https://www.youtube.com/watch?v=GlqLw9eS32o&t=5980s)]*
 
 > <sup>[16](/bible/romans/1#v16)</sup> For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.
 
@@ -346,7 +346,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - to the Jew first, and also to the Greek: The northern kingdom and the southern kingdom.
 
 
-**[1 Maccabees 1:56-58](/bible/1-maccabees/1#v56)**  *[[1:41:51](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6111s)]*
+**[1 Maccabees 1:56-58](/bible/1-maccabees/1#v56)**  *[[1:42:07](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6127s)]*
 
 > <sup>[56](/bible/1-maccabees/1#v56)</sup> And when they had rent in pieces the books of the law which they found, they burnt them with fire.
 >
@@ -355,9 +355,9 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 > <sup>[58](/bible/1-maccabees/1#v58)</sup> Thus did they by their authority unto the Israelites every month, to as many as were found in the cities.
 
 
-*[[1:45:09](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6309s)]* You know, somebody said a lion never apologized to dogs. They are dogs. That's what God call them.
+*[[1:45:14](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6314s)]* You know, somebody said a lion never apologized to dogs. They are dogs. That's what God call them.
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:45:41](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6341s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:46:16](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6376s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 
@@ -378,9 +378,9 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - They shall build, but I will throw down: God said he's gonna throw it down. When you go to Manhattan, when you go to all these cities, God said they're going to build, they're going to look nice, but I'm going to cast all of them down. Some of us think this place called America can never go down. That's because you don't like to read. Because if you read history, if you know history, every great kingdom fall. We just don't see it yet.
 
 
-*[[1:51:01](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6661s)]* Always stand up for something. Never apologize because you stand up for something. Whatever you believe in, stand up for it.
+*[[1:50:59](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6659s)]* Always stand up for something. Never apologize because you stand up for something. Whatever you believe in, stand up for it.
 
-**[Romans 9:4](/bible/romans/9#v4)**  *[[1:51:16](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6676s)]*
+**[Romans 9:4](/bible/romans/9#v4)**  *[[1:51:20](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6680s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
@@ -415,7 +415,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - It's all talking about the Israelites.
 
 
-**[Romans 9:13](/bible/romans/9#v13)**  *[[1:52:49](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6769s)]*
+**[Romans 9:13](/bible/romans/9#v13)**  *[[1:52:57](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6777s)]*
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 
@@ -428,7 +428,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - We are the lion, brothers, and we don't negotiate with the sheep. We don't apologize to the dog.
 
 
-**[Romans 9:11](/bible/romans/9#v11)**  *[[1:56:19](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6979s)]*
+**[Romans 9:11](/bible/romans/9#v11)**  *[[1:56:22](https://www.youtube.com/watch?v=GlqLw9eS32o&t=6982s)]*
 
 > <sup>[11](/bible/romans/9#v11)</sup> (For the children being not yet born, neither having done any good or evil, that the purpose of God according to election might stand, not of works, but of him that calleth;)
 
@@ -439,7 +439,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - not of works, but of him that calleth: Not because Jacob did some mighty work. Jacob wasn't even born yet. But of God that's called. God is going to call us, brothers. It's not something great we did, but God make a promise to our forefather Abraham. God cannot back up from his word. When God make that promise, we wasn't even a nation yet. God chose us. So now you feel sorry because God chose you? You're an idiot. That's what you're saying.
 
 
-**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[1:58:14](https://www.youtube.com/watch?v=GlqLw9eS32o&t=7094s)]*
+**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[1:58:50](https://www.youtube.com/watch?v=GlqLw9eS32o&t=7130s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -470,11 +470,11 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - That's the time we're in. We're about to get in the good part. A lot of bad parts, like the death part, the torture part, the persecution part, the prison part, is not coming yet. Because the Bible said when those things come, you're gonna see who the real actors are. We got a lot of fake people in the midst of us.
 
 
-*[[2:09:13](https://www.youtube.com/watch?v=GlqLw9eS32o&t=7753s)]* It will happen, because in the Bible it's going to happen. Remember what the Most High said earlier, we read that scripture: he said I call the end from the beginning. If he's in the Bible, it's going to come to pass. You cannot stop it. Brothers, I'm talking to you: we as men of God, we as leaders, we have to start look at death different from everybody else. Always look at death as is not the end. Look at death as you close your eyes here, you open your eyes somewhere else. I'm gonna close my eyes here, I'm gonna wake up to a party. I'm not feeling no pain, no headache, no nothing. I'm gonna wake up to a party, because Christ is gonna be right at that door: Welcome back home. You did great, my son. You did real good. You accomplish what we sent you to do. Welcome back. Now you must wait for your other brothers who's going to get put to death also. That's the mindset we gotta have.
+*[[2:09:09](https://www.youtube.com/watch?v=GlqLw9eS32o&t=7749s)]* It will happen, because in the Bible it's going to happen. Remember what the Most High said earlier, we read that scripture: he said I call the end from the beginning. If he's in the Bible, it's going to come to pass. You cannot stop it. Brothers, I'm talking to you: we as men of God, we as leaders, we have to start look at death different from everybody else. Always look at death as is not the end. Look at death as you close your eyes here, you open your eyes somewhere else. I'm gonna close my eyes here, I'm gonna wake up to a party. I'm not feeling no pain, no headache, no nothing. I'm gonna wake up to a party, because Christ is gonna be right at that door: Welcome back home. You did great, my son. You did real good. You accomplish what we sent you to do. Welcome back. Now you must wait for your other brothers who's going to get put to death also. That's the mindset we gotta have.
 
-*[[2:12:36](https://www.youtube.com/watch?v=GlqLw9eS32o&t=7956s)]* Each of us brothers were sent here to do something. And guess what, it don't go by age either. You do not go by age. Some of you will not see old age. Make no mistake about it. Some of us will, but some of us will not see old age. Now I want you to think about this: you did all this work, but when the death come you decide to go to the other side, to betray. That mean whatever you accomplish don't count. Death is coming for each and every other son in this room. Make no mistake about it. We are the apostles. We are the prophets.
+*[[2:12:44](https://www.youtube.com/watch?v=GlqLw9eS32o&t=7964s)]* Each of us brothers were sent here to do something. And guess what, it don't go by age either. You do not go by age. Some of you will not see old age. Make no mistake about it. Some of us will, but some of us will not see old age. Now I want you to think about this: you did all this work, but when the death come you decide to go to the other side, to betray. That mean whatever you accomplish don't count. Death is coming for each and every other son in this room. Make no mistake about it. We are the apostles. We are the prophets.
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[2:15:10](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8110s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[2:15:19](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8119s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
@@ -485,7 +485,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - You see what happened right now in Ukraine? By the way, is white people against white people. The Russian is white, Ukraine is white. They have nothing to do with me. I'm getting my black behind out of it. White people killing white people.
 
 
-**[Isaiah 47:1-7](/bible/isaiah/47#v1)**  *[[2:17:46](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8266s)]*
+**[Isaiah 47:1-7](/bible/isaiah/47#v1)**  *[[2:17:53](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8273s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -524,7 +524,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - neither didst remember the latter end of it: America put in our people mind this is the greatest country on the earth. This so-called American dream is an American nightmare. You know you never own nothing in this country? Some of you finished paying your mortgage, you finish pay for that car. The car is yours, the house is yours? It's not. If you don't pay no tax for that house, they come get that house. That car you finished paying for, you need a driver license to drive that car. You need something called registration. Without registration the car is worthless. That mean you don't own the car. That's mean you ain't free. You're not even free to worship a God that's look like you. They're giving you a God that doesn't look like you, but you say you're free. That makes no sense.
 
 
-**[Isaiah 62:6](/bible/isaiah/62#v6)**  *[[2:26:04](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8764s)]*
+**[Isaiah 62:6](/bible/isaiah/62#v6)**  *[[2:26:06](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8766s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 
@@ -535,7 +535,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 - keep not silence: We're never going to keep silence. We're going to continue pushing this truth. Keep pushing, keep pushing, until all our people come.
 
 
-**[Isaiah 61:1-3](/bible/isaiah/61#v1)**  *[[2:26:47](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8807s)]*
+**[Isaiah 61:1-3](/bible/isaiah/61#v1)**  *[[2:26:53](https://www.youtube.com/watch?v=GlqLw9eS32o&t=8813s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 
@@ -558,7 +558,7 @@ Reading from Freedom From Religion Foundation letter to hotel chains, shown on s
 
 ## In Closing
 
-*[[2:30:46](https://www.youtube.com/watch?v=GlqLw9eS32o&t=9046s)]* My message to your brothers is: never try to hide who you are. Always stand up for what you believe in. Don't apologize for who you are. Never apologize for being the chosen people. Never apologize for knowing that Jesus Christ is a black man. Never apologize for knowing salvation is only for us, the children of Israel. With that: never give up, never give in. Never give up, never give in. We love you, Israel. Shalom. Happy Sabbath.
+*[[2:30:48](https://www.youtube.com/watch?v=GlqLw9eS32o&t=9048s)]* My message to your brothers is: never try to hide who you are. Always stand up for what you believe in. Don't apologize for who you are. Never apologize for being the chosen people. Never apologize for knowing that Jesus Christ is a black man. Never apologize for knowing salvation is only for us, the children of Israel. With that: never give up, never give in. Never give up, never give in. We love you, Israel. Shalom. Happy Sabbath.
 
 ---
 

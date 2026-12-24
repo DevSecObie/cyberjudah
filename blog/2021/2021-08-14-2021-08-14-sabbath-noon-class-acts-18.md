@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 
 ## Introduction
 
-*[[10:05](https://www.youtube.com/watch?v=d73gqx1S3vo&t=605s)]* It's good to be back. I know I was doing the book of Acts. I had stopped, so I'm going to touch on the book of Acts today, chapter 18. But before we touch on that, give me First Corinthians chapter 1 and verse 1.
+*[[10:52](https://www.youtube.com/watch?v=d73gqx1S3vo&t=652s)]* It's good to be back. I know I was doing the book of Acts. I had stopped, so I'm going to touch on the book of Acts today, chapter 18. But before we touch on that, give me First Corinthians chapter 1 and verse 1.
 
 ## Scriptures Opened
 
-**[1 Corinthians 1:1](/bible/1-corinthians/1#v1)**  *[[10:05](https://www.youtube.com/watch?v=d73gqx1S3vo&t=605s)]*
+**[1 Corinthians 1:1](/bible/1-corinthians/1#v1)**  *[[11:29](https://www.youtube.com/watch?v=d73gqx1S3vo&t=689s)]*
 
 > <sup>[1](/bible/1-corinthians/1#v1)</sup> Paul, called to be an apostle of Jesus Christ through the will of God, and Sosthenes our brother,
 
 - Paul, called to be an apostle of Jesus Christ through the will of God: So Paul was called to be an apostle of Jesus Christ through the will of God.
 
 
-**[Acts 9:1-6](/bible/acts/9#v1)**  *[[12:03](https://www.youtube.com/watch?v=d73gqx1S3vo&t=723s)]*
+**[Acts 9:1-6](/bible/acts/9#v1)**  *[[13:06](https://www.youtube.com/watch?v=d73gqx1S3vo&t=786s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 - Arise, and go into the city, and it shall be told thee what thou must do: So the Lord Christ told him, get up, go into the city, and I'm going to tell you what you must do.
 
 
-**[Acts 9:13-15](/bible/acts/9#v13)**  *[[14:24](https://www.youtube.com/watch?v=d73gqx1S3vo&t=864s)]*
+**[Acts 9:13-15](/bible/acts/9#v13)**  *[[15:31](https://www.youtube.com/watch?v=d73gqx1S3vo&t=931s)]*
 
 > <sup>[13](/bible/acts/9#v13)</sup> Then Ananias answered, Lord, I have heard by many of this man, how much evil he hath done to thy saints at Jerusalem:
 
@@ -70,21 +70,21 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 - To bear my name before the Gentiles: Paul was sent what? To the northern kingdom. Paul know the law, Paul really know the law, but Paul did not know about Christ, because Paul was taught by one of the greatest teacher. But when Christ called Paul, Paul said, wait a minute, he's talking about Christ.
 
 
-**[Romans 1:1](/bible/romans/1#v1)**  *[[17:34](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1054s)]*
+**[Romans 1:1](/bible/romans/1#v1)**  *[[17:57](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1077s)]*
 
 > <sup>[1](/bible/romans/1#v1)</sup> Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,
 
 - Separated unto the gospel of God: Isn't that what we just read? Christ separated Paul, sent them to the Gentile, the northern kingdom. Some Israel now is saying Paul was teaching out of his own mouth. That's not true. Paul was called by Christ himself.
 
 
-**[1 Corinthians 3:5](/bible/1-corinthians/3#v5)**  *[[18:52](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1132s)]*
+**[1 Corinthians 3:5](/bible/1-corinthians/3#v5)**  *[[18:49](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1129s)]*
 
 > <sup>[5](/bible/1-corinthians/3#v5)</sup> Who then is Paul, and who is Apollos, but ministers by whom ye believed, even as the Lord gave to every man?
 
 - But ministers by whom ye believed, even as the Lord gave to every man: But what? But ministers by whom ye believed, as the Lord gave to every man.
 
 
-**[Galatians 1:1](/bible/galatians/1#v1)**  *[[18:52](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1132s)]*
+**[Galatians 1:1](/bible/galatians/1#v1)**  *[[19:13](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1153s)]*
 
 > <sup>[1](/bible/galatians/1#v1)</sup> Paul, an apostle, (not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead;)
 
@@ -95,28 +95,28 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 - And God the Father, who raised him from the dead: The problem is a lot of you don't understand the letter of Paul. That's what Peter say: it's very hard to be understood. Some of them thinking Paul was teaching out of his own mouth, but what you guys forget is during Paul time there was no such thing as the New Testament. So Paul was teaching the law of Moses, just like Christ, just like all the apostles.
 
 
-**[Ephesians 1:1](/bible/ephesians/1#v1)**  *[[20:02](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1202s)]*
+**[Ephesians 1:1](/bible/ephesians/1#v1)**  *[[20:59](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1259s)]*
 
 > <sup>[1](/bible/ephesians/1#v1)</sup> Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus:
 
 - Paul, an apostle of Jesus Christ by the will of God, to the saints: By the will of God. He's an apostle by the will of God to the saints, to the Israelite, the northern kingdom.
 
 
-**[1 Timothy 1:1](/bible/1-timothy/1#v1)**  *[[21:04](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1264s)]*
+**[1 Timothy 1:1](/bible/1-timothy/1#v1)**  *[[20:59](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1259s)]*
 
 > <sup>[1](/bible/1-timothy/1#v1)</sup> Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope;
 
 - Paul, an apostle of Jesus Christ by the commandment of God our Saviour: I can go on and on and on; you're gonna see the same thing.
 
 
-**[Acts 18:1](/bible/acts/18#v1)**  *[[22:15](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1335s)]*
+**[Acts 18:1](/bible/acts/18#v1)**  *[[22:31](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1351s)]*
 
 > <sup>[1](/bible/acts/18#v1)</sup> After these things Paul departed from Athens, and came to Corinth;
 
 - After these things Paul departed from Athens, and came to Corinth: That's Athens right there. I think that was in Greece. You see Corinth right there, next to Athens.
 
 
-**[1 Corinthians 1:2](/bible/1-corinthians/1#v2)**  *[[23:50](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1430s)]*
+**[1 Corinthians 1:2](/bible/1-corinthians/1#v2)**  *[[25:02](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1502s)]*
 
 > <sup>[2](/bible/1-corinthians/1#v2)</sup> Unto the church of God which is at Corinth, to them that are sanctified in Christ Jesus, called to be saints, with all that in every place call upon the name of Jesus Christ our Lord, both theirs and ours:
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 - Unto the church of God which is at Corinth: There was believers there, there was brothers and sisters, because when you read the book of Corinthians there was a lot of problem in the church of Corinth. So many times you're going to read Paul went and visited the church of Corinth to make sure they were in the same page.
 
 
-**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[25:54](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1554s)]*
+**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[26:07](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1567s)]*
 
 > <sup>[10](/bible/1-corinthians/1#v10)</sup> Now I beseech you, brethren, by the name of our Lord Jesus Christ, that ye all speak the same thing, and that there be no divisions among you; but that ye be perfectly joined together in the same mind and in the same judgment.
 
@@ -142,16 +142,16 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 - That ye all speak the same thing: If you read First and Second Corinthians, there was a lot of foolishness that was going on in the churches in Corinth. Paul was telling them to fix it, fix it, fix it. The same thing Christ did in the seven churches in Revelation: fix it, fix it.
 
 
-*[[29:22](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1762s)]* Another thing you're going to found out, brothers and sisters: when Paul visits this church, Paul didn't make a quick visit. Some of these places Paul stayed there for years. Paul also was building them up. Same thing we see we're doing in IUIC today: building these men up to make sure they know what they're doing. Paul was not sending these men out in the street to teach without training them. He was training them, he was helping them, build them up. Is the same thing we're doing today.
+*[[29:30](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1770s)]* Another thing you're going to found out, brothers and sisters: when Paul visits this church, Paul didn't make a quick visit. Some of these places Paul stayed there for years. Paul also was building them up. Same thing we see we're doing in IUIC today: building these men up to make sure they know what they're doing. Paul was not sending these men out in the street to teach without training them. He was training them, he was helping them, build them up. Is the same thing we're doing today.
 
-**[Acts 7:38](/bible/acts/7#v38)**  *[[30:08](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1808s)]*
+**[Acts 7:38](/bible/acts/7#v38)**  *[[30:15](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1815s)]*
 
 > <sup>[38](/bible/acts/7#v38)</sup> This is he, that was in the church in the wilderness with the angel which spake to him in the mount Sina, and with our fathers: who received the lively oracles to give unto us:
 
 - This is he, that was in the church in the wilderness: In the church in the wilderness.
 
 
-**[2 Corinthians 1:1](/bible/2-corinthians/1#v1)**  *[[30:08](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1808s)]*
+**[2 Corinthians 1:1](/bible/2-corinthians/1#v1)**  *[[30:56](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1856s)]*
 
 > <sup>[1](/bible/2-corinthians/1#v1)</sup> Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints which are in all Achaia:
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 - With all the saints which are in all Achaia: And Achaia, we're going to touch that later on.
 
 
-**[Acts 18:2](/bible/acts/18#v2)**  *[[31:06](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1866s)]*
+**[Acts 18:2](/bible/acts/18#v2)**  *[[31:50](https://www.youtube.com/watch?v=d73gqx1S3vo&t=1910s)]*
 
 > <sup>[2](/bible/acts/18#v2)</sup> And found a certain Jew named Aquila, born in Pontus, lately come from Italy, with his wife Priscilla; (because that Claudius had commanded all Jews to depart from Rome:) and came unto them.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "sabbath"]
 
 <div class="reading">
 
-Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2002s)]*
+Reading from *Who's Who in the Bible*  *[[33:38](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2018s)]*
 
 > Claudius. The Roman emperor from A.D. 41 to 54 A.D. Mentioned twice by name in Acts.
 
@@ -180,7 +180,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 </div>
 
 
-**[Acts 18:3-6](/bible/acts/18#v3)**  *[[35:34](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2134s)]*
+**[Acts 18:3-6](/bible/acts/18#v3)**  *[[35:54](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2154s)]*
 
 > <sup>[3](/bible/acts/18#v3)</sup> And because he was of the same craft, he abode with them, and wrought: for by their occupation they were tentmakers.
 
@@ -205,14 +205,14 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - Your blood be upon your own heads: We gotta learn how to do the same thing, brothers and sisters. Listen, there is no magic scriptures. Paul didn't have the magic scripture to give them. Paul give them the scripture, they don't want to hear it. Some of us thinking there's magic scriptures: I'm going to persuade my wife, I'm going to persuade my husband, I'm going to persuade my children. No, there is no magic scripture to persuade nobody. You give them their scriptures. I give you like four verse, you don't want to hear it, bye, shalom, your blood is in you. You cannot say you never hear it. Guess what, you have no excuse now.
 
 
-**[Matthew 10:14](/bible/matthew/10#v14)**  *[[40:56](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2456s)]*
+**[Matthew 10:14](/bible/matthew/10#v14)**  *[[41:48](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2508s)]*
 
 > <sup>[14](/bible/matthew/10#v14)</sup> And whosoever shall not receive you, nor hear your words, when ye depart out of that house or city, shake off the dust of your feet.
 
 - Shake off the dust of your feet: Guess what, Christ said it. You know why you shake the dust off your feet? Because now their blood is not on your hand. That's how that represents: their blood is not in your hand, because the job you are sent to do was to tell them about the gospel, about Christ. They make it clear to you, I don't want to hear it. You say, okay. You say, you know what, now your blood is in your hand. Bye.
 
 
-**[Ezekiel 18:20-23](/bible/ezekiel/18#v20)**  *[[42:56](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2576s)]*
+**[Ezekiel 18:20-23](/bible/ezekiel/18#v20)**  *[[43:23](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2603s)]*
 
 > <sup>[20](/bible/ezekiel/18#v20)</sup> The soul that sinneth, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him.
 
@@ -233,7 +233,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - Have I any pleasure at all that the wicked should die? saith the Lord God: and not that he should return from his ways, and live?: You see that? God say, I take no pleasure killing the wicked. How many of you can say that? Because some of us, a little thing your blood has done to you, you want to put them to death right there. What happened to forgiveness? God said, I want them to come to the knowledge of repentance, that they may change their wicked ways. That's the spirit we should have towards each other. Some of you, you hate our brother, you hate his sister for no reason at all. What's wrong with you?
 
 
-**[Acts 18:7-8](/bible/acts/18#v7)**  *[[48:37](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2917s)]*
+**[Acts 18:7-8](/bible/acts/18#v7)**  *[[49:00](https://www.youtube.com/watch?v=d73gqx1S3vo&t=2940s)]*
 
 > <sup>[7](/bible/acts/18#v7)</sup> And he departed thence, and entered into a certain man’s house, named Justus, one that worshipped God, whose house joined hard to the synagogue.
 >
@@ -252,7 +252,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - And many of the Corinthians hearing believed, and were baptized: You see that? So this brother not only believed, but many in the church of Corinth, they also believe the gospel. They also believed the teaching of Paul.
 
 
-**[1 Corinthians 1:13-15](/bible/1-corinthians/1#v13)**  *[[51:32](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3092s)]*
+**[1 Corinthians 1:13-15](/bible/1-corinthians/1#v13)**  *[[51:58](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3118s)]*
 
 > <sup>[13](/bible/1-corinthians/1#v13)</sup> Is Christ divided? was Paul crucified for you? or were ye baptized in the name of Paul?
 >
@@ -265,14 +265,14 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - Lest any should say that I had baptized in mine own name: Because Paul know, listen, it was not about going deep into the water. That's not what baptism was about. Baptism was about keeping the law and the faith of Jesus Christ. Now think about it: Paul write many, many letters, but Paul said, I only baptize two brothers. So if dipping in the water was what save you, why Paul only baptized only two people? That makes no sense. So it was not about dipping in the water that was save you. Paul know that it was about the faith, keeping the law in the faith of Christ. It's not water. Water cannot save you.
 
 
-**[Acts 18:9](/bible/acts/18#v9)**  *[[53:39](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3219s)]*
+**[Acts 18:9](/bible/acts/18#v9)**  *[[54:36](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3276s)]*
 
 > <sup>[9](/bible/acts/18#v9)</sup> Then spake the Lord to Paul in the night by a vision, Be not afraid, but speak, and hold not thy peace:
 
 - Be not afraid, but speak, and hold not thy peace: So in a vision the Lord tell Paul, don't be afraid to teach. Don't be afraid to teach.
 
 
-**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[56:21](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3381s)]*
+**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[56:29](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3389s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 
@@ -287,7 +287,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - And give him no rest, till he establish, and till he make Jerusalem a praise in the earth: Give God no rest until he bring back the nation of Israel. That's what he's saying. Do not keep silent. Continue teaching this gospel, continue pushing, go hard.
 
 
-**[Acts 18:10](/bible/acts/18#v10)**  *[[58:05](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3485s)]*
+**[Acts 18:10](/bible/acts/18#v10)**  *[[58:53](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3533s)]*
 
 > <sup>[10](/bible/acts/18#v10)</sup> For I am with thee, and no man shall set on thee to hurt thee: for I have much people in this city.
 
@@ -296,7 +296,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - For I have much people in this city: I remember one time my truck broke down in Virginia. It was like 11 o'clock at night. The brothers jump in the car, and the blood didn't get there until like four in the morning. They drove all night to come help me out. Most High said, I have much people in this city. Right now I'm not bragging, but right now we are believers in every state in the United States. So if any something happen, don't be afraid to call and say, hey, I need some help. We got good brothers and good sisters in IUIC. They will stop whatever they're doing, they will help you.
 
 
-**[Jeremiah 1:8](/bible/jeremiah/1#v8)**  *[[1:01:54](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3714s)]*
+**[Jeremiah 1:8](/bible/jeremiah/1#v8)**  *[[1:02:44](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3764s)]*
 
 > <sup>[8](/bible/jeremiah/1#v8)</sup> Be not afraid of their faces: for I am with thee to deliver thee, saith the Lord.
 
@@ -307,14 +307,14 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - Be not afraid of their faces: Let me tell you something, man, one thing about Judah: Judah give you that hard face. Judah come to you like I'm ready to kill everybody, and I'm looking, I'm like, please, you ain't killing nothing.
 
 
-**[Ezekiel 3:8](/bible/ezekiel/3#v8)**  *[[1:04:36](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3876s)]*
+**[Ezekiel 3:8](/bible/ezekiel/3#v8)**  *[[1:05:21](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3921s)]*
 
 > <sup>[8](/bible/ezekiel/3#v8)</sup> Behold, I have made thy face strong against their faces, and thy forehead strong against their foreheads.
 
 - Behold, I have made thy face strong against their faces, and thy forehead strong against their foreheads: You know what they are saying? Most High say, I'm going to make you more grimier than them. They're going to look like they want to kill everything; you're going to look like you're going to kill the whole town. You're going to look harder than them. Most High said, no, don't worry about them. Don't worry about them, I got them. Just teach the gospel. Don't worry about that.
 
 
-**[Jeremiah 1:19](/bible/jeremiah/1#v19)**  *[[1:05:38](https://www.youtube.com/watch?v=d73gqx1S3vo&t=3938s)]*
+**[Jeremiah 1:19](/bible/jeremiah/1#v19)**  *[[1:06:43](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4003s)]*
 
 > <sup>[19](/bible/jeremiah/1#v19)</sup> And they shall fight against thee; but they shall not prevail against thee; for I am with thee, saith the Lord, to deliver thee.
 
@@ -327,7 +327,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - But they shall not prevail against thee: But don't worry, brother, don't worry, sister, they're not going to prevail, because their arm is too short to fight against Most High, man. This battle is not yours, it's Most High. All you got to do is stay in this Bible. That's all you got to do. That's all you got to do, man.
 
 
-**[Acts 18:11](/bible/acts/18#v11)**  *[[1:12:03](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4323s)]*
+**[Acts 18:11](/bible/acts/18#v11)**  *[[1:12:26](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4346s)]*
 
 > <sup>[11](/bible/acts/18#v11)</sup> And he continued there a year and six months, teaching the word of God among them.
 
@@ -338,7 +338,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 - And he continued there a year and six months: Where I'm going with this: a lot of time, bishops always say this: you're not here to be professional student. Some of you been sitting here for years after years after years after years. When you're gonna make a move, brother? There is places they need you, but you just sit there years after years. If we are the prophet we say we are, the prophets never sit still. That's my point. The prophets learn, build themselves up, and go out there and spread the gospel. Some of you think every single Israelite is in Georgia. No, they're not. We got Israel in Africa, we got Israel in the islands. What are you waiting for? I'm not going to buy you a ticket, if that's what you're waiting for. Go out there and teach the gospel, man. That's your job. That's my point.
 
 
-**[Acts 18:12](/bible/acts/18#v12)**  *[[1:16:10](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4570s)]*
+**[Acts 18:12](/bible/acts/18#v12)**  *[[1:16:23](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4583s)]*
 
 > <sup>[12](/bible/acts/18#v12)</sup> And when Gallio was the deputy of Achaia, the Jews made insurrection with one accord against Paul, and brought him to the judgment seat,
 
@@ -347,7 +347,7 @@ Reading from *Who's Who in the Bible*  *[[33:22](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from Definition of insurrection  *[[1:17:24](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4644s)]*
+Reading from Definition of insurrection  *[[1:17:20](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4640s)]*
 
 > A violent uprising against an authority or government.
 
@@ -356,7 +356,7 @@ Reading from Definition of insurrection  *[[1:17:24](https://www.youtube.com/wat
 </div>
 
 
-**[Acts 18:12](/bible/acts/18#v12)**  *[[1:17:24](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4644s)]*
+**[Acts 18:12](/bible/acts/18#v12)**  *[[1:17:41](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4661s)]*
 
 > <sup>[12](/bible/acts/18#v12)</sup> And when Gallio was the deputy of Achaia, the Jews made insurrection with one accord against Paul, and brought him to the judgment seat,
 
@@ -365,7 +365,7 @@ Reading from Definition of insurrection  *[[1:17:24](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4713s)]*
+Reading from *Who's Who in the Bible*  *[[1:18:52](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4732s)]*
 
 > Gallio. The proconsul of Achaia, appointed by the emperor Claudius in the year 52.
 
@@ -374,7 +374,7 @@ Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch
 </div>
 
 
-**[Matthew 10:18-19](/bible/matthew/10#v18)**  *[[1:19:39](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4779s)]*
+**[Matthew 10:18-19](/bible/matthew/10#v18)**  *[[1:20:06](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4806s)]*
 
 > <sup>[18](/bible/matthew/10#v18)</sup> And ye shall be brought before governors and kings for my sake, for a testimony against them and the Gentiles.
 
@@ -385,7 +385,7 @@ Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch
 > <sup>[19](/bible/matthew/10#v19)</sup> But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak.
 
 
-**[Acts 18:13-17](/bible/acts/18#v13)**  *[[1:20:33](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4833s)]*
+**[Acts 18:13-17](/bible/acts/18#v13)**  *[[1:21:18](https://www.youtube.com/watch?v=d73gqx1S3vo&t=4878s)]*
 
 > <sup>[13](/bible/acts/18#v13)</sup> Saying, This fellow persuadeth men to worship God contrary to the law.
 
@@ -412,14 +412,14 @@ Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch
 - And Gallio cared for none of those things: He didn't care.
 
 
-**[1 Corinthians 1:1](/bible/1-corinthians/1#v1)**  *[[1:25:10](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5110s)]*
+**[1 Corinthians 1:1](/bible/1-corinthians/1#v1)**  *[[1:25:57](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5157s)]*
 
 > <sup>[1](/bible/1-corinthians/1#v1)</sup> Paul, called to be an apostle of Jesus Christ through the will of God, and Sosthenes our brother,
 
 - And Sosthenes our brother: That's the blood that was the chief, the man that was over the synagogue. That was the same brother. That was him in the book of Acts 18. That's the same brother: chapter 18, verse 17.
 
 
-**[Acts 18:18](/bible/acts/18#v18)**  *[[1:26:10](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5170s)]*
+**[Acts 18:18](/bible/acts/18#v18)**  *[[1:26:30](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5190s)]*
 
 > <sup>[18](/bible/acts/18#v18)</sup> And Paul after this tarried there yet a good while, and then took his leave of the brethren, and sailed thence into Syria, and with him Priscilla and Aquila; having shorn his head in Cenchrea: for he had a vow.
 
@@ -430,21 +430,21 @@ Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch
 - Having shorn his head in Cenchrea: for he had a vow: So Paul shave his head. That's what he said, having shorn his head, and because there was a vow he want to keep, right?
 
 
-**[Numbers 6:18](/bible/numbers/6#v18)**  *[[1:27:16](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5236s)]*
+**[Numbers 6:18](/bible/numbers/6#v18)**  *[[1:28:40](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5320s)]*
 
 > <sup>[18](/bible/numbers/6#v18)</sup> And the Nazarite shall shave the head of his separation at the door of the tabernacle of the congregation, and shall take the hair of the head of his separation, and put it in the fire which is under the sacrifice of the peace offerings.
 
 
-*[[1:29:33](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5373s)]* You see that place right there between Corinth and Achaia, what's called Cenchrea? So he shaved his head in Cenchrea, for he had a vow.
+*[[1:29:57](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5397s)]* You see that place right there between Corinth and Achaia, what's called Cenchrea? So he shaved his head in Cenchrea, for he had a vow.
 
-**[Romans 16:1](/bible/romans/16#v1)**  *[[1:29:33](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5373s)]*
+**[Romans 16:1](/bible/romans/16#v1)**  *[[1:30:44](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5444s)]*
 
 > <sup>[1](/bible/romans/16#v1)</sup> I commend unto you Phebe our sister, which is a servant of the church which is at Cenchrea:
 
 - Which is a servant of the church which is at Cenchrea: So there were believer in that place. That's what I was going to prove to you: there was believer in that place called Cenchrea.
 
 
-**[Acts 18:19-21](/bible/acts/18#v19)**  *[[1:30:44](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5444s)]*
+**[Acts 18:19-21](/bible/acts/18#v19)**  *[[1:31:07](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5467s)]*
 
 > <sup>[19](/bible/acts/18#v19)</sup> And he came to Ephesus, and left them there: but he himself entered into the synagogue, and reasoned with the Jews.
 
@@ -463,7 +463,7 @@ Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch
 - But I will return again unto you, if God will. And he sailed from Ephesus: So he told them, I'll be back, but I have to be in Jerusalem for a certain feast.
 
 
-**[Acts 20:16](/bible/acts/20#v16)**  *[[1:33:38](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5618s)]*
+**[Acts 20:16](/bible/acts/20#v16)**  *[[1:34:07](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5647s)]*
 
 > <sup>[16](/bible/acts/20#v16)</sup> For Paul had determined to sail by Ephesus, because he would not spend the time in Asia: for he hasted, if it were possible for him, to be at Jerusalem the day of Pentecost.
 
@@ -472,7 +472,7 @@ Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch
 - If it were possible for him, to be at Jerusalem the day of Pentecost: Ephesus was in Asia. Exactly. Paul did not want to stay there for the feast. He wanted to go back to Jerusalem. That's a long route. So Paul wanted to travel from Ephesus all the way down to Jerusalem for the feast. Travel was very slow during the time, because remember, everything was doing what? By boat. There was no cars. So we was not talking about a day journey.
 
 
-**[Acts 18:22-23](/bible/acts/18#v22)**  *[[1:36:58](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5818s)]*
+**[Acts 18:22-23](/bible/acts/18#v22)**  *[[1:36:43](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5803s)]*
 
 > <sup>[22](/bible/acts/18#v22)</sup> And when he had landed at Cesarea, and gone up, and saluted the church, he went down to Antioch.
 
@@ -487,7 +487,7 @@ Reading from *Who's Who in the Bible*  *[[1:18:33](https://www.youtube.com/watch
 - Strengthening all the disciples: He was building them up, strengthening them up.
 
 
-**[Acts 18:24](/bible/acts/18#v24)**  *[[1:39:10](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5950s)]*
+**[Acts 18:24](/bible/acts/18#v24)**  *[[1:39:43](https://www.youtube.com/watch?v=d73gqx1S3vo&t=5983s)]*
 
 > <sup>[24](/bible/acts/18#v24)</sup> And a certain Jew named Apollos, born at Alexandria, an eloquent man, and mighty in the scriptures, came to Ephesus.
 
@@ -509,7 +509,7 @@ Reading from Definition of eloquent  *[[1:40:11](https://www.youtube.com/watch?v
 </div>
 
 
-**[Acts 18:24-25](/bible/acts/18#v24)**  *[[1:42:23](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6143s)]*
+**[Acts 18:24-25](/bible/acts/18#v24)**  *[[1:43:42](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6222s)]*
 
 > <sup>[24](/bible/acts/18#v24)</sup> And a certain Jew named Apollos, born at Alexandria, an eloquent man, and mighty in the scriptures, came to Ephesus.
 
@@ -522,7 +522,7 @@ Reading from Definition of eloquent  *[[1:40:11](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6221s)]*
+Reading from Definition of fervent  *[[1:43:42](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6222s)]*
 
 > Having or displaying a passionate intensity.
 
@@ -531,7 +531,7 @@ Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Acts 18:25-26](/bible/acts/18#v25)**  *[[1:44:51](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6291s)]*
+**[Acts 18:25-26](/bible/acts/18#v25)**  *[[1:44:12](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6252s)]*
 
 > <sup>[25](/bible/acts/18#v25)</sup> This man was instructed in the way of the Lord; and being fervent in the spirit, he spake and taught diligently the things of the Lord, knowing only the baptism of John.
 
@@ -546,7 +546,7 @@ Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=
 - And expounded unto him the way of God more perfectly: What you're going to found out is a lot of these brothers, they know the law. The problem is they did not know about Christ. For example, when Moses said God is gonna raise a man like unto myself, they didn't know that was talking about Christ. That brother that would come to Christ in John chapter three, Nicodemus: Nicodemus know the law. He said, you are a teacher of the law, but you did not know this. What Nicodemus didn't know was, listen, you must be born again. All the other Pharisees, they didn't accept Christ, because their mindset is they thought sacrificial, that was it. They didn't know, listen, it was prophesied Most High God is going to send a man to die. That's why they didn't accept Christ. When Christ called Paul, what Christ do? Christ open Paul eyes: hey, this scripture, that's me.
 
 
-**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[1:49:58](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6598s)]*
+**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[1:50:50](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6650s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
@@ -555,7 +555,7 @@ Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=
 - For unto us a child is born: Remember when Christ went to the Pharisees, Christ took the book, Christ open it. Christ said, today this prophecy is fulfilled. Christ say, hey, this is me, I'm the one that's talking about. And they all look at each other like, who the hell is this guy? They did not know that was Christ right there.
 
 
-**[Acts 18:26](/bible/acts/18#v26)**  *[[1:53:02](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6782s)]*
+**[Acts 18:26](/bible/acts/18#v26)**  *[[1:53:10](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6790s)]*
 
 > <sup>[26](/bible/acts/18#v26)</sup> And he began to speak boldly in the synagogue: whom when Aquila and Priscilla had heard, they took him unto them, and expounded unto him the way of God more perfectly.
 
@@ -564,7 +564,7 @@ Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=
 - The way of God more perfectly: When you look at these Christian churches today, these pastors, don't you think these pastors know? They know, but the mindset is: I have to please white folks. If I don't please white folks, I'm not going to get paid. That's why the scriptures tell you there's going to be a harsher punishment for them. I remember there was this pastor, he clearly told Bishop, listen, everything you say is the truth, but I cannot teach that. He said, if I teach in my church, I cannot pay the bills. He know what he's teaching is a lie. He know John 3:16 is a lie. What they're teaching is like what? Feel good gospel. But they have to teach that, or else how are they going to live in that millionaire house? That is why there's going to be harsher punishment for them, because they're destroying their own people. For what? For the love of the dollar bill. Make no mistake about it: they know what they're teaching is a lie.
 
 
-**[1 Corinthians 3:4-6](/bible/1-corinthians/3#v4)**  *[[1:55:42](https://www.youtube.com/watch?v=d73gqx1S3vo&t=6942s)]*
+**[1 Corinthians 3:4-6](/bible/1-corinthians/3#v4)**  *[[1:56:57](https://www.youtube.com/watch?v=d73gqx1S3vo&t=7017s)]*
 
 > <sup>[4](/bible/1-corinthians/3#v4)</sup> For while one saith, I am of Paul; and another, I am of Apollos; are ye not carnal?
 
@@ -585,7 +585,7 @@ Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=
 - But God gave the increase: Let God use you. All we are is the vessel. That's what we are. You should call Most High, not us. People want to know what is the magic sauce. Yes, we do have a magic sauce. It's called keeping the laws. Everybody's calling us: can you guys show us the special sauce you're using? Yeah: keep the laws. That's it. That's it.
 
 
-**[Acts 18:27-28](/bible/acts/18#v27)**  *[[2:03:39](https://www.youtube.com/watch?v=d73gqx1S3vo&t=7419s)]*
+**[Acts 18:27-28](/bible/acts/18#v27)**  *[[2:04:05](https://www.youtube.com/watch?v=d73gqx1S3vo&t=7445s)]*
 
 > <sup>[27](/bible/acts/18#v27)</sup> And when he was disposed to pass into Achaia, the brethren wrote, exhorting the disciples to receive him: who, when he was come, helped them much which had believed through grace:
 
@@ -596,7 +596,7 @@ Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=
 - For he mightily convinced the Jews: So he convincing the Jews that Jesus was Christ, but he only do that after Aquila show him more perfectly the gospel.
 
 
-**[Acts 19:1-3](/bible/acts/19#v1)**  *[[2:04:52](https://www.youtube.com/watch?v=d73gqx1S3vo&t=7492s)]*
+**[Acts 19:1-3](/bible/acts/19#v1)**  *[[2:05:05](https://www.youtube.com/watch?v=d73gqx1S3vo&t=7505s)]*
 
 > <sup>[1](/bible/acts/19#v1)</sup> And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus: and finding certain disciples,
 
@@ -611,7 +611,7 @@ Reading from Definition of fervent  *[[1:43:41](https://www.youtube.com/watch?v=
 
 ## In Closing
 
-*[[2:06:17](https://www.youtube.com/watch?v=d73gqx1S3vo&t=7577s)]* I'm not going to go into this chapter today. Brothers and sisters, I'm gonna continue the book of Acts, because I didn't have a chance to finish. I'm gonna continue the book of Acts the next time I teach. Brothers and sisters, I pray you'll get something out of this. The next time we're going to start at chapter 19. I'm going to expand more on chapter 19. We're only going to get deeper and deep into the book of Acts. Brothers and sisters, happy Sabbath. With that I said shalom. Love you, shalom.
+*[[2:06:47](https://www.youtube.com/watch?v=d73gqx1S3vo&t=7607s)]* I'm not going to go into this chapter today. Brothers and sisters, I'm gonna continue the book of Acts, because I didn't have a chance to finish. I'm gonna continue the book of Acts the next time I teach. Brothers and sisters, I pray you'll get something out of this. The next time we're going to start at chapter 19. I'm going to expand more on chapter 19. We're only going to get deeper and deep into the book of Acts. Brothers and sisters, happy Sabbath. With that I said shalom. Love you, shalom.
 
 ---
 

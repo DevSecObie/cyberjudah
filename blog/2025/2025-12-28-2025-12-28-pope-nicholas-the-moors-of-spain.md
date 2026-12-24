@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "captivity", "europe-dark-ages",
 
 ## Scriptures Opened
 
-**[Revelation 13:1](/bible/revelation/13#v1)**  *[[28:48](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=1728s)]*
+**[Revelation 13:1](/bible/revelation/13#v1)**  *[[28:42](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=1722s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "captivity", "europe-dark-ages",
     The beast is like a leopard, with the feet of a bear and the mouth of a lion.
 
 
-**[Revelation 13:3](/bible/revelation/13#v3)**  *[[36:40](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2200s)]*
+**[Revelation 13:3](/bible/revelation/13#v3)**  *[[36:31](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2191s)]*
 
 > <sup>[3](/bible/revelation/13#v3)</sup> And I saw one of his heads as it were wounded to death; and his deadly wound was healed: and all the world wondered after the beast.
 
@@ -87,7 +87,7 @@ Reading from *The Ten Caesars: Roman Emperors from Augustus to Constantine* by B
 
 <div class="reading">
 
-Reading from *Light and Truth*, collected from the Bible and ancient and modern history, containing the universal history of the colored and the Indian race, from the creation of the world to the present time, by Robert Benjamin Lewis, page 339 · read by Captain Uri  *[[40:31](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2431s)]*
+Reading from *Light and Truth*, collected from the Bible and ancient and modern history, containing the universal history of the colored and the Indian race, from the creation of the world to the present time, by Robert Benjamin Lewis, page 339 · read by Captain Uri  *[[40:34](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2434s)]*
 
 > The word negro. Negro is derived from the Latin term … meaning black.
 
@@ -116,7 +116,7 @@ Reading from *Light and Truth*, collected from the Bible and ancient and modern 
 </div>
 
 
-**[Micah 1:1](/bible/micah/1#v1)**  *[[43:44](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2624s)]*
+**[Micah 1:1](/bible/micah/1#v1)**  *[[43:54](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2634s)]*
 
 > <sup>[1](/bible/micah/1#v1)</sup> The word of the Lord that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.
 
@@ -166,7 +166,7 @@ Reading from *Light and Truth*, collected from the Bible and ancient and modern 
 
 <div class="reading">
 
-Reading from the Wikipedia article *Battle of Guadalete*, and its link to *Berbers* · read by Captain Uri  *[[47:41](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2861s)]*
+Reading from the Wikipedia article *Battle of Guadalete*, and its link to *Berbers* · read by Captain Uri  *[[49:55](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=2995s)]*
 
 > Battle of Guadalete. Guadalete was the first major battle of the Muslim conquest of the Iberian Peninsula,
 
@@ -470,7 +470,7 @@ Reading from *The Image of the Black in Western Art* · read by Captain Uri  *[[
 </div>
 
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[1:22:53](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=4973s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[1:23:08](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=4988s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -496,7 +496,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:23:29](https://www.yo
 </div>
 
 
-**[1 Kings 8:44](/bible/1-kings/8#v44)**  *[[1:28:25](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=5305s)]*
+**[1 Kings 8:44](/bible/1-kings/8#v44)**  *[[1:28:43](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=5323s)]*
 
 > <sup>[44](/bible/1-kings/8#v44)</sup> If thy people go out to battle against their enemy, whithersoever thou shalt send them, and shall pray unto the Lord toward the city which thou hast chosen, and toward the house that I have built for thy name:
 
@@ -594,7 +594,7 @@ Reading from a National Geographic article, "This notorious Christmas character 
 </div>
 
 
-**[2 Timothy 4:4](/bible/2-timothy/4#v4)**  *[[1:44:21](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6261s)]*
+**[2 Timothy 4:4](/bible/2-timothy/4#v4)**  *[[1:44:40](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6280s)]*
 
 > <sup>[4](/bible/2-timothy/4#v4)</sup> And they shall turn away their ears from the truth, and shall be turned unto fables.
 
@@ -615,7 +615,7 @@ Reading from a National Geographic article, "This notorious Christmas character 
 
 <div class="reading">
 
-Reading from a Google search on Abib  *[[1:46:39](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6399s)]*
+Reading from a Google search on Abib  *[[1:46:47](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6407s)]*
 
 > Yes, Abib or Aviv in the Bible means spring, specifically the season when young, tender barley ears, Abib, first appear, marking the start of the religious new year around March/April
 
@@ -634,7 +634,7 @@ Reading from a Google search on Abib  *[[1:46:39](https://www.youtube.com/watch?
 </div>
 
 
-**[Revelation 13:4](/bible/revelation/13#v4)**  *[[1:47:53](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6473s)]*
+**[Revelation 13:4](/bible/revelation/13#v4)**  *[[1:47:54](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6474s)]*
 
 > <sup>[4](/bible/revelation/13#v4)</sup> And they worshipped the dragon which gave power unto the beast: and they worshipped the beast, saying, Who is like unto the beast? who is able to make war with him?
 
@@ -652,7 +652,7 @@ Reading from the book *Pillory*, the caption under a bust of Cesare Borgia  *[[1
 </div>
 
 
-**[Hebrews 6:1](/bible/hebrews/6#v1)**  *[[1:49:38](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6578s)]*
+**[Hebrews 6:1](/bible/hebrews/6#v1)**  *[[1:49:44](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=6584s)]*
 
 > <sup>[1](/bible/hebrews/6#v1)</sup> Therefore leaving the principles of the doctrine of Christ, let us go on unto perfection; not laying again the foundation of repentance from dead works, and of faith toward God,
 
@@ -689,7 +689,7 @@ Reading from the book *Pillory*, the caption under a bust of Cesare Borgia  *[[1
     Judas sent an offering for the sin of the dead, mindful of the resurrection.
 
 
-**[Revelation 13:5](/bible/revelation/13#v5)**  *[[1:58:32](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7112s)]*
+**[Revelation 13:5](/bible/revelation/13#v5)**  *[[1:58:35](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7115s)]*
 
 > <sup>[5](/bible/revelation/13#v5)</sup> And there was given unto him a mouth speaking great things and blasphemies; and power was given unto him to continue forty and two months.
 
@@ -698,7 +698,7 @@ Reading from the book *Pillory*, the caption under a bust of Cesare Borgia  *[[1
 - It was given to him to make war with the saints and overcome them, and millions were killed with the sword.
 
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[2:01:40](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7300s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[2:01:34](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7294s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -720,7 +720,7 @@ Reading from an article on Janus  *[[2:05:14](https://www.youtube.com/watch?v=YR
 </div>
 
 
-**[Exodus 12:1](/bible/exodus/12#v1)**  *[[2:06:44](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7604s)]*
+**[Exodus 12:1](/bible/exodus/12#v1)**  *[[2:07:07](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7627s)]*
 
 > <sup>[1](/bible/exodus/12#v1)</sup> And the Lord spake unto Moses and Aaron in the land of Egypt, saying,
 
@@ -739,9 +739,9 @@ Reading from an article on Janus  *[[2:05:14](https://www.youtube.com/watch?v=YR
     Observe the month of Abib and keep the passover.
 
 
-*[[2:08:31](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7711s)]* **In The News: A teacher explaining that the biblical new year begins in Abib, named for a stage of barley ripeness.** — The first month is the spring month, not January.
+*[[2:08:45](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7725s)]* **In The News: A teacher explaining that the biblical new year begins in Abib, named for a stage of barley ripeness.** — The first month is the spring month, not January.
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:11:02](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7862s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:10:53](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=7853s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -784,7 +784,7 @@ Reading from an on-screen search result on coquí frogs  *[[2:16:29](https://www
 </div>
 
 
-**[Sirach 43:6](/bible/sirach/43#v6)**  *[[2:17:02](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=8222s)]*
+**[Sirach 43:6](/bible/sirach/43#v6)**  *[[2:17:04](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=8224s)]*
 
 > <sup>[6](/bible/sirach/43#v6)</sup> He made the moon also to serve in her season for a declaration of times, and a sign of the world.
 
@@ -815,7 +815,7 @@ Reading from an on-screen search result on coquí frogs  *[[2:16:29](https://www
     Darkness covers the earth and gross darkness the people until Israel's light comes.
 
 
-**[Psalms 82:1](/bible/psalms/82#v1)**  *[[2:28:03](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=8883s)]*
+**[Psalms 82:1](/bible/psalms/82#v1)**  *[[2:28:34](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=8914s)]*
 
 > <sup>[1](/bible/psalms/82#v1)</sup> God standeth in the congregation of the mighty; he judgeth among the gods.
 
@@ -832,7 +832,7 @@ Reading from an on-screen search result on coquí frogs  *[[2:16:29](https://www
     In the kingdom the moon will shine as the sun and the sun sevenfold.
 
 
-**[Acts 15:14](/bible/acts/15#v14)**  *[[2:33:35](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=9215s)]*
+**[Acts 15:14](/bible/acts/15#v14)**  *[[2:33:30](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=9210s)]*
 
 > <sup>[14](/bible/acts/15#v14)</sup> Simeon hath declared how God at the first did visit the Gentiles, to take out of them a people for his name.
 
@@ -861,7 +861,7 @@ Reading from an on-screen search result on coquí frogs  *[[2:16:29](https://www
     The families that will not come up shall have no rain.
 
 
-**[Psalms 81:1](/bible/psalms/81#v1)**  *[[2:41:50](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=9710s)]*
+**[Psalms 81:1](/bible/psalms/81#v1)**  *[[2:41:42](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=9702s)]*
 
 > <sup>[1](/bible/psalms/81#v1)</sup> Sing aloud unto God our strength: make a joyful noise unto the God of Jacob.
 
@@ -870,7 +870,7 @@ Reading from an on-screen search result on coquí frogs  *[[2:16:29](https://www
 - The new moon reminds Israel of how it was in the beginning.
 
 
-**[Genesis 6:1](/bible/genesis/6#v1)**  *[[2:43:32](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=9812s)]*
+**[Genesis 6:1](/bible/genesis/6#v1)**  *[[2:43:30](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=9810s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 
@@ -939,7 +939,7 @@ Reading from on-screen headlines and search results on mixed marriages  *[[2:49:
 </div>
 
 
-**[Romans 8:17](/bible/romans/8#v17)**  *[[3:01:52](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=10912s)]*
+**[Romans 8:17](/bible/romans/8#v17)**  *[[3:02:35](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=10955s)]*
 
 > <sup>[17](/bible/romans/8#v17)</sup> And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together.
 
@@ -958,7 +958,7 @@ Reading from on-screen headlines and search results on mixed marriages  *[[2:49:
     Christ hath made us kings and priests.
 
 
-**[1 Corinthians 6:1](/bible/1-corinthians/6#v1)**  *[[3:05:07](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=11107s)]*
+**[1 Corinthians 6:1](/bible/1-corinthians/6#v1)**  *[[3:05:39](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=11139s)]*
 
 > <sup>[1](/bible/1-corinthians/6#v1)</sup> Dare any of you, having a matter against another, go to law before the unjust, and not before the saints?
 
@@ -975,7 +975,7 @@ Reading from on-screen headlines and search results on mixed marriages  *[[2:49:
     Ye shall sit upon twelve thrones, judging the twelve tribes of Israel.
 
 
-**[Isaiah 60:19](/bible/isaiah/60#v19)**  *[[3:10:50](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=11450s)]*
+**[Isaiah 60:19](/bible/isaiah/60#v19)**  *[[3:11:05](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=11465s)]*
 
 > <sup>[19](/bible/isaiah/60#v19)</sup> The sun shall be no more thy light by day; neither for brightness shall the moon give light unto thee: but the Lord shall be unto thee an everlasting light, and thy God thy glory.
 
@@ -1017,7 +1017,7 @@ Reading from on-screen headlines and search results on mixed marriages  *[[2:49:
 
 ## In Closing
 
-*[[3:22:43](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=12163s)]* Only those written in the Lamb's book of life enter the city. The church that taught Israel the Bible never cared for them, so learn the truth from Christ and prepare to judge the world.
+*[[3:22:47](https://www.youtube.com/watch?v=YRKZ18wNt8M&t=12167s)]* Only those written in the Lamb's book of life enter the city. The church that taught Israel the Bible never cared for them, so learn the truth from Christ and prepare to judge the world.
 
 ## Announcements & References
 

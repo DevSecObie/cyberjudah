@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 
 ## Introduction
 
-*[[14:22](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=862s)]* All right, shalom Israel. Hope you all doing, hope you're all having a blessed Sabbath. Hope you brothers and sisters enduring the trials and tribulations that you are facing in this land of your captivity, whatever it is, whether it's health, whether it's financial, whether it's marital. I hope you all enduring, man. A lot of stuff going on right now, a lot of stuff going on in the world. You got earthquakes taking place. And the Bible prophesied that in Asia you got earthquakes happening under the water and causing tsunami. Now there's a lot of prophecies being fulfilled on this earth, man, and some of them prophecies is us waking up. What are we seeing right now in front of us? Us waking up to this truth that we Israel. But I want you brothers and sisters to pay attention to this topic I'm about to touch on. I'm about to go into Jacob trouble. I'm going to take to a certain level for you brothers and sisters to understand what time we're living in and for you all to prepare yourself for what's coming. I'm going to tell you all the future, what's going to happen in this country, what's going to happen in Babylon, what's going to happen to some of you. So you all pay attention.
+*[[15:41](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=941s)]* All right, shalom Israel. Hope you all doing, hope you're all having a blessed Sabbath. Hope you brothers and sisters enduring the trials and tribulations that you are facing in this land of your captivity, whatever it is, whether it's health, whether it's financial, whether it's marital. I hope you all enduring, man. A lot of stuff going on right now, a lot of stuff going on in the world. You got earthquakes taking place. And the Bible prophesied that in Asia you got earthquakes happening under the water and causing tsunami. Now there's a lot of prophecies being fulfilled on this earth, man, and some of them prophecies is us waking up. What are we seeing right now in front of us? Us waking up to this truth that we Israel. But I want you brothers and sisters to pay attention to this topic I'm about to touch on. I'm about to go into Jacob trouble. I'm going to take to a certain level for you brothers and sisters to understand what time we're living in and for you all to prepare yourself for what's coming. I'm going to tell you all the future, what's going to happen in this country, what's going to happen in Babylon, what's going to happen to some of you. So you all pay attention.
 
 ## Scriptures Opened
 
-*[[16:58](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1018s)]* I want to always start at First Kings 6 and 13. So the topic I'm touching on is Jacob trouble, the rise of the affliction of God people. So first and foremost, who is God people?
+*[[17:16](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1036s)]* I want to always start at First Kings 6 and 13. So the topic I'm touching on is Jacob trouble, the rise of the affliction of God people. So first and foremost, who is God people?
 
-**[1 Kings 6:13](/bible/1-kings/6#v13)**  *[[16:58](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1018s)]*
+**[1 Kings 6:13](/bible/1-kings/6#v13)**  *[[17:45](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1065s)]*
 
 > <sup>[13](/bible/1-kings/6#v13)</sup> And I will dwell among the children of Israel, and will not forsake my people Israel.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - and will not forsake my people Israel: So God people is Israel. God people is not all nations. Everybody is not God people. So God people is the children of Israel. That's who God people is.
 
 
-**[Romans 9:6-8](/bible/romans/9#v6)**  *[[18:50](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1130s)]*
+**[Romans 9:6-8](/bible/romans/9#v6)**  *[[19:20](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1160s)]*
 
 > <sup>[6](/bible/romans/9#v6)</sup> Not as though the word of God hath taken none effect. For they are not all Israel, which are of Israel:
 
@@ -47,9 +47,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - They which are the children of the flesh, these are not the children of God: The children of the flesh is the other people that came from Abraham, that the promise was not made with. They are the children of the flesh. These are not the children of God. So everybody is not a child of God or children of God as you all have been taught in the Christian church. The children of God or the sons of God or the elect of God is only talking about the twelve tribes of Israel. Now who is the twelve tribes of Israel? The twelve tribes of Israel is you had been scattered of the four corners of the earth and slavery. You are the twelve tribes of Israel.
 
 
-*[[21:35](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1295s)]* I'm trying to kill that Christian doctrine. These Christians, they like to say they all think the people of God is everybody.
+*[[22:22](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1342s)]* I'm trying to kill that Christian doctrine. These Christians, they like to say they all think the people of God is everybody.
 
-**[Hebrews 8:8](/bible/hebrews/8#v8)**  *[[22:26](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1346s)]*
+**[Hebrews 8:8](/bible/hebrews/8#v8)**  *[[22:37](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1357s)]*
 
 > <sup>[8](/bible/hebrews/8#v8)</sup> For finding fault with them, he saith, Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah:
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - when I will make a new covenant with the house of Israel and with the house of Judah: So who the new covenant gonna be made with? With the house of Israel. That's plain English right here, but you're gonna have a dumb Christian gonna read that and they're gonna say all nations. You see how witchcraft work? And then they say, oh, you all are cursed because we teach what the Bible say. So that new covenant that was made, it was only made with the Israelites. That's who the new covenant was made with, not all nations.
 
 
-**[Hebrews 8:10](/bible/hebrews/8#v10)**  *[[24:07](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1447s)]*
+**[Hebrews 8:10](/bible/hebrews/8#v10)**  *[[24:03](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1443s)]*
 
 > <sup>[10](/bible/hebrews/8#v10)</sup> For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people:
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - and I will be to them a God: And what's so heavy in this right here? What do they teach in Christianity? They teach you don't got to keep God laws no more. You ain't got to keep the Sabbath days no more. Come as you are and stay as you are. That's what they teach in the Christian church. But we just read the new covenant is about God laws being in your mind, meaning what? You're not forgetting God laws, you keeping God laws. That's what the new covenant is about. We are under the new covenant. I hope you all understand that. Is the new covenant fully established? No. When the new covenant gonna be fully established is when we are in the kingdom of heaven ruling this earth with Christ. When Christ returned, the new covenant will be fully established.
 
 
-**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[25:52](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1552s)]*
+**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[26:10](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1570s)]*
 
 > <sup>[37](/bible/ezekiel/20#v37)</sup> And I will cause you to pass under the rod, and I will bring you into the bond of the covenant:
 
@@ -80,11 +80,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - and them that transgress against me: And them that break God laws. That's how the Lord's gonna put the laws in our minds. He gonna make example a lot of you dumb negroes that like running around talking about wanna argue about dumb stuff. Some of y'all gonna make it to the wilderness just to be put to death, just to be made an example.
 
 
-*[[27:38](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1658s)]* So when Christ returned he gonna fully establish that covenant. He gonna bring us under the full bond of that covenant. But today we are under that new covenant. That's why we are able to repent and so forth, because we are in the beginning stages of that new covenant. It's already established. We don't got to do sacrifices no more. We deal through Christ now.
+*[[27:42](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1662s)]* So when Christ returned he gonna fully establish that covenant. He gonna bring us under the full bond of that covenant. But today we are under that new covenant. That's why we are able to repent and so forth, because we are in the beginning stages of that new covenant. It's already established. We don't got to do sacrifices no more. We deal through Christ now.
 
-*[[28:25](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1705s)]* So now what happened to the Israelites? What happened to God people? Because we read early on that God people is Israel.
+*[[28:30](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1710s)]* So now what happened to the Israelites? What happened to God people? Because we read early on that God people is Israel.
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[28:25](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1705s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[28:54](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1734s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -95,9 +95,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - until the times of the Gentiles be fulfilled: And is the time of the Gentiles fulfilled? No. When would the time of the Gentiles be fulfilled? When them four beasts that Daniel speak about, when them four beasts is tooken out of the way. So who is occupying Jerusalem today? If we just read that Jerusalem will be occupied by the Gentiles, it's letting you know who is occupying Jerusalem: the Gentiles.
 
 
-*[[31:13](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1873s)]* Now I'm getting key points here because some of you all might be new and you all might not know who God people is. The topic I'm going over is Jacob trouble, the rise and affliction of God people, which are the Israelites. The rise of us and the affliction that's going to take place against us.
+*[[31:16](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1876s)]* Now I'm getting key points here because some of you all might be new and you all might not know who God people is. The topic I'm going over is Jacob trouble, the rise and affliction of God people, which are the Israelites. The rise of us and the affliction that's going to take place against us.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[31:13](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1873s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[31:42](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=1902s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
     When he says thou shall see it no more again, it's saying that they fell by the edge of the sword. We was led away captive into all nation. The nations took our land and occupied our land. They're going to occupy our land. We're not going to go back in our land until Christ return and destroy them. That's why it says until the time of the Gentiles be fulfilled. The time of the Gentiles gonna be fulfilled when Christ return and destroy these nations. So we are not gonna govern or rule that land until Christ returned. So you all see sometimes basic scriptures got a lot of understanding behind it. So you all pay attention.
 
 
-**[Deuteronomy 28:46](/bible/deuteronomy/28#v46)**  *[[38:39](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2319s)]*
+**[Deuteronomy 28:46](/bible/deuteronomy/28#v46)**  *[[38:50](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2330s)]*
 
 > <sup>[46](/bible/deuteronomy/28#v46)</sup> And they shall be upon thee for a sign and for a wonder, and upon thy seed for ever.
 
@@ -134,16 +134,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - and upon thy seed for ever: The Bible says the curse is going to follow us forever. That's what it says. The curses is going to follow us right through history. It don't matter where we run, no matter where we go. Once you are living in the land of your captivity, you are under a damn curse. Until Christ come and conquer these nations and set the righteous back as rulers on this earth, man, you living in the curse.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[43:59](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2639s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[44:32](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2672s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
 - and there ye shall be sold unto your enemies: So the people that we were sold to, which is the so-called white man, the Bible says he's your enemy. He's not your friend, he's your enemy. The Bible said you will be sold to your enemies for slave man and slave woman. A lot of people get angry when we talk like this, but this is what the Bible say. This is what the Lord said. That's not your friend, that's your enemy. He brought you here, he destroyed you, he took your nationality from you. He is not your friend.
 
 
-*[[44:52](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2692s)]* God people is the Israelites. God people is the so-called blacks, Hispanics that's on this side of the world. That's who God people is. We got a lot of Israelites still in Africa.
+*[[45:35](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2735s)]* God people is the Israelites. God people is the so-called blacks, Hispanics that's on this side of the world. That's who God people is. We got a lot of Israelites still in Africa.
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[45:41](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2741s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[46:07](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2767s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - Thy sons and thy daughters shall be given unto another people: This is for you dumb negroes that say Israel is not in Africa. If we was brought from Africa over here as slaves, and we are the Israelites, the prophecy is that thy sons and daughters shall be given unto another people. So my question is, what happened to the parents? If your sons and daughter is taken and given to another, what happened to the parents? The parents were still left there in that land, and the parents had more kids.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[48:06](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2886s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[48:47](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=2927s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -163,9 +163,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - I would make the remembrance of them to cease from among men: You even ask the children of Israel, you know who you are? They don't know who they are. You all think is a coincidence they made laws and they made it where you cannot read and write? It's not coincidence that today they say if you want to hide something from a negro, put it in a book. That was beat and beat inside us, man, not to read. So they systematically, they had a system set up to destroy us and to make sure that we don't remember crap. That's why none of us today know who we are except for us that the Lord is waking up.
 
 
-*[[53:15](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=3195s)]* So I'm going on stages now. So we forgot who we are. Esau destroyed us in slavery. The Israelites were scattered throughout the four corners of the earth in slavery and they forgot who they are.
+*[[53:36](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=3216s)]* So I'm going on stages now. So we forgot who we are. Esau destroyed us in slavery. The Israelites were scattered throughout the four corners of the earth in slavery and they forgot who they are.
 
-**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[53:15](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=3195s)]*
+**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[53:53](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=3233s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -204,11 +204,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - and great fear fell upon them which saw them: Everybody that see the Israelites, they getting scared. Why are you scared? Because a lot of the nations and them, the elite, that one percent or two percent, guess what, they understand what's going to take place. They understand once these Israelites wake up back to who they are and they start keeping God laws, they understand what's going to take place. Remember the name of the class is Jacob trouble, the rise and the affliction of the Israelites. So I'm dealing with the rise of the Israelites. A lot of people is scared and a lot of people is worried by what they see taking place on the earth right now. They see you brothers and sisters changing, you're waking up and so forth. Listen, it was prophesied, and the nations and them, they are afraid. People is afraid right now. I'm talking about the wicked Israelites and Esau.
 
 
-*[[1:06:52](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4012s)]* This brother right here is part of the Christian cult apologetics. What he's seeing is that everybody's leaving the church. The church don't do nothing for black people. The church pushed white supremacy. Nobody could relate to your garbage that you teach in the Christian church, man. So now everybody leaving the church, and he's watching Israel waking up and rising, and I want you all to see what this dude said.
+*[[1:07:22](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4042s)]* This brother right here is part of the Christian cult apologetics. What he's seeing is that everybody's leaving the church. The church don't do nothing for black people. The church pushed white supremacy. Nobody could relate to your garbage that you teach in the Christian church, man. So now everybody leaving the church, and he's watching Israel waking up and rising, and I want you all to see what this dude said.
 
 *[[1:07:50](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4070s)]* **In The News: A Christian apologist, in the video: "These are some groups that are a problem for us. One of the groups that are a problem, right, is this group is called Hebrew Israelites, and these are the camps. But what they're doing is they are basically giving them black people, young people, communicating black identity to them, something that the church needs to really regain and be committed to."** — So what the dudes say, the dudes say we are relating to the people black identity. What's the term they use, the three letter boys in them that be watching us all the time? What's the word they use? They say black identity extremists. They created a new law to profile and to monitor the Israelites that's waking up. That's when the scripture says great fear fell upon them. They're like, why where these people coming from? I thought we erased that history from the earth. They see us in Memphis. They see that march, we was more than a thousand strong. Listen, brother, you need to come out of that Christian cult, man. You need to stop pushing white supremacy. The Bible prophesied that this could happen.
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:10:14](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4214s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:10:17](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4217s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -219,11 +219,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "persecution", "prophe
 - and great fear fell upon them which saw them: The nations is getting afraid, man. People is getting afraid. They're afraid because they're seeing prophecies being fulfilled. They're getting afraid because they know their time is short. They know Christ is about to return. If they was afraid of guns, they know they could stop that. But us coming back to our rulership, they know they can't stop that. The prophecy is being fulfilled. That's what they're afraid of. So Israel is rising and the nations is getting scared and people is getting afraid.
 
 
-*[[1:14:09](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4449s)]* **In The News: The apologist goes on: "The church needs to regain and commit to handing out and talking through what it means to walk in black dignity, because Christ ultimately redeems and restores our dignity. He doesn't just restore our soul, he created everything about us."** — I can't stand listening to these dumb Christians, man. Nothing they say make no damn sense. So people leave in the church because nothing you are saying in there make any sense, man, and it relate with nothing that our people is going through. So what about slavery? Why did these white Christians enslave us? If there's a God, is God going to punish them for what they did? Why is that virus killing so much people? Why was the slaves raped? Why wasn't the slaves allowed to read? Why negroes living in the ghetto? Why they poisoning our food? Why is these things happening to us as a people? These dumb Christians can't answer your question. They got no answers for you, because their job is to defend their slave master. Their job is to defend the beast.
+*[[1:14:27](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4467s)]* **In The News: The apologist goes on: "The church needs to regain and commit to handing out and talking through what it means to walk in black dignity, because Christ ultimately redeems and restores our dignity. He doesn't just restore our soul, he created everything about us."** — I can't stand listening to these dumb Christians, man. Nothing they say make no damn sense. So people leave in the church because nothing you are saying in there make any sense, man, and it relate with nothing that our people is going through. So what about slavery? Why did these white Christians enslave us? If there's a God, is God going to punish them for what they did? Why is that virus killing so much people? Why was the slaves raped? Why wasn't the slaves allowed to read? Why negroes living in the ghetto? Why they poisoning our food? Why is these things happening to us as a people? These dumb Christians can't answer your question. They got no answers for you, because their job is to defend their slave master. Their job is to defend the beast.
 
 <div class="reading">
 
-Reading from An article on screen, on the Christian rapper Phanatik  *[[1:16:49](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4609s)]*
+Reading from An article on screen, on the Christian rapper Phanatik  *[[1:17:33](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4653s)]*
 
 > Brady "Phanatik" Goodwin, founding member of Grammy-nominated Christian hip-hop group the Cross Movement and in recent years an apologetics teacher,
 >
@@ -234,23 +234,23 @@ Reading from An article on screen, on the Christian rapper Phanatik  *[[1:16:49]
 </div>
 
 
-*[[1:17:49](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4669s)]* **In The News: Phanatik, in his video: "What seminary taught me to do was it taught me to ask better, more penetrating questions, and the aim was, they were teaching me how to do apologetics. I had been doing apologetics for 25 years on the streets, dealing with Hebrew Israelites."** — So basically for 25 years now, his brother been out there and he run into the Israelites and he'd been battling us. Him leaving Christianity, that's the best thing he ever did. Now your journey in life really begin, man.
+*[[1:18:59](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4739s)]* **In The News: Phanatik, in his video: "What seminary taught me to do was it taught me to ask better, more penetrating questions, and the aim was, they were teaching me how to do apologetics. I had been doing apologetics for 25 years on the streets, dealing with Hebrew Israelites."** — So basically for 25 years now, his brother been out there and he run into the Israelites and he'd been battling us. Him leaving Christianity, that's the best thing he ever did. Now your journey in life really begin, man.
 
-*[[1:20:36](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4836s)]* **In The News: Phanatik: "One, being lied to, and two, being trained to lie to other people."** — So he said they are training us to lie to people. When they tell you Jesus Christ ain't got no color, they lying to you. When they say Jesus Christ love all nations, they lying to you. So this brother, he said, man, I was taught to lie to people.
+*[[1:20:53](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4853s)]* **In The News: Phanatik: "One, being lied to, and two, being trained to lie to other people."** — So he said they are training us to lie to people. When they tell you Jesus Christ ain't got no color, they lying to you. When they say Jesus Christ love all nations, they lying to you. So this brother, he said, man, I was taught to lie to people.
 
-*[[1:21:43](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4903s)]* **In The News: Phanatik: "Here's how we get over this hurdle, and here's how we get over that hurdle, here's how we get around this problem."** — So basically he running into things in the scriptures and he asked him questions. They got no precepts for him. They teaching you white supremacy. That's what they teaching you. Christianity was built on racism. Christianity was built on the oppression of a people. Slavery was authorized by the Pope. And these Protestant Christians and them, they carry on that same thing that was authorized by the Pope. When the Protestants came over here, did they say, oh, let's let the slave go? No. They enslaved the North American Indians over here, and they enslaved the so-called blacks over here too.
+*[[1:21:53](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=4913s)]* **In The News: Phanatik: "Here's how we get over this hurdle, and here's how we get over that hurdle, here's how we get around this problem."** — So basically he running into things in the scriptures and he asked him questions. They got no precepts for him. They teaching you white supremacy. That's what they teaching you. Christianity was built on racism. Christianity was built on the oppression of a people. Slavery was authorized by the Pope. And these Protestant Christians and them, they carry on that same thing that was authorized by the Pope. When the Protestants came over here, did they say, oh, let's let the slave go? No. They enslaved the North American Indians over here, and they enslaved the so-called blacks over here too.
 
-*[[1:23:20](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5000s)]* **In The News: Phanatik: "In light of the things that have happened within the last, you know, nine, ten years, and the way some of our prominent white Christian brothers and sisters have responded, it's caused me to go back."** — This is what he starts seeing, this brother. Now he's seeing these damn white Christian pastors, it's racist as hell. Trayvon Martin, that thing took place. Mike Brown, that took place. And he is listening to these prominent pastors in his church, the statements and stuff that they are making, and he's like, yo, why am I here? These people is racist. They don't understand what my people is going through. This is when he start questioning everything that he was taught.
+*[[1:24:50](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5090s)]* **In The News: Phanatik: "In light of the things that have happened within the last, you know, nine, ten years, and the way some of our prominent white Christian brothers and sisters have responded, it's caused me to go back."** — This is what he starts seeing, this brother. Now he's seeing these damn white Christian pastors, it's racist as hell. Trayvon Martin, that thing took place. Mike Brown, that took place. And he is listening to these prominent pastors in his church, the statements and stuff that they are making, and he's like, yo, why am I here? These people is racist. They don't understand what my people is going through. This is when he start questioning everything that he was taught.
 
-*[[1:26:30](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5190s)]* Like that other dude, James White, talking about they here to defend the gospel. You all ain't defending nothing. You're defending white supremacy, and these apologetics, that cult that you are following after, they don't give a crap about the black community. They are culture vultures. This whole thing is fake. I'm pushing white supremacy. So that's the reason that he left.
+*[[1:26:48](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5208s)]* Like that other dude, James White, talking about they here to defend the gospel. You all ain't defending nothing. You're defending white supremacy, and these apologetics, that cult that you are following after, they don't give a crap about the black community. They are culture vultures. This whole thing is fake. I'm pushing white supremacy. So that's the reason that he left.
 
-*[[1:31:52](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5512s)]* These white apologetics, they do not care about the black community. That's their job, to try to fight against the truth. It says they stood upon their feet and great fear fell upon them that saw them, meaning the children of Israel, we go and stand upon our feet. So these urban apologetics, or whatever the hell they call itself, they come amongst us to do what? To attack the youth and to try to bring them to white supremacy. But this brother, he see the bull crap and he said, I ain't doing this no more, man. This is wasting my time.
+*[[1:31:32](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5492s)]* These white apologetics, they do not care about the black community. That's their job, to try to fight against the truth. It says they stood upon their feet and great fear fell upon them that saw them, meaning the children of Israel, we go and stand upon our feet. So these urban apologetics, or whatever the hell they call itself, they come amongst us to do what? To attack the youth and to try to bring them to white supremacy. But this brother, he see the bull crap and he said, I ain't doing this no more, man. This is wasting my time.
 
-*[[1:33:33](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5613s)]* So this is why the brother left. He saw the hypocrisy, he saw the white supremacy, and he saw that these prominent white leaders, apologetics and so forth, they do not really care about his people. And the way how he saw that was because of the things that have been taking place these last 10 years. You had the killing of Trayvon Martin, you had the killing of Mike Brown, the killing of George Floyd. That's why I tell you all, Christianity was built on white supremacy.
+*[[1:33:25](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5605s)]* So this is why the brother left. He saw the hypocrisy, he saw the white supremacy, and he saw that these prominent white leaders, apologetics and so forth, they do not really care about his people. And the way how he saw that was because of the things that have been taking place these last 10 years. You had the killing of Trayvon Martin, you had the killing of Mike Brown, the killing of George Floyd. That's why I tell you all, Christianity was built on white supremacy.
 
-*[[1:34:18](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5658s)]* Now what is taking place, right, is this. As we rise up on our feet, as we wake up to this truth that we are the Israelites, and as we teach, guess what, it destroys all these lies that are here.
+*[[1:34:48](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5688s)]* Now what is taking place, right, is this. As we rise up on our feet, as we wake up to this truth that we are the Israelites, and as we teach, guess what, it destroys all these lies that are here.
 
-**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[1:35:14](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5714s)]*
+**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[1:35:34](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5734s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -269,7 +269,7 @@ Reading from An article on screen, on the Christian rapper Phanatik  *[[1:16:49]
 - bringing into captivity every thought to the obedience of Christ: You all can't stop what's coming. The Bible prophesied, and you all can't stop what's coming. At the end of it is all of you are going to die. Every last one of you are going to die in the lake of fire, every one of you Christian.
 
 
-**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[1:38:32](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5912s)]*
+**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[1:38:51](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=5931s)]*
 
 > <sup>[9](/bible/revelation/14#v9)</sup> And the third angel followed them, saying with a loud voice, If any man worship the beast and his image, and receive his mark in his forehead, or in his hand,
 
@@ -286,7 +286,7 @@ Reading from An article on screen, on the Christian rapper Phanatik  *[[1:16:49]
 
 <div class="reading">
 
-Reading from An article on screen on the Florida governor's Stop WOKE Act  *[[1:43:23](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6203s)]*
+Reading from An article on screen on the Florida governor's Stop WOKE Act  *[[1:43:40](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6220s)]*
 
 > Wildwood, Florida. Today Governor Ron DeSantis announced this, the Stop the Wrongs to Our Kids and Employees WOKE Act, a legislative proposal that will give business employees, children and families tools to fight back against woke indoctrination.
 
@@ -309,7 +309,7 @@ Reading from An article on screen on the Florida governor's Stop WOKE Act  *[[1:
 </div>
 
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:46:46](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6406s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:47:26](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6446s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
@@ -320,9 +320,9 @@ Reading from An article on screen on the Florida governor's Stop WOKE Act  *[[1:
 - that they do not rise, nor possess the land, nor fill the face of the world with cities: Because guess what, the children inherit the things of their fathers. What does the children of Esau inherit from him? Remember the scripture says, by the sword thou shalt live, and you shall inherit the fatness of the earth. So Esau conquer and build all these cities, and when he died he leave it to his kids. His kids inherit it. That's why the Lord says prepare slaughter for the children for the sins of their father. Do you believe in the Bible? That's what God says. Everybody going, and judgment coming on all nations for what they did. And yes, your kids, according to the Bible, gonna get judged too for your sins. So this governor, he said I don't want my kids to hate themselves or hate their country. I don't want little Johnny feeling bad about slavery because we enslaved and lynched and murdered the so-called blacks in this country. So let's take it out of the school system.
 
 
-*[[1:49:25](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6565s)]* The people that woke is who? We read it in Revelation: after 350 years the spirit of life of God enter into them. So now we woke.
+*[[1:49:53](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6593s)]* The people that woke is who? We read it in Revelation: after 350 years the spirit of life of God enter into them. So now we woke.
 
-**[Romans 13:11](/bible/romans/13#v11)**  *[[1:50:30](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6630s)]*
+**[Romans 13:11](/bible/romans/13#v11)**  *[[1:50:37](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6637s)]*
 
 > <sup>[11](/bible/romans/13#v11)</sup> And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.
 
@@ -331,7 +331,7 @@ Reading from An article on screen on the Florida governor's Stop WOKE Act  *[[1:
 - for now is our salvation nearer than when we believed: Because destruction is coming to this place, and Christ is coming back to deliver those Israelites that keep his commandments. So you all better wake up.
 
 
-**[Ephesians 5:14-16](/bible/ephesians/5#v14)**  *[[1:51:22](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6682s)]*
+**[Ephesians 5:14-16](/bible/ephesians/5#v14)**  *[[1:51:32](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6692s)]*
 
 > <sup>[14](/bible/ephesians/5#v14)</sup> Wherefore he saith, Awake thou that sleepest, and arise from the dead, and Christ shall give thee light.
 
@@ -350,7 +350,7 @@ Reading from An article on screen on the Florida governor's Stop WOKE Act  *[[1:
 
 <div class="reading">
 
-Reading from An article on screen on a Florida bill  *[[1:56:12](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6972s)]*
+Reading from An article on screen on a Florida bill  *[[1:56:10](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=6970s)]*
 
 > A bill backed by Republican Governor Ron DeSantis that would prohibit Florida's public schools and private businesses from making people feel discomfort or guilt based on their race, sex or national origin received first approval Tuesday by state Senate Education Committee.
 
@@ -359,9 +359,9 @@ Reading from An article on screen on a Florida bill  *[[1:56:12](https://www.you
 </div>
 
 
-*[[1:57:06](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7026s)]* As I said, I'm not gonna be able to finish this topic today. I'm gonna do a part two. But my point is this: you brothers and sisters, you all fill yourself up and be prepared. Don't be asleep. You all wake up.
+*[[1:57:23](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7043s)]* As I said, I'm not gonna be able to finish this topic today. I'm gonna do a part two. But my point is this: you brothers and sisters, you all fill yourself up and be prepared. Don't be asleep. You all wake up.
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:58:02](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7082s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:58:13](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7093s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
@@ -370,7 +370,7 @@ Reading from An article on screen on a Florida bill  *[[1:56:12](https://www.you
 - which frameth mischief by a law: They making these laws. These laws is all designed to destroy and to attack the 12 tribes of Israel that is waking up. That's what these laws is designed for.
 
 
-**[Obadiah 1:6](/bible/obadiah/1#v6)**  *[[1:59:03](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7143s)]*
+**[Obadiah 1:6](/bible/obadiah/1#v6)**  *[[1:59:36](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7176s)]*
 
 > <sup>[6](/bible/obadiah/1#v6)</sup> How are the things of Esau searched out! how are his hidden things sought up!
 
@@ -379,7 +379,7 @@ Reading from An article on screen on a Florida bill  *[[1:56:12](https://www.you
 - how are his hidden things sought up: The stuff that he been hiding, what he been hiding? He been hiding the true meaning behind Christmas. He been hiding the truth that we are the Israelites. There's a lot of things this man been hiding. The scripture says is our job to find these things that he have been hiding and to bring it out.
 
 
-**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[2:00:58](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7258s)]*
+**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[2:01:16](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7276s)]*
 
 > <sup>[7](/bible/2-thessalonians/2#v7)</sup> For the mystery of iniquity doth already work: only he who now letteth will let, until he be taken out of the way.
 
@@ -394,7 +394,7 @@ Reading from An article on screen on a Florida bill  *[[1:56:12](https://www.you
 - whom the Lord shall consume with the spirit of his mouth: So he says the Lord go and consume the wicked with the spirit of his mouth. Now let me show you all how the Lord will consume them with the spirit of his mouth.
 
 
-**[Luke 21:15](/bible/luke/21#v15)**  *[[2:04:52](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7492s)]*
+**[Luke 21:15](/bible/luke/21#v15)**  *[[2:04:57](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7497s)]*
 
 > <sup>[15](/bible/luke/21#v15)</sup> For I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist.
 
@@ -405,7 +405,7 @@ Reading from An article on screen on a Florida bill  *[[1:56:12](https://www.you
 - shall not be able to gainsay nor resist: You start changing the meanings about the words in the Bible. But you ain't stopping this, man. None of you all ain't stopping this, none of you haters of God. And I'm talking about you Israelites too, man, that hate what we doing here in IUIC. None of you all ain't stopping this. So this is how they gonna get consumed with the spirit of Christ's mouth. The spirit of Christ's mouth is us going out there and teach. And as we teach, it's consuming them. They're getting angry, they're mad, they uncomfortable. But we telling you about the judgment that's coming towards you. We've been uncomfortable for damn centuries, man.
 
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[2:09:15](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7755s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[2:09:28](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7768s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -418,7 +418,7 @@ Reading from An article on screen on a Florida bill  *[[1:56:12](https://www.you
 
 ## In Closing
 
-*[[2:11:58](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7918s)]* So I'm gonna continue. I got a part two. The part two won't scare you all, but it's needed. Now Jacob trouble, the name of the topic that I'll go over, as I said, I'd like to repeat it so you all understand why I went and touched on certain things, is the rise and affliction, the Jacob trouble, the rise and affliction of God people. So I went over the rise of God people. The nations and them is angry, they mad. You all see the laws that they instituting and so forth. Next time I'm going to touch on the affliction that's going to come on us. These things you all need to know. You all gotta know what's coming. And it's my job as a leader to prepare you all for what's coming. So with that, Israel, I say shalom.
+*[[2:12:12](https://www.youtube.com/watch?v=Y_BtqnIoAj0&t=7932s)]* So I'm gonna continue. I got a part two. The part two won't scare you all, but it's needed. Now Jacob trouble, the name of the topic that I'll go over, as I said, I'd like to repeat it so you all understand why I went and touched on certain things, is the rise and affliction, the Jacob trouble, the rise and affliction of God people. So I went over the rise of God people. The nations and them is angry, they mad. You all see the laws that they instituting and so forth. Next time I'm going to touch on the affliction that's going to come on us. These things you all need to know. You all gotta know what's coming. And it's my job as a leader to prepare you all for what's coming. So with that, Israel, I say shalom.
 
 ---
 

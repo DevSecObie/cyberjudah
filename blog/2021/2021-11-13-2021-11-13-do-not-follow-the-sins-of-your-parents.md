@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 
 ## Introduction
 
-*[[24:22](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1462s)]* The only way around it is for you guys to be consistent. They're banking on you just giving up and be like, oh, just forget, I'm not going to do it. Your consistency will overwhelm their evil of them trying to persuade you to go someplace else or not listen.
+*[[24:19](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1459s)]* The only way around it is for you guys to be consistent. They're banking on you just giving up and be like, oh, just forget, I'm not going to do it. Your consistency will overwhelm their evil of them trying to persuade you to go someplace else or not listen.
 
 ## Scriptures Opened
 
-**[John 15:26-27](/bible/john/15#v26)**  *[[25:25](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1525s)]*
+**[John 15:26-27](/bible/john/15#v26)**  *[[25:49](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1549s)]*
 
 > <sup>[26](/bible/john/15#v26)</sup> But when the Comforter is come, whom I will send unto you from the Father, even the Spirit of truth, which proceedeth from the Father, he shall testify of me:
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - because ye have been with me from the beginning: Because the Father set it up from the beginning that we are spiritually connected to his son.
 
 
-**[Matthew 16:23](/bible/matthew/16#v23)**  *[[28:39](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1719s)]*
+**[Matthew 16:23](/bible/matthew/16#v23)**  *[[30:09](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1809s)]*
 
 > <sup>[23](/bible/matthew/16#v23)</sup> But he turned, and said unto Peter, Get thee behind me, Satan: thou art an offence unto me: for thou savourest not the things that be of God, but those that be of men.
 
@@ -51,9 +51,9 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - for thou savourest not the things that be of God: Satan manifests through people. He's not some person that's just going to pop up here and he's going to have horns and a tail like what the white man says; that's Greek mythology. He enters into your spirit; you have to allow him to.
 
 
-*[[32:46](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1966s)]* **In The News: The movie Fallen, with Denzel Washington, shown on screen** — It's old, but it shows you the concept of Satan moving from human being to human being. You can only spot him if you know what God says concerning him. The greatest trick the devil ever pulled on mankind was convincing people he does not exist. All of you are high rollers for God, but nobody ever admits that the devil is inside of them.
+*[[31:58](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=1918s)]* **In The News: The movie Fallen, with Denzel Washington, shown on screen** — It's old, but it shows you the concept of Satan moving from human being to human being. You can only spot him if you know what God says concerning him. The greatest trick the devil ever pulled on mankind was convincing people he does not exist. All of you are high rollers for God, but nobody ever admits that the devil is inside of them.
 
-**[Revelation 20:4](/bible/revelation/20#v4)**  *[[34:49](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=2089s)]*
+**[Revelation 20:4](/bible/revelation/20#v4)**  *[[35:15](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=2115s)]*
 
 > <sup>[4](/bible/revelation/20#v4)</sup> And I saw thrones, and they sat upon them, and judgment was given unto them: and I saw the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received his mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years.
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - and they lived and reigned with Christ a thousand years: When they're resurrected, the ones that have died for Christ, it's going to take a thousand years on this earth to straighten this earth out before peace comes, before heaven is established on earth. The kingdom is not going to appear magically as soon as Christ gets here; get that out of your heads. The kingdom is going to take a thousand years to establish. Why? Because first we got to beat a lot of asses, and then we got to beat the other nations up.
 
 
-**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[48:53](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=2933s)]*
+**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[49:19](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=2959s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - and shall betray one another: There'll be betrayal. Think about it, Israel: you never see no videos of anybody saying why they left another Israelite group. So there's a reason why I embrace the hate: it makes us great.
 
 
-**[1 Corinthians 15:52](/bible/1-corinthians/15#v52)**  *[[53:37](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=3217s)]*
+**[1 Corinthians 15:52](/bible/1-corinthians/15#v52)**  *[[54:47](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=3287s)]*
 
 > <sup>[52](/bible/1-corinthians/15#v52)</sup> In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 
 *[[1:05:12](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=3912s)]* **In The News: CBS News: Kyle Rittenhouse breaking down on the stand** — That right there is the worst fake crying I ever seen. It looked like they rehearsed him over and over to cry on cue. I don't believe it, not even a little bit. The way the judge been dealing with him, they're either going to do a mistrial or they're not going to go heavy on sentencing with this guy. It seems like the judge is against the defense, and it seems almost like the prosecution is trying to throw the case. So don't be surprised if he walk.
 
-**[Sirach 12:16](/bible/sirach/12#v16)**  *[[1:10:53](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=4253s)]*
+**[Sirach 12:16](/bible/sirach/12#v16)**  *[[1:11:55](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=4315s)]*
 
 > <sup>[16](/bible/sirach/12#v16)</sup> An enemy speaketh sweetly with his lips, but in his heart he imagineth how to throw thee into a pit: he will weep with his eyes, but if he find opportunity, he will not be satisfied with blood.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 
 *[[1:16:05](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=4565s)]* **In The News: A defense lawyer at the trial of the men who killed Ahmaud Arbery, objecting to Al Sharpton in the courtroom: "We don't want any more black pastors coming in here."** — He didn't even try to hide his white racism. He said, I don't want no more black people talking about God coming into the courtroom. Can anybody online tell me what's wrong with every black pastor that we know of coming and supporting the family in the time of grief, when the son was violently gunned down? How could that affect the outcome of the trial, because people are comforting the family? After a statement like that every black pastor in America should be offended.
 
-**[Psalms 64:1-8](/bible/psalms/64#v1)**  *[[1:28:47](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=5327s)]*
+**[Psalms 64:1-8](/bible/psalms/64#v1)**  *[[1:29:29](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=5369s)]*
 
 > <sup>[1](/bible/psalms/64#v1)</sup> Hear my voice, O God, in my prayer: preserve my life from fear of the enemy.
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - As yet they shall use this speech in the land of Judah: This is the speech now amongst our people: that the black woman has become as evil as the black man, even more.
 
 
-**[Luke 22:1-3](/bible/luke/22#v1)**  *[[2:08:00](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=7680s)]*
+**[Luke 22:1-3](/bible/luke/22#v1)**  *[[2:09:27](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=7767s)]*
 
 > <sup>[1](/bible/luke/22#v1)</sup> Now the feast of unleavened bread drew nigh, which is called the Passover.
 >
@@ -192,20 +192,20 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - being of the number of the twelve: He said, I want somebody close to him to do the killing. What happened to that woman was the devil entered inside of her; that's why she wasn't thinking. You're leading with your emotions, which is, that's what happened with Eve in the garden: she wasn't thinking about, yo, I'm gonna destroy paradise, I'm gonna bring hell on my husband. A lot of y'all women got that spirit on you.
 
 
-*[[2:16:47](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=8207s)]* **In The News: News 12 New Jersey: the mother of a missing 14-year-old girl in East Orange: "She did not run away, she was abducted."** — The white police officers are saying your daughter ran away; she said no, my daughter did not run away, somebody abducted my daughter, and y'all are treating her like this because she's black. If there was a white little girl missing, you would have all your money and all your resources searching for her. Look at the black community around her rallying in support, because the white police officers won't do their job.
+*[[2:17:56](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=8276s)]* **In The News: News 12 New Jersey: the mother of a missing 14-year-old girl in East Orange: "She did not run away, she was abducted."** — The white police officers are saying your daughter ran away; she said no, my daughter did not run away, somebody abducted my daughter, and y'all are treating her like this because she's black. If there was a white little girl missing, you would have all your money and all your resources searching for her. Look at the black community around her rallying in support, because the white police officers won't do their job.
 
 *[[2:29:30](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=8970s)]* **In The News: PIX11 News, quoting the girl's father: "I ran into her on Central Avenue looking for the card and walked her back home, told her mother we could not find the card."** — Could you imagine how much trauma the child was in, to be like, I'm not coming home, and there's going to be a manhunt? And he shows you the character of the mother, because she was letting them collect reward money.
 
 *[[2:31:02](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=9062s)]* **In The News: A news report: the girl's mother "has been charged with two counts of second-degree endangering the welfare of a child"** — Although that woman is black and ratchet and she should catch it, what's up with the father? You wasn't close enough for her, after the woman screamed on her, to be like, yo, come stay in my house, babe, you upset, come here, let me hug you, let me comfort you, you're not going nowhere. So now you have to be reserved in your emotions; you got to get the whole story.
 
-**[2 Kings 9:3](/bible/2-kings/9#v3)**  *[[2:42:00](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=9720s)]*
+**[2 Kings 9:3](/bible/2-kings/9#v3)**  *[[2:43:32](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=9812s)]*
 
 > <sup>[3](/bible/2-kings/9#v3)</sup> Then take the box of oil, and pour it on his head, and say, Thus saith the Lord, I have anointed thee king over Israel. Then open the door, and flee, and tarry not.
 
 - Then open the door, and flee, and tarry not: So the Most High told Elisha the prophet to go and anoint Jehu, because he wanted Jehu to take control as a king. The reason why he told him anoint him real quickly and then run is because the Most High was trying to right a wrong in the Israelite community. He said hurry up and anoint him and then run afterwards, because the people were going to be against the anointing.
 
 
-**[2 Kings 9:6-7](/bible/2-kings/9#v6)**  *[[2:44:03](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=9843s)]*
+**[2 Kings 9:6-7](/bible/2-kings/9#v6)**  *[[2:44:30](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=9870s)]*
 
 > <sup>[6](/bible/2-kings/9#v6)</sup> And he arose, and went into the house; and he poured the oil on his head, and said unto him, Thus saith the Lord God of Israel, I have anointed thee king over the people of the Lord, even over Israel.
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - at the hand of Jezebel: Because Jezebel, a wicked woman, was killing the prophets of God, and God wanted to make sure that judgment gets executed. Why? Because he could not trust the people. He had to tell a priest, go and anoint this captain real quick, because this captain was no joke with the sword. This is a wicked family, a wicked group of people ruling, and that's what we have today: we have wicked rulers. God put this captain as a leader because he was nice with the sword. God anointed a killer to go and execute judgment, because the people were so wicked.
 
 
-**[2 Kings 9:22-24](/bible/2-kings/9#v22)**  *[[2:51:30](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=10290s)]*
+**[2 Kings 9:22-24](/bible/2-kings/9#v22)**  *[[2:52:34](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=10354s)]*
 
 > <sup>[22](/bible/2-kings/9#v22)</sup> And it came to pass, when Joram saw Jehu, that he said, Is it peace, Jehu? And he answered, What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts are so many?
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - And Jehu drew a bow with his full strength: As soon as he got anointed king he started killing. That's why God put him in place to be king, because he said, I need a man who's not going to take no prisoners, I need a man that's not going to play with the people, I need a man that's going to execute judgment, because evil been going on too long.
 
 
-**[2 Kings 9:25-26](/bible/2-kings/9#v25)**  *[[2:53:22](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=10402s)]*
+**[2 Kings 9:25-26](/bible/2-kings/9#v25)**  *[[2:53:57](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=10437s)]*
 
 > <sup>[25](/bible/2-kings/9#v25)</sup> Then said Jehu to Bidkar his captain, Take up, and cast him in the portion of the field of Naboth the Jezreelite: for remember how that, when I and thou rode together after Ahab his father, the Lord laid this burden upon him;
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - Surely I have seen yesterday the blood of Naboth: We always read about the story of Naboth, and we don't read about the vengeance that God had behind. Nobody's just going to do stuff like that and skate up into the sunset. You are going to pay for all the evil you did, because that's how God works. It looked like it's taking long, but I'm showing you in the scriptures how calculated the Most High is: he don't let nothing go.
 
 
-**[2 Kings 9:35-37](/bible/2-kings/9#v35)**  *[[2:59:22](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=10762s)]*
+**[2 Kings 9:35-37](/bible/2-kings/9#v35)**  *[[3:01:37](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=10897s)]*
 
 > <sup>[35](/bible/2-kings/9#v35)</sup> And they went to bury her: but they found no more of her than the skull, and the feet, and the palms of her hands.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 > <sup>[2](/bible/2-kings/11#v2)</sup> But Jehosheba, the daughter of king Joram, sister of Ahaziah, took Joash the son of Ahaziah, and stole him from among the king’s sons which were slain; and they hid him, even him and his nurse, in the bedchamber from Athaliah, so that he was not slain.
 
 
-**[2 Kings 11:10-12](/bible/2-kings/11#v10)**  *[[3:09:45](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=11385s)]*
+**[2 Kings 11:10-12](/bible/2-kings/11#v10)**  *[[3:10:08](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=11408s)]*
 
 > <sup>[10](/bible/2-kings/11#v10)</sup> And to the captains over hundreds did the priest give king David’s spears and shields, that were in the temple of the Lord.
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - and they clapped their hands, and said, God save the king: That's how real men of war get down. We don't support evil. We go to war for the church, we go to war for the nation, and any day we got to bring it, we bring it.
 
 
-**[2 Kings 11:15-16](/bible/2-kings/11#v15)**  *[[3:15:07](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=11707s)]*
+**[2 Kings 11:15-16](/bible/2-kings/11#v15)**  *[[3:15:51](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=11751s)]*
 
 > <sup>[15](/bible/2-kings/11#v15)</sup> But Jehoiada the priest commanded the captains of the hundreds, the officers of the host, and said unto them, Have her forth without the ranges: and him that followeth her kill with the sword. For the priest had said, Let her not be slain in the house of the Lord.
 
@@ -290,7 +290,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - and there was she slain: They dragged this woman out and killed her, because this woman is the same spirit we saw on that black woman that shot that woman down, on that mother. This is the same spirit right now. It's generational; it don't go away.
 
 
-**[2 Kings 14:5-6](/bible/2-kings/14#v5)**  *[[3:19:15](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=11955s)]*
+**[2 Kings 14:5-6](/bible/2-kings/14#v5)**  *[[3:20:10](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=12010s)]*
 
 > <sup>[5](/bible/2-kings/14#v5)</sup> And it came to pass, as soon as the kingdom was confirmed in his hand, that he slew his servants which had slain the king his father.
 
@@ -315,7 +315,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
     That's why they didn't kill off the children, because it's in the law, unless God gives the order, because there has been cases in the Bible where God says kill everybody. Achan: when they were at war he brought this stuff and he hid it in his house, and the whole family knew, so God said kill everybody. So what am I showing you? Don't let evil be going on in your house or around you. Guess who murders everything? God.
 
 
-**[Jeremiah 36:2-3](/bible/jeremiah/36#v2)**  *[[3:28:33](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=12513s)]*
+**[Jeremiah 36:2-3](/bible/jeremiah/36#v2)**  *[[3:28:42](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=12522s)]*
 
 > <sup>[2](/bible/jeremiah/36#v2)</sup> Take thee a roll of a book, and write therein all the words that I have spoken unto thee against Israel, and against Judah, and against all the nations, from the day I spake unto thee, from the days of Josiah, even unto this day.
 
@@ -326,21 +326,21 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - that they may return every man from his evil way: The Most High, although we think that he's just some cold calculated killer, he always gives warning first. The thing is, you people don't listen. Me, I knew, when the man came to me reading the scriptures, I had nothing to do with God, but these men that were reading the scriptures to me, I respected them and I listened to what was coming out their mouth, because they knew God better than I knew God. I never used to read no Bible, but I knew enough to say to myself, Asaph, you don't know God, you hate church, you don't believe in nothing. God gives you a chance. He'll send somebody to speak to you. You argue and you question: who are you?
 
 
-**[Jeremiah 36:7](/bible/jeremiah/36#v7)**  *[[3:31:28](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=12688s)]*
+**[Jeremiah 36:7](/bible/jeremiah/36#v7)**  *[[3:32:31](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=12751s)]*
 
 > <sup>[7](/bible/jeremiah/36#v7)</sup> It may be they will present their supplication before the Lord, and will return every one from his evil way: for great is the anger and the fury that the Lord hath pronounced against this people.
 
 - for great is the anger and the fury that the Lord hath pronounced against this people: God is real angry. God communicates his anger to certain individuals to speak things back. Sometimes you'll be hearing people saying things and you don't understand why they're saying it. All you have to say is, what they're saying to me, is it true or not? Am I guilty of these things? Is there a possibility that God could come and judge me for the stuff that I did? Not argue back, not run your mouth.
 
 
-**[Jeremiah 36:23](/bible/jeremiah/36#v23)**  *[[3:37:01](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13021s)]*
+**[Jeremiah 36:23](/bible/jeremiah/36#v23)**  *[[3:37:23](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13043s)]*
 
 > <sup>[23](/bible/jeremiah/36#v23)</sup> And it came to pass, that when Jehudi had read three or four leaves, he cut it with the penknife, and cast it into the fire that was on the hearth, until all the roll was consumed in the fire that was on the hearth.
 
 - he cut it with the penknife, and cast it into the fire: That's how a lot of you people are right now. Because he's the king, he's like, I don't care about God; he just took everything they wrote and burned it. Some of you do the same thing now verbally. A lot of people, when we speak to them, they will attack us. That's how your forefathers are; that's how you are today. A lot of you have that regard for God right now: you wish we was dead and you wish you could burn this Bible up.
 
 
-**[Jeremiah 36:30-31](/bible/jeremiah/36#v30)**  *[[3:40:37](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13237s)]*
+**[Jeremiah 36:30-31](/bible/jeremiah/36#v30)**  *[[3:41:04](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13264s)]*
 
 > <sup>[30](/bible/jeremiah/36#v30)</sup> Therefore thus saith the Lord of Jehoiakim king of Judah; He shall have none to sit upon the throne of David: and his dead body shall be cast out in the day to the heat, and in the night to the frost.
 
@@ -351,28 +351,28 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - but they hearkened not: Why did I read this to you? It's the same thing today: you people allow one man to control your minds and bring you into a place of judgment with God. Ignorance is not an answer for absence of understanding of the law. You can't tell God, I didn't know. All these people and their offspring paid for something that this fool did. One man burned up the law, and God says, I'm gonna curse your seed, and all of the nation of Israel is going to pay. They had nothing to do with that crime, but guess what: they supported that king.
 
 
-**[2 Kings 5:1](/bible/2-kings/5#v1)**  *[[3:43:50](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13430s)]*
+**[2 Kings 5:1](/bible/2-kings/5#v1)**  *[[3:44:16](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13456s)]*
 
 > <sup>[1](/bible/2-kings/5#v1)</sup> Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable, because by him the Lord had given deliverance unto Syria: he was also a mighty man in valour, but he was a leper.
 
 - but he was a leper: So this was a soldier that had leprosy on him, but the Lord allowed him to prosper in victory, because he was using him to create war.
 
 
-**[2 Kings 5:8](/bible/2-kings/5#v8)**  *[[3:45:44](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13544s)]*
+**[2 Kings 5:8](/bible/2-kings/5#v8)**  *[[3:46:19](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13579s)]*
 
 > <sup>[8](/bible/2-kings/5#v8)</sup> And it was so, when Elisha the man of God had heard that the king of Israel had rent his clothes, that he sent to the king, saying, Wherefore hast thou rent thy clothes? let him come now to me, and he shall know that there is a prophet in Israel.
 
 - he shall know that there is a prophet in Israel: The king was shook, but the man of God stood up. That's showing you again everybody's not connected to God the same way. When everything's going the wrong way, men rise up and go the right way.
 
 
-**[2 Kings 5:20](/bible/2-kings/5#v20)**  *[[3:49:38](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13778s)]*
+**[2 Kings 5:20](/bible/2-kings/5#v20)**  *[[3:49:49](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=13789s)]*
 
 > <sup>[20](/bible/2-kings/5#v20)</sup> But Gehazi, the servant of Elisha the man of God, said, Behold, my master hath spared Naaman this Syrian, in not receiving at his hands that which he brought: but, as the Lord liveth, I will run after him, and take somewhat of him.
 
 - I will run after him, and take somewhat of him: Elisha told him, look, I don't want nothing from you; I healed you because I had the power to heal you; go on your way. Because real men of God knows that even if we're lacking, God is going to found someone to hit us off.
 
 
-**[2 Kings 5:26-27](/bible/2-kings/5#v26)**  *[[3:54:30](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14070s)]*
+**[2 Kings 5:26-27](/bible/2-kings/5#v26)**  *[[3:54:37](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14077s)]*
 
 > <sup>[26](/bible/2-kings/5#v26)</sup> And he said unto him, Went not mine heart with thee, when the man turned again from his chariot to meet thee? Is it a time to receive money, and to receive garments, and oliveyards, and vineyards, and sheep, and oxen, and menservants, and maidservants?
 
@@ -383,9 +383,9 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - The leprosy therefore of Naaman shall cleave unto thee, and unto thy seed for ever: So why did I read this whole story? Because of his coveted spirit, generations of his kids: it says forever. Leprosy is not going to depart from that line forever because of the evil that the forefather Gehazi did. So we now have to look into the scriptures and start to think: did my father do anything wrong, did my mother do anything wrong, that I could be paying for right now? You'll see some families, something happened to someone and they'd be like, that's what happened to my dad, that's what happened to my dad's dad, that's what happened to all my brothers, and we never stop and think that we could be paying for something evil that our forefathers did.
 
 
-*[[3:56:37](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14197s)]* **Breaking the curse** — I remember one of my family members said, I think we're cursed, and that's what brought me to this point here. My mother used to deal with witchcraft; she used to go to Jamaica, they call it obeah. That's why I connected with the Father, because at one time I said, you know what, the only thing that I have not tried is God. When God was brought to me, I said, I'm going to be the one to change things for my children after me. We got to be honest: some of us, our parents did evil stuff. A lot of us come from horrible, horrible backgrounds. And we never stop and think: we are the ones that could break this cycle, we are the ones that could break this curse.
+*[[3:56:55](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14215s)]* **Breaking the curse** — I remember one of my family members said, I think we're cursed, and that's what brought me to this point here. My mother used to deal with witchcraft; she used to go to Jamaica, they call it obeah. That's why I connected with the Father, because at one time I said, you know what, the only thing that I have not tried is God. When God was brought to me, I said, I'm going to be the one to change things for my children after me. We got to be honest: some of us, our parents did evil stuff. A lot of us come from horrible, horrible backgrounds. And we never stop and think: we are the ones that could break this cycle, we are the ones that could break this curse.
 
-**[Ezekiel 18:2-4](/bible/ezekiel/18#v2)**  *[[4:00:24](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14424s)]*
+**[Ezekiel 18:2-4](/bible/ezekiel/18#v2)**  *[[4:00:32](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14432s)]*
 
 > <sup>[2](/bible/ezekiel/18#v2)</sup> What mean ye, that ye use this proverb concerning the land of Israel, saying, The fathers have eaten sour grapes, and the children’s teeth are set on edge?
 
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - the soul that sinneth, it shall die: God says, I got a system, I know who to kill.
 
 
-**[Ezekiel 18:5-9](/bible/ezekiel/18#v5)**  *[[4:01:13](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14473s)]*
+**[Ezekiel 18:5-9](/bible/ezekiel/18#v5)**  *[[4:01:29](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=14489s)]*
 
 > <sup>[5](/bible/ezekiel/18#v5)</sup> But if a man be just, and do that which is lawful and right,
 
@@ -454,7 +454,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - his blood shall be upon him: Meaning you're going to pay for the stuff that you did; you're going to bring judgment upon yourself. So we got to look at our children. But now that we understand the Bible to the capacity that we understand it: children, at the sound of our voice, if your parents just being wicked, don't follow them. Parents, if your children is being wicked, don't support them. If your spouse is being wicked, don't support her or don't support him.
 
 
-**[Ezekiel 18:14](/bible/ezekiel/18#v14)**  *[[4:11:02](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15062s)]*
+**[Ezekiel 18:14](/bible/ezekiel/18#v14)**  *[[4:11:32](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15092s)]*
 
 > <sup>[14](/bible/ezekiel/18#v14)</sup> Now, lo, if he beget a son, that seeth all his father’s sins which he hath done, and considereth, and doeth not such like,
 
@@ -463,7 +463,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - and considereth, and doeth not such like: And say, I'm not going to be like my dad, I'm not following what he did. One time I stole from a store, and my father's like, he took me back and he made me pay. He instills something in me; he was like, yo, we're not thieves. But he denied God, he didn't believe in God, he laughed at the Bible, he scoffed at me. So you gotta look at your father or look at your son and say, I'm not living like that.
 
 
-**[Ezekiel 18:20](/bible/ezekiel/18#v20)**  *[[4:13:56](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15236s)]*
+**[Ezekiel 18:20](/bible/ezekiel/18#v20)**  *[[4:14:42](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15282s)]*
 
 > <sup>[20](/bible/ezekiel/18#v20)</sup> The soul that sinneth, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him.
 
@@ -472,7 +472,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - and the wickedness of the wicked shall be upon him: So if you're righteous, you got to keep that, and don't let no family member interfere, and if your family member is wicked, you leave that on them. The Most High's looking at things not through emotions, through the logic that makes him who he is as a God.
 
 
-**[Ezekiel 18:22-24](/bible/ezekiel/18#v22)**  *[[4:15:46](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15346s)]*
+**[Ezekiel 18:22-24](/bible/ezekiel/18#v22)**  *[[4:16:13](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15373s)]*
 
 > <sup>[22](/bible/ezekiel/18#v22)</sup> All his transgressions that he hath committed, they shall not be mentioned unto him: in his righteousness that he hath done he shall live.
 
@@ -489,14 +489,14 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 - All his righteousness that he hath done shall not be mentioned: So just like that, the Most High won't care about none of the good that you did if you decide to choose a wicked lifestyle. You can't go into the white man's courtroom after you ran the stop sign and tell them, I stopped at every red light, I never speed, I obeyed all the traffic laws. That's not the way it works: the judge judges you based on that crime that you're standing there before him. It's the same thing with God.
 
 
-**[Ezekiel 18:28](/bible/ezekiel/18#v28)**  *[[4:20:30](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15630s)]*
+**[Ezekiel 18:28](/bible/ezekiel/18#v28)**  *[[4:21:08](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15668s)]*
 
 > <sup>[28](/bible/ezekiel/18#v28)</sup> Because he considereth, and turneth away from all his transgressions that he hath committed, he shall surely live, he shall not die.
 
 - Because he considereth, and turneth away from all his transgressions: That's what all of us have to do: stop and consider what I'm doing is wrong, so that God got mercy on us. In God's eyes, his way is the right way. That's all through the Bible; that's why Moses didn't go into the promised land. To whom much is given, much is required. You brothers and sisters learn this truth; a higher level of responsibility has been bestowed upon you.
 
 
-**[Ezekiel 18:31-32](/bible/ezekiel/18#v31)**  *[[4:22:10](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15730s)]*
+**[Ezekiel 18:31-32](/bible/ezekiel/18#v31)**  *[[4:22:35](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15755s)]*
 
 > <sup>[31](/bible/ezekiel/18#v31)</sup> Cast away from you all your transgressions, whereby ye have transgressed; and make you a new heart and a new spirit: for why will ye die, O house of Israel?
 
@@ -518,7 +518,7 @@ tags: ["IUIC in the ClassRoom", "justice", "marriage-family", "satan", "women"]
 
 ## In Closing
 
-*[[4:23:07](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15787s)]* So I'm sorry I drag things so long. I'm gonna end it. Most High in Christ bless you. I'll see you guys next week, and shalom.
+*[[4:23:36](https://www.youtube.com/watch?v=X56Pfsc2iYc&t=15816s)]* So I'm sorry I drag things so long. I'm gonna end it. Most High in Christ bless you. I'll see you guys next week, and shalom.
 
 ---
 

@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "persecution"]
 
 ## Scriptures Opened
 
-*[[10:50](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=650s)]* **Why he brought the video** — This is a very funny story. At work there was a Caucasian fellow who always tries to identify me as a Hebrew Israelite, and I keep telling them, yeah, I'm not a Hebrew Israelite, stop calling me that. And my boss was like, I didn't know you were Black Hebrew Israelite. I said no, I'm not no Black Hebrew Israelite. I said I believe in the Bible of the Israelites. The term Black Hebrew Israelites are what white people call us that won't identify us as the Israelites. So there's this one guy, he'll come to my location, he'll disappear, and I haven't seen him in like maybe four, maybe five years. And he tells me, look, I want you to watch this video. And he says not all white people are against blacks who want to follow God and want to follow the Bible. So long story short, I had the video for a while and I didn't watch it, and then I watched it and I saw what he was trying to explain, and the video spoke volumes. So I wanted to share the video with you guys, and this is his way of apologizing for the racism in the church from white Christians.
+*[[10:58](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=658s)]* **Why he brought the video** — This is a very funny story. At work there was a Caucasian fellow who always tries to identify me as a Hebrew Israelite, and I keep telling them, yeah, I'm not a Hebrew Israelite, stop calling me that. And my boss was like, I didn't know you were Black Hebrew Israelite. I said no, I'm not no Black Hebrew Israelite. I said I believe in the Bible of the Israelites. The term Black Hebrew Israelites are what white people call us that won't identify us as the Israelites. So there's this one guy, he'll come to my location, he'll disappear, and I haven't seen him in like maybe four, maybe five years. And he tells me, look, I want you to watch this video. And he says not all white people are against blacks who want to follow God and want to follow the Bible. So long story short, I had the video for a while and I didn't watch it, and then I watched it and I saw what he was trying to explain, and the video spoke volumes. So I wanted to share the video with you guys, and this is his way of apologizing for the racism in the church from white Christians.
 
-*[[13:34](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=814s)]* We're gonna go through almost the whole video, because there's some points in the video that I want you to hear, and I want you to see the direction that this man is trying to take the church. We need to be more honest, that's what he's talking about in the video. We need to be more honest about history, about slavery and about white Christianity.
+*[[13:47](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=827s)]* We're gonna go through almost the whole video, because there's some points in the video that I want you to hear, and I want you to see the direction that this man is trying to take the church. We need to be more honest, that's what he's talking about in the video. We need to be more honest about history, about slavery and about white Christianity.
 
 *[[14:29](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=869s)]* **In The News: The white Christian author, in the interview: "I don't remember a single sermon about racial injustice."** — So he said he's 53 now, and he's talking about 30 years ago in his church. He said he never heard the pastor once speak about oppression for blacks, and blacks were never ever came into his church. Okay, now he's going to give you a time when black people did come into his church.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "persecution"]
 
 <div class="reading">
 
-Reading from Wikipedia, on Medgar Evers  *[[26:37](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=1597s)]*
+Reading from Wikipedia, on Medgar Evers  *[[27:44](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=1664s)]*
 
 > Evers, a decorated U.S. Army combat veteran who had served in World War II, was engaged in efforts to overturn segregation of the University of Mississippi and the segregation of public facilities and expand opportunities for African Americans, including enforcement of voting rights.
 >
@@ -52,7 +52,7 @@ Reading from Wikipedia, on Medgar Evers  *[[26:37](https://www.youtube.com/watch
 
 *[[30:48](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=1848s)]* **In The News: The white Christian author, in the interview: "He was killed by an Episcopalian, a white man who was from the Delta, in good standing in an Episcopalian church, who had also played that role of standing out on the steps."** — The next time that you black people hear about Medgar Evers, you better know that a white Christian whose job it was to keep black people from coming into the church was the person who assassinated him. Okay, this guy is writing a book, and he's telling you a lot of things that white Christians have lied to us about. There's a Medgar Evers College, there's a street named after him. They tell you he fought for civil rights, but they always leave out that the person who executed him was against his sympathy for whites to come into the church where black people were. And there was so much against it that they hunted him down and killed him. This is a white Christian in good standing in his church who took it upon himself to hunt down Medgar Evers and kill him. A church man pulled the trigger.
 
-*[[34:49](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2089s)]* **In The News: The interviewer: "It contains many anecdotes and quotes describing ministers, bishops and lay people being involved in mobs and lynchings and celebrating them in church."** — The woman did her research also, and she said a lot of the lynchings, a lot of the beatings, the cross burnings was from Christians, white Christians with Bibles in their hands. They thought it was okay for white Christians to snatch up black people and make it an event to hang them, burn them and lynch them.
+*[[34:59](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2099s)]* **In The News: The interviewer: "It contains many anecdotes and quotes describing ministers, bishops and lay people being involved in mobs and lynchings and celebrating them in church."** — The woman did her research also, and she said a lot of the lynchings, a lot of the beatings, the cross burnings was from Christians, white Christians with Bibles in their hands. They thought it was okay for white Christians to snatch up black people and make it an event to hang them, burn them and lynch them.
 
 *[[35:48](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2148s)]* **In The News: The white Christian author, in the interview: "The lynching was attended by churchgoers from Atlanta."** — We always tell you that the word picnic came from them attacking. Okay, it's called picnic now, but the original saying was let's go pick a and make it a sporting event. That's what it was, it was a sporting event. But what they left out was the church organized it.
 
@@ -64,11 +64,11 @@ Reading from Wikipedia, on Medgar Evers  *[[26:37](https://www.youtube.com/watch
 
 *[[39:19](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2359s)]* **In The News: The white Christian author, in the interview: "There's this sense that the sense of revival like took over in the spirit of excitement."** — They said there was a revival. They were excited that they were coming from church, they were filled with the Holy Spirit to go and watch a black man get tortured. And this is what we've been explaining to us in the Bible that you neglect. This is why you black people don't want to hear nothing about slavery, nothing about oppression when we go into the Bible. And you start saying you're angry. Like on Clubhouse the other day, a black woman was like, look, I like y'all messaging stuff, but your delivery, you're turning people off. I'm not here to be a friend. I'm not here to tell you everything is gonna be all right. So we need this white man to tell the truth.
 
-*[[48:38](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2918s)]* You understand they peeled the skin off his body, cut his ears off, cut his genitals, and while he was still alive they set him on fire. The only thing we did not know is that this was members of the Christian church. Hallelujah.
+*[[48:43](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2923s)]* You understand they peeled the skin off his body, cut his ears off, cut his genitals, and while he was still alive they set him on fire. The only thing we did not know is that this was members of the Christian church. Hallelujah.
 
 <div class="reading">
 
-Reading from an account of the lynching, on screen  *[[49:34](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2974s)]*
+Reading from an account of the lynching, on screen  *[[49:36](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=2976s)]*
 
 > A woman thanked God for the actions of the mob. Some members of the mob cut off pieces of his dead body as souvenirs.
 >
@@ -77,13 +77,13 @@ Reading from an account of the lynching, on screen  *[[49:34](https://www.youtub
 </div>
 
 
-*[[50:40](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3040s)]* **The photographs of the lynching** — Just like they said, they didn't want to hide their faces, they wanted their face to be seen, they wanted it to be known. I'm just showing you that this was regular, and what the precious white man said, that these were people coming from church. You see the woman. This is a husband and wife. This was an outing. You see him pointing up, you see him smiling. Notice not one person is trying to hide their face. They're doing this with pride. And y'all excited about Juneteenth and doing celebrations, a celebration for finding out that they hid that the slaves were free, and then they find that out later on. That's what Juneteenth is about: lies to extend the slavery and oppression of blacks. And now you're turning into a celebration this weekend. While these people were rejoicing, these churchgoers were rejoicing at atrocities that were done to blacks and took body parts as souvenirs.
+*[[50:38](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3038s)]* **The photographs of the lynching** — Just like they said, they didn't want to hide their faces, they wanted their face to be seen, they wanted it to be known. I'm just showing you that this was regular, and what the precious white man said, that these were people coming from church. You see the woman. This is a husband and wife. This was an outing. You see him pointing up, you see him smiling. Notice not one person is trying to hide their face. They're doing this with pride. And y'all excited about Juneteenth and doing celebrations, a celebration for finding out that they hid that the slaves were free, and then they find that out later on. That's what Juneteenth is about: lies to extend the slavery and oppression of blacks. And now you're turning into a celebration this weekend. While these people were rejoicing, these churchgoers were rejoicing at atrocities that were done to blacks and took body parts as souvenirs.
 
-*[[51:35](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3095s)]* This is horrible. And we got to thank the Most High that he put the spirit on, because black people, if you tell this to them, they say so what, it was in the past, who cares, why you keep bringing it up. But the precious white man has more hurt in his heart for what was done to people than the people it was done to. But this white man is writing a book. He says you need to know what white Christianity started on, and I'm going to tell you the inner workings of white Christianity and the stuff that they used to do. Because you black people are ignorant, you don't know and you don't care. You don't want to hear about it, you just want to let it go away and bang your tambourines and sing songs and eat pork and shrimp and crab and unclean foods inside the church, and worship on Sunday, the wrong day, and have white man Jesus hanging up. So the Lord is now putting the spirit on white people to bring this out, because you people believe that they're always right and we're always wrong. This is a shame.
+*[[52:45](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3165s)]* This is horrible. And we got to thank the Most High that he put the spirit on, because black people, if you tell this to them, they say so what, it was in the past, who cares, why you keep bringing it up. But the precious white man has more hurt in his heart for what was done to people than the people it was done to. But this white man is writing a book. He says you need to know what white Christianity started on, and I'm going to tell you the inner workings of white Christianity and the stuff that they used to do. Because you black people are ignorant, you don't know and you don't care. You don't want to hear about it, you just want to let it go away and bang your tambourines and sing songs and eat pork and shrimp and crab and unclean foods inside the church, and worship on Sunday, the wrong day, and have white man Jesus hanging up. So the Lord is now putting the spirit on white people to bring this out, because you people believe that they're always right and we're always wrong. This is a shame.
 
 *[[53:48](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3228s)]* **In The News: The white Christian author, in the interview: "Things like, glory, glory be to God."** — That's what they were saying while this man was being tortured: glory be to God, hallelujah, praise white Jesus. And they've taught that to you black people, all you black people in the church. Now that's why we don't have no respect for your churches. You don't bring this up in your church. Because if we bring it up, why y'all keep talking about, that's the past, y'all need to stop being so angry. You need to stop being so angry? Let's see what God says about us being mad.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[55:14](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3314s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[56:16](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3376s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -102,7 +102,7 @@ Reading from an account of the lynching, on screen  *[[49:34](https://www.youtub
 
 <div class="reading">
 
-Reading from an article on the Tulsa race massacre, on screen  *[[1:03:29](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3809s)]*
+Reading from an article on the Tulsa race massacre, on screen  *[[1:04:09](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=3849s)]*
 
 > The event remains as one of the worst incidents of racial violence in U.S. history, and for a period remain one of the least known.
 
@@ -155,7 +155,7 @@ Reading from an article on the Tulsa race massacre, on screen  *[[1:03:29](https
 
 *[[1:35:52](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=5752s)]* **In The News: The white Christian author, in the interview: "You don't get saved without the conviction of sin, and that is not a comfortable process. If we make white discomfort the measure of all things authentic, we will not be saved."** — That's the truth, because they have to come to the reality of the injustices that they've done to us as a people. Once you come to the reality that you've sinned, which they're not going to come to, they're not going to admit that what they did was wrong, that's when salvation comes. So he's telling you here that they're not going to get no salvation.
 
-**[James 5:16](/bible/james/5#v16)**  *[[1:37:32](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=5852s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[1:37:55](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=5875s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -170,7 +170,7 @@ Reading from an article on the Tulsa race massacre, on screen  *[[1:03:29](https
 
 *[[1:43:24](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=6204s)]* **In The News: The white Christian author, in the interview: "It really is fundamentally anti-Christian."** — That's right. This is against Christ. Everything that they believe is anti-Christian. That's why the Bible says that there are antichrists in the last days. It starts with them. They're against the Christ of the Bible; that's why they change him from black to white. You black people, against the Christ in the Bible, because when we try to tell you who he is in the Bible, you fight us. I had to let the white man say it.
 
-**[Jeremiah 16:1-21](/bible/jeremiah/16#v1)**  *[[1:44:33](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=6273s)]*
+**[Jeremiah 16:1-21](/bible/jeremiah/16#v1)**  *[[1:44:30](https://www.youtube.com/watch?v=2mnHrhPTKw4&t=6270s)]*
 
 > <sup>[1](/bible/jeremiah/16#v1)</sup> The word of the Lord came also unto me, saying,
 >

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 
 ## Scriptures Opened
 
-**[Leviticus 23:1-4](/bible/leviticus/23#v1)**  *[[12:25](https://www.youtube.com/watch?v=GtESVXuqad8&t=745s)]*
+**[Leviticus 23:1-4](/bible/leviticus/23#v1)**  *[[13:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=790s)]*
 
 > <sup>[1](/bible/leviticus/23#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - which ye shall proclaim in: So verse one, two, three gives you the introduction to the feast days, the weekly feast day, which is the seventh-day sabbaths, weekly sabbaths feast day, and also feast days that are seasonal. We are in a seasonal feast day.
 
 
-**[Leviticus 23:34-37](/bible/leviticus/23#v34)**  *[[14:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=850s)]*
+**[Leviticus 23:34-37](/bible/leviticus/23#v34)**  *[[14:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=858s)]*
 
 > <sup>[34](/bible/leviticus/23#v34)</sup> Speak unto the children of Israel, saying, The fifteenth day of this seventh month shall be the feast of tabernacles for seven days unto the Lord.
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - a burnt offering: Now these are all sacrifices. Do we offer sacrifices anymore? No, because Christ died on the cross, so he is our sacrifice. So these feast days are to still be observed.
 
 
-**[Leviticus 23:39](/bible/leviticus/23#v39)**  *[[14:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=850s)]*
+**[Leviticus 23:39](/bible/leviticus/23#v39)**  *[[15:45](https://www.youtube.com/watch?v=GtESVXuqad8&t=945s)]*
 
 > <sup>[39](/bible/leviticus/23#v39)</sup> Also in the fifteenth day of the seventh month, when ye have gathered in the fruit of the land, ye shall keep a feast unto the Lord seven days: on the first day shall be a sabbath, and on the eighth day shall be a sabbath.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - when thou hast: When you gather in your crops, leading us, heading into the winter. So we have to gather our crops together and gather them for the winter to come.
 
 
-**[Exodus 34:22-23](/bible/exodus/34#v22)**  *[[17:11](https://www.youtube.com/watch?v=GtESVXuqad8&t=1031s)]*
+**[Exodus 34:22-23](/bible/exodus/34#v22)**  *[[17:17](https://www.youtube.com/watch?v=GtESVXuqad8&t=1037s)]*
 
 > <sup>[22](/bible/exodus/34#v22)</sup> And thou shalt observe the feast of weeks, of the firstfruits of wheat harvest, and the feast of ingathering at the year’s end.
 >
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - Thrice in the: Three times a year: Passover, Pentecost and Tabernacles. Those are the three main times of the year we all, men and families, gather together.
 
 
-**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[18:00](https://www.youtube.com/watch?v=GtESVXuqad8&t=1080s)]*
+**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[18:05](https://www.youtube.com/watch?v=GtESVXuqad8&t=1085s)]*
 
 > <sup>[16](/bible/deuteronomy/16#v16)</sup> Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose; in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: and they shall not appear before the Lord empty:
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - and they shall: There you go. So thrice in the year, three times.
 
 
-**[Leviticus 23:40-43](/bible/leviticus/23#v40)**  *[[18:35](https://www.youtube.com/watch?v=GtESVXuqad8&t=1115s)]*
+**[Leviticus 23:40-43](/bible/leviticus/23#v40)**  *[[19:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=1158s)]*
 
 > <sup>[40](/bible/leviticus/23#v40)</sup> And ye shall take you on the first day the boughs of goodly trees, branches of palm trees, and the boughs of thick trees, and willows of the brook; and ye shall rejoice before the Lord your God seven days.
 
@@ -123,21 +123,21 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - and made booths: Alluding to eventually his children eventually residing in booths.
 
 
-**[Exodus 25:9](/bible/exodus/25#v9)**  *[[24:58](https://www.youtube.com/watch?v=GtESVXuqad8&t=1498s)]*
+**[Exodus 25:9](/bible/exodus/25#v9)**  *[[25:06](https://www.youtube.com/watch?v=GtESVXuqad8&t=1506s)]*
 
 > <sup>[9](/bible/exodus/25#v9)</sup> According to all that I shew thee, after the pattern of the tabernacle, and the pattern of all the instruments thereof, even so shall ye make it.
 
 - According to all: So the Lord is telling Moses, according to all that I show you, because the Lord took Moses on into the mount. The Lord showed him many things. He said, the things I show you, you're going to pattern the Tabernacle after this.
 
 
-**[Exodus 25:40](/bible/exodus/25#v40)**  *[[26:11](https://www.youtube.com/watch?v=GtESVXuqad8&t=1571s)]*
+**[Exodus 25:40](/bible/exodus/25#v40)**  *[[25:06](https://www.youtube.com/watch?v=GtESVXuqad8&t=1506s)]*
 
 > <sup>[40](/bible/exodus/25#v40)</sup> And look that thou make them after their pattern, which was shewed thee in the mount.
 
 - after their pattern: He was shown a pattern.
 
 
-**[Exodus 26:1](/bible/exodus/26#v1)**  *[[26:30](https://www.youtube.com/watch?v=GtESVXuqad8&t=1590s)]*
+**[Exodus 26:1](/bible/exodus/26#v1)**  *[[26:06](https://www.youtube.com/watch?v=GtESVXuqad8&t=1566s)]*
 
 > <sup>[1](/bible/exodus/26#v1)</sup> Moreover thou shalt make the tabernacle with ten curtains of fine twined linen, and blue, and purple, and scarlet: with cherubims of cunning work shalt thou make them.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - with cherubims of: And he said make images, showing you that images were allowed as long as they were not worshiped and bowed down to.
 
 
-**[Hebrews 8:1-6](/bible/hebrews/8#v1)**  *[[28:25](https://www.youtube.com/watch?v=GtESVXuqad8&t=1705s)]*
+**[Hebrews 8:1-6](/bible/hebrews/8#v1)**  *[[28:33](https://www.youtube.com/watch?v=GtESVXuqad8&t=1713s)]*
 
 > <sup>[1](/bible/hebrews/8#v1)</sup> Now of the things which we have spoken this is the sum: We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens;
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - the mediator of: Because he is a sacrifice, so he brought in a New Covenant.
 
 
-**[Hebrews 9:23-24](/bible/hebrews/9#v23)**  *[[31:11](https://www.youtube.com/watch?v=GtESVXuqad8&t=1871s)]*
+**[Hebrews 9:23-24](/bible/hebrews/9#v23)**  *[[31:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=1876s)]*
 
 > <sup>[23](/bible/hebrews/9#v23)</sup> It was therefore necessary that the patterns of things in the heavens should be purified with these; but the heavenly things themselves with better sacrifices than these.
 
@@ -194,9 +194,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - now to appear: He became our intercessor, he became our lawyer pretty much in heaven. That's who he is now. He remains up there until now.
 
 
-*[[32:44](https://www.youtube.com/watch?v=GtESVXuqad8&t=1964s)]* Israel resided in a Tabernacle in the wilderness, and then we built a tabernacle, the one Tabernacle that the Lord will come down and reside and deal with us. We built one main one, one that the Lord himself would come down and dwell in and give us our understanding and wisdom while we were in the wilderness.
+*[[32:50](https://www.youtube.com/watch?v=GtESVXuqad8&t=1970s)]* Israel resided in a Tabernacle in the wilderness, and then we built a tabernacle, the one Tabernacle that the Lord will come down and reside and deal with us. We built one main one, one that the Lord himself would come down and dwell in and give us our understanding and wisdom while we were in the wilderness.
 
-**[Deuteronomy 31:11-12](/bible/deuteronomy/31#v11)**  *[[33:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=1996s)]*
+**[Deuteronomy 31:11-12](/bible/deuteronomy/31#v11)**  *[[33:37](https://www.youtube.com/watch?v=GtESVXuqad8&t=2017s)]*
 
 > <sup>[11](/bible/deuteronomy/31#v11)</sup> When all Israel is come to appear before the Lord thy God in the place which he shall choose, thou shalt read this law before all Israel in their hearing.
 >
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - Gather the people: When it says all men are to appear, it's referring to the men and their families. Not just the men, but all men and their families are to appear before the Lord in those three times in that year: Passover, Pentecost, Tabernacles.
 
 
-**[Deuteronomy 31:14-17](/bible/deuteronomy/31#v14)**  *[[33:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=1996s)]*
+**[Deuteronomy 31:14-17](/bible/deuteronomy/31#v14)**  *[[34:36](https://www.youtube.com/watch?v=GtESVXuqad8&t=2076s)]*
 
 > <sup>[14](/bible/deuteronomy/31#v14)</sup> And the Lord said unto Moses, Behold, thy days approach that thou must die: call Joshua, and present yourselves in the tabernacle of the congregation, that I may give him a charge. And Moses and Joshua went, and presented themselves in the tabernacle of the congregation.
 
@@ -228,9 +228,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - and they shall: They're going to go to tribulation through captivity over and over and over again.
 
 
-*[[38:40](https://www.youtube.com/watch?v=GtESVXuqad8&t=2320s)]* So the Lord showed Moses that part. He showed Moses the tent in heaven, the Tabernacle, he showed him that. But then, we'll just go further on, he showed David something else later on. That'll be the house, the building itself.
+*[[38:42](https://www.youtube.com/watch?v=GtESVXuqad8&t=2322s)]* So the Lord showed Moses that part. He showed Moses the tent in heaven, the Tabernacle, he showed him that. But then, we'll just go further on, he showed David something else later on. That'll be the house, the building itself.
 
-**[Deuteronomy 31:18-22](/bible/deuteronomy/31#v18)**  *[[38:59](https://www.youtube.com/watch?v=GtESVXuqad8&t=2339s)]*
+**[Deuteronomy 31:18-22](/bible/deuteronomy/31#v18)**  *[[39:46](https://www.youtube.com/watch?v=GtESVXuqad8&t=2386s)]*
 
 > <sup>[18](/bible/deuteronomy/31#v18)</sup> And I will surely hide my face in that day for all the evils which they shall have wrought, in that they are turned unto other gods.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - Moses therefore wrote: So Moses wrote those words and said it to us.
 
 
-**[Revelation 14:3](/bible/revelation/14#v3)**  *[[43:27](https://www.youtube.com/watch?v=GtESVXuqad8&t=2607s)]*
+**[Revelation 14:3](/bible/revelation/14#v3)**  *[[43:32](https://www.youtube.com/watch?v=GtESVXuqad8&t=2612s)]*
 
 > <sup>[3](/bible/revelation/14#v3)</sup> And they sung as it were a new song before the throne, and before the four beasts, and the elders: and no man could learn that song but the hundred and forty and four thousand, which were redeemed from the earth.
 
@@ -266,28 +266,28 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - the hundred and: It's the 12,000 of all twelve tribes. That's what the song is for, not everyone.
 
 
-**[Revelation 15:3](/bible/revelation/15#v3)**  *[[44:30](https://www.youtube.com/watch?v=GtESVXuqad8&t=2670s)]*
+**[Revelation 15:3](/bible/revelation/15#v3)**  *[[44:37](https://www.youtube.com/watch?v=GtESVXuqad8&t=2677s)]*
 
 > <sup>[3](/bible/revelation/15#v3)</sup> And they sing the song of Moses the servant of God, and the song of the Lamb, saying, Great and marvellous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints.
 
 - the song of: It says the song of Moses and a song of the Lamb. Those songs pertain to one people, that's the children of Israel, no one else. They're gonna be singing heathen spirituals when it happens, in them chains and yokes of iron. Not the song here, that's not for them. These songs are to bring things to our remembrance that our forefathers chose to forget.
 
 
-**[2 Samuel 7:2](/bible/2-samuel/7#v2)**  *[[46:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=2776s)]*
+**[2 Samuel 7:2](/bible/2-samuel/7#v2)**  *[[46:34](https://www.youtube.com/watch?v=GtESVXuqad8&t=2794s)]*
 
 > <sup>[2](/bible/2-samuel/7#v2)</sup> That the king said unto Nathan the prophet, See now, I dwell in an house of cedar, but the ark of God dwelleth within curtains.
 
 - but the ark: The ark of God dwells within curtains because the first Tabernacle was made of curtains. Jeremiah took those curtains and the ark and he hid it away until we gathered again. The first ark was curtains, a whole bunch of huge curtains and images inside, but this one would be a actual, built with walls, a building.
 
 
-**[2 Samuel 7:6](/bible/2-samuel/7#v6)**  *[[46:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=2776s)]*
+**[2 Samuel 7:6](/bible/2-samuel/7#v6)**  *[[47:25](https://www.youtube.com/watch?v=GtESVXuqad8&t=2845s)]*
 
 > <sup>[6](/bible/2-samuel/7#v6)</sup> Whereas I have not dwelt in any house since the time that I brought up the children of Israel out of Egypt, even to this day, but have walked in a tent and in a tabernacle.
 
 - but have walked: The Lord walked in a tent and in a tabernacle, no building. So he showed Moses a tent or Tabernacle of curtains in heaven, but David, he showed something else.
 
 
-**[2 Samuel 7:8-10](/bible/2-samuel/7#v8)**  *[[46:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=2776s)]*
+**[2 Samuel 7:8-10](/bible/2-samuel/7#v8)**  *[[48:31](https://www.youtube.com/watch?v=GtESVXuqad8&t=2911s)]*
 
 > <sup>[8](/bible/2-samuel/7#v8)</sup> Now therefore so shalt thou say unto my servant David, Thus saith the Lord of hosts, I took thee from the sheepcote, from following the sheep, to be ruler over my people, over Israel:
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - neither shall the: In this instance the Egyptians.
 
 
-**[2 Samuel 7:12-14](/bible/2-samuel/7#v12)**  *[[46:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=2776s)]*
+**[2 Samuel 7:12-14](/bible/2-samuel/7#v12)**  *[[48:31](https://www.youtube.com/watch?v=GtESVXuqad8&t=2911s)]*
 
 > <sup>[12](/bible/2-samuel/7#v12)</sup> And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom.
 
@@ -349,21 +349,21 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - of all nations: So the nations that he conquered, he took their wealth and he dedicated it to the Lord.
 
 
-**[1 Chronicles 18:11](/bible/1-chronicles/18#v11)**  *[[56:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=3378s)]*
+**[1 Chronicles 18:11](/bible/1-chronicles/18#v11)**  *[[56:30](https://www.youtube.com/watch?v=GtESVXuqad8&t=3390s)]*
 
 > <sup>[11](/bible/1-chronicles/18#v11)</sup> Them also king David dedicated unto the Lord, with the silver and the gold that he brought from all these nations; from Edom, and from Moab, and from the children of Ammon, and from the Philistines, and from Amalek.
 
 - from all these: What nations? How? Because he was killing them, he was conquering them, and made them offer up those gifts as dedication to the Lord. So we got the wealth of the nations through conquering them, and it will be so again. It will happen again.
 
 
-**[1 Chronicles 26:27](/bible/1-chronicles/26#v27)**  *[[57:21](https://www.youtube.com/watch?v=GtESVXuqad8&t=3441s)]*
+**[1 Chronicles 26:27](/bible/1-chronicles/26#v27)**  *[[57:35](https://www.youtube.com/watch?v=GtESVXuqad8&t=3455s)]*
 
 > <sup>[27](/bible/1-chronicles/26#v27)</sup> Out of the spoils won in battles did they dedicate to maintain the house of the Lord.
 
 - Out of the: All the wealth acquired to the kingdom was, do what? Conquered and subdued nations, as it will be so again. That's what David was doing. This is gonna happen again when his son, the Messiah, comes and does the same thing.
 
 
-**[1 Chronicles 22:8-10](/bible/1-chronicles/22#v8)**  *[[58:13](https://www.youtube.com/watch?v=GtESVXuqad8&t=3493s)]*
+**[1 Chronicles 22:8-10](/bible/1-chronicles/22#v8)**  *[[58:26](https://www.youtube.com/watch?v=GtESVXuqad8&t=3506s)]*
 
 > <sup>[8](/bible/1-chronicles/22#v8)</sup> But the word of the Lord came to me, saying, Thou hast shed blood abundantly, and hast made great wars: thou shalt not build an house unto my name, because thou hast shed much blood upon the earth in my sight.
 
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - and I will establish: That's another topic, but it's going to last forever. We talked about his son in more ways than one.
 
 
-**[1 Chronicles 28:11-12](/bible/1-chronicles/28#v11)**  *[[1:00:05](https://www.youtube.com/watch?v=GtESVXuqad8&t=3605s)]*
+**[1 Chronicles 28:11-12](/bible/1-chronicles/28#v11)**  *[[1:00:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=3618s)]*
 
 > <sup>[11](/bible/1-chronicles/28#v11)</sup> Then David gave to Solomon his son the pattern of the porch, and of the houses thereof, and of the treasuries thereof, and of the upper chambers thereof, and of the inner parlours thereof, and of the place of the mercy seat,
 
@@ -401,23 +401,23 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 - and of the treasuries of: He was doing all that conquering and overthrowing to take those resources, those spoils, to dedicate to the temple that his son would build later on.
 
 
-*[[1:02:24](https://www.youtube.com/watch?v=GtESVXuqad8&t=3744s)]* So David gave his son Solomon the blueprints as to how the temple, the inner workings, the designs and all should be built. David was a wise man as well and brought forth the wise son.
+*[[1:02:26](https://www.youtube.com/watch?v=GtESVXuqad8&t=3746s)]* So David gave his son Solomon the blueprints as to how the temple, the inner workings, the designs and all should be built. David was a wise man as well and brought forth the wise son.
 
-**[1 Kings 6:1](/bible/1-kings/6#v1)**  *[[1:02:38](https://www.youtube.com/watch?v=GtESVXuqad8&t=3758s)]*
+**[1 Kings 6:1](/bible/1-kings/6#v1)**  *[[1:02:42](https://www.youtube.com/watch?v=GtESVXuqad8&t=3762s)]*
 
 > <sup>[1](/bible/1-kings/6#v1)</sup> And it came to pass in the four hundred and eightieth year after the children of Israel were come out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month Zif, which is the second month, that he began to build the house of the Lord.
 
 - in the fourth: So the fourth year of Solomon's reign he began to build the temple, the building with the walls.
 
 
-**[1 Kings 6:3](/bible/1-kings/6#v3)**  *[[1:02:38](https://www.youtube.com/watch?v=GtESVXuqad8&t=3758s)]*
+**[1 Kings 6:3](/bible/1-kings/6#v3)**  *[[1:03:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=3796s)]*
 
 > <sup>[3](/bible/1-kings/6#v3)</sup> And the porch before the temple of the house, twenty cubits was the length thereof, according to the breadth of the house; and ten cubits was the breadth thereof before the house.
 
 - And the porch: This is Solomon's porch. Keep that in mind.
 
 
-**[1 Kings 6:7](/bible/1-kings/6#v7)**  *[[1:02:38](https://www.youtube.com/watch?v=GtESVXuqad8&t=3758s)]*
+**[1 Kings 6:7](/bible/1-kings/6#v7)**  *[[1:04:35](https://www.youtube.com/watch?v=GtESVXuqad8&t=3875s)]*
 
 > <sup>[7](/bible/1-kings/6#v7)</sup> And the house, when it was in building, was built of stone made ready before it was brought thither: so that there was neither hammer nor axe nor any tool of iron heard in the house, while it was in building.
 
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "passover-feasts", "prayer", "pur
 
 <div class="reading">
 
-Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=4017s)]*
+Reading from Definition of dovetailing  *[[1:07:21](https://www.youtube.com/watch?v=GtESVXuqad8&t=4041s)]*
 
 > To cut into or join by means of dovetails. To connect or combine precisely or harmoniously.
 >
@@ -443,16 +443,16 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 </div>
 
 
-**[1 Kings 7:51](/bible/1-kings/7#v51)**  *[[1:08:28](https://www.youtube.com/watch?v=GtESVXuqad8&t=4108s)]*
+**[1 Kings 7:51](/bible/1-kings/7#v51)**  *[[1:08:34](https://www.youtube.com/watch?v=GtESVXuqad8&t=4114s)]*
 
 > <sup>[51](/bible/1-kings/7#v51)</sup> So was ended all the work that king Solomon made for the house of the Lord. And Solomon brought in the things which David his father had dedicated; even the silver, and the gold, and the vessels, did he put among the treasures of the house of the Lord.
 
 - And Solomon brought: From the conquered nations he brought those things in, because the father provided it for him through all that bloodshed.
 
 
-*[[1:08:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=4137s)]* This is Solomon's prayer. Can someone read what it says on the top of the chapter? It says the Feast of the dedication of the temple. They dedicated temple more than once, that was done multiple times, and Solomon did it with his father's dedication. Remember, David did it first, dedicated it, then Solomon took those dedications from his father and dedicated the temple during that time.
+*[[1:09:09](https://www.youtube.com/watch?v=GtESVXuqad8&t=4149s)]* This is Solomon's prayer. Can someone read what it says on the top of the chapter? It says the Feast of the dedication of the temple. They dedicated temple more than once, that was done multiple times, and Solomon did it with his father's dedication. Remember, David did it first, dedicated it, then Solomon took those dedications from his father and dedicated the temple during that time.
 
-**[1 Kings 8:46-54](/bible/1-kings/8#v46)**  *[[1:09:53](https://www.youtube.com/watch?v=GtESVXuqad8&t=4193s)]*
+**[1 Kings 8:46-54](/bible/1-kings/8#v46)**  *[[1:10:17](https://www.youtube.com/watch?v=GtESVXuqad8&t=4217s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 
@@ -499,9 +499,9 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - with his hands: So he was praying for his own people, on his knees, with his hands spread up. This is all prayer from Solomon to the Lord on Israel's behalf.
 
 
-*[[1:18:46](https://www.youtube.com/watch?v=GtESVXuqad8&t=4726s)]* How do you know? Because the Lord showed him these things.
+*[[1:18:49](https://www.youtube.com/watch?v=GtESVXuqad8&t=4729s)]* How do you know? Because the Lord showed him these things.
 
-**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[1:19:03](https://www.youtube.com/watch?v=GtESVXuqad8&t=4743s)]*
+**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[1:19:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=4750s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 >
@@ -510,7 +510,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - The beginning, ending: He showed Solomon in the beginning, he showed him Genesis. He saw us in the last days, he saw us here today and everywhere else. He showed Solomon in the Dark Ages. He saw the King James, he saw the King Arthurs, he saw the Robin Hoods, he saw the Charlemagnes. He showed Solomon in the beginning, the end, in the middle of time, Medieval Time. Solomon saw all that stuff.
 
 
-**[1 Kings 8:56](/bible/1-kings/8#v56)**  *[[1:20:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=4810s)]*
+**[1 Kings 8:56](/bible/1-kings/8#v56)**  *[[1:20:23](https://www.youtube.com/watch?v=GtESVXuqad8&t=4823s)]*
 
 > <sup>[56](/bible/1-kings/8#v56)</sup> Blessed be the Lord, that hath given rest unto his people Israel, according to all that he promised: there hath not failed one word of all his good promise, which he promised by the hand of Moses his servant.
 
@@ -519,21 +519,21 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - which he promised: By Moses, that song again.
 
 
-**[1 Kings 8:59](/bible/1-kings/8#v59)**  *[[1:20:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=4810s)]*
+**[1 Kings 8:59](/bible/1-kings/8#v59)**  *[[1:21:07](https://www.youtube.com/watch?v=GtESVXuqad8&t=4867s)]*
 
 > <sup>[59](/bible/1-kings/8#v59)</sup> And let these my words, wherewith I have made supplication before the Lord, be nigh unto the Lord our God day and night, that he maintain the cause of his servant, and the cause of his people Israel at all times, as the matter shall require:
 
 - as the matter: Why say at all times? Because he saw the times. He said, let this prayer be unto you, into your ears at all times, being these times here present when he's praying, and in these times now that he saw in Wisdom of Solomon 7.
 
 
-**[1 Kings 8:63](/bible/1-kings/8#v63)**  *[[1:20:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=4810s)]*
+**[1 Kings 8:63](/bible/1-kings/8#v63)**  *[[1:21:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=4917s)]*
 
 > <sup>[63](/bible/1-kings/8#v63)</sup> And Solomon offered a sacrifice of peace offerings, which he offered unto the Lord, two and twenty thousand oxen, and an hundred and twenty thousand sheep. So the king and all the children of Israel dedicated the house of the Lord.
 
 - So the king: What did they do? Dedicated the house of the Lord.
 
 
-**[1 Kings 8:65-66](/bible/1-kings/8#v65)**  *[[1:20:10](https://www.youtube.com/watch?v=GtESVXuqad8&t=4810s)]*
+**[1 Kings 8:65-66](/bible/1-kings/8#v65)**  *[[1:21:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=4917s)]*
 
 > <sup>[65](/bible/1-kings/8#v65)</sup> And at that time Solomon held a feast, and all Israel with him, a great congregation, from the entering in of Hamath unto the river of Egypt, before the Lord our God, seven days and seven days, even fourteen days.
 
@@ -544,14 +544,14 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - On the eighth: Send them home. Two weeks is long.
 
 
-**[1 Kings 8:2](/bible/1-kings/8#v2)**  *[[1:23:45](https://www.youtube.com/watch?v=GtESVXuqad8&t=5025s)]*
+**[1 Kings 8:2](/bible/1-kings/8#v2)**  *[[1:24:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=5058s)]*
 
 > <sup>[2](/bible/1-kings/8#v2)</sup> And all the men of Israel assembled themselves unto king Solomon at the feast in the month Ethanim, which is the seventh month.
 
 - at the feast: Seventh month, Tabernacles. Seventh month, that's Tabernacles there, that's that feast.
 
 
-**[2 Chronicles 7:1-2](/bible/2-chronicles/7#v1)**  *[[1:24:54](https://www.youtube.com/watch?v=GtESVXuqad8&t=5094s)]*
+**[2 Chronicles 7:1-2](/bible/2-chronicles/7#v1)**  *[[1:24:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=5097s)]*
 
 > <sup>[1](/bible/2-chronicles/7#v1)</sup> Now when Solomon had made an end of praying, the fire came down from heaven, and consumed the burnt offering and the sacrifices; and the glory of the Lord filled the house.
 
@@ -564,7 +564,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - because the glory: Damn, they couldn't. It was power, and they couldn't enter. He can't go in there, the Lord's in there.
 
 
-**[2 Chronicles 7:9-10](/bible/2-chronicles/7#v9)**  *[[1:25:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=5157s)]*
+**[2 Chronicles 7:9-10](/bible/2-chronicles/7#v9)**  *[[1:25:54](https://www.youtube.com/watch?v=GtESVXuqad8&t=5154s)]*
 
 > <sup>[9](/bible/2-chronicles/7#v9)</sup> And in the eighth day they made a solemn assembly: for they kept the dedication of the altar seven days, and the feast seven days.
 
@@ -577,21 +577,21 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - glad and merry: It's the same thing. So that was the Lord's booth. We reside in booths as well, you understand?
 
 
-**[Nehemiah 8:2](/bible/nehemiah/8#v2)**  *[[1:27:38](https://www.youtube.com/watch?v=GtESVXuqad8&t=5258s)]*
+**[Nehemiah 8:2](/bible/nehemiah/8#v2)**  *[[1:27:50](https://www.youtube.com/watch?v=GtESVXuqad8&t=5270s)]*
 
 > <sup>[2](/bible/nehemiah/8#v2)</sup> And Ezra the priest brought the law before the congregation both of men and women, and all that could hear with understanding, upon the first day of the seventh month.
 
 - upon the first: The first day of the seventh month is New Moon right there. That's the key part, is the seventh month.
 
 
-**[Nehemiah 8:14](/bible/nehemiah/8#v14)**  *[[1:28:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=5298s)]*
+**[Nehemiah 8:14](/bible/nehemiah/8#v14)**  *[[1:28:19](https://www.youtube.com/watch?v=GtESVXuqad8&t=5299s)]*
 
 > <sup>[14](/bible/nehemiah/8#v14)</sup> And they found written in the law which the Lord had commanded by Moses, that the children of Israel should dwell in booths in the feast of the seventh month:
 
 - that the children: That's the Tabernacles.
 
 
-**[Nehemiah 8:17](/bible/nehemiah/8#v17)**  *[[1:28:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=5298s)]*
+**[Nehemiah 8:17](/bible/nehemiah/8#v17)**  *[[1:29:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=5356s)]*
 
 > <sup>[17](/bible/nehemiah/8#v17)</sup> And all the congregation of them that were come again out of the captivity made booths, and sat under the booths: for since the days of Jeshua the son of Nun unto that day had not the children of Israel done so. And there was very great gladness.
 
@@ -600,9 +600,9 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - unto that day: Until that day, at that time, this time in Persia. What's that tell you? That Israel was not keeping Tabernacles properly after Joshua. They kept the feast, but not properly. So that shows that the understanding was forgotten, then remembered and implemented over time. Likewise among us, IUIC, we kept Tabernacles in our house, we kept it in our homes and so forth, going to put a sheet up there, whatever. We should dwell out in the wilderness. Understanding begins to evolve. The Lord begins to maintain our cause and grant us understanding on how to do things the right way. They kept the Feast of booths properly in the tents. Even while in their captivity they kept the feast, when the temple was standing again, yet again, after the Babylonians destroyed it.
 
 
-*[[1:31:11](https://www.youtube.com/watch?v=GtESVXuqad8&t=5471s)]* So what happened to the temple after this? Persia, the Greeks. Greeks rose up and did something.
+*[[1:31:16](https://www.youtube.com/watch?v=GtESVXuqad8&t=5476s)]* So what happened to the temple after this? Persia, the Greeks. Greeks rose up and did something.
 
-**[Daniel 8:11-14](/bible/daniel/8#v11)**  *[[1:31:27](https://www.youtube.com/watch?v=GtESVXuqad8&t=5487s)]*
+**[Daniel 8:11-14](/bible/daniel/8#v11)**  *[[1:31:30](https://www.youtube.com/watch?v=GtESVXuqad8&t=5490s)]*
 
 > <sup>[11](/bible/daniel/8#v11)</sup> Yea, he magnified himself even to the prince of the host, and by him the daily sacrifice was taken away, and the place of his sanctuary was cast down.
 
@@ -631,7 +631,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - then shall the: It'll be cleansed yet again.
 
 
-**[Daniel 12:11-12](/bible/daniel/12#v11)**  *[[1:32:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=5577s)]*
+**[Daniel 12:11-12](/bible/daniel/12#v11)**  *[[1:33:07](https://www.youtube.com/watch?v=GtESVXuqad8&t=5587s)]*
 
 > <sup>[11](/bible/daniel/12#v11)</sup> And from the time that the daily sacrifice shall be taken away, and the abomination that maketh desolate set up, there shall be a thousand two hundred and ninety days.
 >
@@ -640,56 +640,56 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - Blessed is he: From, I believe, 171 to 165 BC. 164, I believe, it's when it was retaken.
 
 
-**[1 Maccabees 4:36](/bible/1-maccabees/4#v36)**  *[[1:33:57](https://www.youtube.com/watch?v=GtESVXuqad8&t=5637s)]*
+**[1 Maccabees 4:36](/bible/1-maccabees/4#v36)**  *[[1:34:02](https://www.youtube.com/watch?v=GtESVXuqad8&t=5642s)]*
 
 > <sup>[36](/bible/1-maccabees/4#v36)</sup> Then said Judas and his brethren, Behold, our enemies are discomfited: let us go up to cleanse and dedicate the sanctuary.
 
 - let us go: The brothers, the Levi brothers, the Hasmonean family, the Maccabees, were able to conquer the Greeks and take back the temple that was prophesied to be defiled and overthrown by the Greeks in Daniel's vision, going back to Daniel chapter eight and Daniel chapter 12.
 
 
-**[1 Maccabees 4:50](/bible/1-maccabees/4#v50)**  *[[1:36:56](https://www.youtube.com/watch?v=GtESVXuqad8&t=5816s)]*
+**[1 Maccabees 4:50](/bible/1-maccabees/4#v50)**  *[[1:36:48](https://www.youtube.com/watch?v=GtESVXuqad8&t=5808s)]*
 
 > <sup>[50](/bible/1-maccabees/4#v50)</sup> And upon the altar they burned incense, and the lamps that were upon the candlestick they lighted, that they might give light in the temple.
 
 - and the lamps: What was that? They had eight days and nonsense like that, like eight candles, whatever. It's nonsense.
 
 
-**[1 Maccabees 4:54](/bible/1-maccabees/4#v54)**  *[[1:37:19](https://www.youtube.com/watch?v=GtESVXuqad8&t=5839s)]*
+**[1 Maccabees 4:54](/bible/1-maccabees/4#v54)**  *[[1:37:40](https://www.youtube.com/watch?v=GtESVXuqad8&t=5860s)]*
 
 > <sup>[54](/bible/1-maccabees/4#v54)</sup> Look, at what time and what day the heathen had profaned it, even in that was it dedicated with songs, and citherns, and harps, and cymbals.
 
 - Look, at what: It was cleansed the same time, same way. The Greeks came and set the abomination of desolation; they were able to cleanse at the same time frame, the same month. It was dedicated, like David did earlier, like Solomon did, it was dedicated.
 
 
-**[1 Maccabees 4:56](/bible/1-maccabees/4#v56)**  *[[1:37:19](https://www.youtube.com/watch?v=GtESVXuqad8&t=5839s)]*
+**[1 Maccabees 4:56](/bible/1-maccabees/4#v56)**  *[[1:38:21](https://www.youtube.com/watch?v=GtESVXuqad8&t=5901s)]*
 
 > <sup>[56](/bible/1-maccabees/4#v56)</sup> And so they kept the dedication of the altar eight days, and offered burnt offerings with gladness, and sacrificed the sacrifice of deliverance and praise.
 
 - And so they: Why? Because that's what Solomon did before. That's what they always did the temple.
 
 
-**[1 Maccabees 4:59](/bible/1-maccabees/4#v59)**  *[[1:38:58](https://www.youtube.com/watch?v=GtESVXuqad8&t=5938s)]*
+**[1 Maccabees 4:59](/bible/1-maccabees/4#v59)**  *[[1:39:00](https://www.youtube.com/watch?v=GtESVXuqad8&t=5940s)]*
 
 > <sup>[59](/bible/1-maccabees/4#v59)</sup> Moreover Judas and his brethren with the whole congregation of Israel ordained, that the days of the dedication of the altar should be kept in their season from year to year by the space of eight days, from the five and twentieth day of the month Casleu, with mirth and gladness.
 
 - should be kept: This dedication should be kept in the winter. That's what he's saying. That's what was cleansed.
 
 
-**[2 Maccabees 1:1](/bible/2-maccabees/1#v1)**  *[[1:39:41](https://www.youtube.com/watch?v=GtESVXuqad8&t=5981s)]*
+**[2 Maccabees 1:1](/bible/2-maccabees/1#v1)**  *[[1:39:48](https://www.youtube.com/watch?v=GtESVXuqad8&t=5988s)]*
 
 > <sup>[1](/bible/2-maccabees/1#v1)</sup> The brethren, the Jews that be at Jerusalem and in the land of Judea, wish unto the brethren, the Jews that are throughout Egypt, health and peace:
 
 - wish unto the: So the Jews that were in Jerusalem wrote to the Jews that were living in Egypt.
 
 
-**[2 Maccabees 1:9](/bible/2-maccabees/1#v9)**  *[[1:40:14](https://www.youtube.com/watch?v=GtESVXuqad8&t=6014s)]*
+**[2 Maccabees 1:9](/bible/2-maccabees/1#v9)**  *[[1:40:18](https://www.youtube.com/watch?v=GtESVXuqad8&t=6018s)]*
 
 > <sup>[9](/bible/2-maccabees/1#v9)</sup> And now see that ye keep the feast of tabernacles in the month Casleu.
 
 - And now see: Winter time. Why are they saying that? They go hand in hand. Dedicating the temple is the Tabernacle, dedicated the Lord's Tabernacle in the winter, going back to the Maccabees' success in cleansing the temple in the month Casleu. That's the ninth month.
 
 
-**[2 Maccabees 1:18](/bible/2-maccabees/1#v18)**  *[[1:40:50](https://www.youtube.com/watch?v=GtESVXuqad8&t=6050s)]*
+**[2 Maccabees 1:18](/bible/2-maccabees/1#v18)**  *[[1:40:56](https://www.youtube.com/watch?v=GtESVXuqad8&t=6056s)]*
 
 > <sup>[18](/bible/2-maccabees/1#v18)</sup> Therefore whereas we are now purposed to keep the purification of the temple upon the five and twentieth day of the month Casleu, we thought it necessary to certify you thereof, that ye also might keep it, as the feast of the tabernacles, and of the fire, which was given us when Neemias offered sacrifice, after that he had builded the temple and the altar.
 
@@ -700,7 +700,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - when Neemias offered: See, when Nehemiah helped renew the temple, the temple walls, that's what he's basing it on.
 
 
-**[John 7:1-2](/bible/john/7#v1)**  *[[1:42:08](https://www.youtube.com/watch?v=GtESVXuqad8&t=6128s)]*
+**[John 7:1-2](/bible/john/7#v1)**  *[[1:42:12](https://www.youtube.com/watch?v=GtESVXuqad8&t=6132s)]*
 
 > <sup>[1](/bible/john/7#v1)</sup> After these things Jesus walked in Galilee: for he would not walk in Jewry, because the Jews sought to kill him.
 >
@@ -709,7 +709,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - Now the Jews: So the Jews kept Tabernacles, the Lord kept Tabernacles.
 
 
-**[John 10:22-23](/bible/john/10#v22)**  *[[1:42:35](https://www.youtube.com/watch?v=GtESVXuqad8&t=6155s)]*
+**[John 10:22-23](/bible/john/10#v22)**  *[[1:42:41](https://www.youtube.com/watch?v=GtESVXuqad8&t=6161s)]*
 
 > <sup>[22](/bible/john/10#v22)</sup> And it was at Jerusalem the feast of the dedication, and it was winter.
 
@@ -722,7 +722,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - And Jesus walked: Remember that, Solomon's porch. So the Apocrypha is not valid, but somehow Christ have dedication? Why did Christ keep these dedication in the wintertime? Because he was honoring the Maccabees like everybody else was at that time, because the Maccabees is part of the Bible.
 
 
-**[Zechariah 14:12-13](/bible/zechariah/14#v12)**  *[[1:43:59](https://www.youtube.com/watch?v=GtESVXuqad8&t=6239s)]*
+**[Zechariah 14:12-13](/bible/zechariah/14#v12)**  *[[1:44:03](https://www.youtube.com/watch?v=GtESVXuqad8&t=6243s)]*
 
 > <sup>[12](/bible/zechariah/14#v12)</sup> And this shall be the plague wherewith the Lord will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
 
@@ -733,7 +733,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - a great tumult: Them is the nations. The great tumult that God will cause, that goes back to Isaiah, about the tumultuous noise.
 
 
-**[Isaiah 13:4](/bible/isaiah/13#v4)**  *[[1:45:08](https://www.youtube.com/watch?v=GtESVXuqad8&t=6308s)]*
+**[Isaiah 13:4](/bible/isaiah/13#v4)**  *[[1:45:11](https://www.youtube.com/watch?v=GtESVXuqad8&t=6311s)]*
 
 > <sup>[4](/bible/isaiah/13#v4)</sup> The noise of a multitude in the mountains, like as of a great people; a tumultuous noise of the kingdoms of nations gathered together: the Lord of hosts mustereth the host of the battle.
 
@@ -742,7 +742,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - the Lord of: The Lord of hosts is the instigator. He's behind the World War III taking place. He's behind Ukraine, he's behind these things.
 
 
-**[Zechariah 14:14](/bible/zechariah/14#v14)**  *[[1:45:45](https://www.youtube.com/watch?v=GtESVXuqad8&t=6345s)]*
+**[Zechariah 14:14](/bible/zechariah/14#v14)**  *[[1:46:07](https://www.youtube.com/watch?v=GtESVXuqad8&t=6367s)]*
 
 > <sup>[14](/bible/zechariah/14#v14)</sup> And Judah also shall fight at Jerusalem; and the wealth of all the heathen round about shall be gathered together, gold, and silver, and apparel, in great abundance.
 
@@ -753,7 +753,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - gold, and silver: That's what David was gathering for the temple.
 
 
-**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[1:45:45](https://www.youtube.com/watch?v=GtESVXuqad8&t=6345s)]*
+**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[1:47:15](https://www.youtube.com/watch?v=GtESVXuqad8&t=6435s)]*
 
 > <sup>[16](/bible/zechariah/14#v16)</sup> And it shall come to pass, that every one that is left of all the nations which came against Jerusalem shall even go up from year to year to worship the King, the Lord of hosts, and to keep the feast of tabernacles.
 
@@ -776,7 +776,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 - This shall be: All nations. This is their consequence for not keeping Tabernacles. They're going to try it and get destroyed.
 
 
-**[Zechariah 14:21](/bible/zechariah/14#v21)**  *[[1:45:45](https://www.youtube.com/watch?v=GtESVXuqad8&t=6345s)]*
+**[Zechariah 14:21](/bible/zechariah/14#v21)**  *[[1:47:15](https://www.youtube.com/watch?v=GtESVXuqad8&t=6435s)]*
 
 > <sup>[21](/bible/zechariah/14#v21)</sup> Yea, every pot in Jerusalem and in Judah shall be holiness unto the Lord of hosts: and all they that sacrifice shall come and take of them, and seethe therein: and in that day there shall be no more the Canaanite in the house of the Lord of hosts.
 
@@ -787,7 +787,7 @@ Reading from Definition of dovetailing  *[[1:06:57](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[1:49:35](https://www.youtube.com/watch?v=GtESVXuqad8&t=6575s)]* So with that, hope you guys enjoyed the class. Shalom.
+*[[1:49:37](https://www.youtube.com/watch?v=GtESVXuqad8&t=6577s)]* So with that, hope you guys enjoyed the class. Shalom.
 
 ---
 

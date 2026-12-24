@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "leadership", "money
 
 ## Introduction
 
-*[[19:46](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1186s)]* Shalom, shalom, happy Sabbath, Israel. How you all doing? Hope you're all doing fine. So Israel, understand that we are living in the last days. So bad things is coming to this earth, and you all pay attention. No, this is one thing you all can't dispute: when it comes to these prophecies, the things we're bringing out, they coming to pass. We've been prophesying up all these things years before they come to pass, and the things that happen in the past, we are able to go into the scriptures and bring out history. You can't dispute the history or the prophecies, because prophecies, once it come to pass, it become history. So let me get into the topic. Let me tell you brothers and sisters: everybody is not leaders. You got real leaders that is set up by God, and then you got hirelings.
+*[[20:04](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1204s)]* Shalom, shalom, happy Sabbath, Israel. How you all doing? Hope you're all doing fine. So Israel, understand that we are living in the last days. So bad things is coming to this earth, and you all pay attention. No, this is one thing you all can't dispute: when it comes to these prophecies, the things we're bringing out, they coming to pass. We've been prophesying up all these things years before they come to pass, and the things that happen in the past, we are able to go into the scriptures and bring out history. You can't dispute the history or the prophecies, because prophecies, once it come to pass, it become history. So let me get into the topic. Let me tell you brothers and sisters: everybody is not leaders. You got real leaders that is set up by God, and then you got hirelings.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1605s)]*
+Reading from Definition of hireling (on screen)  *[[27:36](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1656s)]*
 
 > A person employed to undertake menial work. A person who works purely for material reward.
 
@@ -34,7 +34,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 </div>
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[28:53](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1733s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[29:37](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1777s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -45,9 +45,9 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - Which shall feed you with knowledge and understanding: And that pastor or teacher or prophet, he's going to feed you with knowledge and understanding. But does the pastors teach that in the Christian cult? They don't teach you knowledge and understanding in the Christian cult. What they teach you to do is jump up and act crazy and shake. They teach you foolishness in the Christian cult. All of us was up inside here, and we know the garbage that they teach us.
 
 
-*[[32:57](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1977s)]* We got to stop calling that Christianity that people follow today. We gotta call it for what it is. That's the real cult. That came about in the Renaissance. It was set up by Pope Alexander the Sixth, Rome, that white image. Cesare Borgia, his son, they set him up as the Christ. Christianity is a bloody murderous religion. The most bloodiest religion on this planet earth is Christianity, and you got black people running around talking about in the blood of Jesus. This Christianity was built on blood and murder of the slaves, and that was forced on us. So we gotta call Christianity for what it is. It's a cult. They trying to put that name on us; we switching it back on them, because they are the real cult.
+*[[32:50](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=1970s)]* We got to stop calling that Christianity that people follow today. We gotta call it for what it is. That's the real cult. That came about in the Renaissance. It was set up by Pope Alexander the Sixth, Rome, that white image. Cesare Borgia, his son, they set him up as the Christ. Christianity is a bloody murderous religion. The most bloodiest religion on this planet earth is Christianity, and you got black people running around talking about in the blood of Jesus. This Christianity was built on blood and murder of the slaves, and that was forced on us. So we gotta call Christianity for what it is. It's a cult. They trying to put that name on us; we switching it back on them, because they are the real cult.
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[36:13](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=2173s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[36:49](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=2209s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -56,7 +56,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - Which shall feed you with knowledge and understanding: So we're going to feed you with knowledge and understanding, man. We don't give a crap about your money. Get your mind right, get your spirit right. That's what we want you to do, and that's when change gonna come about.
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[38:50](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=2330s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[39:18](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=2358s)]*
 
 > <sup>[7](/bible/malachi/2#v7)</sup> For the priest’s lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the Lord of hosts.
 
@@ -69,7 +69,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - For he is the messenger of the Lord of hosts: You got some evil priests, don't get me wrong, that's different. I'm talking about you just murmuring and speaking evil against leaders.
 
 
-**[Deuteronomy 16:19](/bible/deuteronomy/16#v19)**  *[[46:53](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=2813s)]*
+**[Deuteronomy 16:19](/bible/deuteronomy/16#v19)**  *[[47:59](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=2879s)]*
 
 > <sup>[19](/bible/deuteronomy/16#v19)</sup> Thou shalt not wrest judgment; thou shalt not respect persons, neither take a gift: for a gift doth blind the eyes of the wise, and pervert the words of the righteous.
 
@@ -78,7 +78,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - Neither take a gift: for a gift doth blind the eyes of the wise: So the scripture says, this is for the leaders, don't take gifts. Some of you leaders, you all take gifts and it blind you. You cannot be like that. People come, they love you: I love you, brother, you a great teacher. They give you a gift or something like that, and all of a sudden you are blind to whatever that person is doing.
 
 
-**[John 21:15-17](/bible/john/21#v15)**  *[[50:39](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=3039s)]*
+**[John 21:15-17](/bible/john/21#v15)**  *[[51:22](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=3082s)]*
 
 > <sup>[15](/bible/john/21#v15)</sup> So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs.
 
@@ -105,7 +105,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - Jesus saith unto him, Feed my sheep: Feed my sheep with what? With knowledge and understanding. Feed them if you love me.
 
 
-**[1 Peter 5:2](/bible/1-peter/5#v2)**  *[[54:47](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=3287s)]*
+**[1 Peter 5:2](/bible/1-peter/5#v2)**  *[[55:38](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=3338s)]*
 
 > <sup>[2](/bible/1-peter/5#v2)</sup> Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;
 
@@ -118,9 +118,9 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - Taking the oversight thereof: As a leader, people going get you on your nerves. You can't be emotional. You gotta take the oversight. People gonna make mistakes. Also people gonna say things to offend you. As a leader you gotta have thick skin.
 
 
-*[[1:05:40](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=3940s)]* When I just came into the truth as a young man, Bishop used to stay blasting me. Back then he could have focused on us. It's not like today, we got thousands of people. So one thing I learned when you're in this truth: you got to have thick skin. What I mean by thick skin, I mean by you got to be able to take correction, number one. I'm not baby none of you brothers. We men here. I'm going to talk to you a certain way, and it's not to disrespect you or none of that. Bro, you doing some dumb crap, I'm going to talk to you, I'm going to let you know, and I'm going to insult you. You're doing some evil dumb stuff. That's just what it is. Is to weed out the real from the fake.
+*[[1:05:34](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=3934s)]* When I just came into the truth as a young man, Bishop used to stay blasting me. Back then he could have focused on us. It's not like today, we got thousands of people. So one thing I learned when you're in this truth: you got to have thick skin. What I mean by thick skin, I mean by you got to be able to take correction, number one. I'm not baby none of you brothers. We men here. I'm going to talk to you a certain way, and it's not to disrespect you or none of that. Bro, you doing some dumb crap, I'm going to talk to you, I'm going to let you know, and I'm going to insult you. You're doing some evil dumb stuff. That's just what it is. Is to weed out the real from the fake.
 
-**[1 Peter 5:2](/bible/1-peter/5#v2)**  *[[1:08:40](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=4120s)]*
+**[1 Peter 5:2](/bible/1-peter/5#v2)**  *[[1:08:43](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=4123s)]*
 
 > <sup>[2](/bible/1-peter/5#v2)</sup> Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;
 
@@ -137,9 +137,9 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - Not for filthy lucre: Some people, they only teach for money. Let me tell you all something: this world coming to an end. And you're going to find a fake leader. Fake leader, what are you talking about, getting rich and all of that stuff? No, man. People dying from the coronavirus, this world coming to an end, and you talking about getting rich quick scheme. You teaching that prosperity stuff, but you're doing it in another way. You're doing it in a Tai Lopez way. It's all a charade. I don't give a crap about this world, man. Don't get me wrong, you gotta work, you gotta get a job and take care of your family. But don't hold on to nothing in this world, man. In this world we just pilgrim. We were just brought here for a mission, and that's until the Lord take us away.
 
 
-*[[1:18:21](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=4701s)]* Let me tell you brother something: you must build your wife up to be strong in this truth. Your wife cannot be in la la land, because I'm telling you all, things is going to get bad on this earth. And if your wife is stupid and in la la land, and in America, and she thinking like American housewives and independent and all of that crap, listen, man, your house going to be destroyed. That's why you got to build your wife mind up. You brothers got to make sure you program your wives for what's coming. I tell you all, this war coming, and the war is not just against us men. You sisters, the war is coming for you all too. They killed Peter and his wife right next to him. Brothers, don't be married to no dumb woman that they just want to live nice in this world. Your wife mind must be like your mind.
+*[[1:17:16](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=4636s)]* Let me tell you brother something: you must build your wife up to be strong in this truth. Your wife cannot be in la la land, because I'm telling you all, things is going to get bad on this earth. And if your wife is stupid and in la la land, and in America, and she thinking like American housewives and independent and all of that crap, listen, man, your house going to be destroyed. That's why you got to build your wife mind up. You brothers got to make sure you program your wives for what's coming. I tell you all, this war coming, and the war is not just against us men. You sisters, the war is coming for you all too. They killed Peter and his wife right next to him. Brothers, don't be married to no dumb woman that they just want to live nice in this world. Your wife mind must be like your mind.
 
-**[1 Peter 3:6](/bible/1-peter/3#v6)**  *[[1:22:56](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=4976s)]*
+**[1 Peter 3:6](/bible/1-peter/3#v6)**  *[[1:23:18](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=4998s)]*
 
 > <sup>[6](/bible/1-peter/3#v6)</sup> Even as Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement.
 
@@ -150,7 +150,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - With any amazement: Amazement like, wow, why is this happening? Why is my husband getting put in prison? Why everybody hate the Israelites? They hated Christ, they gonna hate you. So sisters must understand why bad things is happening, so they're not gonna be amazed and afraid when these bad things happen.
 
 
-**[1 Peter 5:2-3](/bible/1-peter/5#v2)**  *[[1:26:34](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=5194s)]*
+**[1 Peter 5:2-3](/bible/1-peter/5#v2)**  *[[1:26:48](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=5208s)]*
 
 > <sup>[2](/bible/1-peter/5#v2)</sup> Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;
 
@@ -165,7 +165,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 - Neither as being lords over God's heritage: Stop being lords over the Lord heritage. Give them the laws and let them make their decision. That's it. No, you all make your own decision, man, straight up. Whatever decision you make will affect you. That's why the scripture says every man got to work out his own soul salvation.
 
 
-**[John 10:1](/bible/john/10#v1)**  *[[1:31:59](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=5519s)]*
+**[John 10:1](/bible/john/10#v1)**  *[[1:32:59](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=5579s)]*
 
 > <sup>[1](/bible/john/10#v1)</sup> Verily, verily, I say unto you, He that entereth not by the door into the sheepfold, but climbeth up some other way, the same is a thief and a robber.
 
@@ -194,9 +194,9 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
     So Christ said, I am the way, the truth, and the life. So that way that we gotta climb to go into that sheepfold is through Christ. You can't climb no other way. You can't climb being an Old Testament Israelite. So you can't go to the Father unless you go through Christ.
 
 
-*[[1:39:05](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=5945s)]* So my point is this: when I'm teaching, I'm gonna use Christ or Jesus all the time. When I say Christ, they know who I'm talking about. They know I'm talking about the savior in the scriptures. If I use another word that the people do not understand, then it don't edify nobody. The scripture talk about that: if you speak in another tongue, you got to give the understanding.
+*[[1:39:14](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=5954s)]* So my point is this: when I'm teaching, I'm gonna use Christ or Jesus all the time. When I say Christ, they know who I'm talking about. They know I'm talking about the savior in the scriptures. If I use another word that the people do not understand, then it don't edify nobody. The scripture talk about that: if you speak in another tongue, you got to give the understanding.
 
-**[John 10:1-3](/bible/john/10#v1)**  *[[1:40:54](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6054s)]*
+**[John 10:1-3](/bible/john/10#v1)**  *[[1:40:42](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6042s)]*
 
 > <sup>[1](/bible/john/10#v1)</sup> Verily, verily, I say unto you, He that entereth not by the door into the sheepfold, but climbeth up some other way, the same is a thief and a robber.
 
@@ -221,7 +221,7 @@ Reading from Definition of hireling (on screen)  *[[26:45](https://www.youtube.c
 
 <div class="reading">
 
-Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6210s)]*
+Reading from Definition of porter (on screen)  *[[1:43:50](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6230s)]*
 
 > A person employed to carry luggage and other loads, especially in a railroad station, airport or hotel.
 
@@ -234,7 +234,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 </div>
 
 
-**[John 10:2-3](/bible/john/10#v2)**  *[[1:45:15](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6315s)]*
+**[John 10:2-3](/bible/john/10#v2)**  *[[1:47:01](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6421s)]*
 
 > <sup>[2](/bible/john/10#v2)</sup> But he that entereth in by the door is the shepherd of the sheep.
 >
@@ -257,7 +257,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - And the sheep hear his voice: The sheep is not going to hear anybody's voice.
 
 
-**[Mark 13:34-37](/bible/mark/13#v34)**  *[[1:47:12](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6432s)]*
+**[Mark 13:34-37](/bible/mark/13#v34)**  *[[1:48:09](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6489s)]*
 
 > <sup>[34](/bible/mark/13#v34)</sup> For the Son of man is as a man taking a far journey, who left his house, and gave authority to his servants, and to every man his work, and commanded the porter to watch.
 
@@ -278,7 +278,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - And what I say unto you I say unto all, Watch: You have to be always watching, the watchmen. That's what the Bible talks about. You're always watching, making sure that the flock is all right, look at the oncoming danger. My job is to warn you all as a porter. Sisters, this is coming. Make sure you are rooted. Nobody can pull you out of this. Make sure you are ready for what's coming, so you may be able to endure, because things will get bad in the future. Many are called, few are chosen.
 
 
-**[John 10:3](/bible/john/10#v3)**  *[[1:50:58](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6658s)]*
+**[John 10:3](/bible/john/10#v3)**  *[[1:51:42](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6702s)]*
 
 > <sup>[3](/bible/john/10#v3)</sup> To him the porter openeth; and the sheep hear his voice: and he calleth his own sheep by name, and leadeth them out.
 
@@ -303,7 +303,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
     So that's our surname, Israel. The Bible is letting us know, when we coming back to our nationality in the last days, after we are shedding all of this Babylonian names that was put on us, all these pagan names and slave master names, we're going to come back to our true surname, which God gave us, which is Israel.
 
 
-**[John 10:3-4](/bible/john/10#v3)**  *[[1:56:11](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=6971s)]*
+**[John 10:3-4](/bible/john/10#v3)**  *[[1:56:40](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7000s)]*
 
 > <sup>[3](/bible/john/10#v3)</sup> To him the porter openeth; and the sheep hear his voice: and he calleth his own sheep by name, and leadeth them out.
 
@@ -316,18 +316,18 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - And the sheep follow him: So people is going to follow Christ and Christ's disciples. If the true spirit of Christ is dwelling in you and in your congregation, the people is going to follow you. The people ain't hearing their voice because the spirit of Christ is not there. Christ is not speaking through you. And then what you all do? You all get mad at us and call us all kind of different names.
 
 
-*[[2:00:48](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7248s)]* Some people gonna say, yo, that was Paul advice. Yo, listen, Paul went to the third heavens. Yes, Paul gave advice, but the advice he was given was through the spirit of the Lord. So the elect is not going to hear your voice. Guess who gonna hear your voice? People having itching ears. So brothers that have itching ears, that not following after Christ, they gonna follow you in your foolishness. The Lord going to choose your delusion. Because it's much harder to control yourself than to fall in. Some dudes say, yo, these dudes in IUIC weak. Imagine the strength it take for you not to go commit adultery. It takes strength to say no: get behind me, Satan. It takes strength to control yourself as a man. Scripture tell you one wife, and you say, okay, I'm gonna control that thing. You married to that one woman, she get you on your damn nerves, and you still working with her and making things work and fixing the problem: it take much strength. And guess what, that's why these congregation that pushed them things, they gonna go to but a certain level, because the scripture says his sheep hear his voice.
+*[[2:00:52](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7252s)]* Some people gonna say, yo, that was Paul advice. Yo, listen, Paul went to the third heavens. Yes, Paul gave advice, but the advice he was given was through the spirit of the Lord. So the elect is not going to hear your voice. Guess who gonna hear your voice? People having itching ears. So brothers that have itching ears, that not following after Christ, they gonna follow you in your foolishness. The Lord going to choose your delusion. Because it's much harder to control yourself than to fall in. Some dudes say, yo, these dudes in IUIC weak. Imagine the strength it take for you not to go commit adultery. It takes strength to say no: get behind me, Satan. It takes strength to control yourself as a man. Scripture tell you one wife, and you say, okay, I'm gonna control that thing. You married to that one woman, she get you on your damn nerves, and you still working with her and making things work and fixing the problem: it take much strength. And guess what, that's why these congregation that pushed them things, they gonna go to but a certain level, because the scripture says his sheep hear his voice.
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[2:05:55](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7555s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[2:06:35](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7595s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
 - These are they which were not defiled with women: When it says woman, it's going into sin, number one, meaning you not gonna be caught up with the philosophies of this world. And it literally mean woman too. Those of you brothers that got you a woman controlling you, manipulating you, the Jezebel woman, you following behind her: you are defiled with woman. A man of God, 144, we ain't gonna allow no woman to defile us. You don't want to get into no argument with your wife. She do some dumb stuff. You say, yo, if I check her tonight, I ain't getting none, because I already know she gonna hold it back for me, so I can't correct her.
 
 
-*[[2:07:37](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7657s)]* Now it's a different thing. We ain't playing no games with you sisters, man. This is the new order. You sisters, you hold back sex from your husband. Brothers, don't be afraid. When you read the scriptures, the scripture says what gonna happen if she hold it back from you: Satan go and intervene in the marriage. Sister, this is good for you sisters: if you holding back sex from your husband, your husband commit adultery, we kicking both of you all up over here. Is that sister breaking God laws? Yes. It's called fraud.
+*[[2:07:48](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7668s)]* Now it's a different thing. We ain't playing no games with you sisters, man. This is the new order. You sisters, you hold back sex from your husband. Brothers, don't be afraid. When you read the scriptures, the scripture says what gonna happen if she hold it back from you: Satan go and intervene in the marriage. Sister, this is good for you sisters: if you holding back sex from your husband, your husband commit adultery, we kicking both of you all up over here. Is that sister breaking God laws? Yes. It's called fraud.
 
-**[Sirach 26:26](/bible/sirach/26#v26)**  *[[2:10:23](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7823s)]*
+**[Sirach 26:26](/bible/sirach/26#v26)**  *[[2:11:06](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7866s)]*
 
 > <sup>[26](/bible/sirach/26#v26)</sup> A woman that honoureth her husband shall be judged wise of all; but she that dishonoureth him in her pride shall be counted ungodly of all.
 
@@ -341,7 +341,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - But the foolish plucketh it down with her hands: She gonna destroy her marriage. How? I'm mad at you, I ain't giving you none. As I tell you, brothers, your wife is doing that to you, we're going to start putting these sisters on blast. I don't care which one of you sisters mad. The righteous sisters will understand. You Jezebels, you're going to be online right now and saying, yo, that is off, that evil for saying that.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[2:13:15](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=7995s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[2:13:48](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8028s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -352,7 +352,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - These are they which follow the Lamb whithersoever he goeth: So these are they that follow the Lamb, meaning they follow Christ. Christ said do this, they're gonna do it. Whatever the Bible says to do, these men gonna do it. That's why I said I ain't questioning Paul. Even though it is advice, I'm going to follow it. Some people might say that just advice. No, the spirit of Christ was dealing with him, and the spirit of Christ had him put certain things in place.
 
 
-**[John 10:4-5](/bible/john/10#v4)**  *[[2:14:52](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8092s)]*
+**[John 10:4-5](/bible/john/10#v4)**  *[[2:15:18](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8118s)]*
 
 > <sup>[4](/bible/john/10#v4)</sup> And when he putteth forth his own sheep, he goeth before them, and the sheep follow him: for they know his voice.
 
@@ -377,7 +377,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - For they know not the voice of strangers: The people is not going to follow the strangers. Everybody don't have the spirit of Christ in them. The spirit of Christ will dwell in you, and when you teach, people gonna hear you. The elect is gonna hear you. But it's not really you they're hearing. Is the spirit that's in you, which is the spirit of Christ. That is the spirit of Christ in you gonna be waking these people up.
 
 
-**[John 10:6-9](/bible/john/10#v6)**  *[[2:19:27](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8367s)]*
+**[John 10:6-9](/bible/john/10#v6)**  *[[2:19:53](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8393s)]*
 
 > <sup>[6](/bible/john/10#v6)</sup> This parable spake Jesus unto them: but they understood not what things they were which he spake unto them.
 
@@ -400,7 +400,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - All that ever came before me are thieves and robbers: The thieves and the robbers is talking about these leaders that's set up amongst us, that they just do it for money. And I'm going to show you all that there is leaders that set up in the black community, in our community. They are set up just to make money off of us.
 
 
-**[John 10:10](/bible/john/10#v10)**  *[[2:21:54](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8514s)]*
+**[John 10:10](/bible/john/10#v10)**  *[[2:22:14](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8534s)]*
 
 > <sup>[10](/bible/john/10#v10)</sup> The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.
 
@@ -423,7 +423,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
     So we understand the thief is Esau. Esau have stolen Christ's identity. He has stolen our nationality. And he have set up a new religion that is trying to make us go into the sheepfold another way, not as Israel, but as Seventh-day Adventists, or Pentecostal, or Roman Catholic. That's not the way Christ said to enter in, man. Christ said you gotta enter in, that's Israel. You gotta know who you are, because he said, I called you by name.
 
 
-**[John 10:10-11](/bible/john/10#v10)**  *[[2:27:04](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8824s)]*
+**[John 10:10-11](/bible/john/10#v10)**  *[[2:27:08](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8828s)]*
 
 > <sup>[10](/bible/john/10#v10)</sup> The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.
 
@@ -442,7 +442,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 
 *[[2:29:39](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=8979s)]* **In The News: Malcolm X, in the clip: "I tell you, I'm a man who believed that I died 20 years ago, and I live like a man who's dead already. I have no fear whatsoever of anybody or anything."** — Yo, brothers, that's heavy. What he's saying there is what the Bible say: he that loses his life for my name's sake shall gain it. We've been bringing it out to you all on a low level, but we see what's coming. We gotta warn you all: a leader will give his life for his people. And these men didn't even know the truth: Malcolm X, Martin Luther King, Marcus Garvey, Fred Hampton. And you saw what happened to these men. They gave their life for their people.
 
-**[John 10:11-12](/bible/john/10#v11)**  *[[2:31:35](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9095s)]*
+**[John 10:11-12](/bible/john/10#v11)**  *[[2:32:27](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9147s)]*
 
 > <sup>[11](/bible/john/10#v11)</sup> I am the good shepherd: the good shepherd giveth his life for the sheep.
 
@@ -455,7 +455,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - But he that is an hireling, and not the shepherd: You getting paid, so that's why you're here. You ain't doing this because you love the brothers. IUIC got a lot of members, I could be a leader there, let me go there, I'm a leader and I'm making money. You leaders that's thief, you want to steal money, you picking up the offerings and you put in a hundred to the side each Saturday for yourself: you a damn thief, and you doing that, you going to jail.
 
 
-**[John 12:4-6](/bible/john/12#v4)**  *[[2:34:14](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9254s)]*
+**[John 12:4-6](/bible/john/12#v4)**  *[[2:34:58](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9298s)]*
 
 > <sup>[4](/bible/john/12#v4)</sup> Then saith one of his disciples, Judas Iscariot, Simon’s son, which should betray him,
 
@@ -472,7 +472,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - But because he was a thief, and had the bag: He was a thief. So Judas was walking with Christ, and that dude was a thief, man. He was still taking a little money to the side. And he was a treasurer. He carried the bag with the money. Some of you brothers in IUIC, we set you all up as treasurers, and you are stealing money. You're gonna go to jail, because that's the people money. You're a damn thief, and you a damn Judas. Judas had that same spirit. He was covetous, and he was a treasurer, hauling all the money and stuff people was given to Christ. Christ gave him chance to repent and fix it, but he never fix it. We don't roll like that in IUIC. If you need help, say you need help, and it's gonna be given to you.
 
 
-**[John 10:12](/bible/john/10#v12)**  *[[2:38:48](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9528s)]*
+**[John 10:12](/bible/john/10#v12)**  *[[2:39:01](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9541s)]*
 
 > <sup>[12](/bible/john/10#v12)</sup> But he that is an hireling, and not the shepherd, whose own the sheep are not, seeth the wolf coming, and leaveth the sheep, and fleeth: and the wolf catcheth them, and scattereth the sheep.
 
@@ -487,7 +487,7 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - And the wolf catcheth them, and scattereth the sheep: So the wolf catched them and scattered the sheep. We had couple leaders amongst us that left the sheep, abandoned the sheep. We got leaders among us that rose up and started heresies, and a lot of the sheep follow behind them heresies, left up out of here behind them leaders. And the people that left behind them leaders, they are scattered and they are destroyed. Ninety percent of the people that left because of them, they went back into the world. These people didn't care about the flock.
 
 
-**[Acts 20:29-30](/bible/acts/20#v29)**  *[[2:43:30](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9810s)]*
+**[Acts 20:29-30](/bible/acts/20#v29)**  *[[2:44:03](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9843s)]*
 
 > <sup>[29](/bible/acts/20#v29)</sup> For I know this, that after my departing shall grievous wolves enter in among you, not sparing the flock.
 
@@ -502,13 +502,13 @@ Reading from Definition of porter (on screen)  *[[1:43:30](https://www.youtube.c
 - To draw away disciples after them: My job is to warn you all. You all make your own decision, man.
 
 
-*[[2:45:27](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9927s)]* **In The News: A news report: "The Reverend Al Sharpton is denying reports that he was an FBI informant."** — Al Sharpton is one of the number one so-called leaders in the black community. He's the one that everybody run to, something bad happened, but he does not feed our people with knowledge and understanding. So he was an informer. He was working with the feds. This is what Esau does. Esau go into your past and they pull up your record and they try using it against you. Don't let nobody use your past against you. You brothers and sisters understand that: you repent, that's it.
+*[[2:46:18](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=9978s)]* **In The News: A news report: "The Reverend Al Sharpton is denying reports that he was an FBI informant."** — Al Sharpton is one of the number one so-called leaders in the black community. He's the one that everybody run to, something bad happened, but he does not feed our people with knowledge and understanding. So he was an informer. He was working with the feds. This is what Esau does. Esau go into your past and they pull up your record and they try using it against you. Don't let nobody use your past against you. You brothers and sisters understand that: you repent, that's it.
 
-*[[2:48:08](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=10088s)]* **In The News: A news report: "Al Sharpton, along with Comcast and Time Warner Cable, are facing a 20 billion dollar lawsuit over alleged racial discrimination against black owned media companies." The complaint alleges Comcast gave him his 6 pm show on MSNBC, "for which he's been paid approximately 750,000 per year despite notoriously low ratings, and in exchange for his continued public support for Comcast on issues of diversity."** — So listen: Comcast, they pay off Al Sharpton. They pay him 750,000 a year just to keep the people quiet. These leaders that is set up amongst us, they are set up to pacify you and keep you quiet: Al Sharpton, Jesse Jackson, Creflo Dollar, TD Jakes. To hell with Joel Osteen, man, that damn devil. I'm talking about our leaders. They fake and they phony, and they are not shepherds.
+*[[2:48:40](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=10120s)]* **In The News: A news report: "Al Sharpton, along with Comcast and Time Warner Cable, are facing a 20 billion dollar lawsuit over alleged racial discrimination against black owned media companies." The complaint alleges Comcast gave him his 6 pm show on MSNBC, "for which he's been paid approximately 750,000 per year despite notoriously low ratings, and in exchange for his continued public support for Comcast on issues of diversity."** — So listen: Comcast, they pay off Al Sharpton. They pay him 750,000 a year just to keep the people quiet. These leaders that is set up amongst us, they are set up to pacify you and keep you quiet: Al Sharpton, Jesse Jackson, Creflo Dollar, TD Jakes. To hell with Joel Osteen, man, that damn devil. I'm talking about our leaders. They fake and they phony, and they are not shepherds.
 
 ## In Closing
 
-*[[2:49:56](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=10196s)]* So I'm gonna leave it there, man. You all see what they did: they caused confusion and they destroyed the sheep. And guess what, it's going to happen again. My job is to prepare your own mind for when these things happen.
+*[[2:50:11](https://www.youtube.com/watch?v=DiCCW-jJQm0&t=10211s)]* So I'm gonna leave it there, man. You all see what they did: they caused confusion and they destroyed the sheep. And guess what, it's going to happen again. My job is to prepare your own mind for when these things happen.
 
 ---
 

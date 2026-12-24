@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 
 ## Introduction
 
-*[[8:57](https://www.youtube.com/watch?v=ZkG2E256TUg&t=537s)]* Shalom, brothers and sisters. Most High in Christ bless all you brothers and sisters online. We at the school right now. As you all know, it's a new moon. I told you all, don't just come together on the new moon in the night, but come together during the day also. So we're here in Jersey, chilling, relaxing vibes. So listen now, as I said, all you brothers, leaders over these schools: the schools supposed to be open once you all are able to. People could come together on these feast days. You all open the school and let the brothers and sisters come together and fellowship and so forth. It's a beautiful thing.
+*[[10:13](https://www.youtube.com/watch?v=ZkG2E256TUg&t=613s)]* Shalom, brothers and sisters. Most High in Christ bless all you brothers and sisters online. We at the school right now. As you all know, it's a new moon. I told you all, don't just come together on the new moon in the night, but come together during the day also. So we're here in Jersey, chilling, relaxing vibes. So listen now, as I said, all you brothers, leaders over these schools: the schools supposed to be open once you all are able to. People could come together on these feast days. You all open the school and let the brothers and sisters come together and fellowship and so forth. It's a beautiful thing.
 
 ## Scriptures Opened
 
-**[Psalms 133:1-3](/bible/psalms/133#v1)**  *[[10:48](https://www.youtube.com/watch?v=ZkG2E256TUg&t=648s)]*
+**[Psalms 133:1-3](/bible/psalms/133#v1)**  *[[11:36](https://www.youtube.com/watch?v=ZkG2E256TUg&t=696s)]*
 
 > <sup>[1](/bible/psalms/133#v1)</sup> Behold, how good and how pleasant it is for brethren to dwell together in unity!
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - For there the Lord commanded the blessing, even life for evermore: Because when we come together, we're able to build, we're able to go over the scriptures, we're able to strengthen each other.
 
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[13:21](https://www.youtube.com/watch?v=ZkG2E256TUg&t=801s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[13:29](https://www.youtube.com/watch?v=ZkG2E256TUg&t=809s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -47,9 +47,9 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Before the fierce anger of the Lord come upon you: So before the fierce anger of the Lord come upon us. The fierce anger of the Lord is destruction. It's World War Three. The Bible says to come together. We gotta gather together every chance we get. We gotta come together and gather together.
 
 
-*[[14:08](https://www.youtube.com/watch?v=ZkG2E256TUg&t=848s)]* Last night I didn't really get to finish what I was going over, so I'm going to try to finish it right now. I've been watching a couple of videos today, I've been browsing through YouTube, and we got a lot of apologetics and a lot of oppositions talking smack concerning what we are doing here, how we are blitzing these churches, how we go into the scriptures and so forth. A lot of people got things to say, but what I'm going to do, I'm going to touch on this real quick, show you all what we are doing is biblical, why we are doing what we are doing. You brothers online, listen clearly: we are living in the greatest time in world history. Everything you read about in the Bible that's gonna come to pass is going down in these last days. No more waiting for Israel to go into slavery and for another beast to rise or none of that. Right now we are in the end of the time of the Gentiles. We are in the toes. When you read Daniel, they talk about the toes, them ten toes. That's where we at right now. We are in crunch time.
+*[[14:31](https://www.youtube.com/watch?v=ZkG2E256TUg&t=871s)]* Last night I didn't really get to finish what I was going over, so I'm going to try to finish it right now. I've been watching a couple of videos today, I've been browsing through YouTube, and we got a lot of apologetics and a lot of oppositions talking smack concerning what we are doing here, how we are blitzing these churches, how we go into the scriptures and so forth. A lot of people got things to say, but what I'm going to do, I'm going to touch on this real quick, show you all what we are doing is biblical, why we are doing what we are doing. You brothers online, listen clearly: we are living in the greatest time in world history. Everything you read about in the Bible that's gonna come to pass is going down in these last days. No more waiting for Israel to go into slavery and for another beast to rise or none of that. Right now we are in the end of the time of the Gentiles. We are in the toes. When you read Daniel, they talk about the toes, them ten toes. That's where we at right now. We are in crunch time.
 
-**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[15:59](https://www.youtube.com/watch?v=ZkG2E256TUg&t=959s)]*
+**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[16:53](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1013s)]*
 
 > <sup>[2](/bible/isaiah/60#v2)</sup> For, behold, the darkness shall cover the earth, and gross darkness the people: but the Lord shall arise upon thee, and his glory shall be seen upon thee.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - And gross darkness the people: The people here is talking about the people of Israel. Even more darkness is upon the children of Israel. Why is more darkness upon the children of Israel, which is God people? More darkness is upon us because there is traps and things set up to keep our people in the midst of sin. You got the rap music the music industry been pushing all day, where brothers glorify selling drugs, brothers calling females and hoes. So when you look at our people, our people in even worse darkness. That's why the Bible says gross darkness gonna cover the people. So gross darkness is upon the Israelites, which is our people.
 
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[19:38](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1178s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[20:22](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1222s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Who will stand up for me against the workers of iniquity: So now the Lord is saying who is going to rise up against the evildoers, who is going to rise up against the workers of iniquity. What is the Lord doing here? He's making a call. He's saying, who gonna rise up for me against the evildoers and the workers of iniquity? Why? Because darkness has covered the earth and gross darkness the people. So the Most High is making a calling for his sons to rise up against the evil that is taking place on the earth. So understand that, brothers, that's our job. Our job is to rise up against the evildoers and the workers of iniquity. And all you men, I see you, you answer that call. You say, I'm gonna do it, Lord. From the time you come inside these doors and you put on that purple shirt, you are saying you gonna do it. You gonna rise up against the evildoers and the workers of iniquity.
 
 
-**[1 Corinthians 1:26](/bible/1-corinthians/1#v26)**  *[[22:36](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1356s)]*
+**[1 Corinthians 1:26](/bible/1-corinthians/1#v26)**  *[[22:59](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1379s)]*
 
 > <sup>[26](/bible/1-corinthians/1#v26)</sup> For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Not many mighty, not many noble, are called: Because not many mighty and wise and noble are called.
 
 
-**[1 Corinthians 1:28](/bible/1-corinthians/1#v28)**  *[[23:34](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1414s)]*
+**[1 Corinthians 1:28](/bible/1-corinthians/1#v28)**  *[[23:39](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1419s)]*
 
 > <sup>[28](/bible/1-corinthians/1#v28)</sup> And base things of the world, and things which are despised, hath God chosen, yea, and things which are not, to bring to nought things that are:
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - To bring to nought things that are: How is he doing that? When you read Thessalonians, he said whom the Lord shall consume with the spirit of his mouth. What is the Lord's mouth? The Lord's mouth is us. The Lord is using us to go and prophesy against all this wickedness that we are seeing all over the earth. So when the Lord says who will rise for me against the evildoers and the workers of iniquity, that's our calling, brothers, and we all answer that call.
 
 
-**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[25:13](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1513s)]*
+**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[25:55](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1555s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Who hath chosen him to be a soldier: Because you was called and you was chosen to be a soldier, not just a student, you sit down in here and learn the Bible, learn precept.
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[29:01](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1741s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[29:40](https://www.youtube.com/watch?v=ZkG2E256TUg&t=1780s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Bringing into captivity every thought: We gotta bring into captivity every dumb stupid thought that these Christians have.
 
 
-**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[34:57](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2097s)]*
+**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[35:45](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2145s)]*
 
 > <sup>[12](/bible/hebrews/4#v12)</sup> For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.
 
@@ -132,16 +132,16 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Piercing even to the dividing asunder of soul and spirit: So the word of God, it cuts you in the spirit. That's why all these pastors and Christians always want to fight us when we bring all the scriptures, because the word of God cut them. I remember one time I was teaching, this dude, like he just had a demon on him. The dude came to me and said, yo, I'm sorry, I don't know what happened to me, I never act like this before. But I know what it was. It was the word of the Lord that was cutting that dude.
 
 
-*[[39:00](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2340s)]* So understand that, brothers: we are soldiers, and our job is to rise up against the evildoers and the workers of iniquity, all these strongholds that the white men have set up on the earth, that Esau have set up on the earth. I know that you all ask yourself, why is IUIC going out there and doing the things we're doing? We're doing these things because the Lord called us to do these things. The Lord called us to tear down these lies and the strongholds. And guess what, we were built and trained for this. That's why the Lord called us, every last one of us. Every one of you brothers that's in IUIC, that's got on that purple garment, you called to be a soldier, and your job is to tear down all these lies that have been taught. And guess what, brothers, we gonna do it. Right now all these Christians is pissed, all these Christians is mad: who these guys in purple think they is? How dare you come and tell me how to live my life? Why are you coming in front of our church? Who the hell are you?
+*[[39:05](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2345s)]* So understand that, brothers: we are soldiers, and our job is to rise up against the evildoers and the workers of iniquity, all these strongholds that the white men have set up on the earth, that Esau have set up on the earth. I know that you all ask yourself, why is IUIC going out there and doing the things we're doing? We're doing these things because the Lord called us to do these things. The Lord called us to tear down these lies and the strongholds. And guess what, we were built and trained for this. That's why the Lord called us, every last one of us. Every one of you brothers that's in IUIC, that's got on that purple garment, you called to be a soldier, and your job is to tear down all these lies that have been taught. And guess what, brothers, we gonna do it. Right now all these Christians is pissed, all these Christians is mad: who these guys in purple think they is? How dare you come and tell me how to live my life? Why are you coming in front of our church? Who the hell are you?
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[40:33](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2433s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[40:56](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2456s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
 - And they lived: This is the valley of the dry bones that Ezekiel prophesied about. The valley of the dry bones is talking about America. It's talking about us here in America. Before that we were in a dead state of mind.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[41:24](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2484s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[41:54](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2514s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - And Egypt: It's called Egypt spiritually. And the Israelite is spiritually dead here. Spiritually we are dead in this place. We are caught up in all type of different sins and we do not know who we are as a people.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[43:01](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2581s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[43:07](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2587s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - And great fear fell upon them which saw them: Everybody that saw us rise upon our feet, fear came upon them. And that's what you all see taking place today in America. That was prophesied: as the Israelites rise up here in Babylon and throughout the four corners of the earth, fear is gonna fall on everybody that see us. Because what are they saying? They say this group is a hate group. They see us marching, they say these guys is a hate group. So fear come upon them that see us.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[43:56](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2636s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[44:37](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2677s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -178,9 +178,9 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - An exceeding great army: The reason why fear fell upon them, because they saw an army. Brothers, understand, we are a part of God's army, and that army today is a spiritual army, and that army is to tear down these lies that have been taught to our people. That's what the army is for.
 
 
-*[[44:43](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2683s)]* **The army Ezekiel and John saw** — Let me show you all this scripture here that Ezekiel prophesied. Ezekiel saw something. Remember, the Lord showed Ezekiel something, and he said, Lord, can this bone live? Ezekiel and John the Revelator, let me show you what he saw. This is what he saw. When I tell you, brothers, we living in the greatest time in history, this is what he saw. He saw an army. What kind of army? A spiritual army. This is the beginning stage of that army. Imagine if they just said purple man. Oh my gosh. That's why the Lord had to leave it like that. But who on this earth you see gathering the men together, and when you look at them you see a spiritual army? Who on this earth you seen doing that? IUIC. So that's what I said: this prophecy is being fulfilled, and this is the beginning stage of that prophecy. I don't care which one of you haters want to be mad right now. The Bible said they're going to stand up on their feet, an exceeding great army. That army is a spiritual army, and that army was called to tear down strongholds and any high thing that exalt itself above the knowledge of God. So you Christian pastors, you all want to know why we are coming to your churches on Sunday, why we blitzing these churches and so forth: is because God commands us to do that.
+*[[45:29](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2729s)]* **The army Ezekiel and John saw** — Let me show you all this scripture here that Ezekiel prophesied. Ezekiel saw something. Remember, the Lord showed Ezekiel something, and he said, Lord, can this bone live? Ezekiel and John the Revelator, let me show you what he saw. This is what he saw. When I tell you, brothers, we living in the greatest time in history, this is what he saw. He saw an army. What kind of army? A spiritual army. This is the beginning stage of that army. Imagine if they just said purple man. Oh my gosh. That's why the Lord had to leave it like that. But who on this earth you see gathering the men together, and when you look at them you see a spiritual army? Who on this earth you seen doing that? IUIC. So that's what I said: this prophecy is being fulfilled, and this is the beginning stage of that prophecy. I don't care which one of you haters want to be mad right now. The Bible said they're going to stand up on their feet, an exceeding great army. That army is a spiritual army, and that army was called to tear down strongholds and any high thing that exalt itself above the knowledge of God. So you Christian pastors, you all want to know why we are coming to your churches on Sunday, why we blitzing these churches and so forth: is because God commands us to do that.
 
-**[Ezekiel 34:2-3](/bible/ezekiel/34#v2)**  *[[48:07](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2887s)]*
+**[Ezekiel 34:2-3](/bible/ezekiel/34#v2)**  *[[48:15](https://www.youtube.com/watch?v=ZkG2E256TUg&t=2895s)]*
 
 > <sup>[2](/bible/ezekiel/34#v2)</sup> Son of man, prophesy against the shepherds of Israel, prophesy, and say unto them, Thus saith the Lord God unto the shepherds; Woe be to the shepherds of Israel that do feed themselves! should not the shepherds feed the flocks?
 
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - But ye feed not the flock: They don't feed the flock. What are they supposed to feed the flock with? Knowledge and understanding. So God commands us to prophesy against them.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[50:40](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3040s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[51:14](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3074s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - That they may go into the gates of the nobles: Some of them is going to change and some of them will teach their congregants right, but the majority of them, the Bible already say what they're going to do. They're gonna go to the senators, they're gonna go to their congressmen, they're gonna go to the president, and they're gonna complain about the Israelites. That's what the Lord said. That's the prophecy. We know what you are going to do before you are going to even do it. You Christians, you evil Christians that don't want to keep God laws, God already tell us what you going to do before you even do it.
 
 
-**[Psalms 2:1-5](/bible/psalms/2#v1)**  *[[53:01](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3181s)]*
+**[Psalms 2:1-5](/bible/psalms/2#v1)**  *[[53:13](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3193s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -253,27 +253,27 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Then shall he speak unto them in his wrath: And when you all come against us and start killing us, that's what you're going to ultimately do, he's coming back and he's going to deliver us.
 
 
-*[[1:02:16](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3736s)]* **Why IUIC does what it does** — So a lot of you Christians, you all want to know why IUIC's doing what they doing: because God have commanded us to do that. We answer the call from the Most High. We see our calling. God have called us and we are risen up. That's why we do these church blitz, and we are doing that to save the elect, save our people. A remnant of our people is in these churches, a remnant of our people that's going to repent. When they hear the word, they're gonna wake up, they're gonna be like, damn. So our job is to gather the elect. Some of these pastors might be of the elect. Our job is to get this truth, this gospel out there, so what people could wake up.
+*[[1:02:22](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3742s)]* **Why IUIC does what it does** — So a lot of you Christians, you all want to know why IUIC's doing what they doing: because God have commanded us to do that. We answer the call from the Most High. We see our calling. God have called us and we are risen up. That's why we do these church blitz, and we are doing that to save the elect, save our people. A remnant of our people is in these churches, a remnant of our people that's going to repent. When they hear the word, they're gonna wake up, they're gonna be like, damn. So our job is to gather the elect. Some of these pastors might be of the elect. Our job is to get this truth, this gospel out there, so what people could wake up.
 
-*[[1:03:07](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3787s)]* Gino Jennings is a false prophet. He ain't no different from T.D. Jakes or none of these pastors. He's under that same umbrella of Christianity. A lot of people saw a video with him smacking white Jesus. A lot of you Christians online, a lot of you brothers that supposed to be woke, you was like, yeah, he might be waking up to the truth. No. I want to show you all his understanding when it come to that.
+*[[1:04:01](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3841s)]* Gino Jennings is a false prophet. He ain't no different from T.D. Jakes or none of these pastors. He's under that same umbrella of Christianity. A lot of people saw a video with him smacking white Jesus. A lot of you Christians online, a lot of you brothers that supposed to be woke, you was like, yeah, he might be waking up to the truth. No. I want to show you all his understanding when it come to that.
 
 *[[1:04:07](https://www.youtube.com/watch?v=ZkG2E256TUg&t=3847s)]* **In The News: Gino Jennings, in the clip, on the white painting: "That's the son of Pope Alexander the Sixth of Rome's son. His name is Cesare Borgia. That's who that image is."** — A lot of people saw that Gino Jennings condemn the white image of Christ, so everybody like, yeah, Gino Jennings is woke, he's not following Christianity. He condemned the white image of Christ. But some of you brothers and sisters, pay attention: this dude is no different from these other pastors that push Christianity, because he's still pushing it.
 
-**[Revelation 13:8](/bible/revelation/13#v8)**  *[[1:07:01](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4021s)]*
+**[Revelation 13:8](/bible/revelation/13#v8)**  *[[1:08:28](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4108s)]*
 
 > <sup>[8](/bible/revelation/13#v8)</sup> And all that dwell upon the earth shall worship him, whose names are not written in the book of life of the Lamb slain from the foundation of the world.
 
 - And all that dwell upon the earth shall worship him: That image that you see set up here on the earth, everybody on the earth worship that image. Billions of people worship that image. What is that image? That image is the image of the beast, when you read in Revelation 13. That is the image of the beast that the whole world gonna worship. The beast is the last kingdom to rule the earth, which is the European nation, the so-called white man, and that is his image: the image of the so-called Europeans, the image of the Caucasian race, the image of Edom. The Bible called that image the image of the beast.
 
 
-**[Revelation 13:14](/bible/revelation/13#v14)**  *[[1:08:48](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4128s)]*
+**[Revelation 13:14](/bible/revelation/13#v14)**  *[[1:09:00](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4140s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 
 - That they should make an image to the beast: That last beast is the last kingdom, which is the so-called Caucasian race. The Bible call them. They make an image of themself and have the whole world worship in that image.
 
 
-**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[1:09:43](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4183s)]*
+**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[1:10:02](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4202s)]*
 
 > <sup>[9](/bible/revelation/14#v9)</sup> And the third angel followed them, saying with a loud voice, If any man worship the beast and his image, and receive his mark in his forehead, or in his hand,
 
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - To him will I give power over the nations: So Christ says he gonna give you power over the nations if you keep his commandments, if you keep his works unto the end. So to give somebody power over the nations, or to give somebody power over somebody else, what does that make the person that is given the power? Supreme. That make them supreme.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:11:27](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4287s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:12:14](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4334s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 
 *[[1:12:26](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4346s)]* **In The News: Gino Jennings, in the clip: "I believe in only one supreme God. This will be just as evil if the paintings were black."** — A lot of you always excited when you see he slapped the image of the painting. He said that gonna be just as evil if the image was black. Guess what, brothers, that's Christianity. That's why I tell you, don't let Gino Jennings fool you all. Because when I read about Christ, I understand that Christ looked like my forefathers. He don't believe that. So he says it going to be just as evil if it was black. Now what color is Christ, brothers? Christ was a black man. Christ was a man of color. He said God said don't make any images. And it's so ironic, because I bet you if you're going to Jennings' house, you're going to see images of his kids. You can see pictures of his kids, pictures of his wife and his family and so forth. He might have little portrait pictures of his grandparents and so forth in his house. But yet they say you shouldn't have no images. Now when the Bible says don't have any images, I'm going to show you what it's talking about.
 
-**[Exodus 20:3-5](/bible/exodus/20#v3)**  *[[1:15:09](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4509s)]*
+**[Exodus 20:3-5](/bible/exodus/20#v3)**  *[[1:15:29](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4529s)]*
 
 > <sup>[3](/bible/exodus/20#v3)</sup> Thou shalt have no other gods before me.
 >
@@ -317,9 +317,9 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - Thou shalt not bow down thyself to them: So the problem with images is doing what? Is bowing down and worshipping them. So the problem with making images is bowing down and worshipping them. That's the problem with images.
 
 
-*[[1:16:06](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4566s)]* When you listen to the whole thing, he said you can't make images. He said the black image is just as bad as the white image. Now as I said, I could go into the scriptures and show you all that that white image he put up there, and he was condemning, the Bible give it a name: that is the image of the beast. I could show you all where the Bible says that the whole world is gonna worship that image, which you see taking place today.
+*[[1:16:35](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4595s)]* When you listen to the whole thing, he said you can't make images. He said the black image is just as bad as the white image. Now as I said, I could go into the scriptures and show you all that that white image he put up there, and he was condemning, the Bible give it a name: that is the image of the beast. I could show you all where the Bible says that the whole world is gonna worship that image, which you see taking place today.
 
-**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:16:59](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4619s)]*
+**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:17:07](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4627s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 
@@ -328,21 +328,21 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 - And without an image: So the Bible says we gonna abide many days without an image. Let me tell you all something: our forefathers always had images and sculptures and so forth and so on. But as I said, the problem is when you bow down and worship them. So did we have black images? Do we have images of our kings and so forth? Yes we did.
 
 
-**[2 Chronicles 3:1](/bible/2-chronicles/3#v1)**  *[[1:17:45](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4665s)]*
+**[2 Chronicles 3:1](/bible/2-chronicles/3#v1)**  *[[1:18:07](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4687s)]*
 
 > <sup>[1](/bible/2-chronicles/3#v1)</sup> Then Solomon began to build the house of the Lord at Jerusalem in mount Moriah, where the Lord appeared unto David his father, in the place that David had prepared in the threshingfloor of Ornan the Jebusite.
 
 - Then Solomon began to build the house of the Lord: So this is the house of the Lord, the temple that David is building. Let's see what was in the temple.
 
 
-**[2 Chronicles 3:10](/bible/2-chronicles/3#v10)**  *[[1:17:45](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4665s)]*
+**[2 Chronicles 3:10](/bible/2-chronicles/3#v10)**  *[[1:18:29](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4709s)]*
 
 > <sup>[10](/bible/2-chronicles/3#v10)</sup> And in the most holy house he made two cherubims of image work, and overlaid them with gold.
 
 - He made two cherubims of image work: So he made the images of cherubs, angels, meaning he made them and they had to look a certain way. Now when you read the Bible, how does the angels look? Do you think these angels look Caucasian? How was these angels made? That was made just to look just like Solomon people. When you read Ezekiel, they give the explanation how angel look. The angel's body is brown brass, just like Christ's body was brass, like brown, like fine brass.
 
 
-*[[1:19:31](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4771s)]* A lot of you all think that Jennings is teaching black Christ. No, he's not. He says it's gonna be evil if you even put up a black image of Christ. But when we read Revelation, it gave a description of Christ. I bet you he said that's not what Christ looked like. We want to debate that dude concerning his dumb doctrines.
+*[[1:19:36](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4776s)]* A lot of you all think that Jennings is teaching black Christ. No, he's not. He says it's gonna be evil if you even put up a black image of Christ. But when we read Revelation, it gave a description of Christ. I bet you he said that's not what Christ looked like. We want to debate that dude concerning his dumb doctrines.
 
 *[[1:20:22](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4822s)]* **In The News: The clip, on whether Christ was black: "He came from a region of people of color." "When I say black, well, he was dark, light brown, I don't know."** — He said, well, he was light brown. He's trying to say that Christ was from a region, but he's not saying Christ was from our people. When you read, Christ was a Jew. When you read Jeremiah 14 and 2, it's not just talking about a condition. It's also talking about the literal face, the complexion. When you read Song of Solomon, Solomon said I'm black and comely. You read about the prophets being men of color. Job said my skin is black upon me. His skin was literally dark too.
 
@@ -350,7 +350,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 
 *[[1:22:48](https://www.youtube.com/watch?v=ZkG2E256TUg&t=4968s)]* **In The News: Gino Jennings, in the clip: "I would not encourage of no one to make an image of God of any form, because God says make no image of me. Like I said, the flesh and blood, that was the Jew, that was not God. What was in Jesus, that was God."** — Y'all heard that dumb doctrine. I ain't gonna even go into it, because we want to debate him. I just wanted you all to see that dumb stuff. He don't think Christ is black. He's thinking that he a man of color, he from that region, but is he of the so-called Negroes here in America? Is the Jews the so-called Negroes that's living here in America? That's what we want to find out from him. But what he said, it doesn't matter, because Jesus is a spirit. Jennings, listen, as I say, I'm not going to go into it. I ain't going to bring all the precepts and stuff like that, because we already know what you think. As I tell you all, Jennings are no different from none of these pastors.
 
-**[Revelation 15:2](/bible/revelation/15#v2)**  *[[1:25:12](https://www.youtube.com/watch?v=ZkG2E256TUg&t=5112s)]*
+**[Revelation 15:2](/bible/revelation/15#v2)**  *[[1:25:26](https://www.youtube.com/watch?v=ZkG2E256TUg&t=5126s)]*
 
 > <sup>[2](/bible/revelation/15#v2)</sup> And I saw as it were a sea of glass mingled with fire: and them that had gotten the victory over the beast, and over his image, and over his mark, and over the number of his name, stand on the sea of glass, having the harps of God.
 
@@ -365,7 +365,7 @@ tags: ["IUIC in the ClassRoom", "anger", "christ", "deceit", "false-religion", "
 
 ## In Closing
 
-*[[1:26:49](https://www.youtube.com/watch?v=ZkG2E256TUg&t=5209s)]* So with that, let me shut it down. Brothers and sisters, have a happy new moon. So with that I say shalom. Most High in Christ bless you brothers. Be safe.
+*[[1:27:28](https://www.youtube.com/watch?v=ZkG2E256TUg&t=5248s)]* So with that, let me shut it down. Brothers and sisters, have a happy new moon. So with that I say shalom. Most High in Christ bless you brothers. Be safe.
 
 ---
 

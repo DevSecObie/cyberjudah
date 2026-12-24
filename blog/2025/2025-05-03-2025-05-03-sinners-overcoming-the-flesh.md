@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "endurance", "repentance", "satan", "sexual-puri
 
 ## Introduction
 
-*[[6:48](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=408s)]* Happy Sabbath everybody. We in this building. Big up to the deacons, the bishops, the officers, all the brothers, wherever you all at traveling, doing the work. So, as you all see, I'm going to be holding down class tonight. All the bishops is traveling. There's a lot of things been going on during the week, man. Before I go into the topic, there's a lot of things I want to touch on.
+*[[7:19](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=439s)]* Happy Sabbath everybody. We in this building. Big up to the deacons, the bishops, the officers, all the brothers, wherever you all at traveling, doing the work. So, as you all see, I'm going to be holding down class tonight. All the bishops is traveling. There's a lot of things been going on during the week, man. Before I go into the topic, there's a lot of things I want to touch on.
 
 ## Scriptures Opened
 
-*[[8:06](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=486s)]* **In The News: A news report: "Power outage today, Monday, April 28th, across Spain, Portugal, and parts of southern France."** — So you all see you had Spain, Portugal, and half of France. No power.
+*[[8:47](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=527s)]* **In The News: A news report: "Power outage today, Monday, April 28th, across Spain, Portugal, and parts of southern France."** — So you all see you had Spain, Portugal, and half of France. No power.
 
-*[[9:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=591s)]* **In The News: The report: "Officials are reporting that the cause of this major power grid outage is due to a rare atmospheric phenomenon."** — Well, they blame it on some weird atmospherical disturbance, but we already know what it is. It's no coincidence you had Portugal, Spain, and France. They played a big role in enslaving and destroying our people. And then France have started a war with the sons of God. So guess what's happening? The most high God is bringing plagues on them.
+*[[9:40](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=580s)]* **In The News: The report: "Officials are reporting that the cause of this major power grid outage is due to a rare atmospheric phenomenon."** — Well, they blame it on some weird atmospherical disturbance, but we already know what it is. It's no coincidence you had Portugal, Spain, and France. They played a big role in enslaving and destroying our people. And then France have started a war with the sons of God. So guess what's happening? The most high God is bringing plagues on them.
 
-**[Amos 3:6-8](/bible/amos/3#v6)**  *[[10:58](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=658s)]*
+**[Amos 3:6-8](/bible/amos/3#v6)**  *[[11:20](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=680s)]*
 
 > <sup>[6](/bible/amos/3#v6)</sup> Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the Lord hath not done it?
 
@@ -40,23 +40,23 @@ tags: ["IUIC in the ClassRoom", "endurance", "repentance", "satan", "sexual-puri
 - Who can but prophesy: When the prophets of God prophesy, destruction and plagues come on the earth.
 
 
-**[2 Esdras 16:14](/bible/2-esdras/16#v14)**  *[[13:37](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=817s)]*
+**[2 Esdras 16:14](/bible/2-esdras/16#v14)**  *[[14:00](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=840s)]*
 
 > <sup>[14](/bible/2-esdras/16#v14)</sup> Behold, the plagues are sent, and shall not return again, until they come upon the earth.
 
 - The plagues are sent: God have sent plagues on this earth. I hope you all preparing, brothers and sisters. Things is going to get very bad.
 
 
-**[2 Esdras 16:19](/bible/2-esdras/16#v19)**  *[[14:31](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=871s)]*
+**[2 Esdras 16:19](/bible/2-esdras/16#v19)**  *[[14:45](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=885s)]*
 
 > <sup>[19](/bible/2-esdras/16#v19)</sup> Behold, famine and plague, tribulation and anguish, are sent as scourges for amendment.
 
 - Scourges for amendment: Meaning the most high is paying the nation back. Amendment mean judgment. So famine, plagues, all these things you see that is taking place on the earth, the Lord is doing it as payback, as judgment for what the nations have done to his sons.
 
 
-*[[15:28](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=928s)]* France, they call us a hate group. They threatened to put us in prison for three years. They ban IUIC from France. We can't go to France and teach. But let me show you all something. What about what the Bible say?
+*[[15:33](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=933s)]* France, they call us a hate group. They threatened to put us in prison for three years. They ban IUIC from France. We can't go to France and teach. But let me show you all something. What about what the Bible say?
 
-**[2 Esdras 15:3-4](/bible/2-esdras/15#v3)**  *[[15:28](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=928s)]*
+**[2 Esdras 15:3-4](/bible/2-esdras/15#v3)**  *[[16:14](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=974s)]*
 
 > <sup>[3](/bible/2-esdras/15#v3)</sup> Fear not the imaginations against thee, let not the incredulity of them trouble thee, that speak against thee.
 
@@ -69,9 +69,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "repentance", "satan", "sexual-puri
 - The unfaithful shall die: Every last one of y'all going to die in your unfaithfulness.
 
 
-*[[17:18](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1038s)]* If France is doing that to the Israelite brothers, IUIC France, what do you think the American government is doing to us? Everything you do on your phone is being watched at by the US government. You all know it's a Patriot Act that gave the US government liberty to spy on its citizens. So, you have no freedom. Understand that.
+*[[18:20](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1100s)]* If France is doing that to the Israelite brothers, IUIC France, what do you think the American government is doing to us? Everything you do on your phone is being watched at by the US government. You all know it's a Patriot Act that gave the US government liberty to spy on its citizens. So, you have no freedom. Understand that.
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[19:14](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1154s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[20:03](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1203s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "repentance", "satan", "sexual-puri
 - The rulers of the darkness of this world: The rulers of the darkness of this world is talking about who? Governments. Because when Christ come back, he's coming back to destroy all these governments on the earth. He's not coming to hold hands with them.
 
 
-**[Matthew 16:18](/bible/matthew/16#v18)**  *[[21:04](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1264s)]*
+**[Matthew 16:18](/bible/matthew/16#v18)**  *[[21:40](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1300s)]*
 
 > <sup>[18](/bible/matthew/16#v18)</sup> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 
@@ -89,15 +89,15 @@ tags: ["IUIC in the ClassRoom", "endurance", "repentance", "satan", "sexual-puri
 - The gates of hell: The gates is where the leaders is at. So, the gates of hell is the senators, the presidents, the kings, the law makers. So, the scripture says the gates of hell is not going to prevail against this truth. They're not going to stop Israel from waking up throughout the four corners of the earth.
 
 
-*[[23:37](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1417s)]* Everything that you see we do in this walk is the spirit of Christ that's in us that's guiding us and helping us do these things. You all don't get highminded and start thinking, "Oh, it's because of me." No. You all always give the most high God the glory.
+*[[23:39](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1419s)]* Everything that you see we do in this walk is the spirit of Christ that's in us that's guiding us and helping us do these things. You all don't get highminded and start thinking, "Oh, it's because of me." No. You all always give the most high God the glory.
 
 *[[25:18](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1518s)]* **In The News: A Republican lawmaker on Trump, in a clip: "He genuinely did not know what he had signed."** — Let me tell you all something. Trump is doing what every US president does that came before him. Trump ain't running nothing. There's people behind Trump that is dictating and telling him what to do. I'm going to give you all a hint. They are trying to collapse the world economy.
 
-*[[31:32](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1892s)]* So Trump is trying to crash the world economy. And when the world economy crash, America going to come with a new system. He's going to come with a new digital system where everybody going to have to fall under that digital system. The whole money system that you see is being used right now is going to collapse. And they got to do that to get rid of BRICS.
+*[[32:09](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1929s)]* So Trump is trying to crash the world economy. And when the world economy crash, America going to come with a new system. He's going to come with a new digital system where everybody going to have to fall under that digital system. The whole money system that you see is being used right now is going to collapse. And they got to do that to get rid of BRICS.
 
 <div class="reading">
 
-Reading from The White House, Presidential Actions: Strengthening and Unleashing America's Law Enforcement to Pursue Criminals and Protect Innocent Citizens (executive order, on screen)  *[[33:14](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=1994s)]*
+Reading from The White House, Presidential Actions: Strengthening and Unleashing America's Law Enforcement to Pursue Criminals and Protect Innocent Citizens (executive order, on screen)  *[[34:41](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2081s)]*
 
 > Section four, using national security assets for law and order. Within 90 days of the date of this order
 
@@ -110,7 +110,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 </div>
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[38:30](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2310s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[38:47](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2327s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -119,14 +119,14 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - He hath but a short time: The spiritual demon Satan and his children, the so-called white men, they know that they have a short time left. How do they know they got a short time? Because of us. Because of the work they see us doing. So the white man is about to turn up. He going down with a bang.
 
 
-**[2 Esdras 15:21-22](/bible/2-esdras/15#v21)**  *[[41:01](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2461s)]*
+**[2 Esdras 15:21-22](/bible/2-esdras/15#v21)**  *[[41:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2511s)]*
 
 > <sup>[21](/bible/2-esdras/15#v21)</sup> Like as they do yet this day unto my chosen, so will I do also, and recompense in their bosom. Thus saith the Lord God;
 >
 > <sup>[22](/bible/2-esdras/15#v22)</sup> My right hand shall not spare the sinners, and my sword shall not cease over them that shed innocent blood upon the earth.
 
 
-**[2 Esdras 16:21](/bible/2-esdras/16#v21)**  *[[42:02](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2522s)]*
+**[2 Esdras 16:21](/bible/2-esdras/16#v21)**  *[[43:02](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2582s)]*
 
 > <sup>[21](/bible/2-esdras/16#v21)</sup> Behold, victuals shall be so good cheap upon earth, that they shall think themselves to be in good case, and even then shall evils grow upon earth, sword, famine, and great confusion.
 
@@ -139,23 +139,23 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - Great confusion: So that's why you see going on with the trade war and the tariff war. The elites is trying to bring America into a recession. And once America go into a recession, the whole world is going to go into a recession.
 
 
-*[[45:54](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2754s)]* **In The News: A clip: "Republicans just voted, every single one of them, to allow Donald Trump to deport US citizens."** — Where are they deporting US citizens to? This is about they want to send you into concentration camps. They want to do you like they did John. They want to put Bishop on some far away place where he can't teach no more. They want to do the same thing to me. They are setting things up to make war with the saints. Should I stay quiet? No. Should I stop teaching the truth? To hell with that. That's how we all got to think.
+*[[45:50](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=2750s)]* **In The News: A clip: "Republicans just voted, every single one of them, to allow Donald Trump to deport US citizens."** — Where are they deporting US citizens to? This is about they want to send you into concentration camps. They want to do you like they did John. They want to put Bishop on some far away place where he can't teach no more. They want to do the same thing to me. They are setting things up to make war with the saints. Should I stay quiet? No. Should I stop teaching the truth? To hell with that. That's how we all got to think.
 
-**[Job 36:15](/bible/job/36#v15)**  *[[50:43](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3043s)]*
+**[Job 36:15](/bible/job/36#v15)**  *[[51:32](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3092s)]*
 
 > <sup>[15](/bible/job/36#v15)</sup> He delivereth the poor in his affliction, and openeth their ears in oppression.
 
 - Openeth their ears in oppression: So God is bringing oppression upon us. That's what you see going on with Trump. But that affliction going to make our people repent. And as the affliction get turned up, brothers and sisters, you all better keep teaching, man.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[52:22](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3142s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[52:36](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3156s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - In their affliction they will seek me early: So in our affliction, we're going to seek God early. God know how his people is. When our people catching hell, that's the time you want to run and seek God and praise God.
 
 
-**[Isaiah 30:1-3](/bible/isaiah/30#v1)**  *[[53:57](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3237s)]*
+**[Isaiah 30:1-3](/bible/isaiah/30#v1)**  *[[54:04](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3244s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -183,7 +183,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 > <sup>[13](/bible/isaiah/30#v13)</sup> Therefore this iniquity shall be to you as a breach ready to fall, swelling out in a high wall, whose breaking cometh suddenly at an instant.
 
 
-**[Isaiah 28:18](/bible/isaiah/28#v18)**  *[[57:29](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3449s)]*
+**[Isaiah 28:18](/bible/isaiah/28#v18)**  *[[59:40](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3580s)]*
 
 > <sup>[18](/bible/isaiah/28#v18)</sup> And your covenant with death shall be disannulled, and your agreement with hell shall not stand; when the overflowing scourge shall pass through, then ye shall be trodden down by it.
 
@@ -196,7 +196,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 
 *[[1:02:04](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3724s)]* **In The News: Ibrahim Traoré, in a clip: "In this situation there are only two cases. Either we accept to fight or we remain slaves forever."** — I could tell this man love his people, and I could tell he care about his people. But when you go on social media, you hearing black people referring to him as Moses. They referring to him as the savior. Let me tell you all, y'all listen clearly. No man on this earth going to upstage our King Christ.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:04:13](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3853s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:04:24](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=3864s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -207,9 +207,9 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - No man shall buy you: The word buy there mean redeem. Every revolutionary that rise up amongst our people and try to change the condition of our people, they were murdered and will be murdered. The only person that going to redeem us from that condition that we are in is Christ.
 
 
-*[[1:07:00](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4020s)]* Now I do like what the brother is doing in the sense of building roads, building homes, and he ain't selling out his people. That's admirable. But guess what? He still got to serve the white man. Because Russia is part of those seven heads. Russia say if we get the blacks in America to support this man, France and America going to think twice before they assassinate him. The white man in Russia is racist just like the white man in Europe and America.
+*[[1:07:12](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4032s)]* Now I do like what the brother is doing in the sense of building roads, building homes, and he ain't selling out his people. That's admirable. But guess what? He still got to serve the white man. Because Russia is part of those seven heads. Russia say if we get the blacks in America to support this man, France and America going to think twice before they assassinate him. The white man in Russia is racist just like the white man in Europe and America.
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[1:10:53](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4253s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[1:10:57](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4257s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
@@ -218,14 +218,14 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - No man shall save thee: Ibrahim Traoré, he's not going to be able to save our people out of the condition that our people is in.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[1:11:42](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4302s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[1:11:54](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4314s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
 - He shall save his people from their sins: We went into slavery because of our sins. The reason we've been scattered throughout Niger, Burkina Faso, and all over Africa and all these lands in the Caribbean and all over the world is because of our sins. So Christ came to save us from that.
 
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:12:40](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4360s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:12:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4371s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -236,7 +236,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - On the side of their oppressors there was power: You all don't understand who you all playing with. France and America. They got military power. They got economic power.
 
 
-**[Isaiah 14:4-6](/bible/isaiah/14#v4)**  *[[1:15:28](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4528s)]*
+**[Isaiah 14:4-6](/bible/isaiah/14#v4)**  *[[1:15:33](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4533s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
@@ -255,32 +255,32 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - With a continual stroke: Continual stroke meaning it never stopped. You all saw what he did to Gaddafi. If any one of us rise up and say that we are revolutionaries, we will feel his wrath. The only way we could fight against them is with the scriptures. Christ is a black man. Christ came and died to redeem you slaves. You all stop trusting in man.
 
 
-*[[1:19:40](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4780s)]* **Ron Dalton** — This week, Bishop was doing an interview on this show and this brother came in and he tried challenging the bishop. We don't entertain foolishness. You come around us with foolishness, we dismiss you. We don't run from nobody. We just don't want to deal with you. Anybody that doesn't teach sound doctrine, we don't want to sit down with you. What I do agree with is that we are the children of Israel. That's why we gave him his props for that part of it.
+*[[1:19:59](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4799s)]* **Ron Dalton** — This week, Bishop was doing an interview on this show and this brother came in and he tried challenging the bishop. We don't entertain foolishness. You come around us with foolishness, we dismiss you. We don't run from nobody. We just don't want to deal with you. Anybody that doesn't teach sound doctrine, we don't want to sit down with you. What I do agree with is that we are the children of Israel. That's why we gave him his props for that part of it.
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[1:23:10](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=4990s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[1:23:40](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5020s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
 - How hath the oppressor ceased: So, it calls the American government the king of Babylon. And what do they represent? Oppression. But remember, what's going to cause our people to wake up is oppression. That's what's going to cause them to realize, yo, these brothers was right the whole time.
 
 
-*[[1:29:05](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5345s)]* If you do not know who the devil is, who the wicked is, you're not going to understand prophecies in the Bible. Esau is the devil. Because according to the Bible, the wicked must be revealed. But when you want to come challenge me or want to debate, it's different. Because we don't debate no one.
+*[[1:29:36](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5376s)]* If you do not know who the devil is, who the wicked is, you're not going to understand prophecies in the Bible. Esau is the devil. Because according to the Bible, the wicked must be revealed. But when you want to come challenge me or want to debate, it's different. Because we don't debate no one.
 
-**[Sirach 28:9](/bible/sirach/28#v9)**  *[[1:30:52](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5452s)]*
+**[Sirach 28:9](/bible/sirach/28#v9)**  *[[1:31:09](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5469s)]*
 
 > <sup>[9](/bible/sirach/28#v9)</sup> A sinful man disquieteth friends, and maketh debate among them that be at peace.
 
 - A sinful man disquieteth friends: You want to come debate? Scripture say what kind of person do that? A sinful man.
 
 
-**[Romans 1:29](/bible/romans/1#v29)**  *[[1:31:45](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5505s)]*
+**[Romans 1:29](/bible/romans/1#v29)**  *[[1:31:34](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5494s)]*
 
 > <sup>[29](/bible/romans/1#v29)</sup> Being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, murder, debate, deceit, malignity; whisperers,
 
 - Murder, debate: So when you're full of debate, that's unrighteousness. We understand the mission. We ain't got time to be going back and forth with brothers about dumb, stupid doctrine.
 
 
-**[Titus 3:9](/bible/titus/3#v9)**  *[[1:31:45](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5505s)]*
+**[Titus 3:9](/bible/titus/3#v9)**  *[[1:32:17](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5537s)]*
 
 > <sup>[9](/bible/titus/3#v9)</sup> But avoid foolish questions, and genealogies, and contentions, and strivings about the law; for they are unprofitable and vain.
 
@@ -289,14 +289,14 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - And genealogies: Who is Israel? Israel have been scattered throughout the four corners of the earth. You want to argue who the Israelites are? How about keep the commandments, brother?
 
 
-**[Proverbs 14:7](/bible/proverbs/14#v7)**  *[[1:34:04](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5644s)]*
+**[Proverbs 14:7](/bible/proverbs/14#v7)**  *[[1:34:27](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5667s)]*
 
 > <sup>[7](/bible/proverbs/14#v7)</sup> Go from the presence of a foolish man, when thou perceivest not in him the lips of knowledge.
 
 - The lips of knowledge: Once we understand you ain't got sound doctrine, we going to go from you. All you want to do is argue about stuff that you think you understand, but you don't.
 
 
-**[1 Timothy 6:3-4](/bible/1-timothy/6#v3)**  *[[1:34:43](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5683s)]*
+**[1 Timothy 6:3-4](/bible/1-timothy/6#v3)**  *[[1:35:30](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5730s)]*
 
 > <sup>[3](/bible/1-timothy/6#v3)</sup> If any man teach otherwise, and consent not to wholesome words, even the words of our Lord Jesus Christ, and to the doctrine which is according to godliness;
 >
@@ -307,16 +307,16 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - Whereof cometh envy: That's why we don't debate you. We going to teach you. If you don't see it, we keep it moving. We going to stay in our lane and do what the Lord called us to do. Every last one of us got to work out our own salvation with fear and trembling.
 
 
-*[[1:37:22](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5842s)]* **The topic** — Sinners overcoming the flesh. Now, I went and saw this movie this week. The movie is about sinners, but the movie is talking about our people. When you look at the movie, it was our people in slavery, the Jim Crow era, because that was a product of sin. So, I'm going to deal with our sins, because the last couple weeks I've been hearing about a lot of stuff. There's a lot of sin in the congregations. And the main sin that I see brothers and sisters deal with is lust.
+*[[1:37:54](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5874s)]* **The topic** — Sinners overcoming the flesh. Now, I went and saw this movie this week. The movie is about sinners, but the movie is talking about our people. When you look at the movie, it was our people in slavery, the Jim Crow era, because that was a product of sin. So, I'm going to deal with our sins, because the last couple weeks I've been hearing about a lot of stuff. There's a lot of sin in the congregations. And the main sin that I see brothers and sisters deal with is lust.
 
-**[Psalms 51:5](/bible/psalms/51#v5)**  *[[1:39:24](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5964s)]*
+**[Psalms 51:5](/bible/psalms/51#v5)**  *[[1:39:41](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5981s)]*
 
 > <sup>[5](/bible/psalms/51#v5)</sup> Behold, I was shapen in iniquity; and in sin did my mother conceive me.
 
 - In sin did my mother conceive me: So in sin we were conceived. We all were born with that sinful nature.
 
 
-**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[1:39:24](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=5964s)]*
+**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[1:40:17](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6017s)]*
 
 > <sup>[21](/bible/2-esdras/3#v21)</sup> For the first Adam bearing a wicked heart transgressed, and was overcome; and so be all they that are born of him.
 
@@ -325,12 +325,12 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - So be all they that are born of him: All of us that was born of Adam, guess what? We all got that wicked heart. Every last one of you inside here got a sinful evil nature. Some of y'all be coming and acting like you all right. I don't know if you think you fooling me, but I know what time it is.
 
 
-**[Isaiah 1:1](/bible/isaiah/1#v1)**  *[[1:40:23](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6023s)]*
+**[Isaiah 1:1](/bible/isaiah/1#v1)**  *[[1:41:23](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6083s)]*
 
 > <sup>[1](/bible/isaiah/1#v1)</sup> The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.
 
 
-**[Isaiah 1:4-5](/bible/isaiah/1#v4)**  *[[1:41:26](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6086s)]*
+**[Isaiah 1:4-5](/bible/isaiah/1#v4)**  *[[1:41:49](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6109s)]*
 
 > <sup>[4](/bible/isaiah/1#v4)</sup> Ah sinful nation, a people laden with iniquity, a seed of evildoers, children that are corrupters: they have forsaken the Lord, they have provoked the Holy One of Israel unto anger, they are gone away backward.
 
@@ -343,7 +343,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - The whole head is sick: Everybody is sick. But some of you all think you right. "I'm righteous." No. God says every one is sick.
 
 
-**[1 John 1:8-9](/bible/1-john/1#v8)**  *[[1:42:24](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6144s)]*
+**[1 John 1:8-9](/bible/1-john/1#v8)**  *[[1:43:21](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6201s)]*
 
 > <sup>[8](/bible/1-john/1#v8)</sup> If we say that we have no sin, we deceive ourselves, and the truth is not in us.
 
@@ -358,7 +358,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - The truth is not in us: You make God a liar when you say I'm not dealing with no sin. Every last one of you brothers inside here dealing with some It's just what level of demons you dealing with.
 
 
-**[1 Timothy 1:9-10](/bible/1-timothy/1#v9)**  *[[1:48:02](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6482s)]*
+**[1 Timothy 1:9-10](/bible/1-timothy/1#v9)**  *[[1:48:57](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6537s)]*
 
 > <sup>[9](/bible/1-timothy/1#v9)</sup> Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,
 
@@ -371,7 +371,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - For whoremongers: That's our people. Some of you all is whoremongers.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:50:57](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6657s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:51:15](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=6675s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -394,9 +394,9 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - But ye are washed: You could repent. Some of you was in these lifestyles. You come to IUIC, you could change from these things you used to do in the world. But don't bring your evil and filth up inside here, because we going to have to kick you out of here.
 
 
-*[[1:57:38](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7058s)]* If you're dealing with a homosexual spirit, you dealing with a lesbian spirit, you dealing with certain demons, you need to come and let the leaders know. If you got a child molestation spirit, you need to let us know, so we know to don't have the kids around you. Now we aware, so we could protect the congregants.
+*[[1:58:26](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7106s)]* If you're dealing with a homosexual spirit, you dealing with a lesbian spirit, you dealing with certain demons, you need to come and let the leaders know. If you got a child molestation spirit, you need to let us know, so we know to don't have the kids around you. Now we aware, so we could protect the congregants.
 
-**[2 Corinthians 12:21](/bible/2-corinthians/12#v21)**  *[[2:00:22](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7222s)]*
+**[2 Corinthians 12:21](/bible/2-corinthians/12#v21)**  *[[2:00:58](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7258s)]*
 
 > <sup>[21](/bible/2-corinthians/12#v21)</sup> And lest, when I come again, my God will humble me among you, and that I shall bewail many which have sinned already, and have not repented of the uncleanness and fornication and lasciviousness which they have committed.
 
@@ -405,7 +405,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - The uncleanness and fornication and lasciviousness: A lot of them went back into fornication, uncleanness, lasciviousness, all these nasty sexual acts. What happened in the church of Corinth is the same thing happening today in the last days. A lot of you brothers and sisters, you all came to the truth, you repent, and afterwards you've been in the truth a year, two years, three years, and you start burning. You start getting horny and you fell backwards. You going backwards.
 
 
-**[2 Corinthians 12:7-9](/bible/2-corinthians/12#v7)**  *[[2:04:34](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7474s)]*
+**[2 Corinthians 12:7-9](/bible/2-corinthians/12#v7)**  *[[2:05:22](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7522s)]*
 
 > <sup>[7](/bible/2-corinthians/12#v7)</sup> And lest I should be exalted above measure through the abundance of the revelations, there was given to me a thorn in the flesh, the messenger of Satan to buffet me, lest I should be exalted above measure.
 
@@ -418,7 +418,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - My grace is sufficient for thee: So he went to Christ to take away them sexual desire he was having. Did the Lord take it from Paul? So Paul had to keep fighting them urges. It's going to be the same thing for every last one of us. Them things you got inside of you that you repent of when you came here, you don't just repent and it leave. The only way you could become strong is by fighting them weaknesses that you got. This flesh is subject to sin. That's why you got them desires. But it's up to you to fight and control them desires.
 
 
-**[Romans 7:7-25](/bible/romans/7#v7)**  *[[2:08:14](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7694s)]*
+**[Romans 7:7-25](/bible/romans/7#v7)**  *[[2:08:22](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=7702s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -489,26 +489,26 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - With the mind I myself serve the law of God: That's the key thing right there. Your mind. That's what you got to use to serve God. Your mind is a gateway to everything else.
 
 
-**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[2:18:50](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8330s)]*
+**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[2:19:10](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8350s)]*
 
 > <sup>[27](/bible/1-corinthians/9#v27)</sup> But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.
 
 - Bring it into subjection: This flesh, you use your mind to bring it into subjection. You use your mind to control your flesh. The Lord want you to fight. The Lord want you to learn to control your body.
 
 
-**[Sirach 17:1](/bible/sirach/17#v1)**  *[[2:20:47](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8447s)]*
+**[Sirach 17:1](/bible/sirach/17#v1)**  *[[2:21:28](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8488s)]*
 
 > <sup>[1](/bible/sirach/17#v1)</sup> The Lord created man of the earth, and turned him into it again.
 
 
-**[Sirach 17:7](/bible/sirach/17#v7)**  *[[2:21:43](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8503s)]*
+**[Sirach 17:7](/bible/sirach/17#v7)**  *[[2:21:46](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8506s)]*
 
 > <sup>[7](/bible/sirach/17#v7)</sup> Withal he filled them with the knowledge of understanding, and shewed them good and evil.
 
 - Shewed them good and evil: And God showed us good and evil.
 
 
-**[Sirach 17:5-6](/bible/sirach/17#v5)**  *[[2:22:35](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8555s)]*
+**[Sirach 17:5-6](/bible/sirach/17#v5)**  *[[2:22:31](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8551s)]*
 
 > <sup>[5](/bible/sirach/17#v5)</sup> They received the use of the five operations of the Lord, and in the sixth place he imparted them understanding, and in the seventh speech, an interpreter of the cogitations thereof.
 
@@ -521,7 +521,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - Counsel, and a tongue, and eyes: So what we reading about there is senses. Remember the scripture says we must bring this body into subjection. Your senses is the key to bringing your body into subjection. Your senses is also referred to as your members.
 
 
-**[Romans 6:12-13](/bible/romans/6#v12)**  *[[2:24:25](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8665s)]*
+**[Romans 6:12-13](/bible/romans/6#v12)**  *[[2:24:57](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8697s)]*
 
 > <sup>[12](/bible/romans/6#v12)</sup> Let not sin therefore reign in your mortal body, that ye should obey it in the lusts thereof.
 
@@ -534,14 +534,14 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - Neither yield ye your members: Your members is going into your senses, your eyes, your ears, your mouth. Don't yield them unto unrighteousness, to sin.
 
 
-**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[2:26:27](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8787s)]*
+**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[2:26:56](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=8816s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
 - Evil communications corrupt good manners: What do you use to communicate with? You use your eyes. You use your ears, you use your mouth, and you use touch. So the Bible says evil communication is going to corrupt you. Even the movie that we watch, Sinners, there was a scene in that movie where the woman, she was committing adultery with the brother. You got to understand the things you look at, the things you listen to. Certain things is going to mess you up. It's going to put a spirit on you. You are communicating something to your flesh. If you entertain evil communication, it gonna corrupt you.
 
 
-**[Matthew 6:22](/bible/matthew/6#v22)**  *[[2:31:57](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9117s)]*
+**[Matthew 6:22](/bible/matthew/6#v22)**  *[[2:32:11](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9131s)]*
 
 > <sup>[22](/bible/matthew/6#v22)</sup> The light of the body is the eye: if therefore thine eye be single, thy whole body shall be full of light.
 
@@ -550,14 +550,14 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - Thine eye be single: If your eyes is single, you single in on the truth and putting in the work and on the Lord. So if you control what your eyes see, it's going to help you to fight the things you fighting inside. Stop reading them love novels. The reason you burning is because you are communicating with your flesh. Everything you look at, you hear, you are feeding the flesh.
 
 
-*[[2:34:02](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9242s)]* That goes back to the movie Sinners. It starts showing the devolution of music, how worse and worse the music get, and how evil our people getting into listening to music. So the things you listen to could put demons and unclean spirits on you. Some of you brothers, you dealing with homosexuality. Why would you allow another brother to come stay in your house if you dealing with homosexuality? You see the movie Sinners? That can't be us. Cuz then our God is not going to fight for us. If you brothers and sisters does not learn to control the desires that this flesh want, it's going to destroy you.
+*[[2:34:42](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9282s)]* That goes back to the movie Sinners. It starts showing the devolution of music, how worse and worse the music get, and how evil our people getting into listening to music. So the things you listen to could put demons and unclean spirits on you. Some of you brothers, you dealing with homosexuality. Why would you allow another brother to come stay in your house if you dealing with homosexuality? You see the movie Sinners? That can't be us. Cuz then our God is not going to fight for us. If you brothers and sisters does not learn to control the desires that this flesh want, it's going to destroy you.
 
-**[Matthew 6:23](/bible/matthew/6#v23)**  *[[2:38:00](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9480s)]*
+**[Matthew 6:23](/bible/matthew/6#v23)**  *[[2:38:18](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9498s)]*
 
 > <sup>[23](/bible/matthew/6#v23)</sup> But if thine eye be evil, thy whole body shall be full of darkness. If therefore the light that is in thee be darkness, how great is that darkness!
 
 
-**[James 1:13-15](/bible/james/1#v13)**  *[[2:38:00](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9480s)]*
+**[James 1:13-15](/bible/james/1#v13)**  *[[2:38:44](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9524s)]*
 
 > <sup>[13](/bible/james/1#v13)</sup> Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:
 
@@ -572,28 +572,28 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - When lust hath conceived: So there's stages.
 
 
-**[James 4:7](/bible/james/4#v7)**  *[[2:40:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9651s)]*
+**[James 4:7](/bible/james/4#v7)**  *[[2:41:10](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9670s)]*
 
 > <sup>[7](/bible/james/4#v7)</sup> Submit yourselves therefore to God. Resist the devil, and he will flee from you.
 
 - Resist the devil: If you resist Satan, you fight him, he's going to flee from you. So brothers and sisters, when you get that urge, them lust desires you got in your flesh, you got to fight it, and Satan is going to leave you.
 
 
-**[1 John 3:8](/bible/1-john/3#v8)**  *[[2:40:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9651s)]*
+**[1 John 3:8](/bible/1-john/3#v8)**  *[[2:41:49](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9709s)]*
 
 > <sup>[8](/bible/1-john/3#v8)</sup> He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil.
 
 - He that committeth sin is of the devil: If you commit sin, you give in to that lust, guess what? You are of the devil. In the movie Sinners, you all remember them demons, the vampires that said, "We need you to let us in." Satan cannot enter into you unless you allow him in. That's why the scripture says Satan enter into Judas. How he enter into Judas? Because Judas was covetous.
 
 
-**[Luke 4:13](/bible/luke/4#v13)**  *[[2:42:56](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9776s)]*
+**[Luke 4:13](/bible/luke/4#v13)**  *[[2:43:33](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9813s)]*
 
 > <sup>[13](/bible/luke/4#v13)</sup> And when the devil had ended all the temptation, he departed from him for a season.
 
 - For a season: So Satan will leave you for a season. After you resist him, he going to leave you. A brother hit me up the other day. He said, "Yo, Deac, man, this is six months. I ain't watched no porn." Brothers, you all got to fight them urge and them desires that you have. That's the only way.
 
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[2:43:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9831s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[2:44:43](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=9883s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
@@ -605,21 +605,21 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[2:49:26](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10166s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[2:50:07](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10207s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
 - Which war against the soul: This lust that we have in our flesh, if we don't learn to control it, it wars against your soul and it destroy your soul. Every time you fornicate, you commit adultery, you give into it, you destroying your soul piece by piece.
 
 
-**[Ecclesiastes 7:16](/bible/ecclesiastes/7#v16)**  *[[2:50:25](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10225s)]*
+**[Ecclesiastes 7:16](/bible/ecclesiastes/7#v16)**  *[[2:51:12](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10272s)]*
 
 > <sup>[16](/bible/ecclesiastes/7#v16)</sup> Be not righteous over much; neither make thyself over wise: why shouldest thou destroy thyself?
 
 - Neither make thyself over wise: Some of you all be acting like you perfect. All of you all got problems and issues and things you dealing with inside.
 
 
-**[Luke 18:10-13](/bible/luke/18#v10)**  *[[2:51:15](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10275s)]*
+**[Luke 18:10-13](/bible/luke/18#v10)**  *[[2:51:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10311s)]*
 
 > <sup>[10](/bible/luke/18#v10)</sup> Two men went up into the temple to pray; the one a Pharisee, and the other a publican.
 >
@@ -634,14 +634,14 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - God be merciful to me a sinner: God want you to admit you are a sinner, and he want you to ask him for mercy.
 
 
-**[Ecclesiastes 7:20](/bible/ecclesiastes/7#v20)**  *[[2:53:04](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10384s)]*
+**[Ecclesiastes 7:20](/bible/ecclesiastes/7#v20)**  *[[2:53:56](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10436s)]*
 
 > <sup>[20](/bible/ecclesiastes/7#v20)</sup> For there is not a just man upon earth, that doeth good, and sinneth not.
 
 - There is not a just man upon earth: There's not one just man on the earth that do good and that doesn't make mistakes. But what's the key thing? They repented.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[2:54:05](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10445s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[2:55:08](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10508s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
@@ -650,12 +650,12 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - The wicked shall fall into mischief: If you wicked, "The hell with this truth. I can't do it." But a righteous man, when he fall, we correct you, we kick you out of here, you going to say, "You know what? I deserve that. I'm going to take my judgment, and I'm going to fix my stuff, and I'm going to come back strong." Brothers and sisters, learn to control your senses, what you look at, what come out of your mouth, what you hear. Once you learn to control those senses, you will learn to control your body.
 
 
-**[Sirach 18:15](/bible/sirach/18#v15)**  *[[2:58:13](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10693s)]*
+**[Sirach 18:15](/bible/sirach/18#v15)**  *[[2:58:52](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10732s)]*
 
 > <sup>[15](/bible/sirach/18#v15)</sup> My son, blemish not thy good deeds, neither use uncomfortable words when thou givest any thing.
 
 
-**[Sirach 18:30-31](/bible/sirach/18#v30)**  *[[2:59:09](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10749s)]*
+**[Sirach 18:30-31](/bible/sirach/18#v30)**  *[[2:59:16](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=10756s)]*
 
 > <sup>[30](/bible/sirach/18#v30)</sup> Go not after thy lusts, but refrain thyself from thine appetites.
 
@@ -670,7 +670,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 
 *[[3:05:26](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11126s)]* **In The News: A speaker in a clip, not named on air: "Over the course of your marriage, you suspect him to be DL."** — DL mean down low. Now brothers, if you all battling homosexuality, don't come and talk about you want to marry one of these sisters. Let us know. In this truth, you cannot deal with each other deceitfully. If you cannot control your appetites and you can't control the desires of this flesh, it going to make you a laughingstock.
 
-**[Sirach 1:29-30](/bible/sirach/1#v29)**  *[[3:11:05](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11465s)]*
+**[Sirach 1:29-30](/bible/sirach/1#v29)**  *[[3:11:51](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11511s)]*
 
 > <sup>[29](/bible/sirach/1#v29)</sup> Be not an hypocrite in the sight of men, and take good heed what thou speakest.
 
@@ -687,14 +687,14 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - Thy heart is full of deceit: Some of you brothers, you come around us and you act like everything all good, and you in the midst of a bunch of evil stuff, man. And you think we don't see you, but we see you.
 
 
-**[Amos 9:10](/bible/amos/9#v10)**  *[[3:15:35](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11735s)]*
+**[Amos 9:10](/bible/amos/9#v10)**  *[[3:15:44](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11744s)]*
 
 > <sup>[10](/bible/amos/9#v10)</sup> All the sinners of my people shall die by the sword, which say, The evil shall not overtake nor prevent us.
 
 - All the sinners of my people shall die by the sword: The name of the lesson is sinners. Every last one of us that don't repent of our sins, the Bible says you going to die by the sword.
 
 
-**[Isaiah 33:14-17](/bible/isaiah/33#v14)**  *[[3:16:26](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11786s)]*
+**[Isaiah 33:14-17](/bible/isaiah/33#v14)**  *[[3:16:34](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11794s)]*
 
 > <sup>[14](/bible/isaiah/33#v14)</sup> The sinners in Zion are afraid; fearfulness hath surprised the hypocrites. Who among us shall dwell with the devouring fire? who among us shall dwell with everlasting burnings?
 
@@ -717,7 +717,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 - The land that is very far off: That's the kingdom of heaven. This is those of us that repent from our sins.
 
 
-**[2 Esdras 9:9-12](/bible/2-esdras/9#v9)**  *[[3:19:06](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=11946s)]*
+**[2 Esdras 9:9-12](/bible/2-esdras/9#v9)**  *[[3:20:02](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=12002s)]*
 
 > <sup>[9](/bible/2-esdras/9#v9)</sup> Then shall they be in pitiful case, which now have abused my ways: and they that have cast them away despitefully shall dwell in torments.
 
@@ -738,7 +738,7 @@ Reading from The White House, Presidential Actions: Strengthening and Unleashing
 
 ## In Closing
 
-*[[3:51:01](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=13861s)]* Hey, brothers and sisters, you remember, train yourself to control this flesh. The battle is to control this flesh. That's what this whole walk on the earth, that you came here on this earth to do. Bring this body under subjection. Now, once you bring them five senses under subjection, then you're going to attain the six and seven sense. Once you exercise these senses, you're going to be able to deal with strong meat.
+*[[3:52:07](https://www.youtube.com/watch?v=cLVm1ySK5vg&t=13927s)]* Hey, brothers and sisters, you remember, train yourself to control this flesh. The battle is to control this flesh. That's what this whole walk on the earth, that you came here on this earth to do. Bring this body under subjection. Now, once you bring them five senses under subjection, then you're going to attain the six and seven sense. Once you exercise these senses, you're going to be able to deal with strong meat.
 
 ---
 

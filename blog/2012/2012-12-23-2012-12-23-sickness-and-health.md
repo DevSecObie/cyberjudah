@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "health"]
 
 ## Introduction
 
-*[[0:22](https://www.youtube.com/watch?v=47FuyanZ7e8&t=22s)]* Today's topic is sickness and health. Where does it come from? What is the root of sickness, what is the root of health, where does it come from, how do we attain it? It is the one true God, the Lord of heaven and earth, that brings sickness and disease upon rebellious Israelites, and nine times out of ten the root of the sickness is sin, is breaking God's commandments.
+*[[0:28](https://www.youtube.com/watch?v=47FuyanZ7e8&t=28s)]* Today's topic is sickness and health. Where does it come from? What is the root of sickness, what is the root of health, where does it come from, how do we attain it? It is the one true God, the Lord of heaven and earth, that brings sickness and disease upon rebellious Israelites, and nine times out of ten the root of the sickness is sin, is breaking God's commandments.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:22](https://www.youtube.com/watch?v=47FuyanZ7e8&t=22s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:37](https://www.youtube.com/watch?v=47FuyanZ7e8&t=37s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Sickness and health: where does it come from? What is the root of sickness, what is the root of health, where does it come from, how do we attain it?
 
 
-**[Deuteronomy 28:15,61](/bible/deuteronomy/28#v15)**  *[[0:22](https://www.youtube.com/watch?v=47FuyanZ7e8&t=22s)]*
+**[Deuteronomy 28:15,61](/bible/deuteronomy/28#v15)**  *[[1:08](https://www.youtube.com/watch?v=47FuyanZ7e8&t=68s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Our people, we're the Israelites, and we are a very rebellious people, and the Most High prophesied: if you break my commandments, every sickness and every plague will I bring upon you.
 
 
-**[Exodus 4:11](/bible/exodus/4#v11)**  *[[2:50](https://www.youtube.com/watch?v=47FuyanZ7e8&t=170s)]*
+**[Exodus 4:11](/bible/exodus/4#v11)**  *[[2:59](https://www.youtube.com/watch?v=47FuyanZ7e8&t=179s)]*
 
 > <sup>[11](/bible/exodus/4#v11)</sup> And the Lord said unto him, Who hath made man’s mouth? or who maketh the dumb, or deaf, or the seeing, or the blind? have not I the Lord?
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "health"]
     A lot of you are saying, what does sin mean? Sin is the transgression of the law.
 
 
-**[Leviticus 11:7](/bible/leviticus/11#v7)**  *[[7:38](https://www.youtube.com/watch?v=47FuyanZ7e8&t=458s)]*
+**[Leviticus 11:7](/bible/leviticus/11#v7)**  *[[7:48](https://www.youtube.com/watch?v=47FuyanZ7e8&t=468s)]*
 
 > <sup>[7](/bible/leviticus/11#v7)</sup> And the swine, though he divide the hoof, and be clovenfooted, yet he cheweth not the cud; he is unclean to you.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - I'm getting on you because a lot of you, you men too, you and your Baptist churches and all that foolishness, you eat the pig, you raise the kids up on that stuff. I was there, been there, done that, but I thank the Lord what he delivered me from that.
 
 
-**[John 9:1-3](/bible/john/9#v1)**  *[[10:03](https://www.youtube.com/watch?v=47FuyanZ7e8&t=603s)]*
+**[John 9:1-3](/bible/john/9#v1)**  *[[10:23](https://www.youtube.com/watch?v=47FuyanZ7e8&t=623s)]*
 
 > <sup>[1](/bible/john/9#v1)</sup> And as Jesus passed by, he saw a man which was blind from his birth.
 >
@@ -132,7 +132,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Christ said this man did not sin, and it wasn't his parents; this man was born blind so that I could work the works of God. Christ and all the Israelites understood regeneration, that you come back in the world again and again. That's why when come Judgment Day there's going to be no mistakes: that baby that died this time at the age of three months, it's been here many times.
 
 
-**[John 9:19-34](/bible/john/9#v19)**  *[[14:44](https://www.youtube.com/watch?v=47FuyanZ7e8&t=884s)]*
+**[John 9:19-34](/bible/john/9#v19)**  *[[15:08](https://www.youtube.com/watch?v=47FuyanZ7e8&t=908s)]*
 
 > <sup>[19](/bible/john/9#v19)</sup> And they asked them, saying, Is this your son, who ye say was born blind? how then doth he now see?
 >
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - That's how you brothers and sisters got to be resilient. Your wicked church membership, you might have 10,000 members: to hell with them if they can't repent. Leave them be and come serve the one true God.
 
 
-**[Matthew 9:1-7](/bible/matthew/9#v1)**  *[[21:18](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1278s)]*
+**[Matthew 9:1-7](/bible/matthew/9#v1)**  *[[21:40](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1300s)]*
 
 > <sup>[1](/bible/matthew/9#v1)</sup> And he entered into a ship, and passed over, and came into his own city.
 >
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Christ could say both things. Why? Because he had the power. He's the master, he's the King of kings, the Lord of lords.
 
 
-**[Sirach 30:14-17](/bible/sirach/30#v14)**  *[[24:25](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1465s)]*
+**[Sirach 30:14-17](/bible/sirach/30#v14)**  *[[25:03](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1503s)]*
 
 > <sup>[14](/bible/sirach/30#v14)</sup> Better is the poor, being sound and strong of constitution, than a rich man that is afflicted in his body.
 >
@@ -231,7 +231,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Another relative had cancer in the breast. She said no, I'm not doing chemo no more. She was rebellious as hell; I used to try to show the scriptures, she used to party all the time. You got to repent, get your life right. Nah, you do that Bible thing, I'm getting my groove on. The cancer just took her over; the breast got like a rock; she was sick day upon day.
 
 
-**[Baruch 3:8](/bible/baruch/3#v8)**  *[[25:12](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1512s)]*
+**[Baruch 3:8](/bible/baruch/3#v8)**  *[[25:34](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1534s)]*
 
 > <sup>[8](/bible/baruch/3#v8)</sup> Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.
 
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - So what you talking about, you always got bills? The Bible says we are subject to payments. You ain't free, Negro. I don't care how rich you be, you ain't free.
 
 
-**[Sirach 38:1-4](/bible/sirach/38#v1)**  *[[30:39](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1839s)]*
+**[Sirach 38:1-4](/bible/sirach/38#v1)**  *[[31:23](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1883s)]*
 
 > <sup>[1](/bible/sirach/38#v1)</sup> Honour a physician with the honour due unto him for the uses which ye may have of him: for the Lord hath created him.
 >
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - The Lord has created medicines out of the earth, like many of the herbs that grow; that's where the healing begins. The Most High is the one that does it ultimately, but he gives herbs to help man. He that is wise will not hate them.
 
 
-**[Sirach 38:9-12](/bible/sirach/38#v9)**  *[[32:51](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1971s)]*
+**[Sirach 38:9-12](/bible/sirach/38#v9)**  *[[32:48](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1968s)]*
 
 > <sup>[9](/bible/sirach/38#v9)</sup> My son, in thy sickness be not negligent: but pray unto the Lord, and he will make thee whole.
 >
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Once you've prayed to the Lord, you've sacrificed the words of your lips in the name of Christ, then give place to the physician. Don't let him go from thee: you got need of a doctor.
 
 
-**[Psalms 103:2-3,18](/bible/psalms/103#v2)**  *[[32:51](https://www.youtube.com/watch?v=47FuyanZ7e8&t=1971s)]*
+**[Psalms 103:2-3,18](/bible/psalms/103#v2)**  *[[33:24](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2004s)]*
 
 > <sup>[2](/bible/psalms/103#v2)</sup> Bless the Lord, O my soul, and forget not all his benefits:
 >
@@ -299,7 +299,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - The Most High brings forth healing to those that remember his covenant.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[35:12](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2112s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[35:37](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2137s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -310,7 +310,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - How do you think one of the ways God judges you? It's called herpes, it's called AIDS, it's called gonorrhea, it's called crabs. Brother, why you scratching?
 
 
-**[2 Chronicles 16:12-13](/bible/2-chronicles/16#v12)**  *[[36:46](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2206s)]*
+**[2 Chronicles 16:12-13](/bible/2-chronicles/16#v12)**  *[[37:16](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2236s)]*
 
 > <sup>[12](/bible/2-chronicles/16#v12)</sup> And Asa in the thirty and ninth year of his reign was diseased in his feet, until his disease was exceeding great: yet in his disease he sought not to the Lord, but to the physicians.
 >
@@ -325,7 +325,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - King Asa didn't seek to the Lord, he went to his doctor: doctor, heal me. Doctor said lay down on my table and see what I do for you; oh, can't do nothing for you. Asa drop dead. So let us not make that mistake.
 
 
-**[Sirach 38:13-15](/bible/sirach/38#v13)**  *[[37:35](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2255s)]*
+**[Sirach 38:13-15](/bible/sirach/38#v13)**  *[[38:11](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2291s)]*
 
 > <sup>[13](/bible/sirach/38#v13)</sup> There is a time when in their hands there is good success.
 >
@@ -338,7 +338,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - He that sinneth before his maker, he that breaks the commandments, let him fall into the hand of the physician: you better go to the doctor, because you are about to get jacked up in the body. You're about to get sick, you're about to catch a disease.
 
 
-**[Job 13:4](/bible/job/13#v4)**  *[[38:19](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2299s)]*
+**[Job 13:4](/bible/job/13#v4)**  *[[39:30](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2370s)]*
 
 > <sup>[4](/bible/job/13#v4)</sup> But ye are forgers of lies, ye are all physicians of no value.
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Not only with the Tuskegee experiment: there were other cases where the white man did very vicious experiments in injecting sicknesses and diseases into our people, and would monitor us and see how long we could live, how long we could survive.
 
 
-**[Sirach 38:18-21](/bible/sirach/38#v18)**  *[[40:38](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2438s)]*
+**[Sirach 38:18-21](/bible/sirach/38#v18)**  *[[41:24](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2484s)]*
 
 > <sup>[18](/bible/sirach/38#v18)</sup> For of heaviness cometh death, and the heaviness of the heart breaketh strength.
 >
@@ -376,7 +376,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - The one that died that you crying for: you crying and crying, you can't do that man or that woman, your child, your mother, your father any good. You going to hurt yourself, because he or she is already dead; the baby's dead already. If you sorrow too much you going to hurt yourself.
 
 
-**[Sirach 30:21-25](/bible/sirach/30#v21)**  *[[43:57](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2637s)]*
+**[Sirach 30:21-25](/bible/sirach/30#v21)**  *[[44:23](https://www.youtube.com/watch?v=47FuyanZ7e8&t=2663s)]*
 
 > <sup>[21](/bible/sirach/30#v21)</sup> Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.
 >
@@ -403,7 +403,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Carefulness, meaning worry. You so worried about your car note, your house payment, it brings age before the time: here you are 30 looking like you 69. A cheerful and good heart will have a care for his diet, meaning what you eat, what you drink.
 
 
-**[Sirach 31:16-21](/bible/sirach/31#v16)**  *[[50:14](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3014s)]*
+**[Sirach 31:16-21](/bible/sirach/31#v16)**  *[[50:24](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3024s)]*
 
 > <sup>[16](/bible/sirach/31#v16)</sup> Eat as it becometh a man, those things which are set before thee; and devour not, lest thou be hated.
 >
@@ -436,7 +436,7 @@ tags: ["IUIC in the ClassRoom", "health"]
     Be not greedy upon it: there's a lot of meat, I can eat anything I want.
 
 
-**[2 Kings 13:14](/bible/2-kings/13#v14)**  *[[53:08](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3188s)]*
+**[2 Kings 13:14](/bible/2-kings/13#v14)**  *[[53:33](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3213s)]*
 
 > <sup>[14](/bible/2-kings/13#v14)</sup> Now Elisha was fallen sick of his sickness whereof he died. And Joash the king of Israel came down unto him, and wept over his face, and said, O my father, my father, the chariot of Israel, and the horsemen thereof.
 
@@ -445,14 +445,14 @@ tags: ["IUIC in the ClassRoom", "health"]
 - Elisha didn't get sick because he was sinning, or the Bible really doesn't explain it, but that's how the Most High desired to take Elisha out.
 
 
-**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[53:08](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3188s)]*
+**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[53:54](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3234s)]*
 
 > <sup>[13](/bible/proverbs/15#v13)</sup> A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.
 
 - By sorrow of the heart the spirit is broken: that's how sickness can creep in.
 
 
-**[Proverbs 17:22](/bible/proverbs/17#v22)**  *[[53:54](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3234s)]*
+**[Proverbs 17:22](/bible/proverbs/17#v22)**  *[[54:12](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3252s)]*
 
 > <sup>[22](/bible/proverbs/17#v22)</sup> A merry heart doeth good like a medicine: but a broken spirit drieth the bones.
 
@@ -461,7 +461,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - That broken spirit is that sorrowful spirit, that sad spirit.
 
 
-**[Job 33:14-28](/bible/job/33#v14)**  *[[54:42](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3282s)]*
+**[Job 33:14-28](/bible/job/33#v14)**  *[[54:49](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3289s)]*
 
 > <sup>[14](/bible/job/33#v14)</sup> For God speaketh once, yea twice, yet man perceiveth it not.
 >
@@ -510,7 +510,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 
 ## In Closing
 
-*[[58:07](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3487s)]* He looketh upon men, and if any man say I have sinned and perverted that which was right: that's what the Lord wants you to say, that you have perverted that which is right. So brothers and sisters, I'm going to end it there.
+*[[58:01](https://www.youtube.com/watch?v=47FuyanZ7e8&t=3481s)]* He looketh upon men, and if any man say I have sinned and perverted that which was right: that's what the Lord wants you to say, that you have perverted that which is right. So brothers and sisters, I'm going to end it there.
 
 ## Announcements & References
 

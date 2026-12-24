@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 
 ## Introduction
 
-*[[4:05](https://www.youtube.com/watch?v=anZj4-YP_hk&t=245s)]* Shalom Israel, Most High in Christ bless. Happy Sabbath. Happy Feast of Tabernacles. We out here in the wilderness. We out here in the middle of nowhere. Got the fire going. We got the men, women, and children out here. It's Friday night raw live in the wilderness. First time. All praises to the Most High.
+*[[0:00](https://www.youtube.com/watch?v=anZj4-YP_hk&t=0s)]* Shalom Israel, Most High in Christ bless. Happy Sabbath. Happy Feast of Tabernacles. We out here in the wilderness. We out here in the middle of nowhere. Got the fire going. We got the men, women, and children out here. It's Friday night raw live in the wilderness. First time. All praises to the Most High.
 
 ## Scriptures Opened
 
@@ -38,9 +38,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - because the disposition of thine heart is good: When a person has a good disposition in their heart, it's good, people are going to listen to them.
 
 
-*[[5:18](https://www.youtube.com/watch?v=anZj4-YP_hk&t=318s)]* **The fast in captivity** — So last week I had people email me about the fasting. There was someone that says that they were confused because I said whoever can't do the fast, we can fast for you. And I said use your discretion with your kids. So I just want to clear up that confusion. When our forefathers declared a fast, there was no child services. There was no ACS. There wasn't no people knocking on their door to see if they were feeding their kids. There was no ASPCA or no animal control to see why do you have the sheep making noise and the cows and you're not feeding them. We are in captivity. So, you stupid that cannot discern between reality and where we are right now, don't call me with that foolishness. We are in captivity. We can't just do what we want, whenever we want. There's guidelines, there's rules, there's regulations. And the scriptures tell you to obey the powers that be. And your neighbor, if your neighbor know you're not feeding your kid, if you're doing basic stuff that's in the Bible, he's going to call you a cult and call the police on you. And the first thing that's going to come out your mouth in court is Deacon Asaph said.
+*[[4:58](https://www.youtube.com/watch?v=anZj4-YP_hk&t=298s)]* **The fast in captivity** — So last week I had people email me about the fasting. There was someone that says that they were confused because I said whoever can't do the fast, we can fast for you. And I said use your discretion with your kids. So I just want to clear up that confusion. When our forefathers declared a fast, there was no child services. There was no ACS. There wasn't no people knocking on their door to see if they were feeding their kids. There was no ASPCA or no animal control to see why do you have the sheep making noise and the cows and you're not feeding them. We are in captivity. So, you stupid that cannot discern between reality and where we are right now, don't call me with that foolishness. We are in captivity. We can't just do what we want, whenever we want. There's guidelines, there's rules, there's regulations. And the scriptures tell you to obey the powers that be. And your neighbor, if your neighbor know you're not feeding your kid, if you're doing basic stuff that's in the Bible, he's going to call you a cult and call the police on you. And the first thing that's going to come out your mouth in court is Deacon Asaph said.
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[11:48](https://www.youtube.com/watch?v=anZj4-YP_hk&t=708s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[11:53](https://www.youtube.com/watch?v=anZj4-YP_hk&t=713s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - So, we're rehearsing right now. And there's conditions that the Lord has put in place so we cannot do everything exactly the way it is. I can have some idiot tell me, "Why y'all not putting the blood on your doorpost of your house at Passover?" I said, "You go and do that in the hood." And you watch how quick they come and drag your black ass out and put you on the news. You want to go and kill a animal in the projects and put the goat blood on your door. You stupid.
 
 
-**[Psalms 25:11](/bible/psalms/25#v11)**  *[[13:31](https://www.youtube.com/watch?v=anZj4-YP_hk&t=811s)]*
+**[Psalms 25:11](/bible/psalms/25#v11)**  *[[13:58](https://www.youtube.com/watch?v=anZj4-YP_hk&t=838s)]*
 
 > <sup>[11](/bible/psalms/25#v11)</sup> For thy name’s sake, O Lord, pardon mine iniquity; for it is great.
 
@@ -62,14 +62,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - pardon mine iniquity; for it is great: We want our sins to be pardoned. Because I know I did a lot of bad things. So, I don't point no fingers at nobody. If y'all see me come for somebody, it's because they trying to harm y'all. So, I'll go into war mode. Y'all my family. I lost my whole entire family. And I'm not going to sit back and just relax while some coming at me with some accusations to try and tarnish us so that you people don't believe in us. And at the same time, I'm not going to act like I'm some choir boy.
 
 
-**[Jeremiah 50:20](/bible/jeremiah/50#v20)**  *[[15:26](https://www.youtube.com/watch?v=anZj4-YP_hk&t=926s)]*
+**[Jeremiah 50:20](/bible/jeremiah/50#v20)**  *[[16:18](https://www.youtube.com/watch?v=anZj4-YP_hk&t=978s)]*
 
 > <sup>[20](/bible/jeremiah/50#v20)</sup> In those days, and in that time, saith the Lord, the iniquity of Israel shall be sought for, and there shall be none; and the sins of Judah, and they shall not be found: for I will pardon them whom I reserve.
 
 - the iniquity of Israel shall be sought for, and there shall be none: If he's that great an entity, a being that he's going to look at all the wicked we did and say, "You know what? I ain't going to bring it up no more." I'm not holding on to stuff. If he says, "I'm going to look at the sins that you did and they will not be found no more." I got to extend that to everybody else if they come correct. We come to him the right way, he'll let us off the hook. And that's what I believe. I'm following his pattern. We're made in the likeness of him and his image.
 
 
-**[Sirach 28:3-5](/bible/sirach/28#v3)**  *[[17:54](https://www.youtube.com/watch?v=anZj4-YP_hk&t=1074s)]*
+**[Sirach 28:3-5](/bible/sirach/28#v3)**  *[[18:30](https://www.youtube.com/watch?v=anZj4-YP_hk&t=1110s)]*
 
 > <sup>[3](/bible/sirach/28#v3)</sup> One man beareth hatred against another, and doth he seek pardon from the Lord?
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - who will intreat for pardon of his sins: How are you going to get a pardon if all that's on your mind is hatred? That's why I'm explaining to y'all tonight, some people you cannot fix things with. If you're asking me should you apologize and you know, after watching all these classes, you didn't do nothing wrong, something is wrong with you.
 
 
-**[Sirach 21:1](/bible/sirach/21#v1)**  *[[29:44](https://www.youtube.com/watch?v=anZj4-YP_hk&t=1784s)]*
+**[Sirach 21:1](/bible/sirach/21#v1)**  *[[30:18](https://www.youtube.com/watch?v=anZj4-YP_hk&t=1818s)]*
 
 > <sup>[1](/bible/sirach/21#v1)</sup> My son, hast thou sinned? do so no more, but ask pardon for thy former sins.
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - There was a sister that emailed us because she said Malachi said to pray for our forefathers that sinned. What does the Bible say? Ask pardon for what? Former, former cuz a lot of you didn't come here perfect. A lot of us made mistakes that the Most High could judge us for at any time. He may not get you in this lifetime. The Bible says to ask pardon for your former sins. Nobody came here perfect. We did things before we got here. And some of you never paid for it.
 
 
-**[Exodus 34:7](/bible/exodus/34#v7)**  *[[31:22](https://www.youtube.com/watch?v=anZj4-YP_hk&t=1882s)]*
+**[Exodus 34:7](/bible/exodus/34#v7)**  *[[32:08](https://www.youtube.com/watch?v=anZj4-YP_hk&t=1928s)]*
 
 > <sup>[7](/bible/exodus/34#v7)</sup> Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children’s children, unto the third and to the fourth generation.
 
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - visiting the iniquity of the fathers upon the children: Some of our sins follow us. I know for my own self. I did things. I've been in this truth for 20 something years and I know when things go wrong it's because of what you did 10 years ago. It's because of what you did 12 years ago. The Lord didn't say, "Oh, look at Deacon Asaph, he's just he's transformed. He's a part of IUIC." No, I was a back then and I did a lot of bad things. So that's why it says to ask forgiveness for your former sins.
 
 
-**[John 8:3-9](/bible/john/8#v3)**  *[[37:45](https://www.youtube.com/watch?v=anZj4-YP_hk&t=2265s)]*
+**[John 8:3-9](/bible/john/8#v3)**  *[[38:40](https://www.youtube.com/watch?v=anZj4-YP_hk&t=2320s)]*
 
 > <sup>[3](/bible/john/8#v3)</sup> And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst,
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - went out one by one: One by one they left. You know why? Cuz they was like, "Damn. Yes, she's nasty cheating on her husband, but I did some evil stuff, too." That's what Christ did. He said, "I know what the scripture say, but you just as wicked and you want to kill her." Do we not see that in Israel? We see that in Israel. People in everybody else's business and you know you wicked. You want to condemn, you want to harm, you say how much you hate and this person did this to me and you not stopping to think of all the evil you did and God still have mercy on you and gave you a chance.
 
 
-**[Luke 7:36-48](/bible/luke/7#v36)**  *[[52:15](https://www.youtube.com/watch?v=anZj4-YP_hk&t=3135s)]*
+**[Luke 7:36-48](/bible/luke/7#v36)**  *[[52:49](https://www.youtube.com/watch?v=anZj4-YP_hk&t=3169s)]*
 
 > <sup>[36](/bible/luke/7#v36)</sup> And one of the Pharisees desired him that he would eat with him. And he went into the Pharisee’s house, and sat down to meat.
 
@@ -196,7 +196,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - Thy sins are forgiven: He told, "I forgive you." Yes, these people in this room is condemning you. And they calling you all type of names and they saying you nasty Keisha, but me, I forgive you. And that's what we got to learn in this truth. That's what makes you powerful. That's what makes you useful with God. That's what makes anything you did wrong, the Lord will have mercy on you and forgive you. It's not how well you keep the commandments. It's how you interact with other people that matters.
 
 
-**[Matthew 19:16-22](/bible/matthew/19#v16)**  *[[1:11:20](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4280s)]*
+**[Matthew 19:16-22](/bible/matthew/19#v16)**  *[[1:11:51](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4311s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - for he had great possessions: All he was thinking about is I ain't giving up my stuff for these That's what he was thinking in his head. I'm not helping nobody. This is mine, mine, mine. So, for you to be great in this truth, always consider the people around you. Always think about literally what would Jesus do. Always think about everlasting life. Nothing is more important than living forever. Why walk this earth and be a nobody, a loser with no compassion and hatred in your heart and then die and nobody remembers you?
 
 
-**[Psalms 133:1-3](/bible/psalms/133#v1)**  *[[1:18:31](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4711s)]*
+**[Psalms 133:1-3](/bible/psalms/133#v1)**  *[[1:18:56](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4736s)]*
 
 > <sup>[1](/bible/psalms/133#v1)</sup> Behold, how good and how pleasant it is for brethren to dwell together in unity!
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - even life for evermore: This is life forevermore. This is a blessing that we dwell together in unity.
 
 
-**[Psalms 134:1-3](/bible/psalms/134#v1)**  *[[1:20:29](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4829s)]*
+**[Psalms 134:1-3](/bible/psalms/134#v1)**  *[[1:20:39](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4839s)]*
 
 > <sup>[1](/bible/psalms/134#v1)</sup> Behold, bless ye the Lord, all ye servants of the Lord, which by night stand in the house of the Lord.
 
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - bless thee out of Zion: Zion is a people before a place.
 
 
-**[1 John 1:1-10](/bible/1-john/1#v1)**  *[[1:22:02](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4922s)]*
+**[1 John 1:1-10](/bible/1-john/1#v1)**  *[[1:23:10](https://www.youtube.com/watch?v=anZj4-YP_hk&t=4990s)]*
 
 > <sup>[1](/bible/1-john/1#v1)</sup> That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled, of the Word of life;
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - If we say that we have not sinned, we make him a liar: I don't want to make Christ a liar. He's the greatest human being to ever walk the face of the earth. So, what you should take from this gathering, what you should take from these scriptures is how do I make myself better by admitting my fault? Stop pointing fingers at everybody else, cuz we can easily point fingers at everybody else and see what they doing wrong. And say, "How could I be a better person to this individual?"
 
 
-**[1 John 2:1-9](/bible/1-john/2#v1)**  *[[1:33:12](https://www.youtube.com/watch?v=anZj4-YP_hk&t=5592s)]*
+**[1 John 2:1-9](/bible/1-john/2#v1)**  *[[1:33:15](https://www.youtube.com/watch?v=anZj4-YP_hk&t=5595s)]*
 
 > <sup>[1](/bible/1-john/2#v1)</sup> My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous:
 >
@@ -331,9 +331,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - He that saith he is in the light, and hateth his brother: You got fringes on. You got the beard. You got the skirt, but you got hatred in your heart for your brother.
 
 
-*[[1:38:45](https://www.youtube.com/watch?v=anZj4-YP_hk&t=5925s)]* **Love from a distance** — So, this is how you stay in the graces of the Father. You got to know how to love your brother at all times. Even when they making you sick. Okay, some people you got to love from a distance. Okay, there's people I don't interact with, but if they need me, I'mma make sure, "Yo, I got you." But I stay away from you for my safety. I'm not going to let you come and pull me out the spirit or hurt me. But you're not going to be able to say, "Deacon Asaph don't like me." I said I'm going to love you from a distance because you're dangerous. When you need me, I'm there for you, but I'm not going to be in your presence so you can harm me. I'm going to show you Christ did the same thing.
+*[[1:39:21](https://www.youtube.com/watch?v=anZj4-YP_hk&t=5961s)]* **Love from a distance** — So, this is how you stay in the graces of the Father. You got to know how to love your brother at all times. Even when they making you sick. Okay, some people you got to love from a distance. Okay, there's people I don't interact with, but if they need me, I'mma make sure, "Yo, I got you." But I stay away from you for my safety. I'm not going to let you come and pull me out the spirit or hurt me. But you're not going to be able to say, "Deacon Asaph don't like me." I said I'm going to love you from a distance because you're dangerous. When you need me, I'm there for you, but I'm not going to be in your presence so you can harm me. I'm going to show you Christ did the same thing.
 
-**[John 2:23-25](/bible/john/2#v23)**  *[[1:40:20](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6020s)]*
+**[John 2:23-25](/bible/john/2#v23)**  *[[1:40:02](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6002s)]*
 
 > <sup>[23](/bible/john/2#v23)</sup> Now when he was in Jerusalem at the passover, in the feast day, many believed in his name, when they saw the miracles which he did.
 
@@ -350,7 +350,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - for he knew what was in man: I know what's in men. Hatred, malice, arguing, sneaking, deceit, betrayal, judgment. So, did he say, "Well, I'm not going to die for them?" He still came and laid down his life for them, but he helped them from a distance. Cuz some people you let them into your personal space and they will destroy you. They will gather information about you. They'll talk about you. They'll gossip to other people and they'll do it over and over and over and over. And that's why Christ said he committed himself to no man, for he knew what was in them. But at the same time, the nation needed him, he laid down his life.
 
 
-**[1 John 2:10-13](/bible/1-john/2#v10)**  *[[1:41:48](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6108s)]*
+**[1 John 2:10-13](/bible/1-john/2#v10)**  *[[1:42:07](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6127s)]*
 
 > <sup>[10](/bible/1-john/2#v10)</sup> He that loveth his brother abideth in the light, and there is none occasion of stumbling in him.
 
@@ -369,7 +369,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - because ye have known the Father: We now know God. We didn't know who the Messiah was. We didn't know who our savior was, our king. We didn't know nothing about no fringes, no commandments, no high holy days.
 
 
-**[Malachi 3:13-16](/bible/malachi/3#v13)**  *[[1:44:23](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6263s)]*
+**[Malachi 3:13-16](/bible/malachi/3#v13)**  *[[1:45:18](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6318s)]*
 
 > <sup>[13](/bible/malachi/3#v13)</sup> Your words have been stout against me, saith the Lord. Yet ye say, What have we spoken so much against thee?
 
@@ -392,7 +392,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - and the Lord hearkened, and heard it: God is listening to us right now. He's hearing everything this dialogue.
 
 
-**[Sirach 1:25-28](/bible/sirach/1#v25)**  *[[1:52:49](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6769s)]*
+**[Sirach 1:25-28](/bible/sirach/1#v25)**  *[[1:53:34](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6814s)]*
 
 > <sup>[25](/bible/sirach/1#v25)</sup> The parables of knowledge are in the treasures of wisdom: but godliness is an abomination to a sinner.
 
@@ -411,7 +411,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 - come not unto him with a double heart: Now you're confused. Now, I don't know. I don't know. That's the first sign of somebody slipping. All of a sudden, you don't know what the scriptures say that we've been teaching you all this time.
 
 
-**[Sirach 2:7-10](/bible/sirach/2#v7)**  *[[1:56:20](https://www.youtube.com/watch?v=anZj4-YP_hk&t=6980s)]*
+**[Sirach 2:7-10](/bible/sirach/2#v7)**  *[[1:56:42](https://www.youtube.com/watch?v=anZj4-YP_hk&t=7002s)]*
 
 > <sup>[7](/bible/sirach/2#v7)</sup> Ye that fear the Lord, wait for his mercy; and go not aside, lest ye fall.
 
@@ -438,7 +438,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "mercy"]
 
 ## In Closing
 
-*[[1:57:59](https://www.youtube.com/watch?v=anZj4-YP_hk&t=7079s)]* So, it's 1:00. I'm going to end it there. As always, it's a pleasure being with y'all. Don't lose that faith. Keep that hope going. Brothers and sisters online, you know, we got to respect the area we're in. So, Most High and Christ blessed you and shalom.
+*[[1:58:16](https://www.youtube.com/watch?v=anZj4-YP_hk&t=7096s)]* So, it's 1:00. I'm going to end it there. As always, it's a pleasure being with y'all. Don't lose that faith. Keep that hope going. Brothers and sisters online, you know, we got to respect the area we're in. So, Most High and Christ blessed you and shalom.
 
 ---
 

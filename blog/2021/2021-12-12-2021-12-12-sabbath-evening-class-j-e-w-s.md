@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 
 ## Introduction
 
-*[[16:08](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=968s)]* All right, shalom y'all. Shalom. Happy Sabbath. All right. Today's topic is entitled Jews. It's an acronym, J-E-W-S. What the acronym stands for, I'll deal with a little later on in the class. For now, the title is called Jews. J.E.W.S. Jews, acronym. All right, each letter stands for something. Us being the Jews: what God requires us to do, being Jews, being his people.
+*[[17:18](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1038s)]* All right, shalom y'all. Shalom. Happy Sabbath. All right. Today's topic is entitled Jews. It's an acronym, J-E-W-S. What the acronym stands for, I'll deal with a little later on in the class. For now, the title is called Jews. J.E.W.S. Jews, acronym. All right, each letter stands for something. Us being the Jews: what God requires us to do, being Jews, being his people.
 
 ## Scriptures Opened
 
-**[Deuteronomy 4:1-10](/bible/deuteronomy/4#v1)**  *[[17:54](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1074s)]*
+**[Deuteronomy 4:1-10](/bible/deuteronomy/4#v1)**  *[[18:16](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1096s)]*
 
 > <sup>[1](/bible/deuteronomy/4#v1)</sup> Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the Lord God of your fathers giveth you.
 
@@ -66,14 +66,14 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and that they may teach their children: So it was to be a generational edification. We were to learn, teach our children from generation and generation. Your sons and their sons will teach their wives and their daughters, and so on and so forth. It was to be a generational thing. Of course, we declined from that. We were backsliding people. We rebelled against it. We revolted. So that's what the Lord said: keep the commandments of God and teach your children, that way the generations that come after can maintain that same order and structure and unification as a people.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[23:14](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1394s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[23:22](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1402s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
 - the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth: The Lord said he has chosen us to be a special people unto himself above all people upon the face of the earth. Why? Because he gave us laws, statutes and commandments that no other nation was given. None. Only us.
 
 
-**[Wisdom of Solomon 19:6](/bible/wisdom-of-solomon/19#v6)**  *[[24:15](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1455s)]*
+**[Wisdom of Solomon 19:6](/bible/wisdom-of-solomon/19#v6)**  *[[24:17](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1457s)]*
 
 > <sup>[6](/bible/wisdom-of-solomon/19#v6)</sup> For the whole creature in his proper kind was fashioned again anew, serving the peculiar commandments that were given unto them, that thy children might be kept without hurt:
 
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - that thy children might be kept without hurt: Not be overthrown by the nations that were not given those laws that surrounded us. That's what the commandments were given to us for. They were peculiar because they were given, they were exclusive. They were given to an exclusive people for an exclusive purpose. The Bible is not inclusive, it is exclusive. Christianity is inclusive. Roman Catholicism by definition is inclusive, from which Christianity derives from. The Bible is an exclusive book given to an exclusive people by an exclusive one and only God, that only belong to us. Christianity has made that contrary.
 
 
-**[Matthew 5:11-15](/bible/matthew/5#v11)**  *[[26:43](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1603s)]*
+**[Matthew 5:11-15](/bible/matthew/5#v11)**  *[[26:54](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=1614s)]*
 
 > <sup>[11](/bible/matthew/5#v11)</sup> Blessed are ye, when men shall revile you, and persecute you, and shall say all manner of evil against you falsely, for my sake.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and it giveth light unto all that are in the house: And it gives light unto who? Right, so who's the light? What is the light, and who was in the house?
 
 
-**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[36:02](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2162s)]*
+**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[36:38](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2198s)]*
 
 > <sup>[23](/bible/proverbs/6#v23)</sup> For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life:
 
@@ -138,21 +138,21 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and reproofs of instruction are the way of life: And reproofs of instruction, from the laws and commandments God gave us, which make us peculiar, are what? Are the ways of life. Are the ways of how to live.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[36:47](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2207s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[37:37](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2257s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
 - I am not sent but unto the lost sheep of the house of Israel: So the house that the light gives light to is the house of Israel. Not the house of all nations, not the house of everybody. The house of Israel, and Israel alone. Y'all understand?
 
 
-**[Matthew 5:16-17](/bible/matthew/5#v16)**  *[[37:43](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2263s)]*
+**[Matthew 5:16-17](/bible/matthew/5#v16)**  *[[38:12](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2292s)]*
 
 > <sup>[16](/bible/matthew/5#v16)</sup> Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.
 >
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
 
-**[Matthew 10:16-26](/bible/matthew/10#v16)**  *[[38:32](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2312s)]*
+**[Matthew 10:16-26](/bible/matthew/10#v16)**  *[[39:06](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2346s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 >
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and hid, that shall not be known: Will be eventually revealed, will be known.
 
 
-**[Matthew 5:6-8](/bible/matthew/5#v6)**  *[[41:34](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2494s)]*
+**[Matthew 5:6-8](/bible/matthew/5#v6)**  *[[42:29](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2549s)]*
 
 > <sup>[6](/bible/matthew/5#v6)</sup> Blessed are they which do hunger and thirst after righteousness: for they shall be filled.
 
@@ -210,9 +210,9 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - Blessed are the pure in heart: Meaning what? Pure means what? You can't be moved in this truth, regardless of what tribulation happens. You're not going nowhere. Because, brothers, tribulation is coming. Tribulation is coming.
 
 
-*[[43:14](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2594s)]* So keeping these commandments that make us again peculiar, exclusive, special, we must learn to do these things here. This is what is going to make us become reviled, hated and persecuted. This right here. Because America is the exact opposite of what this verse says. Stands for the opposite of this verse.
+*[[43:21](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2601s)]* So keeping these commandments that make us again peculiar, exclusive, special, we must learn to do these things here. This is what is going to make us become reviled, hated and persecuted. This right here. Because America is the exact opposite of what this verse says. Stands for the opposite of this verse.
 
-**[2 Corinthians 6:17-18](/bible/2-corinthians/6#v17)**  *[[43:14](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2594s)]*
+**[2 Corinthians 6:17-18](/bible/2-corinthians/6#v17)**  *[[43:46](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2626s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -227,7 +227,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and ye shall be my sons and daughters: You shall be my sons and what? Daughters. Because he's referring to sisters also. God deals with both, but one has leadership over the other. It's just clear.
 
 
-**[Isaiah 43:5-7](/bible/isaiah/43#v5)**  *[[44:56](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2696s)]*
+**[Isaiah 43:5-7](/bible/isaiah/43#v5)**  *[[45:20](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2720s)]*
 
 > <sup>[5](/bible/isaiah/43#v5)</sup> Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west;
 
@@ -244,14 +244,14 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - I have made him: Made him as an Israel.
 
 
-**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[46:47](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2807s)]*
+**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[47:13](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2833s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 
 - Likewise, ye wives: So why is he saying likewise? What is he talking about? Likewise, meaning also.
 
 
-**[1 Peter 2:18](/bible/1-peter/2#v18)**  *[[46:47](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2807s)]*
+**[1 Peter 2:18](/bible/1-peter/2#v18)**  *[[47:30](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2850s)]*
 
 > <sup>[18](/bible/1-peter/2#v18)</sup> Servants, be subject to your masters with all fear; not only to the good and gentle, but also to the froward.
 
@@ -260,9 +260,9 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - not only to the good and gentle: So you must be respectful to your masters, the gentle ones and the ones who may not be so gentle, because that's your job. You're a servant. That's your job. Servants be subject to your masters, as in a servant of Israel, a maidservant, a manservant, being subject to their Hebrew servant. It's going into the law of the Hebrew servant.
 
 
-*[[48:45](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2925s)]* **The Hebrew servant** — You also write this down: you have Exodus 21. Exodus 21 verse 1, I think down to like eight or nine. They would work for no more than six years. Seventh year they go free. If they chose to be a perpetual servant of yours, that was their option. But the legality of it was no more than six years.
+*[[49:25](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2965s)]* **The Hebrew servant** — You also write this down: you have Exodus 21. Exodus 21 verse 1, I think down to like eight or nine. They would work for no more than six years. Seventh year they go free. If they chose to be a perpetual servant of yours, that was their option. But the legality of it was no more than six years.
 
-**[Leviticus 25:39-41](/bible/leviticus/25#v39)**  *[[49:43](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2983s)]*
+**[Leviticus 25:39-41](/bible/leviticus/25#v39)**  *[[49:53](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=2993s)]*
 
 > <sup>[39](/bible/leviticus/25#v39)</sup> And if thy brother that dwelleth by thee be waxen poor, and be sold unto thee; thou shalt not compel him to serve as a bondservant:
 
@@ -285,14 +285,14 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and unto the possession of his fathers shall he return: Right, so that's your servant obeying masters. That's what the servant did. Talking about your own brother, you serving your brother.
 
 
-**[1 Peter 2:18](/bible/1-peter/2#v18)**  *[[51:59](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3119s)]*
+**[1 Peter 2:18](/bible/1-peter/2#v18)**  *[[52:06](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3126s)]*
 
 > <sup>[18](/bible/1-peter/2#v18)</sup> Servants, be subject to your masters with all fear; not only to the good and gentle, but also to the froward.
 
 - but also to the froward: Mean to the rude, disrespectful, because that's still your job.
 
 
-**[1 Peter 3:1-4](/bible/1-peter/3#v1)**  *[[51:59](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3119s)]*
+**[1 Peter 3:1-4](/bible/1-peter/3#v1)**  *[[52:33](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3153s)]*
 
 - Likewise: Like, the same way the servant obeys the master.
 
@@ -323,7 +323,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 
 <div class="reading">
 
-Reading from Definition of "meek"  *[[57:33](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3453s)]*
+Reading from Definition of "meek"  *[[58:08](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3488s)]*
 
 > meek, quiet, gentle, and easily imposed on
 
@@ -354,16 +354,16 @@ Reading from Definition of "meek"  *[[57:33](https://www.youtube.com/watch?v=tpw
 </div>
 
 
-**[1 Peter 3:4](/bible/1-peter/3#v4)**  *[[1:01:07](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3667s)]*
+**[1 Peter 3:4](/bible/1-peter/3#v4)**  *[[1:01:32](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3692s)]*
 
 > <sup>[4](/bible/1-peter/3#v4)</sup> But let it be the hidden man of the heart, in that which is not corruptible, even the ornament of a meek and quiet spirit, which is in the sight of God of great price.
 
 - in that which is not corruptible: Right, because if Christ is not in the sisters, they become easily corruptible. Corrupted how? With feminism. Because feminism is borderline lesbianism. Borderline, this is, I'm a man too. This is borderline homosexuality. It pretty much is. You become masculine. Now you're stepping in the masculine role, which is not your role. Women say things like, I'll be feminine to the right man. That's like a man saying, I'd be masculine to the right woman. How'd that sound to you then? I sound gay as hell. Double standard BS with y'all, man.
 
 
-*[[1:02:49](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3769s)]* Because I've heard that the woman is the gift to the man. Let's see what a gift of the Lord is.
+*[[1:02:44](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3764s)]* Because I've heard that the woman is the gift to the man. Let's see what a gift of the Lord is.
 
-**[Sirach 26:14](/bible/sirach/26#v14)**  *[[1:02:49](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3769s)]*
+**[Sirach 26:14](/bible/sirach/26#v14)**  *[[1:03:06](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=3786s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 
@@ -372,7 +372,7 @@ Reading from Definition of "meek"  *[[57:33](https://www.youtube.com/watch?v=tpw
 - and there is nothing so much worth as a mind well instructed: Because she learns it from her father's and her mother, how to be silent and quiet and loving. She learns that from watching her mother with her husband, or her father. That's how she learns that. She learns to become a gift. She is groomed to become a gift. But the modern woman says, no, I'm a gift regardless, because I sit on the gift every day. That's not a gift. It's not a gift. It's a gift when it comes to silence and submission, submissiveness. Then it's a gift. Then we enjoy it. The box depreciates in value when you don't shut the hell up and be quiet. Because men are very simple. It's the four S's: sex, silence, submission and sustenance. Women are not that simple. Y'all are very complicated. That's why y'all seek men that can provide for you and protect you, because you can't provide for yourselves like that. You're unstable.
 
 
-**[1 Corinthians 14:33-35](/bible/1-corinthians/14#v33)**  *[[1:07:58](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4078s)]*
+**[1 Corinthians 14:33-35](/bible/1-corinthians/14#v33)**  *[[1:08:24](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4104s)]*
 
 > <sup>[33](/bible/1-corinthians/14#v33)</sup> For God is not the author of confusion, but of peace, as in all churches of the saints.
 >
@@ -381,7 +381,7 @@ Reading from Definition of "meek"  *[[57:33](https://www.youtube.com/watch?v=tpw
 > <sup>[35](/bible/1-corinthians/14#v35)</sup> And if they will learn any thing, let them ask their husbands at home: for it is a shame for women to speak in the church.
 
 
-**[1 Peter 3:5-6](/bible/1-peter/3#v5)**  *[[1:09:37](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4177s)]*
+**[1 Peter 3:5-6](/bible/1-peter/3#v5)**  *[[1:10:22](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4222s)]*
 
 > <sup>[5](/bible/1-peter/3#v5)</sup> For after this manner in the old time the holy women also, who trusted in God, adorned themselves, being in subjection unto their own husbands:
 >
@@ -390,7 +390,7 @@ Reading from Definition of "meek"  *[[57:33](https://www.youtube.com/watch?v=tpw
 - Even as Sara obeyed Abraham, calling him lord: Sarah obeyed Abraham, calling him lord, or master, in the master's tent.
 
 
-**[Genesis 24:67](/bible/genesis/24#v67)**  *[[1:10:30](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4230s)]*
+**[Genesis 24:67](/bible/genesis/24#v67)**  *[[1:11:24](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4284s)]*
 
 > <sup>[67](/bible/genesis/24#v67)</sup> And Isaac brought her into his mother Sarah’s tent, and took Rebekah, and she became his wife; and he loved her: and Isaac was comforted after his mother’s death.
 
@@ -399,7 +399,7 @@ Reading from Definition of "meek"  *[[57:33](https://www.youtube.com/watch?v=tpw
 - and Isaac was comforted after his mother’s death: So Sarah's tent was used as the marital tent, the marriage chamber. She used her tent as a marriage chamber. Now, because I believe Sarah, by the time, I think she was gone, and she died by this time.
 
 
-**[1 Peter 3:6-7](/bible/1-peter/3#v6)**  *[[1:11:32](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4292s)]*
+**[1 Peter 3:6-7](/bible/1-peter/3#v6)**  *[[1:11:58](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4318s)]*
 
 > <sup>[6](/bible/1-peter/3#v6)</sup> Even as Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement.
 >
@@ -410,7 +410,7 @@ Reading from Definition of "meek"  *[[57:33](https://www.youtube.com/watch?v=tpw
 
 <div class="reading">
 
-Reading from Why is it called the master bedroom, on screen  *[[1:13:11](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4391s)]*
+Reading from Why is it called the master bedroom, on screen  *[[1:13:19](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4399s)]*
 
 > The term master bedroom first appeared in the early 20th century to denote the room was reserved for the master of the household, who almost always was a man.
 
@@ -421,7 +421,7 @@ Reading from Why is it called the master bedroom, on screen  *[[1:13:11](https:/
 </div>
 
 
-**[1 Peter 3:6-12](/bible/1-peter/3#v6)**  *[[1:14:05](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4445s)]*
+**[1 Peter 3:6-12](/bible/1-peter/3#v6)**  *[[1:14:03](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4443s)]*
 
 > <sup>[6](/bible/1-peter/3#v6)</sup> Even as Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement.
 
@@ -452,7 +452,7 @@ Reading from Why is it called the master bedroom, on screen  *[[1:13:11](https:/
 > <sup>[12](/bible/1-peter/3#v12)</sup> For the eyes of the Lord are over the righteous, and his ears are open unto their prayers: but the face of the Lord is against them that do evil.
 
 
-**[Wisdom of Solomon 1:1-9](/bible/wisdom-of-solomon/1#v1)**  *[[1:16:24](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4584s)]*
+**[Wisdom of Solomon 1:1-9](/bible/wisdom-of-solomon/1#v1)**  *[[1:16:58](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=4618s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/1#v1)</sup> Love righteousness, ye that be judges of the earth: think of the Lord with a good (heart,) and in simplicity of heart seek him.
 >
@@ -493,7 +493,7 @@ Reading from Why is it called the master bedroom, on screen  *[[1:13:11](https:/
 
 <div class="reading">
 
-Reading from Definition of "murmur"  *[[1:23:22](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5002s)]*
+Reading from Definition of "murmur"  *[[1:23:51](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5031s)]*
 
 > archaic: express one's discontent about someone or something in a subdued manner
 
@@ -508,7 +508,7 @@ Reading from Definition of "murmur"  *[[1:23:22](https://www.youtube.com/watch?v
 </div>
 
 
-**[Wisdom of Solomon 1:10-11](/bible/wisdom-of-solomon/1#v10)**  *[[1:24:29](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5069s)]*
+**[Wisdom of Solomon 1:10-11](/bible/wisdom-of-solomon/1#v10)**  *[[1:24:50](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5090s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/1#v10)</sup> For the ear of jealousy heareth all things: and the noise of murmurings is not hid.
 
@@ -525,7 +525,7 @@ Reading from Definition of "murmur"  *[[1:23:22](https://www.youtube.com/watch?v
 - and the mouth that belieth slayeth the soul: Cause it's evil. It spreads slander and lies to other people, and it spreads and spreads, and they all begin to believe it and fall for the deceit, and it slays and destroys spirits, especially of young sisters. That's what you might primarily find it being done with, amongst sisters and effeminate men.
 
 
-**[Ecclesiastes 10:20](/bible/ecclesiastes/10#v20)**  *[[1:26:51](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5211s)]*
+**[Ecclesiastes 10:20](/bible/ecclesiastes/10#v20)**  *[[1:27:34](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5254s)]*
 
 > <sup>[20](/bible/ecclesiastes/10#v20)</sup> Curse not the king, no not in thy thought; and curse not the rich in thy bedchamber: for a bird of the air shall carry the voice, and that which hath wings shall tell the matter.
 
@@ -534,7 +534,7 @@ Reading from Definition of "murmur"  *[[1:23:22](https://www.youtube.com/watch?v
 - for a bird of the air shall carry the voice: Because somebody will hear you and bring it back to the king, and you'll get put to death. You got killed for that. People got killed for less in the Old Testament.
 
 
-**[Wisdom of Solomon 1:14-16](/bible/wisdom-of-solomon/1#v14)**  *[[1:27:52](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5272s)]*
+**[Wisdom of Solomon 1:14-16](/bible/wisdom-of-solomon/1#v14)**  *[[1:28:26](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5306s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/1#v14)</sup> For he created all things, that they might have their being: and the generations of the world were healthful; and there is no poison of destruction in them, nor the kingdom of death upon the earth:
 >
@@ -549,7 +549,7 @@ Reading from Definition of "murmur"  *[[1:23:22](https://www.youtube.com/watch?v
 - because they are worthy to take part with it: Death. For their works and their words. Some people say certain things, and in the eyes of God, based upon your words you come out of your mouth, he's going to kill you. That's what Solomon is saying. There's some words you speak against the wrong people, God will kill you for that.
 
 
-**[John 8:44](/bible/john/8#v44)**  *[[1:28:47](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5327s)]*
+**[John 8:44](/bible/john/8#v44)**  *[[1:29:58](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5398s)]*
 
 > <sup>[44](/bible/john/8#v44)</sup> Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.
 
@@ -564,9 +564,9 @@ Reading from Definition of "murmur"  *[[1:23:22](https://www.youtube.com/watch?v
 - because there is no truth in him: Because the truth was not in Cain. So for you to be in the truth, the truth must be in you. This is a doctrine I heard recently. Such an odd doctrine, because I know from when I read, in order for the truth to be in you, first you gotta learn it from somewhere.
 
 
-*[[1:31:45](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5505s)]* So you can be in the truth, the truth can be in you, but you can't be in the truth? Is that so? Is that so?
+*[[1:31:35](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5495s)]* So you can be in the truth, the truth can be in you, but you can't be in the truth? Is that so? Is that so?
 
-**[3 John 1:1-3](/bible/3-john/1#v1)**  *[[1:31:45](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5505s)]*
+**[3 John 1:1-3](/bible/3-john/1#v1)**  *[[1:32:05](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5525s)]*
 
 > <sup>[1](/bible/3-john/1#v1)</sup> The elder unto the wellbeloved Gaius, whom I love in the truth.
 
@@ -600,7 +600,7 @@ Reading from Definition of "murmur"  *[[1:23:22](https://www.youtube.com/watch?v
 - for in Christ Jesus I have begotten you through the gospel: He was a father. He was a father. The elders are fathers to the people.
 
 
-*[[1:35:41](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5741s)]* The doctrine is, you're not in the truth, the truth is in you. That means you can have the truth already in you and not need to be part of a congregation. That's the subtle way. That's the mouth filled with deceit, back to Wisdom of Solomon. That's what they're saying: the truth's already in you, so you don't need to be in the truth, because the truth is already in you. So you don't need to be in the truth or in the body. It's already in you. That's what they're saying to you.
+*[[1:35:55](https://www.youtube.com/watch?v=tpw6gJfB8xw&t=5755s)]* The doctrine is, you're not in the truth, the truth is in you. That means you can have the truth already in you and not need to be part of a congregation. That's the subtle way. That's the mouth filled with deceit, back to Wisdom of Solomon. That's what they're saying: the truth's already in you, so you don't need to be in the truth, because the truth is already in you. So you don't need to be in the truth or in the body. It's already in you. That's what they're saying to you.
 
 ---
 

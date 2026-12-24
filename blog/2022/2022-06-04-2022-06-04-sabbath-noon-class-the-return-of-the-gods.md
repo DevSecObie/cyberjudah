@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "sabbath", "wisdom"]
 
 ## Introduction
 
-*[[10:48](https://www.youtube.com/watch?v=uhcjvlLkefY&t=648s)]* We have a chance today, so we're going on with that chance He give us today. We all awake, right? All right, so that chance, what you gonna do about it? Are you gonna take it and heal yourself up, or you wanna just sit there complaining? So while you're in this flesh, keep on pushing, put a lot of works in, man, because you never know how long you're gonna last in this thing. Why? Because we will not stop until God make Jerusalem a place where people can come and praise. Y'all see the title of the class, The Return of the Gods, because a lot of us, what we wanna do, we read scriptures, then we agree to what we're reading, right, but we are afraid to go through the things it is going to take for us to make it to the kingdom. A lot of us don't want to drink at this cup. You're gonna go through it, man. We don't have time for foolishness, family.
+*[[11:27](https://www.youtube.com/watch?v=uhcjvlLkefY&t=687s)]* We have a chance today, so we're going on with that chance He give us today. We all awake, right? All right, so that chance, what you gonna do about it? Are you gonna take it and heal yourself up, or you wanna just sit there complaining? So while you're in this flesh, keep on pushing, put a lot of works in, man, because you never know how long you're gonna last in this thing. Why? Because we will not stop until God make Jerusalem a place where people can come and praise. Y'all see the title of the class, The Return of the Gods, because a lot of us, what we wanna do, we read scriptures, then we agree to what we're reading, right, but we are afraid to go through the things it is going to take for us to make it to the kingdom. A lot of us don't want to drink at this cup. You're gonna go through it, man. We don't have time for foolishness, family.
 
 ## Scriptures Opened
 
-**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[13:35](https://www.youtube.com/watch?v=uhcjvlLkefY&t=815s)]*
+**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[13:40](https://www.youtube.com/watch?v=uhcjvlLkefY&t=820s)]*
 
 > <sup>[20](/bible/matthew/20#v20)</sup> Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him.
 >
@@ -40,9 +40,9 @@ tags: ["IUIC in the ClassRoom", "sabbath", "wisdom"]
 - Ye shall drink indeed of my cup: We was cast down in this earth. So Christ is telling the mother of the two sons, Hey, honestly, you're gonna go through it, the same thing I go through. We're in a Christian church, sit down, clap your hand and dance, everything going to be good. No, you got to fix yourself.
 
 
-*[[15:56](https://www.youtube.com/watch?v=uhcjvlLkefY&t=956s)]* A lot of us want the kingdom, but we don't want to put no works into it. You hardly see brothers that go out there and just say, You know what, I'm going to give it my best.
+*[[15:53](https://www.youtube.com/watch?v=uhcjvlLkefY&t=953s)]* A lot of us want the kingdom, but we don't want to put no works into it. You hardly see brothers that go out there and just say, You know what, I'm going to give it my best.
 
-**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[15:56](https://www.youtube.com/watch?v=uhcjvlLkefY&t=956s)]*
+**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[16:31](https://www.youtube.com/watch?v=uhcjvlLkefY&t=991s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "wisdom"]
 
 <div class="reading">
 
-Reading from The definition of fear  *[[18:00](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1080s)]*
+Reading from The definition of fear  *[[18:22](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1102s)]*
 
 > an unpleasant emotion caused by the belief that someone or something is dangerous
 
@@ -64,7 +64,7 @@ Reading from The definition of fear  *[[18:00](https://www.youtube.com/watch?v=u
 </div>
 
 
-**[Luke 1:74](/bible/luke/1#v74)**  *[[18:27](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1107s)]*
+**[Luke 1:74](/bible/luke/1#v74)**  *[[18:49](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1129s)]*
 
 > <sup>[74](/bible/luke/1#v74)</sup> That he would grant unto us, that we being delivered out of the hand of our enemies might serve him without fear,
 
@@ -73,9 +73,9 @@ Reading from The definition of fear  *[[18:00](https://www.youtube.com/watch?v=u
 - Without fear: But Satan so powerful though. Satan will make you believe that you good. Satan will make you believe that you live in a goodly life, then down deep inside your conscience is condemning you every day. But you will justify what you're doing in this earth, because guess what? We was cast down for what? Because we break God's commandments.
 
 
-*[[21:06](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1266s)]* A lot of times when we do have class, people don't realize the meaning of this class. The meaning of this class is to comfort you, because we know what you're going through, because the same thing you're going through is the same thing we're going through. But our job is to endure it. Our job is to overcome it, whatever is coming our way.
+*[[21:37](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1297s)]* A lot of times when we do have class, people don't realize the meaning of this class. The meaning of this class is to comfort you, because we know what you're going through, because the same thing you're going through is the same thing we're going through. But our job is to endure it. Our job is to overcome it, whatever is coming our way.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[21:58](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1318s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[22:10](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1330s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -86,7 +86,7 @@ Reading from The definition of fear  *[[18:00](https://www.youtube.com/watch?v=u
 
 <div class="reading">
 
-Reading from The definition of sorrow  *[[23:43](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1423s)]*
+Reading from The definition of sorrow  *[[23:46](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1426s)]*
 
 > a feeling of deep distress
 
@@ -101,7 +101,7 @@ Reading from The definition of sorrow  *[[23:43](https://www.youtube.com/watch?v
 </div>
 
 
-**[Philippians 2:25](/bible/philippians/2#v25)**  *[[26:15](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1575s)]*
+**[Philippians 2:25](/bible/philippians/2#v25)**  *[[26:40](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1600s)]*
 
 > <sup>[25](/bible/philippians/2#v25)</sup> Yet I supposed it necessary to send to you Epaphroditus, my brother, and companion in labour, and fellowsoldier, but your messenger, and he that ministered to my wants.
 
@@ -112,7 +112,7 @@ Reading from The definition of sorrow  *[[23:43](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1682s)]*
+Reading from The definition of soldier  *[[28:24](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1704s)]*
 
 > a person who serves in an army
 
@@ -131,7 +131,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 </div>
 
 
-**[Philippians 2:26-30](/bible/philippians/2#v26)**  *[[30:56](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1856s)]*
+**[Philippians 2:26-30](/bible/philippians/2#v26)**  *[[30:53](https://www.youtube.com/watch?v=uhcjvlLkefY&t=1853s)]*
 
 > <sup>[26](/bible/philippians/2#v26)</sup> For he longed after you all, and was full of heaviness, because that ye had heard that he had been sick.
 >
@@ -156,7 +156,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - To supply your lack of service toward me: Things you was not doing, the brother was set up for that thing, to line you up. So likewise, brothers, when you read about these gods, they understood what was their meaning in life. They understood what they was born to do. That verse is telling that brother didn't give a damn about his life. And you look at Bishop Nathanyel, he's got the same mindset. We got to put works in.
 
 
-**[Sirach 33:17](/bible/sirach/33#v17)**  *[[37:37](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2257s)]*
+**[Sirach 33:17](/bible/sirach/33#v17)**  *[[37:58](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2278s)]*
 
 > <sup>[17](/bible/sirach/33#v17)</sup> Consider that I laboured not for myself only, but for all them that seek learning.
 
@@ -165,7 +165,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Not for myself only: You got the kids room, you got the kitchen. You got brothers that just come in, you can put fringes in their shirt for them. There's a lot you can do, sisters. But the little thing you thinking is too little, guess what, is able to help somebody.
 
 
-**[Matthew 8:20](/bible/matthew/8#v20)**  *[[40:30](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2430s)]*
+**[Matthew 8:20](/bible/matthew/8#v20)**  *[[41:12](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2472s)]*
 
 > <sup>[20](/bible/matthew/8#v20)</sup> And Jesus saith unto him, The foxes have holes, and the birds of the air have nests; but the Son of man hath not where to lay his head.
 
@@ -176,7 +176,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Hath not where to lay his head: There's nothing better than when you in the one with your brothers putting the works in. When you're in the front line putting your life on the line, nothing else is matter, bro, because you're doing it for the love of your people. You're doing the work of the Lord. You got to keep on pressing, never looking back, keep looking forward. Be an example for those that are weak, and be strong. Be strong.
 
 
-**[John 9:4](/bible/john/9#v4)**  *[[43:01](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2581s)]*
+**[John 9:4](/bible/john/9#v4)**  *[[43:27](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2607s)]*
 
 > <sup>[4](/bible/john/9#v4)</sup> I must work the works of him that sent me, while it is day: the night cometh, when no man can work.
 
@@ -185,7 +185,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Him that sent me: As a king, you're gonna raise up mighty kings than you. When you look among the deacons, which one of us you see that who afraid to get in the front line? None of us. None of us. We don't care about this world.
 
 
-**[John 17:16-19](/bible/john/17#v16)**  *[[44:46](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2686s)]*
+**[John 17:16-19](/bible/john/17#v16)**  *[[46:03](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2763s)]*
 
 > <sup>[16](/bible/john/17#v16)</sup> They are not of the world, even as I am not of the world.
 
@@ -204,7 +204,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 > <sup>[19](/bible/john/17#v19)</sup> And for their sakes I sanctify myself, that they also might be sanctified through the truth.
 
 
-**[John 17:15](/bible/john/17#v15)**  *[[48:04](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2884s)]*
+**[John 17:15](/bible/john/17#v15)**  *[[48:15](https://www.youtube.com/watch?v=uhcjvlLkefY&t=2895s)]*
 
 > <sup>[15](/bible/john/17#v15)</sup> I pray not that thou shouldest take them out of the world, but that thou shouldest keep them from the evil.
 
@@ -215,16 +215,16 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Keep them from the evil: From the evil. That's where we are. We're in an evil place. Likewise, brothers, while we teaching repentance to our people, guess what, they're going to put us to death, just like they put Christ to death. Because we caught up in this world, the world of vanity. So give your life to the Lord, and fear God and keep his commandments.
 
 
-**[John 9:4](/bible/john/9#v4)**  *[[52:25](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3145s)]*
+**[John 9:4](/bible/john/9#v4)**  *[[52:34](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3154s)]*
 
 > <sup>[4](/bible/john/9#v4)</sup> I must work the works of him that sent me, while it is day: the night cometh, when no man can work.
 
 - I must work the works of him that sent me: You see that? Us likewise, brothers, we must work, because Christ say he sent us to the world. So if he come and do the work, we likewise, we must work. That's why you have bishop, deacon, captains, officer and soldier, because we cannot do it alone.
 
 
-*[[53:21](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3201s)]* The man Christ, he's going to help us out. You all know you are the gods upon this earth. So what you're going to do about it? Are you going to get up from the dust, take the dust away, and all that lower state you came from?
+*[[53:46](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3226s)]* The man Christ, he's going to help us out. You all know you are the gods upon this earth. So what you're going to do about it? Are you going to get up from the dust, take the dust away, and all that lower state you came from?
 
-**[Hebrews 10:5-7](/bible/hebrews/10#v5)**  *[[53:21](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3201s)]*
+**[Hebrews 10:5-7](/bible/hebrews/10#v5)**  *[[54:17](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3257s)]*
 
 > <sup>[5](/bible/hebrews/10#v5)</sup> Wherefore when he cometh into the world, he saith, Sacrifice and offering thou wouldest not, but a body hast thou prepared me:
 >
@@ -235,7 +235,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Lo, I come (in the volume of the book it is written of me,) to do thy will, O God: Brothers, when you find yourself in this earth, what is your job? To do the will of God. To do the will of God. To do the will of God. What is the will of God? You find yourself in this vehicle here they call flesh. That thing have a power of his own, and you find yourself in this vehicle, you better fear God.
 
 
-**[Psalms 40:8](/bible/psalms/40#v8)**  *[[55:12](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3312s)]*
+**[Psalms 40:8](/bible/psalms/40#v8)**  *[[55:13](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3313s)]*
 
 > <sup>[8](/bible/psalms/40#v8)</sup> I delight to do thy will, O my God: yea, thy law is within my heart.
 
@@ -244,14 +244,14 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Yea, thy law is within my heart: You see that? So God's will is his laws, supposed to be in your mind. When God's law is in your mind, you're gonna move differently than any other man.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[56:06](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3366s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[56:54](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3414s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
 - Against the rulers of the darkness of this world: That's what I want you to focus on. Against the rulers of darkness of this world. When you're looking at the white man, is a ruler of darkness. So when you see Christmas, it's darkness. Thanksgiving is darkness. Mother's Day is darkness. But this is his job, to rule in darkness. So when you're in these streets telling your people to repent, you calling them out of their darkness. In darkness they feel comfortable, because nobody tell them anything.
 
 
-**[John 3:19](/bible/john/3#v19)**  *[[57:55](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3475s)]*
+**[John 3:19](/bible/john/3#v19)**  *[[58:42](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3522s)]*
 
 > <sup>[19](/bible/john/3#v19)</sup> And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil.
 
@@ -264,7 +264,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Because their deeds were evil: When people say to you, What is your religion? You're a hypocrite. You're a hypocrite. When you say, I'm a Christian, you're supposed to be the follower of Christ, so you got to do what Christ did. Which Christ you following? Are you following the black Messiah, Jesus the Christ, that died for the nation of Israel? The truth saying to us that we are the sons of the living God, that we must return as the son of the living God.
 
 
-**[Philippians 1:14](/bible/philippians/1#v14)**  *[[1:04:01](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3841s)]*
+**[Philippians 1:14](/bible/philippians/1#v14)**  *[[1:04:22](https://www.youtube.com/watch?v=uhcjvlLkefY&t=3862s)]*
 
 > <sup>[14](/bible/philippians/1#v14)</sup> And many of the brethren in the Lord, waxing confident by my bonds, are much more bold to speak the word without fear.
 
@@ -275,7 +275,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Without fear: When you sit down in front of a camera, then you know there's only three, four people watching you, something wrong with your spirit, because no way you can have the fire of the spirit of God.
 
 
-**[Luke 4:18](/bible/luke/4#v18)**  *[[1:07:27](https://www.youtube.com/watch?v=uhcjvlLkefY&t=4047s)]*
+**[Luke 4:18](/bible/luke/4#v18)**  *[[1:07:41](https://www.youtube.com/watch?v=uhcjvlLkefY&t=4061s)]*
 
 > <sup>[18](/bible/luke/4#v18)</sup> The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,
 
@@ -284,7 +284,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Because he hath anointed me to preach the gospel to the poor: You see that? God did not call us in this with the spirit of fear. We're going to take the death as they come, but we're going to have to have confidence in ourselves. All they can do is put a bullet to this flesh. We are the gods upon this earth.
 
 
-**[Matthew 3:6-7](/bible/matthew/3#v6)**  *[[1:09:01](https://www.youtube.com/watch?v=uhcjvlLkefY&t=4141s)]*
+**[Matthew 3:6-7](/bible/matthew/3#v6)**  *[[1:09:45](https://www.youtube.com/watch?v=uhcjvlLkefY&t=4185s)]*
 
 > <sup>[6](/bible/matthew/3#v6)</sup> And were baptized of him in Jordan, confessing their sins.
 
@@ -299,7 +299,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - O generation of vipers, who hath warned you to flee from the wrath to come: You see that? They came because they know that their spirit of God is in that dude. So that's why Christ keeps his circle very small, because he understands the heart of men. Because they cannot humble themselves, they find himself back in the dark world. That's why they cannot wait to open their mouth, speak evil of brothers that do the work of God.
 
 
-**[Jeremiah 1:5-10](/bible/jeremiah/1#v5)**  *[[1:15:25](https://www.youtube.com/watch?v=uhcjvlLkefY&t=4525s)]*
+**[Jeremiah 1:5-10](/bible/jeremiah/1#v5)**  *[[1:15:54](https://www.youtube.com/watch?v=uhcjvlLkefY&t=4554s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -336,7 +336,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - To root out, and to pull down, and to destroy, and to throw down, to build, and to plant: You see that? When you heard these type of words, man, fear. But God know what he made. He made something special in that generation. You might not know yourself, but I know you. I know what I made. You're going to do exactly what I said.
 
 
-**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[1:22:17](https://www.youtube.com/watch?v=uhcjvlLkefY&t=4937s)]*
+**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[1:23:25](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5005s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -351,7 +351,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 > <sup>[9](/bible/jeremiah/28#v9)</sup> The prophet which prophesieth of peace, when the word of the prophet shall come to pass, then shall the prophet be known, that the Lord hath truly sent him.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:26:51](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5211s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:26:55](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5215s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -360,7 +360,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 - Against spiritual wickedness in high places: You see that? Against spiritual wickedness in high places. That's the white man for you. His whole job is to do wickedness on earth. What Iraq had done to him? Come on. Mothers was put to death, children was put to death. America got the nerve to talk about war crime? Wow. That's some demonic things, man. That's why this place must come down.
 
 
-**[2 Corinthians 10:5](/bible/2-corinthians/10#v5)**  *[[1:28:54](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5334s)]*
+**[2 Corinthians 10:5](/bible/2-corinthians/10#v5)**  *[[1:30:17](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5417s)]*
 
 > <sup>[5](/bible/2-corinthians/10#v5)</sup> Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;
 
@@ -373,7 +373,7 @@ Reading from The definition of soldier  *[[28:02](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The definition of media  *[[1:33:03](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5583s)]*
+Reading from The definition of media  *[[1:33:31](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5611s)]*
 
 > the main means of mass communication
 
@@ -392,7 +392,7 @@ Reading from The definition of media  *[[1:33:03](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The definition of element  *[[1:36:12](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5772s)]*
+Reading from The definition of element  *[[1:37:01](https://www.youtube.com/watch?v=uhcjvlLkefY&t=5821s)]*
 
 > a part or aspect of something abstract, especially one that is essential or characteristic
 
@@ -409,7 +409,7 @@ Reading from The definition of element  *[[1:36:12](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from The definition of philosophy  *[[1:40:01](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6001s)]*
+Reading from The definition of philosophy  *[[1:40:06](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6006s)]*
 
 > the study of the fundamental nature of knowledge, reality, and existence
 
@@ -432,7 +432,7 @@ Reading from The definition of philosophy  *[[1:40:01](https://www.youtube.com/w
 </div>
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:46:50](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6410s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:47:00](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6420s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -447,7 +447,7 @@ Reading from The definition of philosophy  *[[1:40:01](https://www.youtube.com/w
 - Come from within: That's what we just read in Mark 7:21. That's his philosophy. You worked the whole week, by the time he finished with you, you find out you got 15 cents in your pocket. That's his philosophy. A man like that, the only person that can beat him down is Christ Almighty. You will think that's you thinking, but that's the white man doing the thinking for you. No, is the white man thought you have in your head.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:51:23](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6683s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:52:07](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6727s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -458,7 +458,7 @@ Reading from The definition of philosophy  *[[1:40:01](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from The definition of philosophy  *[[1:53:54](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6834s)]*
+Reading from The definition of philosophy  *[[1:55:56](https://www.youtube.com/watch?v=uhcjvlLkefY&t=6956s)]*
 
 > the study of the fundamental nature of knowledge
 
@@ -483,7 +483,7 @@ Reading from The definition of philosophy  *[[1:53:54](https://www.youtube.com/w
 </div>
 
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:58:19](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7099s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:58:42](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7122s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -494,25 +494,25 @@ Reading from The definition of philosophy  *[[1:53:54](https://www.youtube.com/w
 - Only evil continually: His imagination is constantly evil. You know why? Because there's no law in there. There's no law in a white man mind.
 
 
-*[[2:03:51](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7431s)]* When your son and your daughter was sitting in front of the cartoon, you was not paying attention. Where was the mother to say, Son, that's not you? Where was the father? Now you should not be shocked as a father, because you are a failure. Like Bishop just say, you're looking at brothers like Samuel, his two son. The mighty men, the gods, Samuel was in each generation. But look at these two son. They start to messing with things that was not supposed to mess with. Samuel is the example. Where you get that from? From the media. You've been programmed.
+*[[2:03:48](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7428s)]* When your son and your daughter was sitting in front of the cartoon, you was not paying attention. Where was the mother to say, Son, that's not you? Where was the father? Now you should not be shocked as a father, because you are a failure. Like Bishop just say, you're looking at brothers like Samuel, his two son. The mighty men, the gods, Samuel was in each generation. But look at these two son. They start to messing with things that was not supposed to mess with. Samuel is the example. Where you get that from? From the media. You've been programmed.
 
-**[Genesis 25:24-25](/bible/genesis/25#v24)**  *[[2:05:30](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7530s)]*
+**[Genesis 25:24-25](/bible/genesis/25#v24)**  *[[2:06:23](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7583s)]*
 
 > <sup>[24](/bible/genesis/25#v24)</sup> And when her days to be delivered were fulfilled, behold, there were twins in her womb.
 >
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
 
-**[Numbers 12:12](/bible/numbers/12#v12)**  *[[2:08:01](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7681s)]*
+**[Numbers 12:12](/bible/numbers/12#v12)**  *[[2:09:14](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7754s)]*
 
 > <sup>[12](/bible/numbers/12#v12)</sup> Let her not be as one dead, of whom the flesh is half consumed when he cometh out of his mother’s womb.
 
 
-*[[2:09:47](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7787s)]* People don't realize, how we have class seven days a week, man, because what we really trying to do, we trying to put a program upon you. What is the program? Program is to fear God.
+*[[2:09:49](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7789s)]* People don't realize, how we have class seven days a week, man, because what we really trying to do, we trying to put a program upon you. What is the program? Program is to fear God.
 
 <div class="reading">
 
-Reading from The definition of philosophy  *[[2:12:50](https://www.youtube.com/watch?v=uhcjvlLkefY&t=7970s)]*
+Reading from The definition of philosophy  *[[2:13:31](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8011s)]*
 
 > the study of the theoretical basis of a particular branch of knowledge or experience
 
@@ -525,7 +525,7 @@ Reading from The definition of philosophy  *[[2:12:50](https://www.youtube.com/w
 </div>
 
 
-**[Sirach 19:18](/bible/sirach/19#v18)**  *[[2:14:36](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8076s)]*
+**[Sirach 19:18](/bible/sirach/19#v18)**  *[[2:15:27](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8127s)]*
 
 > <sup>[18](/bible/sirach/19#v18)</sup> The fear of the Lord is the first step to be accepted of him, and wisdom obtaineth his love.
 
@@ -534,7 +534,7 @@ Reading from The definition of philosophy  *[[2:12:50](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from The definition of wisdom  *[[2:15:39](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8139s)]*
+Reading from The definition of wisdom  *[[2:16:20](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8180s)]*
 
 > the quality of having experience, knowledge, and good judgment
 
@@ -551,14 +551,14 @@ Reading from The definition of wisdom  *[[2:15:39](https://www.youtube.com/watch
 </div>
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[2:18:12](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8292s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[2:18:42](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8322s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
 - Also, that the soul be without knowledge, it is not good: You see how important is knowledge? If your soul don't have no knowledge, it's no good. There's nothing good in it.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:18:12](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8292s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:19:08](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8348s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -567,14 +567,14 @@ Reading from The definition of wisdom  *[[2:15:39](https://www.youtube.com/watch
 - Because thou hast rejected knowledge, I will also reject thee: The returning of the gods, we got to understand one thing: we have to respect knowledge. The knowledge of God, that's able to help us to get in the level we once were, godly levels. That's why you have to keep on programming yourself, man.
 
 
-**[Sirach 19:19](/bible/sirach/19#v19)**  *[[2:21:05](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8465s)]*
+**[Sirach 19:19](/bible/sirach/19#v19)**  *[[2:21:25](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8485s)]*
 
 > <sup>[19](/bible/sirach/19#v19)</sup> The knowledge of the commandments of the Lord is the doctrine of life: and they that do things that please him shall receive the fruit of the tree of immortality.
 
 - The knowledge of the commandments of the Lord is the doctrine of life: You see what the knowledge of God do? They give your soul life. What good is them in this earth if they don't repent? Nothing. They never live. A man that choose to do a lifestyle like a homosexual, he's never lived.
 
 
-**[Sirach 19:22](/bible/sirach/19#v22)**  *[[2:27:23](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8843s)]*
+**[Sirach 19:22](/bible/sirach/19#v22)**  *[[2:27:31](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8851s)]*
 
 > <sup>[22](/bible/sirach/19#v22)</sup> The knowledge of wickedness is not wisdom, neither at any time the counsel of sinners prudence.
 
@@ -583,14 +583,14 @@ Reading from The definition of wisdom  *[[2:15:39](https://www.youtube.com/watch
 - Neither at any time the counsel of sinners prudence: You see that? So when we learn about this, the white men don't have no wisdom. It's a sinful man. What wisdom? His philosophy is going after what he think.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[2:28:14](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8894s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[2:29:06](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8946s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
 - Which shall feed you with knowledge and understanding: You see that? These leaders that God gonna lead us to, they're gonna teach us what? Knowledge and understanding.
 
 
-**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[2:29:24](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8964s)]*
+**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[2:29:53](https://www.youtube.com/watch?v=uhcjvlLkefY&t=8993s)]*
 
 > <sup>[39](/bible/2-esdras/1#v39)</sup> Unto whom I will give for leaders, Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas,
 
@@ -601,7 +601,7 @@ Reading from The definition of wisdom  *[[2:15:39](https://www.youtube.com/watch
 - Which is called also an angel of the Lord: We know of these prophets. But God said he will send him back, right? But we just read in Jeremiah, he will give us pastors according to his heart, that will teach us knowledge and understanding. These men we just mentioned, they have one thing in common.
 
 
-**[Malachi 4:3-4](/bible/malachi/4#v3)**  *[[2:30:29](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9029s)]*
+**[Malachi 4:3-4](/bible/malachi/4#v3)**  *[[2:31:30](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9090s)]*
 
 > <sup>[3](/bible/malachi/4#v3)</sup> And ye shall tread down the wicked; for they shall be ashes under the soles of your feet in the day that I shall do this, saith the Lord of hosts.
 >
@@ -612,7 +612,7 @@ Reading from The definition of wisdom  *[[2:15:39](https://www.youtube.com/watch
 - With the statutes and judgments: But one thing we have to understand about these men: they're gonna go left, they're gonna go right, they're gonna go straight, because they already know what their job is. Is to lead you to the kingdom. But they must lead you with what? Knowledge, wisdom and understanding. That's why when you're looking at us in IUIC, we're all about the commandments, we all about the laws, because we understand we are the gods at this generation.
 
 
-**[Revelation 14:12-13](/bible/revelation/14#v12)**  *[[2:34:53](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9293s)]*
+**[Revelation 14:12-13](/bible/revelation/14#v12)**  *[[2:35:00](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9300s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
@@ -631,11 +631,11 @@ Reading from The definition of wisdom  *[[2:15:39](https://www.youtube.com/watch
 - And their works do follow them: Pray for the brother, fast for the brother, fast for us, pray for us, so we stay faithful in this. Gather the 12 tribes, and be the gods you was brought up to be in this world. Your job is not to be caught up in a world of wickedness.
 
 
-*[[2:37:26](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9446s)]* These brothers on YouTube, they're sitting in front of their camera. They have not shown no works but speaking evil of those that do the work, but they want you to believe that they are sent from Christ. Somebody have to play the wicked. Ask yourself, which will you play in? Are you gonna continue feed your spirit with negativity? Or you're gonna feed yourself back to the knowledge of God, the understanding and wisdom of God?
+*[[2:38:10](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9490s)]* These brothers on YouTube, they're sitting in front of their camera. They have not shown no works but speaking evil of those that do the work, but they want you to believe that they are sent from Christ. Somebody have to play the wicked. Ask yourself, which will you play in? Are you gonna continue feed your spirit with negativity? Or you're gonna feed yourself back to the knowledge of God, the understanding and wisdom of God?
 
 ## In Closing
 
-*[[2:38:59](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9539s)]* Our job is to feed you. Is up to you what the hell you want to do. But these classes is to exhort you, to get you in a different frame of mind, because when you read about the forefathers, they were mighty men. They leave good report for you and I. They left the legacy for us to carry it on, brothers. So we don't have time for foolishness, man. We're going to close it with that.
+*[[2:39:07](https://www.youtube.com/watch?v=uhcjvlLkefY&t=9547s)]* Our job is to feed you. Is up to you what the hell you want to do. But these classes is to exhort you, to get you in a different frame of mind, because when you read about the forefathers, they were mighty men. They leave good report for you and I. They left the legacy for us to carry it on, brothers. So we don't have time for foolishness, man. We're going to close it with that.
 
 ---
 

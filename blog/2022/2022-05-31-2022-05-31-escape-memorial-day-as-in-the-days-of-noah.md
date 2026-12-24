@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 
 ## Introduction
 
-*[[10:08](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=608s)]* How you brothers and sisters doing? Good to see all of you all make it out today, man. You know, I get away from that pagan fake holiday, Memorial Day. We might go into that a little, Memorial Day, because the Bible talk about a memorial day. I'm talking about America Memorial Day; the Bible talk about that a little. We might touch on that Memorial Day that America going to have in the soon coming future. I hope all of you leaders over the schools, I hope you all open up the schools. The schools is not to just be open for Men of Valor or on the Sabbath and feast days. When these wicked holidays come around that the world be celebrating, it's good to open the schools and bring the brothers and sisters, so they could get away from the family and all of that foolishness.
+*[[10:52](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=652s)]* How you brothers and sisters doing? Good to see all of you all make it out today, man. You know, I get away from that pagan fake holiday, Memorial Day. We might go into that a little, Memorial Day, because the Bible talk about a memorial day. I'm talking about America Memorial Day; the Bible talk about that a little. We might touch on that Memorial Day that America going to have in the soon coming future. I hope all of you leaders over the schools, I hope you all open up the schools. The schools is not to just be open for Men of Valor or on the Sabbath and feast days. When these wicked holidays come around that the world be celebrating, it's good to open the schools and bring the brothers and sisters, so they could get away from the family and all of that foolishness.
 
 ## Scriptures Opened
 
-*[[12:13](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=733s)]* **Deacon Labachaa** — A lot of time people don't understand that we so tight, we so tight as being a family. We ain't going nowhere, we here to build and come back stronger. Satan cannot hold us down. But we have to learn one thing about this: we have to stay focused, man.
+*[[12:50](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=770s)]* **Deacon Labachaa** — A lot of time people don't understand that we so tight, we so tight as being a family. We ain't going nowhere, we here to build and come back stronger. Satan cannot hold us down. But we have to learn one thing about this: we have to stay focused, man.
 
-*[[14:47](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=887s)]* What we going to touch on today is as in the days of Noah. Because the time we are living in today is like the days of Noah.
+*[[15:27](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=927s)]* What we going to touch on today is as in the days of Noah. Because the time we are living in today is like the days of Noah.
 
-**[Matthew 24:29](/bible/matthew/24#v29)**  *[[15:33](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=933s)]*
+**[Matthew 24:29](/bible/matthew/24#v29)**  *[[16:07](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=967s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -38,14 +38,14 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And the powers of the heavens shall be shaken: It's talking about when them bombs hit. These kingdoms going to be shaken when them bombs hit. They going to be dissolved.
 
 
-**[Matthew 24:30](/bible/matthew/24#v30)**  *[[18:08](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1088s)]*
+**[Matthew 24:30](/bible/matthew/24#v30)**  *[[18:26](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1106s)]*
 
 > <sup>[30](/bible/matthew/24#v30)</sup> And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory.
 
 - And then shall appear the sign of the Son of man: So when them stars fall and shake the place up, when them bombs drop, then you're going to see the sign of the son of man, meaning you're going to see Christ returning in the midst of them bombs dropping. You look up, you're going to see Christ going to be returning.
 
 
-**[Isaiah 31:5](/bible/isaiah/31#v5)**  *[[18:56](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1136s)]*
+**[Isaiah 31:5](/bible/isaiah/31#v5)**  *[[19:40](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1180s)]*
 
 > <sup>[5](/bible/isaiah/31#v5)</sup> As birds flying, so will the Lord of hosts defend Jerusalem; defending also he will deliver it; and passing over he will preserve it.
 
@@ -58,16 +58,16 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And passing over: The same way how we pass over ancient Egypt and smite the Egyptian.
 
 
-*[[23:46](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1426s)]* **Deacon Labachaa** — If Christ have to come down to defend you, that mean you don't have nothing to fight the white man. God himself sent his son to defend you. So be very mindful, brothers. Wait upon the Lord, man. Don't follow no crazy knucklehead dudes, man. He going to be the one to defend us.
+*[[23:58](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1438s)]* **Deacon Labachaa** — If Christ have to come down to defend you, that mean you don't have nothing to fight the white man. God himself sent his son to defend you. So be very mindful, brothers. Wait upon the Lord, man. Don't follow no crazy knucklehead dudes, man. He going to be the one to defend us.
 
-**[Jeremiah 16:15](/bible/jeremiah/16#v15)**  *[[25:29](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1529s)]*
+**[Jeremiah 16:15](/bible/jeremiah/16#v15)**  *[[25:41](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1541s)]*
 
 > <sup>[15](/bible/jeremiah/16#v15)</sup> But, The Lord liveth, that brought up the children of Israel from the land of the north, and from all the lands whither he had driven them: and I will bring them again into their land that I gave unto their fathers.
 
 - The LORD liveth, that brought up the children of Israel from the land of the north: The land of the north is talking about North America. It's talking about right here, Babylon the great. It's talking about right here in America. Why that this very important: because I remember when I was young in this truth, you had people teaching you got to flee the country, go to another place and live, because America going to be destroyed. Listen, the Bible says God say he's going to deliver us here.
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[31:09](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1869s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[31:15](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=1875s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - He will invade them with his troops: Esau put out these movies with these aliens invading the Earth. All of that is to keep you brothers and sisters confused, because the Bible says that's how Christ is going to return. Invade who? Invade the European nations, invade America, invade China.
 
 
-**[Zechariah 12:14](/bible/zechariah/12#v14)**  *[[35:02](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2102s)]*
+**[Zechariah 12:14](/bible/zechariah/12#v14)**  *[[36:05](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2165s)]*
 
 > <sup>[14](/bible/zechariah/12#v14)</sup> All the families that remain, every family apart, and their wives apart.
 
@@ -96,16 +96,16 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And shall give their power and strength unto the beast: Unto America.
 
 
-**[Revelation 11:18](/bible/revelation/11#v18)**  *[[39:10](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2350s)]*
+**[Revelation 11:18](/bible/revelation/11#v18)**  *[[39:27](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2367s)]*
 
 > <sup>[18](/bible/revelation/11#v18)</sup> And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.
 
 - And the nations were angry: So they ain't going to be mourning, for you dumb Christians that do not understand the Bible. It says that the nations will be angry when Christ return. Why? Because they rulership is about to be taken away from them. But the nations, they ain't going to be happy when Christ return. They going to look up and they say, damn, that dude is black. Who is that black dude? Who that in the sky on them spaceships?
 
 
-*[[40:35](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2435s)]* **Deacon Labachaa** — If I'm coming to your house and invade you, are you going to be happy with me? Nobody going to be happy with you invade their house. That don't make no sense for a man to invade something and deliver his people out of your hands, out of all these hands of India, Russia, America, China, the Arab country. Guess what, they all going to get mad.
+*[[40:52](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2452s)]* **Deacon Labachaa** — If I'm coming to your house and invade you, are you going to be happy with me? Nobody going to be happy with you invade their house. That don't make no sense for a man to invade something and deliver his people out of your hands, out of all these hands of India, Russia, America, China, the Arab country. Guess what, they all going to get mad.
 
-**[Habakkuk 3:3](/bible/habakkuk/3#v3)**  *[[43:38](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2618s)]*
+**[Habakkuk 3:3](/bible/habakkuk/3#v3)**  *[[44:27](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2667s)]*
 
 > <sup>[3](/bible/habakkuk/3#v3)</sup> God came from Teman, and the Holy One from mount Paran. Selah. His glory covered the heavens, and the earth was full of his praise.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 
 *[[48:36](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=2916s)]* **In The News: A scene from the movie Independence Day: the ships come out and cover the sky over the cities.** — That's the glory of Christ covering the heaven. Look up, man. The Bible say look up. You think they going to see a black man on top of there? We ain't going to be afraid, because we are going to understand what time it is.
 
-**[Habakkuk 3:4](/bible/habakkuk/3#v4)**  *[[50:29](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=3029s)]*
+**[Habakkuk 3:4](/bible/habakkuk/3#v4)**  *[[51:57](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=3117s)]*
 
 > <sup>[4](/bible/habakkuk/3#v4)</sup> And his brightness was as the light; he had horns coming out of his hand: and there was the hiding of his power.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And thy chariots of salvation: Those are your salvation, brothers and sisters, those things that the so-called white men call UFO, unidentified flying objects. That's your salvation. Christ is going to send them things to deliver you when them bombs drop here.
 
 
-**[Wisdom of Solomon 18:15-16](/bible/wisdom-of-solomon/18#v15)**  *[[1:00:28](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=3628s)]*
+**[Wisdom of Solomon 18:15-16](/bible/wisdom-of-solomon/18#v15)**  *[[1:01:44](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=3704s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/18#v15)</sup> Thine Almighty word leaped down from heaven out of thy royal throne, as a fierce man of war into the midst of a land of destruction,
 
@@ -166,23 +166,23 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 > <sup>[16](/bible/wisdom-of-solomon/18#v16)</sup> And brought thine unfeigned commandment as a sharp sword, and standing up filled all things with death; and it touched the heaven, but it stood upon the earth.
 
 
-*[[1:04:46](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=3886s)]* **Deacon Labachaa** — We learn in Christianity, like, the soft Christ, but the man is a man of war. He's coming for war, man. The Lord is giving you warning what he's about to do in this earth, while you standing in a club, while you dwelling in your sin.
+*[[1:05:08](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=3908s)]* **Deacon Labachaa** — We learn in Christianity, like, the soft Christ, but the man is a man of war. He's coming for war, man. The Lord is giving you warning what he's about to do in this earth, while you standing in a club, while you dwelling in your sin.
 
-**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[1:08:32](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4112s)]*
+**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[1:08:49](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4129s)]*
 
 > <sup>[4](/bible/isaiah/45#v4)</sup> For Jacob my servant’s sake, and Israel mine elect, I have even called thee by thy name: I have surnamed thee, though thou hast not known me.
 
 - And Israel mine elect: That's who God elect is.
 
 
-**[Matthew 24:31](/bible/matthew/24#v31)**  *[[1:09:25](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4165s)]*
+**[Matthew 24:31](/bible/matthew/24#v31)**  *[[1:09:06](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4146s)]*
 
 > <sup>[31](/bible/matthew/24#v31)</sup> And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.
 
 - And they shall gather together his elect from the four winds: So the elect going to be gathered by the angels. The angels going to be driving those chariots. They coming back with thousands and thousands of chariots, that they going to be delivering us in the midst of that destruction.
 
 
-**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:12:49](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4369s)]*
+**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:12:58](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4378s)]*
 
 > <sup>[7](/bible/revelation/1#v7)</sup> Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen.
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And they also which pierced him: It been 2,000 years ago they pierced Christ. This is letting you know that them same Roman soldiers that crucify Christ and stabbed them in the side, they going to see him. He says those that pierce me, they going to see me, cause I'm going to make sure the Most High send their spirit back on the earth.
 
 
-**[Matthew 24:35](/bible/matthew/24#v35)**  *[[1:16:07](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4567s)]*
+**[Matthew 24:35](/bible/matthew/24#v35)**  *[[1:16:35](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4595s)]*
 
 > <sup>[35](/bible/matthew/24#v35)</sup> Heaven and earth shall pass away, but my words shall not pass away.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - But my words shall not pass away: The word of God, which is this Bible, is going to always be here.
 
 
-**[Deuteronomy 32:2](/bible/deuteronomy/32#v2)**  *[[1:19:16](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4756s)]*
+**[Deuteronomy 32:2](/bible/deuteronomy/32#v2)**  *[[1:20:46](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4846s)]*
 
 > <sup>[2](/bible/deuteronomy/32#v2)</sup> My doctrine shall drop as the rain, my speech shall distil as the dew, as the small rain upon the tender herb, and as the showers upon the grass:
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - My speech shall distil as the dew: Meaning the Most High word going to be all over the Earth. It going to get so bad that they going to have to kill some of us. But it's nothing going to stop the word of God from going forth.
 
 
-**[Matthew 24:36-37](/bible/matthew/24#v36)**  *[[1:21:05](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4865s)]*
+**[Matthew 24:36-37](/bible/matthew/24#v36)**  *[[1:21:38](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=4898s)]*
 
 > <sup>[36](/bible/matthew/24#v36)</sup> But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only.
 
@@ -224,14 +224,14 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - But as the days of: But he give us clues. Now I'm getting into my topic. As it was in the days of Noah, that's how it's going to be. I'm going to show you all how it was in the days of Noah; that's how it is right now in the last days.
 
 
-**[Genesis 6:2](/bible/genesis/6#v2)**  *[[1:23:38](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5018s)]*
+**[Genesis 6:2](/bible/genesis/6#v2)**  *[[1:24:36](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5076s)]*
 
 > <sup>[2](/bible/genesis/6#v2)</sup> That the sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose.
 
 - That the sons of God saw the daughters of men that they were fair: Who is the sons of God, brothers? Is Israel today. But literally back then, who were the sons of God? The sons of Adam. That's who the sons of God is, the sons of Adam.
 
 
-**[Exodus 4:22](/bible/exodus/4#v22)**  *[[1:24:34](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5074s)]*
+**[Exodus 4:22](/bible/exodus/4#v22)**  *[[1:25:21](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5121s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - Even my firstborn: The firstborn get the inheritance. That's his sons, Israel. We get the inheritance, which is this whole planet Earth.
 
 
-**[Genesis 4:14](/bible/genesis/4#v14)**  *[[1:27:30](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5250s)]*
+**[Genesis 4:14](/bible/genesis/4#v14)**  *[[1:27:51](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5271s)]*
 
 > <sup>[14](/bible/genesis/4#v14)</sup> Behold, thou hast driven me out this day from the face of the earth; and from thy face shall I be hid; and I shall be a fugitive and a vagabond in the earth; and it shall come to pass, that every one that findeth me shall slay me.
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - A fugitive and a vagabond in the earth: A fugitive is somebody that committed a crime and they running from punishment from that crime, from justice and punishment. So that spirit that was on Cain, he never was judged and punished for what he was done. Cain came back as the so-called white man. That's why he stole this land and he had no punishment for it. He brought us over here in slavery.
 
 
-**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:30:46](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5446s)]*
+**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:31:24](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5484s)]*
 
 > <sup>[7](/bible/genesis/4#v7)</sup> If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And thou shalt rule over him: And thou, meaning Satan, going to rule over Cain. So Cain became a servant of Satan.
 
 
-**[Genesis 4:11](/bible/genesis/4#v11)**  *[[1:32:27](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5547s)]*
+**[Genesis 4:11](/bible/genesis/4#v11)**  *[[1:33:04](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5584s)]*
 
 > <sup>[11](/bible/genesis/4#v11)</sup> And now art thou cursed from the earth, which hath opened her mouth to receive thy brother’s blood from thy hand;
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - Opened her mouth to receive thy brother's blood from thy hand: So that curse that fell on Cain was that he lost his pigmentation, and that's the same curse that fell on Esau when he was born. Because the descendants of Cain came back as Esau, that same vagabond and fugitive.
 
 
-**[Genesis 5:2](/bible/genesis/5#v2)**  *[[1:35:18](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5718s)]*
+**[Genesis 5:2](/bible/genesis/5#v2)**  *[[1:36:00](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5760s)]*
 
 > <sup>[2](/bible/genesis/5#v2)</sup> Male and female created he them; and blessed them, and called their name Adam, in the day when they were created.
 
@@ -281,18 +281,18 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 
 
-*[[1:38:49](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5929s)]* **Deacon Labachaa** — You see that Adam was made lord of all the creature. Of him come we all. So that's clear now: from Adam we all came. And the people also whom thou hast chosen, you see that.
+*[[1:38:53](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5933s)]* **Deacon Labachaa** — You see that Adam was made lord of all the creature. Of him come we all. So that's clear now: from Adam we all came. And the people also whom thou hast chosen, you see that.
 
-**[Genesis 6:2](/bible/genesis/6#v2)**  *[[1:39:46](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5986s)]*
+**[Genesis 6:2](/bible/genesis/6#v2)**  *[[1:39:43](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5983s)]*
 
 > <sup>[2](/bible/genesis/6#v2)</sup> That the sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose.
 
 - That the sons of God saw the daughters of men: So the sons of God was the sons of Adam. They were not angels in the sky, spiritual beings. They were men in the flesh that came from Adam, that came from the lineage of Adam.
 
 
-*[[1:40:42](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6042s)]* **Deacon Labachaa** — Think about it: even though in this captivity, look at us. Look the power we possess. The way we move, the other nation don't move like us. We different than every other nation in the planet Earth. We are the sons of God.
+*[[1:39:43](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=5983s)]* **Deacon Labachaa** — Think about it: even though in this captivity, look at us. Look the power we possess. The way we move, the other nation don't move like us. We different than every other nation in the planet Earth. We are the sons of God.
 
-**[Genesis 6:3](/bible/genesis/6#v3)**  *[[1:41:25](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6085s)]*
+**[Genesis 6:3](/bible/genesis/6#v3)**  *[[1:40:25](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6025s)]*
 
 > <sup>[3](/bible/genesis/6#v3)</sup> And the Lord said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years.
 
@@ -301,7 +301,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - Yet his days shall be: Why that happened? Because we want some heathen vagina. You don't want the vagina God created for you, you want some different vagina. We hated the woman that God created for us, the same way how we hate the woman that God created for us today, and we marry outside our nation, which is wrong. The reason why our lifespan got cut short in the beginning is because we doing the same thing. As in the days of Noah, so shall it be.
 
 
-**[Genesis 6:5-6](/bible/genesis/6#v5)**  *[[1:46:41](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6401s)]*
+**[Genesis 6:5-6](/bible/genesis/6#v5)**  *[[1:46:58](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6418s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -312,46 +312,46 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - That he had made man on the earth: The man that it repented that he made was which man? The sons of Adam. That's who he was angry at. He was angry at Adam descendants.
 
 
-**[Genesis 6:8](/bible/genesis/6#v8)**  *[[1:46:41](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6401s)]*
+**[Genesis 6:8](/bible/genesis/6#v8)**  *[[1:48:29](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6509s)]*
 
 > <sup>[8](/bible/genesis/6#v8)</sup> But Noah found grace in the eyes of the Lord.
 
 - But Noah found grace in the eyes of the LORD: Noah was the only righteous man on the earth, out of billions of people. You see all these nations and billions of people, all you seeing is wickedness and evil. The same things you all see taking place right now, guess what, the same thing was taking place in the time of Noah.
 
 
-**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[1:50:45](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6645s)]*
+**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[1:51:57](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6717s)]*
 
 > <sup>[2](/bible/isaiah/60#v2)</sup> For, behold, the darkness shall cover the earth, and gross darkness the people: but the Lord shall arise upon thee, and his glory shall be seen upon thee.
 
 - For, behold, the darkness shall cover the earth, and gross darkness the people: That's what taking place today on the earth. And gross darkness the people, meaning our people is in much darkness than anybody else. We are the only one calling our sisters and hoes. We the one hate each other and keep murdering each other, killing each other.
 
 
-**[Genesis 6:11](/bible/genesis/6#v11)**  *[[1:52:54](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6774s)]*
+**[Genesis 6:11](/bible/genesis/6#v11)**  *[[1:53:16](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6796s)]*
 
 > <sup>[11](/bible/genesis/6#v11)</sup> The earth also was corrupt before God, and the earth was filled with violence.
 
 - And the earth was filled with violence: Meaning people was, a lot of wars going on back then. Was a lot of killing and a lot of wars was going on back then. The same way how today you see violence all over the Earth, you see wars all over the Earth, is the same thing back then.
 
 
-**[Genesis 6:13](/bible/genesis/6#v13)**  *[[1:52:54](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6774s)]*
+**[Genesis 6:13](/bible/genesis/6#v13)**  *[[1:54:08](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6848s)]*
 
 > <sup>[13](/bible/genesis/6#v13)</sup> And God said unto Noah, The end of all flesh is come before me; for the earth is filled with violence through them; and, behold, I will destroy them with the earth.
 
 - And, behold, I will destroy them with the earth: So he about to destroy all his sons. The sons of God at that time was wicked. The only son of God that was doing right at this time was Noah, one man out of millions or billions.
 
 
-*[[1:54:43](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6883s)]* **Deacon Labachaa** — Likewise today, you thinking your parents, your family, all of them going to make? Ain't going to make it. Who's there to prove us? Your wicked families. The Lord leave them there to prove you. But there you go, now the Lord wake you up out of the wicked family.
+*[[1:55:22](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=6922s)]* **Deacon Labachaa** — Likewise today, you thinking your parents, your family, all of them going to make? Ain't going to make it. Who's there to prove us? Your wicked families. The Lord leave them there to prove you. But there you go, now the Lord wake you up out of the wicked family.
 
-*[[1:57:08](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7028s)]* Noah was a prophet of righteousness. He was teaching repentance and all of that to the people, but none of them wanted to repent, none of them wanted to change. They all think that Noah is crazy: Noah talking about the earth going flood, you crazy.
+*[[1:57:19](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7039s)]* Noah was a prophet of righteousness. He was teaching repentance and all of that to the people, but none of them wanted to repent, none of them wanted to change. They all think that Noah is crazy: Noah talking about the earth going flood, you crazy.
 
-**[Genesis 7:22](/bible/genesis/7#v22)**  *[[1:59:43](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7183s)]*
+**[Genesis 7:22](/bible/genesis/7#v22)**  *[[1:59:45](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7185s)]*
 
 > <sup>[22](/bible/genesis/7#v22)</sup> All in whose nostrils was the breath of life, of all that was in the dry land, died.
 
 - All in whose nostrils was the breath of life: It's really going into all the sons of Adam, all the sons of God. The Lord made sure he killed all his sons. The sons of men, the sons of devil and the sons of God, the Most High make sure he killed all of them.
 
 
-**[2 Peter 2:5](/bible/2-peter/2#v5)**  *[[2:00:37](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7237s)]*
+**[2 Peter 2:5](/bible/2-peter/2#v5)**  *[[2:01:10](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7270s)]*
 
 > <sup>[5](/bible/2-peter/2#v5)</sup> And spared not the old world, but saved Noah the eighth person, a preacher of righteousness, bringing in the flood upon the world of the ungodly;
 
@@ -360,7 +360,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - But saved Noah the eighth person, a preacher of righteousness: So Noah was a preacher of righteousness.
 
 
-**[2 Peter 2:4](/bible/2-peter/2#v4)**  *[[2:04:18](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7458s)]*
+**[2 Peter 2:4](/bible/2-peter/2#v4)**  *[[2:06:08](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7568s)]*
 
 > <sup>[4](/bible/2-peter/2#v4)</sup> For if God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved unto judgment;
 
@@ -369,7 +369,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And spared not the old world: Those angels is from the old world. Those angels is the sons of God that were not spared in Genesis 6. Every last one of them that had the breath of life in them was killed.
 
 
-**[Isaiah 5:13](/bible/isaiah/5#v13)**  *[[2:09:36](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7776s)]*
+**[Isaiah 5:13](/bible/isaiah/5#v13)**  *[[2:09:40](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=7780s)]*
 
 > <sup>[13](/bible/isaiah/5#v13)</sup> Therefore my people are gone into captivity, because they have no knowledge: and their honourable men are famished, and their multitude dried up with thirst.
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - When you read about the word hell, it usually refer to the grave, or it's going into captivity. That crap you'll be learning in the Christian church, where you talk about some place in the ground where everybody being tormented with a pitchfork, with a dude with horn on his head, that does not exist. You could even use the terms such as, man, I'm catching hell, meaning you going through hard times.
 
 
-**[Genesis 15:13](/bible/genesis/15#v13)**  *[[2:13:32](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8012s)]*
+**[Genesis 15:13](/bible/genesis/15#v13)**  *[[2:14:00](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8040s)]*
 
 > <sup>[13](/bible/genesis/15#v13)</sup> And he said unto Abram, Know of a surety that thy seed shall be a stranger in a land that is not theirs, and shall serve them; and they shall afflict them four hundred years;
 
@@ -387,7 +387,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And they shall afflict them: So we went into hell, into slavery in Egypt.
 
 
-**[1 Peter 3:19-20](/bible/1-peter/3#v19)**  *[[2:15:26](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8126s)]*
+**[1 Peter 3:19-20](/bible/1-peter/3#v19)**  *[[2:16:33](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8193s)]*
 
 > <sup>[19](/bible/1-peter/3#v19)</sup> By which also he went and preached unto the spirits in prison;
 
@@ -398,9 +398,9 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - When once the longsuffering of God waited in the days of Noah: So there was disobedience in the days of Noah. The same spirits is the same angels. It's talking about the sons of God, the Israelites that was there in the days of Noah.
 
 
-*[[2:21:48](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8508s)]* So the spirits that he preached to in prison is talking about those of us that was in slavery in his time, the Israelite that we was under Rome. That's prison. Which sometime were disobedient: when were we disobedient? We were disobedient in Genesis 6. All of us was killed except for Noah. We was wicked as hell and he killed all of us.
+*[[2:21:53](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8513s)]* So the spirits that he preached to in prison is talking about those of us that was in slavery in his time, the Israelite that we was under Rome. That's prison. Which sometime were disobedient: when were we disobedient? We were disobedient in Genesis 6. All of us was killed except for Noah. We was wicked as hell and he killed all of us.
 
-**[2 Peter 2:4](/bible/2-peter/2#v4)**  *[[2:22:44](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8564s)]*
+**[2 Peter 2:4](/bible/2-peter/2#v4)**  *[[2:23:31](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8611s)]*
 
 > <sup>[4](/bible/2-peter/2#v4)</sup> For if God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved unto judgment;
 
@@ -409,14 +409,14 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And delivered them into chains of darkness: That's what happened to the 12 tribes of Israel. We went into slavery in Egypt, under the Greeks, under the Romans, under the Babylonians. Why? Because in the beginning we rebel against him. That's why we are the only nation that came into existence as a nation in slavery, being whooped and beaten. That was the judgment for what we did in Genesis 6.
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[2:26:55](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8815s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[2:27:49](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8869s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
 - Let us make man in our image: Who is the us here? The angels that was with Christ. That's it right there. The angels that was with Christ, they said let us make men in our image. It's Christ and the angels.
 
 
-**[John 1:1-3](/bible/john/1#v1)**  *[[2:29:17](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8957s)]*
+**[John 1:1-3](/bible/john/1#v1)**  *[[2:29:40](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=8980s)]*
 
 > <sup>[1](/bible/john/1#v1)</sup> In the beginning was the Word, and the Word was with God, and the Word was God.
 
@@ -431,21 +431,21 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - All things were made by him: The him here is talking about Christ. All things was made by Christ and the angels. They created everything on the earth.
 
 
-**[John 1:14](/bible/john/1#v14)**  *[[2:31:58](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9118s)]*
+**[John 1:14](/bible/john/1#v14)**  *[[2:31:56](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9116s)]*
 
 > <sup>[14](/bible/john/1#v14)</sup> And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
 
 - And the Word was made flesh: The word, which is Christ, it was made flesh. It was not just made flesh when he came and died on the cross for us, is also letting us know something about the beginning. In the beginning, that word was made flesh.
 
 
-**[2 Esdras 3:5](/bible/2-esdras/3#v5)**  *[[2:33:08](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9188s)]*
+**[2 Esdras 3:5](/bible/2-esdras/3#v5)**  *[[2:33:04](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9184s)]*
 
 > <sup>[5](/bible/2-esdras/3#v5)</sup> And gavest a body unto Adam without soul, which was the workmanship of thine hands, and didst breathe into him the breath of life, and he was made living before thee.
 
 - The breath of life: That's the word being made flesh right there. And yes, Christ and Adam is the same.
 
 
-**[1 Corinthians 15:44-45](/bible/1-corinthians/15#v44)**  *[[2:35:02](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9302s)]*
+**[1 Corinthians 15:44-45](/bible/1-corinthians/15#v44)**  *[[2:35:53](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9353s)]*
 
 > <sup>[44](/bible/1-corinthians/15#v44)</sup> It is sown a natural body; it is raised a spiritual body. There is a natural body, and there is a spiritual body.
 
@@ -458,7 +458,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - The last Adam was made a quickening spirit: The last Adam is Christ. In the beginning was the word, and the word was with God, and the word was made flesh: that's Adam, that's Christ. In him dying and resurrected, he got that spiritual body. He's in his real spiritual body, which we all going to got once we keep these laws and endure to the end.
 
 
-**[2 Esdras 9:18](/bible/2-esdras/9#v18)**  *[[2:39:49](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9589s)]*
+**[2 Esdras 9:18](/bible/2-esdras/9#v18)**  *[[2:40:19](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=9619s)]*
 
 - When you read Peter, it says the angels that sin. He didn't make a mistake when he referred to them as angels.
 
@@ -475,7 +475,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 
 *[[3:01:35](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=10895s)]* Remember what we read in Peter: the angels that sinned. When it says the angels that sinned, it literally mean that. Peter understood something that everybody don't understand.
 
-**[Proverbs 8:22-23](/bible/proverbs/8#v22)**  *[[3:02:25](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=10945s)]*
+**[Proverbs 8:22-23](/bible/proverbs/8#v22)**  *[[3:02:22](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=10942s)]*
 
 > <sup>[22](/bible/proverbs/8#v22)</sup> The Lord possessed me in the beginning of his way, before his works of old.
 
@@ -488,7 +488,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - I was set up from everlasting: Before the Earth was ever created, Christ was there.
 
 
-**[John 1:3](/bible/john/1#v3)**  *[[3:04:54](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11094s)]*
+**[John 1:3](/bible/john/1#v3)**  *[[3:05:32](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11132s)]*
 
 > <sup>[3](/bible/john/1#v3)</sup> All things were made by him; and without him was not any thing made that was made.
 
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - Which is called also an angel of the Lord: When it says he's also called an angel of the Lord, it literally mean that. So when you go back and you read the angel that sinned in the time of Noah, it literally mean that. When the scripture says let us create man in our image, it literally mean that: it's Christ and the angels. We all was there with Christ and we all agreed. But when we came into the flesh, we gave into sin.
 
 
-**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[3:07:45](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11265s)]*
+**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[3:08:26](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11306s)]*
 
 > <sup>[21](/bible/2-esdras/3#v21)</sup> For the first Adam bearing a wicked heart transgressed, and was overcome; and so be all they that are born of him.
 
@@ -511,16 +511,16 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And so be all they that are born of him: Because of that, everybody that is born of Adam, all the sons of God that came from Adam.
 
 
-*[[3:09:39](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11379s)]* **Deacon Labachaa** — He was overcome, like Deacon said, by his woman. So us likewise: he's telling you how we was made. That's why Bishop had a class about we all can be Judas Iscariot.
+*[[3:10:02](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11402s)]* **Deacon Labachaa** — He was overcome, like Deacon said, by his woman. So us likewise: he's telling you how we was made. That's why Bishop had a class about we all can be Judas Iscariot.
 
-**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[3:10:33](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11433s)]*
+**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[3:10:38](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11438s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
 
-*[[3:10:33](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11433s)]* **Deacon Labachaa** — So you have to constantly overcome that. If you cannot overcome that, how could you overcome anything else? That's what we working for: to go back and have the body we once have, that's not submitted into no sin. That's your trial, that's the battle.
+*[[3:10:47](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11447s)]* **Deacon Labachaa** — So you have to constantly overcome that. If you cannot overcome that, how could you overcome anything else? That's what we working for: to go back and have the body we once have, that's not submitted into no sin. That's your trial, that's the battle.
 
-**[Matthew 24:38-39](/bible/matthew/24#v38)**  *[[3:11:24](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11484s)]*
+**[Matthew 24:38-39](/bible/matthew/24#v38)**  *[[3:12:10](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=11530s)]*
 
 > <sup>[38](/bible/matthew/24#v38)</sup> For as in the days that were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noe entered into the ark,
 
@@ -535,9 +535,9 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - So shall also the coming of the Son of man be: The coming of Christ going to be the same way. The same way how wickedness had covered the Earth at that time is the same way wickedness going to cover the Earth in these last days. Much evil going to be taking place, much violence going to be taking place, interracial marriage, homosexuality. You got dudes cutting off their rods and turning it into a vagina. That's a evil imagination.
 
 
-*[[3:20:27](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12027s)]* **Deacon Labachaa** — You prophesy something, so it going to come to pass, same where as Noah prophesied the end of the world through the flood. His prophecy fulfilled, flood came. We prophesy the coming of Christ: get your mind right, keep the commandment in the faith of Christ. But we also going to go to a phase where we going to be put to death for this. That day you go out there might be that your last day.
+*[[3:21:01](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12061s)]* **Deacon Labachaa** — You prophesy something, so it going to come to pass, same where as Noah prophesied the end of the world through the flood. His prophecy fulfilled, flood came. We prophesy the coming of Christ: get your mind right, keep the commandment in the faith of Christ. But we also going to go to a phase where we going to be put to death for this. That day you go out there might be that your last day.
 
-**[2 Peter 3:9-10](/bible/2-peter/3#v9)**  *[[3:22:31](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12151s)]*
+**[2 Peter 3:9-10](/bible/2-peter/3#v9)**  *[[3:23:07](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12187s)]*
 
 > <sup>[9](/bible/2-peter/3#v9)</sup> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 
@@ -554,14 +554,14 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - The earth also and the works that are therein shall be burned up: So everything going to be burnt up. Your nice house that you got, your nice car you just bought, everything going to be burnt up, brothers and sisters.
 
 
-**[2 Peter 3:13](/bible/2-peter/3#v13)**  *[[3:27:44](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12464s)]*
+**[2 Peter 3:13](/bible/2-peter/3#v13)**  *[[3:27:49](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12469s)]*
 
 > <sup>[13](/bible/2-peter/3#v13)</sup> Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.
 
 - Nevertheless we, according to his promise, look for new heavens and a new earth: A new heaven and a new earth is talking about a new government, a new kingdom that going to be set up on this Earth, which is Christ and the Israelites ruling this Earth.
 
 
-**[1 Thessalonians 5:3-6](/bible/1-thessalonians/5#v3)**  *[[3:28:28](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12508s)]*
+**[1 Thessalonians 5:3-6](/bible/1-thessalonians/5#v3)**  *[[3:28:56](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12536s)]*
 
 > <sup>[3](/bible/1-thessalonians/5#v3)</sup> For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.
 
@@ -584,15 +584,15 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - But let us watch and be sober: Let us watch and be clear minded. Let us watch for the day of the Lord.
 
 
-*[[3:33:38](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12818s)]* Something is taking place on the Earth where Esau is trying to set up a form of peace on the earth. He's trying to set up not really a new religion, but he's adding to the religion that he got set up already. All of them, he trying to bring them together and create a new order.
+*[[3:35:13](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12913s)]* Something is taking place on the Earth where Esau is trying to set up a form of peace on the earth. He's trying to set up not really a new religion, but he's adding to the religion that he got set up already. All of them, he trying to bring them together and create a new order.
 
 *[[3:35:34](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=12934s)]* **In The News: The Watchman newscast, from Bahrain: "This is an Abraham Accords nation. It signed a peace treaty along with the UAE with Israel back in 2020."** — They're trying to bring everything together in one and trying to create some form of peace. Remember the scripture that we just read: when they say peace and safety, then what going to happen? The sudden destruction, is what? Them nuclear bombs going start dropping.
 
-*[[3:44:53](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=13493s)]* **In The News: The Watchman newscast: "This is a good thing. We hope it grows."** — They're trying to include other nations. When it say other nations, you mean other Arab nations. They are trying to set up some form of peace there in the Middle East. When the Bible says when there shall be peace and safety, is it talking about peace and safety for the so-called Negroes? Because we going to be hated and we going to be killed. When the Bible says when they say peace and safety, it's talking about the other nations, and it's talking about this time.
+*[[3:45:06](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=13506s)]* **In The News: The Watchman newscast: "This is a good thing. We hope it grows."** — They're trying to include other nations. When it say other nations, you mean other Arab nations. They are trying to set up some form of peace there in the Middle East. When the Bible says when there shall be peace and safety, is it talking about peace and safety for the so-called Negroes? Because we going to be hated and we going to be killed. When the Bible says when they say peace and safety, it's talking about the other nations, and it's talking about this time.
 
-*[[3:46:23](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=13583s)]* You see Saudi Arabia, you see the Arabia Peninsula, you see the United Arab Emirates. Look at this map right here: you see all these Arab nations, they all are descendants of Ishmael. They trying to start that one world religion over there. Our teachings, they're going to make it hate speech. But we going to still do it, and we going to be put to death or killed and in prison. We going to be the only obstacle against this, cause we about to destroy the Christian church, then we going for these nations.
+*[[3:47:00](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=13620s)]* You see Saudi Arabia, you see the Arabia Peninsula, you see the United Arab Emirates. Look at this map right here: you see all these Arab nations, they all are descendants of Ishmael. They trying to start that one world religion over there. Our teachings, they're going to make it hate speech. But we going to still do it, and we going to be put to death or killed and in prison. We going to be the only obstacle against this, cause we about to destroy the Christian church, then we going for these nations.
 
-**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[3:49:35](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=13775s)]*
+**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[3:50:10](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=13810s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 
@@ -609,7 +609,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - And shall waste a portion of the land of the Assyrians: It's talking about Israel. The land of Assyria here is talking about Israel.
 
 
-**[Genesis 16:12](/bible/genesis/16#v12)**  *[[3:55:33](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14133s)]*
+**[Genesis 16:12](/bible/genesis/16#v12)**  *[[3:56:41](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14201s)]*
 
 > <sup>[12](/bible/genesis/16#v12)</sup> And he will be a wild man; his hand will be against every man, and every man’s hand against him; and he shall dwell in the presence of all his brethren.
 
@@ -618,22 +618,22 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 - Their nature is to be wild men. Their nature is to fight against every man. For them to remember their nature, they have to forgot their nature. So what's going on right now: they signing peace treaties, they being prosperous. But for them to do that, guess what, they forgot their true nature. Their true nature is to cut people heads off and blow people up and fight against every man. God going to intervene, and something is going to happen where those people in Arabia going to remember the true nature.
 
 
-*[[3:59:04](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14344s)]* **Deacon Labachaa** — It's not of men, man. God is telling you what he going to use them for.
+*[[3:59:34](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14374s)]* **Deacon Labachaa** — It's not of men, man. God is telling you what he going to use them for.
 
-*[[4:00:39](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14439s)]* To persecute the Israelis. That's what's going to happen. Them white people that call themselves Jews in the land over there.
+*[[4:01:13](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14473s)]* To persecute the Israelis. That's what's going to happen. Them white people that call themselves Jews in the land over there.
 
-*[[4:01:21](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14481s)]* **Deacon Labachaa** — The class sound good, right? But how you are inside? Do you really take these things for your salvation, or to fixing yourself, get yourself right? We dropped down from being the sons of God, from being the angels, sons of Adam. We wake up today in darkness. So God sent back the prophets now: say, hey, wake up, wake up, y'all are the sons of the living God.
+*[[4:02:26](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14546s)]* **Deacon Labachaa** — The class sound good, right? But how you are inside? Do you really take these things for your salvation, or to fixing yourself, get yourself right? We dropped down from being the sons of God, from being the angels, sons of Adam. We wake up today in darkness. So God sent back the prophets now: say, hey, wake up, wake up, y'all are the sons of the living God.
 
-**[2 Esdras 7:57-58](/bible/2-esdras/7#v57)**  *[[4:07:42](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14862s)]*
+**[2 Esdras 7:57-58](/bible/2-esdras/7#v57)**  *[[4:08:06](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14886s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 >
 > <sup>[58](/bible/2-esdras/7#v58)</sup> That, if he be overcome, he shall suffer as thou hast said: but if he get the victory, he shall receive the thing that I say.
 
 
-*[[4:07:42](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14862s)]* **Deacon Labachaa** — It is a fight, is a constantly fight, brothers. We have to constantly fight against our own self, the old man. But if you get the victory, you shall receive the thing that I say, which is the reward, the kingdom. Sin is our enemy, brothers. This is the battle we in. Don't give in, don't give up.
+*[[4:08:18](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=14898s)]* **Deacon Labachaa** — It is a fight, is a constantly fight, brothers. We have to constantly fight against our own self, the old man. But if you get the victory, you shall receive the thing that I say, which is the reward, the kingdom. Sin is our enemy, brothers. This is the battle we in. Don't give in, don't give up.
 
-**[Jude 1:6](/bible/jude/1#v6)**  *[[4:14:17](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=15257s)]*
+**[Jude 1:6](/bible/jude/1#v6)**  *[[4:14:31](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=15271s)]*
 
 > <sup>[6](/bible/jude/1#v6)</sup> And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day.
 
@@ -652,7 +652,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-word", "
 
 ## In Closing
 
-*[[4:15:13](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=15313s)]* With that, brothers and sisters, I hope you all got some more of that topic. I went a little heavy. This was a long class, man. Again, welcome back Labachaa. Brothers and sisters, y'all stay strong. Brothers and sisters online, stay faithful. Today was a good day.
+*[[4:15:39](https://www.youtube.com/watch?v=a0xto1Jl4VI&t=15339s)]* With that, brothers and sisters, I hope you all got some more of that topic. I went a little heavy. This was a long class, man. Again, welcome back Labachaa. Brothers and sisters, y'all stay strong. Brothers and sisters online, stay faithful. Today was a good day.
 
 ---
 

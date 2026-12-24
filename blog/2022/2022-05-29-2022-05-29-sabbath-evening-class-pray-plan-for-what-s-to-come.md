@@ -17,25 +17,25 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 
 ## Introduction
 
-*[[11:10](https://www.youtube.com/watch?v=r842fSHXw7g&t=670s)]* All praises to the Most High. It's good to be back in Memphis. All praises to the Most High God. Well, today we're going to discuss a few things. Write that down: pray and plan for what's to come. Now, we like topics like that. I know brothers like those type of prophetic classes. We gotta learn to examine ourselves.
+*[[11:45](https://www.youtube.com/watch?v=r842fSHXw7g&t=705s)]* All praises to the Most High. It's good to be back in Memphis. All praises to the Most High God. Well, today we're going to discuss a few things. Write that down: pray and plan for what's to come. Now, we like topics like that. I know brothers like those type of prophetic classes. We gotta learn to examine ourselves.
 
 ## Scriptures Opened
 
-**[Lamentations 3:40](/bible/lamentations/3#v40)**  *[[13:37](https://www.youtube.com/watch?v=r842fSHXw7g&t=817s)]*
+**[Lamentations 3:40](/bible/lamentations/3#v40)**  *[[13:42](https://www.youtube.com/watch?v=r842fSHXw7g&t=822s)]*
 
 > <sup>[40](/bible/lamentations/3#v40)</sup> Let us search and try our ways, and turn again to the Lord.
 
 - Search and try our ways: That's for each man and every woman to do. You got to search your ways, you got to try your ways. That's called self-examination. Another man can't do it for you.
 
 
-**[1 Corinthians 11:28](/bible/1-corinthians/11#v28)**  *[[14:31](https://www.youtube.com/watch?v=r842fSHXw7g&t=871s)]*
+**[1 Corinthians 11:28](/bible/1-corinthians/11#v28)**  *[[14:40](https://www.youtube.com/watch?v=r842fSHXw7g&t=880s)]*
 
 > <sup>[28](/bible/1-corinthians/11#v28)</sup> But let a man examine himself, and so let him eat of that bread, and drink of that cup.
 
 - But let a man examine himself: But the first part is what we need to consider. But let a man examine who? Himself. Let a man examine himself. That's something some brothers have not learned to do, or not even so much haven't learned to do: don't want to do.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[15:28](https://www.youtube.com/watch?v=r842fSHXw7g&t=928s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[16:22](https://www.youtube.com/watch?v=r842fSHXw7g&t=982s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - Except ye be reprobates: If the Holy Spirit, which is Jesus Christ, ain't in you, then you are reprobate. That means void of judgment. You don't know the pros and cons in your mind and your soul. There's something wrong with you. You're reprobate.
 
 
-**[Sirach 13:15-16](/bible/sirach/13#v15)**  *[[30:22](https://www.youtube.com/watch?v=r842fSHXw7g&t=1822s)]*
+**[Sirach 13:15-16](/bible/sirach/13#v15)**  *[[30:38](https://www.youtube.com/watch?v=r842fSHXw7g&t=1838s)]*
 
 > <sup>[15](/bible/sirach/13#v15)</sup> Every beast loveth his like, and every man loveth his neighbour.
 >
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - Cleave to his like: Whatever you're like, that's who cleaves to you. If he's a bum, he looks for a woman that's a bum. That usually a desperate sister, and you could tell, you sisters who have low self-esteem, and he can use and manipulate you.
 
 
-**[1 John 3:22](/bible/1-john/3#v22)**  *[[32:10](https://www.youtube.com/watch?v=r842fSHXw7g&t=1930s)]*
+**[1 John 3:22](/bible/1-john/3#v22)**  *[[32:45](https://www.youtube.com/watch?v=r842fSHXw7g&t=1965s)]*
 
 > <sup>[22](/bible/1-john/3#v22)</sup> And whatsoever we ask, we receive of him, because we keep his commandments, and do those things that are pleasing in his sight.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - Because we keep his commandments: When you find yourself not keeping the commandments and you're looking for a spouse, things tend to go wrong. And that's why some of you have backdoor marriages, because you know if you go about it the right way, she or he will leave. So you go about it the wrong way.
 
 
-**[Sirach 26:12](/bible/sirach/26#v12)**  *[[34:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=2089s)]*
+**[Sirach 26:12](/bible/sirach/26#v12)**  *[[35:16](https://www.youtube.com/watch?v=r842fSHXw7g&t=2116s)]*
 
 > <sup>[12](/bible/sirach/26#v12)</sup> She will open her mouth, as a thirsty traveller when he hath found a fountain, and drink of every water near her: by every hedge will she sit down, and open her quiver against every arrow.
 
@@ -85,14 +85,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - Open her quiver against every arrow: So that's talking about sex. So is the problem the oral sex, or is the problem she's doing it with every Tom, Dick and Harry? So a sister will read that and go, let me go to Google and see what the white man says. That's not what the Bible says. And in her mind she don't give a damn what the Bible says. I can't stand you research sisters. You hate God, you hate your husband.
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[41:09](https://www.youtube.com/watch?v=r842fSHXw7g&t=2469s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[41:52](https://www.youtube.com/watch?v=r842fSHXw7g&t=2512s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
 - The head of every man is Christ: Christ is our king, brothers. Not the woman. Not the woman. Let me say it again for you simps: not the woman. Christ comes first in everything. When she gets to the point and says you're supposed to put me before Christ, it's time to go. She's not a woman of the Lord. She's a woman of the world.
 
 
-**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[44:36](https://www.youtube.com/watch?v=r842fSHXw7g&t=2676s)]*
+**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[45:02](https://www.youtube.com/watch?v=r842fSHXw7g&t=2702s)]*
 
 > <sup>[27](/bible/1-corinthians/9#v27)</sup> But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.
 
@@ -101,14 +101,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - I myself should be a castaway: You don't want to be a castaway. You've been preaching to others and you have not disciplined your own mind, your own body. Why? Because you didn't self-examine yourself. You didn't discipline your body.
 
 
-**[Sirach 37:19](/bible/sirach/37#v19)**  *[[45:25](https://www.youtube.com/watch?v=r842fSHXw7g&t=2725s)]*
+**[Sirach 37:19](/bible/sirach/37#v19)**  *[[45:56](https://www.youtube.com/watch?v=r842fSHXw7g&t=2756s)]*
 
 > <sup>[19](/bible/sirach/37#v19)</sup> There is one that is wise and teacheth many, and yet is unprofitable to himself.
 
 - Yet is unprofitable to himself: Because he didn't discipline his body. He didn't keep his body under subjection to the word of God.
 
 
-**[Psalms 119:59](/bible/psalms/119#v59)**  *[[46:23](https://www.youtube.com/watch?v=r842fSHXw7g&t=2783s)]*
+**[Psalms 119:59](/bible/psalms/119#v59)**  *[[46:33](https://www.youtube.com/watch?v=r842fSHXw7g&t=2793s)]*
 
 > <sup>[59](/bible/psalms/119#v59)</sup> I thought on my ways, and turned my feet unto thy testimonies.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - Turned my feet unto thy testimonies: Meaning what? He did the commandments of God. That's what you brothers and sisters online, we all must do that: think on our ways. Am I doing the right thing according to the scriptures? Is me thinking about fornication according to the word of God? No.
 
 
-**[Matthew 7:3](/bible/matthew/7#v3)**  *[[48:10](https://www.youtube.com/watch?v=r842fSHXw7g&t=2890s)]*
+**[Matthew 7:3](/bible/matthew/7#v3)**  *[[48:29](https://www.youtube.com/watch?v=r842fSHXw7g&t=2909s)]*
 
 > <sup>[3](/bible/matthew/7#v3)</sup> And why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye?
 
@@ -126,14 +126,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - The beam that is in thine own eye: But you got a bigger booger in your eye. That whole chapter's going into hypocrisy. You getting on your brother about porn, and you know damn well you was looking at porn last night, or you're a fornicator. That's what that's talking about. That ain't talking about don't correct your brother or sister.
 
 
-**[James 1:5](/bible/james/1#v5)**  *[[48:53](https://www.youtube.com/watch?v=r842fSHXw7g&t=2933s)]*
+**[James 1:5](/bible/james/1#v5)**  *[[49:21](https://www.youtube.com/watch?v=r842fSHXw7g&t=2961s)]*
 
 > <sup>[5](/bible/james/1#v5)</sup> If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
 
 - If any of you lack wisdom: If you can't self-examine, you lack wisdom. You better pray to the Lord and say, Lord, give me wisdom.
 
 
-**[Matthew 7:8](/bible/matthew/7#v8)**  *[[49:44](https://www.youtube.com/watch?v=r842fSHXw7g&t=2984s)]*
+**[Matthew 7:8](/bible/matthew/7#v8)**  *[[50:11](https://www.youtube.com/watch?v=r842fSHXw7g&t=3011s)]*
 
 > <sup>[8](/bible/matthew/7#v8)</sup> For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened.
 
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "sexual-purity", "the-bod
 - Him that knocketh: You gotta knock on God's door, meaning you gotta bug God. Lord, I need some wisdom. I'm reprobate. I'm dumb as hell, Lord. You gotta humble yourself to the Lord.
 
 
-*[[50:30](https://www.youtube.com/watch?v=r842fSHXw7g&t=3030s)]* Now a part of self-examining yourself, like I said earlier, you got to know your shortcomings. You got to know where your strengths are.
+*[[50:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=3049s)]* Now a part of self-examining yourself, like I said earlier, you got to know your shortcomings. You got to know where your strengths are.
 
 <div class="reading">
 
@@ -173,23 +173,23 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 </div>
 
 
-*[[55:42](https://www.youtube.com/watch?v=r842fSHXw7g&t=3342s)]* Now, like I said, I know we all like the prophetic scriptures, but what we generally don't like is what we need: self-examination. What about me? Because in order to get through them prophecies, we got to fix what's wrong with us.
+*[[55:58](https://www.youtube.com/watch?v=r842fSHXw7g&t=3358s)]* Now, like I said, I know we all like the prophetic scriptures, but what we generally don't like is what we need: self-examination. What about me? Because in order to get through them prophecies, we got to fix what's wrong with us.
 
-**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[55:42](https://www.youtube.com/watch?v=r842fSHXw7g&t=3342s)]*
+**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[56:17](https://www.youtube.com/watch?v=r842fSHXw7g&t=3377s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
 - The heart is deceitful above all things, and desperately wicked: The Bible says your heart is desperately wicked. Why?
 
 
-**[Mark 7:21](/bible/mark/7#v21)**  *[[55:42](https://www.youtube.com/watch?v=r842fSHXw7g&t=3342s)]*
+**[Mark 7:21](/bible/mark/7#v21)**  *[[56:42](https://www.youtube.com/watch?v=r842fSHXw7g&t=3402s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
 - Proceed evil thoughts: That goes for all of us. Every man, every woman, every boy, every girl. That's what's in every one of us, in our heart, in our mind. That's what's in us. Christ knew that.
 
 
-**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[57:41](https://www.youtube.com/watch?v=r842fSHXw7g&t=3461s)]*
+**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[57:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=3469s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -206,46 +206,46 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 - Shall not inherit the kingdom of God: That's why we must all self-examine ourselves. Examine ourselves: do I have these qualities in me?
 
 
-**[Ephesians 4:23](/bible/ephesians/4#v23)**  *[[59:28](https://www.youtube.com/watch?v=r842fSHXw7g&t=3568s)]*
+**[Ephesians 4:23](/bible/ephesians/4#v23)**  *[[59:40](https://www.youtube.com/watch?v=r842fSHXw7g&t=3580s)]*
 
 > <sup>[23](/bible/ephesians/4#v23)</sup> And be renewed in the spirit of your mind;
 
 - Renewed in the spirit of your mind: Every last one of us got to be renewed in the spirit of our mind, because when we come in this truth, we all have bad characters, we all have bad habits. So now we want to change. Instead of the works of the flesh, we want the fruits of the spirit. Now the fruits of the spirit don't mean you weak. It don't mean you were simple, because some brothers read that and that's how they translate that. That ain't what it's talking about. Christ had the fruits of the spirit. Did he whip people in the temple?
 
 
-*[[1:00:12](https://www.youtube.com/watch?v=r842fSHXw7g&t=3612s)]* We want to talk about family. Because I did a class years and years ago called Three Trials of Faith, and the three trials of faith I discussed was yourself first, you got to work on that, followed by your married life, family, and then congregational. So what we're going to talk about now is family, which goes into your married life.
+*[[1:00:29](https://www.youtube.com/watch?v=r842fSHXw7g&t=3629s)]* We want to talk about family. Because I did a class years and years ago called Three Trials of Faith, and the three trials of faith I discussed was yourself first, you got to work on that, followed by your married life, family, and then congregational. So what we're going to talk about now is family, which goes into your married life.
 
-**[Genesis 18:19](/bible/genesis/18#v19)**  *[[1:00:12](https://www.youtube.com/watch?v=r842fSHXw7g&t=3612s)]*
+**[Genesis 18:19](/bible/genesis/18#v19)**  *[[1:01:14](https://www.youtube.com/watch?v=r842fSHXw7g&t=3674s)]*
 
 > <sup>[19](/bible/genesis/18#v19)</sup> For I know him, that he will command his children and his household after him, and they shall keep the way of the Lord, to do justice and judgment; that the Lord may bring upon Abraham that which he hath spoken of him.
 
 - Command his children and his household: So Abraham commanded his household. You married men must command your household like it says.
 
 
-**[1 Timothy 3:5](/bible/1-timothy/3#v5)**  *[[1:01:13](https://www.youtube.com/watch?v=r842fSHXw7g&t=3673s)]*
+**[1 Timothy 3:5](/bible/1-timothy/3#v5)**  *[[1:01:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=3709s)]*
 
 > <sup>[5](/bible/1-timothy/3#v5)</sup> (For if a man know not how to rule his own house, how shall he take care of the church of God?)
 
 - Know not how to rule his own house: You can't be a leader in the church if you can't rule your house. Some brothers are like that. You make excuses for your wife.
 
 
-**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[1:02:58](https://www.youtube.com/watch?v=r842fSHXw7g&t=3778s)]*
+**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[1:04:05](https://www.youtube.com/watch?v=r842fSHXw7g&t=3845s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 
 - Set thine house in order: Setting your house in order don't mean make excuses for your wife. Hey bro, why your wife went over there and cursed everybody out? Well, let me explain. Bring her up here. Let her explain for herself. That's how, when you read the scriptures, the women had to speak for themselves, not the husband playing interference.
 
 
-**[Ezekiel 14:20](/bible/ezekiel/14#v20)**  *[[1:04:21](https://www.youtube.com/watch?v=r842fSHXw7g&t=3861s)]*
+**[Ezekiel 14:20](/bible/ezekiel/14#v20)**  *[[1:05:06](https://www.youtube.com/watch?v=r842fSHXw7g&t=3906s)]*
 
 > <sup>[20](/bible/ezekiel/14#v20)</sup> Though Noah, Daniel, and Job, were in it, as I live, saith the Lord God, they shall deliver neither son nor daughter; they shall but deliver their own souls by their righteousness.
 
 - Deliver their own souls: Brother, you can't deliver nobody but yourself. You cannot deliver your wife. It's your job to instruct and guide your wife. When the Lord come, you cannot play interference for her. You gonna be ashes to ashes and dust to dust.
 
 
-*[[1:06:13](https://www.youtube.com/watch?v=r842fSHXw7g&t=3973s)]* We rejoice when we read about 5,000 repented in one day, 3,000 repented in another day. You know what comes with 5,000 people repenting? 5,000 problems.
+*[[1:06:41](https://www.youtube.com/watch?v=r842fSHXw7g&t=4001s)]* We rejoice when we read about 5,000 repented in one day, 3,000 repented in another day. You know what comes with 5,000 people repenting? 5,000 problems.
 
-**[Deuteronomy 24:4](/bible/deuteronomy/24#v4)**  *[[1:10:01](https://www.youtube.com/watch?v=r842fSHXw7g&t=4201s)]*
+**[Deuteronomy 24:4](/bible/deuteronomy/24#v4)**  *[[1:10:41](https://www.youtube.com/watch?v=r842fSHXw7g&t=4241s)]*
 
 > <sup>[4](/bible/deuteronomy/24#v4)</sup> Her former husband, which sent her away, may not take her again to be his wife, after that she is defiled; for that is abomination before the Lord: and thou shalt not cause the land to sin, which the Lord thy God giveth thee for an inheritance.
 
@@ -254,7 +254,7 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 - After that she is defiled: Once another man lay down with your wife, she's defiled.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:11:33](https://www.youtube.com/watch?v=r842fSHXw7g&t=4293s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:11:46](https://www.youtube.com/watch?v=r842fSHXw7g&t=4306s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -265,30 +265,30 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 - But the sinner shall be taken by her: Meaning you take her back. That means you wicked as hell. There's two types of men.
 
 
-*[[1:18:16](https://www.youtube.com/watch?v=r842fSHXw7g&t=4696s)]* Now we're going to go to the congregation. Because sometimes you bring your family, and there's that wicked brother or wicked sister who has not repented yet, and you just happen to run into them. Everybody in the congregation ain't right. Those are new souls, new spirits, trying to repent, trying to change, just like you and me.
+*[[1:19:22](https://www.youtube.com/watch?v=r842fSHXw7g&t=4762s)]* Now we're going to go to the congregation. Because sometimes you bring your family, and there's that wicked brother or wicked sister who has not repented yet, and you just happen to run into them. Everybody in the congregation ain't right. Those are new souls, new spirits, trying to repent, trying to change, just like you and me.
 
-**[Luke 9:50](/bible/luke/9#v50)**  *[[1:19:24](https://www.youtube.com/watch?v=r842fSHXw7g&t=4764s)]*
+**[Luke 9:50](/bible/luke/9#v50)**  *[[1:20:06](https://www.youtube.com/watch?v=r842fSHXw7g&t=4806s)]*
 
 > <sup>[50](/bible/luke/9#v50)</sup> And Jesus said unto him, Forbid him not: for he that is not against us is for us.
 
 - Forbid him not: for he that is not against us is for us: So Christ said to leave, if they're not with us, leave that congregation alone. Leave that group of brothers alone. Let them do what they gonna do.
 
 
-**[Matthew 7:21](/bible/matthew/7#v21)**  *[[1:20:15](https://www.youtube.com/watch?v=r842fSHXw7g&t=4815s)]*
+**[Matthew 7:21](/bible/matthew/7#v21)**  *[[1:20:36](https://www.youtube.com/watch?v=r842fSHXw7g&t=4836s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
 - Not every one that saith unto me: So I wanted to follow up the Luke one with this one, because you have some people, they'll see Christ and the apostles and say, well, I don't want to join them, I'ma do my own thing. You may fall into this right here.
 
 
-**[Matthew 7:23](/bible/matthew/7#v23)**  *[[1:21:14](https://www.youtube.com/watch?v=r842fSHXw7g&t=4874s)]*
+**[Matthew 7:23](/bible/matthew/7#v23)**  *[[1:21:23](https://www.youtube.com/watch?v=r842fSHXw7g&t=4883s)]*
 
 > <sup>[23](/bible/matthew/7#v23)</sup> And then will I profess unto them, I never knew you: depart from me, ye that work iniquity.
 
 - Ye that work iniquity: That work iniquity is the part we want to focus on. That's why we must self-examine ourselves. Iniquity's another word for sin, just like carnal, just like natural, works of the flesh.
 
 
-**[Philippians 1:15-16](/bible/philippians/1#v15)**  *[[1:21:14](https://www.youtube.com/watch?v=r842fSHXw7g&t=4874s)]*
+**[Philippians 1:15-16](/bible/philippians/1#v15)**  *[[1:22:00](https://www.youtube.com/watch?v=r842fSHXw7g&t=4920s)]*
 
 > <sup>[15](/bible/philippians/1#v15)</sup> Some indeed preach Christ even of envy and strife; and some also of good will:
 
@@ -299,30 +299,30 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 - To add affliction to my bonds: What, Paul was locked up. They said Paul was locked up because he was wicked as hell, but that's not why he was locked up. But that's what the contentious and the strifeful brothers were saying: look, God is punishing Paul, 'cause he's wicked, he's the devil, that's why he's going through that.
 
 
-**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[1:22:58](https://www.youtube.com/watch?v=r842fSHXw7g&t=4978s)]*
+**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[1:23:43](https://www.youtube.com/watch?v=r842fSHXw7g&t=5023s)]*
 
 > <sup>[25](/bible/hebrews/10#v25)</sup> Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.
 
 - As the manner of some is: Now people online may say, see, 'cause you got people that say that's why I don't like joining congregations, 'cause you got these sick people. Listen, everybody's sick. The real reason some people don't join congregations is because you don't want nobody to say, hey, you can't dress like that.
 
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[1:24:35](https://www.youtube.com/watch?v=r842fSHXw7g&t=5075s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[1:24:53](https://www.youtube.com/watch?v=r842fSHXw7g&t=5093s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - O nation not desired: We are the nation not desired. The Bible says gather yourselves together. So you read that and go, no, I'm not obeying that. Okay, that's on you, ye workers of iniquity.
 
 
-*[[1:24:35](https://www.youtube.com/watch?v=r842fSHXw7g&t=5075s)]* Now what we want to talk about now, before we get into prophecies, is counsel. So we discussed self-examination, we discussed bad characters and habits, we discussed family, we discussed congregation. Now I want to talk about counsel.
+*[[1:25:30](https://www.youtube.com/watch?v=r842fSHXw7g&t=5130s)]* Now what we want to talk about now, before we get into prophecies, is counsel. So we discussed self-examination, we discussed bad characters and habits, we discussed family, we discussed congregation. Now I want to talk about counsel.
 
-**[Sirach 25:4](/bible/sirach/25#v4)**  *[[1:25:34](https://www.youtube.com/watch?v=r842fSHXw7g&t=5134s)]*
+**[Sirach 25:4](/bible/sirach/25#v4)**  *[[1:26:04](https://www.youtube.com/watch?v=r842fSHXw7g&t=5164s)]*
 
 > <sup>[4](/bible/sirach/25#v4)</sup> O how comely a thing is judgment for gray hairs, and for ancient men to know counsel!
 
 - For ancient men to know counsel: When is somebody gonna pull the trigger? When I said, I didn't mean literally with a gun. I mean pull a trigger, make a decision. Many times I'll sit in council and I'll just listen. I might add two cents in, but I won't pull the trigger. I won't shoot the person, because I want the men around me to pull the trigger.
 
 
-**[Mark 4:19](/bible/mark/4#v19)**  *[[1:31:58](https://www.youtube.com/watch?v=r842fSHXw7g&t=5518s)]*
+**[Mark 4:19](/bible/mark/4#v19)**  *[[1:32:07](https://www.youtube.com/watch?v=r842fSHXw7g&t=5527s)]*
 
 > <sup>[19](/bible/mark/4#v19)</sup> And the cares of this world, and the deceitfulness of riches, and the lusts of other things entering in, choke the word, and it becometh unfruitful.
 
@@ -339,14 +339,14 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 - It becometh unfruitful: So when you have a love or lust of other things, which could be family members, it will begin to choke the word. Why? Because you will never apply the word to that child, to your mother or father. So you, brother, are here temporarily. I don't care how good you teach in the street. You're abiding time.
 
 
-**[Sirach 39:7](/bible/sirach/39#v7)**  *[[1:35:39](https://www.youtube.com/watch?v=r842fSHXw7g&t=5739s)]*
+**[Sirach 39:7](/bible/sirach/39#v7)**  *[[1:36:02](https://www.youtube.com/watch?v=r842fSHXw7g&t=5762s)]*
 
 > <sup>[7](/bible/sirach/39#v7)</sup> He shall direct his counsel and knowledge, and in his secrets shall he meditate.
 
 - In his secrets shall he meditate: That's the parables, the deep dark sayings, which we all want to get the understanding to. But before we get there, we got to self-examine. We got to deal with a wife. If you got a family, deal with your family. If you're part of the congregation, you got to deal with that. Now once you get through all of that, now the Lord fills you with that spirit, and you start to deal with his secrets.
 
 
-**[Sirach 44:3](/bible/sirach/44#v3)**  *[[1:36:28](https://www.youtube.com/watch?v=r842fSHXw7g&t=5788s)]*
+**[Sirach 44:3](/bible/sirach/44#v3)**  *[[1:37:13](https://www.youtube.com/watch?v=r842fSHXw7g&t=5833s)]*
 
 > <sup>[3](/bible/sirach/44#v3)</sup> Such as did bear rule in their kingdoms, men renowned for their power, giving counsel by their understanding, and declaring prophecies:
 
@@ -355,23 +355,23 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 - But in order to get to that point, brothers, we gotta self-examine. If you're married, you gotta be able to deal with your wife and not make excuses for her. If you got a family, you gotta be like Abraham and be able to guide them. If you're part of the congregation, you're gonna be able to give counsel and weed the wicked out. There's levels and steps to getting there.
 
 
-**[Sirach 37:16](/bible/sirach/37#v16)**  *[[1:38:53](https://www.youtube.com/watch?v=r842fSHXw7g&t=5933s)]*
+**[Sirach 37:16](/bible/sirach/37#v16)**  *[[1:39:15](https://www.youtube.com/watch?v=r842fSHXw7g&t=5955s)]*
 
 > <sup>[16](/bible/sirach/37#v16)</sup> Let reason go before every enterprize, and counsel before every action.
 
 - Counsel before every action: It means exactly what it says. We got to understand counsel. A lot of your brothers and sisters, your backdoor marriages are not based on counsel. The leaders over the school, or the captains, the deacons, the bishops, may know things about that sister or that brother that you don't know, and when we try to counsel you, you don't listen, and you end up in a horrible marriage. Horrible. Bro, build yourself up first. Build your character.
 
 
-*[[1:42:16](https://www.youtube.com/watch?v=r842fSHXw7g&t=6136s)]* **In The News: Biden, in a clip: "A new world order out there, and we've gotta lead it."** — So he said there's gonna be a new world order out there, and we, meaning America, have to lead it. That's what he said.
+*[[1:44:18](https://www.youtube.com/watch?v=r842fSHXw7g&t=6258s)]* **In The News: Biden, in a clip: "A new world order out there, and we've gotta lead it."** — So he said there's gonna be a new world order out there, and we, meaning America, have to lead it. That's what he said.
 
-**[Ezekiel 14:21](/bible/ezekiel/14#v21)**  *[[1:44:20](https://www.youtube.com/watch?v=r842fSHXw7g&t=6260s)]*
+**[Ezekiel 14:21](/bible/ezekiel/14#v21)**  *[[1:44:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=6289s)]*
 
 > <sup>[21](/bible/ezekiel/14#v21)</sup> For thus saith the Lord God; How much more when I send my four sore judgments upon Jerusalem, the sword, and the famine, and the noisome beast, and the pestilence, to cut off from it man and beast?
 
 - Cut off from it man and beast: I just want to briefly touch about the tribulation. And the pestilence, disease. Those are the four things, not only sends on us, Jerusalem, because we are Jerusalem, but the earth as well. We're going to show you that.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:46:09](https://www.youtube.com/watch?v=r842fSHXw7g&t=6369s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:46:38](https://www.youtube.com/watch?v=r842fSHXw7g&t=6398s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -390,7 +390,7 @@ Reading from A list of bad character traits  *[[52:19](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Vatican News  *[[1:49:28](https://www.youtube.com/watch?v=r842fSHXw7g&t=6568s)]*
+Reading from Vatican News  *[[1:51:30](https://www.youtube.com/watch?v=r842fSHXw7g&t=6690s)]*
 
 > Pope Francis got straight to the point by telling those gathered that when we speak of sustainability we cannot overlook how important it is to include and to listen to all voices
 
@@ -405,7 +405,7 @@ Reading from Vatican News  *[[1:49:28](https://www.youtube.com/watch?v=r842fSHXw
 
 <div class="reading">
 
-Reading from The United Nations, *Transforming our world: the 2030 Agenda for Sustainable Development*  *[[1:55:41](https://www.youtube.com/watch?v=r842fSHXw7g&t=6941s)]*
+Reading from The United Nations, *Transforming our world: the 2030 Agenda for Sustainable Development*  *[[1:56:37](https://www.youtube.com/watch?v=r842fSHXw7g&t=6997s)]*
 
 > We recognize that eradicating poverty in all its forms and dimensions, including extreme poverty, is the greatest global challenge and an indispensable requirement for sustainable development.
 
@@ -418,20 +418,20 @@ Reading from The United Nations, *Transforming our world: the 2030 Agenda for Su
 </div>
 
 
-*[[2:00:14](https://www.youtube.com/watch?v=r842fSHXw7g&t=7214s)]* **In The News: A news article: "Questions remain after highway crash involving monkeys"** — There was an accident, monkeys got out. The one woman touched it, she got infected. They don't know if anybody else got affected.
+*[[2:01:12](https://www.youtube.com/watch?v=r842fSHXw7g&t=7272s)]* **In The News: A news article: "Questions remain after highway crash involving monkeys"** — There was an accident, monkeys got out. The one woman touched it, she got infected. They don't know if anybody else got affected.
 
 *[[2:02:20](https://www.youtube.com/watch?v=r842fSHXw7g&t=7340s)]* **In The News: A news report on cases of monkeypox confirmed in Europe, Australia and North America** — Well, alrighty then. So like they'll have a truck with monkeys, all of a sudden there's a crash. It's convenient. It's like, yeah, right. You can't make this stuff up.
 
 *[[2:04:14](https://www.youtube.com/watch?v=r842fSHXw7g&t=7454s)]* **In The News: A news report on an outbreak of meningococcal disease in Florida, and the vaccine urged on high-risk groups** — Well, alrighty then. You can't make this stuff up. Vaccine after vaccine, sickness after sickness. You can't make this stuff up at all.
 
-**[Matthew 24:7](/bible/matthew/24#v7)**  *[[2:07:02](https://www.youtube.com/watch?v=r842fSHXw7g&t=7622s)]*
+**[Matthew 24:7](/bible/matthew/24#v7)**  *[[2:07:56](https://www.youtube.com/watch?v=r842fSHXw7g&t=7676s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
 - Famines, and pestilences: Christ prophesied that thing. We're in this time. We are in this time.
 
 
-**[Genesis 1:29](/bible/genesis/1#v29)**  *[[2:08:08](https://www.youtube.com/watch?v=r842fSHXw7g&t=7688s)]*
+**[Genesis 1:29](/bible/genesis/1#v29)**  *[[2:08:38](https://www.youtube.com/watch?v=r842fSHXw7g&t=7718s)]*
 
 > <sup>[29](/bible/genesis/1#v29)</sup> And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat.
 
@@ -451,11 +451,11 @@ Reading from The United Nations, *Transforming our world: the 2030 Agenda for Su
 - Fed on herbs continually: So Judas Maccabeus fed on herbs continually, lest they should be polluted.
 
 
-*[[2:10:13](https://www.youtube.com/watch?v=r842fSHXw7g&t=7813s)]* Now we really wouldn't read books like this, because you see two on it. However, in the book there's a three series, and it tells you about the Jews, the original Jews, scattered from Africa to the Americas. It tells you that crystal clear in volume one.
+*[[2:10:58](https://www.youtube.com/watch?v=r842fSHXw7g&t=7858s)]* Now we really wouldn't read books like this, because you see two on it. However, in the book there's a three series, and it tells you about the Jews, the original Jews, scattered from Africa to the Americas. It tells you that crystal clear in volume one.
 
 <div class="reading">
 
-Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.youtube.com/watch?v=r842fSHXw7g&t=7866s)]*
+Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:33](https://www.youtube.com/watch?v=r842fSHXw7g&t=7893s)]*
 
 > The diet then as now was rich in vegetables and fruit, largely unknown in Christian Europe, and of course an abundance of fresh fish. All of this was also important for health, and it is significant that with the exception of some communities in Catalonia or large cities such as Toledo, few Jews were affected by the Black Plague
 
@@ -464,7 +464,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 </div>
 
 
-**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:12:51](https://www.youtube.com/watch?v=r842fSHXw7g&t=7971s)]*
+**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:13:43](https://www.youtube.com/watch?v=r842fSHXw7g&t=8023s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/16#v12)</sup> For it was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things.
 
@@ -473,7 +473,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 
 *[[2:15:54](https://www.youtube.com/watch?v=r842fSHXw7g&t=8154s)]* **In The News: Biden, in a clip, on the G7 and food shortages: "We still talk about food shortages, and it's going to be real."** — Now I showed this on Shout Out Tuesday, but I just wanted to show it again. This is your president. Listen good. He said food shortage is very real. Something I don't believe until a white man says it.
 
-**[Acts 11:28](/bible/acts/11#v28)**  *[[2:18:02](https://www.youtube.com/watch?v=r842fSHXw7g&t=8282s)]*
+**[Acts 11:28](/bible/acts/11#v28)**  *[[2:18:22](https://www.youtube.com/watch?v=r842fSHXw7g&t=8302s)]*
 
 > <sup>[28](/bible/acts/11#v28)</sup> And there stood up one of them named Agabus, and signified by the spirit that there should be great dearth throughout all the world: which came to pass in the days of Claudius Cesar.
 
@@ -482,7 +482,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - In the days of Claudius Cesar: Now remember, Christ allegedly died, I'm saying allegedly, around at the age of 33. So let's just say 33 AD, right? Claudius Caesar became Caesar around 41 AD. There's like eight years. So I'm saying that to say this: the prophecy that Agabus gave came to pass eight years later. Some of y'all, we tell you things, and you go, well, if it don't happen in the next 15 minutes or 15 days, I don't believe it.
 
 
-**[Genesis 41:33-34](/bible/genesis/41#v33)**  *[[2:19:00](https://www.youtube.com/watch?v=r842fSHXw7g&t=8340s)]*
+**[Genesis 41:33-34](/bible/genesis/41#v33)**  *[[2:20:00](https://www.youtube.com/watch?v=r842fSHXw7g&t=8400s)]*
 
 > <sup>[33](/bible/genesis/41#v33)</sup> Now therefore let Pharaoh look out a man discreet and wise, and set him over the land of Egypt.
 
@@ -493,7 +493,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - Take up the fifth part: So what did Joseph have? Joseph had a plan. Take the fifth part, the fifth part of all that coming. Put that to the side. We told you non-perishables, such as beans, rice, things of that nature, but you don't listen. We got every IUIC school preparing.
 
 
-**[Luke 21:10-11](/bible/luke/21#v10)**  *[[2:22:39](https://www.youtube.com/watch?v=r842fSHXw7g&t=8559s)]*
+**[Luke 21:10-11](/bible/luke/21#v10)**  *[[2:23:00](https://www.youtube.com/watch?v=r842fSHXw7g&t=8580s)]*
 
 > <sup>[10](/bible/luke/21#v10)</sup> Then said he unto them, Nation shall rise against nation, and kingdom against kingdom:
 
@@ -506,23 +506,23 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - Fearful sights and great signs: You see things like the, what they call that, blood moon and all that. Christ told you these things will come to pass.
 
 
-**[Acts 11:29](/bible/acts/11#v29)**  *[[2:24:19](https://www.youtube.com/watch?v=r842fSHXw7g&t=8659s)]*
+**[Acts 11:29](/bible/acts/11#v29)**  *[[2:24:56](https://www.youtube.com/watch?v=r842fSHXw7g&t=8696s)]*
 
 > <sup>[29](/bible/acts/11#v29)</sup> Then the disciples, every man according to his ability, determined to send relief unto the brethren which dwelt in Judea:
 
 - Determined to send relief: What did they do? They had a plan. They had a plan. They had a plan. You'll sit there if you want, talking about the Lord gonna send corn from heaven. You stupid as hell. Joseph didn't do that, and our forefathers, these disciples, didn't do that. They say we better plan.
 
 
-**[Isaiah 65:13](/bible/isaiah/65#v13)**  *[[2:25:55](https://www.youtube.com/watch?v=r842fSHXw7g&t=8755s)]*
+**[Isaiah 65:13](/bible/isaiah/65#v13)**  *[[2:26:41](https://www.youtube.com/watch?v=r842fSHXw7g&t=8801s)]*
 
 > <sup>[13](/bible/isaiah/65#v13)</sup> Therefore thus saith the Lord God, Behold, my servants shall eat, but ye shall be hungry: behold, my servants shall drink, but ye shall be thirsty: behold, my servants shall rejoice, but ye shall be ashamed:
 
 - My servants shall eat: Why would his servants eat? Because we're going to plan, we're going to prepare, we counsel. That's what we do. But ye shall be hungry: that's the disobedient ones.
 
 
-*[[2:26:56](https://www.youtube.com/watch?v=r842fSHXw7g&t=8816s)]* I want to talk about insurrection briefly. Insurrection, because we talked about tribulation, and this is a part of it. All that's a part of the tribulation, but this is the part we need to understand.
+*[[2:27:16](https://www.youtube.com/watch?v=r842fSHXw7g&t=8836s)]* I want to talk about insurrection briefly. Insurrection, because we talked about tribulation, and this is a part of it. All that's a part of the tribulation, but this is the part we need to understand.
 
-**[Psalms 64:2-3](/bible/psalms/64#v2)**  *[[2:26:56](https://www.youtube.com/watch?v=r842fSHXw7g&t=8816s)]*
+**[Psalms 64:2-3](/bible/psalms/64#v2)**  *[[2:27:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=8869s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -533,14 +533,14 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - Whet their tongue like a sword: These guys are black extremists. They don't talk about the white extremists. They say, no, no, these guys that read the Bible are the most dangerous on the planet, we got to get them. Christianity's rising up to fight against the truth of the Holy Bible.
 
 
-**[Acts 8:1](/bible/acts/8#v1)**  *[[2:29:20](https://www.youtube.com/watch?v=r842fSHXw7g&t=8960s)]*
+**[Acts 8:1](/bible/acts/8#v1)**  *[[2:29:55](https://www.youtube.com/watch?v=r842fSHXw7g&t=8995s)]*
 
 > <sup>[1](/bible/acts/8#v1)</sup> And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles.
 
 - A great persecution against the church: This is why we're trying to prepare you men for what is to come. Oh no, Satan is gonna rise up and persecute the Israelites.
 
 
-**[Acts 12:1-2](/bible/acts/12#v1)**  *[[2:30:14](https://www.youtube.com/watch?v=r842fSHXw7g&t=9014s)]*
+**[Acts 12:1-2](/bible/acts/12#v1)**  *[[2:31:00](https://www.youtube.com/watch?v=r842fSHXw7g&t=9060s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -551,7 +551,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - He killed James the brother of John: So the white man killed James the brother of John with the sword. They beheaded him.
 
 
-**[Esther (Greek) 13:4](/bible/esther-greek/13#v4)**  *[[2:33:26](https://www.youtube.com/watch?v=r842fSHXw7g&t=9206s)]*
+**[Esther (Greek) 13:4](/bible/esther-greek/13#v4)**  *[[2:34:00](https://www.youtube.com/watch?v=r842fSHXw7g&t=9240s)]*
 
 - So Haman is the white man. He's talking to the Persians. Watch what he says.
 
@@ -564,7 +564,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - The uniting of our kingdoms: The Greeks wanted to unite with Persia, to get him from the inside. They're eventually overthrown later on, but that was their intention, to unite. That's the same intention now with what the Pope is doing, getting all religions to unite together, Agenda 23 with the G7, getting all nations to work together in harmony. It's the same agenda.
 
 
-**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[2:35:50](https://www.youtube.com/watch?v=r842fSHXw7g&t=9350s)]*
+**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[2:35:52](https://www.youtube.com/watch?v=r842fSHXw7g&t=9352s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -577,7 +577,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
     Meaning what? They were at one time with the Israelites that was keeping the law, but they were so wicked, this group, and said no, no, no. We're going to follow what the heathen is doing. It's going to happen again.
 
 
-**[2 Esdras 16:67](/bible/2-esdras/16#v67)**  *[[2:37:35](https://www.youtube.com/watch?v=r842fSHXw7g&t=9455s)]*
+**[2 Esdras 16:67](/bible/2-esdras/16#v67)**  *[[2:37:56](https://www.youtube.com/watch?v=r842fSHXw7g&t=9476s)]*
 
 > <sup>[67](/bible/2-esdras/16#v67)</sup> Behold, God himself is the judge, fear him: leave off from your sins, and forget your iniquities, to meddle no more with them for ever: so shall God lead you forth, and deliver you from all trouble.
 
@@ -586,7 +586,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - Deliver you from all trouble: You know, only way God's going to lead us forth and deliver us from all trouble: meddle no more with your sins. Stop meddling. Once you meddle, you start playing with it, you eventually get caught. You get trapped.
 
 
-**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[2:39:22](https://www.youtube.com/watch?v=r842fSHXw7g&t=9562s)]*
+**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[2:39:39](https://www.youtube.com/watch?v=r842fSHXw7g&t=9579s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -615,7 +615,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - A great insurrection: So don't think you're gonna learn this truth and you're just gonna have a walk in the park. There's going to be a great insurrection against those that love the Lord. How they gonna know you love the Lord? Because they're gonna see you keeping the commandments.
 
 
-**[2 Esdras 16:72-73](/bible/2-esdras/16#v72)**  *[[2:46:17](https://www.youtube.com/watch?v=r842fSHXw7g&t=9977s)]*
+**[2 Esdras 16:72-73](/bible/2-esdras/16#v72)**  *[[2:46:25](https://www.youtube.com/watch?v=r842fSHXw7g&t=9985s)]*
 
 > <sup>[72](/bible/2-esdras/16#v72)</sup> For they shall waste and take away their goods, and cast them out of their houses.
 
@@ -632,7 +632,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - Who are my chosen: That's when we're going to know who's God's chosen: those that endure to the end, meaning they give their life for this truth. Those of you that run or join in their reindeer games, I'll celebrate Rudolph the Red-Nosed Reindeer, massa, I'll celebrate Christmas, okay, well, you're not chosen. You are a betrayer. Right now everybody say they called and chosen. Okay, when the insurrection comes, we gonna know.
 
 
-**[Joel 2:17-20](/bible/joel/2#v17)**  *[[2:48:46](https://www.youtube.com/watch?v=r842fSHXw7g&t=10126s)]*
+**[Joel 2:17-20](/bible/joel/2#v17)**  *[[2:49:05](https://www.youtube.com/watch?v=r842fSHXw7g&t=10145s)]*
 
 > <sup>[17](/bible/joel/2#v17)</sup> Let the priests, the ministers of the Lord, weep between the porch and the altar, and let them say, Spare thy people, O Lord, and give not thine heritage to reproach, that the heathen should rule over them: wherefore should they say among the people, Where is their God?
 
@@ -655,14 +655,14 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - His stink shall come up: And I'm going to destroy that military.
 
 
-**[Revelation 16:13](/bible/revelation/16#v13)**  *[[2:51:06](https://www.youtube.com/watch?v=r842fSHXw7g&t=10266s)]*
+**[Revelation 16:13](/bible/revelation/16#v13)**  *[[2:51:22](https://www.youtube.com/watch?v=r842fSHXw7g&t=10282s)]*
 
 > <sup>[13](/bible/revelation/16#v13)</sup> And I saw three unclean spirits like frogs come out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet.
 
 - The false prophet: The false prophet is their Christian religions. I don't care how they try to change and unite all religions together. These unclean spirits deal with politics, economics and religion. Of course the false prophets deal with their Christianity. The beast deals with the economy, economics. And a dragon deals with their politics. Write that down: the dragon deals with their politics. That's their G7. And guess what? Bunkers. Bunkers won't save you in the time of war. You're still going to get it.
 
 
-**[Isaiah 2:19](/bible/isaiah/2#v19)**  *[[2:52:51](https://www.youtube.com/watch?v=r842fSHXw7g&t=10371s)]*
+**[Isaiah 2:19](/bible/isaiah/2#v19)**  *[[2:53:04](https://www.youtube.com/watch?v=r842fSHXw7g&t=10384s)]*
 
 > <sup>[19](/bible/isaiah/2#v19)</sup> And they shall go into the holes of the rocks, and into the caves of the earth, for fear of the Lord, and for the glory of his majesty, when he ariseth to shake terribly the earth.
 
@@ -671,14 +671,14 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - To shake terribly the earth: He's gonna shake terribly the earth.
 
 
-**[Revelation 6:15](/bible/revelation/6#v15)**  *[[2:55:06](https://www.youtube.com/watch?v=r842fSHXw7g&t=10506s)]*
+**[Revelation 6:15](/bible/revelation/6#v15)**  *[[2:55:51](https://www.youtube.com/watch?v=r842fSHXw7g&t=10551s)]*
 
 > <sup>[15](/bible/revelation/6#v15)</sup> And the kings of the earth, and the great men, and the rich men, and the chief captains, and the mighty men, and every bondman, and every free man, hid themselves in the dens and in the rocks of the mountains;
 
 - Hid themselves in the dens: The dens is those underground ones. The rocks of the mountains, the one we showed you in the side of the mountains.
 
 
-**[Jeremiah 16:15-16](/bible/jeremiah/16#v15)**  *[[2:56:52](https://www.youtube.com/watch?v=r842fSHXw7g&t=10612s)]*
+**[Jeremiah 16:15-16](/bible/jeremiah/16#v15)**  *[[2:57:36](https://www.youtube.com/watch?v=r842fSHXw7g&t=10656s)]*
 
 > <sup>[15](/bible/jeremiah/16#v15)</sup> But, The Lord liveth, that brought up the children of Israel from the land of the north, and from all the lands whither he had driven them: and I will bring them again into their land that I gave unto their fathers.
 
@@ -693,7 +693,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - Hunt them from every mountain: We gonna hunt them from every mountain. Ain't nobody escaping.
 
 
-**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[2:59:20](https://www.youtube.com/watch?v=r842fSHXw7g&t=10760s)]*
+**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[3:00:03](https://www.youtube.com/watch?v=r842fSHXw7g&t=10803s)]*
 
 > <sup>[26](/bible/2-esdras/6#v26)</sup> And the men that are received shall see it, who have not tasted death from their birth: and the heart of the inhabitants shall be changed, and turned into another meaning.
 
@@ -712,14 +712,14 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
     He said we shall not all die. That's what sleep mean. But we shall all be changed in a moment, in the twinkling of an eye, right, because we got to come through. That's why I said there's a remnant allotted to die, and there's a remnant allotted not to die. The Bible gives a number for the ones that's not allowed to die. He said one-third.
 
 
-**[Matthew 21:31](/bible/matthew/21#v31)**  *[[3:03:28](https://www.youtube.com/watch?v=r842fSHXw7g&t=11008s)]*
+**[Matthew 21:31](/bible/matthew/21#v31)**  *[[3:03:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=11029s)]*
 
 > <sup>[31](/bible/matthew/21#v31)</sup> Whether of them twain did the will of his father? They say unto him, The first. Jesus saith unto them, Verily I say unto you, That the publicans and the harlots go into the kingdom of God before you.
 
 - The publicans and the harlots: Because them leaders were wicked as hell. A lot of these Christians, I'm not saying all the Christian leaders, because we know even amongst the scribes and Pharisees some of them believed, like Nicodemus. So I'm not making a blanket statement saying all the Christian leaders. That's a large portion of them, wicked as hell. The tax collectors, that's IRS, and the hoes out there, they gonna repent. He said they gonna get the kingdom before you guys.
 
 
-**[Psalms 91:1](/bible/psalms/91#v1)**  *[[3:05:07](https://www.youtube.com/watch?v=r842fSHXw7g&t=11107s)]*
+**[Psalms 91:1](/bible/psalms/91#v1)**  *[[3:05:49](https://www.youtube.com/watch?v=r842fSHXw7g&t=11149s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 
@@ -746,7 +746,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
     When I tell you in secret, speak it openly to everyone. That's the same thing we're reading about Psalms 91. Why say that next? Because the things we're preaching is going to piss the nations off. So he's saying, telling us, preach what I tell you to preach. All them things you learning about the secrets of the Most High, you better reveal them to everybody, so that everybody knows. That way they have no excuse when judgment comes.
 
 
-**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[3:10:17](https://www.youtube.com/watch?v=r842fSHXw7g&t=11417s)]*
+**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[3:11:25](https://www.youtube.com/watch?v=r842fSHXw7g&t=11485s)]*
 
 > <sup>[5](/bible/psalms/91#v5)</sup> Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;
 
@@ -777,7 +777,7 @@ Reading from *Encyclopedia of the Jewish Diaspora*  *[[2:11:06](https://www.yout
 - The reward of the wicked: Y'all see that? Only with your eyes shall you see the reward of the wicked.
 
 
-**[Matthew 24:29](/bible/matthew/24#v29)**  *[[3:14:26](https://www.youtube.com/watch?v=r842fSHXw7g&t=11666s)]*
+**[Matthew 24:29](/bible/matthew/24#v29)**  *[[3:14:54](https://www.youtube.com/watch?v=r842fSHXw7g&t=11694s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 

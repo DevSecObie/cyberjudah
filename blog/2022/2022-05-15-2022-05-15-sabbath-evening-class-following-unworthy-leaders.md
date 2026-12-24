@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 
 ## Scriptures Opened
 
-**[Job 32:21-22](/bible/job/32#v21)**  *[[2:18](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=138s)]*
+**[Job 32:21-22](/bible/job/32#v21)**  *[[3:20](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=200s)]*
 
 > <sup>[21](/bible/job/32#v21)</sup> Let me not, I pray you, accept any man’s person, neither let me give flattering titles unto man.
 
@@ -34,16 +34,16 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - The title means nothing if it ain't in your spirit to grow, to build, to lead this truth. A good leader can turn boys into men and sheep into lions.
 
 
-*[[4:12](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=252s)]* I remember one day coming up in this truth, we would teach and nobody would listen. He was not high priest, but the elder priest. He would come up, teach, and people gather around. We said, well, what are you doing that we ain't doing? He said, you're not mad yet. He said, you don't feel what I feel yet. I said, what do you mean? He said, the spirit got to come on you when you teach. I was confused. He said, with this society, you're comfortable in it. He said, I'm not comfortable.
+*[[4:53](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=293s)]* I remember one day coming up in this truth, we would teach and nobody would listen. He was not high priest, but the elder priest. He would come up, teach, and people gather around. We said, well, what are you doing that we ain't doing? He said, you're not mad yet. He said, you don't feel what I feel yet. I said, what do you mean? He said, the spirit got to come on you when you teach. I was confused. He said, with this society, you're comfortable in it. He said, I'm not comfortable.
 
-**[Ezekiel 9:4](/bible/ezekiel/9#v4)**  *[[5:48](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=348s)]*
+**[Ezekiel 9:4](/bible/ezekiel/9#v4)**  *[[5:49](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=349s)]*
 
 > <sup>[4](/bible/ezekiel/9#v4)</sup> And the Lord said unto him, Go through the midst of the city, through the midst of Jerusalem, and set a mark upon the foreheads of the men that sigh and that cry for all the abominations that be done in the midst thereof.
 
 - set a mark upon: He said, you see these women have dressed out here, you got walking up and down the street. He said, you are at ease with that. I said, you know what, I am at ease with this. Is it cause growing up, that's normal, seeing stuff like that? He said, it's not normal for me. He said, when you get to the point of studying and growing your faith and changing your mind and heart according to what the Most High says, that's when the spirit will start to come upon you.
 
 
-**[1 Samuel 15:17](/bible/1-samuel/15#v17)**  *[[7:17](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=437s)]*
+**[1 Samuel 15:17](/bible/1-samuel/15#v17)**  *[[8:04](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=484s)]*
 
 > <sup>[17](/bible/1-samuel/15#v17)</sup> And Samuel said, When thou wast little in thine own sight, wast thou not made the head of the tribes of Israel, and the Lord anointed thee king over Israel?
 
@@ -52,21 +52,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - wast thou not made: Weren't you made king of all Israel? So the part we want to look at is, when you were little in your own sight. That's how many of us grew up, little in our own sight.
 
 
-**[1 Samuel 10:6](/bible/1-samuel/10#v6)**  *[[9:43](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=583s)]*
+**[1 Samuel 10:6](/bible/1-samuel/10#v6)**  *[[10:21](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=621s)]*
 
 > <sup>[6](/bible/1-samuel/10#v6)</sup> And the Spirit of the Lord will come upon thee, and thou shalt prophesy with them, and shalt be turned into another man.
 
 - and shalt be turned: That's what I'm talking about right there. When we come in this truth, we all supposed to be transformed. Every man, every woman is to be transformed. If you've been in this truth two years, five years, six, ten, twelve, and you still that grimy spirit that first came in, I don't know, you need therapy. You need white man therapy, because this Bible is supposed to change you. I know others got a slower learning curve than others, but you're supposed to be changing, slowly but surely.
 
 
-**[Sirach 25:8](/bible/sirach/25#v8)**  *[[11:33](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=693s)]*
+**[Sirach 25:8](/bible/sirach/25#v8)**  *[[12:08](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=728s)]*
 
 > <sup>[8](/bible/sirach/25#v8)</sup> Well is him that dwelleth with a wife of understanding, and that hath not slipped with his tongue, and that hath not served a man more unworthy than himself:
 
 - that hath not served: Now that bottom part is what I really wanted to get to right there. That's what today's topic is dealing with: following unworthy leaders.
 
 
-**[Sirach 4:27](/bible/sirach/4#v27)**  *[[13:23](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=803s)]*
+**[Sirach 4:27](/bible/sirach/4#v27)**  *[[13:24](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=804s)]*
 
 > <sup>[27](/bible/sirach/4#v27)</sup> Make not thyself an underling to a foolish man; neither accept the person of the mighty.
 
@@ -80,14 +80,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - and they that are led: See that part. So you got to choose wisely. Many times we get emails and phone calls from sisters and brothers that always confused: I don't know which way to go. We don't have time to be dealing with stupidity. If the spirit ain't on you to open your eyes and hear wisdom, the Lord ain't dealing with you. It's time to move on. Some people are just that stupid.
 
 
-**[Proverbs 28:5](/bible/proverbs/28#v5)**  *[[15:06](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=906s)]*
+**[Proverbs 28:5](/bible/proverbs/28#v5)**  *[[15:33](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=933s)]*
 
 > <sup>[5](/bible/proverbs/28#v5)</sup> Evil men understand not judgment: but they that seek the Lord understand all things.
 
 - Evil men understand not judgment: That's how you know they are evil. So you got this person over here talking about is okay to rape, and we're talking about over here: get your house in order, get married at a marriageable age, take care of your wife, your children. And you're confused about the two and say those are the same? You're evil. I don't waste my time with men or women like you, because you're evil. Stupidity is evil.
 
 
-**[Matthew 15:14](/bible/matthew/15#v14)**  *[[15:59](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=959s)]*
+**[Matthew 15:14](/bible/matthew/15#v14)**  *[[16:41](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1001s)]*
 
 > <sup>[14](/bible/matthew/15#v14)</sup> Let them alone: they be blind leaders of the blind. And if the blind lead the blind, both shall fall into the ditch.
 
@@ -96,14 +96,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - both shall fall into: They both destined to die. Don't waste your time on stupid people.
 
 
-**[Proverbs 29:12](/bible/proverbs/29#v12)**  *[[16:55](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1015s)]*
+**[Proverbs 29:12](/bible/proverbs/29#v12)**  *[[17:11](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1031s)]*
 
 > <sup>[12](/bible/proverbs/29#v12)</sup> If a ruler hearken to lies, all his servants are wicked.
 
 - If a ruler hearken: So if I'm going around listening to lies all the time, the lies will spread down from the bishops to the deacons to the captains to the officers. Everybody's a bunch of lies.
 
 
-*[[17:52](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1072s)]* But today's class I'm going to help you all out. Not so much y'all. Y'all have already made your decision if you're here in IUIC. But to the brothers and sisters online who are at home right now and are always confused, you always, what we call it, window shop. So I'm going to help you all out today. I'm going to extend some brotherly kindness to you, since you're so confused, code word for so stupid.
+*[[17:55](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1075s)]* But today's class I'm going to help you all out. Not so much y'all. Y'all have already made your decision if you're here in IUIC. But to the brothers and sisters online who are at home right now and are always confused, you always, what we call it, window shop. So I'm going to help you all out today. I'm going to extend some brotherly kindness to you, since you're so confused, code word for so stupid.
 
 **[Matthew 10:25](/bible/matthew/10#v25)**  *[[18:48](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1128s)]*
 
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - A lot of times, brothers, you want to be on the front line. Well, to be on the front line, to getting a seat of authority, you're going to have to go through some stuff, and that includes insults, name calling, false accusations. You got to have thick skin in this truth. Christ had thick skin. He let this stuff roll off.
 
 
-**[Sirach 51:1-2](/bible/sirach/51#v1)**  *[[20:22](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1222s)]*
+**[Sirach 51:1-2](/bible/sirach/51#v1)**  *[[20:43](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1243s)]*
 
 > <sup>[1](/bible/sirach/51#v1)</sup> I will thank thee, O Lord and King, and praise thee, O God my Saviour: I do give praise unto thy name:
 >
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - and hast been mine: The Lord is our helper against our adversaries.
 
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[22:09](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1329s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[22:56](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1376s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
@@ -138,30 +138,30 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - Let me tell you something, leaders who lack vision cannot inspire or motivate performance. Write that down. A leader's job is to align this nation around a clear and achievable vision. Your vision is to be clear and achievable, and that goes for every IUIC congregation. You got to know the level and quality of men and women you have in your congregation. You got to know their skill sets. You got to figure out what you're able to do in the congregation, what you are not able to do.
 
 
-*[[24:57](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1497s)]* Write this down: leaders don't set out to be leaders, they only want to serve. It's not about the role but about the goal. When you read in the Bible, a lot of the great men of the Bible did not desire to be leaders. The Most High raised them up. That's the mentality of a great leader. All he wants to do is to work. He ain't interested in titles. It's never about the role but the goal, and the goal is the kingdom.
+*[[25:02](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1502s)]* Write this down: leaders don't set out to be leaders, they only want to serve. It's not about the role but about the goal. When you read in the Bible, a lot of the great men of the Bible did not desire to be leaders. The Most High raised them up. That's the mentality of a great leader. All he wants to do is to work. He ain't interested in titles. It's never about the role but the goal, and the goal is the kingdom.
 
-**[Exodus 33:11](/bible/exodus/33#v11)**  *[[25:55](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1555s)]*
+**[Exodus 33:11](/bible/exodus/33#v11)**  *[[25:58](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1558s)]*
 
 > <sup>[11](/bible/exodus/33#v11)</sup> And the Lord spake unto Moses face to face, as a man speaketh unto his friend. And he turned again into the camp: but his servant Joshua, the son of Nun, a young man, departed not out of the tabernacle.
 
 - but his servant Joshua: What I want you to notice is Joshua. It said he was a young man that departed not out of the tabernacle. Joshua was always around Moses. He always wanted to be around Moses. He loved Moses. He loved hearing the mysteries of God, the laws of God. That was Joshua's spirit.
 
 
-**[Deuteronomy 1:38](/bible/deuteronomy/1#v38)**  *[[26:54](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1614s)]*
+**[Deuteronomy 1:38](/bible/deuteronomy/1#v38)**  *[[27:09](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1629s)]*
 
 > <sup>[38](/bible/deuteronomy/1#v38)</sup> But Joshua the son of Nun, which standeth before thee, he shall go in thither: encourage him: for he shall cause Israel to inherit it.
 
 - for he shall cause: So the Lord said, I'm choosing Joshua after you, Moses. Yes, that young man that's always by your side, that never wants to leave you. He said, I'm choosing him to lead Israel into the promised land. Why? Because Joshua was a faithful, loyal, zealous brother.
 
 
-**[Joshua 14:7](/bible/joshua/14#v7)**  *[[27:00](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1620s)]*
+**[Joshua 14:7](/bible/joshua/14#v7)**  *[[27:50](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1670s)]*
 
 > <sup>[7](/bible/joshua/14#v7)</sup> Forty years old was I when Moses the servant of the Lord sent me from Kadesh–barnea to espy out the land; and I brought him word again as it was in mine heart.
 
 - Forty years old was I: That's Joshua speaking. A lot of times we read young men, and a lot of you think 19, 20. No, that's a child. A young man was 40. When you read about Timothy, y'all think 19. No, no. He was setting up bishops and deacons. He was in his 40s. He wasn't a little kid. You got some school setting up 19 year olds as officers of 20. Are y'all crazy? That's totally out of order.
 
 
-**[Susanna 1:48-50](/bible/susanna/1#v48)**  *[[29:59](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1799s)]*
+**[Susanna 1:48-50](/bible/susanna/1#v48)**  *[[30:17](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1817s)]*
 
 > <sup>[48](/bible/susanna/1#v48)</sup> So he standing in the midst of them said, Are ye such fools, ye sons of Israel, that without examination or knowledge of the truth ye have condemned a daughter of Israel?
 
@@ -178,7 +178,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - seeing God hath given: They said the Lord gave you the honor of an elder, so share with us what the Lord is showing you.
 
 
-**[Susanna 1:55-57](/bible/susanna/1#v55)**  *[[32:21](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1941s)]*
+**[Susanna 1:55-57](/bible/susanna/1#v55)**  *[[32:40](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=1960s)]*
 
 > <sup>[55](/bible/susanna/1#v55)</sup> And Daniel said, Very well; thou hast lied against thine own head; for even now the angel of God hath received the sentence of God to cut thee in two.
 
@@ -197,7 +197,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - but the daughter of Juda: He said, but the daughter of Judah, she ain't doing that.
 
 
-**[Susanna 1:63](/bible/susanna/1#v63)**  *[[36:13](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2173s)]*
+**[Susanna 1:63](/bible/susanna/1#v63)**  *[[36:39](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2199s)]*
 
 > <sup>[63](/bible/susanna/1#v63)</sup> Therefore Chelcias and his wife praised God for their daughter Susanna, with Joacim her husband, and all the kindred, because there was no dishonesty found in her.
 
@@ -206,21 +206,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - because there was no dishonesty: That's what you women should be aspiring to. There's no dishonesty found in Susanna.
 
 
-**[Susanna 1:64](/bible/susanna/1#v64)**  *[[40:11](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2411s)]*
+**[Susanna 1:64](/bible/susanna/1#v64)**  *[[40:15](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2415s)]*
 
 > <sup>[64](/bible/susanna/1#v64)</sup> From that day forth was Daniel had in great reputation in the sight of the people.
 
 - From that day forth: See that? Daniel was having reputation from that moment on. Daniel was not looking for a position. It just happened. That's what I'm trying to show you young men. I want to be an officer of 50. Really? But you're not doing 50 work. Are you around the 50s to even glean anything from them? No, I just want to be a 50.
 
 
-**[1 Samuel 16:13](/bible/1-samuel/16#v13)**  *[[42:00](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2520s)]*
+**[1 Samuel 16:13](/bible/1-samuel/16#v13)**  *[[42:47](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2567s)]*
 
 > <sup>[13](/bible/1-samuel/16#v13)</sup> Then Samuel took the horn of oil, and anointed him in the midst of his brethren: and the Spirit of the Lord came upon David from that day forward. So Samuel rose up, and went to Ramah.
 
 - and the Spirit of the Lord: So the Lord don't look on the outside. He don't care how much muscles you got. He don't care how tall you are. He looks on your heart, on your mind. Is this brother faithful? Is he loyal? Is he obedient? That's what the Lord is looking for. He's not looking, oh, he can memorize 160 precepts. That don't impress God. That might impress you, but it don't impress God.
 
 
-**[Luke 17:9-10](/bible/luke/17#v9)**  *[[43:47](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2627s)]*
+**[Luke 17:9-10](/bible/luke/17#v9)**  *[[44:33](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2673s)]*
 
 > <sup>[9](/bible/luke/17#v9)</sup> Doth he thank that servant because he did the things that were commanded him? I trow not.
 
@@ -231,7 +231,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - We are unprofitable servants: That's the mentality of leaders. We are unprofitable servants. We've done that which is our duty. We're not looking for a reward right now. We know it's going to come in the kingdom. But when I say pay me, hey, do this, you're just a huckster. You're an opportunist. A leader understands he's an unprofitable servant.
 
 
-**[Psalms 39:5](/bible/psalms/39#v5)**  *[[44:38](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2678s)]*
+**[Psalms 39:5](/bible/psalms/39#v5)**  *[[45:26](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2726s)]*
 
 > <sup>[5](/bible/psalms/39#v5)</sup> Behold, thou hast made my days as an handbreadth; and mine age is as nothing before thee: verily every man at his best state is altogether vanity. Selah.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - For even the Son: Christ said, when I came here, I didn't ask y'all for nothing. I'm the one teaching y'all. I'm growing you in the spirit. I'm a minister to you.
 
 
-**[2 Corinthians 11:12-15](/bible/2-corinthians/11#v12)**  *[[48:12](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=2892s)]*
+**[2 Corinthians 11:12-15](/bible/2-corinthians/11#v12)**  *[[50:09](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3009s)]*
 
 - I want all y'all to pay very close attention to Paul here in Second Corinthians 11:16. Why? Because Paul's about to give us his resume. Why? Because he was dealing with black people, and when I say black people, I mean negroes, grimy negroes in the church of Corinth who were trying to establish themselves over the apostle Paul.
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - whose end shall be according: Which was nothing. This is why when we read on, Paul gives his resume. He's going to compare what he's done in the truth to what they've done, which is nothing.
 
 
-**[2 Corinthians 11:16-17](/bible/2-corinthians/11#v16)**  *[[51:43](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3103s)]*
+**[2 Corinthians 11:16-17](/bible/2-corinthians/11#v16)**  *[[51:53](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3113s)]*
 
 > <sup>[16](/bible/2-corinthians/11#v16)</sup> I say again, Let no man think me a fool; if otherwise, yet as a fool receive me, that I may boast myself a little.
 
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - but as it were foolishly: And I'm going to give you all my resume.
 
 
-**[2 Corinthians 11:18-21](/bible/2-corinthians/11#v18)**  *[[53:25](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3205s)]*
+**[2 Corinthians 11:18-21](/bible/2-corinthians/11#v18)**  *[[53:58](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3238s)]*
 
 > <sup>[18](/bible/2-corinthians/11#v18)</sup> Seeing that many glory after the flesh, I will glory also.
 
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
     They said Paul write these weighty, powerful letters, but he looked like a punk. Paul is weak. This dude is a punk. That's what they were saying about the apostle Paul. I'm showing you how grimy these dudes were. And his speech is contemptible: can't stand this dude.
 
 
-**[2 Corinthians 11:23-28](/bible/2-corinthians/11#v23)**  *[[56:49](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3409s)]*
+**[2 Corinthians 11:23-28](/bible/2-corinthians/11#v23)**  *[[57:09](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3429s)]*
 
 > <sup>[23](/bible/2-corinthians/11#v23)</sup> Are they ministers of Christ? (I speak as a fool) I am more; in labours more abundant, in stripes above measure, in prisons more frequent, in deaths oft.
 
@@ -345,9 +345,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - the care of all the churches: Paul's motivation was the care of all the churches. That was his motivation. That's our motivation.
 
 
-*[[1:06:15](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3975s)]* So a leader takes more than his share of blame and a little less than his share of credit. I want you to write that down. Paul, they didn't give Paul no credit. You ain't done nothing, Paul. That's the mentality of the Black Hebrew Israelites today. Even with the murder of our sister Joy Morgan, I got to take that. It happened on the other side of the world. I had no power to control it, but it still falls on me. Okay, I'll take that.
+*[[1:06:12](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=3972s)]* So a leader takes more than his share of blame and a little less than his share of credit. I want you to write that down. Paul, they didn't give Paul no credit. You ain't done nothing, Paul. That's the mentality of the Black Hebrew Israelites today. Even with the murder of our sister Joy Morgan, I got to take that. It happened on the other side of the world. I had no power to control it, but it still falls on me. Okay, I'll take that.
 
-**[Romans 3:7](/bible/romans/3#v7)**  *[[1:07:14](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=4034s)]*
+**[Romans 3:7](/bible/romans/3#v7)**  *[[1:07:34](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=4054s)]*
 
 > <sup>[7](/bible/romans/3#v7)</sup> For if the truth of God hath more abounded through my lie unto his glory; why yet am I also judged as a sinner?
 
@@ -356,16 +356,16 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - For if the truth: What does that mean? Paul took the truth of God to countries that had never been, throughout Asia Minor, Corinth, Thessalonica, Galatia, Philippi. That was Paul that did that. But some people, not everybody, some people were still not believing Paul. He said, I did all this work, but some people are still judging me as a sinner, as a wicked man.
 
 
-**[1 John 2:11](/bible/1-john/2#v11)**  *[[1:08:01](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=4081s)]*
+**[1 John 2:11](/bible/1-john/2#v11)**  *[[1:08:56](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=4136s)]*
 
 > <sup>[11](/bible/1-john/2#v11)</sup> But he that hateth his brother is in darkness, and walketh in darkness, and knoweth not whither he goeth, because that darkness hath blinded his eyes.
 
 - because that darkness hath blinded: You know, when you hate somebody so much, you don't see no good that they've done. It's like you got blinders on. You look for the evil, you search for the evil. And I'm talking about black Israelites. They look for evil, but when it comes to righteousness that a man has done, they got a blind. I don't know, I don't see anything. I don't see any good thing that this dude has done.
 
 
-*[[1:09:53](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=4193s)]* **Boasting a little** — What I'm gonna do, I'm gonna boast just a little. My name was never Nate. There's no video you will ever see the name Nate. So when you hear it, it's a lie. It's disrespect. That's all it is.
+*[[1:10:30](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=4230s)]* **Boasting a little** — What I'm gonna do, I'm gonna boast just a little. My name was never Nate. There's no video you will ever see the name Nate. So when you hear it, it's a lie. It's disrespect. That's all it is.
 
-*[[1:48:33](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=6513s)]* The haters: we're gonna deal with the haters. Write this down: leaders discuss solutions, novices discuss problems, and negroes discuss others. Meaning they gossip, they slander. That's what negroes do.
+*[[1:49:56](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=6596s)]* The haters: we're gonna deal with the haters. Write this down: leaders discuss solutions, novices discuss problems, and negroes discuss others. Meaning they gossip, they slander. That's what negroes do.
 
 **[1 Thessalonians 5:21](/bible/1-thessalonians/5#v21)**  *[[1:50:34](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=6634s)]*
 
@@ -374,17 +374,17 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - Prove all things: If you wanna slander somebody, at least try to prove it. Make at least an attempt to prove your lie. If you go on slander, if you're going to gossip, if you're going to lie, prove your lie.
 
 
-*[[1:51:22](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=6682s)]* **In The News: A hater's video: "We heard about the extortion."** — What? Who have I extorted in Israel? He said he heard about the extortion I've done. What extortion? Prove it. Prove the extortion.
+*[[1:52:16](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=6736s)]* **In The News: A hater's video: "We heard about the extortion."** — What? Who have I extorted in Israel? He said he heard about the extortion I've done. What extortion? Prove it. Prove the extortion.
 
 *[[1:53:26](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=6806s)]* **In The News: The same hater's video, on the murder of Joy Morgan and the brother killed by the police in Missouri** — Because they started teaching that we did a blood sacrifice. Remember, the sister's son got killed by the police. He started teaching we did a blood sacrifice to get where we are today. You can't make this stuff up. You can't make it up. It's evil.
 
-*[[1:57:37](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=7057s)]* **In The News: The same camp: "One of the top three fantasies of women is to get raped."** — See, now if I had said it myself, somebody would say you're slandering us, you're lying on us, you're bearing false witness. Let them speak for themselves. And these are the apostles' students. I ain't gonna slander them. Let their own words condemn them.
+*[[1:57:06](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=7026s)]* **In The News: The same camp: "One of the top three fantasies of women is to get raped."** — See, now if I had said it myself, somebody would say you're slandering us, you're lying on us, you're bearing false witness. Let them speak for themselves. And these are the apostles' students. I ain't gonna slander them. Let their own words condemn them.
 
 *[[2:03:25](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=7405s)]* **In The News: The same camp: 2019, the year of the chip** — So they've been prophesying that the microchip is coming, and then they finally gave a date. They said 2019, everybody's getting the RFID microchip. And y'all know what the scriptures say: if you prophesy something that don't come to pass, the Lord said he has not sent you. It never happened.
 
 *[[2:11:24](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=7884s)]* **In The News: A teacher of another camp, on Revelation 8:10-11: "They died from the alcohol in the water. The water was no longer water."** — So he's breaking down that when the missile hits the water, it becomes vermouth. That's not the breakdown. That's not what it's talking about.
 
-**[Leviticus 10:9-10](/bible/leviticus/10#v9)**  *[[2:12:20](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=7940s)]*
+**[Leviticus 10:9-10](/bible/leviticus/10#v9)**  *[[2:12:59](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=7979s)]*
 
 > <sup>[9](/bible/leviticus/10#v9)</sup> Do not drink wine nor strong drink, thou, nor thy sons with thee, when ye go into the tabernacle of the congregation, lest ye die: it shall be a statute for ever throughout your generations:
 
@@ -395,11 +395,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - And that ye may put: So if you're drunk, you could not put a difference between the holy and the unholy, the unclean or the clean. So as we see, the brother is drinking.
 
 
-*[[2:15:19](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8119s)]* I want y'all to see this, so nobody say I'm bearing false witness. They are printing pictures of Joy Morgan to show the public, so that people will not listen to us but listen to them. They're saying that we killed sister Joy Morgan on the other side of the world, and that no one should listen to us. And they're handing out pictures of Bishop Kani. These are not men of God. These are not leaders of the people. If the only way you can get an audience is through slander and guile, you're not a man of God at all.
+*[[2:15:29](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8129s)]* I want y'all to see this, so nobody say I'm bearing false witness. They are printing pictures of Joy Morgan to show the public, so that people will not listen to us but listen to them. They're saying that we killed sister Joy Morgan on the other side of the world, and that no one should listen to us. And they're handing out pictures of Bishop Kani. These are not men of God. These are not leaders of the people. If the only way you can get an audience is through slander and guile, you're not a man of God at all.
 
-*[[2:16:58](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8218s)]* So like I said earlier, leaders discuss solutions. If there's problems in the community, the real leaders sit down with the Bible and discuss what kind of solutions does the Bible give to us for this problem. Novices discuss problems: all they see is problems with no solutions. And negroes discuss others. Let me show you what the prophet Nehemiah did.
+*[[2:17:06](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8226s)]* So like I said earlier, leaders discuss solutions. If there's problems in the community, the real leaders sit down with the Bible and discuss what kind of solutions does the Bible give to us for this problem. Novices discuss problems: all they see is problems with no solutions. And negroes discuss others. Let me show you what the prophet Nehemiah did.
 
-**[Nehemiah 2:18](/bible/nehemiah/2#v18)**  *[[2:17:55](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8275s)]*
+**[Nehemiah 2:18](/bible/nehemiah/2#v18)**  *[[2:18:22](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8302s)]*
 
 > <sup>[18](/bible/nehemiah/2#v18)</sup> Then I told them of the hand of my God which was good upon me; as also the king’s words that he had spoken unto me. And they said, Let us rise up and build. So they strengthened their hands for this good work.
 
@@ -427,7 +427,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 - Christ is preached: So Paul said, regardless of these Israelites that filled with strife and contention, let them alone. They still preaching Christ. That's why Christ said, he's gonna say in Matthew 7, I never knew you. Depart from me, you workers of iniquity. But guess what, they're still preaching Christ. So Paul said, let them do that, what they do.
 
 
-**[Philippians 2:3](/bible/philippians/2#v3)**  *[[2:22:00](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8520s)]*
+**[Philippians 2:3](/bible/philippians/2#v3)**  *[[2:22:19](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8539s)]*
 
 > <sup>[3](/bible/philippians/2#v3)</sup> Let nothing be done through strife or vainglory; but in lowliness of mind let each esteem other better than themselves.
 
@@ -438,7 +438,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "unity"]
 
 <div class="reading">
 
-Reading from John Henrik Clarke, on the screen  *[[2:22:43](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8563s)]*
+Reading from John Henrik Clarke, on the screen  *[[2:23:30](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8610s)]*
 
 > I only debate with my equals. All others I teach.
 
@@ -449,14 +449,14 @@ Reading from John Henrik Clarke, on the screen  *[[2:22:43](https://www.youtube.
 
 <div class="reading">
 
-Reading from Overseer, looked up on the screen  *[[2:25:00](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8700s)]*
+Reading from Overseer, looked up on the screen  *[[2:25:36](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8736s)]*
 
 > Overseer: a person who oversees others; a person with supervisory responsibilities.
 
 </div>
 
 
-**[1 Peter 5:2](/bible/1-peter/5#v2)**  *[[2:25:50](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8750s)]*
+**[1 Peter 5:2](/bible/1-peter/5#v2)**  *[[2:26:02](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8762s)]*
 
 > <sup>[2](/bible/1-peter/5#v2)</sup> Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;
 
@@ -467,7 +467,7 @@ Reading from Overseer, looked up on the screen  *[[2:25:00](https://www.youtube.
 
 <div class="reading">
 
-Reading from Oversight, looked up on the screen  *[[2:26:45](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8805s)]*
+Reading from Oversight, looked up on the screen  *[[2:26:47](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8807s)]*
 
 > Oversight: watchful and responsible care.
 
@@ -487,7 +487,7 @@ Strong's Greek dictionary
 </div>
 
 
-*[[2:28:48](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8928s)]* **Deacon** — Deacon, in the Greek, servant. The deacon was the servant to the bishops. They were the second in command, second in charge after the bishops.
+*[[2:29:13](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8953s)]* **Deacon** — Deacon, in the Greek, servant. The deacon was the servant to the bishops. They were the second in command, second in charge after the bishops.
 
 <div class="reading">
 
@@ -500,7 +500,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8984s)]*
+Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:46](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=8986s)]*
 
 > New International Version: Here is a trustworthy saying: Whoever aspires to be an overseer desires a noble task.
 
@@ -511,7 +511,7 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 </div>
 
 
-**[1 Timothy 3:1-7](/bible/1-timothy/3#v1)**  *[[2:31:37](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9097s)]*
+**[1 Timothy 3:1-7](/bible/1-timothy/3#v1)**  *[[2:31:02](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9062s)]*
 
 > <sup>[1](/bible/1-timothy/3#v1)</sup> This is a true saying, If a man desire the office of a bishop, he desireth a good work.
 
@@ -538,9 +538,9 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 - he must have a good: You know what that part means? Have a good reputation on the outside, in the world. You at work, you should not be known at work or on your block as that thief, that liar, that drug boy, that drug girl. You should have a good report.
 
 
-*[[2:35:08](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9308s)]* Now watch this. Listen good. Write this down: memorizing precepts does not make you a leader. You're still a novice with a good memory. That's all you are, a novice with a good memory.
+*[[2:35:48](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9348s)]* Now watch this. Listen good. Write this down: memorizing precepts does not make you a leader. You're still a novice with a good memory. That's all you are, a novice with a good memory.
 
-**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[2:36:03](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9363s)]*
+**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[2:36:22](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9382s)]*
 
 > <sup>[1](/bible/1-corinthians/8#v1)</sup> Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth.
 
@@ -551,7 +551,7 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 - he knoweth nothing yet: That's when brothers say, I know so much, I know it all, I got 100 truth. Bro, get the hell away from me. Those are corrupt spirits.
 
 
-**[Acts 4:13](/bible/acts/4#v13)**  *[[2:36:53](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9413s)]*
+**[Acts 4:13](/bible/acts/4#v13)**  *[[2:37:32](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9452s)]*
 
 > <sup>[13](/bible/acts/4#v13)</sup> Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus.
 
@@ -560,7 +560,7 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 - they took knowledge of them, that they had been: They said, these guys walk with Christ. We could tell by the way they teach, the boldness that they got, the authority they have when they teach. They don't know Latin, they don't know the Greek, but we can tell they walked with that Christ guy.
 
 
-**[Acts 8:30-31](/bible/acts/8#v30)**  *[[2:37:48](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9468s)]*
+**[Acts 8:30-31](/bible/acts/8#v30)**  *[[2:38:20](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9500s)]*
 
 > <sup>[30](/bible/acts/8#v30)</sup> And Philip ran thither to him, and heard him read the prophet Esaias, and said, Understandest thou what thou readest?
 >
@@ -571,7 +571,7 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 - And he desired Philip: He desired Philip to teach him. We all got to have that spirit. If you got the spirit, I am so wise, I know so much, goodbye, this is not for you. We always have to have that desire to be taught. Guess what, when I sit around with the deacons and captains, I'm being taught, cause one of them's gonna bring something out that clicks. That's the spirit. That's the precept. That's how the spirit flow.
 
 
-**[Sirach 32:7-9](/bible/sirach/32#v7)**  *[[2:38:37](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9517s)]*
+**[Sirach 32:7-9](/bible/sirach/32#v7)**  *[[2:39:17](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9557s)]*
 
 > <sup>[7](/bible/sirach/32#v7)</sup> Speak, young man, if there be need of thee: and yet scarcely when thou art twice asked.
 
@@ -586,14 +586,14 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 - If thou be among great: Don't make yourself equal with men have been in this truth laboring longer than you. Shut up and sit down.
 
 
-**[Isaiah 3:5](/bible/isaiah/3#v5)**  *[[2:40:11](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9611s)]*
+**[Isaiah 3:5](/bible/isaiah/3#v5)**  *[[2:40:40](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9640s)]*
 
 > <sup>[5](/bible/isaiah/3#v5)</sup> And the people shall be oppressed, every one by another, and every one by his neighbour: the child shall behave himself proudly against the ancient, and the base against the honourable.
 
 - the child shall behave: You see that? You see it in the world, and guess what, you see it in the Israelite community too. It's like, bro, you ain't been nowhere. You have no body of works. Just be quiet. But, but, I memorized precepts, I remember, and I got 18 men with me. So what? Shut up. You don't know anything.
 
 
-**[Sirach 6:32-35](/bible/sirach/6#v32)**  *[[2:41:06](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9666s)]*
+**[Sirach 6:32-35](/bible/sirach/6#v32)**  *[[2:41:39](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9699s)]*
 
 > <sup>[32](/bible/sirach/6#v32)</sup> My son, if thou wilt, thou shalt be taught: and if thou wilt apply thy mind, thou shalt be prudent.
 
@@ -620,16 +620,16 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 - Be willing to hear: That's how I was. I'm sitting on the floor right in front of the leadership table while they bringing out scriptures. That was me. That was my spirit.
 
 
-*[[2:44:27](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9867s)]* Write this down, brothers: the growth and development of the men around you is a high calling of leadership. Write this down: gathering together is just the beginning, keeping together is progress, but working together in this truth, that's success.
+*[[2:45:03](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9903s)]* Write this down, brothers: the growth and development of the men around you is a high calling of leadership. Write this down: gathering together is just the beginning, keeping together is progress, but working together in this truth, that's success.
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[2:45:18](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9918s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[2:46:18](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9978s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - Gather yourselves together, yea: The Bible tells us to gather together. In order to gather together, we got to be on one accord, one mind, one understanding, one judgment, like it says in First Corinthians 1.
 
 
-**[Psalms 133:1-2](/bible/psalms/133#v1)**  *[[2:46:30](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=9990s)]*
+**[Psalms 133:1-2](/bible/psalms/133#v1)**  *[[2:46:52](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10012s)]*
 
 > <sup>[1](/bible/psalms/133#v1)</sup> Behold, how good and how pleasant it is for brethren to dwell together in unity!
 
@@ -640,14 +640,14 @@ Reading from 1 Timothy 3:1 in other translations, on the screen  *[[2:29:44](htt
 - It is like the precious: Remember the precious ointment. The Lord said to make this ointment for Aaron. So he said the unity of the brothers is like that. And when we unify, is to be based upon the word of God, not in alcoholism, not in prostitution, not in hatred or slander, but in the word of God.
 
 
-**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[2:47:26](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10046s)]*
+**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[2:47:37](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10057s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
 - Endeavouring to keep the unity: You gotta endeavor. Endeavor means you gotta work for that thing. It don't come easy. It comes through trial and error. But when you see a spirit that get up and says, you know what, I'm about to get up and do my own thing, that spirit right there is a disunifying spirit. So when a brother says, I'm going to do my own thing, he's out of the spirit of Christ.
 
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[2:48:15](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10095s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[2:48:45](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10125s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
@@ -667,23 +667,23 @@ Reading from Familiarity breeds contempt, on the screen  *[[2:49:14](https://www
 </div>
 
 
-*[[2:50:56](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10256s)]* So I said all that to say this: a novice will make himself equal with you, or exalt himself or his loser elder over a man more worthy than himself. We said, well, who is your elder? Can we see what he teaches? Well, he doesn't have any videos. Does he have a congregation? No. Well, how is he your elder? Well, he teach out of his girlfriend's house. Brother, if you don't get away from me. A novice will look for evil and turn a blind eye to good works.
+*[[2:51:08](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10268s)]* So I said all that to say this: a novice will make himself equal with you, or exalt himself or his loser elder over a man more worthy than himself. We said, well, who is your elder? Can we see what he teaches? Well, he doesn't have any videos. Does he have a congregation? No. Well, how is he your elder? Well, he teach out of his girlfriend's house. Brother, if you don't get away from me. A novice will look for evil and turn a blind eye to good works.
 
-**[John 12:40](/bible/john/12#v40)**  *[[2:51:50](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10310s)]*
+**[John 12:40](/bible/john/12#v40)**  *[[2:52:15](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10335s)]*
 
 > <sup>[40](/bible/john/12#v40)</sup> He hath blinded their eyes, and hardened their heart; that they should not see with their eyes, nor understand with their heart, and be converted, and I should heal them.
 
 - He hath blinded their eyes: This is what a novice does. The Lord didn't want to heal everybody. He didn't want to convert everybody. So the Lord put a spirit of deep sleep on a lot of Israelites. When it says he, that's talking about the Lord. That's why you got some people that can't stop committing adultery, can't stop smoking weed, can't stop lying. That spirit is on them heavy.
 
 
-**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[2:52:42](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10362s)]*
+**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[2:53:32](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10412s)]*
 
 > <sup>[6](/bible/1-timothy/3#v6)</sup> Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
 
 - Not a novice, lest: Remember, a novice is a beginner, a neophyte. They often fall into the condemnation of the devil. Now when you read the Bible, it gets into ages. I skipped that whole section, but it starts from the age of 25 up through 50 when you read the book of Numbers.
 
 
-**[Jude 1:16](/bible/jude/1#v16)**  *[[2:53:28](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10408s)]*
+**[Jude 1:16](/bible/jude/1#v16)**  *[[2:53:57](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10437s)]*
 
 > <sup>[16](/bible/jude/1#v16)</sup> These are murmurers, complainers, walking after their own lusts; and their mouth speaketh great swelling words, having men’s persons in admiration because of advantage.
 
@@ -694,7 +694,7 @@ Reading from Familiarity breeds contempt, on the screen  *[[2:49:14](https://www
 - having men's persons in admiration: Some of you brothers are officers of 10, 20, 50, you're captains. Some people are only around you not because they love you, but because they see they can get an advantage by being near you. That's fake. That's phony. That's manipulation. Just be mindful of that.
 
 
-**[Acts 20:28-30](/bible/acts/20#v28)**  *[[2:55:22](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10522s)]*
+**[Acts 20:28-30](/bible/acts/20#v28)**  *[[2:55:45](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10545s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -711,7 +711,7 @@ Reading from Familiarity breeds contempt, on the screen  *[[2:49:14](https://www
 - to draw away disciples: We've seen that.
 
 
-**[1 John 2:19](/bible/1-john/2#v19)**  *[[2:58:59](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10739s)]*
+**[1 John 2:19](/bible/1-john/2#v19)**  *[[2:59:03](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10743s)]*
 
 > <sup>[19](/bible/1-john/2#v19)</sup> They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us: but they went out, that they might be made manifest that they were not all of us.
 
@@ -720,7 +720,7 @@ Reading from Familiarity breeds contempt, on the screen  *[[2:49:14](https://www
 - that they might be made: They had to be revealed that they were not all of us.
 
 
-**[3 John 1:9-10](/bible/3-john/1#v9)**  *[[2:59:52](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10792s)]*
+**[3 John 1:9-10](/bible/3-john/1#v9)**  *[[2:59:43](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10783s)]*
 
 > <sup>[9](/bible/3-john/1#v9)</sup> I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not.
 
@@ -737,7 +737,7 @@ Reading from Familiarity breeds contempt, on the screen  *[[2:49:14](https://www
 - and casteth them out: You wanted to go to Jerusalem and visit the apostles? You're no longer welcome here. That's what he was doing. This was an evil negro.
 
 
-**[Hebrews 5:12](/bible/hebrews/5#v12)**  *[[3:01:37](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10897s)]*
+**[Hebrews 5:12](/bible/hebrews/5#v12)**  *[[3:01:55](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10915s)]*
 
 > <sup>[12](/bible/hebrews/5#v12)</sup> For when for the time ye ought to be teachers, ye have need that one teach you again which be the first principles of the oracles of God; and are become such as have need of milk, and not of strong meat.
 
@@ -746,7 +746,7 @@ Reading from Familiarity breeds contempt, on the screen  *[[2:49:14](https://www
 
 ## In Closing
 
-*[[3:02:39](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10959s)]* Always remember, when you think you know something, no, there's always room for learning. Always keep that mindset. So let me ask you brothers a question: what time is it? We're making war against the pagan Christian church. Is that right? Understand that thing. So with that, we're going to end the class. All praise the Lord.
+*[[3:03:06](https://www.youtube.com/watch?v=M6DcIdpGQCs&t=10986s)]* Always remember, when you think you know something, no, there's always room for learning. Always keep that mindset. So let me ask you brothers a question: what time is it? We're making war against the pagan Christian church. Is that right? Understand that thing. So with that, we're going to end the class. All praise the Lord.
 
 ---
 

@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 
 ## Introduction
 
-*[[13:30](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=810s)]* Shalom brothers and sisters, happy Sabbath. Shalom brothers and sisters online, happy Sabbath. A lot of things been going on out here, been going on all through the world, a lot of things: prophecy being fulfilled, you see in wars and rumors of wars. The bishop, he went over Revelation 9. So the topic I'm gonna be going over, it's called Jacob trouble, World War 3. Before I go into that, I want to touch on some things. If you brothers and sisters, if you're in la-la land still, if you're still questioning the things that you are reading in these scriptures, something wrong.
+*[[13:24](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=804s)]* Shalom brothers and sisters, happy Sabbath. Shalom brothers and sisters online, happy Sabbath. A lot of things been going on out here, been going on all through the world, a lot of things: prophecy being fulfilled, you see in wars and rumors of wars. The bishop, he went over Revelation 9. So the topic I'm gonna be going over, it's called Jacob trouble, World War 3. Before I go into that, I want to touch on some things. If you brothers and sisters, if you're in la-la land still, if you're still questioning the things that you are reading in these scriptures, something wrong.
 
 ## Scriptures Opened
 
-*[[14:25](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=865s)]* **In The News: News report: a magnitude 6.4 earthquake hits Puerto Rico, half the island without power** — That earthquake, it hit Puerto Rico this week. That's what's going on in Puerto Rico. The brothers and sisters is in Puerto Rico, teaching, opening the people minds to why these things that's happening.
+*[[14:38](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=878s)]* **In The News: News report: a magnitude 6.4 earthquake hits Puerto Rico, half the island without power** — That earthquake, it hit Puerto Rico this week. That's what's going on in Puerto Rico. The brothers and sisters is in Puerto Rico, teaching, opening the people minds to why these things that's happening.
 
 *[[17:01](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1021s)]* **In The News: ABC News report: Australia's wildfires, an estimated billion animals lost** — So there's a raging fire that's burning in Australia. They say at least a billion animals was killed. That's what they estimated. This is going on in Australia right now.
 
-*[[18:41](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1121s)]* So that's what's going on in Australia. So what's going on? Why all these things is happening? That's our jobs: we must be able to go into the scriptures and show the people why is these things happening.
+*[[18:46](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1126s)]* So that's what's going on in Australia. So what's going on? Why all these things is happening? That's our jobs: we must be able to go into the scriptures and show the people why is these things happening.
 
-**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[19:27](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1167s)]*
+**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[20:08](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1208s)]*
 
 > <sup>[6](/bible/isaiah/29#v6)</sup> Thou shalt be visited of the Lord of hosts with thunder, and with earthquake, and great noise, with storm and tempest, and the flame of devouring fire.
 
@@ -36,9 +36,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - the flame of devouring fire: So that flame of devouring fire that you're seeing taking place in Australia, guess what, that's God visiting the earth.
 
 
-*[[20:19](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1219s)]* That's called visiting the earth. Pay attention to what's going on. We live in a serious time, we living in the end of days, we're living in a very serious time. Do not get caught up in social media; all that is a distraction to keep you all in la-la land.
+*[[20:50](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1250s)]* That's called visiting the earth. Pay attention to what's going on. We live in a serious time, we living in the end of days, we're living in a very serious time. Do not get caught up in social media; all that is a distraction to keep you all in la-la land.
 
-**[2 Esdras 9:1-4](/bible/2-esdras/9#v1)**  *[[21:16](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1276s)]*
+**[2 Esdras 9:1-4](/bible/2-esdras/9#v1)**  *[[21:45](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1305s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 >
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - the most High spake of those things from the days that were before thee, even from the beginning: The Most High been speaking like these things is gonna come to pass in the last days, and we living in this time, we seen it come to pass. So you brothers and sisters, pay attention, pay attention to what's going on.
 
 
-**[Psalms 2:1-5](/bible/psalms/2#v1)**  *[[22:56](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1376s)]*
+**[Psalms 2:1-5](/bible/psalms/2#v1)**  *[[23:43](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=1423s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - Then shall he speak unto them in his wrath, and vex them in his sore displeasure: With these plagues that is coming here, these terrorists that is already planted here in Babylon.
 
 
-**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[33:42](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2022s)]*
+**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[34:55](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2095s)]*
 
 > <sup>[1](/bible/proverbs/21#v1)</sup> The king’s heart is in the hand of the Lord, as the rivers of water: he turneth it whithersoever he will.
 
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - he turneth it whithersoever he will: So the Most High gonna turn whatever president in this country, he gonna turn them to do what he want them to do.
 
 
-**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[39:24](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2364s)]*
+**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[40:15](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2415s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - no one of these shall fail: Everything that's written in the Bible, it's gonna come to pass, everything. It says none of these shall fail, meaning everything written inside here is gonna come to pass.
 
 
-**[Romans 3:3](/bible/romans/3#v3)**  *[[42:28](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2548s)]*
+**[Romans 3:3](/bible/romans/3#v3)**  *[[42:46](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2566s)]*
 
 > <sup>[3](/bible/romans/3#v3)</sup> For what if some did not believe? shall their unbelief make the faith of God without effect?
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - shall their unbelief make the faith of God without effect: Should your unbelief make the Bible don't come to pass? It's gonna still come to pass.
 
 
-**[2 Esdras 15:3-11](/bible/2-esdras/15#v3)**  *[[44:17](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2657s)]*
+**[2 Esdras 15:3-11](/bible/2-esdras/15#v3)**  *[[45:05](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=2705s)]*
 
 > <sup>[3](/bible/2-esdras/15#v3)</sup> Fear not the imaginations against thee, let not the incredulity of them trouble thee, that speak against thee.
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - and smite Egypt with plagues, as before: So what is this talking about? Did we go back into ancient Egypt and they got smite with plagues all over again? So we know this is not talking about ancient Egypt. It was talking about the past, but guess what, it's also talking about the future. I love that, the scriptures is double.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[52:32](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3152s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[53:08](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3188s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - and Egypt: So America is spiritually called Sodom and Gomorrah and Egypt. Why Egypt? Because the Israelites is enslave here in America. That's why it referred to America as Egypt, because the word Egypt is synonymous to what? The house of bondage. That's why this place is spiritually called Egypt.
 
 
-**[Jeremiah 16:14-15](/bible/jeremiah/16#v14)**  *[[57:25](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3445s)]*
+**[Jeremiah 16:14-15](/bible/jeremiah/16#v14)**  *[[58:09](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3489s)]*
 
 > <sup>[14](/bible/jeremiah/16#v14)</sup> Therefore, behold, the days come, saith the Lord, that it shall no more be said, The Lord liveth, that brought up the children of Israel out of the land of Egypt;
 
@@ -190,14 +190,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 - from the land of the north: That's what he's talking about, North America, the great city that we read in Revelation 11 and 8. Why? Because the Israelites is enslaved in the land of the north.
 
 
-**[Revelation 18:2](/bible/revelation/18#v2)**  *[[59:29](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3569s)]*
+**[Revelation 18:2](/bible/revelation/18#v2)**  *[[59:45](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3585s)]*
 
 > <sup>[2](/bible/revelation/18#v2)</sup> And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 
 - Babylon the great is fallen: What's Babylon the Great? Babylon the Great is that great city. Babylon the Great is Egypt that we just read. So that great city is destroyed, that great city America is destroyed.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:01:25](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3685s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:01:43](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=3703s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "angels", "egypt", "persia-me
 
 <div class="reading">
 
-Reading from Article, *New York Post*  *[[1:07:52](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4072s)]*
+Reading from Article, *New York Post*  *[[1:08:05](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4085s)]*
 
 > Flyers recruiting suicide terrorists to attack US distributed in Iran.
 >
@@ -225,9 +225,9 @@ Reading from Article, *New York Post*  *[[1:07:52](https://www.youtube.com/watch
 </div>
 
 
-*[[1:10:23](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4223s)]* It's plagues coming here to Egypt, it's plagues coming here to America, it's plagues coming here to Babylon. As the article that you just put up show you, they are recruiting. When they see things like this happen, what you think gonna happen?
+*[[1:10:50](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4250s)]* It's plagues coming here to Egypt, it's plagues coming here to America, it's plagues coming here to Babylon. As the article that you just put up show you, they are recruiting. When they see things like this happen, what you think gonna happen?
 
-**[2 Esdras 15:11-16](/bible/2-esdras/15#v11)**  *[[1:11:19](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4279s)]*
+**[2 Esdras 15:11-16](/bible/2-esdras/15#v11)**  *[[1:11:54](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4314s)]*
 
 > <sup>[11](/bible/2-esdras/15#v11)</sup> But I will bring them with a mighty hand and a stretched out arm, and smite Egypt with plagues, as before, and will destroy all the land thereof.
 
@@ -254,7 +254,7 @@ Reading from Article, *New York Post*  *[[1:07:52](https://www.youtube.com/watch
 - and the course of their actions shall stand in their power: Trump said listen, I got 52 targets. That's power right there. What's the action? Not regarding their kings or prince. It's gonna stand in their power, meaning they got power, meaning they do what they want, they ain't gotta respond to nobody.
 
 
-**[2 Esdras 15:20-21](/bible/2-esdras/15#v20)**  *[[1:18:24](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4704s)]*
+**[2 Esdras 15:20-21](/bible/2-esdras/15#v20)**  *[[1:18:19](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4699s)]*
 
 > <sup>[20](/bible/2-esdras/15#v20)</sup> Behold, saith God, I will call together all the kings of the earth to reverence me, which are from the rising of the sun, from the south, from the east, and Libanus; to turn themselves one against another, and repay the things that they have done to them.
 
@@ -265,7 +265,7 @@ Reading from Article, *New York Post*  *[[1:07:52](https://www.youtube.com/watch
 > <sup>[21](/bible/2-esdras/15#v21)</sup> Like as they do yet this day unto my chosen, so will I do also, and recompense in their bosom. Thus saith the Lord God;
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:19:16](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4756s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:19:39](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4779s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -276,7 +276,7 @@ Reading from Article, *New York Post*  *[[1:07:52](https://www.youtube.com/watch
 - above all people that are upon the face of the earth: We are not equal, even though today in society we are in the ghetto. God says we are better than them. We are here because of our punishment.
 
 
-**[2 Esdras 15:21-27](/bible/2-esdras/15#v21)**  *[[1:21:10](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4870s)]*
+**[2 Esdras 15:21-27](/bible/2-esdras/15#v21)**  *[[1:21:11](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=4871s)]*
 
 > <sup>[21](/bible/2-esdras/15#v21)</sup> Like as they do yet this day unto my chosen, so will I do also, and recompense in their bosom. Thus saith the Lord God;
 >
@@ -305,7 +305,7 @@ Reading from Article, *New York Post*  *[[1:07:52](https://www.youtube.com/watch
 - for God shall not deliver you, because ye have sinned against him: So if we sin against God, he's not going to deliver us when them destruction and them plagues is coming.
 
 
-**[2 Esdras 15:28-29](/bible/2-esdras/15#v28)**  *[[1:24:01](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=5041s)]*
+**[2 Esdras 15:28-29](/bible/2-esdras/15#v28)**  *[[1:25:17](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=5117s)]*
 
 > <sup>[28](/bible/2-esdras/15#v28)</sup> Behold an horrible vision, and the appearance thereof from the east:
 
@@ -344,7 +344,7 @@ Reading from Article, *New York Post*  *[[1:07:52](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=5470s)]*
+Reading from Article on Carmania  *[[1:31:24](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=5484s)]*
 
 > The ancient province of Carmania lay largely within the modern province of Kerman in central eastern Iran.
 
@@ -355,7 +355,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 </div>
 
 
-**[2 Esdras 15:30-31](/bible/2-esdras/15#v30)**  *[[1:32:15](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=5535s)]*
+**[2 Esdras 15:30-31](/bible/2-esdras/15#v30)**  *[[1:32:56](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=5576s)]*
 
 > <sup>[30](/bible/2-esdras/15#v30)</sup> Also the Carmanians raging in wrath shall go forth as the wild boars of the wood, and with great power shall they come, and join battle with them, and shall waste a portion of the land of the Assyrians.
 
@@ -370,14 +370,14 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - And then shall the dragons have the upper hand: So it says they gonna have the upper hand. The Most High gonna force you all to do some stupid. They did the same thing to Qaddafi, they did the same thing to Saddam Hussein. That's what they do.
 
 
-**[Jeremiah 51:14](/bible/jeremiah/51#v14)**  *[[1:39:44](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=5984s)]*
+**[Jeremiah 51:14](/bible/jeremiah/51#v14)**  *[[1:40:38](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=6038s)]*
 
 > <sup>[14](/bible/jeremiah/51#v14)</sup> The Lord of hosts hath sworn by himself, saying, Surely I will fill thee with men, as with caterpillers; and they shall lift up a shout against thee.
 
 - Surely I will fill thee with men, as with caterpillers: Why you think the dragons gonna have the upper hand? Because the scripture says that the Lord said he gonna fill Babylon with men like as caterpillars. You got a bunch of Arabs on these corner stores and so forth. A lot of them came over here and was born here and is recruited, and it's just waiting for the word.
 
 
-**[Habakkuk 2:3-8](/bible/habakkuk/2#v3)**  *[[1:44:04](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=6244s)]*
+**[Habakkuk 2:3-8](/bible/habakkuk/2#v3)**  *[[1:44:00](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=6240s)]*
 
 > <sup>[3](/bible/habakkuk/2#v3)</sup> For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.
 
@@ -420,7 +420,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - and for the violence of the land, of the city: That's why the Messiah is gonna bring judgment on Babylon. The man's blood is the blood of the prophets, our blood, also the blood of Geronimo, cuz Geronimo was a prophet.
 
 
-**[Jeremiah 30:3-7](/bible/jeremiah/30#v3)**  *[[1:54:35](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=6875s)]*
+**[Jeremiah 30:3-7](/bible/jeremiah/30#v3)**  *[[1:55:33](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=6933s)]*
 
 > <sup>[3](/bible/jeremiah/30#v3)</sup> For, lo, the days come, saith the Lord, that I will bring again the captivity of my people Israel and Judah, saith the Lord: and I will cause them to return to the land that I gave to their fathers, and they shall possess it.
 
@@ -443,7 +443,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - but he shall be saved out of it: So it says that day is terrible, and it ain't gonna be no other day like it, and that day is called Jacob trouble. But the Lord is gonna save Jacob; he's gonna save us up out of that day. What day? Jacob trouble.
 
 
-**[Daniel 12:1](/bible/daniel/12#v1)**  *[[2:02:22](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7342s)]*
+**[Daniel 12:1](/bible/daniel/12#v1)**  *[[2:02:29](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7349s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
@@ -454,9 +454,9 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - and at that time thy people shall be delivered: And at that time Daniel people shall be delivered, shall be safe. Delivered, save, same thing.
 
 
-*[[2:04:20](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7460s)]* When the Bible talk about being safe, it's either those two things: you being safe from your enemies, or you being safe from nuclear destruction, from that destruction that is to come. Are you really safe? No, they're not.
+*[[2:04:44](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7484s)]* When the Bible talk about being safe, it's either those two things: you being safe from your enemies, or you being safe from nuclear destruction, from that destruction that is to come. Are you really safe? No, they're not.
 
-**[Jeremiah 30:3](/bible/jeremiah/30#v3)**  *[[2:05:26](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7526s)]*
+**[Jeremiah 30:3](/bible/jeremiah/30#v3)**  *[[2:05:44](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7544s)]*
 
 > <sup>[3](/bible/jeremiah/30#v3)</sup> For, lo, the days come, saith the Lord, that I will bring again the captivity of my people Israel and Judah, saith the Lord: and I will cause them to return to the land that I gave to their fathers, and they shall possess it.
 
@@ -465,7 +465,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - and they shall possess it: So that's what is talking about being saved: us being returned from the land of our captivity and possessing the land of our fathers. We still in the land of our captivity.
 
 
-**[Psalms 91:3-7](/bible/psalms/91#v3)**  *[[2:07:14](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7634s)]*
+**[Psalms 91:3-7](/bible/psalms/91#v3)**  *[[2:07:50](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7670s)]*
 
 > <sup>[3](/bible/psalms/91#v3)</sup> Surely he shall deliver thee from the snare of the fowler, and from the noisome pestilence.
 
@@ -488,7 +488,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - but it shall not come nigh thee: So that's what it means, being safe. The Most High gonna protect you. He's gonna deliver you when that destruction is taking place. That's why it's not gonna come near you, because the angels gonna be delivering you.
 
 
-**[Revelation 11:14](/bible/revelation/11#v14)**  *[[2:11:08](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7868s)]*
+**[Revelation 11:14](/bible/revelation/11#v14)**  *[[2:12:10](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=7930s)]*
 
 > <sup>[14](/bible/revelation/11#v14)</sup> The second woe is past; and, behold, the third woe cometh quickly.
 
@@ -497,7 +497,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - and, behold, the third woe cometh quickly: The third woe is talking about World War 3. And the third woe, or World War 3, it's also called Jacob trouble. When you read Daniel 12 and 1, we just read that there shall be a trouble that have never been from the beginning. That is World War 3, or Jacob trouble.
 
 
-**[Jeremiah 30:7-10](/bible/jeremiah/30#v7)**  *[[2:14:06](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8046s)]*
+**[Jeremiah 30:7-10](/bible/jeremiah/30#v7)**  *[[2:14:16](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8056s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -528,9 +528,9 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - and none shall make him afraid: Some of you brothers afraid to put the menorah on. The scripture said you ain't gonna be ashamed no more.
 
 
-*[[2:20:53](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8453s)]* So Jacob trouble, as I said, is World War three. Have World War three started yet? No, it haven't started yet. The Most High's preparing the battlefield.
+*[[2:20:57](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8457s)]* So Jacob trouble, as I said, is World War three. Have World War three started yet? No, it haven't started yet. The Most High's preparing the battlefield.
 
-**[Revelation 9:1-3](/bible/revelation/9#v1)**  *[[2:22:00](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8520s)]*
+**[Revelation 9:1-3](/bible/revelation/9#v1)**  *[[2:22:38](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8558s)]*
 
 > <sup>[1](/bible/revelation/9#v1)</sup> And the fifth angel sounded, and I saw a star fall from heaven unto the earth: and to him was given the key of the bottomless pit.
 
@@ -543,7 +543,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - And there came out of the smoke locusts upon the earth: So Bishop went over that last week too. It says that's talking about the airplanes that it was using at that time. World War 1 was the fifth trumpet.
 
 
-**[Revelation 9:13-15](/bible/revelation/9#v13)**  *[[2:24:53](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8693s)]*
+**[Revelation 9:13-15](/bible/revelation/9#v13)**  *[[2:24:59](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8699s)]*
 
 > <sup>[13](/bible/revelation/9#v13)</sup> And the sixth angel sounded, and I heard a voice from the four horns of the golden altar which is before God,
 >
@@ -568,7 +568,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - for to slay the third part of men: So what trumpet we are in right now? We are still in the fifth, we are still in the ending part of the fifth. When the sixth trump is blown, it's war, World War three.
 
 
-**[Revelation 7:1](/bible/revelation/7#v1)**  *[[2:28:04](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8884s)]*
+**[Revelation 7:1](/bible/revelation/7#v1)**  *[[2:29:04](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=8944s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -585,7 +585,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - holding the four winds of the earth: Pulling back the four winds of the earth is talking about hauling back the armies, pulling back World War three, holding back World War three.
 
 
-**[Revelation 10:7](/bible/revelation/10#v7)**  *[[2:32:49](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9169s)]*
+**[Revelation 10:7](/bible/revelation/10#v7)**  *[[2:33:12](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9192s)]*
 
 > <sup>[7](/bible/revelation/10#v7)</sup> But in the days of the voice of the seventh angel, when he shall begin to sound, the mystery of God should be finished, as he hath declared to his servants the prophets.
 
@@ -594,7 +594,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - the mystery of God should be finished: The mystery of God is gonna be finished. Meaning we gonna be in the kingdom.
 
 
-**[Revelation 11:15](/bible/revelation/11#v15)**  *[[2:33:45](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9225s)]*
+**[Revelation 11:15](/bible/revelation/11#v15)**  *[[2:34:17](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9257s)]*
 
 > <sup>[15](/bible/revelation/11#v15)</sup> And the seventh angel sounded; and there were great voices in heaven, saying, The kingdoms of this world are become the kingdoms of our Lord, and of his Christ; and he shall reign for ever and ever.
 
@@ -611,16 +611,16 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
     The sixth trouble is Jacob trouble. The six trouble is the sixth trumpet.
 
 
-**[Revelation 7:4](/bible/revelation/7#v4)**  *[[2:38:42](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9522s)]*
+**[Revelation 7:4](/bible/revelation/7#v4)**  *[[2:38:51](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9531s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
 - an hundred and forty and four thousand of all the tribes of the children of Israel: I'm not gonna wait for the bishop to bring it out. A lot of times we say that we waiting today for 144 to be sealed from each tribe.
 
 
-*[[2:45:08](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9908s)]* Revelation 7, it says that the winds, the destructions, was holding that back from taking place, is that the servants of God have to be sealed in their forehead, meaning their mind. We think, okay, Israel is waking up, and we waiting for 144 leaders today, 144,000 from each tribe today in this society to be sealed. But I'm gonna show you some.
+*[[2:45:40](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9940s)]* Revelation 7, it says that the winds, the destructions, was holding that back from taking place, is that the servants of God have to be sealed in their forehead, meaning their mind. We think, okay, Israel is waking up, and we waiting for 144 leaders today, 144,000 from each tribe today in this society to be sealed. But I'm gonna show you some.
 
-**[2 Esdras 2:40-41](/bible/2-esdras/2#v40)**  *[[2:45:08](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=9908s)]*
+**[2 Esdras 2:40-41](/bible/2-esdras/2#v40)**  *[[2:46:40](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10000s)]*
 
 > <sup>[40](/bible/2-esdras/2#v40)</sup> Take thy number, O Sion, and shut up those of thine that are clothed in white, which have fulfilled the law of the Lord.
 
@@ -635,7 +635,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - The number of thy children, whom thou longedst for, is fulfilled: Once them leaders is sealed, destruction is coming. It's certain special spirit that was chosen from the beginning.
 
 
-**[2 Esdras 4:36-37](/bible/2-esdras/4#v36)**  *[[2:49:56](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10196s)]*
+**[2 Esdras 4:36-37](/bible/2-esdras/4#v36)**  *[[2:50:52](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10252s)]*
 
 > <sup>[36](/bible/2-esdras/4#v36)</sup> And unto these things Uriel the archangel gave them answer, and said, Even when the number of seeds is filled in you: for he hath weighed the world in the balance.
 
@@ -650,9 +650,9 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 - and by number hath he numbered the times: So today we waiting, thinking that 144 is gonna be sealed today, but over history, over time, they have been being sealed.
 
 
-*[[2:51:47](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10307s)]* So we are not waiting for 144 leaders to raise up in this time. You might be waiting for 10, you never know. But I know we are not waiting for a hundred and forty-four. Over time these men been being sealed.
+*[[2:52:03](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10323s)]* So we are not waiting for 144 leaders to raise up in this time. You might be waiting for 10, you never know. But I know we are not waiting for a hundred and forty-four. Over time these men been being sealed.
 
-**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[2:52:47](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10367s)]*
+**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[2:53:28](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10408s)]*
 
 > <sup>[3](/bible/revelation/7#v3)</sup> Saying, Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads.
 >
@@ -668,7 +668,7 @@ Reading from Article on Carmania  *[[1:31:10](https://www.youtube.com/watch?v=eH
 
 ## In Closing
 
-*[[3:01:09](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10869s)]* Y'all stay in the spirit and stay in the truth, don't fall off. Y'all see what's going on, things is getting real. You brothers and sisters, hold the line. The world is coming to an end, and we seeing the prophecies being fulfilled, and here you been evil and causing confusion; ain't got no time for it. Y'all better get your mind right and understand what time we live in. You brothers and sisters, hold the line and stay faithful. Y'all stay faithful. That's why Esau trying to shut us down, that's why they want to stop us, because the stuff that we are bringing out in the scriptures, guess what, it's coming to pass, and the people is seeing it. So you brothers, make sure you all learn this Bible. Y'all don't just come here like you're going to Sunday school. No, you got to learn this. How I learned the learning from the bishop: when it was teaching me, I make sure took my notes and I understand for myself. That's why I was able to teach you. The same way, you men got to make sure you understand, so you could teach other men also.
+*[[3:01:36](https://www.youtube.com/watch?v=eH9zorJ7fS8&t=10896s)]* Y'all stay in the spirit and stay in the truth, don't fall off. Y'all see what's going on, things is getting real. You brothers and sisters, hold the line. The world is coming to an end, and we seeing the prophecies being fulfilled, and here you been evil and causing confusion; ain't got no time for it. Y'all better get your mind right and understand what time we live in. You brothers and sisters, hold the line and stay faithful. Y'all stay faithful. That's why Esau trying to shut us down, that's why they want to stop us, because the stuff that we are bringing out in the scriptures, guess what, it's coming to pass, and the people is seeing it. So you brothers, make sure you all learn this Bible. Y'all don't just come here like you're going to Sunday school. No, you got to learn this. How I learned the learning from the bishop: when it was teaching me, I make sure took my notes and I understand for myself. That's why I was able to teach you. The same way, you men got to make sure you understand, so you could teach other men also.
 
 ---
 

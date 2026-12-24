@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "heaven-hell", "islam-arabs"]
 
 ## Introduction
 
-*[[0:33](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=33s)]* Shalom. Watch this. Give me First Esdras 5:73. We read this also last week.
+*[[0:56](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=56s)]* Shalom. Watch this. Give me First Esdras 5:73. We read this also last week.
 
 ## Scriptures Opened
 
-**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[0:33](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=33s)]*
+**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[0:56](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=56s)]*
 
 > <sup>[73](/bible/1-esdras/5#v73)</sup> And by their secret plots, and popular persuasions and commotions, they hindered the finishing of the building all the time that king Cyrus lived: so they were hindered from building for the space of two years, until the reign of Darius.
 
@@ -34,15 +34,15 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "heaven-hell", "islam-arabs"]
 
 *[[1:40](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=100s)]* **In The News: Attorney General Jeff Sessions, questioned by Congresswoman Karen Bass on the report "Black identity extremists likely motivated to target law enforcement officers": "I'm not sure how the report got ordered. I don't believe I explicitly approved it or directed it."** — This is Jeff Sessions; he used to be the Attorney General of the United State. Now I want you guys to notice: that position, you cannot be in that position, you don't have a clue what's going on. That's what he's saying. He keep saying no, I'm not this. No, that's a lie. When you say oh, I don't know this, he's lying. He's lying, he knows exactly what's going on. He's actually the one in charge of the State Department. Do you guys know what this department do? The State Department is actually the security of the United States of America. So him saying I don't know this, he's lying. He know everything that's going on. Now Karen Bass, the congresswoman, she proved everything in that article was false. Now a lot of people in Black Lives Matter, if y'all been keeping up, they've been getting sniped off one by one, being put to death, and as quiet as it's kept. Congresswoman Karen Bass proved there was no black identity extremist groups that existed who was targeting cops. Guess what they did? Esau said, well, there isn't one, we got embarrassed.
 
-*[[10:10](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=610s)]* **In The News: A news report on the Jersey City kosher market attack: "This surveillance video shows both shooters hopping out of a stolen U-Haul van with assault style rifles."** — No, not that far. I want y'all to look closely. Everybody listen and watch closely: as the man is entering the store he's wearing a long garment, or not garment, a robe down to his knee. Just pay attention, pay attention. Watch what he's wearing.
+*[[10:34](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=634s)]* **In The News: A news report on the Jersey City kosher market attack: "This surveillance video shows both shooters hopping out of a stolen U-Haul van with assault style rifles."** — No, not that far. I want y'all to look closely. Everybody listen and watch closely: as the man is entering the store he's wearing a long garment, or not garment, a robe down to his knee. Just pay attention, pay attention. Watch what he's wearing.
 
-*[[12:33](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=753s)]* **In The News: The same report: "Sources telling us that Anderson was a one-time follower of the black Hebrew"** — Words is important: one-time follower. A one-time follower. So now the FBI and NYPD reach out to me and they come by my house, sit down and ask. So look, no, we don't know him. Is he a member? No. They already knew that, so I say to them, you already know that. So he says, well, we have evidence that he did visit another Israelite camp two years ago, one time. I said, so that made him an Israelite? They laugh and go, no, it doesn't make him. I said okay, what else you got? They asked do I know another man, an Arab guy, a Muslim. They said they bought the guns from this guy. I said, well, I don't deal, associate with Muslims. I said, two different faiths. I said, so no, we don't even have a school in Jersey City, not yet. So they say, we know, this is just formality, procedure. The guy was Muslim. Okay, that's why I said look close at what he's wearing: he's Muslim, he was dealing with another Muslim and he got weapons. And the FBI and NYPD, they know that. We can't let our top Attorney General look like an ass, so let's say these guys Israelites, wicked as hell. That's what they're doing: trying to manufacture an association. That's what that's about.
+*[[12:31](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=751s)]* **In The News: The same report: "Sources telling us that Anderson was a one-time follower of the black Hebrew"** — Words is important: one-time follower. A one-time follower. So now the FBI and NYPD reach out to me and they come by my house, sit down and ask. So look, no, we don't know him. Is he a member? No. They already knew that, so I say to them, you already know that. So he says, well, we have evidence that he did visit another Israelite camp two years ago, one time. I said, so that made him an Israelite? They laugh and go, no, it doesn't make him. I said okay, what else you got? They asked do I know another man, an Arab guy, a Muslim. They said they bought the guns from this guy. I said, well, I don't deal, associate with Muslims. I said, two different faiths. I said, so no, we don't even have a school in Jersey City, not yet. So they say, we know, this is just formality, procedure. The guy was Muslim. Okay, that's why I said look close at what he's wearing: he's Muslim, he was dealing with another Muslim and he got weapons. And the FBI and NYPD, they know that. We can't let our top Attorney General look like an ass, so let's say these guys Israelites, wicked as hell. That's what they're doing: trying to manufacture an association. That's what that's about.
 
-*[[15:46](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=946s)]* Give me the next article on new evil cults. Don't forget the point why we're going through this: bottom of verse 11, it says and great fear fell upon them which saw them. So we're standing up as Israelites, now the nations are in fear: we got to stop them with our secret plots and popular persuasions and commotions.
+*[[16:05](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=965s)]* Give me the next article on new evil cults. Don't forget the point why we're going through this: bottom of verse 11, it says and great fear fell upon them which saw them. So we're standing up as Israelites, now the nations are in fear: we got to stop them with our secret plots and popular persuasions and commotions.
 
 <div class="reading">
 
-Reading from Breaking Israel News: "New evil cults of replacement theology"  *[[16:40](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1000s)]*
+Reading from Breaking Israel News: "New evil cults of replacement theology"  *[[16:42](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1002s)]*
 
 > New evil cults of replacement theology popping up a sign Messiah nearing says rabbi
 
@@ -53,7 +53,7 @@ Reading from Breaking Israel News: "New evil cults of replacement theology"  *[[
 </div>
 
 
-**[Hosea 1:11](/bible/hosea/1#v11)**  *[[17:35](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1055s)]*
+**[Hosea 1:11](/bible/hosea/1#v11)**  *[[17:49](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1069s)]*
 
 > <sup>[11](/bible/hosea/1#v11)</sup> Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
@@ -64,11 +64,11 @@ Reading from Breaking Israel News: "New evil cults of replacement theology"  *[[
 - for great shall be the day of Jezreel: You see that? So here in article they got Hosea 2 verse 2. That's what they do, very deceitful, because they know black people don't like to read.
 
 
-*[[18:34](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1114s)]* Now let's look at the photo. Oh, look who they got as a new evil cult. Do you see this? We are the new evil cult. And guess what: we have a letter from the FBI that states Israel United in Christ is not a domestic terrorist group. We have on video with the FBI and NYPD saying we know you guys had nothing to do with it. I'm gonna show it to the leadership. So we're gonna blow your spot up, you keep messing with us. When somebody come to your house, eating your food and all that and trying to record, you know I'm gonna record you. You coming, and I'm recording you. Come on in, get the cameras rolling, and I'll smile like the best of all. I got big teeth, my smile is big.
+*[[18:15](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1095s)]* Now let's look at the photo. Oh, look who they got as a new evil cult. Do you see this? We are the new evil cult. And guess what: we have a letter from the FBI that states Israel United in Christ is not a domestic terrorist group. We have on video with the FBI and NYPD saying we know you guys had nothing to do with it. I'm gonna show it to the leadership. So we're gonna blow your spot up, you keep messing with us. When somebody come to your house, eating your food and all that and trying to record, you know I'm gonna record you. You coming, and I'm recording you. Come on in, get the cameras rolling, and I'll smile like the best of all. I got big teeth, my smile is big.
 
 <div class="reading">
 
-Reading from Breaking Israel News: "New evil cults of replacement theology" (continued)  *[[19:29](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1169s)]*
+Reading from Breaking Israel News: "New evil cults of replacement theology" (continued)  *[[20:07](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1207s)]*
 
 > those followers view themselves as the true chosen people and believe that blacks, Hispanics and Native Americans are the true descendants of the 12 tribes of Israel. They may view white people as agents of Satan. They also believe that Jews are liars and false worshipers of God
 
@@ -102,7 +102,7 @@ Reading from Breaking Israel News: "New evil cults of replacement theology" (con
 
 <div class="reading">
 
-Reading from Breaking Israel News: "New evil cults of replacement theology" (continued)  *[[24:23](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1463s)]*
+Reading from Breaking Israel News: "New evil cults of replacement theology" (continued)  *[[24:33](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1473s)]*
 
 > this particularly nasty form of replacement theology resulted in the murder of Jews in America
 
@@ -113,22 +113,22 @@ Reading from Breaking Israel News: "New evil cults of replacement theology" (con
 </div>
 
 
-**[1 Chronicles 5:1](/bible/1-chronicles/5#v1)**  *[[26:04](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1564s)]*
+**[1 Chronicles 5:1](/bible/1-chronicles/5#v1)**  *[[25:58](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1558s)]*
 
 > <sup>[1](/bible/1-chronicles/5#v1)</sup> Now the sons of Reuben the firstborn of Israel, (for he was the firstborn; but, forasmuch as he defiled his father’s bed, his birthright was given unto the sons of Joseph the son of Israel: and the genealogy is not to be reckoned after the birthright.
 
 
-*[[28:37](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1717s)]* So again, when it says and great fear fell upon them which saw them, we're in that, right? And now this is the fear: not the fear that we're gonna jump up and do something to them, but the fear that Christ is gonna come.
+*[[28:48](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1728s)]* So again, when it says and great fear fell upon them which saw them, we're in that, right? And now this is the fear: not the fear that we're gonna jump up and do something to them, but the fear that Christ is gonna come.
 
 *[[30:28](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1828s)]* **In The News: A news report on signs posted near a kosher market in Los Angeles: "The signs sparked fear for some of the community because they may have a connection to their horrific attack at the market in Jersey City last week"** — Stop, stop. It's ridiculous. The translation of Yahawashi is coming is Jesus is coming. That's posted everywhere. Listen, the shooters were Muslim, all right? They were not Israelites. So stop the lies. Stop it, just stop it.
 
-*[[33:07](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1987s)]* **In The News: The same report, closing: "sadly part of a steady drumbeat of hate that we've seen in America"** — They did a smorgasbord: let's put it all together and see what's gonna stick. That's what they do.
+*[[33:09](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=1989s)]* **In The News: The same report, closing: "sadly part of a steady drumbeat of hate that we've seen in America"** — They did a smorgasbord: let's put it all together and see what's gonna stick. That's what they do.
 
-*[[33:54](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2034s)]* Back to business. You'll see all of this effort that's coming up now, that shows you that we are the people of God. Why would you go through all this manufacturing, making up, just trying to formulate and manufacture, quote unquote, so-called evidence? You're trying to come up with all of that. If we're nothing, why go through all of this?
+*[[33:46](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2026s)]* Back to business. You'll see all of this effort that's coming up now, that shows you that we are the people of God. Why would you go through all this manufacturing, making up, just trying to formulate and manufacture, quote unquote, so-called evidence? You're trying to come up with all of that. If we're nothing, why go through all of this?
 
 <div class="reading">
 
-Reading from "Get back to business hating Jews: Jersey City school official bashes Jews on Facebook"  *[[34:41](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2081s)]*
+Reading from "Get back to business hating Jews: Jersey City school official bashes Jews on Facebook"  *[[34:56](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2096s)]*
 
 > Get back to business hating Jews: Jersey City school official bashes Jews on Facebook
 
@@ -163,7 +163,7 @@ Reading from "Get back to business hating Jews: Jersey City school official bash
 
 <div class="reading">
 
-Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2391s)]*
+Reading from "Are Israelis racist?", viewzone.com  *[[40:38](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2438s)]*
 
 > we are divine gods on this planet. We are as different from the inferior races as they are from insects
 
@@ -216,9 +216,9 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 </div>
 
 
-*[[49:58](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2998s)]* Watch them try to take this website down. Wow, we're the bad guys. We are the bad guys. Well, alrighty then. We're the murderers, the lies, the deceit. Wow, that's us. Let's go back to Revelation 11:11.
+*[[50:01](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3001s)]* Watch them try to take this website down. Wow, we're the bad guys. We are the bad guys. Well, alrighty then. We're the murderers, the lies, the deceit. Wow, that's us. Let's go back to Revelation 11:11.
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[49:58](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=2998s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[50:51](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3051s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -233,9 +233,9 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - and their enemies beheld them: This is our deliverance.
 
 
-*[[51:04](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3064s)]* Let's read that in Hosea 1:11; that's what the article has said earlier that we read. Hosea chapter 1 verse 11 talks about what the church is called the rapture.
+*[[51:38](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3098s)]* Let's read that in Hosea 1:11; that's what the article has said earlier that we read. Hosea chapter 1 verse 11 talks about what the church is called the rapture.
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[51:59](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3119s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[52:42](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3162s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -244,9 +244,9 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - Ye are not my people, there it shall be said unto them, Ye are the sons of the living God: So that's evidence that the real Israel's will lose their identity and gain it back in the last days. Where did that apply to the so-called Jews? No way. No way. That fits us.
 
 
-*[[53:44](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3224s)]* Ye shall be hated by all nations for my name's sake, right? Notice, nobody cares what's in the Quran. No one cares. You see all the nonsense in the Talmud filth we just got to read, no big deal, but we read things out of the Bible, all of a sudden it's an issue. Brothers and sisters, welcome to the truth. Welcome to the truth. This is what we are fighting right now.
+*[[53:42](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3222s)]* Ye shall be hated by all nations for my name's sake, right? Notice, nobody cares what's in the Quran. No one cares. You see all the nonsense in the Talmud filth we just got to read, no big deal, but we read things out of the Bible, all of a sudden it's an issue. Brothers and sisters, welcome to the truth. Welcome to the truth. This is what we are fighting right now.
 
-**[Hosea 1:11](/bible/hosea/1#v11)**  *[[53:44](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3224s)]*
+**[Hosea 1:11](/bible/hosea/1#v11)**  *[[54:27](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3267s)]*
 
 > <sup>[11](/bible/hosea/1#v11)</sup> Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
@@ -255,14 +255,14 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - and they shall come up out of the land: So the deliverance is only for Judah and Israel, the two kingdom. It's not for Baptists or Catholics or Mormons or Muslims; it's for the Israelites, Judah and Israel.
 
 
-**[Matthew 24:31](/bible/matthew/24#v31)**  *[[54:44](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3284s)]*
+**[Matthew 24:31](/bible/matthew/24#v31)**  *[[55:01](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3301s)]*
 
 > <sup>[31](/bible/matthew/24#v31)</sup> And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.
 
 - and they shall gather together his elect from the four winds: So this is the great deliverance that's gonna come.
 
 
-**[Ezekiel 28:25](/bible/ezekiel/28#v25)**  *[[54:44](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3284s)]*
+**[Ezekiel 28:25](/bible/ezekiel/28#v25)**  *[[55:37](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3337s)]*
 
 > <sup>[25](/bible/ezekiel/28#v25)</sup> Thus saith the Lord God; When I shall have gathered the house of Israel from the people among whom they are scattered, and shall be sanctified in them in the sight of the heathen, then shall they dwell in their land that I have given to my servant Jacob.
 
@@ -271,7 +271,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - then shall they dwell in their land that I have given to my servant Jacob: So it's telling you that prior to us going to the land, we would be delivered from among the heathen, when we are scattered. So that's what's going to happen here.
 
 
-**[Wisdom of Solomon 5:1-2](/bible/wisdom-of-solomon/5#v1)**  *[[55:49](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3349s)]*
+**[Wisdom of Solomon 5:1-2](/bible/wisdom-of-solomon/5#v1)**  *[[56:26](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3386s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -301,7 +301,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - and the remnant were affrighted: Those that are delivered were affrighted.
 
 
-**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[58:05](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3485s)]*
+**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[58:27](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3507s)]*
 
 > <sup>[5](/bible/psalms/91#v5)</sup> Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;
 
@@ -322,14 +322,14 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 > <sup>[8](/bible/psalms/91#v8)</sup> Only with thine eyes shalt thou behold and see the reward of the wicked.
 
 
-**[Revelation 11:13](/bible/revelation/11#v13)**  *[[59:45](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3585s)]*
+**[Revelation 11:13](/bible/revelation/11#v13)**  *[[59:34](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3574s)]*
 
 > <sup>[13](/bible/revelation/11#v13)</sup> And the same hour was there a great earthquake, and the tenth part of the city fell, and in the earthquake were slain of men seven thousand: and the remnant were affrighted, and gave glory to the God of heaven.
 
 - And the same hour: You know what people often ask; they say, well, when is it gonna happen? There's gonna be seven years of tribulation, and then it's gonna be destruction, and then Jesus comes after that. No, no. The operative words we want in verse 13, it says and the same hour. Y'all see that? The same hour as our deliverance is the same hour as the destruction. Watch this: Matthew 24 again. This time we're gonna start at verse above it, from verse 29 to 31, the same time it's going to happen.
 
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[59:45](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3585s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[1:00:16](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3616s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -350,7 +350,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - and they shall gather together his elect from the four winds: So when are we going to be delivered? When? During the midst of the powers of heaven being shaken, during the midst of war, when Christ returns. Is there more evidence for that?
 
 
-**[2 Esdras 13:29-38](/bible/2-esdras/13#v29)**  *[[1:01:20](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3680s)]*
+**[2 Esdras 13:29-38](/bible/2-esdras/13#v29)**  *[[1:02:01](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3721s)]*
 
 > <sup>[29](/bible/2-esdras/13#v29)</sup> Behold, the days come, when the most High will begin to deliver them that are upon the earth.
 
@@ -389,7 +389,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 > <sup>[38](/bible/2-esdras/13#v38)</sup> And shall lay before them their evil thoughts, and the torments wherewith they shall begin to be tormented, which are like unto a flame: and he shall destroy them without labour by the law which is like unto fire.
 
 
-**[Revelation 11:13-17](/bible/revelation/11#v13)**  *[[1:04:31](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3871s)]*
+**[Revelation 11:13-17](/bible/revelation/11#v13)**  *[[1:05:05](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3905s)]*
 
   Precepts:
   - **[Revelation 18:8](/bible/revelation/18#v8)**
@@ -418,7 +418,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 > <sup>[17](/bible/revelation/11#v17)</sup> Saying, We give thee thanks, O Lord God Almighty, which art, and wast, and art to come; because thou hast taken to thee thy great power, and hast reigned.
 
 
-**[Revelation 11:18](/bible/revelation/11#v18)**  *[[1:06:10](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=3970s)]*
+**[Revelation 11:18](/bible/revelation/11#v18)**  *[[1:06:54](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=4014s)]*
 
 > <sup>[18](/bible/revelation/11#v18)</sup> And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.
 
@@ -431,7 +431,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - and shouldest destroy them which destroy the earth: Christ is going to destroy them which destroy the earth.
 
 
-**[Daniel 7:22](/bible/daniel/7#v22)**  *[[1:07:48](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=4068s)]*
+**[Daniel 7:22](/bible/daniel/7#v22)**  *[[1:08:32](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=4112s)]*
 
 > <sup>[22](/bible/daniel/7#v22)</sup> Until the Ancient of days came, and judgment was given to the saints of the most High; and the time came that the saints possessed the kingdom.
 
@@ -440,7 +440,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 - and the time came that the saints possessed the kingdom: Y'all see that? So what is the judgment? He's gonna give us power. That's the judgment he's gonna give us. He's gonna get rid of these little raggedy bodies we got, this little short statues we all got. You ain't gonna be short no more, don't worry. My teeths gonna be straight too, don't worry. We're gonna be as gods. I love that verse.
 
 
-**[Revelation 11:18-19](/bible/revelation/11#v18)**  *[[1:09:19](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=4159s)]*
+**[Revelation 11:18-19](/bible/revelation/11#v18)**  *[[1:09:51](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=4191s)]*
 
 > <sup>[18](/bible/revelation/11#v18)</sup> And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.
 
@@ -455,7 +455,7 @@ Reading from "Are Israelis racist?", viewzone.com  *[[39:51](https://www.youtube
 
 ## In Closing
 
-*[[1:10:09](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=4209s)]* So Israel, you know, we got to do: hold the line. Israel, hold the line. Sisters, can you hold the line? Brothers, can you hold the line? We better hold the line, because we are at the end of all things.
+*[[1:10:51](https://www.youtube.com/watch?v=FMMiNm4MHhE&t=4251s)]* So Israel, you know, we got to do: hold the line. Israel, hold the line. Sisters, can you hold the line? Brothers, can you hold the line? We better hold the line, because we are at the end of all things.
 
 ---
 

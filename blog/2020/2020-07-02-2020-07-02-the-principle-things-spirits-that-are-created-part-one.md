@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 
 ## Introduction
 
-*[[0:37](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=37s)]* Sabbath to y'all brothers and sisters who are watching. Sabbath to you haters who doing nothing with your lives, happy Sabbath to you as well. Today's class is entitled the principal things and spirits that are created. That's today's class. I'm gonna touch on a number of things. I want to cover a whole bunch of things; hopefully I'll be able to do that.
+*[[1:28](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=88s)]* Sabbath to y'all brothers and sisters who are watching. Sabbath to you haters who doing nothing with your lives, happy Sabbath to you as well. Today's class is entitled the principal things and spirits that are created. That's today's class. I'm gonna touch on a number of things. I want to cover a whole bunch of things; hopefully I'll be able to do that.
 
 ## Scriptures Opened
 
-**[Sirach 39:15-16](/bible/sirach/39#v15)**  *[[2:42](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=162s)]*
+**[Sirach 39:15-16](/bible/sirach/39#v15)**  *[[2:53](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=173s)]*
 
 > <sup>[15](/bible/sirach/39#v15)</sup> Magnify his name, and shew forth his praise with the songs of your lips, and with harps, and in praising him ye shall say after this manner:
 >
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - and whatsoever he commandeth shall be accomplished in due season: It will be done in its due season, when the Lord wants it to, including our deliverance.
 
 
-**[Psalms 33:2-7](/bible/psalms/33#v2)**  *[[3:31](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=211s)]*
+**[Psalms 33:2-7](/bible/psalms/33#v2)**  *[[3:57](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=237s)]*
 
 > <sup>[2](/bible/psalms/33#v2)</sup> Praise the Lord with harp: sing unto him with the psaltery and an instrument of ten strings.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - he layeth up the depth in storehouses: He keeps the water in one place. That's why you go to the beach, the water will go over the sand and go right back where it belongs. The Lord has it that way. He controls that.
 
 
-**[Sirach 39:17-21](/bible/sirach/39#v17)**  *[[5:54](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=354s)]*
+**[Sirach 39:17-21](/bible/sirach/39#v17)**  *[[6:02](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=362s)]*
 
 > <sup>[17](/bible/sirach/39#v17)</sup> And none may say, What is this? wherefore is that? for at time convenient they shall all be sought out: at his commandment the waters stood as an heap, and at the words of his mouth the receptacles of waters.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - for he hath made all things for their uses: The Lord made everything.
 
 
-**[Psalms 33:8-14](/bible/psalms/33#v8)**  *[[6:33](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=393s)]*
+**[Psalms 33:8-14](/bible/psalms/33#v8)**  *[[7:23](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=443s)]*
 
 > <sup>[8](/bible/psalms/33#v8)</sup> Let all the earth fear the Lord: let all the inhabitants of the world stand in awe of him.
 >
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - From the place of his habitation he looketh upon all the inhabitants of the earth: He sees what's going on.
 
 
-**[Sirach 39:18-24](/bible/sirach/39#v18)**  *[[11:44](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=704s)]*
+**[Sirach 39:18-24](/bible/sirach/39#v18)**  *[[12:17](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=737s)]*
 
 > <sup>[18](/bible/sirach/39#v18)</sup> At his commandment is done whatsoever pleaseth him; and none can hinder, when he will save.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - so are they stumblingblocks unto the wicked: The words of God are plain to them to understand, and the words are confusing to those who are wicked as hell.
 
 
-**[Sirach 39:26](/bible/sirach/39#v26)**  *[[16:50](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1010s)]*
+**[Sirach 39:26](/bible/sirach/39#v26)**  *[[17:03](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1023s)]*
 
 > <sup>[26](/bible/sirach/39#v26)</sup> The principal things for the whole use of man’s life are water, fire, iron, and salt, flour of wheat, honey, milk, and the blood of the grape, and oil, and clothing.
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - The principal things for the whole use of man's life: People are running around, just grab what they can. My wife is doing it: she goes from one supermarket to the next. She goes to Walmart, she goes to Kmart, she goes to Target, just to grab these essential things listed here. So even in this plague the Lord is showing to us that these things are very important to man's life. They are principal things of man's life.
 
 
-**[Sirach 29:21](/bible/sirach/29#v21)**  *[[18:26](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1106s)]*
+**[Sirach 29:21](/bible/sirach/29#v21)**  *[[18:56](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1136s)]*
 
 > <sup>[21](/bible/sirach/29#v21)</sup> The chief thing for life is water, and bread, and clothing, and an house to cover shame.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - and an house to cover shame: Many people are getting unemployment, relying on a stimulus check to keep that roof over their head, to cover shame, because these things are very essential to have. So these things are proving, even during a pandemic, to be very much essential to man's life on this earth, physically.
 
 
-**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[19:17](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1157s)]*
+**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[20:01](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1201s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
@@ -199,9 +199,9 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - and keep his commandments: for this is the whole duty of man: This is the whole duty of man. That's man's primary existence, to fear God and keep his commandments. These things will be given to you, even in the midst of a pandemic. No, I'm not gonna go that route like the Christian Church does. I'm gonna explain to how those things will be added to you.
 
 
-*[[20:56](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1256s)]* This class is dedicated to all the conspiracy theorists. This is dedicated to you.
+*[[21:04](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1264s)]* This class is dedicated to all the conspiracy theorists. This is dedicated to you.
 
-**[Deuteronomy 30:1-15](/bible/deuteronomy/30#v1)**  *[[20:56](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1256s)]*
+**[Deuteronomy 30:1-15](/bible/deuteronomy/30#v1)**  *[[21:21](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1281s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - See, I have set before thee this day life and good, and death and evil: You want to have learn that from God? Yeah, okay. He went and learned from the devil.
 
 
-**[Psalms 131:1](/bible/psalms/131#v1)**  *[[30:41](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1841s)]*
+**[Psalms 131:1](/bible/psalms/131#v1)**  *[[30:59](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=1859s)]*
 
 > <sup>[1](/bible/psalms/131#v1)</sup> Lord, my heart is not haughty, nor mine eyes lofty: neither do I exercise myself in great matters, or in things too high for me.
 
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - or in things too high for me: But what can you do about it? They poison the water: what you gonna do about it? They're gonna put chips in us: what is your plan of action when they put the chips in, if they try to? What do you have set in place for your people to escape such an ordeal? Do you have a place of shelter? Did you purchase land where we can all escape to and hide when they try to chip us? Do you have these things set in place to do that? What is your plan? What is your alternatives? Do you have a pantry, or stockage of produce and non-perishables, a storehouse we can go to, to avoid this chipping? Do you have an alternative phone we can use, since the 4G is dangerous?
 
 
-**[Sirach 3:19-25](/bible/sirach/3#v19)**  *[[34:41](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2081s)]*
+**[Sirach 3:19-25](/bible/sirach/3#v19)**  *[[35:22](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2122s)]*
 
 > <sup>[19](/bible/sirach/3#v19)</sup> Many are in high place, and of renown: but mysteries are revealed unto the meek.
 
@@ -332,7 +332,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - profess not the knowledge therefore that thou hast not: Don't speak on things that you don't know. Don't speak on things that you do not understand.
 
 
-**[Sirach 5:10](/bible/sirach/5#v10)**  *[[42:37](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2557s)]*
+**[Sirach 5:10](/bible/sirach/5#v10)**  *[[43:14](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2594s)]*
 
 > <sup>[10](/bible/sirach/5#v10)</sup> Be stedfast in thy understanding; and let thy word be the same.
 
@@ -350,7 +350,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - Be not ignorant of any thing in a great matter or a small: Not what you can speculate, not what you assume or what someone else assumes, with spooky music in the background, in a dark background. You gotta focus on things the Lord command you to do. Stop watching Ghostbusters so much.
 
 
-**[Psalms 138:2](/bible/psalms/138#v2)**  *[[45:12](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2712s)]*
+**[Psalms 138:2](/bible/psalms/138#v2)**  *[[45:37](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2737s)]*
 
 > <sup>[2](/bible/psalms/138#v2)</sup> I will worship toward thy holy temple, and praise thy name for thy lovingkindness and for thy truth: for thou hast magnified thy word above all thy name.
 
@@ -361,9 +361,9 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "heaven-hell", "purpose", "t
 - for thou hast magnified thy word above all thy name: You gather together, you keep the commandments as a nation, love a neighbor as yourself, you love him as yourself: you're giving glory to his name, because he gave his commandments to you. So you really are a walking, living embodiment, a representation of God. So our actions make his name look good or make his name look bad. It's that simple.
 
 
-*[[46:48](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2808s)]* The name isn't always mean his literal name. He already said to Moses: I am that I am. I just am, I exist. That's what he's saying. He gave his status, it's his power. I am that I am. Yahawah is a title. But y'all insist upon names. At the end of the day it's all titles, despite what you believe. They don't push no commandments.
+*[[47:27](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2847s)]* The name isn't always mean his literal name. He already said to Moses: I am that I am. I just am, I exist. That's what he's saying. He gave his status, it's his power. I am that I am. Yahawah is a title. But y'all insist upon names. At the end of the day it's all titles, despite what you believe. They don't push no commandments.
 
-**[Isaiah 42:21](/bible/isaiah/42#v21)**  *[[48:30](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2910s)]*
+**[Isaiah 42:21](/bible/isaiah/42#v21)**  *[[48:52](https://www.youtube.com/watch?v=ZyUvI7L5Zus&t=2932s)]*
 
 > <sup>[21](/bible/isaiah/42#v21)</sup> The Lord is well pleased for his righteousness’ sake; he will magnify the law, and make it honourable.
 

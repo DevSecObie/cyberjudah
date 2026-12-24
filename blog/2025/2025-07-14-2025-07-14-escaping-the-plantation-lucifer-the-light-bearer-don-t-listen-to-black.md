@@ -18,18 +18,18 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
 
 ## Introduction
 
-*[[14:17](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=857s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Gedaliah with Captain Josiah, Officer John and other officers, on Lucifer the light bearer and don't listen to black women. The righteous rant answers a Christian podcaster who says Isaiah 60 was fulfilled in Ezra 2. Lucifer in Isaiah 14 is not a fallen angel but the golden city, Babylon the Great, the so-called white man's United States of America. Then the class turns to the unrepentant women in the world who prophesy out of their own heart, and the fathers and leaders sisters need.
+*[[14:28](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=868s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Gedaliah with Captain Josiah, Officer John and other officers, on Lucifer the light bearer and don't listen to black women. The righteous rant answers a Christian podcaster who says Isaiah 60 was fulfilled in Ezra 2. Lucifer in Isaiah 14 is not a fallen angel but the golden city, Babylon the Great, the so-called white man's United States of America. Then the class turns to the unrepentant women in the world who prophesy out of their own heart, and the fathers and leaders sisters need.
 
 ## Scriptures Opened
 
-**[Psalms 71:2](/bible/psalms/71#v2)**  *[[16:24](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=984s)]*
+**[Psalms 71:2](/bible/psalms/71#v2)**  *[[16:28](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=988s)]*
 
 > <sup>[2](/bible/psalms/71#v2)</sup> Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.
 
 - We ask the Lord to deliver us in his righteousness and cause us to escape. Escape what? The plantation.
 
 
-**[Isaiah 60:10](/bible/isaiah/60#v10)**  *[[20:34](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1234s)]*
+**[Isaiah 60:10](/bible/isaiah/60#v10)**  *[[20:43](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1243s)]*
 
 > <sup>[10](/bible/isaiah/60#v10)</sup> And the sons of strangers shall build up thy walls, and their kings shall minister unto thee: for in my wrath I smote thee, but in my favour have I had mercy on thee.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Therefore thy gates shall be open continually; they shall not be shut day nor night; that men may bring unto thee the forces of the Gentiles, and that their kings may be brought.
 
 
-**[Ezra 2:64](/bible/ezra/2#v64)**  *[[22:40](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1360s)]*
+**[Ezra 2:64](/bible/ezra/2#v64)**  *[[23:16](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1396s)]*
 
 > <sup>[64](/bible/ezra/2#v64)</sup> The whole congregation together was forty and two thousand three hundred and threescore,
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Beside their servants and their maids, of whom there were seven thousand three hundred thirty and seven: and there were among them two hundred singing men and singing women.
 
 
-**[2 Kings 24:11](/bible/2-kings/24#v11)**  *[[24:19](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1459s)]*
+**[2 Kings 24:11](/bible/2-kings/24#v11)**  *[[24:27](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1467s)]*
 
 > <sup>[11](/bible/2-kings/24#v11)</sup> And Nebuchadnezzar king of Babylon came against the city, and his servants did besiege it.
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And he carried away all Jerusalem, and all the princes, and all the mighty men of valour, even ten thousand captives, and all the craftsmen and smiths: none remained, save the poorest sort of the people of the land.
 
 
-**[Ezra 1:1](/bible/ezra/1#v1)**  *[[26:41](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1601s)]*
+**[Ezra 1:1](/bible/ezra/1#v1)**  *[[26:50](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1610s)]*
 
 > <sup>[1](/bible/ezra/1#v1)</sup> Now in the first year of Cyrus king of Persia, that the word of the Lord by the mouth of Jeremiah might be fulfilled, the Lord stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,
 
@@ -93,14 +93,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Then rose up the chief of the fathers of Judah and Benjamin, and the priests, and the Levites, with all them whose spirit God had raised, to go up to build the house of the Lord which is in Jerusalem.
 
 
-**[Ezra 2:1](/bible/ezra/2#v1)**  *[[31:41](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1901s)]*
+**[Ezra 2:1](/bible/ezra/2#v1)**  *[[31:45](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1905s)]*
 
 > <sup>[1](/bible/ezra/2#v1)</sup> Now these are the children of the province that went up out of the captivity, of those which had been carried away, whom Nebuchadnezzar the king of Babylon had carried away unto Babylon, and came again unto Jerusalem and Judah, every one unto his city;
 
 - Everyone unto his city: the children of the captivity came again to Jerusalem and Judah, with their servants and their sons and daughters.
 
 
-**[Ezra 4:1](/bible/ezra/4#v1)**  *[[32:30](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1950s)]*
+**[Ezra 4:1](/bible/ezra/4#v1)**  *[[33:06](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=1986s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 
@@ -117,14 +117,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     But Zerubbabel, and Jeshua, and the rest of the chief of the fathers of Israel, said unto them, Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the Lord God of Israel, as king Cyrus the king of Persia hath commanded us.
 
 
-**[Isaiah 60:12](/bible/isaiah/60#v12)**  *[[36:39](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2199s)]*
+**[Isaiah 60:12](/bible/isaiah/60#v12)**  *[[36:56](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2216s)]*
 
 > <sup>[12](/bible/isaiah/60#v12)</sup> For the nation and kingdom that will not serve thee shall perish; yea, those nations shall be utterly wasted.
 
 - An officer: the nation and kingdom that will not serve thee shall perish. So would Cyrus perish? It don't make sense.
 
 
-**[Ezra 4:4](/bible/ezra/4#v4)**  *[[37:21](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2241s)]*
+**[Ezra 4:4](/bible/ezra/4#v4)**  *[[37:26](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2246s)]*
 
 > <sup>[4](/bible/ezra/4#v4)</sup> Then the people of the land weakened the hands of the people of Judah, and troubled them in building,
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And hired counsellors against them, to frustrate their purpose, all the days of Cyrus king of Persia, even until the reign of Darius king of Persia.
 
 
-**[Isaiah 60:1](/bible/isaiah/60#v1)**  *[[38:05](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2285s)]*
+**[Isaiah 60:1](/bible/isaiah/60#v1)**  *[[38:42](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2322s)]*
 
 > <sup>[1](/bible/isaiah/60#v1)</sup> Arise, shine; for thy light is come, and the glory of the Lord is risen upon thee.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Who are these that fly as a cloud, and as the doves to their windows?
 
 
-**[Hosea 1:9](/bible/hosea/1#v9)**  *[[40:07](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2407s)]*
+**[Hosea 1:9](/bible/hosea/1#v9)**  *[[40:40](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2440s)]*
 
 > <sup>[9](/bible/hosea/1#v9)</sup> Then said God, Call his name Lo–ammi: for ye are not my people, and I will not be your God.
 
@@ -179,14 +179,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
 
-**[Isaiah 60:21](/bible/isaiah/60#v21)**  *[[42:40](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2560s)]*
+**[Isaiah 60:21](/bible/isaiah/60#v21)**  *[[42:48](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2568s)]*
 
 > <sup>[21](/bible/isaiah/60#v21)</sup> Thy people also shall be all righteous: they shall inherit the land for ever, the branch of my planting, the work of my hands, that I may be glorified.
 
 - Thy people shall be all righteous and inherit the land for ever: but we went into captivity under the Greeks, then Rome, and we're in captivity till this day. Isaiah 60 is not the partial kingdom of Ezra's time.
 
 
-**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[43:25](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2605s)]*
+**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[44:05](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2645s)]*
 
 > <sup>[10](/bible/nehemiah/2#v10)</sup> When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     So I came to Jerusalem, and was there three days.
 
 
-**[Nehemiah 9:1](/bible/nehemiah/9#v1)**  *[[44:08](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2648s)]*
+**[Nehemiah 9:1](/bible/nehemiah/9#v1)**  *[[44:42](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2682s)]*
 
 > <sup>[1](/bible/nehemiah/9#v1)</sup> Now in the twenty and fourth day of this month the children of Israel were assembled with fasting, and with sackclothes, and earth upon them.
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.
 
 
-**[Daniel 9:24](/bible/daniel/9#v24)**  *[[45:33](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2733s)]*
+**[Daniel 9:24](/bible/daniel/9#v24)**  *[[45:51](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2751s)]*
 
 > <sup>[24](/bible/daniel/9#v24)</sup> Seventy weeks are determined upon thy people and upon thy holy city, to finish the transgression, and to make an end of sins, and to make reconciliation for iniquity, and to bring in everlasting righteousness, and to seal up the vision and prophecy, and to anoint the most Holy.
 
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times.
 
 
-**[1 Esdras 5:72](/bible/1-esdras/5#v72)**  *[[47:39](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2859s)]*
+**[1 Esdras 5:72](/bible/1-esdras/5#v72)**  *[[48:07](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=2887s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And by their secret plots, and popular persuasions and commotions, they hindered the finishing of the building all the time that king Cyrus lived: so they were hindered from building for the space of two years, until the reign of Darius.
 
 
-**[Revelation 13:9](/bible/revelation/13#v9)**  *[[50:24](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3024s)]*
+**[Revelation 13:9](/bible/revelation/13#v9)**  *[[50:49](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3049s)]*
 
 > <sup>[9](/bible/revelation/13#v9)</sup> If any man have an ear, let him hear.
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
 
-**[Revelation 2:25](/bible/revelation/2#v25)**  *[[51:03](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3063s)]*
+**[Revelation 2:25](/bible/revelation/2#v25)**  *[[51:46](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3106s)]*
 
 > <sup>[25](/bible/revelation/2#v25)</sup> But that which ye have already hold fast till I come.
 
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
 - Shout out to the sons of thunder: we are fishing for the twelve tribes now, teaching in the streets and traveling the world. After the last fish, he sends for many hunters, to hunt them out of the holes of the rocks. When you hunt something you're going to kill it. The podcaster also says Isaiah 60:10 was Ezra's time but 60:11 is the millennial reign, yet verse 11 starts with therefore.
 
 
-**[Revelation 21:12](/bible/revelation/21#v12)**  *[[59:19](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3559s)]*
+**[Revelation 21:12](/bible/revelation/21#v12)**  *[[1:00:02](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3602s)]*
 
 > <sup>[12](/bible/revelation/21#v12)</sup> And had a wall great and high, and had twelve gates, and at the gates twelve angels, and names written thereon, which are the names of the twelve tribes of the children of Israel:
 
@@ -313,14 +313,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And they shall bring the glory and honour of the nations into it.
 
 
-**[1 John 3:2](/bible/1-john/3#v2)**  *[[1:01:37](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3697s)]*
+**[1 John 3:2](/bible/1-john/3#v2)**  *[[1:01:54](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3714s)]*
 
 > <sup>[2](/bible/1-john/3#v2)</sup> Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is.
 
 - An officer: when he shall appear we shall be like him, with the same power, to raise the same vengeance upon the heathen. Part of your problem is y'all don't think y'all the Israelites.
 
 
-**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[1:04:27](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3867s)]*
+**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[1:04:34](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3874s)]*
 
 > <sup>[12](/bible/isaiah/14#v12)</sup> How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!
 
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
 
-**[Isaiah 13:19](/bible/isaiah/13#v19)**  *[[1:05:05](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3905s)]*
+**[Isaiah 13:19](/bible/isaiah/13#v19)**  *[[1:05:35](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=3935s)]*
 
 > <sup>[19](/bible/isaiah/13#v19)</sup> And Babylon, the glory of kingdoms, the beauty of the Chaldees’ excellency, shall be as when God overthrew Sodom and Gomorrah.
 
@@ -350,7 +350,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     They come from a far country, from the end of heaven, even the Lord, and the weapons of his indignation, to destroy the whole land.
 
 
-**[Revelation 18:2](/bible/revelation/18#v2)**  *[[1:07:16](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4036s)]*
+**[Revelation 18:2](/bible/revelation/18#v2)**  *[[1:07:59](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4079s)]*
 
 > <sup>[2](/bible/revelation/18#v2)</sup> And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 
@@ -371,14 +371,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And they cast dust on their heads, and cried, weeping and wailing, saying, Alas, alas, that great city, wherein were made rich all that had ships in the sea by reason of her costliness! for in one hour is she made desolate.
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[1:14:16](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4456s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[1:15:03](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4503s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
 - Clips: a man whose grandfather came from Greece was told America's streets were paved with gold, and found them paved with opportunity; a video on why so many people immigrate to the United States. In Africa people say they'd get in your bag to go to America. But they come and take the mark: Muslim women start putting pants on, people come to get the surgery and sex change. Then the president announces the Golden Dome for America, a missile defense shield. Israel has the Iron Dome; America calls theirs the golden dome. How did the missiles get through the golden city? The Most High.
 
 
-**[Revelation 18:12](/bible/revelation/18#v12)**  *[[1:15:02](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4502s)]*
+**[Revelation 18:12](/bible/revelation/18#v12)**  *[[1:15:54](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4554s)]*
 
 > <sup>[12](/bible/revelation/18#v12)</sup> The merchandise of gold, and silver, and precious stones, and of pearls, and fine linen, and purple, and silk, and scarlet, and all thyine wood, and all manner vessels of ivory, and all manner vessels of most precious wood, and of brass, and iron, and marble,
 
@@ -391,7 +391,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And cinnamon, and odours, and ointments, and frankincense, and wine, and oil, and fine flour, and wheat, and beasts, and sheep, and horses, and chariots, and slaves, and souls of men.
 
 
-**[Habakkuk 2:5](/bible/habakkuk/2#v5)**  *[[1:16:28](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4588s)]*
+**[Habakkuk 2:5](/bible/habakkuk/2#v5)**  *[[1:17:16](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4636s)]*
 
 > <sup>[5](/bible/habakkuk/2#v5)</sup> Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:
 
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth that which is not his! how long? and to him that ladeth himself with thick clay!
 
 
-**[Daniel 2:41](/bible/daniel/2#v41)**  *[[1:18:22](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4702s)]*
+**[Daniel 2:41](/bible/daniel/2#v41)**  *[[1:18:56](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4736s)]*
 
 > <sup>[41](/bible/daniel/2#v41)</sup> And whereas thou sawest the feet and toes, part of potters’ clay, and part of iron, the kingdom shall be divided; but there shall be in it of the strength of the iron, forasmuch as thou sawest the iron mixed with miry clay.
 
@@ -421,14 +421,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And whereas thou sawest iron mixed with miry clay, they shall mingle themselves with the seed of men: but they shall not cleave one to another, even as iron is not mixed with clay.
 
 
-**[Isaiah 14:11](/bible/isaiah/14#v11)**  *[[1:22:32](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4952s)]*
+**[Isaiah 14:11](/bible/isaiah/14#v11)**  *[[1:23:13](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=4993s)]*
 
 > <sup>[11](/bible/isaiah/14#v11)</sup> Thy pomp is brought down to the grave, and the noise of thy viols: the worm is spread under thee, and the worms cover thee.
 
 - Thy pomp is brought down to the grave. Lucifer is not a spiritual demon: it's the so-called white man in the United States of America. Clips of "America first" and of the president pushing Zelensky of Ukraine, telling him you didn't have our military equipment: that's the pomp. The noise of thy viols: when America is brought down you'll never hear the national anthem again.
 
 
-**[Daniel 2:37](/bible/daniel/2#v37)**  *[[1:25:30](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5130s)]*
+**[Daniel 2:37](/bible/daniel/2#v37)**  *[[1:26:07](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5167s)]*
 
 > <sup>[37](/bible/daniel/2#v37)</sup> Thou, O king, art a king of kings: for the God of heaven hath given thee a kingdom, power, and strength, and glory.
 
@@ -441,7 +441,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And wheresoever the children of men dwell, the beasts of the field and the fowls of the heaven hath he given into thine hand, and hath made thee ruler over them all. Thou art this head of gold.
 
 
-**[Revelation 18:22](/bible/revelation/18#v22)**  *[[1:29:12](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5352s)]*
+**[Revelation 18:22](/bible/revelation/18#v22)**  *[[1:29:37](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5377s)]*
 
 > <sup>[22](/bible/revelation/18#v22)</sup> And the voice of harpers, and musicians, and of pipers, and trumpeters, shall be heard no more at all in thee; and no craftsman, of whatsoever craft he be, shall be found any more in thee; and the sound of a millstone shall be heard no more at all in thee;
 
@@ -454,7 +454,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And the light of a candle shall shine no more at all in thee; and the voice of the bridegroom and of the bride shall be heard no more at all in thee: for thy merchants were the great men of the earth; for by thy sorceries were all nations deceived.
 
 
-**[Psalms 137:1](/bible/psalms/137#v1)**  *[[1:31:28](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5488s)]*
+**[Psalms 137:1](/bible/psalms/137#v1)**  *[[1:32:09](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5529s)]*
 
 > <sup>[1](/bible/psalms/137#v1)</sup> By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.
 
@@ -475,7 +475,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     How shall we sing the Lord’s song in a strange land?
 
 
-**[Daniel 3:4](/bible/daniel/3#v4)**  *[[1:36:49](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5809s)]*
+**[Daniel 3:4](/bible/daniel/3#v4)**  *[[1:37:15](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=5835s)]*
 
 > <sup>[4](/bible/daniel/3#v4)</sup> Then an herald cried aloud, To you it is commanded, O people, nations, and languages,
 
@@ -496,7 +496,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Therefore at that time, when all the people heard the sound of the cornet, flute, harp, sackbut, psaltery, and all kinds of musick, all the people, the nations, and the languages, fell down and worshipped the golden image that Nebuchadnezzar the king had set up.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:40:55](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6055s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:41:45](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6105s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient fasts, or to profess himself at all to be a Jew.
 
@@ -513,7 +513,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And whoso would not conform themselves to the manners of the Gentiles should be put to death. Then might a man have seen the present misery.
 
 
-**[Matthew 6:9](/bible/matthew/6#v9)**  *[[1:43:22](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6202s)]*
+**[Matthew 6:9](/bible/matthew/6#v9)**  *[[1:44:04](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6244s)]*
 
 > <sup>[9](/bible/matthew/6#v9)</sup> After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.
 
@@ -526,7 +526,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Thy kingdom come. Thy will be done in earth, as it is in heaven.
 
 
-**[2 Maccabees 4:13](/bible/2-maccabees/4#v13)**  *[[1:44:08](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6248s)]*
+**[2 Maccabees 4:13](/bible/2-maccabees/4#v13)**  *[[1:45:06](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6306s)]*
 
 > <sup>[13](/bible/2-maccabees/4#v13)</sup> Now such was the height of Greek fashions, and increase of heathenish manners, through the exceeding profaneness of Jason, that ungodly wretch, and no high priest;
 
@@ -543,28 +543,28 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     By reason whereof sore calamity came upon them: for they had them to be their enemies and avengers, whose custom they followed so earnestly, and unto whom they desired to be like in all things.
 
 
-**[Nahum 3:1](/bible/nahum/3#v1)**  *[[1:47:37](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6457s)]*
+**[Nahum 3:1](/bible/nahum/3#v1)**  *[[1:48:35](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6515s)]*
 
 > <sup>[1](/bible/nahum/3#v1)</sup> Woe to the bloody city! it is all full of lies and robbery; the prey departeth not;
 
 - Woe to the bloody city, full of lies and robbery; the prey departeth not. If you can't beat them, join them: we say we ain't got no connection to Africa, so let's play sports and get in politics.
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[1:56:16](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=6976s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[1:57:05](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7025s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
 - The worms cover thee: decay. A TikTok video on the age of decadence says empires last about 250 years and the US is right on schedule, from the age of pioneers and the Indian Removal Act of 1830 to affluence after 1945, "especially if you were white," while black folks couldn't sit at the lunch counter, and Black Wall Street was bombed. The white man is saying it's inevitable. Arise and depart, for this is not your rest, because it is polluted. The elites build bunkers; your mama is still fighting for the American dream.
 
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:58:35](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7115s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:59:00](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7140s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
 - Come out from among them and be ye separate, and touch not the unclean thing: and you brothers and sisters in the body playing games, not coming to the feast days, just want a rank.
 
 
-**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[2:01:12](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7272s)]*
+**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[2:02:05](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7325s)]*
 
 > <sup>[1](/bible/lamentations/2#v1)</sup> How hath the Lord covered the daughter of Zion with a cloud in his anger, and cast down from heaven unto the earth the beauty of Israel, and remembered not his footstool in the day of his anger!
 
@@ -577,14 +577,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     The Lord hath swallowed up all the habitations of Jacob, and hath not pitied: he hath thrown down in his wrath the strong holds of the daughter of Judah; he hath brought them down to the ground: he hath polluted the kingdom and the princes thereof.
 
 
-**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[2:02:38](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7358s)]*
+**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[2:03:20](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7400s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
 - Come down and sit in the dust, O virgin daughter of Babylon: there is no throne. Babylon's daughter is Edom, by Psalms 137:7-8.
 
 
-**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[2:09:04](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7744s)]*
+**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[2:09:51](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=7791s)]*
 
 > <sup>[13](/bible/isaiah/14#v13)</sup> For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north:
 
@@ -597,7 +597,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     I will ascend above the heights of the clouds; I will be like the most High.
 
 
-**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[2:13:37](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8017s)]*
+**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[2:14:34](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8074s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -610,7 +610,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Though thou exalt thyself as the eagle, and though thou set thy nest among the stars, thence will I bring thee down, saith the Lord.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:16:28](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8188s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:17:30](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8250s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -623,21 +623,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.
 
 
-**[Ezekiel 28:2](/bible/ezekiel/28#v2)**  *[[2:18:40](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8320s)]*
+**[Ezekiel 28:2](/bible/ezekiel/28#v2)**  *[[2:19:16](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8356s)]*
 
 > <sup>[2](/bible/ezekiel/28#v2)</sup> Son of man, say unto the prince of Tyrus, Thus saith the Lord God; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; yet thou art a man, and not God, though thou set thine heart as the heart of God:
 
 - An officer: thou hast said I am a God, yet thou art a man. Wiser than Daniel: that's why they did space travel.
 
 
-**[Revelation 12:1](/bible/revelation/12#v1)**  *[[2:20:07](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8407s)]*
+**[Revelation 12:1](/bible/revelation/12#v1)**  *[[2:20:26](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8426s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
 - An officer: the woman crowned with twelve stars is Israel (Jeremiah 6:2), the stars he exalts himself above.
 
 
-**[Isaiah 14:15](/bible/isaiah/14#v15)**  *[[2:20:56](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8456s)]*
+**[Isaiah 14:15](/bible/isaiah/14#v15)**  *[[2:21:02](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8462s)]*
 
 > <sup>[15](/bible/isaiah/14#v15)</sup> Yet thou shalt be brought down to hell, to the sides of the pit.
 
@@ -654,21 +654,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     That made the world as a wilderness, and destroyed the cities thereof; that opened not the house of his prisoners?
 
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[2:22:54](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8574s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[2:23:03](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8583s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
 - Israel and Judah were oppressed together, and all that took them captives refused to let them go.
 
 
-**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[2:26:53](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8813s)]*
+**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[2:27:18](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8838s)]*
 
 > <sup>[17](/bible/ezekiel/13#v17)</sup> Likewise, thou son of man, set thy face against the daughters of thy people, which prophesy out of their own heart; and prophesy thou against them,
 
 - Don't listen to black women: not the repentant black women, the unrepentant woman in the world trying to be a counselor, podcaster, pastor or teacher. Even if your wife is out of the spirit, don't listen to her; keep the preeminence, brothers. Set thy face against the daughters of thy people, which prophesy out of their own heart: out of their emotions. At yesterday's marriage seminar Captain Josiah showed how a simple question about the trash turns into two hours of emotion.
 
 
-**[Genesis 3:17](/bible/genesis/3#v17)**  *[[2:28:59](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8939s)]*
+**[Genesis 3:17](/bible/genesis/3#v17)**  *[[2:29:13](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=8953s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 
@@ -685,7 +685,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken: for dust thou art, and unto dust shalt thou return.
 
 
-**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[2:33:27](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9207s)]*
+**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[2:34:20](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9260s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 
@@ -698,7 +698,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     For some are already turned aside after Satan.
 
 
-**[Genesis 2:21](/bible/genesis/2#v21)**  *[[2:36:21](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9381s)]*
+**[Genesis 2:21](/bible/genesis/2#v21)**  *[[2:36:40](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9400s)]*
 
 > <sup>[21](/bible/genesis/2#v21)</sup> And the Lord God caused a deep sleep to fall upon Adam, and he slept: and he took one of his ribs, and closed up the flesh instead thereof;
 
@@ -719,7 +719,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.
 
 
-**[Leviticus 21:7](/bible/leviticus/21#v7)**  *[[2:39:23](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9563s)]*
+**[Leviticus 21:7](/bible/leviticus/21#v7)**  *[[2:40:12](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9612s)]*
 
 > <sup>[7](/bible/leviticus/21#v7)</sup> They shall not take a wife that is a whore, or profane; neither shall they take a woman put away from her husband: for he is holy unto his God.
 
@@ -732,7 +732,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And he shall take a wife in her virginity.
 
 
-**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:42:44](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9764s)]*
+**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:43:31](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9811s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/16#v12)</sup> For it was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things.
 
@@ -745,7 +745,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     He sent his word, and healed them, and delivered them from their destructions.
 
 
-**[Sirach 7:24](/bible/sirach/7#v24)**  *[[2:46:05](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9965s)]*
+**[Sirach 7:24](/bible/sirach/7#v24)**  *[[2:46:34](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=9994s)]*
 
 > <sup>[24](/bible/sirach/7#v24)</sup> Hast thou daughters? have a care of their body, and shew not thyself cheerful toward them.
 
@@ -758,7 +758,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Marry thy daughter, and so shalt thou have performed a weighty matter: but give her to a man of understanding.
 
 
-**[Susanna 1:1](/bible/susanna/1#v1)**  *[[2:49:49](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10189s)]*
+**[Susanna 1:1](/bible/susanna/1#v1)**  *[[2:49:54](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10194s)]*
 
 > <sup>[1](/bible/susanna/1#v1)</sup> There dwelt a man in Babylon, called Joacim:
 
@@ -775,35 +775,35 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Her parents also were righteous, and taught their daughter according to the law of Moses.
 
 
-**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:53:33](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10413s)]*
+**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:54:05](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10445s)]*
 
 > <sup>[23](/bible/sirach/26#v23)</sup> A wicked woman is given as a portion to a wicked man: but a godly woman is given to him that feareth the Lord.
 
 - A woman with a social media platform says she'll never stamp a woman whose only goal is marriage. That's trauma: she speaks from what she saw her mama and her home girls go through, with no godly married women to look up to. A wicked woman is given as a portion to a wicked man, in the body and out: go back door without leadership's blessing and you end up with a … They keep their men secret because they may not be with him next year.
 
 
-**[2 Kings 9:30](/bible/2-kings/9#v30)**  *[[2:56:17](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10577s)]*
+**[2 Kings 9:30](/bible/2-kings/9#v30)**  *[[2:57:15](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10635s)]*
 
 > <sup>[30](/bible/2-kings/9#v30)</sup> And when Jehu was come to Jezreel, Jezebel heard of it; and she painted her face, and tired her head, and looked out at a window.
 
 - It's not a sin for a woman to wear makeup, but Jezebel painted her face to be deceptive. Pounds of makeup, lashes and implants hide imperfections in the spirit. In the truth you embrace your natural hair and skin. Brothers marry modest, shamefaced, respectable women of God. A captain's 15-year-old daughter still wants to hold her daddy's hand: that's protection, and where she learns what a husband should be.
 
 
-**[Psalms 45:10](/bible/psalms/45#v10)**  *[[3:01:16](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10876s)]*
+**[Psalms 45:10](/bible/psalms/45#v10)**  *[[3:01:37](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10897s)]*
 
 > <sup>[10](/bible/psalms/45#v10)</sup> Hearken, O daughter, and consider, and incline thine ear; forget also thine own people, and thy father’s house;
 
 - A sister sings in Song of Oppression: forgive my daddy for walking away. Hearken, O daughter: forget thine own people and thy father's house. Some sisters treat their leaders like the father that hurt them, and won't come to the table for prayer or help, even when they're months behind.
 
 
-**[Sirach 42:9](/bible/sirach/42#v9)**  *[[3:03:19](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=10999s)]*
+**[Sirach 42:9](/bible/sirach/42#v9)**  *[[3:04:12](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=11052s)]*
 
 > <sup>[9](/bible/sirach/42#v9)</sup> The father waketh for the daughter, when no man knoweth; and the care for her taketh away sleep: when she is young, lest she pass away the flower of her age; and being married, lest she should be hated:
 
 - The father waketh for the daughter. Bishop Nathanyel is the father most of us never had: he'll tell a sister her dress ain't modest. Bishop Kani gave a sister counsel live on Patient Saints. The deacons and captains are the same.
 
 
-**[Numbers 12:14](/bible/numbers/12#v14)**  *[[3:06:19](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=11179s)]*
+**[Numbers 12:14](/bible/numbers/12#v14)**  *[[3:06:39](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=11199s)]*
 
 > <sup>[14](/bible/numbers/12#v14)</sup> And the Lord said unto Moses, If her father had but spit in her face, should she not be ashamed seven days? let her be shut out from the camp seven days, and after that let her be received in again.
 
@@ -817,7 +817,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
 - Ten thousand instructors in Christ, yet not many fathers. Leadership is set up to be fathers to the brothers and sisters.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[3:23:51](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12231s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[3:24:42](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12282s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -834,14 +834,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     The Lord will enter into judgment with the ancients of his people, and the princes thereof: for ye have eaten up the vineyard; the spoil of the poor is in your houses.
 
 
-**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[3:29:01](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12541s)]*
+**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[3:29:18](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12558s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
 - An officer: thy sons lie at the head of all the streets as a wild bull in a net, because they lost consciousness that they are Israelite men and the sons of God, and the mother doesn't want the father in the house to guide them.
 
 
-**[Isaiah 3:1](/bible/isaiah/3#v1)**  *[[3:30:19](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12619s)]*
+**[Isaiah 3:1](/bible/isaiah/3#v1)**  *[[3:30:29](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12629s)]*
 
 > <sup>[1](/bible/isaiah/3#v1)</sup> For, behold, the Lord, the Lord of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water,
 
@@ -862,7 +862,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     And I will give children to be their princes, and babes shall rule over them.
 
 
-**[Job 39:13](/bible/job/39#v13)**  *[[3:33:49](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12829s)]*
+**[Job 39:13](/bible/job/39#v13)**  *[[3:34:14](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=12854s)]*
 
 > <sup>[13](/bible/job/39#v13)</sup> Gavest thou the goodly wings unto the peacocks? or wings and feathers unto the ostrich?
 
@@ -887,7 +887,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Because God hath deprived her of wisdom, neither hath he imparted to her understanding.
 
 
-**[Ezekiel 16:44](/bible/ezekiel/16#v44)**  *[[3:37:22](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=13042s)]*
+**[Ezekiel 16:44](/bible/ezekiel/16#v44)**  *[[3:37:54](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=13074s)]*
 
 > <sup>[44](/bible/ezekiel/16#v44)</sup> Behold, every one that useth proverbs shall use this proverb against thee, saying, As is the mother, so is her daughter.
 
@@ -900,7 +900,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
     Thou art thy mother’s daughter, that lotheth her husband and her children; and thou art the sister of thy sisters, which lothed their husbands and their children: your mother was an Hittite, and your father an Amorite.
 
 
-**[Sirach 39:28](/bible/sirach/39#v28)**  *[[3:40:49](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=13249s)]*
+**[Sirach 39:28](/bible/sirach/39#v28)**  *[[3:41:21](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=13281s)]*
 
 > <sup>[28](/bible/sirach/39#v28)</sup> There be spirits that are created for vengeance, which in their fury lay on sore strokes; in the time of destruction they pour out their force, and appease the wrath of him that made them.
 
@@ -930,7 +930,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "persia-medes",
 
 ## In Closing
 
-*[[3:44:13](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=13453s)]* We went about an hour and a half over. Y'all sisters better repent and keep these commandments. Stay strong in the Lord, never give up, never give in.
+*[[3:44:37](https://www.youtube.com/watch?v=cdpgk1FUrUQ&t=13477s)]* We went about an hour and a half over. Y'all sisters better repent and keep these commandments. Stay strong in the Lord, never give up, never give in.
 
 ---
 

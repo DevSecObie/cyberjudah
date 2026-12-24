@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 ## Introduction
 
-*[[15:58](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=958s)]* So good to be back here, officially back here in headquarters. Today's class is entitled Mouth Almighty, Tongue Everlasting. Well, before the scripture let me say this: this truth is about endurance. Can you endure? Whatever trials come in your life, whatever situation you go through, you have to endure. One, those trials are meant to try you, to see if you really believe what these scriptures say. Two, the Lord will always give you a way to escape it. But know for certainty that we're going to have trials. He'll send people to you that'll give you counsel, and sometimes it's hard for people to take that counsel. They don't see it, and they go to start running their mouths.
+*[[16:00](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=960s)]* So good to be back here, officially back here in headquarters. Today's class is entitled Mouth Almighty, Tongue Everlasting. Well, before the scripture let me say this: this truth is about endurance. Can you endure? Whatever trials come in your life, whatever situation you go through, you have to endure. One, those trials are meant to try you, to see if you really believe what these scriptures say. Two, the Lord will always give you a way to escape it. But know for certainty that we're going to have trials. He'll send people to you that'll give you counsel, and sometimes it's hard for people to take that counsel. They don't see it, and they go to start running their mouths.
 
 ## Scriptures Opened
 
-**[Proverbs 15:22](/bible/proverbs/15#v22)**  *[[17:58](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1078s)]*
+**[Proverbs 15:22](/bible/proverbs/15#v22)**  *[[18:25](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1105s)]*
 
 > <sup>[22](/bible/proverbs/15#v22)</sup> Without counsel purposes are disappointed: but in the multitude of counsellors they are established.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - but in the multitude of counsellors they are established: Now you're going to have a multitude of counselors if you're smart. So if you want to make a decision, you want to do something that you think it should be a good move, life, whatever it might be, you seek counsel, and there's safety in that. Of different people who are spiritual. Don't go look for counsel from somebody who don't have understanding or not proven in their understanding or their time. Don't counsel across or down. Counsel up, you know, for the most part. And then once you get that counsel, it's better to make decisions on what you're going to do. Here's the thing: when a lot of people are telling you one thing and they're spiritual people, it's good that you listen, because you may not be seeing it. Trust me, I know personally.
 
 
-**[Proverbs 15:2](/bible/proverbs/15#v2)**  *[[19:08](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1148s)]*
+**[Proverbs 15:2](/bible/proverbs/15#v2)**  *[[20:08](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1208s)]*
 
 > <sup>[2](/bible/proverbs/15#v2)</sup> The tongue of the wise useth knowledge aright: but the mouth of fools poureth out foolishness.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - You don't want that counsel from that person. You don't view that person that he's going to instruct you. You know why people don't do that a lot of times? Because they already have their mind made up on what they want to do.
 
 
-*[[22:52](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1372s)]* You hear everybody, what they got to say, and then after that you discern. We can't control a person's life. We could tell you what we see in something, but it's up to you to decide what you want to do. But if you're spiritual, a spiritual man is going to put those precepts together and make it clear to you.
+*[[24:06](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1446s)]* You hear everybody, what they got to say, and then after that you discern. We can't control a person's life. We could tell you what we see in something, but it's up to you to decide what you want to do. But if you're spiritual, a spiritual man is going to put those precepts together and make it clear to you.
 
 **[Sirach 34:9](/bible/sirach/34#v9)**  *[[24:25](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1465s)]*
 
@@ -50,9 +50,9 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - he that hath much experience will declare wisdom: The traveled man is a man that's been through things. It's for you men to cleave onto these men to avoid those same pitfalls. But you have to value it. You have to see these men as men that can instruct you, or you could be self-willed and think you have a plan, and we'll see how that works out for you.
 
 
-*[[27:14](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1634s)]* Now on to the class. I'm going to tell you something that I've learned, and it's true: less is best, especially when speaking. Knowing how to keep quiet.
+*[[27:43](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1663s)]* Now on to the class. I'm going to tell you something that I've learned, and it's true: less is best, especially when speaking. Knowing how to keep quiet.
 
-**[Matthew 12:36-37](/bible/matthew/12#v36)**  *[[29:40](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1780s)]*
+**[Matthew 12:36-37](/bible/matthew/12#v36)**  *[[30:42](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1842s)]*
 
 > <sup>[36](/bible/matthew/12#v36)</sup> But I say unto you, That every idle word that men shall speak, they shall give account thereof in the day of judgment.
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - For by thy words thou shalt be justified, and by thy words thou shalt be condemned: Your words are going to be justified if it's as it is written, and you're going to be condemned if it's not according to the word of God. But why would you say something that's not according to this word? How did that happen?
 
 
-**[Matthew 12:34](/bible/matthew/12#v34)**  *[[32:20](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1940s)]*
+**[Matthew 12:34](/bible/matthew/12#v34)**  *[[32:50](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1970s)]*
 
 > <sup>[34](/bible/matthew/12#v34)</sup> O generation of vipers, how can ye, being evil, speak good things? for out of the abundance of the heart the mouth speaketh.
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 <div class="reading">
 
-Reading from The definition of idle  *[[33:19](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=1999s)]*
+Reading from The definition of idle  *[[33:55](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2035s)]*
 
 > Lazy, slothful, work-shy, shiftless, inactive, sluggish, lethargic, listless, remiss, negligent.
 
@@ -85,9 +85,9 @@ Reading from The definition of idle  *[[33:19](https://www.youtube.com/watch?v=q
 </div>
 
 
-*[[35:02](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2102s)]* Whatever is in your mind is gonna manifest eventually in your behavior. All of you that have social media pages, Instagram, you see half these women have naked twerking, whatever, and you scroll through it. But when that thing is in your mind like that, there's a motion that happens from your mind, connected from your mind to your mouth to your hand. You click like. Get a flip phone, whatever it might be, because that's what you struggle with. So I always say less is best.
+*[[35:21](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2121s)]* Whatever is in your mind is gonna manifest eventually in your behavior. All of you that have social media pages, Instagram, you see half these women have naked twerking, whatever, and you scroll through it. But when that thing is in your mind like that, there's a motion that happens from your mind, connected from your mind to your mouth to your hand. You click like. Get a flip phone, whatever it might be, because that's what you struggle with. So I always say less is best.
 
-**[Sirach 28:25](/bible/sirach/28#v25)**  *[[36:39](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2199s)]*
+**[Sirach 28:25](/bible/sirach/28#v25)**  *[[37:20](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2240s)]*
 
 > <sup>[25](/bible/sirach/28#v25)</sup> And weigh thy words in a balance, and make a door and bar for thy mouth.
 
@@ -96,7 +96,7 @@ Reading from The definition of idle  *[[33:19](https://www.youtube.com/watch?v=q
 - make a door and bar for thy mouth: Shut up. Sometimes saying nothing will show so much wisdom.
 
 
-**[James 3:1-2](/bible/james/3#v1)**  *[[37:48](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2268s)]*
+**[James 3:1-2](/bible/james/3#v1)**  *[[39:05](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2345s)]*
 
 > <sup>[1](/bible/james/3#v1)</sup> My brethren, be not many masters, knowing that we shall receive the greater condemnation.
 
@@ -119,14 +119,14 @@ Reading from The definition of idle  *[[33:19](https://www.youtube.com/watch?v=q
 - and able also to bridle the whole body: So now if you're a perfect man, you should control your whole body. That's why I said don't be many masters, because you yourself is trying to get right. So let's make those idle words as least as possible.
 
 
-**[James 3:3](/bible/james/3#v3)**  *[[46:09](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2769s)]*
+**[James 3:3](/bible/james/3#v3)**  *[[46:16](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2776s)]*
 
 > <sup>[3](/bible/james/3#v3)</sup> Behold, we put bits in the horses’ mouths, that they may obey us; and we turn about their whole body.
 
 - Behold, we put bits in the horses’ mouths, that they may obey us; and we turn about their whole body: What is the bit that is supposed to be in our mouth to control our body? The Bible. The Bible is supposed to be the bit in our mouth. We're supposed to be speaking the oracles of God.
 
 
-**[Psalms 32:9](/bible/psalms/32#v9)**  *[[47:01](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2821s)]*
+**[Psalms 32:9](/bible/psalms/32#v9)**  *[[48:12](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=2892s)]*
 
 > <sup>[9](/bible/psalms/32#v9)</sup> Be ye not as the horse, or as the mule, which have no understanding: whose mouth must be held in with bit and bridle, lest they come near unto thee.
 
@@ -137,7 +137,7 @@ Reading from The definition of idle  *[[33:19](https://www.youtube.com/watch?v=q
 
 <div class="reading">
 
-Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3151s)]*
+Reading from A saying put on the screen  *[[52:47](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3167s)]*
 
 > Watch your thoughts, for they become your words. Watch your words, for they become your actions. Watch your actions, for they become your habits. Watch your habits, for they become your character. Watch your character, for they become your destiny.
 
@@ -146,7 +146,7 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 </div>
 
 
-**[James 1:26](/bible/james/1#v26)**  *[[53:30](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3210s)]*
+**[James 1:26](/bible/james/1#v26)**  *[[53:39](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3219s)]*
 
 > <sup>[26](/bible/james/1#v26)</sup> If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion is vain.
 
@@ -155,7 +155,7 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 - this man’s religion is vain: He's deceiving himself because he really believes he's right. Meanwhile, people around him tell him, "No, don't do that. Stop."
 
 
-**[Sirach 28:17-19](/bible/sirach/28#v17)**  *[[56:19](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3379s)]*
+**[Sirach 28:17-19](/bible/sirach/28#v17)**  *[[56:38](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3398s)]*
 
 > <sup>[17](/bible/sirach/28#v17)</sup> The stroke of the whip maketh marks in the flesh: but the stroke of the tongue breaketh the bones.
 
@@ -182,7 +182,7 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 - So as Deacon was saying, many has come against us. But we trust in God Most High is going to work this out. We're just going to do what we're told do. We're not going to rail. We're not going to start speaking evil and lying and making stuff up to try to convince the narrative of people. No. Hope nobody got that mind to now slander against somebody. No, we're going to trust in God. He's going to hear our cause.
 
 
-**[Sirach 28:19](/bible/sirach/28#v19)**  *[[1:01:09](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3669s)]*
+**[Sirach 28:19](/bible/sirach/28#v19)**  *[[1:01:48](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3708s)]*
 
 > <sup>[19](/bible/sirach/28#v19)</sup> Well is he that is defended from it, and hath not passed through the venom thereof; who hath not drawn the yoke thereof, nor hath been bound in her bands.
 
@@ -191,14 +191,14 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 - nor hath been bound in her bands: Because those words now affect the person, where they have trauma, and they're bound by those words.
 
 
-**[Colossians 4:6](/bible/colossians/4#v6)**  *[[1:04:07](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3847s)]*
+**[Colossians 4:6](/bible/colossians/4#v6)**  *[[1:05:00](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=3900s)]*
 
 > <sup>[6](/bible/colossians/4#v6)</sup> Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.
 
 - Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man: This time it says let your speech be seasoned with the word of God always, that you know how to answer, how you know how to express what you have to say, and when you express it, it's being bridled with the word of God. A lot of time we speak at the side of our head. We're speaking out of our heart, what we feel. It ain't to no edification. It's not going to fix anything. Is just to gender strife. You're not looking for solutions or conclusions. You just the same old venom and dysfunction. This keeps on spiraling over and over. When you speak, especially in correction, I'm a sidebar, you're looking for what? A change. You're looking to make a change, to make things better, not to browbeat, to beat down. After you beat it down, then what do you have left? Something broken. You understand? Don't do that with your children, your wife. Wife, don't do it at your husband. You break him for what? That's your man. You're breaking your own toy.
 
 
-**[Matthew 4:19](/bible/matthew/4#v19)**  *[[1:08:35](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=4115s)]*
+**[Matthew 4:19](/bible/matthew/4#v19)**  *[[1:09:18](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=4158s)]*
 
 > <sup>[19](/bible/matthew/4#v19)</sup> And he saith unto them, Follow me, and I will make you fishers of men.
 
@@ -207,7 +207,7 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 - You got to know what to say. Let your tongue be seasoned with grace, when to speak. Learn. Get some kind of skill.
 
 
-**[Sirach 28:21-24](/bible/sirach/28#v21)**  *[[1:12:00](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=4320s)]*
+**[Sirach 28:21-24](/bible/sirach/28#v21)**  *[[1:12:36](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=4356s)]*
 
 > <sup>[21](/bible/sirach/28#v21)</sup> The death thereof is an evil death, the grave were better than it.
 
@@ -228,7 +228,7 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 - and bind up thy silver and gold: Protect your mental health, because somebody could come and destroy it. And us as leaders, we have to be very mindful what come out of our mouth, because we know you all hang on every word. So for you all, it's telling you, trust in God and make sure your mind is strong, because once you've broken it's hard to fix.
 
 
-**[1 Peter 1:14-15](/bible/1-peter/1#v14)**  *[[1:20:46](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=4846s)]*
+**[1 Peter 1:14-15](/bible/1-peter/1#v14)**  *[[1:21:43](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=4903s)]*
 
 > <sup>[14](/bible/1-peter/1#v14)</sup> As obedient children, not fashioning yourselves according to the former lusts in your ignorance:
 
@@ -239,7 +239,7 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 - so be ye holy in all manner of conversation: Your conversation better be right.
 
 
-**[Sirach 23:15](/bible/sirach/23#v15)**  *[[1:22:54](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=4974s)]*
+**[Sirach 23:15](/bible/sirach/23#v15)**  *[[1:24:06](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5046s)]*
 
 > <sup>[15](/bible/sirach/23#v15)</sup> The man that is accustomed to opprobrious words will never be reformed all the days of his life.
 
@@ -248,7 +248,7 @@ Reading from A saying put on the screen  *[[52:31](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5052s)]*
+Reading from The definition of opprobrious  *[[1:24:47](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5087s)]*
 
 > Of language: expressing scorn or criticism.
 >
@@ -259,7 +259,7 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 </div>
 
 
-**[James 3:4-5](/bible/james/3#v4)**  *[[1:25:38](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5138s)]*
+**[James 3:4-5](/bible/james/3#v4)**  *[[1:26:09](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5169s)]*
 
 > <sup>[4](/bible/james/3#v4)</sup> Behold also the ships, which though they be so great, and are driven of fierce winds, yet are they turned about with a very small helm, whithersoever the governor listeth.
 
@@ -270,7 +270,7 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 - Behold, how great a matter a little fire kindleth: You say the wrong thing, it changed the whole direction of your life. Less is best. How many of us been in situations when after we said, "Damn, I should have said nothing"?
 
 
-**[James 3:6](/bible/james/3#v6)**  *[[1:32:32](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5552s)]*
+**[James 3:6](/bible/james/3#v6)**  *[[1:33:11](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5591s)]*
 
 > <sup>[6](/bible/james/3#v6)</sup> And the tongue is a fire, a world of iniquity: so is the tongue among our members, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell.
 
@@ -288,7 +288,7 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 - If thou blow the spark, it shall burn: if thou spit upon it, it shall be quenched: and both these come out of thy mouth: But the question: which one are you going to do? Some people get off on contention.
 
 
-**[James 3:14-15](/bible/james/3#v14)**  *[[1:37:46](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5866s)]*
+**[James 3:14-15](/bible/james/3#v14)**  *[[1:38:17](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5897s)]*
 
 > <sup>[14](/bible/james/3#v14)</sup> But if ye have bitter envying and strife in your hearts, glory not, and lie not against the truth.
 >
@@ -297,7 +297,7 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 - This wisdom descendeth not from above, but is earthly, sensual, devilish: Sensual: it feels good. It ain't good, but it feels good. Some people love contention. Why? Because that's what's in their mind.
 
 
-**[James 3:7-10](/bible/james/3#v7)**  *[[1:38:42](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5922s)]*
+**[James 3:7-10](/bible/james/3#v7)**  *[[1:39:32](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=5972s)]*
 
 > <sup>[7](/bible/james/3#v7)</sup> For every kind of beasts, and of birds, and of serpents, and of things in the sea, is tamed, and hath been tamed of mankind:
 
@@ -324,23 +324,23 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 - Out of the same mouth proceedeth blessing and cursing: It should not be. We're going to answer for those things.
 
 
-**[James 4:7](/bible/james/4#v7)**  *[[1:47:43](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6463s)]*
+**[James 4:7](/bible/james/4#v7)**  *[[1:48:42](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6522s)]*
 
 > <sup>[7](/bible/james/4#v7)</sup> Submit yourselves therefore to God. Resist the devil, and he will flee from you.
 
 - Submit yourselves therefore to God. Resist the devil, and he will flee from you: The meekness is he's going to submit himself to God. He's going to submit his speech to God. You're going to resist saying things that's not scriptural. You don't see these men as fathers to you, sisters as mothers to you? That's the old conversation of the world.
 
 
-*[[1:51:24](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6684s)]* If you have bitter envy and strife in your heart, it's going to manifest in your speech. But know you're going to give account for it. I got enough recordings with me F-bombing. I don't need that in my life.
+*[[1:51:58](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6718s)]* If you have bitter envy and strife in your heart, it's going to manifest in your speech. But know you're going to give account for it. I got enough recordings with me F-bombing. I don't need that in my life.
 
-**[Proverbs 16:23](/bible/proverbs/16#v23)**  *[[1:52:14](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6734s)]*
+**[Proverbs 16:23](/bible/proverbs/16#v23)**  *[[1:53:12](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6792s)]*
 
 > <sup>[23](/bible/proverbs/16#v23)</sup> The heart of the wise teacheth his mouth, and addeth learning to his lips.
 
 - The heart of the wise teacheth his mouth: So if your tongue is not governed, then it says that you're not wise. It don't matter how many precepts you know. Your mind will mold your speech.
 
 
-**[Sirach 23:7](/bible/sirach/23#v7)**  *[[1:55:15](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6915s)]*
+**[Sirach 23:7](/bible/sirach/23#v7)**  *[[1:55:55](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=6955s)]*
 
 > <sup>[7](/bible/sirach/23#v7)</sup> Hear, O ye children, the discipline of the mouth: he that keepeth it shall never be taken in his lips.
 
@@ -362,7 +362,7 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 - if I talk much, they shall lay their hands upon their mouth: There's wisdom in silence.
 
 
-**[Sirach 20:7-8](/bible/sirach/20#v7)**  *[[2:01:45](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7305s)]*
+**[Sirach 20:7-8](/bible/sirach/20#v7)**  *[[2:02:46](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7366s)]*
 
 > <sup>[7](/bible/sirach/20#v7)</sup> A wise man will hold his tongue till he see opportunity: but a babbler and a fool will regard no time.
 
@@ -371,14 +371,14 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 > <sup>[8](/bible/sirach/20#v8)</sup> He that useth many words shall be abhorred; and he that taketh to himself authority therein shall be hated.
 
 
-**[Sirach 20:18](/bible/sirach/20#v18)**  *[[2:04:38](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7478s)]*
+**[Sirach 20:18](/bible/sirach/20#v18)**  *[[2:04:45](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7485s)]*
 
 > <sup>[18](/bible/sirach/20#v18)</sup> To slip upon a pavement is better than to slip with the tongue: so the fall of the wicked shall come speedily.
 
 - To slip upon a pavement is better than to slip with the tongue: It's better, better fall and slip and break your backside, than to slip with your mouth.
 
 
-**[Sirach 20:20](/bible/sirach/20#v20)**  *[[2:07:28](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7648s)]*
+**[Sirach 20:20](/bible/sirach/20#v20)**  *[[2:08:07](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7687s)]*
 
 > <sup>[20](/bible/sirach/20#v20)</sup> A wise sentence shall be rejected when it cometh out of a fool’s mouth; for he will not speak it in due season.
 
@@ -387,21 +387,21 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 - for he will not speak it in due season: He doesn't know when to speak. That's why he's looked at as a fool.
 
 
-**[Sirach 32:3](/bible/sirach/32#v3)**  *[[2:09:08](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7748s)]*
+**[Sirach 32:3](/bible/sirach/32#v3)**  *[[2:09:45](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7785s)]*
 
 > <sup>[3](/bible/sirach/32#v3)</sup> Speak, thou that art the elder, for it becometh thee, but with sound judgment; and hinder not musick.
 
 - Speak, thou that art the elder, for it becometh thee, but with sound judgment: When you speak, it better be with sound judgment. So the elders are not above it.
 
 
-**[1 Peter 4:11](/bible/1-peter/4#v11)**  *[[2:10:06](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7806s)]*
+**[1 Peter 4:11](/bible/1-peter/4#v11)**  *[[2:11:16](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7876s)]*
 
 > <sup>[11](/bible/1-peter/4#v11)</sup> If any man speak, let him speak as the oracles of God; if any man minister, let him do it as of the ability which God giveth: that God in all things may be glorified through Jesus Christ, to whom be praise and dominion for ever and ever. Amen.
 
 - If any man speak, let him speak as the oracles of God: When you speak, let what come out your mouth be found in the scriptures, that you can justify what you saying.
 
 
-**[Ephesians 4:29](/bible/ephesians/4#v29)**  *[[2:11:27](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7887s)]*
+**[Ephesians 4:29](/bible/ephesians/4#v29)**  *[[2:12:32](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=7952s)]*
 
 > <sup>[29](/bible/ephesians/4#v29)</sup> Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers.
 
@@ -410,7 +410,7 @@ Reading from The definition of opprobrious  *[[1:24:12](https://www.youtube.com/
 - that it may minister grace unto the hearers: It has to be beneficial for them. Who wants to be found guilty of destroying a brother or sister in this truth?
 
 
-**[Proverbs 10:8](/bible/proverbs/10#v8)**  *[[2:14:41](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8081s)]*
+**[Proverbs 10:8](/bible/proverbs/10#v8)**  *[[2:15:23](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8123s)]*
 
 > <sup>[8](/bible/proverbs/10#v8)</sup> The wise in heart will receive commandments: but a prating fool shall fall.
 
@@ -428,16 +428,16 @@ Reading from The definition of prate  *[[2:16:03](https://www.youtube.com/watch?
 </div>
 
 
-**[Sirach 32:7](/bible/sirach/32#v7)**  *[[2:16:03](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8163s)]*
+**[Sirach 32:7](/bible/sirach/32#v7)**  *[[2:16:54](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8214s)]*
 
 > <sup>[7](/bible/sirach/32#v7)</sup> Speak, young man, if there be need of thee: and yet scarcely when thou art twice asked.
 
 - Speak, young man, if there be need of thee: So if there's no need of you, what is it telling you? Don't speak. Because there's a very good chance you're going to say something dumb. When you first come in, you got the zeal. Boy, trust me, what you think you know, you really don't know. Just be patient.
 
 
-*[[2:17:15](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8235s)]* **In The News: A movie clip: "Mr. Madison, what you just said is one of the most insanely idiotic things I have ever heard. At no point in your rambling, incoherent response were you even close to anything that could be considered a rational thought. Everyone in this room is now dumber for having listened to it. I award you no points, and may God have mercy on your soul."** — That could be one of my favorite clips I've seen. God have mercy on your soul, that's how dumb you are.
+*[[2:17:58](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8278s)]* **In The News: A movie clip: "Mr. Madison, what you just said is one of the most insanely idiotic things I have ever heard. At no point in your rambling, incoherent response were you even close to anything that could be considered a rational thought. Everyone in this room is now dumber for having listened to it. I award you no points, and may God have mercy on your soul."** — That could be one of my favorite clips I've seen. God have mercy on your soul, that's how dumb you are.
 
-**[Sirach 32:8-9](/bible/sirach/32#v8)**  *[[2:18:00](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8280s)]*
+**[Sirach 32:8-9](/bible/sirach/32#v8)**  *[[2:19:40](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8380s)]*
 
 > <sup>[8](/bible/sirach/32#v8)</sup> Let thy speech be short, comprehending much in few words; be as one that knoweth and yet holdeth his tongue.
 
@@ -454,7 +454,7 @@ Reading from The definition of prate  *[[2:16:03](https://www.youtube.com/watch?
     So you might be a young man that understand prophecy, understanding scriptures, but if you don't know how to carry yourself right and your speech right, you're just making noise. It's not about memorizing, is about living it.
 
 
-**[Sirach 8:8-9](/bible/sirach/8#v8)**  *[[2:26:06](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8766s)]*
+**[Sirach 8:8-9](/bible/sirach/8#v8)**  *[[2:27:06](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=8826s)]*
 
 > <sup>[8](/bible/sirach/8#v8)</sup> Despise not the discourse of the wise, but acquaint thyself with their proverbs: for of them thou shalt learn instruction, and how to serve great men with ease.
 
@@ -467,14 +467,14 @@ Reading from The definition of prate  *[[2:16:03](https://www.youtube.com/watch?
 - and to give answer as need requireth: You're going to learn when to shut up, and you're going to speak when there's a need. They're going to teach you.
 
 
-**[Sirach 6:18](/bible/sirach/6#v18)**  *[[2:31:15](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9075s)]*
+**[Sirach 6:18](/bible/sirach/6#v18)**  *[[2:31:35](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9095s)]*
 
 > <sup>[18](/bible/sirach/6#v18)</sup> My son, gather instruction from thy youth up: so shalt thou find wisdom till thine old age.
 
 - so shalt thou find wisdom till thine old age: As you become older in age and spirit, you'll be able to extract all that you learned and share with the men after you. That's like having a computer, but you didn't download no software. It's a big piece of metal.
 
 
-**[Sirach 6:32-35](/bible/sirach/6#v32)**  *[[2:33:30](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9210s)]*
+**[Sirach 6:32-35](/bible/sirach/6#v32)**  *[[2:33:59](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9239s)]*
 
 > <sup>[32](/bible/sirach/6#v32)</sup> My son, if thou wilt, thou shalt be taught: and if thou wilt apply thy mind, thou shalt be prudent.
 
@@ -491,21 +491,21 @@ Reading from The definition of prate  *[[2:16:03](https://www.youtube.com/watch?
 - and let not the parables of understanding escape thee: Be willing to listen. The Lord is preparing your heart. But you got to be willing to listen to get prepared.
 
 
-**[Proverbs 16:1](/bible/proverbs/16#v1)**  *[[2:34:13](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9253s)]*
+**[Proverbs 16:1](/bible/proverbs/16#v1)**  *[[2:35:15](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9315s)]*
 
 > <sup>[1](/bible/proverbs/16#v1)</sup> The preparations of the heart in man, and the answer of the tongue, is from the Lord.
 
 - The preparations of the heart in man, and the answer of the tongue, is from the Lord: What is the preparation of the hearts of men? From teachers. They're preparing you. You have to hold your tongue.
 
 
-**[James 1:19](/bible/james/1#v19)**  *[[2:37:00](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9420s)]*
+**[James 1:19](/bible/james/1#v19)**  *[[2:37:22](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9442s)]*
 
 > <sup>[19](/bible/james/1#v19)</sup> Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:
 
 - let every man be swift to hear, slow to speak, slow to wrath: Stop responding. Stop feeling like you have to have a comeback. Sometime you could just be quiet. Let it pass. Everybody want to justify themselves.
 
 
-**[Sirach 51:16-19](/bible/sirach/51#v16)**  *[[2:38:13](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9493s)]*
+**[Sirach 51:16-19](/bible/sirach/51#v16)**  *[[2:39:09](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9549s)]*
 
 > <sup>[16](/bible/sirach/51#v16)</sup> I bowed down mine ear a little, and received her, and gat much learning.
 
@@ -524,7 +524,7 @@ Reading from The definition of prate  *[[2:16:03](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The definition of exact  *[[2:41:12](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9672s)]*
+Reading from The definition of exact  *[[2:41:49](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9709s)]*
 
 > Not approximated in any way; precise.
 >
@@ -535,7 +535,7 @@ Reading from The definition of exact  *[[2:41:12](https://www.youtube.com/watch?
 </div>
 
 
-**[Sirach 51:21-22](/bible/sirach/51#v21)**  *[[2:43:46](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9826s)]*
+**[Sirach 51:21-22](/bible/sirach/51#v21)**  *[[2:43:54](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=9834s)]*
 
 > <sup>[21](/bible/sirach/51#v21)</sup> My heart was troubled in seeking her: therefore have I gotten a good possession.
 
@@ -561,21 +561,21 @@ Reading from The definition of exact  *[[2:41:12](https://www.youtube.com/watch?
 - Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: If you meditate continually in his commandments, what's going to manifest in your speech and your behavior will be righteousness. What you digest daily in your spirit is what's gonna manifest in your speech and your behavior.
 
 
-**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[2:48:41](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10121s)]*
+**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[2:49:34](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10174s)]*
 
 > <sup>[28](/bible/proverbs/25#v28)</sup> He that hath no rule over his own spirit is like a city that is broken down, and without walls.
 
 - He that hath no rule over his own spirit is like a city that is broken down, and without walls: You have no defense if you cannot tame your tongue, tame your actions. That's the first thing we got to conquer, is ourselves.
 
 
-**[Proverbs 18:21](/bible/proverbs/18#v21)**  *[[2:49:47](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10187s)]*
+**[Proverbs 18:21](/bible/proverbs/18#v21)**  *[[2:50:33](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10233s)]*
 
 > <sup>[21](/bible/proverbs/18#v21)</sup> Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof.
 
 - Death and life are in the power of the tongue: The tongue holds power. It could be used for good, or could be used for evil.
 
 
-**[Proverbs 12:25](/bible/proverbs/12#v25)**  *[[2:50:50](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10250s)]*
+**[Proverbs 12:25](/bible/proverbs/12#v25)**  *[[2:51:32](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10292s)]*
 
 > <sup>[25](/bible/proverbs/12#v25)</sup> Heaviness in the heart of man maketh it stoop: but a good word maketh it glad.
 
@@ -584,7 +584,7 @@ Reading from The definition of exact  *[[2:41:12](https://www.youtube.com/watch?
 - but a good word maketh it glad: But a good word can reverse that depression. That's a skill, a skill of learning how to heal people with the word of God. It's very easy to destroy. But how do you heal that person? How do you help them come back to their former state? How do you make them whole again? Power and life is in the speech, in your tongue. You could destroy or you can heal somebody. I would think you would understand healing is far better than destroyed.
 
 
-**[Proverbs 12:18](/bible/proverbs/12#v18)**  *[[2:52:54](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10374s)]*
+**[Proverbs 12:18](/bible/proverbs/12#v18)**  *[[2:53:00](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10380s)]*
 
 > <sup>[18](/bible/proverbs/12#v18)</sup> There is that speaketh like the piercings of a sword: but the tongue of the wise is health.
 
@@ -609,14 +609,14 @@ Reading from The definition of exact  *[[2:41:12](https://www.youtube.com/watch?
 - God shall likewise destroy thee for ever: Likewise, the way you like to destroy with your tongue, God said, likewise I'm going to destroy you also with that speech.
 
 
-**[Sirach 37:18](/bible/sirach/37#v18)**  *[[2:56:09](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10569s)]*
+**[Sirach 37:18](/bible/sirach/37#v18)**  *[[2:57:07](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10627s)]*
 
 > <sup>[18](/bible/sirach/37#v18)</sup> Four manner of things appear: good and evil, life and death: but the tongue ruleth over them continually.
 
 - Four manner of things appear: good and evil, life and death: but the tongue ruleth over them continually: You can heal or you can destroy with the tongue. But know one thing: every idle word we are going to give account in that day.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:57:38](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10658s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:57:54](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10674s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -636,7 +636,7 @@ Reading from The definition of exact  *[[2:41:12](https://www.youtube.com/watch?
 
 ## In Closing
 
-*[[2:59:23](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10763s)]* All right, so with that class, I pray that you'll receive something from it and temper your speech, and I'm gonna work on mine. All right. Shalom.
+*[[2:59:33](https://www.youtube.com/watch?v=qFk2HwqQvPc&t=10773s)]* All right, so with that class, I pray that you'll receive something from it and temper your speech, and I'm gonna work on mine. All right. Shalom.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 
 ## Introduction
 
-*[[5:50](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=350s)]* Because they're carnal. They have their money, their status, they don't want to hold on to that. You cannot hold on to your status while on this walk.
+*[[0:00](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=0s)]* Because they're carnal. They have their money, their status, they don't want to hold on to that. You cannot hold on to your status while on this walk.
 
 ## Scriptures Opened
 
-**[Matthew 19:16-23](/bible/matthew/19#v16)**  *[[4:14](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=254s)]*
+**[Matthew 19:16-23](/bible/matthew/19#v16)**  *[[4:50](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=290s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 >
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 > <sup>[23](/bible/matthew/19#v23)</sup> Then said Jesus unto his disciples, Verily I say unto you, That a rich man shall hardly enter into the kingdom of heaven.
 
 
-**[Matthew 19:24-26](/bible/matthew/19#v24)**  *[[9:23](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=563s)]*
+**[Matthew 19:24-26](/bible/matthew/19#v24)**  *[[9:46](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=586s)]*
 
 > <sup>[24](/bible/matthew/19#v24)</sup> And again I say unto you, It is easier for a camel to go through the eye of a needle, than for a rich man to enter into the kingdom of God.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - but with God all things are possible: The rich will barely make it. The other way of saying, God don't think like you. God doesn't even regard man like you disciples are doing. He don't care about that stuff. And they'll barely make it cuz they hold their possessions and their status above what God says to do.
 
 
-**[Proverbs 18:11](/bible/proverbs/18#v11)**  *[[11:30](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=690s)]*
+**[Proverbs 18:11](/bible/proverbs/18#v11)**  *[[11:41](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=701s)]*
 
 > <sup>[11](/bible/proverbs/18#v11)</sup> The rich man’s wealth is his strong city, and as an high wall in his own conceit.
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - in his own conceit: Well, some of us up here work 9:00 to 5:00s. We don't have the privilege of having millions like you claim to have or whatever. We just do the Lord's work. We work with what we have. And we do what we have to do. Well, you brothers who have status and money and riches, that's your conceit comes from. You tell elders, men who have been in this truth longer than you, since and before there was even a YouTube, before there was even a freaking cell phone, you should come and see you. You can't make this up.
 
 
-**[Proverbs 28:11](/bible/proverbs/28#v11)**  *[[13:04](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=784s)]*
+**[Proverbs 28:11](/bible/proverbs/28#v11)**  *[[13:40](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=820s)]*
 
 > <sup>[11](/bible/proverbs/28#v11)</sup> The rich man is wise in his own conceit; but the poor that hath understanding searcheth him out.
 
@@ -79,9 +79,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - but the poor that hath understanding searcheth him out: But the poor that have understanding searcheth who out? God out, the Lord out. They're good. I'm good. No, you're not good. Not at all.
 
 
-*[[13:51](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=831s)]* I got to calm down. I just take high offense to disrespect of men who've been doing this for so long and have works to show for it versus those who've been in this truth 5, 4 years and then speak as if they're on the equal terms with that. That's disrespectful. That highly upsets me. Cuz it's childish. It's immature. You being a man who's been in Hollywood, you know you're around the white man you got to conduct yourself professionally. Tell Brad Pitt, "Come see me." You ain't doing it with them. You know who to do it with. Turn that white man voice on real quick when you're around them, but around your own people, come see me. I'm a leader, too.
+*[[14:19](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=859s)]* I got to calm down. I just take high offense to disrespect of men who've been doing this for so long and have works to show for it versus those who've been in this truth 5, 4 years and then speak as if they're on the equal terms with that. That's disrespectful. That highly upsets me. Cuz it's childish. It's immature. You being a man who's been in Hollywood, you know you're around the white man you got to conduct yourself professionally. Tell Brad Pitt, "Come see me." You ain't doing it with them. You know who to do it with. Turn that white man voice on real quick when you're around them, but around your own people, come see me. I'm a leader, too.
 
-**[Jeremiah 9:23-24](/bible/jeremiah/9#v23)**  *[[15:33](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=933s)]*
+**[Jeremiah 9:23-24](/bible/jeremiah/9#v23)**  *[[15:45](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=945s)]*
 
 > <sup>[23](/bible/jeremiah/9#v23)</sup> Thus saith the Lord, Let not the wise man glory in his wisdom, neither let the mighty man glory in his might, let not the rich man glory in his riches:
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - for in these things I delight, saith the Lord: Delight in those things. Not in your might of your hands, not in the mighty of money, not in the mighty of freaking understanding, but the might in the Lord. That's it.
 
 
-**[2 Corinthians 10:17-18](/bible/2-corinthians/10#v17)**  *[[16:24](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=984s)]*
+**[2 Corinthians 10:17-18](/bible/2-corinthians/10#v17)**  *[[17:09](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1029s)]*
 
 > <sup>[17](/bible/2-corinthians/10#v17)</sup> But he that glorieth, let him glory in the Lord.
 >
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - but whom the Lord commendeth: How does the Lord commend you? Based upon your works. What you done out in these streets, that the prophets went out in the streets and taught in the highways and byways. Has built schools from the grass roots, from the apartment to multiple schools almost all around the world. That is works. That's commendable. Not coming in 6 years ago from being around white folks, being in front of a movie camera. That's not no works. Talking to Charlamagne and talking to a pope. That's not no works. The Catholic churches are going to burn. All these popes are going to go into captivity or be destroyed or enslaved. So why talk to them for? Repent from what? Got little boys buried under their freaking chapels. You're going to go tell them to repent. Come on, man. It's crazy.
 
 
-**[Romans 12:3](/bible/romans/12#v3)**  *[[18:00](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1080s)]*
+**[Romans 12:3](/bible/romans/12#v3)**  *[[18:36](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1116s)]*
 
 > <sup>[3](/bible/romans/12#v3)</sup> For I say, through the grace given unto me, to every man that is among you, not to think of himself more highly than he ought to think; but to think soberly, according as God hath dealt to every man the measure of faith.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - according as God hath dealt to every man the measure of faith: Don't be arrogant. Don't be high-minded.
 
 
-**[Proverbs 27:2-4](/bible/proverbs/27#v2)**  *[[18:50](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1130s)]*
+**[Proverbs 27:2-4](/bible/proverbs/27#v2)**  *[[19:17](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1157s)]*
 
 > <sup>[2](/bible/proverbs/27#v2)</sup> Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips.
 
@@ -133,9 +133,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - but who is able to stand before envy?: Because envy can't be seen. Envy goes back to being bitterness. You can't stand before something you can't see. Cuz it's internal. You can deal with it once it comes out of someone's mouth. It was bitterness, and it was hatred because we did not do what Mordecai did with Haman. We didn't bow the knee. That's an Esau spirit.
 
 
-*[[20:32](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1232s)]* Read the book of Esther, brother. Read Esther. And tell me that ain't you. Haman was an Edomite that was second under the king of Persia. People would bow down whatever, you know, he showed his presence. Mordecai, an Israelite brother, Benjamin. According to the law, we ain't to do that. We're not to idolize anyone. So, Mordecai did not bow. And that upset Haman, the Edomite. So, he set up a plan to have all the Jews eradicated off the earth. And the Lord raised up Esther to become queen to deliver us from Haman's plot to kill us, based upon Mordecai not bowing to his status. So, you got brothers behaving like Haman did in Esther. Trying to slander and speak evil. Remember, Haman even slandered us in the Apocrypha to the king. All because one guy wouldn't acknowledge his presence. Same spirit as Esau, Hebrews 12, same thing. That's that spirit of Esau. It's in a lot of you Negroes. That's why you're prideful. That's why you look at my chain, look at my watch, look at my rims, look at my car. You want to glorify everything.
+*[[20:29](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1229s)]* Read the book of Esther, brother. Read Esther. And tell me that ain't you. Haman was an Edomite that was second under the king of Persia. People would bow down whatever, you know, he showed his presence. Mordecai, an Israelite brother, Benjamin. According to the law, we ain't to do that. We're not to idolize anyone. So, Mordecai did not bow. And that upset Haman, the Edomite. So, he set up a plan to have all the Jews eradicated off the earth. And the Lord raised up Esther to become queen to deliver us from Haman's plot to kill us, based upon Mordecai not bowing to his status. So, you got brothers behaving like Haman did in Esther. Trying to slander and speak evil. Remember, Haman even slandered us in the Apocrypha to the king. All because one guy wouldn't acknowledge his presence. Same spirit as Esau, Hebrews 12, same thing. That's that spirit of Esau. It's in a lot of you Negroes. That's why you're prideful. That's why you look at my chain, look at my watch, look at my rims, look at my car. You want to glorify everything.
 
-**[Sirach 25:2](/bible/sirach/25#v2)**  *[[22:10](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1330s)]*
+**[Sirach 25:2](/bible/sirach/25#v2)**  *[[22:16](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1336s)]*
 
 > <sup>[2](/bible/sirach/25#v2)</sup> Three sorts of men my soul hateth, and I am greatly offended at their life: a poor man that is proud, a rich man that is a liar, and an old adulterer that doateth.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - a rich man that is a liar: A rich man that's a liar. The prophets don't like that. God doesn't like that. But the part I wanted was a rich man that is a liar. That part we want to deal with.
 
 
-**[Sirach 13:2-4](/bible/sirach/13#v2)**  *[[24:30](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1470s)]*
+**[Sirach 13:2-4](/bible/sirach/13#v2)**  *[[25:11](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1511s)]*
 
 > <sup>[2](/bible/sirach/13#v2)</sup> Burden not thyself above thy power while thou livest; and have no fellowship with one that is mightier and richer than thyself: for how agree the kettle and the earthen pot together? for if the one be smitten against the other, it shall be broken.
 
@@ -169,7 +169,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - he will use thee: They'll just use us. They'll say, "Yeah, IUIC is here. Look at me. I got them to come here. I'm the elder." We've seen it time and time again. It doesn't work. That's why we don't go. I'm going to tell you why we don't go.
 
 
-**[Sirach 37:10](/bible/sirach/37#v10)**  *[[26:59](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1619s)]*
+**[Sirach 37:10](/bible/sirach/37#v10)**  *[[27:38](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=1658s)]*
 
 > <sup>[10](/bible/sirach/37#v10)</sup> Consult not with one that suspecteth thee: and hide thy counsel from such as envy thee.
 
@@ -178,14 +178,14 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - and hide thy counsel from such as envy thee: And hide your counsel from such as secretly hate your guts. So, we don't attend these meetings. We remain cordial. We remain courteous. Peaceful, respectful, but we will respectfully decline these gatherings.
 
 
-**[Sirach 13:4](/bible/sirach/13#v4)**  *[[34:38](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2078s)]*
+**[Sirach 13:4](/bible/sirach/13#v4)**  *[[35:21](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2121s)]*
 
 > <sup>[4](/bible/sirach/13#v4)</sup> If thou be for his profit, he will use thee: but if thou have nothing, he will forsake thee.
 
 - but if thou have nothing, he will forsake thee: He has no need for you. He'll use you and then get rid of you. Then after that, nah, get rid of him. Then I'm not important anymore. It's all about appearance. See, so all the camps are here, so we all believe in the same thing. That caused confusion.
 
 
-**[Sirach 13:20-23](/bible/sirach/13#v20)**  *[[35:26](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2126s)]*
+**[Sirach 13:20-23](/bible/sirach/13#v20)**  *[[35:51](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2151s)]*
 
 > <sup>[20](/bible/sirach/13#v20)</sup> As the proud hate humility: so doth the rich abhor the poor.
 >
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - and if he stumble, they will help to overthrow him: We make a mistake or we stumble or fumble on our words, whatever. They will try to destroy us, and we've seen it time and time again.
 
 
-**[Luke 12:13-21](/bible/luke/12#v13)**  *[[39:03](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2343s)]*
+**[Luke 12:13-21](/bible/luke/12#v13)**  *[[39:29](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2369s)]*
 
 > <sup>[13](/bible/luke/12#v13)</sup> And one of the company said unto him, Master, speak to my brother, that he divide the inheritance with me.
 
@@ -269,21 +269,21 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - and is not rich toward God: Is not rich toward God, but rich more towards his own possessions.
 
 
-**[James 1:11](/bible/james/1#v11)**  *[[44:00](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2640s)]*
+**[James 1:11](/bible/james/1#v11)**  *[[44:49](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2689s)]*
 
 > <sup>[11](/bible/james/1#v11)</sup> For the sun is no sooner risen with a burning heat, but it withereth the grass, and the flower thereof falleth, and the grace of the fashion of it perisheth: so also shall the rich man fade away in his ways.
 
 - so also shall the rich man fade away in his ways: The same way the sun withers up the flowers and the grass, likewise a rich man will fade away in his own ways. He'll be gone, too. He'll be out of here. That's why it's very scarce that the rich will make into the kingdom, because their possessions is their God, their status is their God. They're wise in their own conceit.
 
 
-**[John 1:15](/bible/john/1#v15)**  *[[44:51](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2691s)]*
+**[John 1:15](/bible/john/1#v15)**  *[[45:34](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2734s)]*
 
 > <sup>[15](/bible/john/1#v15)</sup> John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.
 
 - He that cometh after me is preferred before me: Here's the example you should follow here. So John is giving respect to the Messiah, who happens to be his cousin. Well, he was born before the Messiah was, but he's saying, "Even though I came before him, he's preferred before me, and he was before me." Cuz he's the Messiah himself. So John is giving respect to the Messiah, because he rolled the red carpet out, but he said, "Listen, despite me coming first, the Messiah comes first." Which is true biblically.
 
 
-**[John 1:16-18](/bible/john/1#v16)**  *[[49:58](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=2998s)]*
+**[John 1:16-18](/bible/john/1#v16)**  *[[50:31](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3031s)]*
 
 > <sup>[16](/bible/john/1#v16)</sup> And of his fulness have all we received, and grace for grace.
 >
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 > <sup>[18](/bible/john/1#v18)</sup> No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.
 
 
-**[John 1:23-27](/bible/john/1#v23)**  *[[50:51](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3051s)]*
+**[John 1:23-27](/bible/john/1#v23)**  *[[50:54](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3054s)]*
 
 > <sup>[23](/bible/john/1#v23)</sup> He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.
 
@@ -316,14 +316,14 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - After me cometh a man which is preferred before me: So, John have respect for the man that truly did come before him.
 
 
-**[Romans 16:7](/bible/romans/16#v7)**  *[[51:38](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3098s)]*
+**[Romans 16:7](/bible/romans/16#v7)**  *[[52:06](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3126s)]*
 
 > <sup>[7](/bible/romans/16#v7)</sup> Salute Andronicus and Junia, my kinsmen, and my fellowprisoners, who are of note among the apostles, who also were in Christ before me.
 
 - who also were in Christ before me: See how Paul gave respect to those that were in the truth, in Christ, before him? As John was. That's you, young man, got to understand. You're young. 6 years, 5, you're a babe. You know nothing. You've done nothing notable, other than announce on TV that you're Israel. Big whoop. Out on these streets putting in work, that's a whole different level. Going to the ghettos of Detroit, Baltimore, Haiti, Jamaica, Philly, Africa, the most dangerous places, Cuba, Puerto Rico, Mexico where the cartel is at. Cuba, where they speak no democracy at all and they arrest you for anything they want to arrest you for. Y'all don't understand that that's work. Not your status being converted into the truth. That's not work. And you can put in work. You have money, you have wealth, riches. You want to put in work, all praise. But don't bash those who are before you. That's how you'll get disrespected like this class. Don't do it. Know your place like Peter told Simon. That's not your lot. Stay in your place.
 
 
-**[Galatians 1:11-18](/bible/galatians/1#v11)**  *[[53:21](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3201s)]*
+**[Galatians 1:11-18](/bible/galatians/1#v11)**  *[[53:51](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3231s)]*
 
 > <sup>[11](/bible/galatians/1#v11)</sup> But I certify you, brethren, that the gospel which was preached of me is not after man.
 >
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - and abode with him fifteen days: With him for 2 weeks plus. Then I gained their trust. Paul didn't just jump in and say, "Hey, I'm in the truth now. Come see me." He didn't do that. Paul was a humble man, and Paul had every right to brag. Every right he had to brag. But he did not. He remained humble like as you celebrities should. And you rich people.
 
 
-**[2 Corinthians 11:5](/bible/2-corinthians/11#v5)**  *[[57:37](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3457s)]*
+**[2 Corinthians 11:5](/bible/2-corinthians/11#v5)**  *[[58:01](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3481s)]*
 
 > <sup>[5](/bible/2-corinthians/11#v5)</sup> For I suppose I was not a whit behind the very chiefest apostles.
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - though I be nothing: Meaning I'm right under the apostles, but I'm still nobody compared to them. Paul was a very humble man. And when he spoke about his status, when he was compelled to by disrespectful little boys in Corinth.
 
 
-**[Job 32:1-6](/bible/job/32#v1)**  *[[59:12](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3552s)]*
+**[Job 32:1-6](/bible/job/32#v1)**  *[[59:42](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3582s)]*
 
 > <sup>[1](/bible/job/32#v1)</sup> So these three men ceased to answer Job, because he was righteous in his own eyes.
 
@@ -409,7 +409,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - and durst not shew you mine opinion: And did not dare speak while grown folks is talking. See how young men are respectful at this time? He waited until it was his time to speak. He didn't just talk his talk recklessly to older men before him. Like Paul didn't do. Like John didn't do.
 
 
-**[Sirach 32:7-10](/bible/sirach/32#v7)**  *[[1:01:32](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3692s)]*
+**[Sirach 32:7-10](/bible/sirach/32#v7)**  *[[1:02:25](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3745s)]*
 
 > <sup>[7](/bible/sirach/32#v7)</sup> Speak, young man, if there be need of thee: and yet scarcely when thou art twice asked.
 
@@ -438,14 +438,14 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - and before a shamefaced man shall go favour: Before a shamefaced young man who knows his place shall come favor.
 
 
-**[1 Maccabees 14:29](/bible/1-maccabees/14#v29)**  *[[1:04:19](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3859s)]*
+**[1 Maccabees 14:29](/bible/1-maccabees/14#v29)**  *[[1:04:47](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3887s)]*
 
 > <sup>[29](/bible/1-maccabees/14#v29)</sup> Forasmuch as oftentimes there have been wars in the country, wherein for the maintenance of their sanctuary, and the law, Simon the son of Mattathias, of the posterity of Jarib, together with his brethren, put themselves in jeopardy, and resisting the enemies of their nation did their nation great honour:
 
 - Simon the son of Mattathias, of the posterity of Jarib, together with his brethren, put themselves in jeopardy: This is regarding the Maccabean family. Mattathias and his sons put themselves in jeopardy for their people. Put themselves in jeopardy and harm's way for the sake of their people. Likewise, us today do the same, like I mentioned before, going out in these streets, dangerous streets, dangerous cities, dangerous lands. Going on ships, going on planes, or planes usually go down, ships usually sink. But we do these things for the sake of the people. And we've been doing it long before you knew you were Israel, long before. Decades before.
 
 
-**[1 Maccabees 14:35](/bible/1-maccabees/14#v35)**  *[[1:05:14](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3914s)]*
+**[1 Maccabees 14:35](/bible/1-maccabees/14#v35)**  *[[1:05:53](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=3953s)]*
 
 > <sup>[35](/bible/1-maccabees/14#v35)</sup> The people therefore sang the acts of Simon, and unto what glory he thought to bring his nation, made him their governor and chief priest, because he had done all these things, and for the justice and faith which he kept to his nation, and for that he sought by all means to exalt his people.
 
@@ -460,7 +460,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 - and for that he sought by all means to exalt his people: Going out there and teaching, putting the videos out, shout out Tuesdays. That's him trying to exalt his people. So, I take it very, very personal when people have his name in their mouth. I will blast you week to week. Don't do it. Leave his name out your mouth and stay in your place, 6-year-old. That's it. Not personal, it's the Lord's business.
 
 
-**[Sirach 28:17-26](/bible/sirach/28#v17)**  *[[1:07:37](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=4057s)]*
+**[Sirach 28:17-26](/bible/sirach/28#v17)**  *[[1:07:59](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=4079s)]*
 
 > <sup>[17](/bible/sirach/28#v17)</sup> The stroke of the whip maketh marks in the flesh: but the stroke of the tongue breaketh the bones.
 
@@ -509,7 +509,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "money"]
 
 ## In Closing
 
-*[[1:09:55](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=4195s)]* With that we going to say Shalom.
+*[[1:09:59](https://www.youtube.com/watch?v=QdHYQ1WEVnw&t=4199s)]* With that we going to say Shalom.
 
 ---
 

@@ -21,14 +21,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "persecution", 
 
 ## Scriptures Opened
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[10:25](https://www.youtube.com/watch?v=vKaUTUND7_c&t=625s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[10:32](https://www.youtube.com/watch?v=vKaUTUND7_c&t=632s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
 - Surely oppression maketh a wise man mad: So we are an oppressed people, whether we're in the United States, United Snakes of America, or whether we're scattered throughout the diaspora, whether it be the Caribbean islands, even on the continent of Africa, we are an oppressed people. But God says surely oppression maketh a wise man mad, because a wise man is going to look at his people, look at the condition, look at the estate of your people, and you're going to formulate a plan to help resolve those issues.
 
 
-*[[11:53](https://www.youtube.com/watch?v=vKaUTUND7_c&t=713s)]* And today's title is You're Worth More Than Gold. You're worth more than gold, and that statement is twofold. I'm going to show you how as we proceed in today's lesson.
+*[[11:50](https://www.youtube.com/watch?v=vKaUTUND7_c&t=710s)]* And today's title is You're Worth More Than Gold. You're worth more than gold, and that statement is twofold. I'm going to show you how as we proceed in today's lesson.
 
 **[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[12:08](https://www.youtube.com/watch?v=vKaUTUND7_c&t=728s)]*
 
@@ -41,14 +41,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "persecution", 
 - but they had no comforter: But the they here is talking about the Israelites. The Israelites had no comforter.
 
 
-**[Psalms 23:4](/bible/psalms/23#v4)**  *[[14:21](https://www.youtube.com/watch?v=vKaUTUND7_c&t=861s)]*
+**[Psalms 23:4](/bible/psalms/23#v4)**  *[[14:18](https://www.youtube.com/watch?v=vKaUTUND7_c&t=858s)]*
 
 > <sup>[4](/bible/psalms/23#v4)</sup> Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.
 
 - thy rod and thy staff they comfort me: And this is not talking about, the shadow of the valley of death is not talking about you can't pay your bills, you got fired from your job and you're having a hard time looking for work. Nope, this is not what it's talking about, and that's what we grew up in the Christian church, unfortunately.
 
 
-**[Psalms 107:10-12](/bible/psalms/107#v10)**  *[[16:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=962s)]*
+**[Psalms 107:10-12](/bible/psalms/107#v10)**  *[[16:06](https://www.youtube.com/watch?v=vKaUTUND7_c&t=966s)]*
 
   Precepts:
   - **[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "persecution", 
 - they fell down, and there was none to help: We fell down to our knees.
 
 
-**[Psalms 23:4](/bible/psalms/23#v4)**  *[[20:06](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1206s)]*
+**[Psalms 23:4](/bible/psalms/23#v4)**  *[[20:15](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1215s)]*
 
 > <sup>[4](/bible/psalms/23#v4)</sup> Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.
 
@@ -82,21 +82,21 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "persecution", 
 - thy rod and thy staff they comfort me: Your rod and your staff comforts me.
 
 
-**[Psalms 110:3](/bible/psalms/110#v3)**  *[[20:43](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1243s)]*
+**[Psalms 110:3](/bible/psalms/110#v3)**  *[[21:10](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1270s)]*
 
 > <sup>[3](/bible/psalms/110#v3)</sup> Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth.
 
 - Thy people shall be willing in the day of thy power: This is talking about Christ's return. Christ is our comforter, we read about that in the Book of John. What else gives us comfort? The scriptures, the spirit of Christ through the scriptures.
 
 
-**[Psalms 119:76](/bible/psalms/119#v76)**  *[[21:27](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1287s)]*
+**[Psalms 119:76](/bible/psalms/119#v76)**  *[[21:38](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1298s)]*
 
 > <sup>[76](/bible/psalms/119#v76)</sup> Let, I pray thee, thy merciful kindness be for my comfort, according to thy word unto thy servant.
 
 - according to thy word unto thy servant: So the comfort is through thy what? According to thy word.
 
 
-**[Baruch 4:30](/bible/baruch/4#v30)**  *[[22:13](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1333s)]*
+**[Baruch 4:30](/bible/baruch/4#v30)**  *[[22:29](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1349s)]*
 
 > <sup>[30](/bible/baruch/4#v30)</sup> Take a good heart, O Jerusalem: for he that gave thee that name will comfort thee.
 
@@ -105,16 +105,16 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "persecution", 
 
 *[[23:16](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1396s)]* So we're supposed to find joy in the scriptures, brothers and sisters. When we read about the history of our forefathers, their valiant work, even the trials and tribulations that they faced and they were able to overcome, we're supposed to go into the scriptures and extract the positive stuff out of all the negative. Why? To give us hope in these last days.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[23:30](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1410s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[23:41](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1421s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - that we through patience and comfort of the scriptures might have hope: That's the only thing that's going to give us comfort. We're not going to find comfort in America, you're not going to find comfort in religion, you're not going to find comfort in politics. The only thing we're going to find comfort is in the scriptures.
 
 
-*[[24:36](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1476s)]* Like I said, we seen a lot of things yesterday, me and a couple of the other brothers. We seen a lot of tools of oppression that the so-called white man is still using on our people today, but the most high says we're supposed to find comfort in these scriptures.
+*[[24:40](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1480s)]* Like I said, we seen a lot of things yesterday, me and a couple of the other brothers. We seen a lot of tools of oppression that the so-called white man is still using on our people today, but the most high says we're supposed to find comfort in these scriptures.
 
-**[Job 8:8](/bible/job/8#v8)**  *[[25:24](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1524s)]*
+**[Job 8:8](/bible/job/8#v8)**  *[[25:30](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1530s)]*
 
 > <sup>[8](/bible/job/8#v8)</sup> For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers:
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "persecution", 
 
 *[[27:27](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1647s)]* Now let's go to Genesis the 25th chapter, let's read about our forefathers. For those of our people online who are watching, who don't know the origin of the so-called white man, you're about to read the origin of the so-called white man.
 
-**[Genesis 25:23-30](/bible/genesis/25#v23)**  *[[28:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1682s)]*
+**[Genesis 25:23-30](/bible/genesis/25#v23)**  *[[28:52](https://www.youtube.com/watch?v=vKaUTUND7_c&t=1732s)]*
 
 > <sup>[23](/bible/genesis/25#v23)</sup> And the Lord said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.
 
@@ -198,7 +198,7 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 - that thou shalt break his yoke from off thy neck: And that's something that Esau always remembers. They know at one time we had them under our foot and we was ruling over them, even prior to the Dark Ages. They read about King David and his men.
 
 
-**[2 Kings 8:20-22](/bible/2-kings/8#v20)**  *[[41:17](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2477s)]*
+**[2 Kings 8:20-22](/bible/2-kings/8#v20)**  *[[41:14](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2474s)]*
 
 > <sup>[20](/bible/2-kings/8#v20)</sup> In his days Edom revolted from under the hand of Judah, and made a king over themselves.
 
@@ -217,7 +217,7 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 
 *[[43:50](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2630s)]* Prior to them revolting, brothers, Edom was our servants. They were our slaves. That's why in this time we call them slaves on the loose.
 
-**[2 Samuel 8:14-15](/bible/2-samuel/8#v14)**  *[[44:01](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2641s)]*
+**[2 Samuel 8:14-15](/bible/2-samuel/8#v14)**  *[[45:44](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2744s)]*
 
 > <sup>[14](/bible/2-samuel/8#v14)</sup> And he put garrisons in Edom; throughout all Edom put he garrisons, and all they of Edom became David’s servants. And the Lord preserved David whithersoever he went.
 
@@ -228,7 +228,7 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 - and David executed judgment and justice unto all his people: How is that? Because we was in our righteousness, we was keeping the laws of God. So the most high put it in David's hand to subdue all these nations. Why? Because we were keeping the Commandments of God.
 
 
-**[1 Kings 11:15](/bible/1-kings/11#v15)**  *[[46:44](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2804s)]*
+**[1 Kings 11:15](/bible/1-kings/11#v15)**  *[[46:51](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2811s)]*
 
 > <sup>[15](/bible/1-kings/11#v15)</sup> For it came to pass, when David was in Edom, and Joab the captain of the host was gone up to bury the slain, after he had smitten every male in Edom;
 
@@ -237,14 +237,14 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 
 *[[47:26](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2846s)]* Still some more nice beautiful history in our Bible. This is what inspired me to put together today's class: all the oppression that we seen yesterday with our brothers in the freedman towns, the hell that they catching from Esau. But at one time we used to give them hell, and Esau knows that until this very day.
 
-**[2 Kings 14:7](/bible/2-kings/14#v7)**  *[[47:50](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2870s)]*
+**[2 Kings 14:7](/bible/2-kings/14#v7)**  *[[48:04](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2884s)]*
 
 > <sup>[7](/bible/2-kings/14#v7)</sup> He slew of Edom in the valley of salt ten thousand, and took Selah by war, and called the name of it Joktheel unto this day.
 
 - He slew of Edom in the valley of salt ten thousand: That's a lot of dead bodies. 10,000 slew in the valley of salt.
 
 
-**[2 Chronicles 25:11-12](/bible/2-chronicles/25#v11)**  *[[48:39](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2919s)]*
+**[2 Chronicles 25:11-12](/bible/2-chronicles/25#v11)**  *[[49:38](https://www.youtube.com/watch?v=vKaUTUND7_c&t=2978s)]*
 
 > <sup>[11](/bible/2-chronicles/25#v11)</sup> And Amaziah strengthened himself, and led forth his people, and went to the valley of salt, and smote of the children of Seir ten thousand.
 
@@ -259,14 +259,14 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 - that they all were broken in pieces: Brothers and sisters, Esau remembers this history. They know this. Why you think they trying to stop the Israelites from getting back, coming together, trying to stop the return of Christ? Because they know soon as Christ comes back it's going to happen all over again. These things are going to happen all over again.
 
 
-**[1 Maccabees 5:3](/bible/1-maccabees/5#v3)**  *[[51:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=3062s)]*
+**[1 Maccabees 5:3](/bible/1-maccabees/5#v3)**  *[[51:10](https://www.youtube.com/watch?v=vKaUTUND7_c&t=3070s)]*
 
 > <sup>[3](/bible/1-maccabees/5#v3)</sup> Then Judas fought against the children of Esau in Idumea at Arabattine, because they besieged Israel: and he gave them a great overthrow, and abated their courage, and took their spoils.
 
 - and abated their courage: He abated their courage, cuz he was destroying them.
 
 
-**[1 Maccabees 5:65](/bible/1-maccabees/5#v65)**  *[[52:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=3122s)]*
+**[1 Maccabees 5:65](/bible/1-maccabees/5#v65)**  *[[52:08](https://www.youtube.com/watch?v=vKaUTUND7_c&t=3128s)]*
 
 > <sup>[65](/bible/1-maccabees/5#v65)</sup> Afterward went Judas forth with his brethren, and fought against the children of Esau in the land toward the south, where he smote Hebron, and the towns thereof, and pulled down the fortress of it, and burned the towers thereof round about.
 
@@ -311,7 +311,7 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 
 *[[1:06:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=3962s)]* So now we're going to slowly get into the topic. Today's topic is called You're Worth More Than Gold. You're going to see why I took this route, this long route, just to get to this point.
 
-**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[1:07:03](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4023s)]*
+**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[1:07:14](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4034s)]*
 
 > <sup>[2](/bible/malachi/1#v2)</sup> I have loved you, saith the Lord. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob’s brother? saith the Lord: yet I loved Jacob,
 
@@ -326,7 +326,7 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 - Whereas Edom saith, We are impoverished: Whereas Edom saith, the white man saith, we are impoverished. When were they impoverished? When did God lay his mountains and his heritage waste for the dragons of the wilderness? Also known as the Dark Ages. Write that down.
 
 
-**[Obadiah 1:2-3](/bible/obadiah/1#v2)**  *[[1:10:18](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4218s)]*
+**[Obadiah 1:2-3](/bible/obadiah/1#v2)**  *[[1:10:57](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4257s)]*
 
 > <sup>[2](/bible/obadiah/1#v2)</sup> Behold, I have made thee small among the heathen: thou art greatly despised.
 
@@ -339,7 +339,7 @@ Reading from The Byzantium book, a book about the Dark Ages, p. 105, artifact 91
 
 <div class="reading">
 
-Reading from An online entry, "Hairy men, wild men", Monday the 30th of December 2013  *[[1:13:15](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4395s)]*
+Reading from An online entry, "Hairy men, wild men", Monday the 30th of December 2013  *[[1:13:05](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4385s)]*
 
 > Hairy men, wild men. The image above comes from my previous entry.
 
@@ -358,7 +358,7 @@ Reading from An online entry, "Hairy men, wild men", Monday the 30th of December
 
 *[[1:16:23](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4583s)]* Now you have the knights. We were the knights. Wild men in red shoes: that's why they love crossdressing today. That's why they passed that law, that LGBTQ, it's in their spirit. So the wild men crossdressing, and they didn't have shoes, so they stole it. That's why up above it call them robbers. They stole it. Who had the shoes? We had the shoes.
 
-**[Job 30:1-3](/bible/job/30#v1)**  *[[1:20:36](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4836s)]*
+**[Job 30:1-3](/bible/job/30#v1)**  *[[1:20:39](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4839s)]*
 
 > <sup>[1](/bible/job/30#v1)</sup> But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock.
 
@@ -377,7 +377,7 @@ Reading from An online entry, "Hairy men, wild men", Monday the 30th of December
 - fleeing into the wilderness: Hence the name wild men.
 
 
-*[[1:22:39](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4959s)]* Now Arthur Koestler, he brings it up to a different age in time. He brings it up a little further up, maybe to the 13th, 14th century, during the time of what's called the Khazars. That's the so-called Jewish people you see today. He said if the so-called Jewish people were the Jews, they would have to be a 13th tribe. Why? Because all the other tribes are black.
+*[[1:22:43](https://www.youtube.com/watch?v=vKaUTUND7_c&t=4963s)]* Now Arthur Koestler, he brings it up to a different age in time. He brings it up a little further up, maybe to the 13th, 14th century, during the time of what's called the Khazars. That's the so-called Jewish people you see today. He said if the so-called Jewish people were the Jews, they would have to be a 13th tribe. Why? Because all the other tribes are black.
 
 <div class="reading">
 
@@ -396,7 +396,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler  *[[1:23:45](https://www.
 </div>
 
 
-**[Job 30:4-6](/bible/job/30#v4)**  *[[1:26:53](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5213s)]*
+**[Job 30:4-6](/bible/job/30#v4)**  *[[1:27:00](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5220s)]*
 
 > <sup>[4](/bible/job/30#v4)</sup> Who cut up mallows by the bushes, and juniper roots for their meat.
 
@@ -409,9 +409,9 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler  *[[1:23:45](https://www.
 > <sup>[6](/bible/job/30#v6)</sup> To dwell in the clifts of the valleys, in caves of the earth, and in the rocks.
 
 
-*[[1:28:20](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5300s)]* **The wild man tapestry** — This is a tapestry. You have the wild man to the left, Esau, being driven into the wilderness, eating lice from his underwears. But slowly, slowly, through the process of time, they were going to raise up and overtake us. Who do you see in the castles? What color are they, brothers, sisters? Black. No, we ruled, we ruled Europe. The information is out there. And this is something they remember, because they were able to put it together in a quilt, a tapestry.
+*[[1:28:54](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5334s)]* **The wild man tapestry** — This is a tapestry. You have the wild man to the left, Esau, being driven into the wilderness, eating lice from his underwears. But slowly, slowly, through the process of time, they were going to raise up and overtake us. Who do you see in the castles? What color are they, brothers, sisters? Black. No, we ruled, we ruled Europe. The information is out there. And this is something they remember, because they were able to put it together in a quilt, a tapestry.
 
-**[Job 30:7-8](/bible/job/30#v7)**  *[[1:30:16](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5416s)]*
+**[Job 30:7-8](/bible/job/30#v7)**  *[[1:30:08](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5408s)]*
 
 > <sup>[7](/bible/job/30#v7)</sup> Among the bushes they brayed; under the nettles they were gathered together.
 >
@@ -426,9 +426,9 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler  *[[1:23:45](https://www.
 
 *[[1:34:17](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5657s)]* **In The News: A scene with Fred Sanford showing his family crest: "Right there, that's Ethiopia, that's where my family came from... a shield showing that we were great warriors, with a Jewish star on it."** — So they put it in these shows, they put it in these movies. The crest, we see that all throughout the Dark Ages.
 
-*[[1:36:11](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5771s)]* **In The News: The same scene: "You are a descendant of a king, a king of the Jews."** — You hear that, brothers? You are descendant of a king, the king of the Jews. You are the Israelites. Esau knows this. They put it in the movies, but it goes over everybody's head.
+*[[1:36:10](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5770s)]* **In The News: The same scene: "You are a descendant of a king, a king of the Jews."** — You hear that, brothers? You are descendant of a king, the king of the Jews. You are the Israelites. Esau knows this. They put it in the movies, but it goes over everybody's head.
 
-**[Job 30:8-10](/bible/job/30#v8)**  *[[1:37:11](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5831s)]*
+**[Job 30:8-10](/bible/job/30#v8)**  *[[1:37:05](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5825s)]*
 
 > <sup>[8](/bible/job/30#v8)</sup> They were children of fools, yea, children of base men: they were viler than the earth.
 >
@@ -441,7 +441,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler  *[[1:23:45](https://www.
 - and spare not to spit in my face: And they spit in our face, physically and spiritually.
 
 
-**[Daniel 4:16](/bible/daniel/4#v16)**  *[[1:38:27](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5907s)]*
+**[Daniel 4:16](/bible/daniel/4#v16)**  *[[1:38:54](https://www.youtube.com/watch?v=vKaUTUND7_c&t=5934s)]*
 
 > <sup>[16](/bible/daniel/4#v16)</sup> Let his heart be changed from man’s, and let a beast’s heart be given unto him; and let seven times pass over him.
 
@@ -450,7 +450,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler  *[[1:23:45](https://www.
 - and let a beast's heart be given unto him: This is when he became a wild man.
 
 
-**[Daniel 4:25](/bible/daniel/4#v25)**  *[[1:40:25](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6025s)]*
+**[Daniel 4:25](/bible/daniel/4#v25)**  *[[1:40:33](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6033s)]*
 
 > <sup>[25](/bible/daniel/4#v25)</sup> That they shall drive thee from men, and thy dwelling shall be with the beasts of the field, and they shall make thee to eat grass as oxen, and they shall wet thee with the dew of heaven, and seven times shall pass over thee, till thou know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will.
 
@@ -465,7 +465,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler  *[[1:23:45](https://www.
 
 <div class="reading">
 
-Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:53](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6293s)]*
+Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:45:00](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6300s)]*
 
 > The performers, their faces artificially blackened, played the roles of ignorant, lazy, joyous blacks. Audiences roared with laughter.
 
@@ -480,9 +480,9 @@ Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:
 </div>
 
 
-*[[1:47:32](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6452s)]* So now the so-called white man, we set him up. We allowed him to come in, infiltrated, and he overthrew us. Why? Because it was prophecy. Now we're going to go into the Renaissance period.
+*[[1:47:35](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6455s)]* So now the so-called white man, we set him up. We allowed him to come in, infiltrated, and he overthrew us. Why? Because it was prophecy. Now we're going to go into the Renaissance period.
 
-**[Revelation 13:14](/bible/revelation/13#v14)**  *[[1:47:40](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6460s)]*
+**[Revelation 13:14](/bible/revelation/13#v14)**  *[[1:47:52](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6472s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 
@@ -491,7 +491,7 @@ Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:
 - and did live: 1453, the Renaissance period. So what you want to do, you want to underline that part and put Renaissance period. What is the Renaissance period? The rebirth of the so-called white man into power.
 
 
-**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[1:48:29](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6509s)]*
+**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[1:48:57](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6537s)]*
 
 > <sup>[3](/bible/malachi/1#v3)</sup> And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.
 
@@ -506,7 +506,7 @@ Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:
 - and they shall call them, The border of wickedness: Notice that's plural there, not singular. Call them, meaning all Esau, the border of wickedness.
 
 
-**[Obadiah 1:3-4](/bible/obadiah/1#v3)**  *[[1:49:55](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6595s)]*
+**[Obadiah 1:3-4](/bible/obadiah/1#v3)**  *[[1:50:06](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6606s)]*
 
 > <sup>[3](/bible/obadiah/1#v3)</sup> The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
@@ -523,7 +523,7 @@ Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:
 - thence will I bring thee down: God said he's going to bring them down.
 
 
-**[Deuteronomy 28:49-50](/bible/deuteronomy/28#v49)**  *[[1:51:07](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6667s)]*
+**[Deuteronomy 28:49-50](/bible/deuteronomy/28#v49)**  *[[1:51:15](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6675s)]*
 
 > <sup>[49](/bible/deuteronomy/28#v49)</sup> The Lord shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand;
 
@@ -536,9 +536,9 @@ Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:
 - nor shew favour to the young: They didn't care about the young. The young had to serve slavery too. The young was used as gator bait. They didn't care.
 
 
-*[[1:52:23](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6743s)]* So Revelation 6 talks about the different periods of times when Esau was conquering. Every horse is about Esau. You can precept this with Zechariah the 6th chapter.
+*[[1:52:41](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6761s)]* So Revelation 6 talks about the different periods of times when Esau was conquering. Every horse is about Esau. You can precept this with Zechariah the 6th chapter.
 
-**[Revelation 6:4](/bible/revelation/6#v4)**  *[[1:52:53](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6773s)]*
+**[Revelation 6:4](/bible/revelation/6#v4)**  *[[1:53:09](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6789s)]*
 
 > <sup>[4](/bible/revelation/6#v4)</sup> And there went out another horse that was red: and power was given to him that sat thereon to take peace from the earth, and that they should kill one another: and there was given unto him a great sword.
 
@@ -549,7 +549,7 @@ Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:
 - and there was given unto him a great sword: That's how he conquered, and he got the best places: the great sword.
 
 
-**[Deuteronomy 32:25-26](/bible/deuteronomy/32#v25)**  *[[1:53:52](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6832s)]*
+**[Deuteronomy 32:25-26](/bible/deuteronomy/32#v25)**  *[[1:54:00](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6840s)]*
 
 > <sup>[25](/bible/deuteronomy/32#v25)</sup> The sword without, and terror within, shall destroy both the young man and the virgin, the suckling also with the man of gray hairs.
 
@@ -560,7 +560,7 @@ Reading from The Jim Crow Museum of Racist Memorabilia, a virtual tour  *[[1:44:
 - I would make the remembrance of them to cease from among men: Why? Because we broke God's Commandments.
 
 
-**[Psalms 73:19](/bible/psalms/73#v19)**  *[[1:55:28](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6928s)]*
+**[Psalms 73:19](/bible/psalms/73#v19)**  *[[1:55:37](https://www.youtube.com/watch?v=vKaUTUND7_c&t=6937s)]*
 
 > <sup>[19](/bible/psalms/73#v19)</sup> How are they brought into desolation, as in a moment! they are utterly consumed with terrors.
 
@@ -584,7 +584,7 @@ Reading from Lynching postcards  *[[1:57:16](https://www.youtube.com/watch?v=vKa
 </div>
 
 
-**[Deuteronomy 21:22-23](/bible/deuteronomy/21#v22)**  *[[1:58:26](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7106s)]*
+**[Deuteronomy 21:22-23](/bible/deuteronomy/21#v22)**  *[[1:58:48](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7128s)]*
 
 > <sup>[22](/bible/deuteronomy/21#v22)</sup> And if a man have committed a sin worthy of death, and he be to be put to death, and thou hang him on a tree:
 
@@ -595,9 +595,9 @@ Reading from Lynching postcards  *[[1:57:16](https://www.youtube.com/watch?v=vKa
 - which the Lord thy God giveth thee for an inheritance: So what does that say about America? America's cursed with the blood of slaves, the blood of kings. They didn't take our bodies down. They left them things overnight, sometime even days and weeks. So this whole place is cursed. That's why it could only be purified with fire. So that's another law that Esau broke.
 
 
-*[[1:59:53](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7193s)]* So what else did they do to us, to our bodies? Because Esau has an obsession with black bodies. They cut off our genitalia, they cut off our noses, our ears, and they kept it as memorabilia.
+*[[1:59:58](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7198s)]* So what else did they do to us, to our bodies? Because Esau has an obsession with black bodies. They cut off our genitalia, they cut off our noses, our ears, and they kept it as memorabilia.
 
-**[Ezekiel 23:25](/bible/ezekiel/23#v25)**  *[[2:00:20](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7220s)]*
+**[Ezekiel 23:25](/bible/ezekiel/23#v25)**  *[[2:00:19](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7219s)]*
 
 > <sup>[25](/bible/ezekiel/23#v25)</sup> And I will set my jealousy against thee, and they shall deal furiously with thee: they shall take away thy nose and thine ears; and thy remnant shall fall by the sword: they shall take thy sons and thy daughters; and thy residue shall be devoured by the fire.
 
@@ -606,7 +606,7 @@ Reading from Lynching postcards  *[[1:57:16](https://www.youtube.com/watch?v=vKa
 - and thy residue shall be devoured by the fire: We have images of that, as they were hanging us, they burnt us, burnt us to a black crisp.
 
 
-**[Nehemiah 9:37](/bible/nehemiah/9#v37)**  *[[2:01:37](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7297s)]*
+**[Nehemiah 9:37](/bible/nehemiah/9#v37)**  *[[2:02:06](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7326s)]*
 
 > <sup>[37](/bible/nehemiah/9#v37)</sup> And it yieldeth much increase unto the kings whom thou hast set over us because of our sins: also they have dominion over our bodies, and over our cattle, at their pleasure, and we are in great distress.
 
@@ -615,21 +615,21 @@ Reading from Lynching postcards  *[[1:57:16](https://www.youtube.com/watch?v=vKa
 - also they have dominion over our bodies: So they have possession over our bodies. So Esau is obsessed with our bodies, to where they would lynch us and cut off our body parts as memorabilia.
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[2:03:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7382s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[2:03:17](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7397s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
 - Let us make man in our image: Going to the first man Adam, which was a black man. So the first man was made in the image and glory of God.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[2:03:40](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7420s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[2:03:45](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7425s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
 - And the Lord God formed man of the dust of the ground: So the Bible says the Lord God formed man of the dust of the ground.
 
 
-**[1 Corinthians 11:7](/bible/1-corinthians/11#v7)**  *[[2:04:03](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7443s)]*
+**[1 Corinthians 11:7](/bible/1-corinthians/11#v7)**  *[[2:04:17](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7457s)]*
 
 > <sup>[7](/bible/1-corinthians/11#v7)</sup> For a man indeed ought not to cover his head, forasmuch as he is the image and glory of God: but the woman is the glory of the man.
 
@@ -638,14 +638,14 @@ Reading from Lynching postcards  *[[1:57:16](https://www.youtube.com/watch?v=vKa
 - but the woman is the glory of the man: And you are the glory of the man. That's where the word woman comes from, made from man.
 
 
-**[2 Esdras 4:7](/bible/2-esdras/4#v7)**  *[[2:05:20](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7520s)]*
+**[2 Esdras 4:7](/bible/2-esdras/4#v7)**  *[[2:05:24](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7524s)]*
 
 > <sup>[7](/bible/2-esdras/4#v7)</sup> And he said unto me, If I should ask thee how great dwellings are in the midst of the sea, or how many springs are in the beginning of the deep, or how many springs are above the firmament, or which are the outgoings of paradise:
 
 - or which are the outgoings of paradise: So now we're talking about above the firmament, the heavens.
 
 
-**[2 Esdras 3:5-6](/bible/2-esdras/3#v5)**  *[[2:05:48](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7548s)]*
+**[2 Esdras 3:5-6](/bible/2-esdras/3#v5)**  *[[2:06:00](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7560s)]*
 
 > <sup>[5](/bible/2-esdras/3#v5)</sup> And gavest a body unto Adam without soul, which was the workmanship of thine hands, and didst breathe into him the breath of life, and he was made living before thee.
 >
@@ -667,11 +667,11 @@ Reading from An article on space.com  *[[2:07:26](https://www.youtube.com/watch?
 </div>
 
 
-*[[2:09:01](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7741s)]* From him come we all. And remember Adam, what did Adam say Eve was? Eve is the mother of all living. So all nations come out of us, come out of Adam and Eve.
+*[[2:09:19](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7759s)]* From him come we all. And remember Adam, what did Adam say Eve was? Eve is the mother of all living. So all nations come out of us, come out of Adam and Eve.
 
-*[[2:09:50](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7790s)]* So now we're going to go right into the topic. You are worth more than gold. This is the spiritual understanding of the title.
+*[[2:09:53](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7793s)]* So now we're going to go right into the topic. You are worth more than gold. This is the spiritual understanding of the title.
 
-**[Psalms 119:119](/bible/psalms/119#v119)**  *[[2:10:03](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7803s)]*
+**[Psalms 119:119](/bible/psalms/119#v119)**  *[[2:10:11](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7811s)]*
 
 > <sup>[119](/bible/psalms/119#v119)</sup> Thou puttest away all the wicked of the earth like dross: therefore I love thy testimonies.
 
@@ -680,7 +680,7 @@ Reading from An article on space.com  *[[2:07:26](https://www.youtube.com/watch?
 - therefore I love thy testimonies: Love God's testimony, because God's testimonies is what purifies us. Of course trials, tribulation, death, but God's testimonies, God's laws is what makes us that fine gold. That purifies us. You read about that in Sirach 2 and verse 5.
 
 
-**[Proverbs 25:4](/bible/proverbs/25#v4)**  *[[2:10:38](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7838s)]*
+**[Proverbs 25:4](/bible/proverbs/25#v4)**  *[[2:10:50](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7850s)]*
 
 > <sup>[4](/bible/proverbs/25#v4)</sup> Take away the dross from the silver, and there shall come forth a vessel for the finer.
 
@@ -689,28 +689,28 @@ Reading from An article on space.com  *[[2:07:26](https://www.youtube.com/watch?
 - and there shall come forth a vessel for the finer: What's the finer? Is the gold that God wants us to be, by removing the impurities from us, which is sin.
 
 
-**[Ezekiel 22:18](/bible/ezekiel/22#v18)**  *[[2:11:18](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7878s)]*
+**[Ezekiel 22:18](/bible/ezekiel/22#v18)**  *[[2:11:34](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7894s)]*
 
 > <sup>[18](/bible/ezekiel/22#v18)</sup> Son of man, the house of Israel is to me become dross: all they are brass, and tin, and iron, and lead, in the midst of the furnace; they are even the dross of silver.
 
 - the house of Israel is to me become dross: Because of sin.
 
 
-**[2 Esdras 5:36](/bible/2-esdras/5#v36)**  *[[2:12:31](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7951s)]*
+**[2 Esdras 5:36](/bible/2-esdras/5#v36)**  *[[2:12:39](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7959s)]*
 
 > <sup>[36](/bible/2-esdras/5#v36)</sup> And he said unto me, Number me the things that are not yet come, gather me together the drops that are scattered abroad, make me the flowers green again that are withered,
 
 - gather me together the drops that are scattered abroad: That's talking about the Israelites that was scattered abroad. That's going into the Israelites in slavery.
 
 
-**[Isaiah 1:26](/bible/isaiah/1#v26)**  *[[2:12:54](https://www.youtube.com/watch?v=vKaUTUND7_c&t=7974s)]*
+**[Isaiah 1:26](/bible/isaiah/1#v26)**  *[[2:13:20](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8000s)]*
 
 > <sup>[26](/bible/isaiah/1#v26)</sup> And I will restore thy judges as at the first, and thy counsellors as at the beginning: afterward thou shalt be called, The city of righteousness, the faithful city.
 
 - afterward thou shalt be called, The city of righteousness: So the righteousness is what's going to bring us back to that gold state that the most high wants us to become.
 
 
-**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[2:13:36](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8016s)]*
+**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[2:13:47](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8027s)]*
 
 > <sup>[1](/bible/lamentations/4#v1)</sup> How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street.
 
@@ -721,7 +721,7 @@ Reading from An article on space.com  *[[2:07:26](https://www.youtube.com/watch?
 - the work of the hands of the potter: Who did this? God did that. Why? Because we broke the Commandments of God.
 
 
-*[[2:14:33](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8073s)]* Now we're going to go into the carnal aspect of you are worth more than gold. We discussed the spiritual aspect, now we're going into the carnal aspect. So this is Bartholomew. This is one of the disciples of Christ.
+*[[2:14:36](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8076s)]* Now we're going to go into the carnal aspect of you are worth more than gold. We discussed the spiritual aspect, now we're going into the carnal aspect. So this is Bartholomew. This is one of the disciples of Christ.
 
 <div class="reading">
 
@@ -736,7 +736,7 @@ Reading from An article on Bartholomew  *[[2:15:06](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from "10 things you may not know about Nat Turner"  *[[2:15:41](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8141s)]*
+Reading from "10 things you may not know about Nat Turner"  *[[2:15:56](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8156s)]*
 
 > 10 things you may not know about Nat Turner.
 
@@ -751,7 +751,7 @@ Reading from "10 things you may not know about Nat Turner"  *[[2:15:41](https://
 
 <div class="reading">
 
-Reading from Human leather, from the Jim Crow Museum, 2013  *[[2:17:20](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8240s)]*
+Reading from Human leather, from the Jim Crow Museum, 2013  *[[2:17:34](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8254s)]*
 
 > So unfortunately there is some truth to what you ask. I've read about many deplorable practices that occurred during slavery in Jim Crow.
 
@@ -762,7 +762,7 @@ Reading from Human leather, from the Jim Crow Museum, 2013  *[[2:17:20](https://
 </div>
 
 
-**[Micah 3:3](/bible/micah/3#v3)**  *[[2:18:30](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8310s)]*
+**[Micah 3:3](/bible/micah/3#v3)**  *[[2:18:53](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8333s)]*
 
 > <sup>[3](/bible/micah/3#v3)</sup> Who also eat the flesh of my people, and flay their skin from off them; and they break their bones, and chop them in pieces, as for the pot, and as flesh within the caldron.
 
@@ -773,7 +773,7 @@ Reading from Human leather, from the Jim Crow Museum, 2013  *[[2:17:20](https://
 
 <div class="reading">
 
-Reading from A paper on the extraction of melanin from skin, from 1920  *[[2:19:40](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8380s)]*
+Reading from A paper on the extraction of melanin from skin, from 1920  *[[2:21:14](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8474s)]*
 
 > The melanin obtained by Abel and Davis from negro skin was left in the form of pigment granules.
 
@@ -795,7 +795,7 @@ Reading from Articles on melanin  *[[2:22:19](https://www.youtube.com/watch?v=vK
 
 <div class="reading">
 
-Reading from An article on Henrietta Lacks  *[[2:25:56](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8756s)]*
+Reading from An article on Henrietta Lacks  *[[2:26:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8762s)]*
 
 > An African-American woman whose cancer cells are the source of the HeLa cell line, the first immortalized human cell line and one of the most important cell lines.
 
@@ -806,7 +806,7 @@ Reading from An article on Henrietta Lacks  *[[2:25:56](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from "Abortion opponents protest COVID-19 vaccines' use of fetal cells"  *[[2:26:44](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8804s)]*
+Reading from "Abortion opponents protest COVID-19 vaccines' use of fetal cells"  *[[2:27:02](https://www.youtube.com/watch?v=vKaUTUND7_c&t=8822s)]*
 
 > COVID-19 vaccine candidates that are manufactured using cells derived from human fetuses electively aborted decades ago.
 

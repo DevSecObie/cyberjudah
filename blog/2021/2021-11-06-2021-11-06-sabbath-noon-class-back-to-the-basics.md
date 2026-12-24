@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "love", "sabbath", "salvation", "the-word"]
 
 ## Introduction
 
-*[[5:59](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=359s)]* Shalom Israel, happy Sabbath to all brothers and sisters. Yes, Lord's will, he's opening our eyes to see today. Class, I mean, back to the basic, because a lot of y'all want to know... Y'all wanna know what the hell going on with Daniel, you wanna know what the hell going on with Revelation. They wanna know the twelve feathers. We're going to start at First John chapter 4 and verse 20.
+*[[6:01](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=361s)]* Shalom Israel, happy Sabbath to all brothers and sisters. Yes, Lord's will, he's opening our eyes to see today. Class, I mean, back to the basic, because a lot of y'all want to know... Y'all wanna know what the hell going on with Daniel, you wanna know what the hell going on with Revelation. They wanna know the twelve feathers. We're going to start at First John chapter 4 and verse 20.
 
 ## Scriptures Opened
 
-**[1 John 4:20-21](/bible/1-john/4#v20)**  *[[5:59](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=359s)]*
+**[1 John 4:20-21](/bible/1-john/4#v20)**  *[[6:52](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=412s)]*
 
 > <sup>[20](/bible/1-john/4#v20)</sup> If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?
 
@@ -36,9 +36,9 @@ tags: ["IUIC in the ClassRoom", "love", "sabbath", "salvation", "the-word"]
 - That he who loveth God love his brother also: Now my question to your brothers: that verse right here, I will need you to bring me somewhere with that verse. If we love our neighbor, so what we gonna do? Because people can say I love you, but what does that love in the scripture mean? How can you show me you love me by this verse? He's in the book of Leviticus. If you're gonna show me you love, you got to show me something.
 
 
-*[[10:00](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=600s)]* That's the action. Let's read that. If you say you love me, but you see me in there, you're not saying nothing to fix me, that means you don't love me. You sound good, but where's their love? Oh yo sis, what's up, you cannot operate like this, sis.
+*[[10:31](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=631s)]* That's the action. Let's read that. If you say you love me, but you see me in there, you're not saying nothing to fix me, that means you don't love me. You sound good, but where's their love? Oh yo sis, what's up, you cannot operate like this, sis.
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[10:56](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=656s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[11:04](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=664s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "love", "sabbath", "salvation", "the-word"]
 
 <div class="reading">
 
-Reading from The definition of grudge  *[[11:44](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=704s)]*
+Reading from The definition of grudge  *[[12:27](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=747s)]*
 
 > Grudge: to be unwilling to give or admit.
 
@@ -66,7 +66,7 @@ Reading from The definition of grudge  *[[11:44](https://www.youtube.com/watch?v
 </div>
 
 
-**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[13:41](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=821s)]*
+**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[14:00](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=840s)]*
 
 > <sup>[18](/bible/leviticus/19#v18)</sup> Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the Lord.
 
@@ -75,7 +75,7 @@ Reading from The definition of grudge  *[[11:44](https://www.youtube.com/watch?v
 - but thou shalt love thy neighbour as thyself: You see that, that's the key. You're supposed to love your neighbor as yourself. So if you love your neighbor as you love yourself, you see him in error, you're gonna check that brother. That's one thing that we're gonna have to ask the Lord: the spirit of checking brothers. Then we pray brother be checking us, so we'll be staying in this truth all the time.
 
 
-**[James 1:18-22](/bible/james/1#v18)**  *[[17:15](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=1035s)]*
+**[James 1:18-22](/bible/james/1#v18)**  *[[17:22](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=1042s)]*
 
 > <sup>[18](/bible/james/1#v18)</sup> Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures.
 
@@ -122,14 +122,14 @@ Reading from The definition of grudge  *[[11:44](https://www.youtube.com/watch?v
 - deceiving your own selves: You see that? When you do that, you deceive your own self. But you in here listen to verse after verse, scripture after scripture; these things is not entering. Why they're not entering? Because the world is more powerful to you than the word of God. Plus you black. Black people, the word of God can never enter to black people. Why you think we're still in captivity? It's because the word of God don't move you, because you trim your way to be loved.
 
 
-**[Sirach 27:12](/bible/sirach/27#v12)**  *[[41:03](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=2463s)]*
+**[Sirach 27:12](/bible/sirach/27#v12)**  *[[41:25](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=2485s)]*
 
 > <sup>[12](/bible/sirach/27#v12)</sup> If thou be among the indiscreet, observe the time; but be continually among men of understanding.
 
 - but be continually among men of understanding: What's so heavy: some things you don't have power over. They invite you at your job, you don't have power over there. But you set the environment: your friend call you in the world, yo, we gonna gather, I'm bringing a few of my girls out, you wanna come and hang with me? Then what you think they're gonna talk about, scripture? They're not gonna talk about scripture. So don't set yourself in that environment. That's why they say, be more with the brothers of understanding.
 
 
-**[James 1:23-25](/bible/james/1#v23)**  *[[43:18](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=2598s)]*
+**[James 1:23-25](/bible/james/1#v23)**  *[[43:35](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=2615s)]*
 
 > <sup>[23](/bible/james/1#v23)</sup> For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:
 
@@ -150,7 +150,7 @@ Reading from The definition of grudge  *[[11:44](https://www.youtube.com/watch?v
 - and continueth therein: You have to continue therein. That's not something you open off and on. But if you open it off and on, you forgot what kind of man you was. It's not something you just turn off then on; it's something you constantly endure. You're constantly in the word.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[49:21](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=2961s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[49:26](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=2966s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -163,9 +163,9 @@ Reading from The definition of grudge  *[[11:44](https://www.youtube.com/watch?v
 - and then thou shalt have good success: You see that? You want a good success in your life, you want to change your life, apply these words; the Lord gonna guide you, man.
 
 
-*[[55:28](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3328s)]* When you apply these things, your mind is in the spirit, right? There's a lot of good thoughts that pop up, they're able to guide you the right way: don't apply for this job, go here, don't take this position, because down the line is going to affect you. Don't listen to the money they offer you; down the line they're going to tell you to do them a favor. That's why you have to be mindful of things that open into you.
+*[[55:38](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3338s)]* When you apply these things, your mind is in the spirit, right? There's a lot of good thoughts that pop up, they're able to guide you the right way: don't apply for this job, go here, don't take this position, because down the line is going to affect you. Don't listen to the money they offer you; down the line they're going to tell you to do them a favor. That's why you have to be mindful of things that open into you.
 
-**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[56:08](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3368s)]*
+**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[56:36](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3396s)]*
 
 > <sup>[76](/bible/2-esdras/16#v76)</sup> And the guide of them who keep my commandments and precepts, saith the Lord God: let not your sins weigh you down, and let not your iniquities lift up themselves.
 
@@ -174,7 +174,7 @@ Reading from The definition of grudge  *[[11:44](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3461s)]*
+Reading from The definition of guide  *[[58:07](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3487s)]*
 
 > Guide: one that leads or directs another's way.
 
@@ -183,7 +183,7 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 </div>
 
 
-**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[59:24](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3564s)]*
+**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[1:00:07](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3607s)]*
 
 > <sup>[76](/bible/2-esdras/16#v76)</sup> And the guide of them who keep my commandments and precepts, saith the Lord God: let not your sins weigh you down, and let not your iniquities lift up themselves.
 
@@ -192,14 +192,14 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 - And the guide of them who keep my commandments: It's a big difference between a gift and a job. A gift, you can never get fired for a gift; but a job, they can fire you. Look at the sport figure: who can fire Michael Jordan? Who can fire LeBron James? That's not a job, that's a profession. You more greater than this.
 
 
-**[1 John 4:20](/bible/1-john/4#v20)**  *[[1:03:43](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3823s)]*
+**[1 John 4:20](/bible/1-john/4#v20)**  *[[1:04:23](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3863s)]*
 
 > <sup>[20](/bible/1-john/4#v20)</sup> If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?
 
 - how can he love God whom he hath not seen: You see that? How could you say you love God you have not seen? You're gonna show God you have not seen by loving your neighbor. When you love your neighbor, you show that love towards your neighbor, that you see God in him. That's how you see God. I can see God in him by showing the same mercy God show to me; I show it to him, so I see God in him, so I see God in her. You know why God said we need to be quiet? Because a lot of us want to talk.
 
 
-**[Ecclesiastes 5:1-2](/bible/ecclesiastes/5#v1)**  *[[1:06:11](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=3971s)]*
+**[Ecclesiastes 5:1-2](/bible/ecclesiastes/5#v1)**  *[[1:06:41](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=4001s)]*
 
 > <sup>[1](/bible/ecclesiastes/5#v1)</sup> Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil.
 
@@ -226,7 +226,7 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 - therefore let thy words be few: You see that? Let your word be few, man. Your mouth is not getting you anywhere. Whatever God established, let's follow that. Let's do what God said. When you conquer the thoughts, you're gonna wise for the best, because you are the best. You wonder why you're going through things? You're going through things because you're not being you. When you being you, you'll be able to see things before they happen into you. Because you start to see things in light, because God is light.
 
 
-**[1 John 1:5](/bible/1-john/1#v5)**  *[[1:13:07](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=4387s)]*
+**[1 John 1:5](/bible/1-john/1#v5)**  *[[1:13:23](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=4403s)]*
 
 > <sup>[5](/bible/1-john/1#v5)</sup> This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.
 
@@ -235,7 +235,7 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 - that God is light: Brother, what is the light? So we want to stay in that light of God, because we believe he's the light.
 
 
-**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[1:14:08](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=4448s)]*
+**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[1:14:46](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=4486s)]*
 
 > <sup>[23](/bible/proverbs/6#v23)</sup> For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life:
 
@@ -248,7 +248,7 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 - and reproofs of instruction: You see that? You need the instruction. That's what leaders there to do: to instruct you to do better. Everything in life is to discipline you to do better. Everything is a discipline to get you where you going. There is nothing in life it's not to discipline you to get the next step.
 
 
-**[1 John 4:11-12](/bible/1-john/4#v11)**  *[[1:22:37](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=4957s)]*
+**[1 John 4:11-12](/bible/1-john/4#v11)**  *[[1:22:55](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=4975s)]*
 
 > <sup>[11](/bible/1-john/4#v11)</sup> Beloved, if God so loved us, we ought also to love one another.
 
@@ -257,9 +257,9 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 > <sup>[12](/bible/1-john/4#v12)</sup> No man hath seen God at any time. If we love one another, God dwelleth in us, and his love is perfected in us.
 
 
-*[[1:24:41](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=5081s)]* **In The News: A scene from The Book of Eli, played by the captain: "It will give us control of them. If we want to rule more than one small town, we have to have it."** — Because you're looking at the four chapter lightly; there is nothing light about it. You're building a foundation for yourself, because there's going to be things take place, then the scripture you read is going to manifest in the congregation. This is strictly instruction. It's just like Cap said: the book is a book of instruction, man. You need that book. With that book you can control things, you can move elements with that book.
+*[[1:25:32](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=5132s)]* **In The News: A scene from The Book of Eli, played by the captain: "It will give us control of them. If we want to rule more than one small town, we have to have it."** — Because you're looking at the four chapter lightly; there is nothing light about it. You're building a foundation for yourself, because there's going to be things take place, then the scripture you read is going to manifest in the congregation. This is strictly instruction. It's just like Cap said: the book is a book of instruction, man. You need that book. With that book you can control things, you can move elements with that book.
 
-**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:29:30](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=5370s)]*
+**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:29:49](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=5389s)]*
 
 > <sup>[1](/bible/isaiah/58#v1)</sup> Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins.
 
@@ -272,7 +272,7 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 - and the house of Jacob their sins: Go in the house of Jacob, show their sin, because the law was given to the house of Jacob, so we can go in and show our people their sin. So we got authority to go in the black community, that is Jacob, to tell them about their sin. Think about it. You got authority. You got the power in the authority, man, to teach this gospel.
 
 
-**[Micah 3:8](/bible/micah/3#v8)**  *[[1:31:58](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=5518s)]*
+**[Micah 3:8](/bible/micah/3#v8)**  *[[1:32:26](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=5546s)]*
 
 > <sup>[8](/bible/micah/3#v8)</sup> But truly I am full of power by the spirit of the Lord, and of judgment, and of might, to declare unto Jacob his transgression, and to Israel his sin.
 
@@ -287,7 +287,7 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 - to declare unto Jacob his transgression, and to Israel his sin: You see, God give you your birth right to learn these commandments. Yo bruh, you cannot no longer being a pimp no more; your days is over. You have to repent and become the new man. Sis, you can no longer be in a stripper no more; your days has ended. You got to become a godly woman. Brother, you can no longer being a liar no more; the lying spirit is ended today. You got to stop lying, bro.
 
 
-**[1 John 4:11-12](/bible/1-john/4#v11)**  *[[1:40:03](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6003s)]*
+**[1 John 4:11-12](/bible/1-john/4#v11)**  *[[1:40:40](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6040s)]*
 
 > <sup>[11](/bible/1-john/4#v11)</sup> Beloved, if God so loved us, we ought also to love one another.
 
@@ -302,7 +302,7 @@ Reading from The definition of guide  *[[57:41](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from The definition of stress  *[[1:43:52](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6232s)]*
+Reading from The definition of stress  *[[1:44:24](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6264s)]*
 
 > Stress: a state of mental tension and worry
 
@@ -319,9 +319,9 @@ Reading from The definition of stress  *[[1:43:52](https://www.youtube.com/watch
 </div>
 
 
-*[[1:46:37](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6397s)]* Stress will have you in a state of worry: worry about what you gonna eat, what you're gonna wear, how your life gonna be. You should not be thinking like that, man. That thing is a burden. Stress can become a burden, man, wear you out days and night. Now you're a new creature in Christ. Remove stress from your spirit, man.
+*[[1:46:48](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6408s)]* Stress will have you in a state of worry: worry about what you gonna eat, what you're gonna wear, how your life gonna be. You should not be thinking like that, man. That thing is a burden. Stress can become a burden, man, wear you out days and night. Now you're a new creature in Christ. Remove stress from your spirit, man.
 
-**[Matthew 6:31-33](/bible/matthew/6#v31)**  *[[1:47:23](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6443s)]*
+**[Matthew 6:31-33](/bible/matthew/6#v31)**  *[[1:48:36](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6516s)]*
 
 > <sup>[31](/bible/matthew/6#v31)</sup> Therefore take no thought, saying, What shall we eat? or, What shall we drink? or, Wherewithal shall we be clothed?
 
@@ -346,7 +346,7 @@ Reading from The definition of stress  *[[1:43:52](https://www.youtube.com/watch
 - But seek ye first the kingdom of God: You see, when you seek first the kingdom of God. If you keep that commandment, you are in the kingdom of God. God cannot deny you food, because you are in his kingdom. What is you seeking for? The law. What is you seeking for? His commandment. What are you seeking for? The way of life he wants you to live. That's what Christ trying to let you know: what the hell you worry about? Because in his kingdom, everything's already there. Because you don't see the kingdom, that don't mean the kingdom is not there. That's why Christ said that kingdom is within you. God supposed to provide for you, man. That's his job as a father.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:53:08](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6788s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:55:24](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=6924s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -371,7 +371,7 @@ Reading from The definition of stress  *[[1:43:52](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from The definition of kingdom  *[[2:16:42](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8202s)]*
+Reading from The definition of kingdom  *[[2:17:12](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8232s)]*
 
 > Kingdom: a politically organized community
 
@@ -390,7 +390,7 @@ Reading from The definition of kingdom  *[[2:16:42](https://www.youtube.com/watc
 </div>
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[2:22:14](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8534s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[2:22:53](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8573s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -399,7 +399,7 @@ Reading from The definition of kingdom  *[[2:16:42](https://www.youtube.com/watc
 - the flesh profiteth nothing: That's right, the flesh is not going to profit you a same thing. It's just a vehicle, man. Christ says, seek ye first the kingdom of God. That kingdom of God is within each one of us, that community there. When the apostles was getting together, that community there was inside their mind manifest on earth. There was no lack of food, man, there was no lack of houses, there was no lack of anything, because God is the provider.
 
 
-**[Matthew 6:33](/bible/matthew/6#v33)**  *[[2:26:43](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8803s)]*
+**[Matthew 6:33](/bible/matthew/6#v33)**  *[[2:27:22](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8842s)]*
 
 > <sup>[33](/bible/matthew/6#v33)</sup> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
 
@@ -412,7 +412,7 @@ Reading from The definition of kingdom  *[[2:16:42](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[2:29:30](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8970s)]* He said he will make the enemy be at peace with you, man, because he control the enemy. God is in control; he's in control of everything. You should not be worried about anything, man. God is giving you the wisdom. Some of you that more wise, you're gonna skip from nine to five. You're gonna work for yourself, you're gonna build your own company, you're gonna do your own things, man. You're not gonna go under the low self-esteem of the white man: y'all cannot do nothing for yourself. That thing is end today. It's end yesterday. Is you to believe that God is God of the power, is control everything, and everything and beyond, things you cannot see. With that we say shalom Israel.
+*[[2:29:34](https://www.youtube.com/watch?v=Tdkka7NA2L8&t=8974s)]* He said he will make the enemy be at peace with you, man, because he control the enemy. God is in control; he's in control of everything. You should not be worried about anything, man. God is giving you the wisdom. Some of you that more wise, you're gonna skip from nine to five. You're gonna work for yourself, you're gonna build your own company, you're gonna do your own things, man. You're not gonna go under the low self-esteem of the white man: y'all cannot do nothing for yourself. That thing is end today. It's end yesterday. Is you to believe that God is God of the power, is control everything, and everything and beyond, things you cannot see. With that we say shalom Israel.
 
 ---
 

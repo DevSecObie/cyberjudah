@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer", "pride", "repentance", "sabb
 
 ## Scriptures Opened
 
-**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[5:44](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=344s)]*
+**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[5:57](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=357s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/16#v12)</sup> For it was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things.
 
@@ -32,9 +32,9 @@ tags: ["IUIC in the ClassRoom", "health", "prayer", "pride", "repentance", "sabb
 - but thy word, O Lord, which healeth all things: We have to build that faith. We have to build that strong faith. God wants us to understand that the Bible is a healing book. You hear me? The word of God is a healing book.
 
 
-*[[8:09](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=489s)]* You guys have to build that faith with the Lord. You have to believe that he is who he say he is. He is the power. Without him, we are nothing.
+*[[8:22](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=502s)]* You guys have to build that faith with the Lord. You have to believe that he is who he say he is. He is the power. Without him, we are nothing.
 
-**[James 5:14-16](/bible/james/5#v14)**  *[[8:09](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=489s)]*
+**[James 5:14-16](/bible/james/5#v14)**  *[[8:36](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=516s)]*
 
 > <sup>[14](/bible/james/5#v14)</sup> Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
 
@@ -55,9 +55,9 @@ tags: ["IUIC in the ClassRoom", "health", "prayer", "pride", "repentance", "sabb
 - Confess your faults one to another: That's why he go there and say confess your fault to one another. We have to constantly do that. Some of y'all hate one another. Some of y'all despise one another. You know what your guys should do. Go back to your track records. And when you first come in this truth, who you despise? Who you hate? Whom you was against? Go back and fix it.
 
 
-*[[15:27](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=927s)]* Nobody give a damn how many follower you got. IUIC have follower. That's why y'all guys don't understand. Y'all start exalt yourself above measure. Last brother that did that, that was a king. The Lord allowed him to eat grass. Then the next king in Israel, they wise up. King Manasseh, the Lord allowed him in the jail and begged the Lord for the wickedness he have done. Stop exalt yourself something you not. You ain't nobody. Christ is somebody.
+*[[15:36](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=936s)]* Nobody give a damn how many follower you got. IUIC have follower. That's why y'all guys don't understand. Y'all start exalt yourself above measure. Last brother that did that, that was a king. The Lord allowed him to eat grass. Then the next king in Israel, they wise up. King Manasseh, the Lord allowed him in the jail and begged the Lord for the wickedness he have done. Stop exalt yourself something you not. You ain't nobody. Christ is somebody.
 
-**[Ezekiel 18:26-30](/bible/ezekiel/18#v26)**  *[[16:11](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=971s)]*
+**[Ezekiel 18:26-30](/bible/ezekiel/18#v26)**  *[[16:31](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=991s)]*
 
 > <sup>[26](/bible/ezekiel/18#v26)</sup> When a righteous man turneth away from his righteousness, and committeth iniquity, and dieth in them; for his iniquity that he hath done shall he die.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer", "pride", "repentance", "sabb
 - Repent, and turn yourselves from all your transgressions; so iniquity shall not be your ruin: The Lord wants you to know, man, every time you see a brother that give up in this walk is because of sin. I'm saying it clear where you can understand. Any brothers that will start to build, then left building and going their own to build, is because they cannot overcome their sin. Every brother that will come to build, when they did not count the cost, they want to try to blame somebody why they not continue walk this walk. That brother is just a strictly punk. It's a punk spirit. He cannot do it. They don't have no answer. Cuz they always want to bail out. Satan is calling him in the world. They're trying to find ways to get out, back to Satan.
 
 
-**[Job 4:4-7](/bible/job/4#v4)**  *[[30:15](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=1815s)]*
+**[Job 4:4-7](/bible/job/4#v4)**  *[[30:35](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=1835s)]*
 
 > <sup>[4](/bible/job/4#v4)</sup> Thy words have upholden him that was falling, and thou hast strengthened the feeble knees.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer", "pride", "repentance", "sabb
 - Remember, I pray thee, who ever perished, being innocent?: That's what God want to tell every man and every woman who want to question God. God is asking you that question right here. You ask yourself that question. Whoever perished being innocent. The Lord wants you to know that that's the nature of man.
 
 
-*[[39:18](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2358s)]* A lot of y'all don't want to come to this truth as long as nobody get on you, you good. Nah, everybody must go through the fire. Everybody going to go through the fire.
+*[[39:51](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2391s)]* A lot of y'all don't want to come to this truth as long as nobody get on you, you good. Nah, everybody must go through the fire. Everybody going to go through the fire.
 
 <div class="reading">
 
@@ -141,7 +141,7 @@ Reading from The definition of travail  *[[40:43](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The definition of yoke  *[[43:26](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2606s)]*
+Reading from The definition of yoke  *[[44:03](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2643s)]*
 
 > Used of something that is regarded as oppressive or burdensome.
 
@@ -150,7 +150,7 @@ Reading from The definition of yoke  *[[43:26](https://www.youtube.com/watch?v=V
 </div>
 
 
-**[Sirach 40:1](/bible/sirach/40#v1)**  *[[45:29](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2729s)]*
+**[Sirach 40:1](/bible/sirach/40#v1)**  *[[45:38](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2738s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -161,7 +161,7 @@ Reading from The definition of yoke  *[[43:26](https://www.youtube.com/watch?v=V
 - till the day that they return to the mother of all things: Cuz you don't know if you born in the righteous family. You come in this earth, you don't know yet. As a little baby, you just hoping your father deal right. Your mother deal right. You don't know, man. A mighty man as Jeremiah. That means he born in a crack fam. There you go, that the Lord spare him. He was not a crack baby. The Lord spare him. That means you will never know the life he came from. We've been through rough life, people. I'm telling y'all. Some of us here been rough life.
 
 
-**[Daniel 9:8](/bible/daniel/9#v8)**  *[[47:37](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2857s)]*
+**[Daniel 9:8](/bible/daniel/9#v8)**  *[[47:47](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=2867s)]*
 
 > <sup>[8](/bible/daniel/9#v8)</sup> O Lord, to us belongeth confusion of face, to our kings, to our princes, and to our fathers, because we have sinned against thee.
 
@@ -176,9 +176,9 @@ Reading from The definition of yoke  *[[43:26](https://www.youtube.com/watch?v=V
 - because we have sinned against thee: Because of our sin, man, we were destroyed as a people. Now we come in this truth, you thinking we be more wise. We like more stupid now.
 
 
-*[[52:40](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=3160s)]* You in a serious time right now. That's why the Bible is a healing book, bro. We learned this behavior in Babylon. We learned this behavior in Rome. We learned this behavior in Median and Persian. We learned this behavior in Syria. Assyria one time was a power for kingdom. Because, brothers, these behaviors in us. We have to remove from these behaviors. Why you think Christ say within the heart of men perceive evil thoughts? That's why everything worse is in your mind.
+*[[52:30](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=3150s)]* You in a serious time right now. That's why the Bible is a healing book, bro. We learned this behavior in Babylon. We learned this behavior in Rome. We learned this behavior in Median and Persian. We learned this behavior in Syria. Assyria one time was a power for kingdom. Because, brothers, these behaviors in us. We have to remove from these behaviors. Why you think Christ say within the heart of men perceive evil thoughts? That's why everything worse is in your mind.
 
-**[James 5:19-20](/bible/james/5#v19)**  *[[54:39](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=3279s)]*
+**[James 5:19-20](/bible/james/5#v19)**  *[[54:41](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=3281s)]*
 
 > <sup>[19](/bible/james/5#v19)</sup> Brethren, if any of you do err from the truth, and one convert him;
 
@@ -201,7 +201,7 @@ Reading from The definition of yoke  *[[43:26](https://www.youtube.com/watch?v=V
 - and shall hide a multitude of sins: The Lord going to protect these prophets, man. They going to go through it, but the Lord going to have mercy on. But we should not abuse the grace. The Lord going to help the brother. So be wise in this captivity, family.
 
 
-**[Lamentations 3:1-20](/bible/lamentations/3#v1)**  *[[1:02:34](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=3754s)]*
+**[Lamentations 3:1-20](/bible/lamentations/3#v1)**  *[[1:03:21](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=3801s)]*
 
 > <sup>[1](/bible/lamentations/3#v1)</sup> I am the man that hath seen affliction by the rod of his wrath.
 
@@ -262,7 +262,7 @@ Reading from The definition of yoke  *[[43:26](https://www.youtube.com/watch?v=V
 > <sup>[20](/bible/lamentations/3#v20)</sup> My soul hath them still in remembrance, and is humbled in me.
 
 
-**[Lamentations 3:38-47](/bible/lamentations/3#v38)**  *[[1:07:40](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=4060s)]*
+**[Lamentations 3:38-47](/bible/lamentations/3#v38)**  *[[1:08:12](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=4092s)]*
 
 > <sup>[38](/bible/lamentations/3#v38)</sup> Out of the mouth of the most High proceedeth not evil and good?
 
@@ -315,7 +315,7 @@ Reading from The definition of yoke  *[[43:26](https://www.youtube.com/watch?v=V
 
 <div class="reading">
 
-Reading from The definition of fear  *[[1:25:04](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=5104s)]*
+Reading from The definition of fear  *[[1:25:22](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=5122s)]*
 
 > An unpleasant emotion caused by the belief that someone or something is dangerous, likely to cause pain or threat.
 
@@ -334,7 +334,7 @@ Reading from The definition of fear  *[[1:25:04](https://www.youtube.com/watch?v
 </div>
 
 
-**[Lamentations 3:47-49](/bible/lamentations/3#v47)**  *[[1:28:45](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=5325s)]*
+**[Lamentations 3:47-49](/bible/lamentations/3#v47)**  *[[1:29:03](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=5343s)]*
 
 > <sup>[47](/bible/lamentations/3#v47)</sup> Fear and a snare is come upon us, desolation and destruction.
 >
@@ -347,7 +347,7 @@ Reading from The definition of fear  *[[1:25:04](https://www.youtube.com/watch?v
 > <sup>[49](/bible/lamentations/3#v49)</sup> Mine eye trickleth down, and ceaseth not, without any intermission,
 
 
-**[Lamentations 4:17-20](/bible/lamentations/4#v17)**  *[[1:31:43](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=5503s)]*
+**[Lamentations 4:17-20](/bible/lamentations/4#v17)**  *[[1:32:08](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=5528s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -370,7 +370,7 @@ Reading from The definition of fear  *[[1:25:04](https://www.youtube.com/watch?v
 - of whom we said, Under his shadow we shall live among the heathen: Under the shadow of God we supposed to live among the heathen. But because of our sin we was caught up into their net. We was caught up to the pit. But under the shadow of God we going to live among the heathen when we keep the commandments. But if you don't keep the commandment, the heathen going to do you much dirty. You want God to be the shadow? You got to keep the commandments. You want God to fight for you? Keep the commandments. That's all God is saying. God is in control of everything.
 
 
-**[Deuteronomy 30:1](/bible/deuteronomy/30#v1)**  *[[1:41:28](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6088s)]*
+**[Deuteronomy 30:1](/bible/deuteronomy/30#v1)**  *[[1:42:23](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6143s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 
@@ -379,7 +379,7 @@ Reading from The definition of fear  *[[1:25:04](https://www.youtube.com/watch?v
 - the blessing and the curse: The blessing, God going to bless you, right? The Lord said these thing here going to happen to you. The blessing and also the curses, because that's what he told Moses: these, they're going to go against me.
 
 
-**[Exodus 32:9-14](/bible/exodus/32#v9)**  *[[1:42:53](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6173s)]*
+**[Exodus 32:9-14](/bible/exodus/32#v9)**  *[[1:43:23](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6203s)]*
 
 > <sup>[9](/bible/exodus/32#v9)</sup> And the Lord said unto Moses, I have seen this people, and, behold, it is a stiffnecked people:
 
@@ -416,7 +416,7 @@ Reading from The definition of fear  *[[1:25:04](https://www.youtube.com/watch?v
 - And the Lord repented of the evil which he thought to do unto his people: Moses tell the Lord, repent of the evil you about to do to Israel. Then the Lord said he repent out of that. To show you, that's why you all guys have to understand that these prophets are the healing of the nation. The Lord will have mercy upon us because Bishop Nathanyel might pray for us. The Lord will wise up men and find favor in this man, that he will listen to them. But as for you, you want to be like them, you don't know the responsibility they have. You just see it from the outside, you thinking that I can do it. Brother, if you can do it, the Lord would have picked you first. So shut your mouth, sit your ashy black behind down and learn this gospel and learn these words.
 
 
-**[Revelation 2:26](/bible/revelation/2#v26)**  *[[1:49:33](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6573s)]*
+**[Revelation 2:26](/bible/revelation/2#v26)**  *[[1:50:08](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6608s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -435,7 +435,7 @@ Reading from The definition of fear  *[[1:25:04](https://www.youtube.com/watch?v
 
 ## In Closing
 
-*[[1:52:51](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6771s)]* So your brothers, your sisters, stay in the spirit, man. We love you all.
+*[[1:52:55](https://www.youtube.com/watch?v=V0q3R7ERY_M&t=6775s)]* So your brothers, your sisters, stay in the spirit, man. We love you all.
 
 ---
 

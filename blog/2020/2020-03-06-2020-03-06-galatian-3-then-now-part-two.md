@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 
 ## Introduction
 
-*[[0:38](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=38s)]* Where we at? Galatians 2.
+*[[0:42](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=42s)]* Where we at? Galatians 2.
 
 ## Scriptures Opened
 
-**[Galatians 2:1-5](/bible/galatians/2#v1)**  *[[0:38](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=38s)]*
+**[Galatians 2:1-5](/bible/galatians/2#v1)**  *[[0:42](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=42s)]*
 
 > <sup>[1](/bible/galatians/2#v1)</sup> Then fourteen years after I went up again to Jerusalem with Barnabas, and took Titus with me also.
 >
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - that the truth of the gospel might continue with you: See that? He said, that the truth of the gospel might continue with you. The only way it's going to continue, if you don't entertain evil. You don't entertain foolishness.
 
 
-**[Galatians 3:1-2](/bible/galatians/3#v1)**  *[[5:30](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=330s)]*
+**[Galatians 3:1-2](/bible/galatians/3#v1)**  *[[5:47](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=347s)]*
 
 > <sup>[1](/bible/galatians/3#v1)</sup> O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you?
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - Received ye the Spirit by the works of the law, or by the hearing of faith: So those miracles that were done amongst you Galatians, you Jews in a temple, when you saw the miracles, took part in those miracles, was it done by the works of the law, because you did animal sacrifices? Or by the hearing of faith? Faith in who? Faith in Christ. How are those miracles done? That's what he's asking.
 
 
-**[Acts 15:8-9](/bible/acts/15#v8)**  *[[6:14](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=374s)]*
+**[Acts 15:8-9](/bible/acts/15#v8)**  *[[6:50](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=410s)]*
 
 > <sup>[8](/bible/acts/15#v8)</sup> And God, which knoweth the hearts, bare them witness, giving them the Holy Ghost, even as he did unto us;
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 > <sup>[9](/bible/acts/15#v9)</sup> And put no difference between us and them, purifying their hearts by faith.
 
 
-**[Acts 10:44-45](/bible/acts/10#v44)**  *[[7:04](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=424s)]*
+**[Acts 10:44-45](/bible/acts/10#v44)**  *[[7:15](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=435s)]*
 
 > <sup>[44](/bible/acts/10#v44)</sup> While Peter yet spake these words, the Holy Ghost fell on all them which heard the word.
 >
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - While Peter yet spake these words, the Holy Ghost fell on all them which heard the word: This is what happened to Cornelius. Where's the foundation of Acts 10:44?
 
 
-**[Galatians 3:2-4](/bible/galatians/3#v2)**  *[[7:50](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=470s)]*
+**[Galatians 3:2-4](/bible/galatians/3#v2)**  *[[7:37](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=457s)]*
 
 > <sup>[2](/bible/galatians/3#v2)</sup> This only would I learn of you, Received ye the Spirit by the works of the law, or by the hearing of faith?
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - Have ye suffered so many things in vain: He said, have you suffered so many things in vain, if it be yet in vain? Suffered what? What is he talking about? Hebrews 10.
 
 
-**[Hebrews 10:32-34](/bible/hebrews/10#v32)**  *[[8:35](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=515s)]*
+**[Hebrews 10:32-34](/bible/hebrews/10#v32)**  *[[8:38](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=518s)]*
 
 > <sup>[32](/bible/hebrews/10#v32)</sup> But call to remembrance the former days, in which, after ye were illuminated, ye endured a great fight of afflictions;
 
@@ -123,9 +123,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - and took joyfully the spoiling of your goods: Ah, you took joyfully the spoiling of your goods.
 
 
-*[[9:19](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=559s)]* I always tell you, I make reference with Marcus Garvey. The UNIA, they said that was the largest black movement ever. They started saying, oh, he and she is affiliated with Marcus Garvey. They worked for so-and-so. Let's get them fired. That's what they started to do. The videos on YouTube about Marcus Garvey, the documentary, tells you what they did to the members. Now we're reading in the New Testament what happened to the followers of Christ.
+*[[9:50](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=590s)]* I always tell you, I make reference with Marcus Garvey. The UNIA, they said that was the largest black movement ever. They started saying, oh, he and she is affiliated with Marcus Garvey. They worked for so-and-so. Let's get them fired. That's what they started to do. The videos on YouTube about Marcus Garvey, the documentary, tells you what they did to the members. Now we're reading in the New Testament what happened to the followers of Christ.
 
-**[Acts 8:3](/bible/acts/8#v3)**  *[[10:09](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=609s)]*
+**[Acts 8:3](/bible/acts/8#v3)**  *[[10:24](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=624s)]*
 
 > <sup>[3](/bible/acts/8#v3)</sup> As for Saul, he made havock of the church, entering into every house, and haling men and women committed them to prison.
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - Cast not away therefore your confidence, which hath great recompence of reward: You see that? Don't cast away your confidence, which have a great recompense of reward.
 
 
-**[Galatians 3:4-7](/bible/galatians/3#v4)**  *[[12:24](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=744s)]*
+**[Galatians 3:4-7](/bible/galatians/3#v4)**  *[[12:17](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=737s)]*
 
 > <sup>[4](/bible/galatians/3#v4)</sup> Have ye suffered so many things in vain? if it be yet in vain.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - Know ye therefore that they which are of faith, the same are the children of Abraham: Now, the reason I wanted 6 and 7 together, watch this. A Christian will use: I have faith. I'm an Italian, I'm German, I'm Russian, I'm America. I have faith, I am of the children of Abraham. Romans 9, please. Romans 9 just clears it up.
 
 
-**[Romans 9:7-8](/bible/romans/9#v7)**  *[[13:10](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=790s)]*
+**[Romans 9:7-8](/bible/romans/9#v7)**  *[[13:35](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=815s)]*
 
 > <sup>[7](/bible/romans/9#v7)</sup> Neither, because they are the seed of Abraham, are they all children: but, In Isaac shall thy seed be called.
 
@@ -175,9 +175,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - They which are the children of the flesh, these are not the children of God: Meaning the other nations. These are not the children of God. Now the Bible says that. See, some of y'all, people say to you, aren't we all children of God? And you'll say yes. Read the verse again. These are not the children of God.
 
 
-*[[14:03](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=843s)]* Now watch this. I want to deal with Abraham just for a second, because Christians love to use Abraham to say that they come in through Abraham. Really? And God chose Isaac. Now let's go to Genesis. So you Christians, you other non-Israelites, you want to use Abraham to try to get into the kingdom. Okay.
+*[[14:40](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=880s)]* Now watch this. I want to deal with Abraham just for a second, because Christians love to use Abraham to say that they come in through Abraham. Really? And God chose Isaac. Now let's go to Genesis. So you Christians, you other non-Israelites, you want to use Abraham to try to get into the kingdom. Okay.
 
-**[Genesis 25:1-6](/bible/genesis/25#v1)**  *[[14:52](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=892s)]*
+**[Genesis 25:1-6](/bible/genesis/25#v1)**  *[[15:28](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=928s)]*
 
 > <sup>[1](/bible/genesis/25#v1)</sup> Then again Abraham took a wife, and her name was Keturah.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - But unto the sons of the concubines, which Abraham had, Abraham gave gifts, and sent them away from Isaac his son: The sons of the concubines, Hagar and Keturah. So now you gotta ask a Christian: which one of Abraham's seed do you come from? Do you come through the children he had, the six boys from Keturah? Do you come from Sarah's son Isaac? Or do you come through Hagar's son Ishmael? You can ask them. Because listen, these six, that's a total of how many sons? A total of eight. Six from Keturah. Let's get the math right, make sure, cuz you got to check back, you got to fact check me. Six by Keturah, one by Sarah and one by Hagar. So these eight boys don't populate the entire planet Earth. They go, see, we're included? No, no, no, no, you're not.
 
 
-**[Galatians 3:7-8](/bible/galatians/3#v7)**  *[[18:35](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1115s)]*
+**[Galatians 3:7-8](/bible/galatians/3#v7)**  *[[18:45](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1125s)]*
 
 > <sup>[7](/bible/galatians/3#v7)</sup> Know ye therefore that they which are of faith, the same are the children of Abraham.
 
@@ -217,9 +217,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - In thee shall all nations be blessed: See that? It said not only the heathen, but all nations. Let's deal with heathen first.
 
 
-*[[19:28](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1168s)]* Remember the preface on the writings of Paul. What did Peter say? He wrote things hard to be understood, that they which are unlearned and unstable wrest. So you got to always remember that when you reading the writings of Paul, cuz he wrote things like a puzzle. What the hell is this mean? You must read it precept upon precept.
+*[[19:40](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1180s)]* Remember the preface on the writings of Paul. What did Peter say? He wrote things hard to be understood, that they which are unlearned and unstable wrest. So you got to always remember that when you reading the writings of Paul, cuz he wrote things like a puzzle. What the hell is this mean? You must read it precept upon precept.
 
-**[Ezekiel 20:31-32](/bible/ezekiel/20#v31)**  *[[20:21](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1221s)]*
+**[Ezekiel 20:31-32](/bible/ezekiel/20#v31)**  *[[20:25](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1225s)]*
 
 > <sup>[31](/bible/ezekiel/20#v31)</sup> For when ye offer your gifts, when ye make your sons to pass through the fire, ye pollute yourselves with all your idols, even unto this day: and shall I be enquired of by you, O house of Israel? As I live, saith the Lord God, I will not be enquired of by you.
 
@@ -230,14 +230,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - We will be as the heathen: This is what the Israelites say. We will be as the heathen.
 
 
-**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[21:06](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1266s)]*
+**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[21:40](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1300s)]*
 
 > <sup>[8](/bible/ezekiel/25#v8)</sup> Thus saith the Lord God; Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen;
 
 - Behold, the house of Judah is like unto all the heathen: Now, what's going on back then, is it going on today too? Our people want to be assimilated in America. Yes. We want to be like the heathen. We're being called heathen. So these are the two precepts to explain what Paul was making.
 
 
-**[Galatians 3:8](/bible/galatians/3#v8)**  *[[21:59](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1319s)]*
+**[Galatians 3:8](/bible/galatians/3#v8)**  *[[22:03](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1323s)]*
 
 > <sup>[8](/bible/galatians/3#v8)</sup> And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed.
 
@@ -246,7 +246,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - In thee shall all nations be blessed: So nowadays people will go, see, all nations shall be blessed. Really? So you're confident then that means everybody, huh? Yes. Okay, let's go to Genesis 12.
 
 
-**[Genesis 12:3](/bible/genesis/12#v3)**  *[[22:54](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1374s)]*
+**[Genesis 12:3](/bible/genesis/12#v3)**  *[[22:51](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1371s)]*
 
 > <sup>[3](/bible/genesis/12#v3)</sup> And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.
 
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - and in thee shall all families of the earth be blessed: But not that part, right? It really gets me. I wonder what this means. Go to chapter 17 now.
 
 
-**[Genesis 17:5-7](/bible/genesis/17#v5)**  *[[23:46](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1426s)]*
+**[Genesis 17:5-7](/bible/genesis/17#v5)**  *[[23:38](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1418s)]*
 
 > <sup>[5](/bible/genesis/17#v5)</sup> Neither shall thy name any more be called Abram, but thy name shall be Abraham; for a father of many nations have I made thee.
 
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - and to thy seed after thee: Now who was Abraham's wife at this time? Sarah. Let's see the blessing. Let's see if this the same blessing. Now this is why Peter said another verse, that you husband and wives are heirs together. It's going correlate to Abraham being a father of many nations.
 
 
-**[Genesis 17:15-16](/bible/genesis/17#v15)**  *[[24:37](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1477s)]*
+**[Genesis 17:15-16](/bible/genesis/17#v15)**  *[[24:51](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1491s)]*
 
 > <sup>[15](/bible/genesis/17#v15)</sup> And God said unto Abraham, As for Sarai thy wife, thou shalt not call her name Sarai, but Sarah shall her name be.
 >
@@ -281,21 +281,21 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - kings of people shall be of her: So the kings of people is the same kings that was coming out of Abraham. Did Sarah have all nations on earth? How many sons does Sarah have? One. Isaac. So the kings of nations that was coming through Sarah's son Isaac. They know we don't read the Bible, so they run game on our people. Okay, watch this. The same things addressed in a New Testament. Let's fill in the gaps.
 
 
-**[Acts 3:25](/bible/acts/3#v25)**  *[[25:31](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1531s)]*
+**[Acts 3:25](/bible/acts/3#v25)**  *[[25:57](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1557s)]*
 
 > <sup>[25](/bible/acts/3#v25)</sup> Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.
 
 - Ye are the children of the prophets: You are the children of the prophets. So who are the children of the prophets? The Israelites. In case you didn't know, the Arabs are not the children of the prophets. There is no prophet from Saudi Arabia. Nope. Muhammad was never a prophet of God. Can I prove that real quick? There's no Chinese prophets. No, Buddha was not a prophet. People say stupid things: God gave a little bit to all. No, he did not give a little bit to all nations. The only prophets are Israelites.
 
 
-**[Amos 2:11](/bible/amos/2#v11)**  *[[26:27](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1587s)]*
+**[Amos 2:11](/bible/amos/2#v11)**  *[[26:43](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1603s)]*
 
 > <sup>[11](/bible/amos/2#v11)</sup> And I raised up of your sons for prophets, and of your young men for Nazarites. Is it not even thus, O ye children of Israel? saith the Lord.
 
 - And I raised up of your sons for prophets, and of your young men for Nazarites: Here is the proof. So the children of Israel, the prophets came from the children of Israel. Then Nazarites came from the children of Israel. It did not come from the Arab nations. It did not come from the Midianites. Stop letting people run game on you.
 
 
-**[Acts 3:25-26](/bible/acts/3#v25)**  *[[27:19](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1639s)]*
+**[Acts 3:25-26](/bible/acts/3#v25)**  *[[27:28](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1648s)]*
 
 > <sup>[25](/bible/acts/3#v25)</sup> Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.
 
@@ -310,9 +310,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - in turning away every one of you from his iniquities: That's Christ dying on a cross, which proves Christ only died for the Israelites. He did not die for the Arab nations. He did not die for the Midianites, the Chinese, the Japanese. He did not die for Mongolia.
 
 
-*[[29:02](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1742s)]* Let's go back to Galatians now. I know it took us around a bit, but it's necessary. Now, some of you may not understand today's class, but as you studied throughout the week, keep listening, look at your notes.
+*[[28:58](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1738s)]* Let's go back to Galatians now. I know it took us around a bit, but it's necessary. Now, some of you may not understand today's class, but as you studied throughout the week, keep listening, look at your notes.
 
-**[Galatians 3:8-10](/bible/galatians/3#v8)**  *[[29:02](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1742s)]*
+**[Galatians 3:8-10](/bible/galatians/3#v8)**  *[[29:28](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1768s)]*
 
 > <sup>[8](/bible/galatians/3#v8)</sup> And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed.
 
@@ -329,11 +329,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - Cursed is every one that continueth not in all things which are written in the book of the law to do them: So now let's get to actual quote. Go to Deuteronomy 27:26, please. You gotta stop a Christian in their track.
 
 
-*[[31:58](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1918s)]* When we did that debate against them dudes, they got a school, they got a college. Where was that? Texas. Our purpose was to reach his audience, so that his audience could hear and believe. That was it. They wasn't gonna repent. They stuck in their ways. They're making money. They don't wanna hear this. You want to debate? No, there's no purpose in it. And you know that's the worst thing you can do. They hate that. I'm ignoring you. They hate that thing.
+*[[31:17](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1877s)]* When we did that debate against them dudes, they got a school, they got a college. Where was that? Texas. Our purpose was to reach his audience, so that his audience could hear and believe. That was it. They wasn't gonna repent. They stuck in their ways. They're making money. They don't wanna hear this. You want to debate? No, there's no purpose in it. And you know that's the worst thing you can do. They hate that. I'm ignoring you. They hate that thing.
 
-*[[32:48](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1968s)]* Now this is when Northern Kingdom was in idolatry. I want you to see how the Southern Kingdom dealt with Northern Kingdom in idolatry. I don't want to put words in his mouth, so we just got to read it. Don't write this. This ain't part of your notes. I just want you to see this thing. So you brothers, you better take your notes, man. Take your notes.
+*[[33:02](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=1982s)]* Now this is when Northern Kingdom was in idolatry. I want you to see how the Southern Kingdom dealt with Northern Kingdom in idolatry. I don't want to put words in his mouth, so we just got to read it. Don't write this. This ain't part of your notes. I just want you to see this thing. So you brothers, you better take your notes, man. Take your notes.
 
-**[2 Kings 3:14](/bible/2-kings/3#v14)**  *[[33:34](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2014s)]*
+**[2 Kings 3:14](/bible/2-kings/3#v14)**  *[[34:19](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2059s)]*
 
 > <sup>[14](/bible/2-kings/3#v14)</sup> And Elisha said, As the Lord of hosts liveth, before whom I stand, surely, were it not that I regard the presence of Jehoshaphat the king of Judah, I would not look toward thee, nor see thee.
 
@@ -342,7 +342,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - I would not look toward thee, nor see thee: Ooh, drop the mic. He said, if it wasn't for Judah, I wouldn't even look your way. I wouldn't look at you. See, now that's a cold deal. That's why David said in Psalm, do not I hate them which hate thee. And when they use the word hate, it wasn't talking about that emotional hate, your guts. It mean I'm ignore you. I'm not dealing with you. I'm cutting you off. I'mma treat you like a heathen and a publican.
 
 
-**[Psalms 139:21-22](/bible/psalms/139#v21)**  *[[35:22](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2122s)]*
+**[Psalms 139:21-22](/bible/psalms/139#v21)**  *[[35:34](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2134s)]*
 
 > <sup>[21](/bible/psalms/139#v21)</sup> Do not I hate them, O Lord, that hate thee? and am not I grieved with those that rise up against thee?
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - I hate them with perfect hatred: I hate them with a perfect hatred. We gotta start to apply this stuff here. Now, I ain't talking about the hate like I talked about in First John, hate your brother. Not that. This hate is talking about: don't talk to me, I don't see you, I don't know you, I'm ignoring you, stay the hell away from me. Don't talk to me, don't look at me. I'm like, I got the spirit of Elisha. Stay the hell away from me. Some of y'all nervous: I don't know if that's right. Yeah, it's right. David said, hate him with a perfect hatred. Don't talk to me.
 
 
-**[Deuteronomy 27:26](/bible/deuteronomy/27#v26)**  *[[36:15](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2175s)]*
+**[Deuteronomy 27:26](/bible/deuteronomy/27#v26)**  *[[37:05](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2225s)]*
 
 > <sup>[26](/bible/deuteronomy/27#v26)</sup> Cursed be he that confirmeth not all the words of this law to do them. And all the people shall say, Amen.
 
@@ -362,28 +362,28 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - And all the people shall say, Amen: So now from what we call chapter 27 verse 26, Moses continues. He goes into the blessings, then he describes the curse.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[37:05](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2225s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[37:45](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2265s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - that all these curses shall come upon thee, and overtake thee: Now what Paul meant of the curse, Moses is explaining in greater detail. Let's just hit some key points.
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[37:57](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2277s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[38:09](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2289s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
 - and there shall be no might in thine hand: Slavery. That's what he's talking about. Slavery, and having no economic might and no political might and no military might. You Israelites would be powerless people. This is the curse.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[37:57](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2277s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[38:38](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2318s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - a proverb, and a byword: Identity change.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[38:50](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2330s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[39:20](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2360s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -392,14 +392,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - or to profess himself at all to be a Jew: You couldn't profess to be an Israelite.
 
 
-**[2 Maccabees 6:9](/bible/2-maccabees/6#v9)**  *[[38:50](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2330s)]*
+**[2 Maccabees 6:9](/bible/2-maccabees/6#v9)**  *[[39:30](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2370s)]*
 
 > <sup>[9](/bible/2-maccabees/6#v9)</sup> And whoso would not conform themselves to the manners of the Gentiles should be put to death. Then might a man have seen the present misery.
 
 - And whoso would not conform themselves to the manners of the Gentiles should be put to death: You had to become a Gentile. This is the history Christians don't want to accept. They forced us to learn their customs, their language, their dress code, their holidays, their ceremonies. That's what they did. They changed our names, okay. They gave us Greek names. They gave us American names, English names. Does everybody understand that?
 
 
-*[[39:38](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2378s)]* Let's go back to Deuteronomy 28 now. I'm just hitting some key points about the curse. Shame on you. You better explain that curse. Let's explain the curse.
+*[[40:05](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2405s)]* Let's go back to Deuteronomy 28 now. I'm just hitting some key points about the curse. Shame on you. You better explain that curse. Let's explain the curse.
 
 **[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[40:24](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2424s)]*
 
@@ -408,7 +408,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 - and he shall put a yoke of iron upon thy neck, until he have destroyed thee: Slavery. He's talking about going into slavery with yokes of iron, being subject to the powers that be, having a desire for food, clothing, water, whatever we had to get from our oppressor.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[40:24](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2424s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[40:53](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2453s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -421,11 +421,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "faith", "nations"]
 
 *[[41:16](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2476s)]* **In The News: A clip on Atlantic slavery and the Middle Passage** — In case you're confused. I know black people, Latin people, you like to see visuals. It might get cut off on YouTube. I don't know, they might shut it down. But let's just take a gander at the curse that Paul addressed and Moses explained in detail.
 
-*[[41:16](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2476s)]* **In The News: The clip: "European set in motion a system of slavery that was predicated on the idea that certain people who were marked as..."** — Wait, stop. Y'all see that branding right there? Guess what that brand was: your slave master's name. If your name is Wilson, they burned Wilson in your back. If your name was Jones, they burned Jones in your back. If your name was Cabrera, they branded Cabrera or Rodriguez in your back. So when you ran off: this is the Rodriguez slave right here, this is the Washington slave right here. That's what they did. That's what these brand would put: the initials of the slave masters.
+*[[41:49](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2509s)]* **In The News: The clip: "European set in motion a system of slavery that was predicated on the idea that certain people who were marked as..."** — Wait, stop. Y'all see that branding right there? Guess what that brand was: your slave master's name. If your name is Wilson, they burned Wilson in your back. If your name was Jones, they burned Jones in your back. If your name was Cabrera, they branded Cabrera or Rodriguez in your back. So when you ran off: this is the Rodriguez slave right here, this is the Washington slave right here. That's what they did. That's what these brand would put: the initials of the slave masters.
 
 ## In Closing
 
-*[[44:01](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2641s)]* Everything the Bible, what we just read, you saw right there.
+*[[44:45](https://www.youtube.com/watch?v=E9NLfVZ09Tc&t=2685s)]* Everything the Bible, what we just read, you saw right there.
 
 ---
 

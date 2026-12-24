@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "money", "sabbath"]
 
 ## Introduction
 
-*[[6:08](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=368s)]* Hey, shalom family. Happy Sabbath for those online listening, happy Sabbath. Today's class is entitled Greed, When Is It Enough? All right. The class was spawned by a conversation I was having with some leadership, and we just run through scriptures. And be honest with you, this class that I'm about to teach, thank you deacons and captains, they put together last night. I just told them take notes; they was giving me all the precepts. So thank you for the class. And some of the officers were involved.
+*[[6:13](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=373s)]* Hey, shalom family. Happy Sabbath for those online listening, happy Sabbath. Today's class is entitled Greed, When Is It Enough? All right. The class was spawned by a conversation I was having with some leadership, and we just run through scriptures. And be honest with you, this class that I'm about to teach, thank you deacons and captains, they put together last night. I just told them take notes; they was giving me all the precepts. So thank you for the class. And some of the officers were involved.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from The definition of greed, shown on screen  *[[7:37](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=457s)]*
+Reading from The definition of greed, shown on screen  *[[8:13](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=493s)]*
 
 > Greed: a selfish and excessive desire for more of something, such as money, than is needed.
 
@@ -32,7 +32,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 </div>
 
 
-**[1 Timothy 6:9-10](/bible/1-timothy/6#v9)**  *[[8:30](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=510s)]*
+**[1 Timothy 6:9-10](/bible/1-timothy/6#v9)**  *[[9:14](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=554s)]*
 
 > <sup>[9](/bible/1-timothy/6#v9)</sup> But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition.
 
@@ -59,7 +59,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - and pierced themselves through with many sorrows: And they start getting jacked up.
 
 
-**[1 Timothy 6:6](/bible/1-timothy/6#v6)**  *[[17:22](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1042s)]*
+**[1 Timothy 6:6](/bible/1-timothy/6#v6)**  *[[17:34](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1054s)]*
 
 > <sup>[6](/bible/1-timothy/6#v6)</sup> But godliness with contentment is great gain.
 
@@ -68,11 +68,11 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 
 *[[19:30](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1170s)]* **His own testimony** — So I'ma give you some of my own life testimony. Now hear, this is for you all young ones, so you don't make this mistake in your life. So early when I was in the truth I had a two-bit job making two bits, and I was struggling, and then the Lord blessed me where I was able to make more money. I was making 370 a week, working six days a week, 10 to 12 hours a day. Crackhead money. And then the Lord sent me a blessing and I began to make more money. Weren't rich. And then one time a brother came to me and offered me a job. He was selling me one of his trucks, but now this job would have caused me to now break the Sabbath, and I wasn't having to break the Sabbath with this first job I had. So what did I do? I sat down and I counseled myself. That's the first wrong move, negro. The heart is desperately wicked. I convinced myself: but you know, I'm gonna do this for my family. So I convinced myself and I took the job. Now I'm forsaking the Lord's Sabbath day for money. I had a job less than a month. It didn't work out, and I was able to go back to the job I initially had. And I knew when I lost it, that's the Lord showing me something. The judgment for that is death. I convinced myself that I had to do what I had to do. No, I didn't. I should have been content.
 
-*[[22:32](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1352s)]* So I got my job back, and about a year later this job I had offered me a position that was going to double my pay, but it means I had to work on the Sabbath. Now I'm gonna tell you, I'm crazy but I ain't stupid. When they told me that, I said nope, can't take it. I can't work on Saturdays. He said listen, this position is not going to be open again; this is like a one-time deal. He said here, I'm offering you the job again, you want it? I said I can't work on Saturdays. You know what he told me? No problem, you can have it, but you got to work on Sundays. I'm like no problem. Thank you Father, cup runneth over. But the point was learning to be content. We'll put you back in the same scenario: let's see if you're that hungry for money. Let me see if you're going to listen, 'cause I warned you. That's for somebody in here right now.
+*[[22:24](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1344s)]* So I got my job back, and about a year later this job I had offered me a position that was going to double my pay, but it means I had to work on the Sabbath. Now I'm gonna tell you, I'm crazy but I ain't stupid. When they told me that, I said nope, can't take it. I can't work on Saturdays. He said listen, this position is not going to be open again; this is like a one-time deal. He said here, I'm offering you the job again, you want it? I said I can't work on Saturdays. You know what he told me? No problem, you can have it, but you got to work on Sundays. I'm like no problem. Thank you Father, cup runneth over. But the point was learning to be content. We'll put you back in the same scenario: let's see if you're that hungry for money. Let me see if you're going to listen, 'cause I warned you. That's for somebody in here right now.
 
-*[[26:33](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1593s)]* One thing I will say: some of us are going to become wealthy, and that's because God wants you to have it, but you won't have to transgress God to get that. It ain't going to happen like that. God make rich and make poor, and he says you're going to have the poor with you always. Some of us are going to be poor in this camp, and that's just what is God's, not given to you, but you're going to be rich in Christ. Durable riches, real riches.
+*[[26:38](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1598s)]* One thing I will say: some of us are going to become wealthy, and that's because God wants you to have it, but you won't have to transgress God to get that. It ain't going to happen like that. God make rich and make poor, and he says you're going to have the poor with you always. Some of us are going to be poor in this camp, and that's just what is God's, not given to you, but you're going to be rich in Christ. Durable riches, real riches.
 
-**[1 Timothy 6:7-8](/bible/1-timothy/6#v7)**  *[[26:45](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1605s)]*
+**[1 Timothy 6:7-8](/bible/1-timothy/6#v7)**  *[[27:18](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1638s)]*
 
 > <sup>[7](/bible/1-timothy/6#v7)</sup> For we brought nothing into this world, and it is certain we can carry nothing out.
 >
@@ -81,7 +81,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - And having food and raiment let us be therewith content: Why is Paul telling Timothy this? Listen, understand: as people fall into temptation, learn to be content. Learn to appreciate. That is good success. Learn, understand, to appreciate what you have.
 
 
-**[Ecclesiastes 5:10-12](/bible/ecclesiastes/5#v10)**  *[[27:33](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1653s)]*
+**[Ecclesiastes 5:10-12](/bible/ecclesiastes/5#v10)**  *[[28:10](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1690s)]*
 
 > <sup>[10](/bible/ecclesiastes/5#v10)</sup> He that loveth silver shall not be satisfied with silver; nor he that loveth abundance with increase: this is also vanity.
 
@@ -98,7 +98,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - but the abundance of the rich will not suffer him to sleep: Why? Because he's forever chasing the money. He can't sleep; his mind is focused on the money.
 
 
-**[Matthew 6:19-20](/bible/matthew/6#v19)**  *[[30:33](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1833s)]*
+**[Matthew 6:19-20](/bible/matthew/6#v19)**  *[[31:30](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=1890s)]*
 
 > <sup>[19](/bible/matthew/6#v19)</sup> Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:
 
@@ -124,28 +124,28 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - and my revenue than choice silver: He said what I'm paying and my revenue is more than choice silver.
 
 
-**[Sirach 29:11](/bible/sirach/29#v11)**  *[[33:37](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2017s)]*
+**[Sirach 29:11](/bible/sirach/29#v11)**  *[[34:39](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2079s)]*
 
 > <sup>[11](/bible/sirach/29#v11)</sup> Lay up thy treasure according to the commandments of the most High, and it shall bring thee more profit than gold.
 
 - Lay up thy treasure according to the commandments of the most High: So your treasure should be according to the commandments of the Most High, and it shall bring thee more profit than gold. You know what that means? That is going to be successful. The revenue, or the return from that, is more than what gold can give you.
 
 
-**[Luke 12:21](/bible/luke/12#v21)**  *[[34:48](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2088s)]*
+**[Luke 12:21](/bible/luke/12#v21)**  *[[35:26](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2126s)]*
 
 > <sup>[21](/bible/luke/12#v21)</sup> So is he that layeth up treasure for himself, and is not rich toward God.
 
 - So is he that layeth up treasure for himself, and is not rich toward God: Who's to say the Lord don't smite you with a disease that's uncurable, and all your money in the world can't pay your way out of it? Brothers, I'm telling you, brothers that are married with wives and children, and even you women, some of your sisters are workaholics: you better make time for your family. You better spend time, especially young couples, because you're going to blink your eye and you're going to be old, if life lasts. But it says live joyfully with the wife of thy youth. You better make time.
 
 
-**[Luke 6:24](/bible/luke/6#v24)**  *[[38:33](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2313s)]*
+**[Luke 6:24](/bible/luke/6#v24)**  *[[39:36](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2376s)]*
 
 > <sup>[24](/bible/luke/6#v24)</sup> But woe unto you that are rich! for ye have received your consolation.
 
 - for ye have received your consolation: Your consolation is what? Your riches, what you have, your big TV. Because you're missing, you're not rich unto God. So your consolation: okay, you get all the nice stuff, there you go, enjoy life, it's what you have. Everything here is temporal, and you have to look at money as a tool to bring about the kingdom. Pay your bills, get yourself a little Scotch, enjoy your life and support your wife a little bit, but after, other than that, to the work. Get this work done.
 
 
-**[Philippians 4:11-13](/bible/philippians/4#v11)**  *[[43:23](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2603s)]*
+**[Philippians 4:11-13](/bible/philippians/4#v11)**  *[[44:06](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2646s)]*
 
 > <sup>[11](/bible/philippians/4#v11)</sup> Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content.
 
@@ -162,14 +162,14 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - I can do all things through Christ which strengtheneth me: He says with Christ which strengthens me, because whatever condition I'm in, I'm rich towards God. I understand I'm going through this for whatever reason, but I'm going to be okay. I may be suffering, I may hunger, but the Most High said his servants is not going to beg bread. That's what we have this for: Christ, the laws of God. This is our strength right here. Don't think for a second that you can't go back to them hard times. You can wake up the next day and find yourself right back in there, and how do you function in those moments?
 
 
-**[Proverbs 16:8](/bible/proverbs/16#v8)**  *[[48:10](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2890s)]*
+**[Proverbs 16:8](/bible/proverbs/16#v8)**  *[[48:54](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2934s)]*
 
 > <sup>[8](/bible/proverbs/16#v8)</sup> Better is a little with righteousness than great revenues without right.
 
 - Better is a little with righteousness than great revenues without right: Better is little with righteousness than getting great revenues without being right. He's telling us be rich towards him. That is true success. Because we always correlate success with financials, many times, not always, but there's another success, a more important success in life.
 
 
-**[Sirach 38:24-28](/bible/sirach/38#v24)**  *[[49:12](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2952s)]*
+**[Sirach 38:24-28](/bible/sirach/38#v24)**  *[[49:43](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=2983s)]*
 
 > <sup>[24](/bible/sirach/38#v24)</sup> The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.
 
@@ -196,7 +196,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - he setteth his mind to finish his work, and watcheth to polish it perfectly: He is consumed. So back to greed: when is enough enough? When is enough enough? And you know what, only each man can answer that for himself. None of us can give that person that answer.
 
 
-**[Sirach 38:31-34](/bible/sirach/38#v31)**  *[[1:02:26](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=3746s)]*
+**[Sirach 38:31-34](/bible/sirach/38#v31)**  *[[1:03:26](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=3806s)]*
 
 > <sup>[31](/bible/sirach/38#v31)</sup> All these trust to their hands: and every one is wise in his work.
 
@@ -219,7 +219,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - and all their desire is in the work of their craft: That's where their mind is focused on. So now those men are not going to be the men that's going to be traveling the world evangelizing. Why? Because they're too busy working, and if they want to travel, they're not going to have the wisdom, because it comes by leisure.
 
 
-**[Sirach 39:1-5](/bible/sirach/39#v1)**  *[[1:13:04](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=4384s)]*
+**[Sirach 39:1-5](/bible/sirach/39#v1)**  *[[1:13:10](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=4390s)]*
 
 > <sup>[1](/bible/sirach/39#v1)</sup> But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and be occupied in prophecies.
 
@@ -242,7 +242,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 > <sup>[5](/bible/sirach/39#v5)</sup> He will give his heart to resort early to the Lord that made him, and will pray before the most High, and will open his mouth in prayer, and make supplication for his sins.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:18:32](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=4712s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:18:57](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=4737s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -253,14 +253,14 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - for then thou shalt make thy way prosperous, and then thou shalt have good success: Then you're gonna make your way prosperous, and then you're gonna have good success.
 
 
-**[Sirach 11:17](/bible/sirach/11#v17)**  *[[1:20:16](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=4816s)]*
+**[Sirach 11:17](/bible/sirach/11#v17)**  *[[1:21:26](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=4886s)]*
 
 > <sup>[17](/bible/sirach/11#v17)</sup> The gift of the Lord remaineth with the godly, and his favour bringeth prosperity for ever.
 
 - The gift of the Lord remaineth with the godly, and his favour bringeth prosperity for ever: You in God's favor, you want good success and prosperity, it comes from God. Again I say, prosperity, prosper and have good success: there's not always a number attached to it. Prosperity and success in your home is to see your kids being reared up in the laws of God and they doing good. My success is to watch you men grow and become mighty teachers, more than me, greater than me. I like to sit down and listen to some of these young men teach. I'm like, man, the spirit is moving this thing, the precept is right there. There's a sense of pride we feel. Those are the fruits that Most High put in his life. That's success. You understand, money can't buy that.
 
 
-**[Sirach 11:11-12](/bible/sirach/11#v11)**  *[[1:23:05](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=4985s)]*
+**[Sirach 11:11-12](/bible/sirach/11#v11)**  *[[1:23:54](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5034s)]*
 
 > <sup>[11](/bible/sirach/11#v11)</sup> There is one that laboureth, and taketh pains, and maketh haste, and is so much the more behind.
 
@@ -273,7 +273,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - Because when God wants you to have something, that's going to be undeniable. And as much as you want to happen, if God don't want it to happen for you, it ain't going to happen. The one thing you're going to need is durable riches.
 
 
-**[Haggai 1:5-7](/bible/haggai/1#v5)**  *[[1:27:11](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5231s)]*
+**[Haggai 1:5-7](/bible/haggai/1#v5)**  *[[1:28:16](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5296s)]*
 
 > <sup>[5](/bible/haggai/1#v5)</sup> Now therefore thus saith the Lord of hosts; Consider your ways.
 >
@@ -286,7 +286,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 > <sup>[7](/bible/haggai/1#v7)</sup> Thus saith the Lord of hosts; Consider your ways.
 
 
-**[Sirach 14:11](/bible/sirach/14#v11)**  *[[1:29:26](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5366s)]*
+**[Sirach 14:11](/bible/sirach/14#v11)**  *[[1:30:45](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5445s)]*
 
 > <sup>[11](/bible/sirach/14#v11)</sup> My son, according to thy ability do good to thyself, and give the Lord his due offering.
 
@@ -295,7 +295,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 - and give the Lord his due offering: Here's the thing: my son, do good unto yourself, but do what? Give the Lord his due offering. Make sure you do it right by God. Make sure you're doing right by God. His offering is what? The overages belong to him. That's not what it's talking about. No, don't be simple. It's not the Christian church. But just remember the source of where that blessing came from. Every last one of us will spend money on stuff that is to no profit to us, and then we give the Lord the second and thirds and leftovers. But then you want God to bless you. You want God to bless you and keep it going, meanwhile you ain't giving no offerings to the Lord like that. You see a brother in need, you ain't trying to help him; you just focused on yourself.
 
 
-**[Sirach 14:6](/bible/sirach/14#v6)**  *[[1:34:46](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5686s)]*
+**[Sirach 14:6](/bible/sirach/14#v6)**  *[[1:35:17](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5717s)]*
 
 > <sup>[6](/bible/sirach/14#v6)</sup> There is none worse than he that envieth himself; and this is a recompence of his wickedness.
 
@@ -304,7 +304,7 @@ Reading from The definition of greed, shown on screen  *[[7:37](https://www.yout
 
 <div class="reading">
 
-Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5750s)]*
+Reading from The word envy, looked up on screen  *[[1:36:33](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=5793s)]*
 
 > Envy: the feeling of wanting to have what someone else has; someone or something that causes envy.
 >
@@ -350,7 +350,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
     Wasn't the problem with Ananias, Sapphira? Ananias and his wife was selling their land. Then they had a bright idea, evil idea, that they're going to hold back and say we only got this much for it. The Holy Spirit showed the apostle. Why would you lie? It was yours to give whatever you wanted. Let me tell you something: you know what it is? It's a covetous spirit. It's not enough. If I hold back more, I got more and more and more, to do what with it? Damn. What was the end? They died.
 
 
-**[Leviticus 19:9-10](/bible/leviticus/19#v9)**  *[[1:45:37](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=6337s)]*
+**[Leviticus 19:9-10](/bible/leviticus/19#v9)**  *[[1:46:38](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=6398s)]*
 
 > <sup>[9](/bible/leviticus/19#v9)</sup> And when ye reap the harvest of your land, thou shalt not wholly reap the corners of thy field, neither shalt thou gather the gleanings of thy harvest.
 
@@ -365,7 +365,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - I am the Lord your God: That's you considering your brother. You consider your brother and what he might need.
 
 
-**[Sirach 11:18-19](/bible/sirach/11#v18)**  *[[1:50:45](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=6645s)]*
+**[Sirach 11:18-19](/bible/sirach/11#v18)**  *[[1:50:56](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=6656s)]*
 
 > <sup>[18](/bible/sirach/11#v18)</sup> There is that waxeth rich by his wariness and pinching, and this is the portion of his reward:
 
@@ -378,7 +378,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - and that he must leave those things to others, and die: Right, so you amass all that, and then you leave it to others, and then you die. That's why I says, man, you better learn how to enjoy life.
 
 
-**[Sirach 11:25](/bible/sirach/11#v25)**  *[[1:55:23](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=6923s)]*
+**[Sirach 11:25](/bible/sirach/11#v25)**  *[[1:56:27](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=6987s)]*
 
 > <sup>[25](/bible/sirach/11#v25)</sup> In the day of prosperity there is a forgetfulness of affliction: and in the day of affliction there is no more remembrance of prosperity.
 
@@ -387,14 +387,14 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - and in the day of affliction there is no more remembrance of prosperity: When you have less you survive, and then when you have more you feel like you need more. It's like money is meant to be spent. But here's the point: you'll be content when you don't got none. But then when you get money, it's like you find things to spend money on. That's why it says, it being less or more, you learn to be content and operate. All you want to do is live godly in this captivity.
 
 
-**[Sirach 11:26](/bible/sirach/11#v26)**  *[[2:05:05](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=7505s)]*
+**[Sirach 11:26](/bible/sirach/11#v26)**  *[[2:06:06](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=7566s)]*
 
 > <sup>[26](/bible/sirach/11#v26)</sup> For it is an easy thing unto the Lord in the day of death to reward a man according to his ways.
 
 - For it is an easy thing unto the Lord in the day of death to reward a man according to his ways: He said in your death he rewards you according to your ways, if you didn't deal right with him, deal right with his people. Like I said before, when God wants you to have something, you're gonna have it. It's gonna be undeniable. And when he don't want you to have it, you will not have it.
 
 
-**[Philippians 3:7-8](/bible/philippians/3#v7)**  *[[2:06:41](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=7601s)]*
+**[Philippians 3:7-8](/bible/philippians/3#v7)**  *[[2:06:59](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=7619s)]*
 
 > <sup>[7](/bible/philippians/3#v7)</sup> But what things were gain to me, those I counted loss for Christ.
 
@@ -415,7 +415,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - that I may win Christ: He said that I might win Christ. His mind was focused on the Lord. He understood: I count that stuff lost. Just like we read about in the Maccabees, when they kill that Greek, it's war now. You think they went home and said hey babe, listen, you cooked anything? Nah. Yo, grab your stuff, woman, let's go. Just don't ask, just go, grab the kids. They was out in the wilderness with babies and goats.
 
 
-**[Sirach 33:31](/bible/sirach/33#v31)**  *[[2:10:33](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=7833s)]*
+**[Sirach 33:31](/bible/sirach/33#v31)**  *[[2:11:20](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=7880s)]*
 
 > <sup>[31](/bible/sirach/33#v31)</sup> If thou have a servant, entreat him as a brother: for thou hast need of him, as of thine own soul: if thou entreat him evil, and he run from thee, which way wilt thou go to seek him?
 
@@ -424,14 +424,14 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - if thou entreat him evil, and he run from thee, which way wilt thou go to seek him: Where are you going to find a man? In other words, you don't want to lose him. If he leaves you, you don't want to lose him. Why? You need him.
 
 
-**[Philippians 2:3](/bible/philippians/2#v3)**  *[[2:15:40](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8140s)]*
+**[Philippians 2:3](/bible/philippians/2#v3)**  *[[2:16:06](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8166s)]*
 
 > <sup>[3](/bible/philippians/2#v3)</sup> Let nothing be done through strife or vainglory; but in lowliness of mind let each esteem other better than themselves.
 
 - let each esteem other better than themselves: You know, that is so difficult in many cases for people to do, is to think of another. It's very hard people to do that, to esteem others better themselves. I tell you, in this truth the Most High is going to force us to work together. What we have to do is have faith, have faith that God is going to give us a just reward. Watch how this works. Deacon has things that he needs in life to survive, to make it. If Deacon forsakes himself and looks out for me, and now I'm covered, and I forsake myself and look out for Captain, and Captain forsakes himself and looks out for Deacon, what just happened? Haven't all of us been taken care of? But what has grown in that? Faith. Because I could take care of myself, he could take care of himself. God said no: they shall know you're my disciples if you love one another. So if we all sacrifice the things that we want, opposed the things that we need, and we take care of our brother, guess what, it comes full circle back.
 
 
-**[Deuteronomy 8:10-14](/bible/deuteronomy/8#v10)**  *[[2:18:25](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8305s)]*
+**[Deuteronomy 8:10-14](/bible/deuteronomy/8#v10)**  *[[2:18:56](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8336s)]*
 
 > <sup>[10](/bible/deuteronomy/8#v10)</sup> When thou hast eaten and art full, then thou shalt bless the Lord thy God for the good land which he hath given thee.
 
@@ -450,7 +450,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - Then thine heart be lifted up, and thou forget the Lord thy God: You forget the Lord has blessed you. You forget the Lord and all that you have. And remember, many of us, we suffice on very little at one time; now we got more.
 
 
-**[James 2:15-17](/bible/james/2#v15)**  *[[2:20:19](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8419s)]*
+**[James 2:15-17](/bible/james/2#v15)**  *[[2:20:29](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8429s)]*
 
 > <sup>[15](/bible/james/2#v15)</sup> If a brother or sister be naked, and destitute of daily food,
 >
@@ -465,7 +465,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - Even so faith, if it hath not works, is dead: It's pure talk.
 
 
-**[2 Corinthians 8:9-15](/bible/2-corinthians/8#v9)**  *[[2:21:18](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8478s)]*
+**[2 Corinthians 8:9-15](/bible/2-corinthians/8#v9)**  *[[2:22:01](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=8521s)]*
 
 > <sup>[9](/bible/2-corinthians/8#v9)</sup> For ye know the grace of our Lord Jesus Christ, that, though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich.
 
@@ -498,7 +498,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 - and he that had gathered little had no lack: They had everything in common. So one who gathered much didn't have nothing over, and lack, he didn't lack, because of this.
 
 
-**[Acts 2:44-47](/bible/acts/2#v44)**  *[[2:32:29](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=9149s)]*
+**[Acts 2:44-47](/bible/acts/2#v44)**  *[[2:32:59](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=9179s)]*
 
 > <sup>[44](/bible/acts/2#v44)</sup> And all that believed were together, and had all things common;
 
@@ -523,7 +523,7 @@ Reading from The word envy, looked up on screen  *[[1:35:50](https://www.youtube
 
 ## In Closing
 
-*[[2:36:04](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=9364s)]* Okay, so with that, the question is again: greed, when is it enough? When do we just get enough? Study, pray and apply. I pray that you all receive something from today's class and all the classes that went on today, and then we continue in this fight.
+*[[2:36:17](https://www.youtube.com/watch?v=Uh8km4EfDIk&t=9377s)]* Okay, so with that, the question is again: greed, when is it enough? When do we just get enough? Study, pray and apply. I pray that you all receive something from today's class and all the classes that went on today, and then we continue in this fight.
 
 ---
 

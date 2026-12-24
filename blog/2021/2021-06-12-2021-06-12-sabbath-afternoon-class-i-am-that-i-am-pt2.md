@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "sabbath"]
 
 ## Scriptures Opened
 
-**[Wisdom of Solomon 9:13](/bible/wisdom-of-solomon/9#v13)**  *[[11:37](https://www.youtube.com/watch?v=XO-b9n_HZys&t=697s)]*
+**[Wisdom of Solomon 9:13](/bible/wisdom-of-solomon/9#v13)**  *[[11:52](https://www.youtube.com/watch?v=XO-b9n_HZys&t=712s)]*
 
 > <sup>[13](/bible/wisdom-of-solomon/9#v13)</sup> For what man is he that can know the counsel of God? or who can think what the will of the Lord is?
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "sabbath"]
 - or who can think what the will of the Lord is: Even when you look at King David, the Most High God sent a prophet. David don't go to war until he went to the prophet. That's a counselor. Today: I'm gonna do whatever the hell I want, I don't have to follow nothing. You'll see. Good luck with that.
 
 
-**[Sirach 6:6](/bible/sirach/6#v6)**  *[[13:15](https://www.youtube.com/watch?v=XO-b9n_HZys&t=795s)]*
+**[Sirach 6:6](/bible/sirach/6#v6)**  *[[13:37](https://www.youtube.com/watch?v=XO-b9n_HZys&t=817s)]*
 
 > <sup>[6](/bible/sirach/6#v6)</sup> Be in peace with many: nevertheless have but one counsellor of a thousand.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "sabbath"]
 
 <div class="reading">
 
-Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/watch?v=XO-b9n_HZys&t=990s)]*
+Reading from The word *counselor*, on screen  *[[16:35](https://www.youtube.com/watch?v=XO-b9n_HZys&t=995s)]*
 
 > Counselor: a person trained to give guidance on personal, social, or psychological problems: a marriage counselor.
 
@@ -54,7 +54,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 </div>
 
 
-**[Exodus 18:17-25](/bible/exodus/18#v17)**  *[[19:27](https://www.youtube.com/watch?v=XO-b9n_HZys&t=1167s)]*
+**[Exodus 18:17-25](/bible/exodus/18#v17)**  *[[20:36](https://www.youtube.com/watch?v=XO-b9n_HZys&t=1236s)]*
 
 > <sup>[17](/bible/exodus/18#v17)</sup> And Moses’ father in law said unto him, The thing that thou doest is not good.
 
@@ -95,7 +95,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - And Moses chose able men out of all Israel: Able men mean men he can trust to handle certain situations. As a leader, we have to be able to trust you, you're going to do the right judgment, you're going to give the right counsel. If somebody come to ask you something, if you don't know, it's better you say, wait, let me ask. Listen, leaders don't go whoops.
 
 
-**[1 Kings 2:1-3](/bible/1-kings/2#v1)**  *[[34:37](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2077s)]*
+**[1 Kings 2:1-3](/bible/1-kings/2#v1)**  *[[34:54](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2094s)]*
 
 > <sup>[1](/bible/1-kings/2#v1)</sup> Now the days of David drew nigh that he should die; and he charged Solomon his son, saying,
 
@@ -114,7 +114,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - that thou mayest prosper: Isn't that the same thing the Most High God told Joshua in the book of Joshua? He said, if you keep my law, you may prosper. So David give his son Solomon counsel before he die.
 
 
-**[1 Kings 12:4-8](/bible/1-kings/12#v4)**  *[[36:39](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2199s)]*
+**[1 Kings 12:4-8](/bible/1-kings/12#v4)**  *[[38:06](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2286s)]*
 
 - Now this is after Solomon die. I want you to hear this. This is the young man today, the young woman today.
 
@@ -143,7 +143,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - Never expect any brothers or anybody who gives you a counsel to tell you what you wanted to hear. When you go to counsel, don't go to counsel when you already make up your mind, because that's evil.
 
 
-**[Sirach 37:8](/bible/sirach/37#v8)**  *[[45:42](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2742s)]*
+**[Sirach 37:8](/bible/sirach/37#v8)**  *[[46:18](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2778s)]*
 
 > <sup>[8](/bible/sirach/37#v8)</sup> Beware of a counsellor, and know before what need he hath; for he will counsel for himself; lest he cast the lot upon thee,
 
@@ -154,7 +154,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - Especially some of these sisters. A sister just walk to the door, she don't know anything, and she go and counsel and tell that sister her business. Why would you tell a sister that just walked to the door something about your marriage, that going on in your house, about your husband? That make no sense. That's what that's talking about.
 
 
-**[2 Esdras 1:36-40](/bible/2-esdras/1#v36)**  *[[49:09](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2949s)]*
+**[2 Esdras 1:36-40](/bible/2-esdras/1#v36)**  *[[49:51](https://www.youtube.com/watch?v=XO-b9n_HZys&t=2991s)]*
 
 - So now let's talk about I am my forefathers.
 
@@ -181,7 +181,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - which is called also an angel of the Lord: These men, that's us coming back today. I am my forefathers. Yes, we are the prophet that's coming back today. When you read this, you have to put yourself inside of this. You have to know, listen, this is me. I'm reading about me. We are our forefathers; we're going to come back and continue this.
 
 
-**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[53:20](https://www.youtube.com/watch?v=XO-b9n_HZys&t=3200s)]*
+**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[53:51](https://www.youtube.com/watch?v=XO-b9n_HZys&t=3231s)]*
 
 - I'm going to show you these men we just read about, this is them.
 
@@ -192,7 +192,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - to judge the mount of Esau: You know how you judge him? Out of history, right now, by going out and teaching the world. The saviors is a hundred and forty-four thousand. Those are us. Those are the saviors. We are the saviors of Israel, brothers. We are the leaders of Israel who come back to bring the people back to the Most High. That's us. We are our forefathers.
 
 
-**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[54:49](https://www.youtube.com/watch?v=XO-b9n_HZys&t=3289s)]*
+**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[54:58](https://www.youtube.com/watch?v=XO-b9n_HZys&t=3298s)]*
 
 - So if you are your forefathers, you have to do what your forefathers do.
 
@@ -207,7 +207,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - If you give that money, you have to change the mindset first, and you cannot change the mindset with money. It's got to be with the scriptures. The word of God is what's going to fix us, what's going to bring us back, change the mindset. Because when I look at this brother, if I see Christ in him, I'm not going to do nothing that's going to hurt him, because when I look in the mirror, I have to see Christ in me. That's called the love of the brotherhood. I'm not going to sleep with his wife; that's my brother. The only way I can have that mindset is to the scriptures.
 
 
-**[Matthew 10:2-4](/bible/matthew/10#v2)**  *[[1:00:14](https://www.youtube.com/watch?v=XO-b9n_HZys&t=3614s)]*
+**[Matthew 10:2-4](/bible/matthew/10#v2)**  *[[1:01:00](https://www.youtube.com/watch?v=XO-b9n_HZys&t=3660s)]*
 
 - Brothers, we got a job to do. We are our forefathers. We are those prophets to come back. We're gonna do the same thing we've been doing from the beginning: rebuild back the nation of Israel.
 
@@ -224,7 +224,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - Simon the Canaanite, and Judas Iscariot, who also betrayed him: Judas Iscariot, we're going to talk about Judas Iscariot later on. Why would I choose a man I know who's going to betray me? Remember what Christ said: the prophecy have to fulfill. He picked Judas Iscariot because the prophecy have to fulfill.
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[1:06:19](https://www.youtube.com/watch?v=XO-b9n_HZys&t=3979s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[1:06:44](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4004s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -233,7 +233,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - I am not come to destroy, but to fulfil: To fulfill what the prophet is saying. Whatever the prophet saying, it was me was talking. So whatever the prophet was saying, it was Christ who was actually talking.
 
 
-**[Matthew 10:5-7](/bible/matthew/10#v5)**  *[[1:07:29](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4049s)]*
+**[Matthew 10:5-7](/bible/matthew/10#v5)**  *[[1:08:00](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4080s)]*
 
 > <sup>[5](/bible/matthew/10#v5)</sup> These twelve Jesus sent forth, and commanded them, saying, Go not into the way of the Gentiles, and into any city of the Samaritans enter ye not:
 >
@@ -246,7 +246,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - And as ye go, preach, saying, The kingdom of heaven is at hand: So preach repentance. Preach repentance. That's what all of us must do.
 
 
-**[Jeremiah 11:6](/bible/jeremiah/11#v6)**  *[[1:09:27](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4167s)]*
+**[Jeremiah 11:6](/bible/jeremiah/11#v6)**  *[[1:10:13](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4213s)]*
 
 - Even though we are our forefathers, some of our forefathers, don't follow them. Remember, our forefathers that was in the wilderness with Moses, that was rebellious as hell. Trust me, you don't want to be like these guys. You remember what the Most High did to them? He killed all of them. You don't want to be like those guys.
 
@@ -257,7 +257,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 - and in the streets of Jerusalem: In the street of Jerusalem. There was no internet. The prophet always go in the street and teach the world, because that's where our people are. That's where they at.
 
 
-**[Jeremiah 11:8-10](/bible/jeremiah/11#v8)**  *[[1:13:27](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4407s)]*
+**[Jeremiah 11:8-10](/bible/jeremiah/11#v8)**  *[[1:12:07](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4327s)]*
 
 > <sup>[8](/bible/jeremiah/11#v8)</sup> Yet they obeyed not, nor inclined their ear, but walked every one in the imagination of their evil heart: therefore I will bring upon them all the words of this covenant, which I commanded them to do; but they did them not.
 
@@ -274,7 +274,7 @@ Reading from The word *counselor*, on screen  *[[16:30](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4587s)]*
+Reading from The word *loyalty*, on screen  *[[1:16:40](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4600s)]*
 
 > Loyalty: the quality of being loyal.
 >
@@ -295,7 +295,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 </div>
 
 
-**[2 Samuel 23:8](/bible/2-samuel/23#v8)**  *[[1:18:54](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4734s)]*
+**[2 Samuel 23:8](/bible/2-samuel/23#v8)**  *[[1:19:56](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4796s)]*
 
 > <sup>[8](/bible/2-samuel/23#v8)</sup> These be the names of the mighty men whom David had: The Tachmonite that sat in the seat, chief among the captains; the same was Adino the Eznite: he lift up his spear against eight hundred, whom he slew at one time.
 
@@ -304,7 +304,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 - he lift up his spear against eight hundred, whom he slew at one time: So this man killed 800 men by himself. That's what you call a mighty man.
 
 
-**[2 Samuel 23:15-16](/bible/2-samuel/23#v15)**  *[[1:21:13](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4873s)]*
+**[2 Samuel 23:15-16](/bible/2-samuel/23#v15)**  *[[1:21:14](https://www.youtube.com/watch?v=XO-b9n_HZys&t=4874s)]*
 
 > <sup>[15](/bible/2-samuel/23#v15)</sup> And David longed, and said, Oh that one would give me drink of the water of the well of Beth–lehem, which is by the gate!
 
@@ -321,7 +321,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 - but poured it out unto the Lord: So David took the water, he poured it out to the Lord.
 
 
-**[2 Maccabees 11:18-19](/bible/2-maccabees/11#v18)**  *[[1:28:46](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5326s)]*
+**[2 Maccabees 11:18-19](/bible/2-maccabees/11#v18)**  *[[1:29:25](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5365s)]*
 
 - I'm going to show you something our forefather Maccabees did. I think you guys should know that history about Maccabees.
 
@@ -332,7 +332,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 - If then ye will keep yourselves loyal to the state: So this guy, I think his name was Lysias. Lysias want Maccabees to submit his loyalty to the state. This is the Greeks, you guys remember. So he want him to give his loyalty to the king, right?
 
 
-**[2 Maccabees 11:15-16](/bible/2-maccabees/11#v15)**  *[[1:30:37](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5437s)]*
+**[2 Maccabees 11:15-16](/bible/2-maccabees/11#v15)**  *[[1:30:43](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5443s)]*
 
 > <sup>[15](/bible/2-maccabees/11#v15)</sup> Then Maccabeus consented to all that Lysias desired, being careful of the common good; and whatsoever Maccabeus wrote unto Lysias concerning the Jews, the king granted it.
 >
@@ -341,7 +341,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 - For there were letters written unto the Jews from Lysias: So this man wants our forefather Maccabees to submit his loyalty to the king. So we all know Maccabees, it was a no-no. So we went to war with them, right? I'm not saying to be loyal to the heathen, but when you come to your own brothers, you want sisters, that's what I'm talking about.
 
 
-**[Matthew 26:14-16](/bible/matthew/26#v14)**  *[[1:32:27](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5547s)]*
+**[Matthew 26:14-16](/bible/matthew/26#v14)**  *[[1:32:37](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5557s)]*
 
 > <sup>[14](/bible/matthew/26#v14)</sup> Then one of the twelve, called Judas Iscariot, went unto the chief priests,
 
@@ -356,7 +356,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 - And from that time he sought opportunity to betray him: So now I want you guys to think about this. Judas Iscariot see Christ perform a lot of miracles. But Judas Iscariot was so covetous, he still betrayed him. Where's the loyalty? He betrayed the son of God. Think about it: same table, same table.
 
 
-**[Matthew 26:21-25](/bible/matthew/26#v21)**  *[[1:34:39](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5679s)]*
+**[Matthew 26:21-25](/bible/matthew/26#v21)**  *[[1:34:47](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5687s)]*
 
 > <sup>[21](/bible/matthew/26#v21)</sup> And as they did eat, he said, Verily I say unto you, that one of you shall betray me.
 
@@ -377,7 +377,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 - Master, is it I: He said, is it me? Christ said, yeah, you have said. Yeah, it is you. You're a traitor.
 
 
-**[Matthew 26:46-50](/bible/matthew/26#v46)**  *[[1:37:11](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5831s)]*
+**[Matthew 26:46-50](/bible/matthew/26#v46)**  *[[1:37:40](https://www.youtube.com/watch?v=XO-b9n_HZys&t=5860s)]*
 
 > <sup>[46](/bible/matthew/26#v46)</sup> Rise, let us be going: behold, he is at hand that doth betray me.
 
@@ -402,7 +402,7 @@ Reading from The word *loyalty*, on screen  *[[1:16:27](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtube.com/watch?v=XO-b9n_HZys&t=6286s)]*
+Reading from The word *revolutionary*, on screen  *[[1:44:53](https://www.youtube.com/watch?v=XO-b9n_HZys&t=6293s)]*
 
 > Revolutionary: involving or causing a complete or dramatic change.
 
@@ -413,7 +413,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 </div>
 
 
-**[Matthew 4:17](/bible/matthew/4#v17)**  *[[1:46:41](https://www.youtube.com/watch?v=XO-b9n_HZys&t=6401s)]*
+**[Matthew 4:17](/bible/matthew/4#v17)**  *[[1:47:25](https://www.youtube.com/watch?v=XO-b9n_HZys&t=6445s)]*
 
 - Esau declare war on our people. The minute Esau paint Jesus Christ as a white man, he declared war on you and your whole family. But what you doing? The black men playing video game.
 
@@ -455,14 +455,14 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - for the Lord shall sell Sisera into the hand of a woman: Deborah said, okay, I'm going to go with you, but the Most High is going to embarrass you. The Most High is going to deliver that guy into me, because you're weak. She wasn't afraid. This is the mindset our sister should have today. That sister was a revolutionary woman right there.
 
 
-**[Judges 4:14](/bible/judges/4#v14)**  *[[1:57:32](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7052s)]*
+**[Judges 4:14](/bible/judges/4#v14)**  *[[1:57:36](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7056s)]*
 
 > <sup>[14](/bible/judges/4#v14)</sup> And Deborah said unto Barak, Up; for this is the day in which the Lord hath delivered Sisera into thine hand: is not the Lord gone out before thee? So Barak went down from mount Tabor, and ten thousand men after him.
 
 - Up; for this is the day in which the Lord hath delivered Sisera into thine hand: So Deborah push him to go.
 
 
-**[Judges 4:21](/bible/judges/4#v21)**  *[[1:59:22](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7162s)]*
+**[Judges 4:21](/bible/judges/4#v21)**  *[[1:59:26](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7166s)]*
 
 - This is another sister. Her name was Jael.
 
@@ -473,7 +473,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - and smote the nail into his temples: So she took a big ass nail and a hammer, and she nailed it into his head and killed him while he was asleep. That's the military sister right there. Because the mindset is, I'm going to deliver my people out of this guy's hand. She didn't marry him. I'm talking to you sisters who want to marry the white man. She didn't marry him; she killed him, because she know that was the enemy of her people.
 
 
-**[Judges 5:7-9](/bible/judges/5#v7)**  *[[2:02:27](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7347s)]*
+**[Judges 5:7-9](/bible/judges/5#v7)**  *[[2:02:31](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7351s)]*
 
 > <sup>[7](/bible/judges/5#v7)</sup> The inhabitants of the villages ceased, they ceased in Israel, until that I Deborah arose, that I arose a mother in Israel.
 
@@ -488,7 +488,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - Like I said, a revolutionary woman do not talk over their husband.
 
 
-**[Judith 4:10](/bible/judith/4#v10)**  *[[2:04:46](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7486s)]*
+**[Judith 4:10](/bible/judith/4#v10)**  *[[2:05:05](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7505s)]*
 
 - I don't know how many of you read the book of Judith. So you got this guy, he was a captain under Nebuchadnezzar, Holofernes. He was a general, right? So now it was time to come against the Israelites.
 
@@ -497,7 +497,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - put sackcloth upon their loins: So the children of Israel heard the reputation of this general, and when they found out it was time for him to come against them, they were afraid. Because this guy, he have one of the most strongest army; every army that's come in front of him, he destroyed them. So they did what they always do: go to the Most High.
 
 
-**[Judith 5:3](/bible/judith/5#v3)**  *[[2:08:04](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7684s)]*
+**[Judith 5:3](/bible/judith/5#v3)**  *[[2:08:22](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7702s)]*
 
 > <sup>[3](/bible/judith/5#v3)</sup> And he said unto them, Tell me now, ye sons of Chanaan, who this people is, that dwelleth in the hill country, and what are the cities that they inhabit, and what is the multitude of their army, and wherein is their power and strength, and what king is set over them, or captain of their army;
 
@@ -506,7 +506,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - what king is set over them, or captain of their army: So he said, tell me about these people, what type of city they live in, what type of army they have, what type of strength they have. Because he's a general. If he go into war, he want to know what he's about to face.
 
 
-**[Judith 5:20-21](/bible/judith/5#v20)**  *[[2:10:55](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7855s)]*
+**[Judith 5:20-21](/bible/judith/5#v20)**  *[[2:10:58](https://www.youtube.com/watch?v=XO-b9n_HZys&t=7858s)]*
 
 > <sup>[20](/bible/judith/5#v20)</sup> Now therefore, my lord and governor, if there be any error in this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them.
 
@@ -521,7 +521,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - and we become a reproach before all the world: You know what he's saying? If these people is not in sin, they're going to destroy you. Because remember, God is always our defense. We fall because we sin. We are coming back now, we repented, coming back now. God always fight for us. When the time come, God is gonna stand up for you.
 
 
-**[Judith 8:4-8](/bible/judith/8#v4)**  *[[2:14:34](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8074s)]*
+**[Judith 8:4-8](/bible/judith/8#v4)**  *[[2:14:38](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8078s)]*
 
 > <sup>[4](/bible/judith/8#v4)</sup> So Judith was a widow in her house three years and four months.
 
@@ -564,7 +564,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - all the people have known thy understanding, because the disposition of thine heart is good: So what did he do? He took her counsel, because the counsel she gave him was a good counsel, and he respect that. He said, listen, I know you're coming from a good heart, because all know you got great wisdom.
 
 
-**[Judith 10:13](/bible/judith/10#v13)**  *[[2:20:06](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8406s)]*
+**[Judith 10:13](/bible/judith/10#v13)**  *[[2:22:02](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8522s)]*
 
 - Let me give you a little history. Judith told the governor, I'm going to go to the general, I'm going on the other side, I'm going to pretend I'm there to say that we're going to submit to him, and I'm going to kill him. She did not care her life. She didn't give a damn. Her mindset was to deliver her people. Her mindset was about her people. And by the way, I gotta say this: we got some sisters who see the vision. We got Judith in IUIC.
 
@@ -573,7 +573,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - and I will shew him a way, whereby he shall go, and win all the hill country: She said, I come to talk to the general, I'm going to show him how to conquer Israel; I would not even kill none of them. That's what she said, but we all know she's lying. She was there to actually kill him.
 
 
-**[Judith 10:19](/bible/judith/10#v19)**  *[[2:22:37](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8557s)]*
+**[Judith 10:19](/bible/judith/10#v19)**  *[[2:22:51](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8571s)]*
 
 > <sup>[19](/bible/judith/10#v19)</sup> And they wondered at her beauty, and admired the children of Israel because of her, and every one said to his neighbour, Who would despise this people, that have among them such women? surely it is not good that one man of them be left, who being let go might deceive the whole earth.
 
@@ -584,7 +584,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - surely it is not good that one man of them be left, who being let go might deceive the whole earth: You hear what they say? They say these people, we gotta kill all these men; they can deceive the whole world with these women. Because men went to war because of the woman.
 
 
-**[Judith 13:7-8](/bible/judith/13#v7)**  *[[2:24:49](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8689s)]*
+**[Judith 13:7-8](/bible/judith/13#v7)**  *[[2:25:16](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8716s)]*
 
 - Jump to chapter 13. You guys can read this upon yourself. That's a really good history to read, a really good history to let your daughters read.
 
@@ -595,7 +595,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 - and she took away his head from him: She chopped his head off while he was sleeping. Now this is the general, the man that was supposed to be untouchable. A lot of us today is that general, because a lot of us left this truth because of a woman. Her beauty fooled him.
 
 
-**[Judith 13:20](/bible/judith/13#v20)**  *[[2:27:32](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8852s)]*
+**[Judith 13:20](/bible/judith/13#v20)**  *[[2:28:00](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8880s)]*
 
 > <sup>[20](/bible/judith/13#v20)</sup> And God turn these things to thee for a perpetual praise, to visit thee in good things, because thou hast not spared thy life for the affliction of our nation, but hast revenged our ruin, walking a straight way before our God. And all the people said, So be it, so be it.
 
@@ -604,7 +604,7 @@ Reading from The word *revolutionary*, on screen  *[[1:44:46](https://www.youtub
 
 ## In Closing
 
-*[[2:29:16](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8956s)]* I'm going to read to you again what sister Assata Shakur said. If he's not about liberation: liberation of the nation of Israel, that's what she's talking about. Because we're still in captivity here, brothers. No, you're not free. Are people still getting killed in this street every day? Are women getting raped? We're not free. We still gotta go out there and change the mindset of our people. Brothers, we at war. This is war. It's not time to play video game. If it's not about struggle, you have to understand the struggle of our people. If we ain't about building a strong black family, guess what we're doing, brothers? We are rebuilding the black family that have been destroyed. That's what we're doing. For some of you don't know what you was doing in the street: that's what you're doing. You'll be building a nation that's been destroyed. If he ain't about building a strong black nation, she said he ain't about nothing. Basically, she said he's a. That's got to change. That's got to change. With that, shalom.
+*[[2:29:14](https://www.youtube.com/watch?v=XO-b9n_HZys&t=8954s)]* I'm going to read to you again what sister Assata Shakur said. If he's not about liberation: liberation of the nation of Israel, that's what she's talking about. Because we're still in captivity here, brothers. No, you're not free. Are people still getting killed in this street every day? Are women getting raped? We're not free. We still gotta go out there and change the mindset of our people. Brothers, we at war. This is war. It's not time to play video game. If it's not about struggle, you have to understand the struggle of our people. If we ain't about building a strong black family, guess what we're doing, brothers? We are rebuilding the black family that have been destroyed. That's what we're doing. For some of you don't know what you was doing in the street: that's what you're doing. You'll be building a nation that's been destroyed. If he ain't about building a strong black nation, she said he ain't about nothing. Basically, she said he's a. That's got to change. That's got to change. With that, shalom.
 
 ---
 

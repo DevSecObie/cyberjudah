@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 
 ## Introduction
 
-*[[12:03](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=723s)]* Men of Israel, sons of God, and salute, sisters, to the honorable mothers and daughters of Sarah, we say shalom. Happy Sabbath. They've been trying to hide this truth for years, they've been trying to suppress the truth that we are Israel, we are the 12 tribes of Israel, and it keeps seeping out. We're living in one of the greatest and worst time on the planet Earth. What do I mean by the greatest time? Because in this last day this is when Christ is going to return and deliver us over this land of our captivity. But before that happened, things gonna get very bad on this Earth. Now the topic I want to touch on today is Warfare against the real Jews.
+*[[12:19](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=739s)]* Men of Israel, sons of God, and salute, sisters, to the honorable mothers and daughters of Sarah, we say shalom. Happy Sabbath. They've been trying to hide this truth for years, they've been trying to suppress the truth that we are Israel, we are the 12 tribes of Israel, and it keeps seeping out. We're living in one of the greatest and worst time on the planet Earth. What do I mean by the greatest time? Because in this last day this is when Christ is going to return and deliver us over this land of our captivity. But before that happened, things gonna get very bad on this Earth. Now the topic I want to touch on today is Warfare against the real Jews.
 
 ## Scriptures Opened
 
-*[[14:44](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=884s)]* There have been a war that been taking place for years. From the time of Jacob and Esau even till this day, they have been a war that been taking place. There's a war that been taking place ever since 1969 against the real Jews, against the children of the slave trade. It's a spiritual war for the minds and the souls of our people. Everything that is set up by the government and is set up by these liberals and these politicians, it's all set up against you so-called Negroes. They want to keep you asleep.
+*[[14:47](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=887s)]* There have been a war that been taking place for years. From the time of Jacob and Esau even till this day, they have been a war that been taking place. There's a war that been taking place ever since 1969 against the real Jews, against the children of the slave trade. It's a spiritual war for the minds and the souls of our people. Everything that is set up by the government and is set up by these liberals and these politicians, it's all set up against you so-called Negroes. They want to keep you asleep.
 
-**[Proverbs 20:24](/bible/proverbs/20#v24)**  *[[18:52](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=1132s)]*
+**[Proverbs 20:24](/bible/proverbs/20#v24)**  *[[20:12](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=1212s)]*
 
 > <sup>[24](/bible/proverbs/20#v24)</sup> Man’s goings are of the Lord; how can a man then understand his own way?
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - how can a man then understand his own way: A lot of time you can't understand your own way. You ain't know what you're gonna do tomorrow. Because a man's going is of the Lord. Whatever you do tomorrow, whatever you do today, guess what? It's the Most High. The Most High put in your spirit to do that.
 
 
-**[Job 33:14-18](/bible/job/33#v14)**  *[[23:28](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=1408s)]*
+**[Job 33:14-18](/bible/job/33#v14)**  *[[23:46](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=1426s)]*
 
 > <sup>[14](/bible/job/33#v14)</sup> For God speaketh once, yea twice, yet man perceiveth it not.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - and his life from perishing by the sword: So what stop you from getting killed? Sometimes somebody just walk out the house, and if that person was two seconds or three seconds late, that car would not have hit them. That was God stopping you, man. That was the angels preventing you.
 
 
-*[[28:35](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=1715s)]* Warfare against the real Jews: that's what I'm touching on today. As I told you all, the war is not against Ye, the war is not against Kyrie Irving. The war is against the truth. The war is against you all, you brothers and sisters. What he said that got the whole world upset is that you all are the real Jews, and your culture was stolen by the so-called Jews. We are at spiritual war, and the war is for your souls and your minds.
+*[[29:00](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=1740s)]* Warfare against the real Jews: that's what I'm touching on today. As I told you all, the war is not against Ye, the war is not against Kyrie Irving. The war is against the truth. The war is against you all, you brothers and sisters. What he said that got the whole world upset is that you all are the real Jews, and your culture was stolen by the so-called Jews. We are at spiritual war, and the war is for your souls and your minds.
 
 **[Luke 21:24](/bible/luke/21#v24)**  *[[31:26](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=1886s)]*
 
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - and wrath upon this people: Because you end up eating your kids under the Roman siege. A lot of us ate our kids. And those sisters that gave birth, they barbecue their babies and eat their babies.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[40:47](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=2447s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[41:16](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=2476s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - I would make the remembrance of them to cease from among men: Nobody know who the real Jews are today. The remembrance that we were the real Jews, it was cease for a portion of time. But now we know. Now we know the truth, and the truth shall make us free.
 
 
-**[2 Esdras 2:7](/bible/2-esdras/2#v7)**  *[[47:05](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=2825s)]*
+**[2 Esdras 2:7](/bible/2-esdras/2#v7)**  *[[47:48](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=2868s)]*
 
 > <sup>[7](/bible/2-esdras/2#v7)</sup> Let them be scattered abroad among the heathen, let their names be put out of the earth: for they have despised my covenant.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - for they have despised my covenant: Because the real Israelites hate God covenant. God covenant that he gave us with his laws, we didn't want to keep it. We want to commit adultery, we want to fornicate, we want to hate each other, we want to worship other gods. We hated God covenant.
 
 
-**[Amos 9:8](/bible/amos/9#v8)**  *[[49:12](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=2952s)]*
+**[Amos 9:8](/bible/amos/9#v8)**  *[[49:22](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=2962s)]*
 
 > <sup>[8](/bible/amos/9#v8)</sup> Behold, the eyes of the Lord God are upon the sinful kingdom, and I will destroy it from off the face of the earth; saving that I will not utterly destroy the house of Jacob, saith the Lord.
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - saving that I will not utterly destroy the house of Jacob: God said I'm going to destroy you, but I'm not going to utterly destroy you. So God said he sift us amongst all nations. Meaning we went into slavery and we were scattered throughout the four corners of the Earth, but we were not fully destroyed.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[51:00](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3060s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[51:24](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3084s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -149,9 +149,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - and he shall put a yoke of iron upon thy neck, until he have destroyed thee: So what does that say concerning us today, the so-called black people? It says that our enemies will put yokes of iron upon our necks until he have destroyed us.
 
 
-*[[57:29](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3449s)]* So we are destroyed in what? The main thing, brother, is Christianity. You got many different religions that we follow that was put on us in slavery. When we were totally destroyed in slavery, they took the yokes of iron off our neck. Meaning we no longer have chains on our necks. What does that prove? That we as a people are destroyed.
+*[[58:08](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3488s)]* So we are destroyed in what? The main thing, brother, is Christianity. You got many different religions that we follow that was put on us in slavery. When we were totally destroyed in slavery, they took the yokes of iron off our neck. Meaning we no longer have chains on our necks. What does that prove? That we as a people are destroyed.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:00:05](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3605s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:00:49](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3649s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - for bondmen and bondwomen, and no man shall buy you: For bondmen, for slave man, and bondwomen, slave woman. This happened to our people. We are the Jews according to the Bible. We are the 12 tribes of Israel.
 
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[1:03:44](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3824s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[1:04:40](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=3880s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - why is he spoiled: So why are we always spoiled? I want to show you that the Israelites, we always in slavery. The blacks that were enslaved here in America, we were the same slave that was in ancient Egypt. And after ancient Egypt, the Babylonian captivity, and the Persians and the Medes captivity, then the Greeks, then the Roman, then Spain, then here in America. Every nation that rose up enslaved the Israelites. No different from the Jewish community. They had us as slave too. They had a role to play in slavery, and we got all the records.
 
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:09:57](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4197s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:10:27](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4227s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - But this is a people robbed and spoiled: Who robbed us? Not just our riches, but they took our identity. Our identity was taken from us.
 
 
-**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[1:15:36](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4536s)]*
+**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[1:16:12](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4572s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - How are the things of Esau searched out: The things of Esau is the things that he's hiding. The things that he's hiding is that he have took our identity. He has took our land, and he have took on our culture. He's hiding that he's the devil.
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:19:02](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4742s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:19:35](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4775s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -208,14 +208,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - shall exalt themselves to establish the vision; but they shall fall: They're going to try to establish the vision, but they shall fall.
 
 
-**[1 Maccabees 2:48](/bible/1-maccabees/2#v48)**  *[[1:20:43](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4843s)]*
+**[1 Maccabees 2:48](/bible/1-maccabees/2#v48)**  *[[1:20:49](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4849s)]*
 
 > <sup>[48](/bible/1-maccabees/2#v48)</sup> So they recovered the law out of the hand of the Gentiles, and out of the hand of kings, neither suffered they the sinner to triumph.
 
 - So they recovered the law out of the hand of the Gentiles: So our forefathers, Mattathias and his sons, they went and they got the law out of the heathens' hands. They said you leave your laws, and we want everybody to have one religion, have one common interest. Today is called democracy. So they took our Bible and they burned our Bibles with fire.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:21:32](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4892s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:21:54](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=4914s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - wherein the heathen had sought to paint the likeness of their images: The heathens tried to put their images in the Torah, in the Bible. So question: if the Caucasian people are the Jews, they white people. The Greeks is what kind of people? White people. Why would they need to change the images? The reason why they had to change their images: because the people were people of color. It's Negroes. So they tried to establish the vision even back then, but the Bible says that they shall fail.
 
 
-**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[1:23:24](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5004s)]*
+**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[1:23:41](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5021s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - and will return and gather thee from all the nations: He will return. Christ is the one that's going to do this. Not America put nobody in that land. It's Christ, and the Lord is going to return and set up righteousness and judgment on this Earth. Not America, not Britain, not Russia.
 
 
-**[Ezekiel 37:1-2](/bible/ezekiel/37#v1)**  *[[1:26:45](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5205s)]*
+**[Ezekiel 37:1-2](/bible/ezekiel/37#v1)**  *[[1:27:32](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5252s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - and, lo, they were very dry: The 12 tribes of Israel in a dead state. How in a dead state? Because we don't know God laws. We've been destroyed as a people in slavery. And the valley of the dry bones is talking about the valley of the shadow of death. The valley of the shadow of death is talking about the lands of our captivity.
 
 
-**[Psalms 107:10](/bible/psalms/107#v10)**  *[[1:29:19](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5359s)]*
+**[Psalms 107:10](/bible/psalms/107#v10)**  *[[1:30:17](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5417s)]*
 
 > <sup>[10](/bible/psalms/107#v10)</sup> Such as sit in darkness and in the shadow of death, being bound in affliction and iron;
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - being bound in affliction and iron: So being bound in affliction and iron, that is the shadow of death. So you see all these Christians always singing Psalms 23: though I walk through the valley of the shadow of death, I will fear no evil. The valley of the shadow of death is slavery. The valley of the shadow of death is here in America, where you was made slaves. We are not citizens. We are denizens.
 
 
-**[Ezekiel 37:3-4](/bible/ezekiel/37#v3)**  *[[1:31:12](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5472s)]*
+**[Ezekiel 37:3-4](/bible/ezekiel/37#v3)**  *[[1:31:19](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5479s)]*
 
 > <sup>[3](/bible/ezekiel/37#v3)</sup> And he said unto me, Son of man, can these bones live? And I answered, O Lord God, thou knowest.
 
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 > <sup>[3](/bible/proverbs/7#v3)</sup> Bind them upon thy fingers, write them upon the table of thine heart.
 
 
-**[Ezekiel 37:5-6](/bible/ezekiel/37#v5)**  *[[1:32:57](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5577s)]*
+**[Ezekiel 37:5-6](/bible/ezekiel/37#v5)**  *[[1:32:29](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5549s)]*
 
 > <sup>[5](/bible/ezekiel/37#v5)</sup> Thus saith the Lord God unto these bones; Behold, I will cause breath to enter into you, and ye shall live:
 
@@ -310,7 +310,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - and put breath in you, and ye shall live: The prophecy is that the Israelite is going to live again. But the prophecy is that those of us that's in the valley of the shadow of death, those of us that's in the valley of the dry bones, we gonna come alive. The prophet's going to prophesy, and the Lord is going to put his spirit back into us, and we gonna live.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:34:44](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5684s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:36:33](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5793s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -325,7 +325,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - where also our Lord was crucified: And Christ was crucified here a second time. Meaning they killed his image, what Christ represents, who he came for. They took on Christ's image, the true Christ. They whitewashed him, and they crucify the real one, and they set up a fake one for the whole world.
 
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[1:37:26](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5846s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[1:38:02](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=5882s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 > <sup>[12](/bible/revelation/11#v12)</sup> And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:44:59](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=6299s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:44:55](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=6295s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -359,7 +359,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 
 *[[1:45:59](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=6359s)]* **In The News: A video of the IUIC march he calls the Memphis Milestone** — Praises to the Most High. It's too late. Listen, this was five, six years ago, we did that Memphis Milestone. You all can't stop the truth. The truth is already out there.
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:47:57](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=6477s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:48:22](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=6502s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -374,15 +374,15 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 
 *[[1:56:31](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=6991s)]* **In The News: Martin Luther King, in the clip: "I've seen the Promised Land."** — After April 4th, he was assassinated. He was assassinated by the FBI. That's what happened to him. And he didn't die. When they took him to the hospital, the white doctors let that die. The so-called Caucasians, that's what they did.
 
-*[[1:58:10](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7090s)]* One of the last words he said in the speech: he said that I integrated my people into a burning house. He understood what was happening. They killed Martin Luther King, they killed Malcolm X, they kill Medgar Evers, they killed Fred Hampton. They all were assassinated, and many more brothers was assassinated on the COINTELPRO, the FBI, the United States government.
+*[[1:58:34](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7114s)]* One of the last words he said in the speech: he said that I integrated my people into a burning house. He understood what was happening. They killed Martin Luther King, they killed Malcolm X, they kill Medgar Evers, they killed Fred Hampton. They all were assassinated, and many more brothers was assassinated on the COINTELPRO, the FBI, the United States government.
 
-*[[1:59:04](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7144s)]* After they assassinate Martin Luther King, listen to me clearly, the Civil Rights was hijacked by the Southern Poverty Law and the ADL. The Civil Right Movement was about freedom for black people: us having the right to in the same toilet that these evil be doodling in, us being able to go to a restaurant and order some food, we could sit in the front of the bus. And it was hijacked by who? By liberals. And they turned the Civil Rights Movement into a fight for homosexuality, freedom to have sex with who you want to have sex with, freedom for Chinese, freedom for Jewish people and all of that stuff. The Civil Rights Movement is a sham today.
+*[[1:59:53](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7193s)]* After they assassinate Martin Luther King, listen to me clearly, the Civil Rights was hijacked by the Southern Poverty Law and the ADL. The Civil Right Movement was about freedom for black people: us having the right to in the same toilet that these evil be doodling in, us being able to go to a restaurant and order some food, we could sit in the front of the bus. And it was hijacked by who? By liberals. And they turned the Civil Rights Movement into a fight for homosexuality, freedom to have sex with who you want to have sex with, freedom for Chinese, freedom for Jewish people and all of that stuff. The Civil Rights Movement is a sham today.
 
-*[[2:02:57](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7377s)]* So the warfare that was used against us in the 1960s all the way to now: with welfare they use that to separate the household. So the husband had to hide. And that destroyed a lot of household. That's why you got a lot of single mother households. Then they gave us Christianity. That's another drug. Christianity worse than crack. So they got to keep you from keeping God laws. That's why they said you don't got to keep God laws no more.
+*[[2:03:08](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7388s)]* So the warfare that was used against us in the 1960s all the way to now: with welfare they use that to separate the household. So the husband had to hide. And that destroyed a lot of household. That's why you got a lot of single mother households. Then they gave us Christianity. That's another drug. Christianity worse than crack. So they got to keep you from keeping God laws. That's why they said you don't got to keep God laws no more.
 
-*[[2:09:32](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7772s)]* The ADL and the Southern Poverty Law, they hijack the Civil Rights movements. The Southern Poverty Law, they got hundreds of billions of dollars being donated to them, and the Southern Poverty Law is used to sway black people to vote Democrat. In the beginning the Southern Poverty Law was a group of lawyers that helped people that was locked up during the Civil Right movements. Now they morph into something different. Now they are being used to attack truth. They say the Black Hebrew Israelites is terrorists. We are a hate group.
+*[[2:09:31](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7771s)]* The ADL and the Southern Poverty Law, they hijack the Civil Rights movements. The Southern Poverty Law, they got hundreds of billions of dollars being donated to them, and the Southern Poverty Law is used to sway black people to vote Democrat. In the beginning the Southern Poverty Law was a group of lawyers that helped people that was locked up during the Civil Right movements. Now they morph into something different. Now they are being used to attack truth. They say the Black Hebrew Israelites is terrorists. We are a hate group.
 
-**[Isaiah 32:5-7](/bible/isaiah/32#v5)**  *[[2:10:19](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7819s)]*
+**[Isaiah 32:5-7](/bible/isaiah/32#v5)**  *[[2:11:12](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=7872s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -407,14 +407,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 - he deviseth wicked devices to destroy the poor: Understand that these liberals, they devise wicked devices to destroy the Israelites. That's what the ADL is about. That's what the Southern Poverty Law is about. They have put upon us that we are a militant group, that we do harm to people, that we are violent, we hate this people, we hate that people. And all we do is read what the Bible say.
 
 
-**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[2:17:45](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=8265s)]*
+**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[2:18:31](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=8311s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
 - their rejoicing was as to devour the poor secretly: So that's what they tried to do. They tried to destroy the poor secretly, the Israelites. They tried to destroy us secretly. That's the secret plots that they got set up to destroy us.
 
 
-**[Psalms 64:5](/bible/psalms/64#v5)**  *[[2:18:50](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=8330s)]*
+**[Psalms 64:5](/bible/psalms/64#v5)**  *[[2:19:20](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=8360s)]*
 
 > <sup>[5](/bible/psalms/64#v5)</sup> They encourage themselves in an evil matter: they commune of laying snares privily; they say, Who shall see them?
 
@@ -425,7 +425,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "sabbath", "war"]
 
 <div class="reading">
 
-Reading from COINTELPRO and its goals, under J. Edgar Hoover (on screen)  *[[2:21:25](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=8485s)]*
+Reading from COINTELPRO and its goals, under J. Edgar Hoover (on screen)  *[[2:22:04](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=8524s)]*
 
 > The FBI's COINTELPRO counterintelligence program was aimed at investigating and disrupting dissident political groups within the United States.
 >
@@ -486,21 +486,21 @@ Reading from COINTELPRO and its goals, under J. Edgar Hoover (on screen)  *[[2:2
 </div>
 
 
-*[[2:35:05](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9305s)]* So all of that they do to destroy us. They want to stop the rising for black Messiah. Let me jump to some videos real quick: black identity extremists.
+*[[2:35:51](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9351s)]* So all of that they do to destroy us. They want to stop the rising for black Messiah. Let me jump to some videos real quick: black identity extremists.
 
 *[[2:36:02](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9362s)]* **In The News: An official, in the clip, on the Jersey City killings: "those individuals were associated themselves with something called the Black Hebrew Israelite" ... "that would be in that category."** — They tried painting, oh, Black Hebrew Israelite did that. No, they were not. They were Muslims. So they label the Israelites a black identity extremist. She was asking him, give me an example of a black identity extremist. So he said the Black Hebrew Israelites. Pay attention, these people trying to set us up. We know they're committing no crime, but what they will do, they're gonna try to set us up. They're gonna have somebody go do some evil, and then they're gonna blame it on us.
 
 *[[2:39:40](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9580s)]* **In The News: The same clip, played again: "religious extremist" ... "black identity extremists"** — Why do they say black identity extremists? Because we ain't got no identity, and we identifying ourselves as being the Israelites. So they say, we're going to name it black identity extremist, because they identifying themselves with the 12 tribes of Israel. They waking up.
 
-*[[2:40:30](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9630s)]* **In The News: A video, "Who are the Black Hebrew Israelites?": "according to the Anti-Defamation League"** — These guys from the UPK, they literally think that we are the enemies. Once you identify yourself as an Israelite, you're the enemy, and them guys yet to realize that. They label us the enemy, and they don't understand this one nation. When the enemy is coming and attacking, you don't care if you got on purple or black.
+*[[2:40:50](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9650s)]* **In The News: A video, "Who are the Black Hebrew Israelites?": "according to the Anti-Defamation League"** — These guys from the UPK, they literally think that we are the enemies. Once you identify yourself as an Israelite, you're the enemy, and them guys yet to realize that. They label us the enemy, and they don't understand this one nation. When the enemy is coming and attacking, you don't care if you got on purple or black.
 
-*[[2:42:38](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9758s)]* **In The News: The same video: "believe that today's Jews are imposters and not the real Jews"** — Yes, we believe that.
+*[[2:43:07](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9787s)]* **In The News: The same video: "believe that today's Jews are imposters and not the real Jews"** — Yes, we believe that.
 
-*[[2:43:21](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9801s)]* **In The News: The same video: "extremist Black Hebrew Israelite ideology is deadly too and is behind the 2019 murders at a kosher supermarket in Jersey City, New Jersey"** — They blaming us, and they put our images up in there. We had nothing to do with that. The dude that did that, he have none to do with IUIC. It's a setup.
+*[[2:43:23](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9803s)]* **In The News: The same video: "extremist Black Hebrew Israelite ideology is deadly too and is behind the 2019 murders at a kosher supermarket in Jersey City, New Jersey"** — They blaming us, and they put our images up in there. We had nothing to do with that. The dude that did that, he have none to do with IUIC. It's a setup.
 
 <div class="reading">
 
-Reading from The IUIC disclaimer (on screen)  *[[2:44:09](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9849s)]*
+Reading from The IUIC disclaimer (on screen)  *[[2:44:30](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=9870s)]*
 
 > We are not a hate group.
 
@@ -521,14 +521,14 @@ Reading from The IUIC disclaimer (on screen)  *[[2:44:09](https://www.youtube.co
 </div>
 
 
-**[Romans 12:18](/bible/romans/12#v18)**  *[[2:47:48](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=10068s)]*
+**[Romans 12:18](/bible/romans/12#v18)**  *[[2:48:23](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=10103s)]*
 
 > <sup>[18](/bible/romans/12#v18)</sup> If it be possible, as much as lieth in you, live peaceably with all men.
 
 - as much as lieth in you, live peaceably with all men: So as much as lieth in us, the Bible says live peaceably with all men. It is what it is. But we try to live peaceful with all men.
 
 
-**[1 Peter 4:15](/bible/1-peter/4#v15)**  *[[2:48:00](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=10080s)]*
+**[1 Peter 4:15](/bible/1-peter/4#v15)**  *[[2:48:49](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=10129s)]*
 
 > <sup>[15](/bible/1-peter/4#v15)</sup> But let none of you suffer as a murderer, or as a thief, or as an evildoer, or as a busybody in other men’s matters.
 
@@ -544,7 +544,7 @@ Reading from The IUIC disclaimer (on screen)  *[[2:44:09](https://www.youtube.co
 
 ## In Closing
 
-*[[2:48:52](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=10132s)]* I'm going to continue this class, Lord's will, New Moon. With that, brothers and sisters, I got Bishop coming up next. I say shalom. Christ bless. Everybody stay strong. Stay in the spirit.
+*[[2:49:28](https://www.youtube.com/watch?v=iGjsMfA0Eb0&t=10168s)]* I'm going to continue this class, Lord's will, New Moon. With that, brothers and sisters, I got Bishop coming up next. I say shalom. Christ bless. Everybody stay strong. Stay in the spirit.
 
 ---
 

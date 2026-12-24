@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 ## Introduction
 
-*[[8:57](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=537s)]* Shalom, shalom, shalom. Happy Sabbath, happy Sabbath. Most High Christ bless all of you watching from home or abroad. I've been talking about doing a class like this for a while. The big emphasis that I want to get out of this is the mindset that we got to have in proving. So the title is Finding Your Ideal Spouse: A Guide to God-like Proving, because you can find a spouse, you can back door to marriage, you can rush through the proving process and you'll find a spouse. My aim is for us to look at it more spiritually and laws, where we increase the outcome of happier unions. All marriages will have some sort of conflict, but if your selection process is very thorough, if your proving is very thorough, you'll increase your chances of how you effectively deal with those things.
+*[[9:22](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=562s)]* Shalom, shalom, shalom. Happy Sabbath, happy Sabbath. Most High Christ bless all of you watching from home or abroad. I've been talking about doing a class like this for a while. The big emphasis that I want to get out of this is the mindset that we got to have in proving. So the title is Finding Your Ideal Spouse: A Guide to God-like Proving, because you can find a spouse, you can back door to marriage, you can rush through the proving process and you'll find a spouse. My aim is for us to look at it more spiritually and laws, where we increase the outcome of happier unions. All marriages will have some sort of conflict, but if your selection process is very thorough, if your proving is very thorough, you'll increase your chances of how you effectively deal with those things.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Dictionary definition of ideal  *[[11:16](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=676s)]*
+Reading from Dictionary definition of ideal  *[[12:17](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=737s)]*
 
 > A standard of perfection or excellence. A person or thing conceived as embodying such a conception, and taken as a model for imitation.
 
@@ -32,9 +32,9 @@ Reading from Dictionary definition of ideal  *[[11:16](https://www.youtube.com/w
 </div>
 
 
-*[[13:15](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=795s)]* Marriage is not the same thing as a long-term relationship. We're at the point now where we have generations that are of marriageable age that were raised in this walk. First of all they're virgins, which is not a shameful thing, though the world has taught you contrariwise. We've gotten the marriage thing down very well as a body, but the proving is lacking. There is no such thing as a healthy relationship outside of marriage. If we understood the magnitude and gravity of what marriage was, you wouldn't be rushing through that one year of proving. Marriage in the world was just a long-term relationship masquerading as a marriage.
+*[[13:26](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=806s)]* Marriage is not the same thing as a long-term relationship. We're at the point now where we have generations that are of marriageable age that were raised in this walk. First of all they're virgins, which is not a shameful thing, though the world has taught you contrariwise. We've gotten the marriage thing down very well as a body, but the proving is lacking. There is no such thing as a healthy relationship outside of marriage. If we understood the magnitude and gravity of what marriage was, you wouldn't be rushing through that one year of proving. Marriage in the world was just a long-term relationship masquerading as a marriage.
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[15:46](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=946s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[16:14](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=974s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -47,7 +47,7 @@ Reading from Dictionary definition of ideal  *[[11:16](https://www.youtube.com/w
 - but whoremongers and adulterers God will judge: Because relationships outside of marriage, that's all that is: long-term relationships, dating. They just call it dating.
 
 
-**[Proverbs 18:22](/bible/proverbs/18#v22)**  *[[21:25](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1285s)]*
+**[Proverbs 18:22](/bible/proverbs/18#v22)**  *[[21:41](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1301s)]*
 
 > <sup>[22](/bible/proverbs/18#v22)</sup> Whoso findeth a wife findeth a good thing, and obtaineth favour of the Lord.
 
@@ -58,7 +58,7 @@ Reading from Dictionary definition of ideal  *[[11:16](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from On screen: long-term relationships  *[[22:16](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1336s)]*
+Reading from On screen: long-term relationships  *[[22:56](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1376s)]*
 
 > A long-term relationship is an outward expression of your inward knowledge that you don't want to marry the person you're with, or that person doesn't want to marry you.
 
@@ -67,13 +67,13 @@ Reading from On screen: long-term relationships  *[[22:16](https://www.youtube.c
 </div>
 
 
-*[[26:03](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1563s)]* **In The News: The breakup clip: the results of women with a long-term relationship mentality** — It's the wrong mindset to go into it. It's honorable if you do it in the construct of marriage, but that should not be your main motivation. We were taught to be sexualized.
+*[[26:13](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1573s)]* **In The News: The breakup clip: the results of women with a long-term relationship mentality** — It's the wrong mindset to go into it. It's honorable if you do it in the construct of marriage, but that should not be your main motivation. We were taught to be sexualized.
 
 *[[27:43](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1663s)]* **In The News: A sister's page on screen: "Single ladies, please don't sexualize yourself in your image and behavior and be upset that you're perpetually single. Wives present themselves to attract a husband, not a fan base."** — Promiscuity for men is a worldly thing as well. A man and a woman, when they come together, ideally it should be the first time, and as we raise our kids in this truth that's how it's going to be. You do it because you want the attention, but then you complain about the attention. That's sexualizing yourselves. You presenting yourself to attract a husband, not a fan base: that's what needs to be the focus in your mind.
 
-*[[30:43](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1843s)]* **In The News: The same sister's clip: "If you want to know how your marriage is supposed to run, you go to God's word, which is the Bible."** — There's a saying out there: be, do, and then have. If you want a husband or wife, you have to be that in your mind first and in your spirit, even as you're single. The bulk of your relationship is when you're both working and come home from work, the daily little interactions that you have with each other. A romantic comedy shows you the highlight reel of a relationship. So build your mind before you get into those steps.
+*[[31:42](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=1902s)]* **In The News: The same sister's clip: "If you want to know how your marriage is supposed to run, you go to God's word, which is the Bible."** — There's a saying out there: be, do, and then have. If you want a husband or wife, you have to be that in your mind first and in your spirit, even as you're single. The bulk of your relationship is when you're both working and come home from work, the daily little interactions that you have with each other. A romantic comedy shows you the highlight reel of a relationship. So build your mind before you get into those steps.
 
-**[Titus 2:1-5](/bible/titus/2#v1)**  *[[35:14](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=2114s)]*
+**[Titus 2:1-5](/bible/titus/2#v1)**  *[[35:51](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=2151s)]*
 
 > <sup>[1](/bible/titus/2#v1)</sup> But speak thou the things which become sound doctrine:
 
@@ -94,14 +94,14 @@ Reading from On screen: long-term relationships  *[[22:16](https://www.youtube.c
 - To be discreet, chaste, keepers at home: This should be a minimum expectation, not the cherry on top. We've cleaned up marriage and how we do it, and have made it honorable again, but we need to make the proving honorable as well.
 
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[41:57](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=2517s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[42:15](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=2535s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
 - I will make him an help meet for him: So the Most High said the man needs a help meet. That's the primary purpose of getting a wife, that you have a help meet on your journey together. This shows that sexual lust is not the motivation for marriage. That sexual union is a nourishment in the marriage. It's not the primary reason that you do it.
 
 
-**[Genesis 2:23-24](/bible/genesis/2#v23)**  *[[44:35](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=2675s)]*
+**[Genesis 2:23-24](/bible/genesis/2#v23)**  *[[45:15](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=2715s)]*
 
 > <sup>[23](/bible/genesis/2#v23)</sup> And Adam said, This is now bone of my bones, and flesh of my flesh: she shall be called Woman, because she was taken out of Man.
 
@@ -114,7 +114,7 @@ Reading from On screen: long-term relationships  *[[22:16](https://www.youtube.c
 - A lot of you are feeling the tingle in your loins as you're talking on the phone. You're letting the sexually charged energy guide you. That's not God-like, that's beast-like. God said he gave us dominion over the animals. Though we feel those things, we have the discipline to temper those things. He had to make that urge so that we would be fruitful and multiply, but that doesn't mean that that's the reason that you move forward with somebody. The reality is you're going to see something you like, but then you have to be blind after that, because if not, you can't trust what your motivations are. The blindness comes by looking to this to help guide that process, and not how pretty or handsome or cute they are. If you've not built yourself to that point, then you're not ready. Sisters, are you ready to submit and have the mind of your husband?
 
 
-**[Sirach 7:26](/bible/sirach/7#v26)**  *[[49:32](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=2972s)]*
+**[Sirach 7:26](/bible/sirach/7#v26)**  *[[50:10](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3010s)]*
 
 > <sup>[26](/bible/sirach/7#v26)</sup> Hast thou a wife after thy mind? forsake her not: but give not thyself over to a light woman.
 
@@ -123,7 +123,7 @@ Reading from On screen: long-term relationships  *[[22:16](https://www.youtube.c
 - When they ask for the number of years that they've been around, they don't want the one-year brother or sister. They're gonna get somebody that is further removed from the doctrines of the world and has more sound doctrine built up in them.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[51:09](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3069s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[52:01](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3121s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -132,7 +132,7 @@ Reading from On screen: long-term relationships  *[[22:16](https://www.youtube.c
 - Sisters, if you cannot embrace this, you will not have a successful marriage. Your desire needs to be to your husband. That's how God set it up.
 
 
-**[Judith 12:14](/bible/judith/12#v14)**  *[[54:23](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3263s)]*
+**[Judith 12:14](/bible/judith/12#v14)**  *[[55:21](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3321s)]*
 
 > <sup>[14](/bible/judith/12#v14)</sup> Then said Judith unto him, Who am I now, that I should gainsay my lord? surely whatsoever pleaseth him I will do speedily, and it shall be my joy unto the day of my death.
 
@@ -151,7 +151,7 @@ Reading from On screen: long-term relationships  *[[22:16](https://www.youtube.c
 
 <div class="reading">
 
-Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3719s)]*
+Reading from On screen: flaws  *[[1:02:32](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3752s)]*
 
 > If someone can't tell you what their flaws are, they have the most dangerous flaw of them all: a lack of self-awareness.
 
@@ -160,21 +160,21 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 </div>
 
 
-**[Genesis 20:12](/bible/genesis/20#v12)**  *[[1:06:02](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3962s)]*
+**[Genesis 20:12](/bible/genesis/20#v12)**  *[[1:06:18](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=3978s)]*
 
 > <sup>[12](/bible/genesis/20#v12)</sup> And yet indeed she is my sister; she is the daughter of my father, but not the daughter of my mother; and she became my wife.
 
 - And yet indeed she is my sister: All of us are tribesmen and kinsfolk with family. That should give a certain measure of respect of what you're walking into. That's somebody's daughter, that's somebody's sister, that's somebody's son, that's somebody's brother. It's a special trust when you get into marriage, but we're racing through the proving process to rush to the finish line.
 
 
-**[Genesis 24:4](/bible/genesis/24#v4)**  *[[1:07:46](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4066s)]*
+**[Genesis 24:4](/bible/genesis/24#v4)**  *[[1:07:52](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4072s)]*
 
 > <sup>[4](/bible/genesis/24#v4)</sup> But thou shalt go unto my country, and to my kindred, and take a wife unto my son Isaac.
 
 - But thou shalt go unto my country, and to my kindred: Of your kindred. End of the day we're all surnamed Israel, so this is why we refer to each other as brother and sister. Abraham knew that the Most High had somebody for his son.
 
 
-**[Genesis 24:7-8](/bible/genesis/24#v7)**  *[[1:09:19](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4159s)]*
+**[Genesis 24:7-8](/bible/genesis/24#v7)**  *[[1:09:23](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4163s)]*
 
 > <sup>[7](/bible/genesis/24#v7)</sup> The Lord God of heaven, which took me from my father’s house, and from the land of my kindred, and which spake unto me, and that sware unto me, saying, Unto thy seed will I give this land; he shall send his angel before thee, and thou shalt take a wife unto my son from thence.
 
@@ -185,7 +185,7 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - And if the woman will not be willing to follow thee, then thou shalt be clear from this my oath: He knew God would show him his wife to build a nation with. That's the other purpose of marriage: to continue the nation, to continue that royal seed. Every family unit contributes to the nation. It's a microcosm of what the nation is.
 
 
-**[Genesis 24:14](/bible/genesis/24#v14)**  *[[1:10:56](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4256s)]*
+**[Genesis 24:14](/bible/genesis/24#v14)**  *[[1:11:47](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4307s)]*
 
 > <sup>[14](/bible/genesis/24#v14)</sup> And let it come to pass, that the damsel to whom I shall say, Let down thy pitcher, I pray thee, that I may drink; and she shall say, Drink, and I will give thy camels drink also: let the same be she that thou hast appointed for thy servant Isaac; and thereby shall I know that thou hast shewed kindness unto my master.
 
@@ -194,14 +194,14 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - You have to take an honest self-assessment of yourself as well. Not that your standards have to necessarily lower, but they might need to change from what you think you're capable of bagging. And yes, brothers, that starts with maybe your level of fitness. Some of y'all need to gain some weight, some of y'all need to lose a hell of a lot. Exercise is a very small component of what actually helps you keep the weight off. Discipline your mouth; that's really it at the end of the day.
 
 
-**[Genesis 24:58](/bible/genesis/24#v58)**  *[[1:17:25](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4645s)]*
+**[Genesis 24:58](/bible/genesis/24#v58)**  *[[1:18:15](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4695s)]*
 
 > <sup>[58](/bible/genesis/24#v58)</sup> And they called Rebekah, and said unto her, Wilt thou go with this man? And she said, I will go.
 
 - Wilt thou go with this man? And she said, I will go: Because the spirit of the Most High was moving to bring this union together, and that's what you really want. You should be operating in the right mindset, that you allow God to manifest to you that this is going to be something that's going to work.
 
 
-**[Genesis 24:64-67](/bible/genesis/24#v64)**  *[[1:19:05](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4745s)]*
+**[Genesis 24:64-67](/bible/genesis/24#v64)**  *[[1:19:36](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=4776s)]*
 
 > <sup>[64](/bible/genesis/24#v64)</sup> And Rebekah lifted up her eyes, and when she saw Isaac, she lighted off the camel.
 
@@ -216,7 +216,7 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - and he loved her: They believed God would provide them a spouse, both of them. If we have a little patience, you don't push these things, God will give you the person that'll wind up being there for you. Be patient, be patient, be patient. I can't say that enough. Choose wisely.
 
 
-**[Genesis 29:10-11](/bible/genesis/29#v10)**  *[[1:23:55](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5035s)]*
+**[Genesis 29:10-11](/bible/genesis/29#v10)**  *[[1:24:17](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5057s)]*
 
 > <sup>[10](/bible/genesis/29#v10)</sup> And it came to pass, when Jacob saw Rachel the daughter of Laban his mother’s brother, and the sheep of Laban his mother’s brother, that Jacob went near, and rolled the stone from the well’s mouth, and watered the flock of Laban his mother’s brother.
 
@@ -227,14 +227,14 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - And Jacob kissed Rachel: Now he ain't make out with her. He knew that was his cousin.
 
 
-**[Genesis 29:20](/bible/genesis/29#v20)**  *[[1:26:03](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5163s)]*
+**[Genesis 29:20](/bible/genesis/29#v20)**  *[[1:26:44](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5204s)]*
 
 > <sup>[20](/bible/genesis/29#v20)</sup> And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her.
 
 - And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her: It's no big deal to wait if you really think that person could be that peace. If you see that there's something meaningful there, then why not wait a little longer? Build each other up a little more before you have the complexities that marriage brings. Be confident, and it'll be more meaningful.
 
 
-**[Genesis 29:27-28](/bible/genesis/29#v27)**  *[[1:29:43](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5383s)]*
+**[Genesis 29:27-28](/bible/genesis/29#v27)**  *[[1:29:51](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5391s)]*
 
 > <sup>[27](/bible/genesis/29#v27)</sup> Fulfil her week, and we will give thee this also for the service which thou shalt serve with me yet seven other years.
 
@@ -247,7 +247,7 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - He did not settle. When I say settling, I'm talking about you start to make excuses for flaws and behaviors that you know this person has, issues that are unresolved. Marriage gets more complicated once children are involved.
 
 
-**[Tobit 6:10-11](/bible/tobit/6#v10)**  *[[1:32:44](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5564s)]*
+**[Tobit 6:10-11](/bible/tobit/6#v10)**  *[[1:33:10](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5590s)]*
 
 > <sup>[10](/bible/tobit/6#v10)</sup> The angel said to the young man, Brother, to day we shall lodge with Raguel, who is thy cousin; he also hath one only daughter, named Sara; I will speak for her, that she may be given thee for a wife.
 
@@ -258,7 +258,7 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - For to thee doth the right of her appertain: That's the same thing that we read with Isaac and Rebekah: this is appointed to you. As we keep reading, they tried to marry her to other people and it didn't work, because the rights to her were for him. You're not gonna have an angel come tell you they're the one for you, but there will be signs, if your mind is based on sound doctrine, that this is the one.
 
 
-**[Tobit 6:17](/bible/tobit/6#v17)**  *[[1:37:21](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5841s)]*
+**[Tobit 6:17](/bible/tobit/6#v17)**  *[[1:37:49](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=5869s)]*
 
 > <sup>[17](/bible/tobit/6#v17)</sup> And the devil shall smell it, and flee away, and never come again any more: but when thou shalt come to her, rise up both of you, and pray to God which is merciful, who will have pity on you, and save you: fear not, for she is appointed unto thee from the beginning; and thou shalt preserve her, and she shall go with thee. Moreover I suppose that she shall bear thee children. Now when Tobias had heard these things, he loved her, and his heart was effectually joined to her.
 
@@ -267,9 +267,9 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - he loved her, and his heart was effectually joined to her: There's always somebody appointed, but a lot of times we don't wait. We've been programmed and conditioned by the heathen, our enemies, in slavery and in subtle socialization to norms of popular culture today. You're wearing fringes, a border of blue, you're keeping laws: don't let that in your mind let you believe that you're still not making some sort of decisions based on past things, on your oppressor's conditioning. You have to have sound doctrine at the front of your mind in all decisions, and in proving.
 
 
-*[[1:40:30](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6030s)]* Willie Lynch and the like gave us a breeder mentality. When you walk around so cavalier, conquest after conquest, you're operating exactly like your slave master wanted you to operate, and not like the Most High. God put that drive in us, but it's to be directed to your wife. That happens for the women as well. Maybe they didn't like the husband that she had to bring the offspring that they wanted for their plantation, so they brought the other one: boom, you're gonna lie with her, because I want this type of genetics to come through, because it's going to profit me. So the reality is neither women or men should be with anyone before marriage. You don't test drive. You save yourself for someone. Brothers, that mindset was given to us in captivity.
+*[[1:40:37](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6037s)]* Willie Lynch and the like gave us a breeder mentality. When you walk around so cavalier, conquest after conquest, you're operating exactly like your slave master wanted you to operate, and not like the Most High. God put that drive in us, but it's to be directed to your wife. That happens for the women as well. Maybe they didn't like the husband that she had to bring the offspring that they wanted for their plantation, so they brought the other one: boom, you're gonna lie with her, because I want this type of genetics to come through, because it's going to profit me. So the reality is neither women or men should be with anyone before marriage. You don't test drive. You save yourself for someone. Brothers, that mindset was given to us in captivity.
 
-**[Joel 3:3](/bible/joel/3#v3)**  *[[1:42:00](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6120s)]*
+**[Joel 3:3](/bible/joel/3#v3)**  *[[1:43:07](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6187s)]*
 
 > <sup>[3](/bible/joel/3#v3)</sup> And they have cast lots for my people; and have given a boy for an harlot, and sold a girl for wine, that they might drink.
 
@@ -278,7 +278,7 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - and sold a girl for wine: So that means even with the woman, they ingrained promiscuity into us. It's seen as a badge of honor. It's shameful when you think about it now. We were making of our sisters, with no type of regard, with no intent of marriage in the forefront of our mind. Women should not be shameless.
 
 
-**[Sirach 26:10](/bible/sirach/26#v10)**  *[[1:45:30](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6330s)]*
+**[Sirach 26:10](/bible/sirach/26#v10)**  *[[1:46:04](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6364s)]*
 
 > <sup>[10](/bible/sirach/26#v10)</sup> If thy daughter be shameless, keep her in straitly, lest she abuse herself through overmuch liberty.
 
@@ -292,14 +292,14 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 - but she that is shamefaced will fear the Lord: You move and operate differently.
 
 
-**[Jeremiah 3:1](/bible/jeremiah/3#v1)**  *[[1:47:18](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6438s)]*
+**[Jeremiah 3:1](/bible/jeremiah/3#v1)**  *[[1:47:56](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6476s)]*
 
 > <sup>[1](/bible/jeremiah/3#v1)</sup> They say, If a man put away his wife, and she go from him, and become another man’s, shall he return unto her again? shall not that land be greatly polluted? but thou hast played the harlot with many lovers; yet return again to me, saith the Lord.
 
 - shall not that land be greatly polluted?: Now science has told us that the man's DNA is left in the woman, but here the Most High knew it in the spirit. It's different for a woman, as the receiver. Sisters, if you get mad at this particular topic, that's good, because what that means is there's hope, if you allow yourself to be shamed by it.
 
 
-**[Romans 6:17-19](/bible/romans/6#v17)**  *[[1:48:55](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6535s)]*
+**[Romans 6:17-19](/bible/romans/6#v17)**  *[[1:49:38](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6578s)]*
 
 > <sup>[17](/bible/romans/6#v17)</sup> But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you.
 
@@ -325,7 +325,7 @@ Reading from On screen: flaws  *[[1:01:59](https://www.youtube.com/watch?v=CXwC_
 
 <div class="reading">
 
-Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6867s)]*
+Reading from On screen: a deep sense of meaning  *[[1:54:37](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6877s)]*
 
 > When a person can't find a deep sense of meaning, they distract themselves with pleasure.
 
@@ -334,7 +334,7 @@ Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube
 </div>
 
 
-**[Sirach 17:4-7](/bible/sirach/17#v4)**  *[[1:55:19](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6919s)]*
+**[Sirach 17:4-7](/bible/sirach/17#v4)**  *[[1:56:11](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=6971s)]*
 
 > <sup>[4](/bible/sirach/17#v4)</sup> And put the fear of man upon all flesh, and gave him dominion over beasts and fowls.
 
@@ -351,14 +351,14 @@ Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube
 - and shewed them good and evil: So there's really not an excuse for us. Sex should not be your prime motivator when you're going through a proving process. It should be a confirmation and a consummation of love in a marriage. Sex as a need can be gotten anywhere, so why are we coming in here with that mentality? Sex is part of the marriage, but it's to nurture and nourish the marriage. Everyone is ready to have sex out there because it's lost its meaning. There's no respect or love behind it.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[1:59:30](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7170s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[2:00:13](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7213s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
 - and the bed undefiled: Meaning sex in marriage is not seen as fornication. Sex is not the issue. It's sex outside of marriage that's the issue.
 
 
-**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[2:00:16](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7216s)]*
+**[1 Corinthians 7:1-2](/bible/1-corinthians/7#v1)**  *[[2:00:50](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7250s)]*
 
 - So someone might say, but Deac, what about First Corinthians 7:2?
 
@@ -369,7 +369,7 @@ Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube
 - Nevertheless, to avoid fornication, let every man have his own wife: What it means is, if you can't devote yourself to God alone, then marry, so that the sex is not fornication. It don't mean that you marry just because you want to have sex. You still go through the proving process, you still look to get the proper foundation. Because what will happen is you wind up marrying the first thing that comes your way that holds your attention for a year.
 
 
-**[Tobit 8:6-8](/bible/tobit/8#v6)**  *[[2:01:59](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7319s)]*
+**[Tobit 8:6-8](/bible/tobit/8#v6)**  *[[2:03:05](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7385s)]*
 
 > <sup>[6](/bible/tobit/8#v6)</sup> Thou madest Adam, and gavest him Eve his wife for an helper and stay: of them came mankind: thou hast said, It is not good that man should be alone; let us make unto him an aid like unto himself.
 
@@ -384,9 +384,9 @@ Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube
 - And she said with him, Amen: She didn't have to say more than that. Because her mind was of his mind, she said amen.
 
 
-*[[2:04:33](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7473s)]* **What proving is not** — Proving is not dating. There is no dating in the Bible. Proving is not, let's act like we are married. That's not the time for you to be having authority over that woman. And sisters, you're not yielding to him yet. You should be confident in yourself that he's going to see that you're worthy to be a good wife, because your desire is unto him, and that only happens by action. You concerned about your weight? Get yourself to where you need to be. You concerned about your level of understanding? Study more, build yourself up in the scripture. Proving is not, let me cook for him or buy her gifts. Proving is not the time to play at boyfriend and girlfriend.
+*[[2:04:31](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7471s)]* **What proving is not** — Proving is not dating. There is no dating in the Bible. Proving is not, let's act like we are married. That's not the time for you to be having authority over that woman. And sisters, you're not yielding to him yet. You should be confident in yourself that he's going to see that you're worthy to be a good wife, because your desire is unto him, and that only happens by action. You concerned about your weight? Get yourself to where you need to be. You concerned about your level of understanding? Study more, build yourself up in the scripture. Proving is not, let me cook for him or buy her gifts. Proving is not the time to play at boyfriend and girlfriend.
 
-**[Sirach 6:7-8](/bible/sirach/6#v7)**  *[[2:07:51](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7671s)]*
+**[Sirach 6:7-8](/bible/sirach/6#v7)**  *[[2:07:55](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7675s)]*
 
 > <sup>[7](/bible/sirach/6#v7)</sup> If thou wouldest get a friend, prove him first, and be not hasty to credit him.
 
@@ -397,7 +397,7 @@ Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube
 - For some man is a friend for his own occasion: How are you going to know that she's really into you if you don't go through these things to prove her?
 
 
-**[Sirach 6:14-17](/bible/sirach/6#v14)**  *[[2:10:02](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7802s)]*
+**[Sirach 6:14-17](/bible/sirach/6#v14)**  *[[2:10:23](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7823s)]*
 
 > <sup>[14](/bible/sirach/6#v14)</sup> A faithful friend is a strong defence: and he that hath found such an one hath found a treasure.
 
@@ -414,16 +414,16 @@ Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube
 - Whoso feareth the Lord shall direct his friendship aright: It's a friendship with the goal of getting married, and directing it aright is having the tough conversations about the flaws that you see, because if you always only talking about the good, then you're going to be hit and bombarded with all these things later and be like, oh my god, what the hell did I get into?
 
 
-*[[2:13:07](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7987s)]* **In The News: A sister's clip on the purpose of dating (he replaced dating with proving): "God doesn't back long-term relationships, he backs marriage."** — That's profound. A lot of y'all are proving and treating proving like dating. You think God's going to bless that? God wants to see that you display the examples we gave of our forefathers and the patience that they displayed.
+*[[2:13:13](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=7993s)]* **In The News: A sister's clip on the purpose of dating (he replaced dating with proving): "God doesn't back long-term relationships, he backs marriage."** — That's profound. A lot of y'all are proving and treating proving like dating. You think God's going to bless that? God wants to see that you display the examples we gave of our forefathers and the patience that they displayed.
 
-**[Sirach 4:10](/bible/sirach/4#v10)**  *[[2:14:41](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8081s)]*
+**[Sirach 4:10](/bible/sirach/4#v10)**  *[[2:15:04](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8104s)]*
 
 > <sup>[10](/bible/sirach/4#v10)</sup> Be as a father unto the fatherless, and instead of an husband unto their mother: so shalt thou be as the son of the most High, and he shall love thee more than thy mother doth.
 
 - and instead of an husband unto their mother: So don't try to be like a husband unto them. That's the time for you to prove like a friend, like what we just read. Some of y'all roll with that spirit, especially you brothers: you only counsel with me now, I don't want you to counsel with the senior sister that's assigned over to you. So proving, it's an exploratory stage, to find out if there's something meaningful to be had there, to build a strong nation.
 
 
-**[1 Timothy 3:4-5](/bible/1-timothy/3#v4)**  *[[2:16:15](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8175s)]*
+**[1 Timothy 3:4-5](/bible/1-timothy/3#v4)**  *[[2:16:44](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8204s)]*
 
 > <sup>[4](/bible/1-timothy/3#v4)</sup> One that ruleth well his own house, having his children in subjection with all gravity;
 >
@@ -434,7 +434,7 @@ Reading from On screen: a deep sense of meaning  *[[1:54:27](https://www.youtube
 
 <div class="reading">
 
-Reading from Zondervan Bible dictionary, on marriage  *[[2:18:51](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8331s)]*
+Reading from Zondervan Bible dictionary, on marriage  *[[2:19:10](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8350s)]*
 
 > Marriage is an intimate personal union
 
@@ -455,7 +455,7 @@ Reading from Zondervan Bible dictionary, on marriage  *[[2:18:51](https://www.yo
 </div>
 
 
-**[1 John 4:19](/bible/1-john/4#v19)**  *[[2:25:33](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8733s)]*
+**[1 John 4:19](/bible/1-john/4#v19)**  *[[2:26:14](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8774s)]*
 
 > <sup>[19](/bible/1-john/4#v19)</sup> We love him, because he first loved us.
 
@@ -464,7 +464,7 @@ Reading from Zondervan Bible dictionary, on marriage  *[[2:18:51](https://www.yo
 
 <div class="reading">
 
-Reading from Graphic: the best explanation of marriage  *[[2:28:47](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8927s)]*
+Reading from Graphic: the best explanation of marriage  *[[2:28:55](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=8935s)]*
 
 > This is why a man leaves his father and mother and becomes attached to his wife, and they become one flesh.
 
@@ -473,14 +473,14 @@ Reading from Graphic: the best explanation of marriage  *[[2:28:47](https://www.
 </div>
 
 
-**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:32:09](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9129s)]*
+**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:32:57](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9177s)]*
 
 > <sup>[23](/bible/sirach/26#v23)</sup> A wicked woman is given as a portion to a wicked man: but a godly woman is given to him that feareth the Lord.
 
 - but a godly woman is given to him that feareth the Lord: This is why I say that exploratory stage should start with yourself before you even enter proving. It's critical that you build yourself up, because God's going to give you what you basically are. That's what he's going to present in front of you.
 
 
-**[Sirach 26:1-3](/bible/sirach/26#v1)**  *[[2:33:48](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9228s)]*
+**[Sirach 26:1-3](/bible/sirach/26#v1)**  *[[2:34:25](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9265s)]*
 
 > <sup>[1](/bible/sirach/26#v1)</sup> Blessed is the man that hath a virtuous wife, for the number of his days shall be double.
 >
@@ -493,14 +493,14 @@ Reading from Graphic: the best explanation of marriage  *[[2:28:47](https://www.
 - A good wife is a good portion: You'll get your good portion if you've built yourself up to be that first. Some of you want to dash headlong into this thing because you're burning. Let's say you want to finish a marathon. You ain't just gonna go after work in your street clothes and run a marathon. There's a process to prepare to take on that task.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:35:15](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9315s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:35:50](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9350s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - prove your own selves: How can you prove someone else if you haven't proved yourself, if you haven't faced your issues? I'm not saying you got to have everything together, but you got to have at least the basics to be fit to be a proper husband or a proper wife. How are you going to know what you want in someone else when you don't even know where you stand?
 
 
-**[James 1:23-24](/bible/james/1#v23)**  *[[2:36:02](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9362s)]*
+**[James 1:23-24](/bible/james/1#v23)**  *[[2:36:40](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9400s)]*
 
 > <sup>[23](/bible/james/1#v23)</sup> For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:
 >
@@ -509,14 +509,14 @@ Reading from Graphic: the best explanation of marriage  *[[2:28:47](https://www.
 - and straightway forgetteth what manner of man he was: It's like when you look in a mirror and you were on point and then you go away. Maybe you ate a salad, you got some stuff in your teeth, and you still thinking you look like you did when you walked out the door. The Bible is that mirror, and you always have it with you, by application, not just hearing. If you're the same person you were yesterday, you're not doing this walk the right way.
 
 
-**[Ephesians 4:13](/bible/ephesians/4#v13)**  *[[2:38:19](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9499s)]*
+**[Ephesians 4:13](/bible/ephesians/4#v13)**  *[[2:38:51](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9531s)]*
 
 > <sup>[13](/bible/ephesians/4#v13)</sup> Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ:
 
 - unto the measure of the stature of the fulness of Christ: That's the ideal man that we want to be, and within that same thing you'll find the ideal way to be a woman.
 
 
-**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[2:39:07](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9547s)]*
+**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[2:39:36](https://www.youtube.com/watch?v=CXwC_yXHBgo&t=9576s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 >

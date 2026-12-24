@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 
 ## Introduction
 
-*[[30:49](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=1849s)]* Happy Sabbath. Continuing over from last week's class: this is part two of last week's class, The Price Oppressors Must Pay. We were going into the history of us being delivered out of Egypt, and without the destruction of our enemies, that cannot be a deliverance. The Messiah has to destroy the oppressor in order to free the oppressed. That's just what it is. It is what it is: cause and effect. We also left off when I was showed them the most chariot sightings in the earth happened to be America, right here, North America right here.
+*[[31:26](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=1886s)]* Happy Sabbath. Continuing over from last week's class: this is part two of last week's class, The Price Oppressors Must Pay. We were going into the history of us being delivered out of Egypt, and without the destruction of our enemies, that cannot be a deliverance. The Messiah has to destroy the oppressor in order to free the oppressed. That's just what it is. It is what it is: cause and effect. We also left off when I was showed them the most chariot sightings in the earth happened to be America, right here, North America right here.
 
 ## Scriptures Opened
 
-*[[32:23](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=1943s)]* Unidentified aerial phenomena: that's the new term for them now. But the Vatican, which would be Esau's spiritual advisors, their sorcerers, call them angels, because the Vatican knows exactly what and who they are dealing with. As I was going into last week, the power of perception. Now you're living in a world where perception is a god itself, because he got power to push his perception. Our people caught up in the white man perception, man, we're gonna die with that thing.
+*[[32:47](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=1967s)]* Unidentified aerial phenomena: that's the new term for them now. But the Vatican, which would be Esau's spiritual advisors, their sorcerers, call them angels, because the Vatican knows exactly what and who they are dealing with. As I was going into last week, the power of perception. Now you're living in a world where perception is a god itself, because he got power to push his perception. Our people caught up in the white man perception, man, we're gonna die with that thing.
 
 *[[34:05](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2045s)]* **In The News: An animated map of chariot sightings from 1906 to 2014** — Where the most chariot sightings have been going on since the early nineteen hundreds up until 2000 and, I think, 14. That's Europe right there, and America right there. Most of them arrived: house of the thief. That's Britain. You know America, where America come from.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - wilt thou at this: So the disciples are asking, they thought he was gonna come to bring the kingdom at that time. Are you gonna give the kingdom for all of us? No. To Israel.
 
 
-**[Acts 1:8-9](/bible/acts/1#v8)**  *[[37:44](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2264s)]*
+**[Acts 1:8-9](/bible/acts/1#v8)**  *[[37:48](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2268s)]*
 
 > <sup>[8](/bible/acts/1#v8)</sup> But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judea, and in Samaria, and unto the uttermost part of the earth.
 
@@ -41,21 +41,21 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 > <sup>[9](/bible/acts/1#v9)</sup> And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.
 
 
-**[Acts 1:11](/bible/acts/1#v11)**  *[[38:33](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2313s)]*
+**[Acts 1:11](/bible/acts/1#v11)**  *[[39:10](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2350s)]*
 
 > <sup>[11](/bible/acts/1#v11)</sup> Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.
 
 - shall so come: The same way he left, he's coming right back. He left in a cloud, to come right back in that same cloud, and everyone gonna see that cloud. Ain't no regular cloud.
 
 
-**[Luke 21:27](/bible/luke/21#v27)**  *[[40:58](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2458s)]*
+**[Luke 21:27](/bible/luke/21#v27)**  *[[41:15](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2475s)]*
 
 > <sup>[27](/bible/luke/21#v27)</sup> And then shall they see the Son of man coming in a cloud with power and great glory.
 
 - coming in a cloud: So the angel had to remind them what Christ said to them before. You realize he's gonna come back. When he comes back, he's gonna come back with power and great authority and glory.
 
 
-**[Matthew 16:27-28](/bible/matthew/16#v27)**  *[[41:50](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2510s)]*
+**[Matthew 16:27-28](/bible/matthew/16#v27)**  *[[41:54](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2514s)]*
 
 > <sup>[27](/bible/matthew/16#v27)</sup> For the Son of man shall come in the glory of his Father with his angels; and then he shall reward every man according to his works.
 >
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - There be some: So you're gonna be back again, dumbass. What are you talking about? Some of you standing here today will not taste up until I come back. You'll see me coming back.
 
 
-**[Revelation 19:13-14](/bible/revelation/19#v13)**  *[[43:33](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2613s)]*
+**[Revelation 19:13-14](/bible/revelation/19#v13)**  *[[44:03](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2643s)]*
 
 > <sup>[13](/bible/revelation/19#v13)</sup> And he was clothed with a vesture dipped in blood: and his name is called The Word of God.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - And the armies: So he had armies, his armies in heaven. That's Matthew again, 16: coming to glory with his angels. His angels are his armies, and his armies have vehicles. Those vehicles are called clouds in the Bible, or chariots.
 
 
-**[Revelation 19:19](/bible/revelation/19#v19)**  *[[45:16](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2716s)]*
+**[Revelation 19:19](/bible/revelation/19#v19)**  *[[45:30](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2730s)]*
 
 > <sup>[19](/bible/revelation/19#v19)</sup> And I saw the beast, and the kings of the earth, and their armies, gathered together to make war against him that sat on the horse, and against his army.
 
@@ -86,14 +86,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - against him that sat: This chariot. They know he's coming. Some call it, again, the Space Force. You corny, corny man. So we're gonna beat Christ? Crazy man. Space Force: good luck.
 
 
-**[Psalms 104:3](/bible/psalms/104#v3)**  *[[46:06](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2766s)]*
+**[Psalms 104:3](/bible/psalms/104#v3)**  *[[46:48](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2808s)]*
 
 > <sup>[3](/bible/psalms/104#v3)</sup> Who layeth the beams of his chambers in the waters: who maketh the clouds his chariot: who walketh upon the wings of the wind:
 
 - who maketh the clouds: So chariots, chariots are clouds. The one and the same.
 
 
-**[Luke 9:34-35](/bible/luke/9#v34)**  *[[48:20](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2900s)]*
+**[Luke 9:34-35](/bible/luke/9#v34)**  *[[48:10](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2890s)]*
 
 > <sup>[34](/bible/luke/9#v34)</sup> While he thus spake, there came a cloud, and overshadowed them: and they feared as they entered into the cloud.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - And there came: You know who was in there? Christ is there with them. So voice came out of that chariot, saying, This is my son, hear ye him.
 
 
-**[Luke 21:28](/bible/luke/21#v28)**  *[[49:09](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2949s)]*
+**[Luke 21:28](/bible/luke/21#v28)**  *[[49:57](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=2997s)]*
 
 > <sup>[28](/bible/luke/21#v28)</sup> And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.
 
@@ -113,14 +113,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - for your redemption: When you are receiving redemption: being redeemed, or delivered, or taken back.
 
 
-**[Luke 24:21](/bible/luke/24#v21)**  *[[50:03](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3003s)]*
+**[Luke 24:21](/bible/luke/24#v21)**  *[[50:53](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3053s)]*
 
 > <sup>[21](/bible/luke/24#v21)</sup> But we trusted that it had been he which should have redeemed Israel: and beside all this, to day is the third day since these things were done.
 
 - But we trusted: So the disciples told this guy who he was. It was Christ. And they said, we trusted that this man, Christ. We thought he was going to come to redeem us, restore our kingdom.
 
 
-**[Job 19:25-27](/bible/job/19#v25)**  *[[50:56](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3056s)]*
+**[Job 19:25-27](/bible/job/19#v25)**  *[[51:53](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3113s)]*
 
 > <sup>[25](/bible/job/19#v25)</sup> For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - though my reins: He knows when Christ shows up, there's gonna be destruction all over the place. And Job said, my Redeemer. Edom has no redeemer. Edom is doomed, condemned, no matter what you do. Whatever you wanted to be, he's doomed.
 
 
-**[Habakkuk 3:6-8](/bible/habakkuk/3#v6)**  *[[53:47](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3227s)]*
+**[Habakkuk 3:6-8](/bible/habakkuk/3#v6)**  *[[54:45](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3285s)]*
 
 > <sup>[6](/bible/habakkuk/3#v6)</sup> He stood, and measured the earth: he beheld, and drove asunder the nations; and the everlasting mountains were scattered, the perpetual hills did bow: his ways are everlasting.
 
@@ -154,9 +154,9 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - thou didst ride: His horses, chariot. Chariots of salvation. So we got a ride, and then bombs drop, we got somewhere to go. We got an appointment.
 
 
-*[[56:39](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3399s)]* The Lord let us know that we're gonna deliver by chariot. That's chariot for our salvation, already lined up for our salvation. During slavery, we always sing: Swing low, sweet chariot, comin' for to carry me home. Swing low, sweet chariot, working in the fields 20 hours in a hot, blazing sun, dying and sweating.
+*[[56:55](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3415s)]* The Lord let us know that we're gonna deliver by chariot. That's chariot for our salvation, already lined up for our salvation. During slavery, we always sing: Swing low, sweet chariot, comin' for to carry me home. Swing low, sweet chariot, working in the fields 20 hours in a hot, blazing sun, dying and sweating.
 
-**[2 Esdras 11:37-46](/bible/2-esdras/11#v37)**  *[[57:28](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3448s)]*
+**[2 Esdras 11:37-46](/bible/2-esdras/11#v37)**  *[[59:04](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=3544s)]*
 
 > <sup>[37](/bible/2-esdras/11#v37)</sup> And I beheld, and, lo, as it were a roaring lion chased out of the wood: and I saw that he sent out a man’s voice unto the eagle, and said,
 
@@ -201,14 +201,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - that she may: The earth may hope for the mercy of him that made her, cuz even the earth knows. Then he'll cut down more trees. The earth has the Sabbath. Even the earth has a Sabbath. Esau goes, I don't care, no Sabbath.
 
 
-**[2 Esdras 12:3](/bible/2-esdras/12#v3)**  *[[1:12:36](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4356s)]*
+**[2 Esdras 12:3](/bible/2-esdras/12#v3)**  *[[1:13:16](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4396s)]*
 
 > <sup>[3](/bible/2-esdras/12#v3)</sup> And I saw, and, behold, they appeared no more, and the whole body of the eagle was burnt, so that the earth was in great fear: then awaked I out of the trouble and trance of my mind, and from great fear, and said unto my spirit,
 
 - the whole body: The whole body of the eagle was burnt. Keep that in mind.
 
 
-**[Revelation 17:14-16](/bible/revelation/17#v14)**  *[[1:13:31](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4411s)]*
+**[Revelation 17:14-16](/bible/revelation/17#v14)**  *[[1:14:14](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4454s)]*
 
 > <sup>[14](/bible/revelation/17#v14)</sup> These shall make war with the Lamb, and the Lamb shall overcome them: for he is Lord of lords, and King of kings: and they that are with him are called, and chosen, and faithful.
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 
 *[[1:17:10](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4630s)]* We are in the fourth beast. The time of the Gentiles has not been fulfilled.
 
-**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[1:17:10](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4630s)]*
+**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[1:17:25](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4645s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 
@@ -244,14 +244,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - three of the first: That would be Spain, France.
 
 
-**[Daniel 7:11](/bible/daniel/7#v11)**  *[[1:18:46](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4726s)]*
+**[Daniel 7:11](/bible/daniel/7#v11)**  *[[1:19:16](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4756s)]*
 
 > <sup>[11](/bible/daniel/7#v11)</sup> I beheld then because of the voice of the great words which the horn spake: I beheld even till the beast was slain, and his body destroyed, and given to the burning flame.
 
 - and given to the burning: So the same thing Daniel saw, the same thing John saw, Ezra saw it. They all keep seeing the same thing regarding the same beast, over and over and over again. America is gonna burn. It's finished.
 
 
-**[Malachi 4:1-3](/bible/malachi/4#v1)**  *[[1:19:35](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4775s)]*
+**[Malachi 4:1-3](/bible/malachi/4#v1)**  *[[1:20:14](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=4814s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
@@ -268,7 +268,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - And ye shall tread: When the Lord delivers us, what happened afterwards? The law says we shall tread down the wicked. We get deliver.
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[1:24:45](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5085s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[1:25:12](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5112s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - And he shall turn: Elijah had to bring the truth back to us before this day comes. Now that day's on its way. But Elijah showed up. Who he was, we don't know. He didn't say, hey, I'm Elijah. That's not what happened. But he was Elijah. We didn't have the heart of our fathers. You forgot everything. So Elijah had to return and bring it back to our remembrance. But Christ said, I will bring all things to your remembrance.
 
 
-**[2 Esdras 12:31-34](/bible/2-esdras/12#v31)**  *[[1:27:38](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5258s)]*
+**[2 Esdras 12:31-34](/bible/2-esdras/12#v31)**  *[[1:28:07](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5287s)]*
 
 > <sup>[31](/bible/2-esdras/12#v31)</sup> And the lion, whom thou sawest rising up out of the wood, and roaring, and speaking to the eagle, and rebuking her for her unrighteousness with all the words which thou hast heard;
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - those that have: Those that kept his commandments unto the end.
 
 
-**[2 Esdras 13:3-6](/bible/2-esdras/13#v3)**  *[[1:30:08](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5408s)]*
+**[2 Esdras 13:3-6](/bible/2-esdras/13#v3)**  *[[1:30:49](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5449s)]*
 
 > <sup>[3](/bible/2-esdras/13#v3)</sup> And I beheld, and, lo, that man waxed strong with the thousands of heaven: and when he turned his countenance to look, all the things trembled that were seen under him.
 
@@ -321,14 +321,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 - he had graved: This man can fly. This is not Kal-El, this is not Jor-El: this is Christ. It's not Thor. He flew up upon it.
 
 
-**[2 Esdras 13:9](/bible/2-esdras/13#v9)**  *[[1:34:46](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5686s)]*
+**[2 Esdras 13:9](/bible/2-esdras/13#v9)**  *[[1:35:10](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5710s)]*
 
 > <sup>[9](/bible/2-esdras/13#v9)</sup> And, lo, as he saw the violence of the multitude that came, he neither lifted up his hand, nor held sword, nor any instrument of war:
 
 - nor held sword: The Lord showed up: no weapons, no sword in his hand, nothing.
 
 
-**[Habakkuk 3:4](/bible/habakkuk/3#v4)**  *[[1:34:46](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5686s)]*
+**[Habakkuk 3:4](/bible/habakkuk/3#v4)**  *[[1:36:15](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5775s)]*
 
 > <sup>[4](/bible/habakkuk/3#v4)</sup> And his brightness was as the light; he had horns coming out of his hand: and there was the hiding of his power.
 
@@ -339,7 +339,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "reparations", "war"]
 
 <div class="reading">
 
-Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5803s)]*
+Reading from Habakkuk 3:4 in the New Living Translation  *[[1:37:32](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5852s)]*
 
 > His coming is as brilliant as the sunrise. Rays of light flashed from his hands, where his awesome power is hidden.
 
@@ -348,14 +348,14 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 </div>
 
 
-**[Habakkuk 3:5](/bible/habakkuk/3#v5)**  *[[1:38:38](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5918s)]*
+**[Habakkuk 3:5](/bible/habakkuk/3#v5)**  *[[1:38:55](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5935s)]*
 
 > <sup>[5](/bible/habakkuk/3#v5)</sup> Before him went the pestilence, and burning coals went forth at his feet.
 
 - Before him went: The man is walking, and as he walks, things are melting under his feet. No weapons. Doesn't need any weapons. His body's a weapon in itself. No technology stopping that. None.
 
 
-**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[1:38:38](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5918s)]*
+**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[1:39:27](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=5967s)]*
 
 > <sup>[10](/bible/2-esdras/13#v10)</sup> But only I saw that he sent out of his mouth as it had been a blast of fire, and out of his lips a flaming breath, and out of his tongue he cast out sparks and tempests.
 
@@ -364,7 +364,7 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 - out of his tongue: So all that go together came out of his mouth: fire, with wind and tempest and sparks.
 
 
-**[Isaiah 30:27-28](/bible/isaiah/30#v27)**  *[[1:40:28](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6028s)]*
+**[Isaiah 30:27-28](/bible/isaiah/30#v27)**  *[[1:40:44](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6044s)]*
 
 > <sup>[27](/bible/isaiah/30#v27)</sup> Behold, the name of the Lord cometh from far, burning with his anger, and the burden thereof is heavy: his lips are full of indignation, and his tongue as a devouring fire:
 >
@@ -373,21 +373,21 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 - there shall be a bridle: Yet durst fight. They're gonna see this thing, be terrified, and fight them anyway. They're gonna fight them, cuz they're gonna have confidence in that technology.
 
 
-**[Isaiah 11:1](/bible/isaiah/11#v1)**  *[[1:41:26](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6086s)]*
+**[Isaiah 11:1](/bible/isaiah/11#v1)**  *[[1:42:17](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6137s)]*
 
 > <sup>[1](/bible/isaiah/11#v1)</sup> And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots:
 
 - and a Branch: Branch, this Christ. His title: Branch.
 
 
-**[Isaiah 11:4](/bible/isaiah/11#v4)**  *[[1:42:26](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6146s)]*
+**[Isaiah 11:4](/bible/isaiah/11#v4)**  *[[1:42:53](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6173s)]*
 
 > <sup>[4](/bible/isaiah/11#v4)</sup> But with righteousness shall he judge the poor, and reprove with equity for the meek of the earth: and he shall smite the earth with the rod of his mouth, and with the breath of his lips shall he slay the wicked.
 
 - and with the breath: The breath of his lips shall he slay the wicked. Isaiah saw this countless, countless times.
 
 
-**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[1:43:14](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6194s)]*
+**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[1:43:31](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6211s)]*
 
 > <sup>[15](/bible/isaiah/66#v15)</sup> For, behold, the Lord will come with fire, and with his chariots like a whirlwind, to render his anger with fury, and his rebuke with flames of fire.
 
@@ -406,14 +406,14 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 - eating swine's flesh: Christians, Catholics, a Baptist, eating swine's flesh.
 
 
-**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:45:02](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6302s)]*
+**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:45:38](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6338s)]*
 
 > <sup>[17](/bible/1-peter/4#v17)</sup> For the time is come that judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel of God?
 
 - judgment must begin: When judgment starts, the Most High's going to deal with Israel first. Israel's gonna receive judgment first. The Most High will set up men. He's not gonna come out of heaven himself and give you counsel. He'll set up men, send forth men, and put his words in those men to give you counsel. And you go against that, something bad happens to you: that's on you. For example, we say things like, brother, sister, don't be alone with brothers; brother, don't be alone with this sister. And y'all go behind our back to do anyway, and things happen to you. That's nothing to do with us. That's on you. You're held to a higher standard now.
 
 
-**[Isaiah 13:5](/bible/isaiah/13#v5)**  *[[1:52:39](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6759s)]*
+**[Isaiah 13:5](/bible/isaiah/13#v5)**  *[[1:53:43](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6823s)]*
 
 > <sup>[5](/bible/isaiah/13#v5)</sup> They come from a far country, from the end of heaven, even the Lord, and the weapons of his indignation, to destroy the whole land.
 
@@ -422,14 +422,14 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 - to destroy the whole: So it's Babylon, it's not the Babylon of old. It says another one: the newest, the fourth beast, the one we're in now. This is Babylon. Who taught Esau how to make the nukes? I made you to reign in my world. I put that in your mind to do that. I made your scientists wise. I put that in them. So I gotta kill you the right way. Just you, cuz you're so special.
 
 
-**[Zephaniah 1:8](/bible/zephaniah/1#v8)**  *[[1:56:21](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=6981s)]*
+**[Zephaniah 1:8](/bible/zephaniah/1#v8)**  *[[1:56:54](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7014s)]*
 
 > <sup>[8](/bible/zephaniah/1#v8)</sup> And it shall come to pass in the day of the Lord’s sacrifice, that I will punish the princes, and the king’s children, and all such as are clothed with strange apparel.
 
 - and all such: Shall begin at the house of God: that's us. Women in pants. Age of decadence. The new masculinity. GQ, starring Pharrell, the new masculinity. Their target is us. This is Esau's natural way. Alexander the Great was the same way: effeminate, flamboyant, homosexual. That's their way. Greeks, Rome: pedophilia, homosexuality was their thing. That was their pastime.
 
 
-**[Zephaniah 1:18](/bible/zephaniah/1#v18)**  *[[2:00:19](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7219s)]*
+**[Zephaniah 1:18](/bible/zephaniah/1#v18)**  *[[2:01:21](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7281s)]*
 
 > <sup>[18](/bible/zephaniah/1#v18)</sup> Neither their silver nor their gold shall be able to deliver them in the day of the Lord’s wrath; but the whole land shall be devoured by the fire of his jealousy: for he shall make even a speedy riddance of all them that dwell in the land.
 
@@ -440,30 +440,30 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 - a speedy riddance: Everyone dies. If not all, 98%. It's going out, way out, gone.
 
 
-*[[2:02:10](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7330s)]* **In The News: Pictures of an Atlas missile silo turned into luxury survival condos: "Survive the apocalypse in style"** — Now, of course, these condos are worth millions of dollars. They're turning missile silos into survival condominiums. They're gonna burn their cute little homes on the ground. Hope they survive, so we can go down there and get them. God-proof door. Good luck, buddy. Good luck.
+*[[2:03:41](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7421s)]* **In The News: Pictures of an Atlas missile silo turned into luxury survival condos: "Survive the apocalypse in style"** — Now, of course, these condos are worth millions of dollars. They're turning missile silos into survival condominiums. They're gonna burn their cute little homes on the ground. Hope they survive, so we can go down there and get them. God-proof door. Good luck, buddy. Good luck.
 
-**[2 Esdras 13:11](/bible/2-esdras/13#v11)**  *[[2:07:05](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7625s)]*
+**[2 Esdras 13:11](/bible/2-esdras/13#v11)**  *[[2:07:46](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7666s)]*
 
 > <sup>[11](/bible/2-esdras/13#v11)</sup> And they were all mixed together; the blast of fire, the flaming breath, and the great tempest; and fell with violence upon the multitude which was prepared to fight, and burned them up every one, so that upon a sudden of an innumerable multitude nothing was to be perceived, but only dust and smell of smoke: when I saw this I was afraid.
 
 - but only dust: Christ open his mouth, burn these people alive, and there was nothing left of them. The only thing was smell the smoke.
 
 
-**[2 Esdras 13:30](/bible/2-esdras/13#v30)**  *[[2:08:12](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7692s)]*
+**[2 Esdras 13:30](/bible/2-esdras/13#v30)**  *[[2:08:40](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7720s)]*
 
 > <sup>[30](/bible/2-esdras/13#v30)</sup> And he shall come to the astonishment of them that dwell on the earth.
 
 - And he shall come: The strangeness of his salvation, that's the astonishment. The chariots taking us up, the swinging low to get us up: that's the strangest of salvation. That's the astonishment.
 
 
-**[2 Esdras 13:32](/bible/2-esdras/13#v32)**  *[[2:09:00](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7740s)]*
+**[2 Esdras 13:32](/bible/2-esdras/13#v32)**  *[[2:09:24](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7764s)]*
 
 > <sup>[32](/bible/2-esdras/13#v32)</sup> And the time shall be when these things shall come to pass, and the signs shall happen which I shewed thee before, and then shall my Son be declared, whom thou sawest as a man ascending.
 
 - whom thou sawest: Whom you saw as a man that was flying, ascending.
 
 
-**[2 Esdras 13:37-38](/bible/2-esdras/13#v37)**  *[[2:10:32](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7832s)]*
+**[2 Esdras 13:37-38](/bible/2-esdras/13#v37)**  *[[2:10:35](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7835s)]*
 
 > <sup>[37](/bible/2-esdras/13#v37)</sup> And this my Son shall rebuke the wicked inventions of those nations, which for their wicked life are fallen into the tempest;
 
@@ -478,7 +478,7 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 - by the law: When he speaks the law of God, that's the fire coming out. That's the wind. Whoever he brings down, that they violated. It's gonna be fire come out, wind come out. They're gonna die regardless.
 
 
-**[Habakkuk 3:13-14](/bible/habakkuk/3#v13)**  *[[2:11:59](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7919s)]*
+**[Habakkuk 3:13-14](/bible/habakkuk/3#v13)**  *[[2:12:57](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=7977s)]*
 
 > <sup>[13](/bible/habakkuk/3#v13)</sup> Thou wentest forth for the salvation of thy people, even for salvation with thine anointed; thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck. Selah.
 
@@ -493,7 +493,7 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 - their rejoicing was as to devour: Killing us secretly: that's your vaccinations, that's the Planned Parenthoods, that's your Center for Disease, CDC, all that stuff. The GMOs: feminizing us, masculinizing women. That's all to rejoice, to destroy us secretly.
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[2:15:00](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8100s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[2:15:18](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8118s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
@@ -502,7 +502,7 @@ Reading from Habakkuk 3:4 in the New Living Translation  *[[1:36:43](https://www
 
 <div class="reading">
 
-Reading from Google's definition of invade  *[[2:15:46](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8146s)]*
+Reading from Google's definition of invade  *[[2:16:22](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8182s)]*
 
 > Invade: of an armed force or its commander, enter a country or region so as to subjugate or occupy it.
 
@@ -527,7 +527,7 @@ Reading from Google's definition of invade  *[[2:15:46](https://www.youtube.com/
 
 *[[2:23:37](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8617s)]* **In The News: Robert Salas, in the program: "These were the most sophisticated weapons we had."** — So your arms are too short, man, boxing with God. There's no way possible. Even if you do decide to box of God, it's a fixed fight. You're still gonna lose. It's a wrap for you.
 
-*[[2:23:37](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8617s)]* I mentioned it last week, about a man named E. J. Ruppelt. He worked for a thing called Project Blue Book, where they study chariots. He was a former head of the Air Force project, so he has statements. This guy is talking about how sightings were disregarded. It's not balloons, it's UFOs.
+*[[2:24:12](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8652s)]* I mentioned it last week, about a man named E. J. Ruppelt. He worked for a thing called Project Blue Book, where they study chariots. He was a former head of the Air Force project, so he has statements. This guy is talking about how sightings were disregarded. It's not balloons, it's UFOs.
 
 <div class="reading">
 
@@ -544,9 +544,9 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 </div>
 
 
-*[[2:29:43](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=8983s)]* They move faster than that. Ezekiel said, flash of lightning. This is one of Job's friends speaking, speaking prophetically.
+*[[2:30:25](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9025s)]* They move faster than that. Ezekiel said, flash of lightning. This is one of Job's friends speaking, speaking prophetically.
 
-**[Job 20:5-11](/bible/job/20#v5)**  *[[2:30:50](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9050s)]*
+**[Job 20:5-11](/bible/job/20#v5)**  *[[2:30:56](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9056s)]*
 
 > <sup>[5](/bible/job/20#v5)</sup> That the triumphing of the wicked is short, and the joy of the hypocrite but for a moment?
 >
@@ -573,7 +573,7 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - His bones are full: It means he has never changed. The same man he was, the first came in and killed and pillaged, was the same man he is now. They have not changed. Tactics, maybe, but the end result is always the same: conquer, rule by any means necessary.
 
 
-**[Isaiah 47:1-3](/bible/isaiah/47#v1)**  *[[2:34:06](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9246s)]*
+**[Isaiah 47:1-3](/bible/isaiah/47#v1)**  *[[2:34:37](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9277s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -594,7 +594,7 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - I will take: When I show up against you, I will not be a man. I'm gonna come different. Holding beams of light in his hand. Angelic. Christ come and destroy ancient Babylon? No.
 
 
-**[Isaiah 47:7-8](/bible/isaiah/47#v7)**  *[[2:36:32](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9392s)]*
+**[Isaiah 47:7-8](/bible/isaiah/47#v7)**  *[[2:37:12](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9432s)]*
 
 > <sup>[7](/bible/isaiah/47#v7)</sup> And thou saidst, I shall be a lady for ever: so that thou didst not lay these things to thy heart, neither didst remember the latter end of it.
 
@@ -613,14 +613,14 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - neither shall I know: I won't lose citizens either.
 
 
-**[Isaiah 47:10](/bible/isaiah/47#v10)**  *[[2:38:59](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9539s)]*
+**[Isaiah 47:10](/bible/isaiah/47#v10)**  *[[2:39:36](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9576s)]*
 
 > <sup>[10](/bible/isaiah/47#v10)</sup> For thou hast trusted in thy wickedness: thou hast said, None seeth me. Thy wisdom and thy knowledge, it hath perverted thee; and thou hast said in thine heart, I am, and none else beside me.
 
 - Thy wisdom and thy knowledge: You're now just say that you're God, and there's none else beside you. But there is a God he looks like you. If he has a son, he looks like your son.
 
 
-**[Isaiah 47:12-13](/bible/isaiah/47#v12)**  *[[2:40:32](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9632s)]*
+**[Isaiah 47:12-13](/bible/isaiah/47#v12)**  *[[2:40:22](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9622s)]*
 
 > <sup>[12](/bible/isaiah/47#v12)</sup> Stand now with thine enchantments, and with the multitude of thy sorceries, wherein thou hast laboured from thy youth; if so be thou shalt be able to profit, if so be thou mayest prevail.
 
@@ -633,7 +633,7 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - the monthly prognosticators: That's the Catholic Church, that's their Vatican, Smithsonian, their little sorcerers, their counselors, their little Masons, Luciferians. That's their stargazers, their prophets. In the end, you can't win, so let's just go out with a bang. Literally. There's certain things the Most High's not showing to them. We're trying to slander them, lying on them, and they just keep growing and growing and growing, cuz they don't realize that this is of the Most High God.
 
 
-**[Isaiah 47:14-15](/bible/isaiah/47#v14)**  *[[2:43:33](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9813s)]*
+**[Isaiah 47:14-15](/bible/isaiah/47#v14)**  *[[2:44:05](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9845s)]*
 
 > <sup>[14](/bible/isaiah/47#v14)</sup> Behold, they shall be as stubble; the fire shall burn them; they shall not deliver themselves from the power of the flame: there shall not be a coal to warm at, nor fire to sit before it.
 
@@ -648,7 +648,7 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - none shall save: Like nobody able to save us from you, no one gonna save you from us.
 
 
-**[Job 20:12-13](/bible/job/20#v12)**  *[[2:44:16](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9856s)]*
+**[Job 20:12-13](/bible/job/20#v12)**  *[[2:45:12](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=9912s)]*
 
 > <sup>[12](/bible/job/20#v12)</sup> Though wickedness be sweet in his mouth, though he hide it under his tongue;
 
@@ -668,7 +668,7 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - and he shall not rejoice: He will not be happy. He would not get any part of that. It will not benefit him at all.
 
 
-**[Job 20:24-25](/bible/job/20#v24)**  *[[2:48:15](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10095s)]*
+**[Job 20:24-25](/bible/job/20#v24)**  *[[2:48:13](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10093s)]*
 
 > <sup>[24](/bible/job/20#v24)</sup> He shall flee from the iron weapon, and the bow of steel shall strike him through.
 
@@ -679,16 +679,16 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - the glittering sword: Out of his silos. That's him.
 
 
-**[Job 20:29](/bible/job/20#v29)**  *[[2:49:06](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10146s)]*
+**[Job 20:29](/bible/job/20#v29)**  *[[2:49:13](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10153s)]*
 
 > <sup>[29](/bible/job/20#v29)</sup> This is the portion of a wicked man from God, and the heritage appointed unto him by God.
 
 - This is the portion: That's his destiny, was written, cannot be changed, cannot be broken. His downfall: nukes, poverty, and complete and utter annihilation. That's his destiny.
 
 
-*[[2:53:26](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10406s)]* That's why Christ spoke about you lukewarm Negros, you ones trying to stay in the middle. He said, I will spew you out of your mouth, because the time comes now. Well, you gotta pick a side. You can't ride that fence no more. Stockholm Syndrome: it's called traumatic bonding.
+*[[2:53:42](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10422s)]* That's why Christ spoke about you lukewarm Negros, you ones trying to stay in the middle. He said, I will spew you out of your mouth, because the time comes now. Well, you gotta pick a side. You can't ride that fence no more. Stockholm Syndrome: it's called traumatic bonding.
 
-**[Exodus 17:11-14](/bible/exodus/17#v11)**  *[[2:54:55](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10495s)]*
+**[Exodus 17:11-14](/bible/exodus/17#v11)**  *[[2:55:34](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10534s)]*
 
 > <sup>[11](/bible/exodus/17#v11)</sup> And it came to pass, when Moses held up his hand, that Israel prevailed: and when he let down his hand, Amalek prevailed.
 
@@ -709,14 +709,14 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - Write this for a memorial: Why did he say to write it? You forget. They're our friends, they're my friend. Okay, but the Bible says otherwise. The Bible says, I'm carrying this beef from generation to generation, and I want to document it, because Negroes don't write things down. Negroes don't put things in writing. They go with emotions.
 
 
-**[Exodus 17:16](/bible/exodus/17#v16)**  *[[2:57:10](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10630s)]*
+**[Exodus 17:16](/bible/exodus/17#v16)**  *[[2:57:28](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10648s)]*
 
 > <sup>[16](/bible/exodus/17#v16)</sup> For he said, Because the Lord hath sworn that the Lord will have war with Amalek from generation to generation.
 
 - the Lord will have: The Lord said we'll fight with Amalek from generation to generation. We're gonna always have a battle with them: the battle of God versus Edom, from generation to generation, through us.
 
 
-**[Numbers 24:20](/bible/numbers/24#v20)**  *[[2:58:36](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10716s)]*
+**[Numbers 24:20](/bible/numbers/24#v20)**  *[[2:58:42](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10722s)]*
 
 > <sup>[20](/bible/numbers/24#v20)</sup> And when he looked on Amalek, he took up his parable, and said, Amalek was the first of the nations; but his latter end shall be that he perish for ever.
 
@@ -742,9 +742,9 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - thou shalt not forget: Don't forget what they do to you. Don't be a house. That's what he's saying. Don't forget what they did to you in Rosewood and Black Wall Street. Gator bait. Don't forget nothing. They get complacent, they get comfortable, and they start to embrace their oppressor, and then they turn on us, who's trying to fight for the people.
 
 
-*[[3:01:02](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10862s)]* Because some will say, well, that wasn't me. I don't own slaves. Well, that was my ancestor.
+*[[3:01:27](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10887s)]* Because some will say, well, that wasn't me. I don't own slaves. Well, that was my ancestor.
 
-**[1 Samuel 15:3](/bible/1-samuel/15#v3)**  *[[3:01:52](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10912s)]*
+**[1 Samuel 15:3](/bible/1-samuel/15#v3)**  *[[3:02:24](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=10944s)]*
 
 > <sup>[3](/bible/1-samuel/15#v3)</sup> Now go and smite Amalek, and utterly destroy all that they have, and spare them not; but slay both man and woman, infant and suckling, ox and sheep, camel and ass.
 
@@ -762,18 +762,18 @@ Reading from Statements of E. J. Ruppelt, former head of the Air Force's Project
 - So the Kenites: Let's go! You got one hour to pack.
 
 
-**[1 Samuel 15:8](/bible/1-samuel/15#v8)**  *[[3:05:15](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11115s)]*
+**[1 Samuel 15:8](/bible/1-samuel/15#v8)**  *[[3:05:50](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11150s)]*
 
 > <sup>[8](/bible/1-samuel/15#v8)</sup> And he took Agag the king of the Amalekites alive, and utterly destroyed all the people with the edge of the sword.
 
 - And he took: Saul didn't listen, because he said kill them all. Now we didn't kill him all at this point. There was still more left. Even after that, the time you read about Agag, Haman in Esther: he was an Agagite also. So we didn't kill him off, but we tried. Guess what: they still around today.
 
 
-*[[3:06:03](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11163s)]* So Edom knows they deserves what the scripture says. The law tells us, don't forget. So Edom create a Christianity to teach you to forget what God said not to forget. This is happening now. This is the thou-shalt-forget movement. King, MLK, he also was the part of the forget movement, and he remembered later on, before he died.
+*[[3:06:22](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11182s)]* So Edom knows they deserves what the scripture says. The law tells us, don't forget. So Edom create a Christianity to teach you to forget what God said not to forget. This is happening now. This is the thou-shalt-forget movement. King, MLK, he also was the part of the forget movement, and he remembered later on, before he died.
 
 <div class="reading">
 
-Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11282s)]*
+Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:43](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11323s)]*
 
 > Dr. Bantu presented scholarly evidence that definitively proved that true Christianity is not a white man's religion, but a faith for all people, and has, from 1st century Rome to 21st century America, resisted racism and oppression in all its forms.
 
@@ -782,7 +782,7 @@ Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](
 </div>
 
 
-**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[3:10:32](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11432s)]*
+**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[3:10:41](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11441s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -799,7 +799,7 @@ Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](
 - that the name: Forget. Because we're all one. We're not Israel. Doesn't matter.
 
 
-**[Psalms 83:6-9](/bible/psalms/83#v6)**  *[[3:11:21](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11481s)]*
+**[Psalms 83:6-9](/bible/psalms/83#v6)**  *[[3:11:36](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11496s)]*
 
 > <sup>[6](/bible/psalms/83#v6)</sup> The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes;
 
@@ -818,7 +818,7 @@ Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](
 - Do unto them as unto the Midianites: David saying, kill them like we did back then.
 
 
-**[Psalms 126:1-2](/bible/psalms/126#v1)**  *[[3:12:14](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11534s)]*
+**[Psalms 126:1-2](/bible/psalms/126#v1)**  *[[3:13:08](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11588s)]*
 
 > <sup>[1](/bible/psalms/126#v1)</sup> When the Lord turned again the captivity of Zion, we were like them that dream.
 
@@ -829,7 +829,7 @@ Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](
 - Then was our: He'll be singing, laughing.
 
 
-**[Psalms 105:43-44](/bible/psalms/105#v43)**  *[[3:13:55](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11635s)]*
+**[Psalms 105:43-44](/bible/psalms/105#v43)**  *[[3:14:19](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11659s)]*
 
 > <sup>[43](/bible/psalms/105#v43)</sup> And he brought forth his people with joy, and his chosen with gladness:
 
@@ -842,7 +842,7 @@ Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](
 - and they inherited: He going to inherit the labor of the nations: their servitude, the money that they acquired. We're gonna get it back. According to that substance shall the restitution be.
 
 
-**[Psalms 58:10](/bible/psalms/58#v10)**  *[[3:15:40](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11740s)]*
+**[Psalms 58:10](/bible/psalms/58#v10)**  *[[3:16:28](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11788s)]*
 
 > <sup>[10](/bible/psalms/58#v10)</sup> The righteous shall rejoice when he seeth the vengeance: he shall wash his feet in the blood of the wicked.
 
@@ -851,7 +851,7 @@ Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](
 - he shall wash: Why would the righteous rejoice? Because finally we are now in control. We're going to force the world to keep the Sabbath, keep the new moons, keep the holy days of God, follow the dietary laws.
 
 
-**[Psalms 68:23](/bible/psalms/68#v23)**  *[[3:17:35](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11855s)]*
+**[Psalms 68:23](/bible/psalms/68#v23)**  *[[3:17:58](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11878s)]*
 
 > <sup>[23](/bible/psalms/68#v23)</sup> That thy foot may be dipped in the blood of thine enemies, and the tongue of thy dogs in the same.
 
@@ -864,7 +864,7 @@ Reading from A post on the debate held in Philadelphia (on screen)  *[[3:08:02](
 
 ## In Closing
 
-*[[3:14:48](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11688s)]* We're gonna get it back. So with that, I'm say Shalom.
+*[[3:17:58](https://www.youtube.com/watch?v=bS6Rf-6qW8E&t=11878s)]* We're gonna get it back. So with that, I'm say Shalom.
 
 ---
 

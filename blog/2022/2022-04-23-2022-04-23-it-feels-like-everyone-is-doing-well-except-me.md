@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 
 ## Introduction
 
-*[[18:19](https://www.youtube.com/watch?v=os3ETsYDHog&t=1099s)]* A lot of people have sent prayer requests and pictures, so I got most of you, so I look forward to that, especially with all the bad things happening. That's why I title that class. You know, I get a lot of emails, and a lot of them are depressing, and a lot of them are in a fight, you know, mentally, physically, financially, relationship wise.
+*[[18:16](https://www.youtube.com/watch?v=os3ETsYDHog&t=1096s)]* A lot of people have sent prayer requests and pictures, so I got most of you, so I look forward to that, especially with all the bad things happening. That's why I title that class. You know, I get a lot of emails, and a lot of them are depressing, and a lot of them are in a fight, you know, mentally, physically, financially, relationship wise.
 
 ## Scriptures Opened
 
-**[Luke 14:26](/bible/luke/14#v26)**  *[[18:19](https://www.youtube.com/watch?v=os3ETsYDHog&t=1099s)]*
+**[Luke 14:26](/bible/luke/14#v26)**  *[[19:54](https://www.youtube.com/watch?v=os3ETsYDHog&t=1194s)]*
 
 > <sup>[26](/bible/luke/14#v26)</sup> If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - he cannot be my disciple: Or else you will not be accepted of Christ, and nobody wants to be rejected of Christ. I don't know about you, but I don't want that rejection. I don't care if man rejects me, but I don't want to be rejected from Christ. I'm living my entire life for my encounter with him.
 
 
-**[1 John 1:8-9](/bible/1-john/1#v8)**  *[[38:25](https://www.youtube.com/watch?v=os3ETsYDHog&t=2305s)]*
+**[1 John 1:8-9](/bible/1-john/1#v8)**  *[[38:51](https://www.youtube.com/watch?v=os3ETsYDHog&t=2331s)]*
 
 > <sup>[8](/bible/1-john/1#v8)</sup> If we say that we have no sin, we deceive ourselves, and the truth is not in us.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - he is faithful and just to forgive us: Then forgiveness will come into our lives once we acknowledge that we have sin. I'm going to show you, Christ gave a parable about that.
 
 
-**[Luke 18:10-14](/bible/luke/18#v10)**  *[[45:00](https://www.youtube.com/watch?v=os3ETsYDHog&t=2700s)]*
+**[Luke 18:10-14](/bible/luke/18#v10)**  *[[45:34](https://www.youtube.com/watch?v=os3ETsYDHog&t=2734s)]*
 
 > <sup>[10](/bible/luke/18#v10)</sup> Two men went up into the temple to pray; the one a Pharisee, and the other a publican.
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - this man went down to his house justified: He said this man, when he left the temple and went to his house, he was justified. Because a lot of us are battling our sins, and we at least acknowledge our sins. He doesn't expect everybody to just come in and you get over your sins and now you think you're better than everybody. That's what the Lord wants from us: confession and humility.
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[51:58](https://www.youtube.com/watch?v=os3ETsYDHog&t=3118s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[52:47](https://www.youtube.com/watch?v=os3ETsYDHog&t=3167s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - rightly dividing the word of truth: Because studying will allow you to rightly divide the word of truth. You're going to get challenged, and if your answer to everybody is, oh, let me go and ask my pastor, then you haven't studied, and you're going to be ashamed. Everything shouldn't be, wait, let me call somebody and ask him.
 
 
-**[Revelation 22:18](/bible/revelation/22#v18)**  *[[56:01](https://www.youtube.com/watch?v=os3ETsYDHog&t=3361s)]*
+**[Revelation 22:18](/bible/revelation/22#v18)**  *[[56:45](https://www.youtube.com/watch?v=os3ETsYDHog&t=3405s)]*
 
 > <sup>[18](/bible/revelation/22#v18)</sup> For I testify unto every man that heareth the words of the prophecy of this book, If any man shall add unto these things, God shall add unto him the plagues that are written in this book:
 
@@ -96,9 +96,9 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - God shall add unto him the plagues: That means God is not working with you. And especially in this Israelite movement, you got a lot of people that watch us for a while, they see us break scriptures down, and all of a sudden the same title I have, they have. So when people start making things up, that's a sign that the Lord is not working with you.
 
 
-*[[58:48](https://www.youtube.com/watch?v=os3ETsYDHog&t=3528s)]* A lot of times it's the number one thing I hear from the women: I came to the school and the women were so mean to me. If your intentions is to make friends here and not to connect with the Lord, your priority should be to learn the scriptures, not to come here to make friends. They come from broken homes, they come from domestic violence, they come from physical abuse, sexual abuse. Relationships take time, friendships takes time. Don't work that way.
+*[[58:51](https://www.youtube.com/watch?v=os3ETsYDHog&t=3531s)]* A lot of times it's the number one thing I hear from the women: I came to the school and the women were so mean to me. If your intentions is to make friends here and not to connect with the Lord, your priority should be to learn the scriptures, not to come here to make friends. They come from broken homes, they come from domestic violence, they come from physical abuse, sexual abuse. Relationships take time, friendships takes time. Don't work that way.
 
-**[Sirach 6:7-9](/bible/sirach/6#v7)**  *[[1:00:47](https://www.youtube.com/watch?v=os3ETsYDHog&t=3647s)]*
+**[Sirach 6:7-9](/bible/sirach/6#v7)**  *[[1:01:54](https://www.youtube.com/watch?v=os3ETsYDHog&t=3714s)]*
 
 > <sup>[7](/bible/sirach/6#v7)</sup> If thou wouldest get a friend, prove him first, and be not hasty to credit him.
 
@@ -117,11 +117,11 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - who being turned to enmity and strife: As soon as you have an argument.
 
 
-*[[1:15:14](https://www.youtube.com/watch?v=os3ETsYDHog&t=4514s)]* **My wife is doing all things Christian. How patient should I be?** — Once she makes it clear she don't want to follow, that's when you make your decision. The scriptures say if she be pleased to dwell, meaning she's not interfering with your walk and she's compliant with keeping the laws in your house, don't put her away. But if she's like, no, I'm not doing that, and she's going against God right before your eyes, she's making it clear she's an unbeliever.
+*[[1:15:28](https://www.youtube.com/watch?v=os3ETsYDHog&t=4528s)]* **My wife is doing all things Christian. How patient should I be?** — Once she makes it clear she don't want to follow, that's when you make your decision. The scriptures say if she be pleased to dwell, meaning she's not interfering with your walk and she's compliant with keeping the laws in your house, don't put her away. But if she's like, no, I'm not doing that, and she's going against God right before your eyes, she's making it clear she's an unbeliever.
 
-*[[1:16:08](https://www.youtube.com/watch?v=os3ETsYDHog&t=4568s)]* **How does a woman get the guts to leave?** — It's not guts. It's about you loving yourself. It's got nothing to do with guts. I'm not going to stay around a man that's punching holes in the wall, calling me a in front of my kids. You're destroying those kids, because your love for that man is stronger than your love for your children and God. That don't take guts. A lot of you women have low self-esteem and you hate yourself, and that's why you won't do what you have to do to protect your neck and the child.
+*[[1:16:05](https://www.youtube.com/watch?v=os3ETsYDHog&t=4565s)]* **How does a woman get the guts to leave?** — It's not guts. It's about you loving yourself. It's got nothing to do with guts. I'm not going to stay around a man that's punching holes in the wall, calling me a in front of my kids. You're destroying those kids, because your love for that man is stronger than your love for your children and God. That don't take guts. A lot of you women have low self-esteem and you hate yourself, and that's why you won't do what you have to do to protect your neck and the child.
 
-**[1 Corinthians 7:15](/bible/1-corinthians/7#v15)**  *[[1:16:08](https://www.youtube.com/watch?v=os3ETsYDHog&t=4568s)]*
+**[1 Corinthians 7:15](/bible/1-corinthians/7#v15)**  *[[1:16:45](https://www.youtube.com/watch?v=os3ETsYDHog&t=4605s)]*
 
 > <sup>[15](/bible/1-corinthians/7#v15)</sup> But if the unbelieving depart, let him depart. A brother or a sister is not under bondage in such cases: but God hath called us to peace.
 
@@ -132,9 +132,9 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - but God hath called us to peace: God wants you to live your life in peace, not arguing back and forth.
 
 
-*[[1:28:13](https://www.youtube.com/watch?v=os3ETsYDHog&t=5293s)]* **Is there a prayer for someone dealing with lust?** — There's no, say this, the lust prayer, or say the sinner's prayer. No, you say the Our Father prayer, and then you can ask the Lord, please strengthen me to deal with this lust. That's it. It's not complicated.
+*[[1:28:28](https://www.youtube.com/watch?v=os3ETsYDHog&t=5308s)]* **Is there a prayer for someone dealing with lust?** — There's no, say this, the lust prayer, or say the sinner's prayer. No, you say the Our Father prayer, and then you can ask the Lord, please strengthen me to deal with this lust. That's it. It's not complicated.
 
-**[Matthew 6:7-13](/bible/matthew/6#v7)**  *[[1:28:13](https://www.youtube.com/watch?v=os3ETsYDHog&t=5293s)]*
+**[Matthew 6:7-13](/bible/matthew/6#v7)**  *[[1:29:20](https://www.youtube.com/watch?v=os3ETsYDHog&t=5360s)]*
 
 > <sup>[7](/bible/matthew/6#v7)</sup> But when ye pray, use not vain repetitions, as the heathen do: for they think that they shall be heard for their much speaking.
 
@@ -183,12 +183,12 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - For thine is the kingdom, and the power, and the glory: That's it. There's no disco lights while you praying. That's why he said go into your closet, go to some place quiet. He condemns praying openly to be seen of men.
 
 
-**[Leviticus 15:19](/bible/leviticus/15#v19)**  *[[1:42:56](https://www.youtube.com/watch?v=os3ETsYDHog&t=6176s)]*
+**[Leviticus 15:19](/bible/leviticus/15#v19)**  *[[1:43:12](https://www.youtube.com/watch?v=os3ETsYDHog&t=6192s)]*
 
 > <sup>[19](/bible/leviticus/15#v19)</sup> And if a woman have an issue, and her issue in her flesh be blood, she shall be put apart seven days: and whosoever toucheth her shall be unclean until the even.
 
 
-**[Leviticus 15:1-4](/bible/leviticus/15#v1)**  *[[1:42:56](https://www.youtube.com/watch?v=os3ETsYDHog&t=6176s)]*
+**[Leviticus 15:1-4](/bible/leviticus/15#v1)**  *[[1:43:47](https://www.youtube.com/watch?v=os3ETsYDHog&t=6227s)]*
 
 > <sup>[1](/bible/leviticus/15#v1)</sup> And the Lord spake unto Moses and to Aaron, saying,
 >
@@ -205,14 +205,14 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - Every bed, whereon he lieth that hath the issue, is unclean: Do they search the man to see if he got a cut before they let him in? Because I know men that do construction, they come scratched up every single day. So why nobody ever brings that up? They go straight to the woman's vagina and then start asking her personal questions.
 
 
-**[Leviticus 15:16](/bible/leviticus/15#v16)**  *[[1:45:58](https://www.youtube.com/watch?v=os3ETsYDHog&t=6358s)]*
+**[Leviticus 15:16](/bible/leviticus/15#v16)**  *[[1:46:56](https://www.youtube.com/watch?v=os3ETsYDHog&t=6416s)]*
 
 > <sup>[16](/bible/leviticus/15#v16)</sup> And if any man’s seed of copulation go out from him, then he shall wash all his flesh in water, and be unclean until the even.
 
 - And if any man's seed of copulation go out from him: How come they never asked the man, was you knocking boots? Because you know you can't come in here if he was knocking boots. I'm just forcing y'all to think. Because there's a lot of stuff before you get to the women's menstrual that the Lord said they were strict. If your nose was a certain way, you couldn't come in. If you was a certain height, you couldn't come in.
 
 
-**[Leviticus 21:17-20](/bible/leviticus/21#v17)**  *[[1:47:53](https://www.youtube.com/watch?v=os3ETsYDHog&t=6473s)]*
+**[Leviticus 21:17-20](/bible/leviticus/21#v17)**  *[[1:48:32](https://www.youtube.com/watch?v=os3ETsYDHog&t=6512s)]*
 
 > <sup>[17](/bible/leviticus/21#v17)</sup> Speak unto Aaron, saying, Whosoever he be of thy seed in their generations that hath any blemish, let him not approach to offer the bread of his God.
 
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - hath his stones broken: If you had issues with your testicles, with the family jewels. So how come nobody never brings that stuff up? Immediately they go to the woman in her menstrual and they ban her. That's a Black Hebrew Israelite thing, where they ask the woman personal business about her menstrual cycle and then turn her away.
 
 
-**[Leviticus 15:31](/bible/leviticus/15#v31)**  *[[1:51:42](https://www.youtube.com/watch?v=os3ETsYDHog&t=6702s)]*
+**[Leviticus 15:31](/bible/leviticus/15#v31)**  *[[1:51:53](https://www.youtube.com/watch?v=os3ETsYDHog&t=6713s)]*
 
 > <sup>[31](/bible/leviticus/15#v31)</sup> Thus shall ye separate the children of Israel from their uncleanness; that they die not in their uncleanness, when they defile my tabernacle that is among them.
 
@@ -246,7 +246,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - when they defile my tabernacle: This is not the tabernacle of the Lord. The tabernacle of the Lord had the ark of the covenant in it, and there were special rules when you went where the ark of the covenant was. The rules was for the ark, where the ark of the covenant dwelt. That was a hallowed place, and it was strict rules. Now the temple was destroyed in 70 A.D. That holy place is gone. And that's how these Black Hebrew Israelites are today: they make it difficult for people to come and fellowship and worship.
 
 
-**[2 Chronicles 13:5](/bible/2-chronicles/13#v5)**  *[[1:56:33](https://www.youtube.com/watch?v=os3ETsYDHog&t=6993s)]*
+**[2 Chronicles 13:5](/bible/2-chronicles/13#v5)**  *[[1:56:38](https://www.youtube.com/watch?v=os3ETsYDHog&t=6998s)]*
 
 > <sup>[5](/bible/2-chronicles/13#v5)</sup> Ought ye not to know that the Lord God of Israel gave the kingdom over Israel to David for ever, even to him and to his sons by a covenant of salt?
 
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
     So that's what he's talking about. That's the precept. It was a part of the covenant. I told you I'm not gonna make things up.
 
 
-**[Deuteronomy 26:5](/bible/deuteronomy/26#v5)**  *[[2:01:55](https://www.youtube.com/watch?v=os3ETsYDHog&t=7315s)]*
+**[Deuteronomy 26:5](/bible/deuteronomy/26#v5)**  *[[2:02:21](https://www.youtube.com/watch?v=os3ETsYDHog&t=7341s)]*
 
 > <sup>[5](/bible/deuteronomy/26#v5)</sup> And thou shalt speak and say before the Lord thy God, A Syrian ready to perish was my father, and he went down into Egypt, and sojourned there with a few, and became there a nation, great, mighty, and populous:
 
@@ -266,9 +266,9 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - and became there a nation, great, mighty, and populous: That's all it's saying: because of the land, not because of the identity.
 
 
-*[[2:16:35](https://www.youtube.com/watch?v=os3ETsYDHog&t=8195s)]* **Why is it that only Israelites get salvation?** — Because of the damage that was done to us as a nation. The Bible says it didn't happen to no other nation under the sun, and the world is against us. We need saving.
+*[[2:16:50](https://www.youtube.com/watch?v=os3ETsYDHog&t=8210s)]* **Why is it that only Israelites get salvation?** — Because of the damage that was done to us as a nation. The Bible says it didn't happen to no other nation under the sun, and the world is against us. We need saving.
 
-**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[2:18:42](https://www.youtube.com/watch?v=os3ETsYDHog&t=8322s)]*
+**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[2:18:54](https://www.youtube.com/watch?v=os3ETsYDHog&t=8334s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 
@@ -289,16 +289,16 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - for under the whole heaven hath not been done as hath been done upon Jerusalem: So the way we got punished, no other nation caught all we got. That's why we are the ones that need the salvation. Did God enslave every single nation on the earth and split up their families and put them in cargo slave ships and let their wives get raped, let their daughters get raped for hundreds of years? There's no other nation that happened to. If a black person is asking a question like that, it's either ignorance or hatred for your people.
 
 
-*[[2:23:55](https://www.youtube.com/watch?v=os3ETsYDHog&t=8635s)]* I've been getting a lot of emails about people who are breaking down as they come into this truth, and they feel like things are only getting worse and worse for them. And yes, it is.
+*[[2:24:35](https://www.youtube.com/watch?v=os3ETsYDHog&t=8675s)]* I've been getting a lot of emails about people who are breaking down as they come into this truth, and they feel like things are only getting worse and worse for them. And yes, it is.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[2:25:22](https://www.youtube.com/watch?v=os3ETsYDHog&t=8722s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[2:25:35](https://www.youtube.com/watch?v=os3ETsYDHog&t=8735s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
 - Surely oppression maketh a wise man mad: So it says it makes a wise man mad. When you're wise to the understanding of God and history, it's gonna make you mad. A fool, they don't know nothing, so they'll be like, what's wrong with that? I don't see it. That's all you're gonna get from them. Then if we bring up slavery, people be like, I don't want to talk about that, that's in the past.
 
 
-**[1 Corinthians 16:15](/bible/1-corinthians/16#v15)**  *[[2:26:26](https://www.youtube.com/watch?v=os3ETsYDHog&t=8786s)]*
+**[1 Corinthians 16:15](/bible/1-corinthians/16#v15)**  *[[2:27:42](https://www.youtube.com/watch?v=os3ETsYDHog&t=8862s)]*
 
 > <sup>[15](/bible/1-corinthians/16#v15)</sup> I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and that they have addicted themselves to the ministry of the saints,)
 
@@ -307,9 +307,9 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - they have addicted themselves to the ministry of the saints: What did they do? They have addicted themselves. So you should be like an addict for God's word. There's no such thing as spiritual burnout. You can study seven days a week, 365 days of the year, you're never going to understand the mind of God. I've been studying now for 20 something years and I still don't know everything. My spirit is not burned out. I learn every single week.
 
 
-*[[2:31:41](https://www.youtube.com/watch?v=os3ETsYDHog&t=9101s)]* Let's go into the class. What's the title of the class? It feels like everyone's doing well except me. That's the way it feels like in this truth.
+*[[2:32:42](https://www.youtube.com/watch?v=os3ETsYDHog&t=9162s)]* Let's go into the class. What's the title of the class? It feels like everyone's doing well except me. That's the way it feels like in this truth.
 
-**[Jeremiah 44:1-29](/bible/jeremiah/44#v1)**  *[[2:33:15](https://www.youtube.com/watch?v=os3ETsYDHog&t=9195s)]*
+**[Jeremiah 44:1-29](/bible/jeremiah/44#v1)**  *[[2:33:32](https://www.youtube.com/watch?v=os3ETsYDHog&t=9212s)]*
 
 > <sup>[1](/bible/jeremiah/44#v1)</sup> The word that came to Jeremiah concerning all the Jews which dwell in the land of Egypt, which dwell at Migdol, and at Tahpanhes, and at Noph, and in the country of Pathros, saying,
 >
@@ -486,7 +486,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 - that ye may know that my words shall surely stand against you for evil: So you're not going to live happily ever after where you are. God design it so that you suffer, that you have just enough to survive, but you're not going to live. You're surviving, you're not living. Some of you may have a nice job, you may have a lot of money in the bank, but you don't feel loved. God is not going to let you get comfortable, because God's word have to stand. So all we could do now is fear and prepare, and learn why God is angry with us, and learn how to process these feelings and say, God, what can I do to fix it?
 
 
-**[Jeremiah 45:1-5](/bible/jeremiah/45#v1)**  *[[3:51:40](https://www.youtube.com/watch?v=os3ETsYDHog&t=13900s)]*
+**[Jeremiah 45:1-5](/bible/jeremiah/45#v1)**  *[[3:52:10](https://www.youtube.com/watch?v=os3ETsYDHog&t=13930s)]*
 
 > <sup>[1](/bible/jeremiah/45#v1)</sup> The word that Jeremiah the prophet spake unto Baruch the son of Neriah, when he had written these words in a book at the mouth of Jeremiah, in the fourth year of Jehoiakim the son of Josiah king of Judah, saying,
 >
@@ -519,7 +519,7 @@ tags: ["IUIC in the ClassRoom", "health", "prayer"]
 
 ## In Closing
 
-*[[3:57:36](https://www.youtube.com/watch?v=os3ETsYDHog&t=14256s)]* So the next time you get that feeling on you that everybody's doing good and I'm not, remember what I just showed you. Coming into this walk is for you to have clarity on God. God may never change your situation, but at least you know where you went wrong, and you have hope. The worst thing is to go through life and wonder, why am I living my life this way, and not seeing a light at the end of the tunnel. But when you got people who could take you into the Bible and show you the mind of God and show you where you went wrong and show you how to fix it, that means God loves you, and there's hope. So I want y'all to meditate on this. This is what got me through the week, and it helped me. It just revived me to continue the battle, to continue to fight. I'll see y'all next week. We'll be fasting when I come here next week.
+*[[3:57:38](https://www.youtube.com/watch?v=os3ETsYDHog&t=14258s)]* So the next time you get that feeling on you that everybody's doing good and I'm not, remember what I just showed you. Coming into this walk is for you to have clarity on God. God may never change your situation, but at least you know where you went wrong, and you have hope. The worst thing is to go through life and wonder, why am I living my life this way, and not seeing a light at the end of the tunnel. But when you got people who could take you into the Bible and show you the mind of God and show you where you went wrong and show you how to fix it, that means God loves you, and there's hope. So I want y'all to meditate on this. This is what got me through the week, and it helped me. It just revived me to continue the battle, to continue to fight. I'll see y'all next week. We'll be fasting when I come here next week.
 
 ---
 

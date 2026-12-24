@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "angels", "anger", "faith", "prayer"]
 
 ## Introduction
 
-*[[42:54](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=2574s)]* Now let's pick up where we left off from last week. So last week we were talking about how the spirit of the Lord works. Okay, I want to show y'all something. Give me Second Chronicles chapter 18.
+*[[43:04](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=2584s)]* Now let's pick up where we left off from last week. So last week we were talking about how the spirit of the Lord works. Okay, I want to show y'all something. Give me Second Chronicles chapter 18.
 
 ## Scriptures Opened
 
-**[2 Chronicles 18:1-21](/bible/2-chronicles/18#v1)**  *[[45:59](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=2759s)]*
+**[2 Chronicles 18:1-21](/bible/2-chronicles/18#v1)**  *[[46:59](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=2819s)]*
 
 > <sup>[1](/bible/2-chronicles/18#v1)</sup> Now Jehoshaphat had riches and honour in abundance, and joined affinity with Ahab.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "angels", "anger", "faith", "prayer"]
 - I will go out, and be a lying spirit in the mouth of all his prophets: What kind of spirit? A lying spirit. That spirit exists. The Lord has angels in the heavens that are excellent liars, and they can jump inside men. If you got somebody around you that can't stop lying, there's a demon that God sends so that they can keep that up, and other liars and other weak men repeat it.
 
 
-**[2 Chronicles 18:21-26](/bible/2-chronicles/18#v21)**  *[[1:10:25](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=4225s)]*
+**[2 Chronicles 18:21-26](/bible/2-chronicles/18#v21)**  *[[1:11:08](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=4268s)]*
 
 > <sup>[21](/bible/2-chronicles/18#v21)</sup> And he said, I will go out, and be a lying spirit in the mouth of all his prophets. And the Lord said, Thou shalt entice him, and thou shalt also prevail: go out, and do even so.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "angels", "anger", "faith", "prayer"]
 
 <div class="reading">
 
-Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=4833s)]*
+Reading from The meaning of “expedient”, on screen  *[[1:22:09](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=4929s)]*
 
 > Of an action: expedient is an action convenient and practical although possibly improper or immoral.
 
@@ -138,7 +138,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 </div>
 
 
-**[1 Corinthians 6:12-13](/bible/1-corinthians/6#v12)**  *[[1:22:15](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=4935s)]*
+**[1 Corinthians 6:12-13](/bible/1-corinthians/6#v12)**  *[[1:22:42](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=4962s)]*
 
 > <sup>[12](/bible/1-corinthians/6#v12)</sup> All things are lawful unto me, but all things are not expedient: all things are lawful for me, but I will not be brought under the power of any.
 
@@ -153,9 +153,9 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - Now the body is not for fornication, but for the Lord; and the Lord for the body: So you have to be careful how he spoke to the people, because their conscience and their spiritual level was weak. You may not have fear of the vaccine, but there are people that's not where you are spiritually, so you don't tell them that. So that's why Paul said all things are lawful but not expedient, not appropriate. You cannot just tell people to go and do something like that, even if you believe spiritually God got your back and ain't nothing going to happen. Everybody don't feel the same way. You got to think before you speak.
 
 
-*[[1:29:12](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=5352s)]* Now when you read the rest of the story, they all got killed. Ahab got killed, just as he prophesied. So I use this to show you how the spirit of the Lord works. Don't believe everybody that's talking on YouTube. A lot of them are liars. They said that there were dead bodies as far as the eyes could see. That's what they got for punching Micaiah in the face, and that's what they got for not listening to the prophets of the Lord and listening to liars.
+*[[1:30:24](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=5424s)]* Now when you read the rest of the story, they all got killed. Ahab got killed, just as he prophesied. So I use this to show you how the spirit of the Lord works. Don't believe everybody that's talking on YouTube. A lot of them are liars. They said that there were dead bodies as far as the eyes could see. That's what they got for punching Micaiah in the face, and that's what they got for not listening to the prophets of the Lord and listening to liars.
 
-**[Judges 3:8-9](/bible/judges/3#v8)**  *[[1:34:21](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=5661s)]*
+**[Judges 3:8-9](/bible/judges/3#v8)**  *[[1:34:58](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=5698s)]*
 
 > <sup>[8](/bible/judges/3#v8)</sup> Therefore the anger of the Lord was hot against Israel, and he sold them into the hand of Chushan–rishathaim king of Mesopotamia: and the children of Israel served Chushan–rishathaim eight years.
 
@@ -170,7 +170,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - And when the children of Israel cried unto the Lord, the Lord raised up a deliverer: You gotta understand how the spirit of God works. He put them in captivity for eight years, and then what? All of you should be crying out to the Lord. If you're a leader in Israel, all your videos should be on crying out to the Lord, because the reason why these things are happening is because we sin. The purpose of the prophets is to turn the people to understand how the spirit of God works.
 
 
-**[Luke 18:1-8](/bible/luke/18#v1)**  *[[1:39:03](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=5943s)]*
+**[Luke 18:1-8](/bible/luke/18#v1)**  *[[1:40:16](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=6016s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 
@@ -203,9 +203,9 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - Nevertheless when the Son of man cometh, shall he find faith on the earth: The scary thing is, because you don't understand how the spirit of God works, a lot of you are going to jump ship, when the scriptures say two-thirds of my people shall be cut off and die, and I will bring the third part through the fire. Our faith is being tested right now, because we don't understand how the spirit of God works. That's why he said, when I come, are you brothers and sisters gonna have faith? What condition am I going to find you in?
 
 
-*[[2:00:21](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=7221s)]* Who would have thought 40-something years ago you would be saying now, to hell with Christmas and your damn Christmas tree? That's the power of God, because here we are 40-something years later and we despise Christmas. Go back to when you was little and you love that stuff, and think right now how much you hate it. Now look where we are, because of the Bible and the word of God: rejoicing that Christmas has been destroyed. That's the spirit of God. Y'all never saw that coming.
+*[[2:01:15](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=7275s)]* Who would have thought 40-something years ago you would be saying now, to hell with Christmas and your damn Christmas tree? That's the power of God, because here we are 40-something years later and we despise Christmas. Go back to when you was little and you love that stuff, and think right now how much you hate it. Now look where we are, because of the Bible and the word of God: rejoicing that Christmas has been destroyed. That's the spirit of God. Y'all never saw that coming.
 
-**[Jeremiah 10:1-4](/bible/jeremiah/10#v1)**  *[[2:03:50](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=7430s)]*
+**[Jeremiah 10:1-4](/bible/jeremiah/10#v1)**  *[[2:04:10](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=7450s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 
@@ -226,7 +226,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - They deck it with silver and with gold: That was a big deal to set up that damn Christmas tree. Here you are, you're an Israelite, and you're not even thinking about that stuff no more. So this is a sign that the spirit of God is working with you. That's why we must pray always and don't give up.
 
 
-*[[2:12:11](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=7931s)]* Who would have thought you would put down the Christmas tree and the fat white man with the red costume, and now you're dealing with Hanukkah? All those years you're doing the wrong thing and celebrating the devil, and the spirit of God came on you. Now you're doing God's high holy days. Next time you start to doubt God, you think about that.
+*[[2:12:26](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=7946s)]* Who would have thought you would put down the Christmas tree and the fat white man with the red costume, and now you're dealing with Hanukkah? All those years you're doing the wrong thing and celebrating the devil, and the spirit of God came on you. Now you're doing God's high holy days. Next time you start to doubt God, you think about that.
 
 **[1 Kings 17:1-24](/bible/1-kings/17#v1)**  *[[2:13:16](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=7996s)]*
 
@@ -317,7 +317,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - and that the word of the Lord in thy mouth is truth: You don't never know where the Lord is gonna put you, in what situation, to do what, to help who, when, how. That's how the spirit of God works.
 
 
-**[Luke 4:16-18](/bible/luke/4#v16)**  *[[2:48:05](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=10085s)]*
+**[Luke 4:16-18](/bible/luke/4#v16)**  *[[2:48:58](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=10138s)]*
 
 > <sup>[16](/bible/luke/4#v16)</sup> And he came to Nazareth, where he had been brought up: and, as his custom was, he went into the synagogue on the sabbath day, and stood up for to read.
 
@@ -334,7 +334,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - he hath sent me to heal the brokenhearted: Our people, their hearts been broken by our parents, by our spouse, by our family members. So stop asking for some person on earth to help your broken heart. God sent the prophets to make you have hope in him. That's why he's called your savior, your redeemer, your helper, your lord, your king. The gospel is the good news, and what you're asking for is not what the gospel is saying.
 
 
-**[Matthew 19:28-29](/bible/matthew/19#v28)**  *[[2:52:03](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=10323s)]*
+**[Matthew 19:28-29](/bible/matthew/19#v28)**  *[[2:53:16](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=10396s)]*
 
 > <sup>[28](/bible/matthew/19#v28)</sup> And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.
 
@@ -351,7 +351,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - shall receive an hundredfold, and shall inherit everlasting life: You gotta believe your God gonna hit you up with a hundred times better than what you forsook. And on top of that, you're gonna live forever. Could you imagine a life where you wake up and the people around you love you every day? A lot of you, you don't want to forsake anything. You want to be like Lot's wife. That's why Christ said to remember her.
 
 
-**[Luke 17:24-32](/bible/luke/17#v24)**  *[[3:00:00](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=10800s)]*
+**[Luke 17:24-32](/bible/luke/17#v24)**  *[[3:01:20](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=10880s)]*
 
 > <sup>[24](/bible/luke/17#v24)</sup> For as the lightning, that lighteneth out of the one part under heaven, shineth unto the other part under heaven; so shall also the Son of man be in his day.
 
@@ -386,7 +386,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 - Remember Lot's wife: Why did Christ say to remember Lot's wife? Because a lot of you have that spirit. You don't understand how the spirit of God works, and you don't believe that there is a God so angry he's gonna bring this level of destruction. She was told destruction was coming to where she lived, and don't look back. There's gonna come a time where all the money in your pocket is going to be worthless, and people are gonna freak out. They're gonna run back into their houses to get the stash, and it's gonna be for nothing.
 
 
-**[Sirach 12:1-5](/bible/sirach/12#v1)**  *[[3:31:30](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=12690s)]*
+**[Sirach 12:1-5](/bible/sirach/12#v1)**  *[[3:01:20](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=10880s)]*
 
 > <sup>[1](/bible/sirach/12#v1)</sup> When thou wilt do good, know to whom thou doest it; so shalt thou be thanked for thy benefits.
 
@@ -433,7 +433,7 @@ Reading from The meaning of “expedient”, on screen  *[[1:20:33](https://www.
 
 ## In Closing
 
-*[[3:14:44](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=11684s)]* And again, understand how the spirit of God works. Don't just read the Bible the way you've normally been reading it. Read the Bible from that place of pain and neglect and hurt that you're in, and try to wrap your mind around what God is saying spiritually, to pull out of it, to heal you. All I can do is exhort you and let you know that yes, there's a God whose spirit we don't understand, who wants good for you. God is working with you. So you got to see his spirit moving, and don't give up. We all gotta get prayed up to stay up, or else you're gonna fall. I'm not going to come here and tell you everything's going to be all right. My fast is to strengthen me so that I can keep exhorting you each week to make it through, until God comes and fixes everything for us.
+*[[3:15:22](https://www.youtube.com/watch?v=ezBcD3vCvgI&t=11722s)]* And again, understand how the spirit of God works. Don't just read the Bible the way you've normally been reading it. Read the Bible from that place of pain and neglect and hurt that you're in, and try to wrap your mind around what God is saying spiritually, to pull out of it, to heal you. All I can do is exhort you and let you know that yes, there's a God whose spirit we don't understand, who wants good for you. God is working with you. So you got to see his spirit moving, and don't give up. We all gotta get prayed up to stay up, or else you're gonna fall. I'm not going to come here and tell you everything's going to be all right. My fast is to strengthen me so that I can keep exhorting you each week to make it through, until God comes and fixes everything for us.
 
 ---
 

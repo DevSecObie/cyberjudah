@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 
 ## Introduction
 
-*[[10:08](https://www.youtube.com/watch?v=PCaC1bom4x8&t=608s)]* He had a part two on the fall of Lucifer, which is Babylon, which is America, ready to go, but the spirit took him somewhere else: marriage, and the signs of a good wife. He deals first with the sins our people are falling into, fornication above all, and with what makes a marriage honorable or dishonorable from the day it is made; then he lays out what a good wife is, because in order for the nation of Israel to be strong the family has to be strong.
+*[[11:10](https://www.youtube.com/watch?v=PCaC1bom4x8&t=670s)]* He had a part two on the fall of Lucifer, which is Babylon, which is America, ready to go, but the spirit took him somewhere else: marriage, and the signs of a good wife. He deals first with the sins our people are falling into, fornication above all, and with what makes a marriage honorable or dishonorable from the day it is made; then he lays out what a good wife is, because in order for the nation of Israel to be strong the family has to be strong.
 
 ## Scriptures Opened
 
@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 
 *[[13:08](https://www.youtube.com/watch?v=PCaC1bom4x8&t=788s)]* **In The News: A nurse explaining that the administration wants the Department of Education to declassify nursing as a professional degree, which cuts the funding our sisters use to get into it** — This one is for the independent women. Nursing is the career that pulled our sisters up out of poverty, and it is the one they say I don't need no man, I'm a nurse, I'm making my own money with. It is being taken away, and it goes for occupational therapy and speech therapy too. When we tell you oppression is coming, some of you are not paying attention.
 
-**[Isaiah 32:9-10](/bible/isaiah/32#v9)**  *[[16:21](https://www.youtube.com/watch?v=PCaC1bom4x8&t=981s)]*
+**[Isaiah 32:9-10](/bible/isaiah/32#v9)**  *[[16:22](https://www.youtube.com/watch?v=PCaC1bom4x8&t=982s)]*
 
 > <sup>[9](/bible/isaiah/32#v9)</sup> Rise up, ye women that are at ease; hear my voice, ye careless daughters; give ear unto my speech.
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Those of you in the midst of fornication, adultery and gossip: we know you are here and we know what you are dealing with. What you have to do is come to us for help, confess your faults, and let us help you and pray for you.
 
 
-**[Psalms 37:23-24](/bible/psalms/37#v23)**  *[[21:54](https://www.youtube.com/watch?v=PCaC1bom4x8&t=1314s)]*
+**[Psalms 37:23-24](/bible/psalms/37#v23)**  *[[21:46](https://www.youtube.com/watch?v=PCaC1bom4x8&t=1306s)]*
 
 > <sup>[23](/bible/psalms/37#v23)</sup> The steps of a good man are ordered by the Lord: and he delighteth in his way.
 >
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
     The brothers who are spiritual are the ones who restore him, in the spirit of meekness. Acknowledge the wrong you did and we assign somebody to you; acknowledge nothing and nobody is talking to you, you can stay out there.
 
 
-**[Jude 1:24](/bible/jude/1#v24)**  *[[26:55](https://www.youtube.com/watch?v=PCaC1bom4x8&t=1615s)]*
+**[Jude 1:24](/bible/jude/1#v24)**  *[[27:34](https://www.youtube.com/watch?v=PCaC1bom4x8&t=1654s)]*
 
 > <sup>[24](/bible/jude/1#v24)</sup> Now unto him that is able to keep you from falling, and to present you faultless before the presence of his glory with exceeding joy,
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - If you are going off, he is going to whip your behind and bring you back in line.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[28:41](https://www.youtube.com/watch?v=PCaC1bom4x8&t=1721s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[29:32](https://www.youtube.com/watch?v=PCaC1bom4x8&t=1772s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
     To be just is to do that which is lawful and right. A precept the Bishop gave him that he had not heard used in years.
 
 
-**[Psalms 12:6-7](/bible/psalms/12#v6)**  *[[34:39](https://www.youtube.com/watch?v=PCaC1bom4x8&t=2079s)]*
+**[Psalms 12:6-7](/bible/psalms/12#v6)**  *[[35:24](https://www.youtube.com/watch?v=PCaC1bom4x8&t=2124s)]*
 
 > <sup>[6](/bible/psalms/12#v6)</sup> The words of the Lord are pure words: as silver tried in a furnace of earth, purified seven times.
 >
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Fall and get back up and the Lord preserves you from this generation for ever.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[40:01](https://www.youtube.com/watch?v=PCaC1bom4x8&t=2401s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[40:53](https://www.youtube.com/watch?v=PCaC1bom4x8&t=2453s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -148,7 +148,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
     The elders over the congregations, the captains and the leaders, are fathers. That is why their blessing on a union carries the same weight as the biological father's.
 
 
-**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[44:15](https://www.youtube.com/watch?v=PCaC1bom4x8&t=2655s)]*
+**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[44:37](https://www.youtube.com/watch?v=PCaC1bom4x8&t=2677s)]*
 
 > <sup>[16](/bible/exodus/22#v16)</sup> And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife.
 >
@@ -165,7 +165,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - It has been happening in IUIC. Brothers have gone behind fathers' backs and behind the leaders of the school and dealt with their daughters, DMing each other and linking up and having sex on the low, thinking we do not know. The Lord always reveals you. If you like each other, go to the father, go to the elders and get married; if your stuff is in order and you can take care of her, we are not holding her back from you.
 
 
-**[Genesis 34:1-4](/bible/genesis/34#v1)**  *[[52:57](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3177s)]*
+**[Genesis 34:1-4](/bible/genesis/34#v1)**  *[[53:32](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3212s)]*
 
 > <sup>[1](/bible/genesis/34#v1)</sup> And Dinah the daughter of Leah, which she bare unto Jacob, went out to see the daughters of the land.
 >
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - If it had been rape he would not have loved her. He loved her, and then he went to his own father to get her for his wife. He never went to Jacob.
 
 
-**[Genesis 34:27-29](/bible/genesis/34#v27)**  *[[55:46](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3346s)]*
+**[Genesis 34:27-29](/bible/genesis/34#v27)**  *[[55:56](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3356s)]*
 
 > <sup>[27](/bible/genesis/34#v27)</sup> The sons of Jacob came upon the slain, and spoiled the city, because they had defiled their sister.
 >
@@ -197,7 +197,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Imagine how hurt Jacob and his sons felt when they found out Dinah went and gave it up to this heathen, the way some of you sisters are doing, secretly sexing.
 
 
-**[Genesis 34:30-31](/bible/genesis/34#v30)**  *[[56:43](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3403s)]*
+**[Genesis 34:30-31](/bible/genesis/34#v30)**  *[[56:57](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3417s)]*
 
 > <sup>[30](/bible/genesis/34#v30)</sup> And Jacob said to Simeon and Levi, Ye have troubled me to make me to stink among the inhabitants of the land, among the Canaanites and the Perizzites: and I being few in number, they shall gather themselves together against me, and slay me; and I shall be destroyed, I and my house.
 >
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - I bet he told you he was going to marry you afterwards. It has been four, five years of secretly having sex and he never came to anyone, and now he is looking at another sister. Do not think every brother in IUIC is right; some of them will treat you as a hoe.
 
 
-**[Sirach 9:1](/bible/sirach/9#v1)**  *[[1:00:17](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3617s)]*
+**[Sirach 9:1](/bible/sirach/9#v1)**  *[[1:01:13](https://www.youtube.com/watch?v=PCaC1bom4x8&t=3673s)]*
 
 > <sup>[1](/bible/sirach/9#v1)</sup> Be not jealous over the wife of thy bosom, and teach her not an evil lesson against thyself.
 
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Those of you who did backdoor marriages: when you go through your problems do not come to me, and officers, do not waste your time on them. Unless they really go to the Lord and ask forgiveness, that marriage is a disaster, chaos and disrespect right through it. Go to the Lord, go to the fathers, repent and ask them to bless the union; that is the only way to fix it.
 
 
-**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[1:14:29](https://www.youtube.com/watch?v=PCaC1bom4x8&t=4469s)]*
+**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[1:14:49](https://www.youtube.com/watch?v=PCaC1bom4x8&t=4489s)]*
 
 > <sup>[5](/bible/1-corinthians/7#v5)</sup> Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - An honorable sister makes sure he gets some even when she is angry, and makes sure she likes it when she gives it to him.
 
 
-**[1 Peter 3:7-12](/bible/1-peter/3#v7)**  *[[1:19:07](https://www.youtube.com/watch?v=PCaC1bom4x8&t=4747s)]*
+**[1 Peter 3:7-12](/bible/1-peter/3#v7)**  *[[1:19:13](https://www.youtube.com/watch?v=PCaC1bom4x8&t=4753s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 >
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - The eyes of the Lord are over the righteous and his ears are open to their prayers, but his face is against them that do evil. Deal evil with your spouse and the Lord's face is against you.
 
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[1:26:47](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5207s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[1:27:06](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5226s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - God's answer to a man alone was not company, it was a help meet. Sisters, you were created as a companion to help us. That is what you were created for.
 
 
-**[Genesis 2:20-23](/bible/genesis/2#v20)**  *[[1:28:45](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5325s)]*
+**[Genesis 2:20-23](/bible/genesis/2#v20)**  *[[1:28:50](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5330s)]*
 
 > <sup>[20](/bible/genesis/2#v20)</sup> And Adam gave names to all cattle, and to the fowl of the air, and to every beast of the field; but for Adam there was not found an help meet for him.
 >
@@ -318,7 +318,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - You get a wife and your work is to teach her how to be godly, correct her when she goes off, and build her up to be just like you. She is a help; her job is to help you and serve you.
 
 
-**[Ephesians 5:22-23](/bible/ephesians/5#v22)**  *[[1:34:08](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5648s)]*
+**[Ephesians 5:22-23](/bible/ephesians/5#v22)**  *[[1:34:35](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5675s)]*
 
 > <sup>[22](/bible/ephesians/5#v22)</sup> Wives, submit yourselves unto your own husbands, as unto the Lord.
 >
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - A lot of sisters hear that and say, I am not serving no man, I am not a slave. Some of you are going to be angry at this class and walking out the door right now.
 
 
-**[1 Corinthians 11:2-3](/bible/1-corinthians/11#v2)**  *[[1:36:04](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5764s)]*
+**[1 Corinthians 11:2-3](/bible/1-corinthians/11#v2)**  *[[1:36:19](https://www.youtube.com/watch?v=PCaC1bom4x8&t=5779s)]*
 
 > <sup>[2](/bible/1-corinthians/11#v2)</sup> Now I praise you, brethren, that ye remember me in all things, and keep the ordinances, as I delivered them to you.
 >
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
     The flock of my pasture are men. It was men doing the sacrifice and lighting the incense and doing the service of God in the temple, never women. The service a woman does is to the man, and the man serves God. It is our job to present you holy before our Lord.
 
 
-**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[1:41:11](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6071s)]*
+**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[1:41:25](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6085s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - When we as men go against our order and do not serve our Lord with joyfulness, our women disrespect us and go against us too.
 
 
-**[Wisdom of Solomon 14:24-27](/bible/wisdom-of-solomon/14#v24)**  *[[1:44:05](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6245s)]*
+**[Wisdom of Solomon 14:24-27](/bible/wisdom-of-solomon/14#v24)**  *[[1:44:23](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6263s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/14#v24)</sup> They kept neither lives nor marriages any longer undefiled: but either one slew another traitorously, or grieved him by adultery.
 >
@@ -390,7 +390,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - That is the order and the structure: when we as men go against our Lord and do not serve him, our women turn against us.
 
 
-**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:45:51](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6351s)]*
+**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:46:42](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6402s)]*
 
 > <sup>[10](/bible/nehemiah/8#v10)</sup> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength.
 
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Sex should not be burdensome or a chore. Brothers, any time your woman is acting like it is a chore, something is not right. And if your man wants you all the time, that means he is attracted to you and the bond is there; if he does not, something is wrong and you had better examine it.
 
 
-**[Judith 12:14](/bible/judith/12#v14)**  *[[1:52:50](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6770s)]*
+**[Judith 12:14](/bible/judith/12#v14)**  *[[1:53:30](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6810s)]*
 
 > <sup>[14](/bible/judith/12#v14)</sup> Then said Judith unto him, Who am I now, that I should gainsay my lord? surely whatsoever pleaseth him I will do speedily, and it shall be my joy unto the day of my death.
 
@@ -416,7 +416,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - That is the way women thought back then. Their job was to serve their husbands, and that is what it means that Eve was a help meet.
 
 
-**[1 Timothy 2:11-15](/bible/1-timothy/2#v11)**  *[[1:55:28](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6928s)]*
+**[1 Timothy 2:11-15](/bible/1-timothy/2#v11)**  *[[1:55:31](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6931s)]*
 
 > <sup>[11](/bible/1-timothy/2#v11)</sup> Let the woman learn in silence with all subjection.
 >
@@ -437,7 +437,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - She shall be saved in childbearing does not mean she sits down and pops out babies and that is her salvation. It means being a good wife, serving her lord, guiding the house.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:56:19](https://www.youtube.com/watch?v=PCaC1bom4x8&t=6979s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:56:49](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7009s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -448,7 +448,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Serving your lord, honouring your lord, guiding the house, that is what it is going into. That is how she is going to be saved.
 
 
-**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[1:57:11](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7031s)]*
+**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[1:57:59](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7079s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 
@@ -461,7 +461,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Give none occasion to the adversary to speak reproachfully. This is the good way God says a woman should be.
 
 
-**[Proverbs 31:10-17](/bible/proverbs/31#v10)**  *[[1:58:59](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7139s)]*
+**[Proverbs 31:10-17](/bible/proverbs/31#v10)**  *[[1:59:43](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7183s)]*
 
 > <sup>[10](/bible/proverbs/31#v10)</sup> Who can find a virtuous woman? for her price is far above rubies.
 >
@@ -492,7 +492,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - She considers a field and buys it. She is the sister who can come to you and say, my lord, look at this field, I think we should get it.
 
 
-**[Proverbs 31:26-29](/bible/proverbs/31#v26)**  *[[2:01:26](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7286s)]*
+**[Proverbs 31:26-29](/bible/proverbs/31#v26)**  *[[2:01:53](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7313s)]*
 
 > <sup>[26](/bible/proverbs/31#v26)</sup> She openeth her mouth with wisdom; and in her tongue is the law of kindness.
 >
@@ -511,7 +511,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Many daughters have done virtuously, but thou excellest them all. This is the virtuous woman, and this is her serving her lord.
 
 
-**[Ephesians 5:33](/bible/ephesians/5#v33)**  *[[2:03:18](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7398s)]*
+**[Ephesians 5:33](/bible/ephesians/5#v33)**  *[[2:04:51](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7491s)]*
 
 > <sup>[33](/bible/ephesians/5#v33)</sup> Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband.
 
@@ -524,7 +524,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - Brothers, do not allow your woman to disrespect you. You have to correct that. A woman who has deep respect for you, that is a good wife.
 
 
-**[Judith 10:3](/bible/judith/10#v3)**  *[[2:05:59](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7559s)]*
+**[Judith 10:3](/bible/judith/10#v3)**  *[[2:07:39](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7659s)]*
 
 > <sup>[3](/bible/judith/10#v3)</sup> And pulled off the sackcloth which she had on, and put off the garments of her widowhood, and washed her body all over with water, and anointed herself with precious ointment, and braided the hair of her head, and put on a tire upon it, and put on her garments of gladness, wherewith she was clad during the life of Manasses her husband.
 
@@ -539,7 +539,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - You know how sisters stand over you waiting for you to taste the food, just watching you eat for you to say it is good? That is a sign her desire is unto you. So is wanting you: if your woman does not want to have sex with you, her desire is not unto you.
 
 
-**[Genesis 3:13](/bible/genesis/3#v13)**  *[[2:10:06](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7806s)]*
+**[Genesis 3:13](/bible/genesis/3#v13)**  *[[2:10:32](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7832s)]*
 
 > <sup>[13](/bible/genesis/3#v13)</sup> And the Lord God said unto the woman, What is this that thou hast done? And the woman said, The serpent beguiled me, and I did eat.
 
@@ -550,7 +550,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mercy", "sexual-purity", "wo
 - It is the same thing with sisters today. You do something wrong and you never say I was wrong, I should not have done this. You blame your husband: it is because you said this to me, that is why I did that. Just take accountability for what you did.
 
 
-**[Sirach 26:13-17](/bible/sirach/26#v13)**  *[[2:11:08](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7868s)]*
+**[Sirach 26:13-17](/bible/sirach/26#v13)**  *[[2:11:45](https://www.youtube.com/watch?v=PCaC1bom4x8&t=7905s)]*
 
 - The grace of a wife delights her husband, and her discretion will fatten his bones. You sisters who have grace and mercy, it delights your husband.
 

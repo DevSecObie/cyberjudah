@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath"]
 
 ## Introduction
 
-*[[7:28](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=448s)]* Shalom family. Once again another day, another blessed day from the Lord. This whole week been struggled, but we're here now, we're in a building now. So what we're going to do while we're here: we're going to bring out the scriptures, we're going to bring out the healing. Is up to you if you're going to take heed to it.
+*[[8:02](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=482s)]* Shalom family. Once again another day, another blessed day from the Lord. This whole week been struggled, but we're here now, we're in a building now. So what we're going to do while we're here: we're going to bring out the scriptures, we're going to bring out the healing. Is up to you if you're going to take heed to it.
 
 ## Scriptures Opened
 
@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath"]
 
 <div class="reading">
 
-Reading from The definition of afraid (on screen)  *[[10:06](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=606s)]*
+Reading from The definition of afraid (on screen)  *[[8:35](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=515s)]*
 
 > Afraid: feeling fear or anxiety; frightened.
 >
@@ -36,7 +36,7 @@ Reading from The definition of afraid (on screen)  *[[10:06](https://www.youtube
 </div>
 
 
-**[2 Esdras 16:75](/bible/2-esdras/16#v75)**  *[[11:02](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=662s)]*
+**[2 Esdras 16:75](/bible/2-esdras/16#v75)**  *[[9:59](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=599s)]*
 
 > <sup>[75](/bible/2-esdras/16#v75)</sup> Be ye not afraid, neither doubt; for God is your guide,
 
@@ -49,7 +49,7 @@ Reading from The definition of afraid (on screen)  *[[10:06](https://www.youtube
 
 <div class="reading">
 
-Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=752s)]*
+Reading from The definition of doubt (on screen)  *[[13:08](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=788s)]*
 
 > Doubt: a feeling of uncertainty or lack of conviction.
 >
@@ -85,9 +85,9 @@ Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.
 - Woe be unto them that are bound with their sins: Because you're going to be in a spirit of confusion. "I'm confused, I'm confused." Now "Why I left IUIC," brother, and you have to say it's going to be on YouTube: "Why I left IUIC." Because you're confused, that's why. "Why I left IUIC," because you're in a confused state.
 
 
-*[[19:42](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1182s)]* "Why I left IUIC": that's the title you're going to put in your foolishness. "Why I left IUIC." No brother, you didn't left IUIC. God reject your foolishness.
+*[[19:48](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1188s)]* "Why I left IUIC": that's the title you're going to put in your foolishness. "Why I left IUIC." No brother, you didn't left IUIC. God reject your foolishness.
 
-**[Hebrews 10:23-25](/bible/hebrews/10#v23)**  *[[19:42](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1182s)]*
+**[Hebrews 10:23-25](/bible/hebrews/10#v23)**  *[[20:19](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1219s)]*
 
 > <sup>[23](/bible/hebrews/10#v23)</sup> Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)
 
@@ -116,7 +116,7 @@ Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.
 - and so much the more, as ye see the day approaching: So much more you must exhort one another, because the days is coming, might creep upon us, man. But we're gonna pay attention as we exhort one another, then we're gonna reveal the time we're in. That's what these classes is all about, family: us revealing the time we in, what we must do in the last day. You cannot move in your emotion and your feeling, or moving of your opinions, all of your ideas, of your perception of life, what you think your life should be. There's only one way: fear God, keep his commandments.
 
 
-**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[28:19](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1699s)]*
+**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[28:56](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1736s)]*
 
 > <sup>[76](/bible/2-esdras/16#v76)</sup> And the guide of them who keep my commandments and precepts, saith the Lord God: let not your sins weigh you down, and let not your iniquities lift up themselves.
 
@@ -125,7 +125,7 @@ Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.
 - and let not your iniquities lift up themselves: Because that's what you do. Are you too prideful to return? "Nah, nah, I'm not a part of IUIC no more." Brother, who bring you to IUIC? We did not call you. God call you. We did not call you. All we did is the work. We just prophesied. God guides you to us.
 
 
-**[John 18:9](/bible/john/18#v9)**  *[[29:58](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1798s)]*
+**[John 18:9](/bible/john/18#v9)**  *[[31:06](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=1866s)]*
 
 > <sup>[9](/bible/john/18#v9)</sup> That the saying might be fulfilled, which he spake, Of them which thou gavest me have I lost none.
 
@@ -134,7 +134,7 @@ Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.
 - Because some brother, some sisters thinking that when they left IUIC they do us harm. As a matter of fact, that same seat you left, it's two people waiting to get the seat. You ain't going to stop us, brother. You trying to put fear on us, you're not going to stop us, brother. Fear is gas for us. So fear ain't gonna stop us. Fear gonna stop you from moving, but fear is gas for us, man. We're gonna do the work out of fear, man. We always gonna be in the front line. Just leave us the hell alone. Let us do the work of the Lord. That's all, man. Go build your own thing, do your own thing.
 
 
-**[John 17:6-7](/bible/john/17#v6)**  *[[33:29](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2009s)]*
+**[John 17:6-7](/bible/john/17#v6)**  *[[33:59](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2039s)]*
 
 > <sup>[6](/bible/john/17#v6)</sup> I have manifested thy name unto the men which thou gavest me out of the world: thine they were, and thou gavest them me; and they have kept thy word.
 
@@ -151,7 +151,7 @@ Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.
 - You got your own personal sin you dealing with. Deal with that. Focus on that. Let us do our works. We got works to do.
 
 
-**[2 Esdras 16:66-67](/bible/2-esdras/16#v66)**  *[[36:45](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2205s)]*
+**[2 Esdras 16:66-67](/bible/2-esdras/16#v66)**  *[[37:29](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2249s)]*
 
 > <sup>[66](/bible/2-esdras/16#v66)</sup> What will ye do? or how will ye hide your sins before God and his angels?
 
@@ -178,7 +178,7 @@ Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.
 - Fear God, man. Let God deliver you from all your sin. But when you bound with your sin, there is no deliverance for you.
 
 
-**[Genesis 15:1](/bible/genesis/15#v1)**  *[[47:28](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2848s)]*
+**[Genesis 15:1](/bible/genesis/15#v1)**  *[[48:13](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2893s)]*
 
 > <sup>[1](/bible/genesis/15#v1)</sup> After these things the word of the Lord came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward.
 
@@ -187,7 +187,7 @@ Reading from The definition of doubt (on screen)  *[[12:32](https://www.youtube.
 
 <div class="reading">
 
-Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2901s)]*
+Reading from The definition of shield (on screen)  *[[49:10](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=2950s)]*
 
 > Shield: a person or thing providing protection.
 
@@ -200,7 +200,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 </div>
 
 
-**[Genesis 15:2-5](/bible/genesis/15#v2)**  *[[51:01](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3061s)]*
+**[Genesis 15:2-5](/bible/genesis/15#v2)**  *[[51:26](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3086s)]*
 
 > <sup>[2](/bible/genesis/15#v2)</sup> And Abram said, Lord God, what wilt thou give me, seeing I go childless, and the steward of my house is this Eliezer of Damascus?
 
@@ -242,7 +242,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 
 *[[58:06](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3486s)]* So for us to serve these nations, we have to serve their god. Same thing we did in America. It's the same thing, brothers: we was given to the hands of the Egyptian to serve their gods. Because when you're looking at Moses, right, he was learned under the philosophy of the Egyptians. He learned about a lot of gods in Egypt. But that's what the Lord tell Moses: "Yo, take your shoes off. Don't come with their philosophy up in the mountains. You have to come with a clear mind, Moses. Whatever you thought you know in the Egyptian philosophy, you have to come with a clear mind. Take the shoes off."
 
-**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[58:52](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3532s)]*
+**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[58:56](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3536s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -251,7 +251,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - for the abundance of all things: When you decide to serve God, he promised you he gonna give you everything. The Egyptian was use you, all type of hard bondage, right? But if you serve me, I will give you everything. Think about it: everything he created. The Egyptian was not giving us everything of knowledge, everything of good. We was hard bondage. That's why he delivered us out of the hand of the Egyptian.
 
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[1:00:23](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3623s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[1:01:18](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3678s)]*
 
 - No, you serving the damn devil, serving the white man as god. That's what you're doing.
 
@@ -268,7 +268,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - but with the flesh the law of sin: You have to serve God's laws inside that mind, and you don't find yourself serving sin, because that's what we was doing in Egyptians philosophy: was serving sin. Now you know you Israel. Now in America, what you was doing before that, you were serving sin. You was in your sin. So Christ light his light on you. Now you're sitting up in here, learn all over again. Get rid of the American philosophy. Get rid of the mindset of how the white men say a black woman supposed to act, what America say how a black man supposed to act. Today we are somebody. We made better than white folks. We made better than every nation in the planet earth. Then we are the children of the Most High. So you better clap your hand for this.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:05:16](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3916s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:06:04](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=3964s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -281,16 +281,16 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - that ye may prove what is that good: After you have a clear mind, that you may prove. You may prove what is that good with a clear mind.
 
 
-**[Romans 7:12](/bible/romans/7#v12)**  *[[1:06:53](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4013s)]*
+**[Romans 7:12](/bible/romans/7#v12)**  *[[1:07:41](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4061s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
 - Wherefore the law is holy, and the commandment holy, and just, and good: With a clear mind, the law is holy, the commandment is holy. You can only know that by a clear mind. Your mind have to be clear, so you have to upload these things days and night to get rid of the garbage that is in your mind. You must remove these things from your mind.
 
 
-*[[1:08:35](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4115s)]* What is good, what is acceptable, and the perfect will of God. You have to see what is acceptable in the eyes of God. Do God give you Christmas? Do God give you Thanksgiving? Do God give you these demonic holidays? No. Now you're gonna know what is acceptable in the will of God. We must know what acceptable is in the eyes of God.
+*[[1:08:43](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4123s)]* What is good, what is acceptable, and the perfect will of God. You have to see what is acceptable in the eyes of God. Do God give you Christmas? Do God give you Thanksgiving? Do God give you these demonic holidays? No. Now you're gonna know what is acceptable in the will of God. We must know what acceptable is in the eyes of God.
 
-**[Romans 2:18](/bible/romans/2#v18)**  *[[1:08:35](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4115s)]*
+**[Romans 2:18](/bible/romans/2#v18)**  *[[1:09:17](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4157s)]*
 
 > <sup>[18](/bible/romans/2#v18)</sup> And knowest his will, and approvest the things that are more excellent, being instructed out of the law;
 
@@ -299,7 +299,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - being instructed out of the law: You see where your instruction is going to come from? Your instruction gonna come from where? Out of the law. That's when you serve God: when your instructions come from the law.
 
 
-**[Leviticus 23:1-3](/bible/leviticus/23#v1)**  *[[1:09:28](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4168s)]*
+**[Leviticus 23:1-3](/bible/leviticus/23#v1)**  *[[1:10:11](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4211s)]*
 
 > <sup>[1](/bible/leviticus/23#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -316,14 +316,14 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - an holy convocation: It's a Sabbath day, then you're gonna gather in a holy convocation. That's where you at right now: holy congregation, gathering. So according to the Bible, we take the instruction from what man or what God said? Who told me that? The white man told me that. That enemy, they're called white people.
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:12:46](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4366s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:13:16](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4396s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
 - and their fear toward me is taught by the precept of men: That's why the scripture says your fear toward me is taught by the precept of men.
 
 
-**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[1:14:29](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4469s)]*
+**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[1:15:13](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4513s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -338,9 +338,9 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - Woe to the rebellious children: That's why God said we are rebellion children, man. Because you have a rebellion spirit on you: "Yo, I open my own group, man. I'm gonna speak my own gospel."
 
 
-*[[1:20:17](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4817s)]* So we have to start loving one another when we decide to apply these commandments and these precepts into our life: Leviticus 19:17 and Matthew 18. You see how easy it is? Matthew 18. But you have to come in a humble spirit. Because everybody make mistake at the end of the day, but if you see your mistake, you know you was off, you know you was wrong, repent and come back.
+*[[1:20:19](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4819s)]* So we have to start loving one another when we decide to apply these commandments and these precepts into our life: Leviticus 19:17 and Matthew 18. You see how easy it is? Matthew 18. But you have to come in a humble spirit. Because everybody make mistake at the end of the day, but if you see your mistake, you know you was off, you know you was wrong, repent and come back.
 
-**[Isaiah 62:6](/bible/isaiah/62#v6)**  *[[1:21:56](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4916s)]*
+**[Isaiah 62:6](/bible/isaiah/62#v6)**  *[[1:22:23](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=4943s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 
@@ -349,7 +349,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - which shall never hold their peace day nor night: Everything is in the Bible, man. Any time you open any media outlet, you're going to see IUIC pushing the truth. That's why we're about pushing the truth. We prophesied days and night and tell you what is coming in this earth, then what is coming for you if you don't repent and get your mind right. We prophesy these things. Why are you mad at us?
 
 
-**[Sirach 28:1](/bible/sirach/28#v1)**  *[[1:24:30](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5070s)]*
+**[Sirach 28:1](/bible/sirach/28#v1)**  *[[1:24:52](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5092s)]*
 
 > <sup>[1](/bible/sirach/28#v1)</sup> He that revengeth shall find vengeance from the Lord, and he will surely keep his sins in remembrance.
 
@@ -362,9 +362,9 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - IUIC is prophesied days and nights. We don't stop, we won't stop. We cannot stop. You're not going to put no fear on us, man. Fear cannot stop this gospel, man. The gospel we teach here in America, fear will not stop it, man.
 
 
-*[[1:30:56](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5456s)]* Now afternoon, drink your tea. At night time before you go to sleep, drink your tea, because these things in the air, you breathe, you don't even know, man. It's time for you to have common sense. Burn the fat, man. Go around the corner, walk, do a walk around your neighborhood, for God's sake. At least walk two block. Come on, sister, you ain't gonna kill nobody walking two blocks. Because God got my back, so I don't fear no man.
+*[[1:31:03](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5463s)]* Now afternoon, drink your tea. At night time before you go to sleep, drink your tea, because these things in the air, you breathe, you don't even know, man. It's time for you to have common sense. Burn the fat, man. Go around the corner, walk, do a walk around your neighborhood, for God's sake. At least walk two block. Come on, sister, you ain't gonna kill nobody walking two blocks. Because God got my back, so I don't fear no man.
 
-**[Genesis 26:24](/bible/genesis/26#v24)**  *[[1:32:21](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5541s)]*
+**[Genesis 26:24](/bible/genesis/26#v24)**  *[[1:32:42](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5562s)]*
 
 > <sup>[24](/bible/genesis/26#v24)</sup> And the Lord appeared unto him the same night, and said, I am the God of Abraham thy father: fear not, for I am with thee, and will bless thee, and multiply thy seed for my servant Abraham’s sake.
 
@@ -373,7 +373,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - and will bless thee, and multiply thy seed for my servant Abraham: For your father's sake, I'm gonna bless your children.
 
 
-**[Genesis 26:14-16](/bible/genesis/26#v14)**  *[[1:33:14](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5594s)]*
+**[Genesis 26:14-16](/bible/genesis/26#v14)**  *[[1:33:40](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5620s)]*
 
 > <sup>[14](/bible/genesis/26#v14)</sup> For he had possession of flocks, and possession of herds, and great store of servants: and the Philistines envied him.
 
@@ -388,14 +388,14 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - Go from us; for thou art much mightier than we: That sounds like what our adversary and our enemy, white folks: same thing. We come here in Oklahoma, we're trying to build, we're trying to live. We don't even bother nobody. We had doctors, we had lawyers. So we opened our own little village, our own little thing. We don't bother the white people. Because he know that if he leave us alone, we're able to show the increase of our knowledge and wisdom. He cannot stop us. So that's why he dropped the guns in our black community, that's why he dropped the drugs.
 
 
-**[Genesis 26:29](/bible/genesis/26#v29)**  *[[1:36:22](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5782s)]*
+**[Genesis 26:29](/bible/genesis/26#v29)**  *[[1:36:39](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5799s)]*
 
 > <sup>[29](/bible/genesis/26#v29)</sup> That thou wilt do us no hurt, as we have not touched thee, and as we have done unto thee nothing but good, and have sent thee away in peace: thou art now the blessed of the Lord.
 
 - thou art now the blessed of the Lord: They acknowledge them the blessed. Isaac is the blessed of the Lord. They acknowledge that thing, man. Every nation gonna acknowledge that, man: when you keep the commandment, those are the blessed of the Lord, those are the children of the Messiah.
 
 
-**[Genesis 31:1-8](/bible/genesis/31#v1)**  *[[1:37:08](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5828s)]*
+**[Genesis 31:1-8](/bible/genesis/31#v1)**  *[[1:37:49](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=5869s)]*
 
 > <sup>[1](/bible/genesis/31#v1)</sup> And he heard the words of Laban’s sons, saying, Jacob hath taken away all that was our father’s; and of that which was our father’s hath he gotten all this glory.
 
@@ -426,7 +426,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - If he said thus, The speckled shall be thy wages: He said, "Yeah, whatever animal have this thing on it, that's yours." Then the next day he come, he said, "No, no, whoever got things in there, they're mine." That's some evil thing, man. But every time, the Lord blessed Jacob.
 
 
-**[Genesis 31:41-43](/bible/genesis/31#v41)**  *[[1:40:13](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6013s)]*
+**[Genesis 31:41-43](/bible/genesis/31#v41)**  *[[1:41:02](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6062s)]*
 
 > <sup>[41](/bible/genesis/31#v41)</sup> Thus have I been twenty years in thy house; I served thee fourteen years for thy two daughters, and six years for thy cattle: and thou hast changed my wages ten times.
 
@@ -451,7 +451,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - and all that thou seest is mine: You see his mind.
 
 
-**[Genesis 31:50](/bible/genesis/31#v50)**  *[[1:44:23](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6263s)]*
+**[Genesis 31:50](/bible/genesis/31#v50)**  *[[1:45:27](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6327s)]*
 
 > <sup>[50](/bible/genesis/31#v50)</sup> If thou shalt afflict my daughters, or if thou shalt take other wives beside my daughters, no man is with us; see, God is witness betwixt me and thee.
 
@@ -460,14 +460,14 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - Brothers who will go marry these sisters, and then when he decides he don't like their sister no more, so you're gonna push away. Your brothers too, man: the Lord's gonna check you too. There's some evil brothers too. We acknowledge them too, sis, trust me.
 
 
-**[Genesis 31:55](/bible/genesis/31#v55)**  *[[1:49:29](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6569s)]*
+**[Genesis 31:55](/bible/genesis/31#v55)**  *[[1:49:55](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6595s)]*
 
 > <sup>[55](/bible/genesis/31#v55)</sup> And early in the morning Laban rose up, and kissed his sons and his daughters, and blessed them: and Laban departed, and returned unto his place.
 
 - and blessed them: So he blessed Jacob and his son and his daughter. So let's jump now. You would think, like, Jacob gonna have it easy now.
 
 
-**[Genesis 32:3-4](/bible/genesis/32#v3)**  *[[1:50:17](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6617s)]*
+**[Genesis 32:3-4](/bible/genesis/32#v3)**  *[[1:50:28](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6628s)]*
 
 > <sup>[3](/bible/genesis/32#v3)</sup> And Jacob sent messengers before him to Esau his brother unto the land of Seir, the country of Edom.
 >
@@ -476,7 +476,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - Thus shall ye speak unto my lord Esau: He command his servant word for word what to tell his brother Esau.
 
 
-**[Genesis 32:11-12](/bible/genesis/32#v11)**  *[[1:51:11](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6671s)]*
+**[Genesis 32:11-12](/bible/genesis/32#v11)**  *[[1:51:15](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6675s)]*
 
 > <sup>[11](/bible/genesis/32#v11)</sup> Deliver me, I pray thee, from the hand of my brother, from the hand of Esau: for I fear him, lest he will come and smite me, and the mother with the children.
 
@@ -489,7 +489,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - I will surely do thee good: Now he remind the Lord of something. He say, "Lord, you say that you're gonna do me good."
 
 
-**[Genesis 32:20](/bible/genesis/32#v20)**  *[[1:52:52](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6772s)]*
+**[Genesis 32:20](/bible/genesis/32#v20)**  *[[1:53:18](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6798s)]*
 
 > <sup>[20](/bible/genesis/32#v20)</sup> And say ye moreover, Behold, thy servant Jacob is behind us. For he said, I will appease him with the present that goeth before me, and afterward I will see his face; peradventure he will accept of me.
 
@@ -498,9 +498,9 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 - So showing you that fear can come over us, but when fear come over us, we have to put our trust in him. That's why when you notice that fear and doubt, fear and doubt: those are two spirit.
 
 
-*[[1:55:10](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6910s)]* You should not be doubt when you pray the Lord: "Lord, I receive what I ask you for, in the name of our Lord and Savior Jesus the Christ." Then you shall receive it. But don't doubt the Lord.
+*[[1:55:08](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6908s)]* You should not be doubt when you pray the Lord: "Lord, I receive what I ask you for, in the name of our Lord and Savior Jesus the Christ." Then you shall receive it. But don't doubt the Lord.
 
-**[Luke 1:68-74](/bible/luke/1#v68)**  *[[1:55:47](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6947s)]*
+**[Luke 1:68-74](/bible/luke/1#v68)**  *[[1:56:13](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=6973s)]*
 
 - A lot of us have to have the mindset of hope and faith. We have to strengthen our faith, strengthen our confidence in this truth.
 
@@ -529,7 +529,7 @@ Reading from The definition of shield (on screen)  *[[48:21](https://www.youtube
 
 ## In Closing
 
-*[[1:59:57](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=7197s)]* Brothers and sisters, I'm hoping this class do you good, be able to refresh your mind, refresh your soul. That's what we're here for. I'm hoping this class did exalt your spirit, able to see yourself in the mirror: what you're supposed to be doing, what you're supposed not to be doing. But don't serve God with fear. God set these leaders over you for a reason. Also humble yourself unto these men. Don't humble yourself under your emotion and your feeling or your opinions. All right, so with that we say shalom.
+*[[2:00:00](https://www.youtube.com/watch?v=ed69G16Gl_Y&t=7200s)]* Brothers and sisters, I'm hoping this class do you good, be able to refresh your mind, refresh your soul. That's what we're here for. I'm hoping this class did exalt your spirit, able to see yourself in the mirror: what you're supposed to be doing, what you're supposed not to be doing. But don't serve God with fear. God set these leaders over you for a reason. Also humble yourself unto these men. Don't humble yourself under your emotion and your feeling or your opinions. All right, so with that we say shalom.
 
 ---
 

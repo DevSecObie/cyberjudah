@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 
 ## Introduction
 
-*[[21:45](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1305s)]* Shalom shalom, how are you all doing man? Hope everybody's doing good, keeping study, praying, fasting, because as I keep saying to you all, we living in the last days, in a serious time, and the time we're living in right now is the greatest time in history, because in these last days this is when our King is going to return. But it's also going to be one of the most perilous times in history, one of the most sorrowful times in history, because according to the Bible, before our King returned a lot of persecution and a lot of stuff got to take place. Y'all think the Rona was bad? Worst thing than that is coming to this earth, and the only way we could survive these things is by fasting and praying.
+*[[22:00](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1320s)]* Shalom shalom, how are you all doing man? Hope everybody's doing good, keeping study, praying, fasting, because as I keep saying to you all, we living in the last days, in a serious time, and the time we're living in right now is the greatest time in history, because in these last days this is when our King is going to return. But it's also going to be one of the most perilous times in history, one of the most sorrowful times in history, because according to the Bible, before our King returned a lot of persecution and a lot of stuff got to take place. Y'all think the Rona was bad? Worst thing than that is coming to this earth, and the only way we could survive these things is by fasting and praying.
 
 ## Scriptures Opened
 
-*[[25:49](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1549s)]* What I want you men to understand is that as Israel wake up, as we wake up and claim back our heritage that was stolen from us, that was taken from us in slavery, it's gonna get bad. I just want you all understanding: it's gonna get bad.
+*[[26:50](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1610s)]* What I want you men to understand is that as Israel wake up, as we wake up and claim back our heritage that was stolen from us, that was taken from us in slavery, it's gonna get bad. I just want you all understanding: it's gonna get bad.
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[26:36](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1596s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[27:23](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1643s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - and great fear fell upon them which saw them: Once we wake up to the truth that we are the Israelites and we stand upon our feet, great fear gonna fall upon them that see us. You think they're not afraid? That fear have begun. But let me tell you all something: that fear is gonna turn into anger.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[28:29](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1709s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[29:08](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=1748s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - which keep the commandments of God: This war is going to be on another level. My job is to prepare you all for what's coming. Y'all see the truth going out, I see a lot of you are rejoicing, and that's good, but know what's coming with the truth of this Bible going out. The spiritual darkness of this world, they don't want you to wake up, because they know once you wake up and repent, they know that the end is near.
 
 
-**[Revelation 6:10-11](/bible/revelation/6#v10)**  *[[33:48](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=2028s)]*
+**[Revelation 6:10-11](/bible/revelation/6#v10)**  *[[34:29](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=2069s)]*
 
 > <sup>[10](/bible/revelation/6#v10)</sup> And they cried with a loud voice, saying, How long, O Lord, holy and true, dost thou not judge and avenge our blood on them that dwell on the earth?
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - And white robes were given unto every one of them: So you all understand, the fellow servants and brethren got to be killed the same way how they were killed. That gotta happen. Those of us that keep the Commandments in these last days, some of us gonna be killed. So my job as a leader is to prepare you all for what's coming. As this world starts realizing that we are the 12 tribes of Israel, they're going to be afraid at first, and then that fear will turn into anger, and they gonna make war with us.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[40:51](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=2451s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[42:53](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=2573s)]*
 
 - Right now they are sitting down and they are pondering and brainstorming how to destroy us in IUIC. To survive what's coming we have to put on the whole armor of God, in order to survive the attack that's going to be coming from the ADL, the attack that's going to be coming from the Southern Poverty Law, the attack that's going to be coming from the U.S. government. They have labeled us black identity extremists, they have labeled us a hate group. We have done violent to no man, because Christ command us do violent to no man.
 
@@ -80,14 +80,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - having on the breastplate of righteousness: What is the righteousness, Brothers? Keeping the laws in the Faith of Christ, that's the righteousness.
 
 
-**[Ephesians 6:16](/bible/ephesians/6#v16)**  *[[47:05](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=2825s)]*
+**[Ephesians 6:16](/bible/ephesians/6#v16)**  *[[47:24](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=2844s)]*
 
 > <sup>[16](/bible/ephesians/6#v16)</sup> Above all, taking the shield of faith, wherewith ye shall be able to quench all the fiery darts of the wicked.
 
 - For instance, they send somebody amongst us, and somebody amongst us went and did something evil, and they blamed the organization. We all over the news, the whole world watching us as a hate group, as evil, as terrorists. What you all gonna do? Would you get scared? Would you stop keeping God's Commandments? Would you say I'm not an Israelite no more?
 
 
-**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[49:57](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=2997s)]*
+**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[50:57](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=3057s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - Once you lose your faith, you lose the fight.
 
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[52:53](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=3173s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[53:17](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=3197s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
@@ -107,9 +107,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - Here is the patience and the faith of the saints: Here is the patience, meaning this is what you waiting for; and the faith, meaning that's what you hoping for. But the thing is, your faith gonna be test. Do you really really believe that the people that led you into captivity, they're gonna go into captivity?
 
 
-*[[1:01:35](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=3695s)]* What is faith? Faith is your belief, faith is what you hoping for. Faith is that you know if anything happened to you, you leave this world, you're gonna come back; that is not the end of it for you. Because if you believe that, that's when you're going to be able to survive all them attacks that are going to be coming from Satan. We got to fight with the word of God, not with no guns, not with no sword, not with no knives. The scripture says you must pray always. Pray three times a day, morning, noon and in the evening.
+*[[1:02:25](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=3745s)]* What is faith? Faith is your belief, faith is what you hoping for. Faith is that you know if anything happened to you, you leave this world, you're gonna come back; that is not the end of it for you. Because if you believe that, that's when you're going to be able to survive all them attacks that are going to be coming from Satan. We got to fight with the word of God, not with no guns, not with no sword, not with no knives. The scripture says you must pray always. Pray three times a day, morning, noon and in the evening.
 
-**[Matthew 10:22](/bible/matthew/10#v22)**  *[[1:05:12](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=3912s)]*
+**[Matthew 10:22](/bible/matthew/10#v22)**  *[[1:05:34](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=3934s)]*
 
 - Christ was preparing his disciples for what they will have to go through once he leave. It's the same way the Bishop, he prepared, he'd been teaching us, the deacons, the captains, those of you that have been here for years; you've been preparing us for what is to come, and it started happening. And it's the same way we gotta prepare you all.
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - but he that endureth to the end shall be saved: If you endure all of that hatred, the persecution and all of that, Christ said I'm gonna save you, you gonna get the kingdom.
 
 
-**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:09:49](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=4189s)]*
+**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:10:15](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=4215s)]*
 
 > <sup>[28](/bible/matthew/10#v28)</sup> And fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - but rather fear him which is able to destroy both soul and body in hell: That is saying when you die, you don't really die. That's why Christ is letting them know, if they kill you, don't worry about that.
 
 
-**[Mark 4:17](/bible/mark/4#v17)**  *[[1:12:24](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=4344s)]*
+**[Mark 4:17](/bible/mark/4#v17)**  *[[1:13:06](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=4386s)]*
 
 > <sup>[17](/bible/mark/4#v17)</sup> And have no root in themselves, and so endure but for a time: afterward, when affliction or persecution ariseth for the word’s sake, immediately they are offended.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - afterward, when affliction or persecution ariseth for the word's sake, immediately they are offended: When the ADL attacking us, the Southern Poverty Law attacking us, the U.S. government attacking us, some of you are going to become offended, some of you are going to turn on us. Why am I saying that? Because the Bible tells me so. Only you know if you are rooted or not. Sit down and ask yourself: self, am I rooted? Self, do I really believe this?
 
 
-**[Luke 22:33-34](/bible/luke/22#v33)**  *[[1:20:07](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=4807s)]*
+**[Luke 22:33-34](/bible/luke/22#v33)**  *[[1:21:28](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=4888s)]*
 
 > <sup>[33](/bible/luke/22#v33)</sup> And he said unto him, Lord, I am ready to go with thee, both into prison, and to death.
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - before that thou shalt thrice deny that thou knowest me: It's gonna be real like that in the future: yo, you know this dude? I don't know that dude, man. I don't know, I never saw him in my life. This thing's gonna get very bad being an Israelite.
 
 
-**[Matthew 16:24-25](/bible/matthew/16#v24)**  *[[1:27:29](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=5249s)]*
+**[Matthew 16:24-25](/bible/matthew/16#v24)**  *[[1:28:09](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=5289s)]*
 
 > <sup>[24](/bible/matthew/16#v24)</sup> Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.
 
@@ -164,16 +164,16 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - For whosoever will save his life shall lose it: If you try to save your life when that dragon come after us, you betray your brothers to try to save your life, you're gonna lose eternal life, you ain't get in the Kingdom. You got to be willing to lose your life for your King. When a soldier go to war, what is his expectations? He might lose his life. So that's how it is in this truth. What kind of person don't got to fear or worry about his life? The person that got faith and believe in these scriptures. That's what's going to make you men and you brothers and sisters dangerous.
 
 
-*[[1:35:57](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=5757s)]* They gonna come first for all the leaders. You all just pray for me that I endure. But what they don't understand is that it's not just us alone. All the men that the Bishop rose up, we all think just like him; whatever we know we teach it to you all, so you all know what to do if we are not here no more. They killed Malcolm X, and that was the end of that movement; Martin Luther King, they killed him, that was the end of that movement. That ain't happening here.
+*[[1:36:11](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=5771s)]* They gonna come first for all the leaders. You all just pray for me that I endure. But what they don't understand is that it's not just us alone. All the men that the Bishop rose up, we all think just like him; whatever we know we teach it to you all, so you all know what to do if we are not here no more. They killed Malcolm X, and that was the end of that movement; Martin Luther King, they killed him, that was the end of that movement. That ain't happening here.
 
-**[Revelation 13:1](/bible/revelation/13#v1)**  *[[1:42:07](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=6127s)]*
+**[Revelation 13:1](/bible/revelation/13#v1)**  *[[1:42:09](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=6129s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
 - and saw a beast rise up out of the sea, having seven heads and ten horns: This beast that we're reading about in Revelation 13 is the same red dragon in Revelation 12. The seven heads is going into the seven major empires that rose up and rule on this earth; when I say empires, I mean Edomite empires. The ten horns is the European Union today, and America, because America is part of the ten horns. So when you read about the seven heads and the ten horns, it is talking about the Caucasian race.
 
 
-**[Daniel 7:23](/bible/daniel/7#v23)**  *[[1:44:20](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=6260s)]*
+**[Daniel 7:23](/bible/daniel/7#v23)**  *[[1:44:35](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=6275s)]*
 
 > <sup>[23](/bible/daniel/7#v23)</sup> Thus he said, The fourth beast shall be the fourth kingdom upon earth, which shall be diverse from all kingdoms, and shall devour the whole earth, and shall tread it down, and break it in pieces.
 
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 - and break it in pieces: He break it in pieces through his wars. The white man went over in Africa and he conquered Africa and divided up that land amongst himself and colonize it. He came over here to the new world, he conquered, subdue it, and he divided up the islands and so forth amongst themselves. That's history.
 
 
-**[Revelation 12:3-4](/bible/revelation/12#v3)**  *[[1:49:53](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=6593s)]*
+**[Revelation 12:3-4](/bible/revelation/12#v3)**  *[[1:50:40](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=6640s)]*
 
 > <sup>[3](/bible/revelation/12#v3)</sup> And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "prayer", "satan", "the-am
 
 <div class="reading">
 
-Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7124s)]*
+Reading from Herod, on screen  *[[1:59:01](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7141s)]*
 
 > Herod, also known as Herod the Great, was a Roman Jewish client king.
 
@@ -226,16 +226,16 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 </div>
 
 
-*[[2:02:07](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7327s)]* The Jewish community, the Caucasians that converted to Judaism, they are a part of that red dragon. So when the scripture says that the dragon shall make war with the remnant of her seed that keep the Commandments, I want you brothers and sisters to understand that the Jewish communities is part of that red dragon. How do we know that? Because we read that a Jewish man tried to kill Christ. Don't leave those bastards out of the red dragon.
+*[[2:02:09](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7329s)]* The Jewish community, the Caucasians that converted to Judaism, they are a part of that red dragon. So when the scripture says that the dragon shall make war with the remnant of her seed that keep the Commandments, I want you brothers and sisters to understand that the Jewish communities is part of that red dragon. How do we know that? Because we read that a Jewish man tried to kill Christ. Don't leave those bastards out of the red dragon.
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:04:16](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7456s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:04:39](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7479s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
 - I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan: In Asia Minor, when Christ was writing that to the churches, there was Edomite converts at that time that converted to Judaism, and at that time Satan was using them to persecute the church, to persecute those Israelites that believe. And it's the same thing that they are doing today. Do not think the Jewish community gonna just sit back and see us teach that we are the Jews and call them a synagogue of Satan. They gonna put hands on us. They was used by Rome to persecute us in the past, and in the same way in this society today they're going to be used by the government to persecute us.
 
 
-**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:07:15](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7635s)]*
+**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:07:38](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=7658s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -254,7 +254,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - Peter lived the life of a fugitive. Herod, that Jewish Caucasian convert, wanted to make Peter an example. Don't think that the ADL, these converts today, they're not going to try to do the same, to make one of us an example.
 
 
-**[Acts 4:27](/bible/acts/4#v27)**  *[[2:22:23](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=8543s)]*
+**[Acts 4:27](/bible/acts/4#v27)**  *[[2:23:35](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=8615s)]*
 
 > <sup>[27](/bible/acts/4#v27)</sup> For of a truth against thy holy child Jesus, whom thou hast anointed, both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel, were gathered together,
 
@@ -263,7 +263,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - with the Gentiles, and the people of Israel, were gathered together: The Gentiles, the other nations, and the people of Israel, wicked Israelites. We all see what we gonna be fighting against.
 
 
-**[Revelation 13:2](/bible/revelation/13#v2)**  *[[2:31:49](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=9109s)]*
+**[Revelation 13:2](/bible/revelation/13#v2)**  *[[2:32:17](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=9137s)]*
 
 > <sup>[2](/bible/revelation/13#v2)</sup> And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.
 
@@ -272,7 +272,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - and his seat, and great authority: The white man was given authority and rulership over this earth by Satan.
 
 
-**[Revelation 13:6](/bible/revelation/13#v6)**  *[[2:39:06](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=9546s)]*
+**[Revelation 13:6](/bible/revelation/13#v6)**  *[[2:39:34](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=9574s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -289,7 +289,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - and his tabernacle: His tabernacle is the land of Israel.
 
 
-**[Amos 9:12](/bible/amos/9#v12)**  *[[2:56:38](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=10598s)]*
+**[Amos 9:12](/bible/amos/9#v12)**  *[[2:56:35](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=10595s)]*
 
 > <sup>[12](/bible/amos/9#v12)</sup> That they may possess the remnant of Edom, and of all the heathen, which are called by my name, saith the Lord that doeth this.
 
@@ -304,7 +304,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
     They call themselves Israelites, saying they from the tribe of Judah. Christ says they are not. Christ says he's going to make them come and worship before thy feet; that's the same thing we just read in Amos.
 
 
-**[Revelation 14:9](/bible/revelation/14#v9)**  *[[3:04:05](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=11045s)]*
+**[Revelation 14:9](/bible/revelation/14#v9)**  *[[3:04:49](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=11089s)]*
 
 > <sup>[9](/bible/revelation/14#v9)</sup> And the third angel followed them, saying with a loud voice, If any man worship the beast and his image, and receive his mark in his forehead, or in his hand,
 
@@ -313,7 +313,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - Christianity was created by the white man and is built on white supremacy, the image of the beast. When you go to church on Sunday, you are worshiping Satan.
 
 
-**[Revelation 19:20](/bible/revelation/19#v20)**  *[[3:13:33](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=11613s)]*
+**[Revelation 19:20](/bible/revelation/19#v20)**  *[[3:13:50](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=11630s)]*
 
 > <sup>[20](/bible/revelation/19#v20)</sup> And the beast was taken, and with him the false prophet that wrought miracles before him, with which he deceived them that had received the mark of the beast, and them that worshipped his image. These both were cast alive into a lake of fire burning with brimstone.
 
@@ -322,7 +322,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - and with him the false prophet: The false prophet is going into Christianity and Judaism. We can't leave the Judaism out, because them people that call themselves Jews and are not, they have set up a religion on the earth too.
 
 
-**[1 Kings 11:2](/bible/1-kings/11#v2)**  *[[4:14:53](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=15293s)]*
+**[1 Kings 11:2](/bible/1-kings/11#v2)**  *[[4:15:11](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=15311s)]*
 
 > <sup>[2](/bible/1-kings/11#v2)</sup> Of the nations concerning which the Lord said unto the children of Israel, Ye shall not go in to them, neither shall they come in unto you: for surely they will turn away your heart after their gods: Solomon clave unto these in love.
 
@@ -340,7 +340,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - and go forth into a further country, where never mankind dwelt: America. This place that we are living in today, one point in time mankind was never living here. That's why they tried to say Christopher Columbus discover America. No, he didn't discover nothing. When he came here he met the ten tribes of Israel on this side of the world. They've been here for so long that they became hundreds of millions of people, and they populate this side of the world. Then came the so-called white man.
 
 
-**[Genesis 49:19](/bible/genesis/49#v19)**  *[[4:39:27](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=16767s)]*
+**[Genesis 49:19](/bible/genesis/49#v19)**  *[[4:39:52](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=16792s)]*
 
 > <sup>[19](/bible/genesis/49#v19)</sup> Gad, a troop shall overcome him: but he shall overcome at the last.
 
@@ -351,7 +351,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - but he shall overcome at the last: Meaning in the end, when Christ returned, those North American Indians that repent, they gonna get their vengeance.
 
 
-**[Isaiah 65:11-12](/bible/isaiah/65#v11)**  *[[4:52:28](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=17548s)]*
+**[Isaiah 65:11-12](/bible/isaiah/65#v11)**  *[[4:53:03](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=17583s)]*
 
 > <sup>[11](/bible/isaiah/65#v11)</sup> But ye are they that forsake the Lord, that forget my holy mountain, that prepare a table for that troop, and that furnish the drink offering unto that number.
 
@@ -366,7 +366,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - Therefore will I number you to the sword: Every last one of you all that is celebrating Thanksgiving: that's the slaughter. When Christ return you gonna die. You celebrate Thanksgiving, that's another form of the mark of the beast, because who set that holiday up? The beast. How you think the North American Indians feel every Thanksgiving? It's like the white man setting up a day for all the Negroes that are lynched and killed over here in America, and you are celebrating it.
 
 
-**[Ezekiel 35:5-6](/bible/ezekiel/35#v5)**  *[[4:58:50](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=17930s)]*
+**[Ezekiel 35:5-6](/bible/ezekiel/35#v5)**  *[[4:59:37](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=17977s)]*
 
 - Mount Seir is the nation of Edom, the Caucasian race, the seven heads and ten horns, the red dragon, the beast.
 
@@ -381,7 +381,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 
 *[[5:03:35](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=18215s)]* **In The News: A video on the U.S. Cavalry and the North American Indians: "Their elimination was the order of the day."** — Guess what, brothers: Christ will bring vengeance for what they did. That was the bounty: for every Indian you kill, we're giving you 200 dollars. That's what the US government set up. It could be a child, we don't care. So you had bounty hunters and people just murdering our people and getting paid for it. And then they say I'm sorry. You sorry? Give back the land to the North American Indians. I want vengeance for my brothers. I want Christ to return and bring judgment for what they have done.
 
-**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[5:07:03](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=18423s)]*
+**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[5:07:39](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=18459s)]*
 
 > <sup>[22](/bible/ezekiel/37#v22)</sup> And I will make them one nation in the land upon the mountains of Israel; and one king shall be king to them all: and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all:
 
@@ -390,7 +390,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - and one king shall be king to them all: Who is the King? Christ. We're gonna have North American Indians that repent and keep the Commandments in the Faith of Christ, and when they repent, guess what, they gonna get their vengeance when Christ return.
 
 
-**[Matthew 20:1](/bible/matthew/20#v1)**  *[[5:10:41](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=18641s)]*
+**[Matthew 20:1](/bible/matthew/20#v1)**  *[[5:10:56](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=18656s)]*
 
 > <sup>[1](/bible/matthew/20#v1)</sup> For the kingdom of heaven is like unto a man that is an householder, which went out early in the morning to hire labourers into his vineyard.
 
@@ -403,35 +403,35 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
     So the vineyard is the house of Israel. We are going out there in the house of Israel, we are teaching our people repentance, we are teaching them who they are, that they are the children of Israel. That's your job, you are called here to be a laborer. We ain't begging none of you all to do nothing. You think this is Sunday school?
 
 
-**[Matthew 20:6](/bible/matthew/20#v6)**  *[[5:18:16](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=19096s)]*
+**[Matthew 20:6](/bible/matthew/20#v6)**  *[[5:18:11](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=19091s)]*
 
 > <sup>[6](/bible/matthew/20#v6)</sup> And about the eleventh hour he went out, and found others standing idle, and saith unto them, Why stand ye here all the day idle?
 
 - And about the eleventh hour he went out, and found others standing idle: The eleventh hour is an hour before the day done. So just before the day done, Christ brought these laborers into the vineyard to labor. So what is this going into, the 11th hour?
 
 
-**[2 Esdras 14:11](/bible/2-esdras/14#v11)**  *[[5:21:12](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=19272s)]*
+**[2 Esdras 14:11](/bible/2-esdras/14#v11)**  *[[5:21:45](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=19305s)]*
 
 > <sup>[11](/bible/2-esdras/14#v11)</sup> For the world is divided into twelve parts, and the ten parts of it are gone already, and half of a tenth part:
 
 - and the ten parts of it are gone already, and half of a tenth part: So in the time of Ezra, ten and a half had already passed. In the time when Christ came, guess what time it was? Eleventh. Remember what Christ said: repent, because the Kingdom of Heaven is at hand. When Christ came two thousand years ago, that was the 11th. So we are in that last hour, brothers and sisters, going to the 12th hour, and that's it: the time of the Gentiles is up.
 
 
-**[2 Esdras 5:52](/bible/2-esdras/5#v52)**  *[[5:35:38](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=20138s)]*
+**[2 Esdras 5:52](/bible/2-esdras/5#v52)**  *[[5:36:08](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=20168s)]*
 
 > <sup>[52](/bible/2-esdras/5#v52)</sup> Say unto her, Wherefore are not they whom thou hast now brought forth like those that were before, but less of stature?
 
 - Wherefore are not they whom thou hast now brought forth like those that were before, but less of stature: Ask a woman: the kids that she brought forth when she was young, are they the same like the kids that she brought forth when she was old? Those of us that was born and got sealed in the past was different than those of us that's being sealed today. Not just we are smaller in stature, but we are also weaker spiritually. The men back then was different. They came into this earth when the earth was young, so they were strong. We came into this world while the world is weak; the food we eat, everything, get us weak.
 
 
-**[Matthew 20:9](/bible/matthew/20#v9)**  *[[5:41:22](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=20482s)]*
+**[Matthew 20:9](/bible/matthew/20#v9)**  *[[5:41:47](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=20507s)]*
 
 > <sup>[9](/bible/matthew/20#v9)</sup> And when they came that were hired about the eleventh hour, they received every man a penny.
 
 - they received every man a penny: The penny was the Kingdom of Heaven, eternal life. I don't care what time they come into this truth and this work, you're gonna get the Kingdom.
 
 
-**[Ezekiel 20:35](/bible/ezekiel/20#v35)**  *[[5:46:01](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=20761s)]*
+**[Ezekiel 20:35](/bible/ezekiel/20#v35)**  *[[5:45:54](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=20754s)]*
 
 > <sup>[35](/bible/ezekiel/20#v35)</sup> And I will bring you into the wilderness of the people, and there will I plead with you face to face.
 
@@ -440,7 +440,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - and there will I plead with you face to face: Meaning he gonna teach us. He ain't begging you; he given the orders. You go against it, you dead.
 
 
-**[Luke 19:27](/bible/luke/19#v27)**  *[[5:50:19](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21019s)]*
+**[Luke 19:27](/bible/luke/19#v27)**  *[[5:50:30](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21030s)]*
 
 > <sup>[27](/bible/luke/19#v27)</sup> But those mine enemies, which would not that I should reign over them, bring hither, and slay them before me.
 
@@ -449,30 +449,30 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - bring hither, and slay them before me: Don't think because your body change you ain't gonna be put to death.
 
 
-**[Matthew 20:16](/bible/matthew/20#v16)**  *[[5:52:03](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21123s)]*
+**[Matthew 20:16](/bible/matthew/20#v16)**  *[[5:52:57](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21177s)]*
 
 > <sup>[16](/bible/matthew/20#v16)</sup> So the last shall be first, and the first last: for many be called, but few chosen.
 
 - for many be called, but few chosen: That calling is all the way till the 12th hour, when we get into the wilderness. Even in the wilderness, you ain't chosen as yet; you got to make it out of the wilderness to be chosen.
 
 
-*[[5:56:46](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21406s)]* **The Destruction at Noon Day** — I ain't gonna be able to go over the destruction at noonday. Now it's after 10, so we're gonna keep it moving.
+*[[5:57:28](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21448s)]* **The Destruction at Noon Day** — I ain't gonna be able to go over the destruction at noonday. Now it's after 10, so we're gonna keep it moving.
 
-**[Proverbs 8:22](/bible/proverbs/8#v22)**  *[[6:03:00](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21780s)]*
+**[Proverbs 8:22](/bible/proverbs/8#v22)**  *[[6:03:32](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=21812s)]*
 
 > <sup>[22](/bible/proverbs/8#v22)</sup> The Lord possessed me in the beginning of his way, before his works of old.
 
 - The Lord possessed me in the beginning of his way: Who was there in the beginning of his ways? Christ. It says here is wisdom, but it's talking about Christ, which is the Word of God, which is wisdom. So Christ was there in the beginning with the Lord. So everything we just read in Second Ezra 6, when he says before paradise was created and all of that, Christ was there with the Lord.
 
 
-**[2 Esdras 6:6](/bible/2-esdras/6#v6)**  *[[6:11:10](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22270s)]*
+**[2 Esdras 6:6](/bible/2-esdras/6#v6)**  *[[6:11:40](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22300s)]*
 
 > <sup>[6](/bible/2-esdras/6#v6)</sup> Then did I consider these things, and they all were made through me alone, and through none other: by me also they shall be ended, and by none other.
 
 - by me also they shall be ended, and by none other: They all came by me and by me they shall be ended. It's talking about Christ: Christ is going to come and destroy these nations.
 
 
-**[Wisdom of Solomon 18:15](/bible/wisdom-of-solomon/18#v15)**  *[[6:13:24](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22404s)]*
+**[Wisdom of Solomon 18:15](/bible/wisdom-of-solomon/18#v15)**  *[[6:14:48](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22488s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/18#v15)</sup> Thine Almighty word leaped down from heaven out of thy royal throne, as a fierce man of war into the midst of a land of destruction,
 
@@ -483,7 +483,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 - into the midst of a land of destruction: Because it's going to be destruction everywhere. Bombs, nuclear weapons gonna be dropping here in America.
 
 
-**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[6:18:14](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22694s)]*
+**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[6:18:25](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22705s)]*
 
 > <sup>[9](/bible/2-esdras/6#v9)</sup> For Esau is the end of the world, and Jacob is the beginning of it that followeth.
 
@@ -492,7 +492,7 @@ Reading from Herod, on screen  *[[1:58:44](https://www.youtube.com/watch?v=PRhlo
 
 ## In Closing
 
-*[[6:19:37](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22777s)]* I hope you all got something out of that marathon class that I just went over. I want you brothers and sisters to build your spirit up. The dragon job, Satan job, is to destroy your faith; his job is to take you out of this truth. Satan is coming for us here in IUIC. So build your spirit up: study, pray, apply and fast. That's the only way you could survive. Men of Israel: faith, patience, salvation. If you are living with your mother or your father, do not take the turkey and throw it away. Just let them know, listen, mama, I don't follow that, that's wrong. You show them the scriptures and you just keep it moving. Don't be overzealous.
+*[[6:20:19](https://www.youtube.com/watch?v=PRhlouDtXoQ&t=22819s)]* I hope you all got something out of that marathon class that I just went over. I want you brothers and sisters to build your spirit up. The dragon job, Satan job, is to destroy your faith; his job is to take you out of this truth. Satan is coming for us here in IUIC. So build your spirit up: study, pray, apply and fast. That's the only way you could survive. Men of Israel: faith, patience, salvation. If you are living with your mother or your father, do not take the turkey and throw it away. Just let them know, listen, mama, I don't follow that, that's wrong. You show them the scriptures and you just keep it moving. Don't be overzealous.
 
 ---
 

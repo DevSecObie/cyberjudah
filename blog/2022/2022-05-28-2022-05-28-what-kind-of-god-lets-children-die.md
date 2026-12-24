@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 
 ## Scriptures Opened
 
-**[Luke 13:1-5](/bible/luke/13#v1)**  *[[9:49](https://www.youtube.com/watch?v=GUxJQyo96DA&t=589s)]*
+**[Luke 13:1-5](/bible/luke/13#v1)**  *[[10:08](https://www.youtube.com/watch?v=GUxJQyo96DA&t=608s)]*
 
 > <sup>[1](/bible/luke/13#v1)</sup> There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices.
 
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 > <sup>[5](/bible/luke/13#v5)</sup> I tell you, Nay: but, except ye repent, ye shall all likewise perish.
 
 
-**[Isaiah 64:6-9](/bible/isaiah/64#v6)**  *[[13:16](https://www.youtube.com/watch?v=GUxJQyo96DA&t=796s)]*
+**[Isaiah 64:6-9](/bible/isaiah/64#v6)**  *[[15:00](https://www.youtube.com/watch?v=GUxJQyo96DA&t=900s)]*
 
 > <sup>[6](/bible/isaiah/64#v6)</sup> But we are all as an unclean thing, and all our righteousnesses are as filthy rags; and we all do fade as a leaf; and our iniquities, like the wind, have taken us away.
 
@@ -100,9 +100,9 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - and he that humbleth himself shall be exalted: So you better stay on the humble side, so that God could exalt you.
 
 
-*[[29:40](https://www.youtube.com/watch?v=GUxJQyo96DA&t=1780s)]* I didn't stop buying and selling on the Sabbath until the Bishop took me in the Bible and said, yo, you can't defile the Sabbath like that. I didn't know; I learned from somebody. So I'm not going to point out other people who they're in ignorance, because I was once in ignorance. That's evil.
+*[[30:43](https://www.youtube.com/watch?v=GUxJQyo96DA&t=1843s)]* I didn't stop buying and selling on the Sabbath until the Bishop took me in the Bible and said, yo, you can't defile the Sabbath like that. I didn't know; I learned from somebody. So I'm not going to point out other people who they're in ignorance, because I was once in ignorance. That's evil.
 
-**[2 Chronicles 30:1-9](/bible/2-chronicles/30#v1)**  *[[31:40](https://www.youtube.com/watch?v=GUxJQyo96DA&t=1900s)]*
+**[2 Chronicles 30:1-9](/bible/2-chronicles/30#v1)**  *[[32:18](https://www.youtube.com/watch?v=GUxJQyo96DA&t=1938s)]*
 
 > <sup>[1](/bible/2-chronicles/30#v1)</sup> And Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of the Lord at Jerusalem, to keep the passover unto the Lord God of Israel.
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - for the Lord your God is gracious and merciful: The difference between you and God is he has grace and mercy on us while we're in sin. He was merciful to us while we were in ignorance, so we don't point fingers at nobody else.
 
 
-**[Mark 6:30-34](/bible/mark/6#v30)**  *[[42:53](https://www.youtube.com/watch?v=GUxJQyo96DA&t=2573s)]*
+**[Mark 6:30-34](/bible/mark/6#v30)**  *[[43:19](https://www.youtube.com/watch?v=GUxJQyo96DA&t=2599s)]*
 
 > <sup>[30](/bible/mark/6#v30)</sup> And the apostles gathered themselves together unto Jesus, and told him all things, both what they had done, and what they had taught.
 
@@ -168,7 +168,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - and he began to teach them many things: He didn't point fingers at them like y'all did. He saw that they did not understand God. He didn't point out their stuff and condemn them.
 
 
-**[Matthew 9:10-13](/bible/matthew/9#v10)**  *[[46:29](https://www.youtube.com/watch?v=GUxJQyo96DA&t=2789s)]*
+**[Matthew 9:10-13](/bible/matthew/9#v10)**  *[[47:21](https://www.youtube.com/watch?v=GUxJQyo96DA&t=2841s)]*
 
 > <sup>[10](/bible/matthew/9#v10)</sup> And it came to pass, as Jesus sat at meat in the house, behold, many publicans and sinners came and sat down with him and his disciples.
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - for I am not come to call the righteous, but sinners to repentance: He said, I'm not here for you if you're righteous. My job is to find sinners and make them repent, and that's what the Pharisees, Sadducees, scribes and lawyers were not doing.
 
 
-**[Luke 9:52-56](/bible/luke/9#v52)**  *[[56:35](https://www.youtube.com/watch?v=GUxJQyo96DA&t=3395s)]*
+**[Luke 9:52-56](/bible/luke/9#v52)**  *[[57:36](https://www.youtube.com/watch?v=GUxJQyo96DA&t=3456s)]*
 
 > <sup>[52](/bible/luke/9#v52)</sup> And sent messengers before his face: and they went, and entered into a village of the Samaritans, to make ready for him.
 >
@@ -220,9 +220,9 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - but to save them: Your mind should be thinking what I was thinking, was: man, I wish I could have got to speak to them about the Sabbath, I wish I could speak to their families, I wish I could have let them know they were Israelites, that if they died they at least heard the word of God. I have compassion because I was in that place at one time also.
 
 
-*[[1:08:41](https://www.youtube.com/watch?v=GUxJQyo96DA&t=4121s)]* Everybody has to give an account for their own life. Nobody dies because of somebody else. So the way that we live is we have to learn to turn from our wickedness. Even the children that got shot: the Lord is showing us, young or old, you got to learn these commandments. The Lord is no respecter of person. That's why title the class what kind of god kills little children. There's laws that govern life. You cannot do whatever you want and not get touched.
+*[[1:08:53](https://www.youtube.com/watch?v=GUxJQyo96DA&t=4133s)]* Everybody has to give an account for their own life. Nobody dies because of somebody else. So the way that we live is we have to learn to turn from our wickedness. Even the children that got shot: the Lord is showing us, young or old, you got to learn these commandments. The Lord is no respecter of person. That's why title the class what kind of god kills little children. There's laws that govern life. You cannot do whatever you want and not get touched.
 
-**[Romans 6:16-23](/bible/romans/6#v16)**  *[[1:09:48](https://www.youtube.com/watch?v=GUxJQyo96DA&t=4188s)]*
+**[Romans 6:16-23](/bible/romans/6#v16)**  *[[1:10:28](https://www.youtube.com/watch?v=GUxJQyo96DA&t=4228s)]*
 
 > <sup>[16](/bible/romans/6#v16)</sup> Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?
 
@@ -261,7 +261,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - through Jesus Christ our Lord: Because Christ came and died for the 12 tribes of Israel. It was offered to all of you. It's just some of you have mercy bestowed upon you and others didn't, and we don't know why God did things that way. So don't point fingers.
 
 
-**[Ezekiel 18:20-23](/bible/ezekiel/18#v20)**  *[[1:17:01](https://www.youtube.com/watch?v=GUxJQyo96DA&t=4621s)]*
+**[Ezekiel 18:20-23](/bible/ezekiel/18#v20)**  *[[1:17:47](https://www.youtube.com/watch?v=GUxJQyo96DA&t=4667s)]*
 
 > <sup>[20](/bible/ezekiel/18#v20)</sup> The soul that sinneth, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him.
 
@@ -286,9 +286,9 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - and not that he should return from his ways, and live: Stop blaming God for everything that goes wrong. It's your free will that put this earth the way it is. God gives us instructions and we flip God off and we doing whatever we want to do, and then you're mad at him because he won't intervene and stop the killing and stop the murder.
 
 
-*[[1:23:52](https://www.youtube.com/watch?v=GUxJQyo96DA&t=5032s)]* Somebody put, so do these two verses contradict each other? And I was waiting for that. If I make a knife and I sharpen it to cut things, and you take that knife and use it to cut your finger off, and then get mad at the knife because it did what it was supposed to do: that's how black people are. The spoon is for eating, but if I take that spoon and ram it down your throat, you are going to die. It's the same thing with God. There's instructions to keep your life; if you go against them you die. You cannot defy order and expect to live, and that's what God is explaining here.
+*[[1:24:50](https://www.youtube.com/watch?v=GUxJQyo96DA&t=5090s)]* Somebody put, so do these two verses contradict each other? And I was waiting for that. If I make a knife and I sharpen it to cut things, and you take that knife and use it to cut your finger off, and then get mad at the knife because it did what it was supposed to do: that's how black people are. The spoon is for eating, but if I take that spoon and ram it down your throat, you are going to die. It's the same thing with God. There's instructions to keep your life; if you go against them you die. You cannot defy order and expect to live, and that's what God is explaining here.
 
-**[Ezekiel 18:24](/bible/ezekiel/18#v24)**  *[[1:34:30](https://www.youtube.com/watch?v=GUxJQyo96DA&t=5670s)]*
+**[Ezekiel 18:24](/bible/ezekiel/18#v24)**  *[[1:34:57](https://www.youtube.com/watch?v=GUxJQyo96DA&t=5697s)]*
 
 > <sup>[24](/bible/ezekiel/18#v24)</sup> But when the righteous turneth away from his righteousness, and committeth iniquity, and doeth according to all the abominations that the wicked man doeth, shall he live? All his righteousness that he hath done shall not be mentioned: in his trespass that he hath trespassed, and in his sin that he hath sinned, in them shall he die.
 
@@ -299,9 +299,9 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - shall he live: Y'all trying to normalize confusion. Somebody could wake up and say, today don't address me as the man that God created me to be, I feel like a woman today, and you better acknowledge it, and you're the bad guy because you won't acknowledge them for the change that they made from natural order and design. And that's why God said the wages of sin is death. So it's not God who's killing anybody.
 
 
-*[[1:38:16](https://www.youtube.com/watch?v=GUxJQyo96DA&t=5896s)]* You don't know the intricate design that it took to create a heart, to create kidneys, to create a lung, to create an eyeball. Before you finish that sentence, say the kind of god that put a heart in my chest and a brain in my mind that no other person could recreate. It's that simple. So when it says that the wages of sin is death, those are for the people who totally disregard God and the order and the operation of things.
+*[[1:39:04](https://www.youtube.com/watch?v=GUxJQyo96DA&t=5944s)]* You don't know the intricate design that it took to create a heart, to create kidneys, to create a lung, to create an eyeball. Before you finish that sentence, say the kind of god that put a heart in my chest and a brain in my mind that no other person could recreate. It's that simple. So when it says that the wages of sin is death, those are for the people who totally disregard God and the order and the operation of things.
 
-**[Ecclesiastes 9:3-4](/bible/ecclesiastes/9#v3)**  *[[1:45:41](https://www.youtube.com/watch?v=GUxJQyo96DA&t=6341s)]*
+**[Ecclesiastes 9:3-4](/bible/ecclesiastes/9#v3)**  *[[1:46:15](https://www.youtube.com/watch?v=GUxJQyo96DA&t=6375s)]*
 
 > <sup>[3](/bible/ecclesiastes/9#v3)</sup> This is an evil among all things that are done under the sun, that there is one event unto all: yea, also the heart of the sons of men is full of evil, and madness is in their heart while they live, and after that they go to the dead.
 
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 - for a living dog is better than a dead lion: A lion gets more honored than a dog, but you're nothing if you're dead. They're calling us all these derogatory things, but there's hope for us. Why? Because a living dog is better than a dead lion. God is not down here creating the problems; he's in the heavens governing the problems.
 
 
-**[Ezekiel 18:23](/bible/ezekiel/18#v23)**  *[[1:51:18](https://www.youtube.com/watch?v=GUxJQyo96DA&t=6678s)]*
+**[Ezekiel 18:23](/bible/ezekiel/18#v23)**  *[[1:52:20](https://www.youtube.com/watch?v=GUxJQyo96DA&t=6740s)]*
 
 > <sup>[23](/bible/ezekiel/18#v23)</sup> Have I any pleasure at all that the wicked should die? saith the Lord God: and not that he should return from his ways, and live?
 
@@ -327,7 +327,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 
 *[[1:53:26](https://www.youtube.com/watch?v=GUxJQyo96DA&t=6806s)]* **In The News: Pictures of the Texas school shooter, pulled up from Telegram, one of them in a skirt and leggings** — That murderer that went to the school and killed those kids, he went against the natural order and design of things. That's him with a skirt and leggings. This is a guy that said, I'm gonna go and kill all these kids. It's no different from the white man that went to the supermarket. Don't tell me there's something mentally wrong with him. He used his free will to say, I don't like being a man; I'll only be a man if it's to kill innocent children. God is showing us what happens when you go against the natural order and design of things.
 
-**[Leviticus 20:13](/bible/leviticus/20#v13)**  *[[1:57:36](https://www.youtube.com/watch?v=GUxJQyo96DA&t=7056s)]*
+**[Leviticus 20:13](/bible/leviticus/20#v13)**  *[[1:57:50](https://www.youtube.com/watch?v=GUxJQyo96DA&t=7070s)]*
 
 > <sup>[13](/bible/leviticus/20#v13)</sup> If a man also lie with mankind, as he lieth with a woman, both of them have committed an abomination: they shall surely be put to death; their blood shall be upon them.
 
@@ -338,7 +338,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "sabbath"]
 
 <div class="reading">
 
-Reading from An article shown on the screen: Shocking details on Salvador Ramos  *[[1:59:43](https://www.youtube.com/watch?v=GUxJQyo96DA&t=7183s)]*
+Reading from An article shown on the screen: Shocking details on Salvador Ramos  *[[1:59:58](https://www.youtube.com/watch?v=GUxJQyo96DA&t=7198s)]*
 
 > Shocking details on Salvador Ramos, a transgender behind the Texas elementary school shooter.
 
@@ -355,7 +355,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 
 *[[2:16:48](https://www.youtube.com/watch?v=GUxJQyo96DA&t=8208s)]* **In The News: The congregation embracing the pastor as he is sent out** — I'm just showing you how corrupt and evil this world is, and people will literally point fingers at God. None of you have the right to point your finger at God.
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[2:31:48](https://www.youtube.com/watch?v=GUxJQyo96DA&t=9108s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[2:32:16](https://www.youtube.com/watch?v=GUxJQyo96DA&t=9136s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
@@ -364,9 +364,9 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - the love of many shall wax cold: You cold when you dressing like a woman in your room, but you want to get an automatic assault weapon and go and kill down innocent little kids. That's what God says. Yeah, you keep waiting on the government; I'ma believe what God say.
 
 
-*[[2:36:03](https://www.youtube.com/watch?v=GUxJQyo96DA&t=9363s)]* Stop blaming God; that was the moral of the class. Stop pointing fingers at God and stop pointing fingers at other people. Check your own spirit.
+*[[2:36:43](https://www.youtube.com/watch?v=GUxJQyo96DA&t=9403s)]* Stop blaming God; that was the moral of the class. Stop pointing fingers at God and stop pointing fingers at other people. Check your own spirit.
 
-**[Ecclesiastes 12:1](/bible/ecclesiastes/12#v1)**  *[[2:48:11](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10091s)]*
+**[Ecclesiastes 12:1](/bible/ecclesiastes/12#v1)**  *[[2:48:56](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10136s)]*
 
 > <sup>[1](/bible/ecclesiastes/12#v1)</sup> Remember now thy Creator in the days of thy youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them;
 
@@ -377,7 +377,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - when thou shalt say, I have no pleasure in them: I'm old, I'm broken down, I'm sick, now I want to call on God. It does not work that way.
 
 
-**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[2:51:41](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10301s)]*
+**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[2:51:55](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10315s)]*
 
 > <sup>[8](/bible/hebrews/12#v8)</sup> But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons.
 
@@ -386,7 +386,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - then are ye bastards, and not sons: So he's saying to sons of God, they're going to get some lumps, the same way the son of God, which is Christ, he got lumps. That's why I laugh at you people who rejoice when something bad happens to us, and the scriptures say through much tribulation we're going to enter the kingdom.
 
 
-**[Job 3:11-13](/bible/job/3#v11)**  *[[2:54:16](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10456s)]*
+**[Job 3:11-13](/bible/job/3#v11)**  *[[2:55:17](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10517s)]*
 
 > <sup>[11](/bible/job/3#v11)</sup> Why died I not from the womb? why did I not give up the ghost when I came out of the belly?
 
@@ -399,7 +399,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - I should have slept: then had I been at rest: So that's what Job describes death as. Death is a state of rest. Your spirit leaves you. When your spirit leaves your body, it goes to another dimension, and that's where God gives your spirit judgment.
 
 
-**[Matthew 16:28](/bible/matthew/16#v28)**  *[[2:58:20](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10700s)]*
+**[Matthew 16:28](/bible/matthew/16#v28)**  *[[2:58:38](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10718s)]*
 
 > <sup>[28](/bible/matthew/16#v28)</sup> Verily I say unto you, There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom.
 
@@ -408,7 +408,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - till they see the Son of man coming in his kingdom: So Christ was telling him, some of you have been reserved. You're going to live your life, you're going to die in your bed, but there's going to be a specific death day for you in the future where you're going to feel pain that you can't wrap your mind around.
 
 
-**[Ecclesiastes 5:8](/bible/ecclesiastes/5#v8)**  *[[3:03:18](https://www.youtube.com/watch?v=GUxJQyo96DA&t=10998s)]*
+**[Ecclesiastes 5:8](/bible/ecclesiastes/5#v8)**  *[[3:04:03](https://www.youtube.com/watch?v=GUxJQyo96DA&t=11043s)]*
 
 > <sup>[8](/bible/ecclesiastes/5#v8)</sup> If thou seest the oppression of the poor, and violent perverting of judgment and justice in a province, marvel not at the matter: for he that is higher than the highest regardeth; and there be higher than they.
 
@@ -419,7 +419,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - for he that is higher than the highest regardeth: Which is God. That's all they're saying, is that God is seeing the same things and he's regarding it.
 
 
-**[2 Chronicles 10:4](/bible/2-chronicles/10#v4)**  *[[3:10:00](https://www.youtube.com/watch?v=GUxJQyo96DA&t=11400s)]*
+**[2 Chronicles 10:4](/bible/2-chronicles/10#v4)**  *[[3:10:37](https://www.youtube.com/watch?v=GUxJQyo96DA&t=11437s)]*
 
 > <sup>[4](/bible/2-chronicles/10#v4)</sup> Thy father made our yoke grievous: now therefore ease thou somewhat the grievous servitude of thy father, and his heavy yoke that he put upon us, and we will serve thee.
 
@@ -430,9 +430,9 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - and his heavy yoke that he put upon us: You have physical yokes of irons that they put on us as slaves; you have spiritual yokes that they put on us as a condition.
 
 
-*[[3:14:44](https://www.youtube.com/watch?v=GUxJQyo96DA&t=11684s)]* The Gentiles thought there was no salvation for them. The Israelites who are living as Gentiles: the southern kingdom told them there's no hope. So it was a mystery amongst the Israelites, because remember there was 12 tribes and there was a split. You had the southern kingdom and the northern kingdom. The northern kingdom was no longer allowed to come to the temple to worship, so they went off to a Gentile state of mind. When Christ came, Christ only dealt with Judah, Benjamin and Levi, and he told them, go and find the lost sheep of the house of Israel. Who was the lost? The other 10 tribes that were living as Gentiles, calling themselves Colossians, Ephesians, Corinthians, Galatians.
+*[[3:15:00](https://www.youtube.com/watch?v=GUxJQyo96DA&t=11700s)]* The Gentiles thought there was no salvation for them. The Israelites who are living as Gentiles: the southern kingdom told them there's no hope. So it was a mystery amongst the Israelites, because remember there was 12 tribes and there was a split. You had the southern kingdom and the northern kingdom. The northern kingdom was no longer allowed to come to the temple to worship, so they went off to a Gentile state of mind. When Christ came, Christ only dealt with Judah, Benjamin and Levi, and he told them, go and find the lost sheep of the house of Israel. Who was the lost? The other 10 tribes that were living as Gentiles, calling themselves Colossians, Ephesians, Corinthians, Galatians.
 
-**[Colossians 1:26-27](/bible/colossians/1#v26)**  *[[3:17:11](https://www.youtube.com/watch?v=GUxJQyo96DA&t=11831s)]*
+**[Colossians 1:26-27](/bible/colossians/1#v26)**  *[[3:17:13](https://www.youtube.com/watch?v=GUxJQyo96DA&t=11833s)]*
 
 > <sup>[26](/bible/colossians/1#v26)</sup> Even the mystery which hath been hid from ages and from generations, but now is made manifest to his saints:
 
@@ -445,7 +445,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - the riches of the glory of this mystery among the Gentiles: Nobody should be reading Gentiles in the New Testament and saying it's the white man and the Chinese and the other nations.
 
 
-**[Matthew 15:1-2](/bible/matthew/15#v1)**  *[[3:34:13](https://www.youtube.com/watch?v=GUxJQyo96DA&t=12853s)]*
+**[Matthew 15:1-2](/bible/matthew/15#v1)**  *[[3:34:51](https://www.youtube.com/watch?v=GUxJQyo96DA&t=12891s)]*
 
 > <sup>[1](/bible/matthew/15#v1)</sup> Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying,
 >
@@ -456,7 +456,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - for they wash not their hands when they eat bread: There is no law that says you got to wash your hands before you eat. That was a tradition that they made up.
 
 
-**[Acts 14:1-4](/bible/acts/14#v1)**  *[[3:36:58](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13018s)]*
+**[Acts 14:1-4](/bible/acts/14#v1)**  *[[3:37:13](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13033s)]*
 
 > <sup>[1](/bible/acts/14#v1)</sup> And it came to pass in Iconium, that they went both together into the synagogue of the Jews, and so spake, that a great multitude both of the Jews and also of the Greeks believed.
 >
@@ -473,7 +473,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - and part held with the Jews, and part with the apostles: The apostles were of Christ. The Jews were the ones who had traditions and philosophies of how they controlled the church.
 
 
-**[Acts 15:1-2](/bible/acts/15#v1)**  *[[3:39:16](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13156s)]*
+**[Acts 15:1-2](/bible/acts/15#v1)**  *[[3:39:55](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13195s)]*
 
 > <sup>[1](/bible/acts/15#v1)</sup> And certain men which came down from Judea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.
 
@@ -484,7 +484,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - should go up to Jerusalem unto the apostles and elders: So they had to go to Jerusalem to sit down and have a council on, is this true? Because the church was making up things and making it hard for them to get salvation.
 
 
-*[[3:40:59](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13259s)]* If you don't know the history, you're going to say stupid stuff like, well, if I want to do this, if I want to change the Passover to another date, it says you can't judge me. That's not what it was talking about. They had a specific day; all Israel was unified on what date the high holy day was.
+*[[3:41:20](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13280s)]* If you don't know the history, you're going to say stupid stuff like, well, if I want to do this, if I want to change the Passover to another date, it says you can't judge me. That's not what it was talking about. They had a specific day; all Israel was unified on what date the high holy day was.
 
 **[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[3:41:51](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13311s)]*
 
@@ -501,7 +501,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - but the body is of Christ: You follow what Christ has to do. So that got nothing to do with saying I could make up my own Sabbath. Our Bishop taught us, read the whole chapter, so you don't isolate a scripture like a dumb Christian and try to use it in context of something that it's not.
 
 
-**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[3:50:39](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13839s)]*
+**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[3:51:29](https://www.youtube.com/watch?v=GUxJQyo96DA&t=13889s)]*
 
 > <sup>[38](/bible/numbers/15#v38)</sup> Speak unto the children of Israel, and bid them that they make them fringes in the borders of their garments throughout their generations, and that they put upon the fringe of the borders a ribband of blue:
 
@@ -512,7 +512,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - that ye may look upon it, and remember all the commandments of the Lord: The Bishop was the first person to say to do that, in 2005. So he was the first person to put that throughout the nation. Now all camps are wearing fringes like they always been doing it.
 
 
-**[Sirach 20:22-23](/bible/sirach/20#v22)**  *[[3:55:35](https://www.youtube.com/watch?v=GUxJQyo96DA&t=14135s)]*
+**[Sirach 20:22-23](/bible/sirach/20#v22)**  *[[3:55:55](https://www.youtube.com/watch?v=GUxJQyo96DA&t=14155s)]*
 
 > <sup>[22](/bible/sirach/20#v22)</sup> There is that destroyeth his own soul through bashfulness, and by accepting of persons overthroweth himself.
 
@@ -525,7 +525,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 - and maketh him his enemy for nothing: When you're saying you don't want nobody to know, you're telling Satan, this is just between me and you.
 
 
-**[James 5:16](/bible/james/5#v16)**  *[[3:57:21](https://www.youtube.com/watch?v=GUxJQyo96DA&t=14241s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[3:57:27](https://www.youtube.com/watch?v=GUxJQyo96DA&t=14247s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -550,7 +550,7 @@ Reading from An article shown on the screen: Shocking details on Salvador Ramos 
 
 ## In Closing
 
-*[[3:58:08](https://www.youtube.com/watch?v=GUxJQyo96DA&t=14288s)]* You keep me in prayer, because there's too many around me, and I don't like. I'm here for Israel. Most High in Christ bless you, Israel. Shalom, see you next week.
+*[[3:58:56](https://www.youtube.com/watch?v=GUxJQyo96DA&t=14336s)]* You keep me in prayer, because there's too many around me, and I don't like. I'm here for Israel. Most High in Christ bless you, Israel. Shalom, see you next week.
 
 ---
 

@@ -17,22 +17,22 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath"]
 
 ## Introduction
 
-*[[18:35](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1115s)]* Brothers and sisters, those of you who are new, please have your pens, papers and Bible out so you could take good notes. Today we're gonna talk about take up your mantle, answer the call. That's the title. That's actually an idiom. Last week I went over kicking against the pricks, which is actually an idiom. Today we're going to talk about another idiom. Mantle, what the hell's a mantle? You thinking of a lamp or something, right?
+*[[18:49](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1129s)]* Brothers and sisters, those of you who are new, please have your pens, papers and Bible out so you could take good notes. Today we're gonna talk about take up your mantle, answer the call. That's the title. That's actually an idiom. Last week I went over kicking against the pricks, which is actually an idiom. Today we're going to talk about another idiom. Mantle, what the hell's a mantle? You thinking of a lamp or something, right?
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from The definition of idiom  *[[19:25](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1165s)]*
+Reading from The definition of idiom  *[[19:55](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1195s)]*
 
 > A group of words established by usage as having a meaning not deducible from those of the individual words, for example, rain cats and dogs.
 
 </div>
 
 
-*[[20:30](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1230s)]* Today we're going to talk about the lives of Elijah and Elisha. Teacher, mentor to student. Teacher and mentor to student, because that's who we are. And as students we're supposed to show gratitude and respect to our elders, those who came before us in this truth.
+*[[20:22](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1222s)]* Today we're going to talk about the lives of Elijah and Elisha. Teacher, mentor to student. Teacher and mentor to student, because that's who we are. And as students we're supposed to show gratitude and respect to our elders, those who came before us in this truth.
 
-*[[21:18](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1278s)]* So you see Elijah being taken up in the chariot of fire. That's what the world calls so-called UFOs. And you see he's depicted as a black man. And of course Esau looks like the horse, a red, red man. So our forefathers are black people, and that's something that the world is gonna take notice of.
+*[[21:29](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1289s)]* So you see Elijah being taken up in the chariot of fire. That's what the world calls so-called UFOs. And you see he's depicted as a black man. And of course Esau looks like the horse, a red, red man. So our forefathers are black people, and that's something that the world is gonna take notice of.
 
 <div class="reading">
 
@@ -47,7 +47,7 @@ Reading from The words under the image of Elijah  *[[24:41](https://www.youtube.
 </div>
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[24:41](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1481s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[25:26](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1526s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -56,21 +56,21 @@ Reading from The words under the image of Elijah  *[[24:41](https://www.youtube.
 - he covereth the faces of the judges: The main judge is God. Second, you have Christ, you have the angels, the disciples, on down to the prophets. You've seen how they covered the image right there.
 
 
-**[1 Kings 18:21](/bible/1-kings/18#v21)**  *[[27:24](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1644s)]*
+**[1 Kings 18:21](/bible/1-kings/18#v21)**  *[[28:09](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1689s)]*
 
 > <sup>[21](/bible/1-kings/18#v21)</sup> And Elijah came unto all the people, and said, How long halt ye between two opinions? if the Lord be God, follow him: but if Baal, then follow him. And the people answered him not a word.
 
 - How long halt ye between two opinions?: How long are you going to be confused over two opinions, whether to serve God, the God of Abraham, Isaac and Jacob, or the god of the Hamites? Remember, our people was wholeheartedly into idolatry back then, the same way they are today. No new thing under the sun.
 
 
-**[1 Kings 18:23](/bible/1-kings/18#v23)**  *[[29:03](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1743s)]*
+**[1 Kings 18:23](/bible/1-kings/18#v23)**  *[[29:36](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1776s)]*
 
 > <sup>[23](/bible/1-kings/18#v23)</sup> Let them therefore give us two bullocks; and let them choose one bullock for themselves, and cut it in pieces, and lay it on wood, and put no fire under: and I will dress the other bullock, and lay it on wood, and put no fire under:
 
 - put no fire under: What is he telling you here? That the other nations, they also sacrificed, but they sacrificed unto devils. They weren't sacrificing to the one true God, because God never made a covenant with them. God never chose the Hamites. God never chose the or the Ishmaelites. Only chose the Israelites, so-called Negroes and Hispanics and Natives of today.
 
 
-**[1 Kings 18:27-28](/bible/1-kings/18#v27)**  *[[30:36](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1836s)]*
+**[1 Kings 18:27-28](/bible/1-kings/18#v27)**  *[[30:48](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1848s)]*
 
 > <sup>[27](/bible/1-kings/18#v27)</sup> And it came to pass at noon, that Elijah mocked them, and said, Cry aloud: for he is a god; either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth, and must be awaked.
 
@@ -81,35 +81,35 @@ Reading from The words under the image of Elijah  *[[24:41](https://www.youtube.
 - and cut themselves after their manner: This is why the Most High said what? Remember the law. No cuttings in your flesh. For those of you who traveled to Africa, a lot of the tribes still make cuttings of the flesh because it's tradition.
 
 
-**[1 Kings 18:31](/bible/1-kings/18#v31)**  *[[32:45](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1965s)]*
+**[1 Kings 18:31](/bible/1-kings/18#v31)**  *[[33:18](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=1998s)]*
 
 > <sup>[31](/bible/1-kings/18#v31)</sup> And Elijah took twelve stones, according to the number of the tribes of the sons of Jacob, unto whom the word of the Lord came, saying, Israel shall be thy name:
 
 - And Elijah took twelve stones: See, it's always about the twelve tribes of Israel. That's what this whole Bible is about. And that's one thing that the Christian church, our brothers and sisters who are stuck in the crack-infested church of confusion, they can't realize. They want to integrate the Bible with everybody else.
 
 
-**[1 Kings 18:36](/bible/1-kings/18#v36)**  *[[34:11](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2051s)]*
+**[1 Kings 18:36](/bible/1-kings/18#v36)**  *[[34:16](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2056s)]*
 
 > <sup>[36](/bible/1-kings/18#v36)</sup> And it came to pass at the time of the offering of the evening sacrifice, that Elijah the prophet came near, and said, Lord God of Abraham, Isaac, and of Israel, let it be known this day that thou art God in Israel, and that I am thy servant, and that I have done all these things at thy word.
 
 - Lord God of Abraham, Isaac, and of Israel: That's who he is. That's who he be. Not the Lord God of the whole world. Yes, he created everybody, we understand that, but he chose a particular people whom he always loved, who was always predestinated to make it to the kingdom. God can choose. That's why they call him a jealous God.
 
 
-**[1 Kings 18:39](/bible/1-kings/18#v39)**  *[[34:53](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2093s)]*
+**[1 Kings 18:39](/bible/1-kings/18#v39)**  *[[35:19](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2119s)]*
 
 > <sup>[39](/bible/1-kings/18#v39)</sup> And when all the people saw it, they fell on their faces: and they said, The Lord, he is the God; the Lord, he is the God.
 
 - The Lord, he is the God: Our people are always looking for a sign. The Jew requires a sign, just like our people today. But the only sign that they're going to get, like Moses prophesied about, is this: the Holy Bible, Deuteronomy 28.
 
 
-**[Deuteronomy 28:46](/bible/deuteronomy/28#v46)**  *[[35:37](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2137s)]*
+**[Deuteronomy 28:46](/bible/deuteronomy/28#v46)**  *[[35:55](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2155s)]*
 
 > <sup>[46](/bible/deuteronomy/28#v46)</sup> And they shall be upon thee for a sign and for a wonder, and upon thy seed for ever.
 
 - a sign and for a wonder: What's the they that shall be upon thee for a sign and for a wonder? The curses. That's not enough for our people. Us going into slavery, that's not enough. The shackles and chains over on our necks, that's not enough. The branding, the changing of name, the worshipping of the white man's religion. Our people lack faith.
 
 
-**[1 Kings 19:18](/bible/1-kings/19#v18)**  *[[39:50](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2390s)]*
+**[1 Kings 19:18](/bible/1-kings/19#v18)**  *[[39:53](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2393s)]*
 
 > <sup>[18](/bible/1-kings/19#v18)</sup> Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal, and every mouth which hath not kissed him.
 
@@ -118,7 +118,7 @@ Reading from The words under the image of Elijah  *[[24:41](https://www.youtube.
 - every mouth which hath not kissed him: Who's the him here? Baal, which was an idol. What are they doing around the Kaaba stone? They doing the same thing. They walking around it and they kissing that thing. Idolatry. Islam was never given to the Israelites. Only God's law, statutes and commandments.
 
 
-**[1 Kings 19:19-21](/bible/1-kings/19#v19)**  *[[41:23](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2483s)]*
+**[1 Kings 19:19-21](/bible/1-kings/19#v19)**  *[[41:49](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2509s)]*
 
 > <sup>[19](/bible/1-kings/19#v19)</sup> So he departed thence, and found Elisha the son of Shaphat, who was plowing with twelve yoke of oxen before him, and he with the twelfth: and Elijah passed by him, and cast his mantle upon him.
 
@@ -139,9 +139,9 @@ Reading from The words under the image of Elijah  *[[24:41](https://www.youtube.
 - and ministered unto him: What did Elisha have? It starts with the letter F. Faith. He had faith, because he went back, destroyed his oxen, cooked it, gave it to the people for food, and he destroyed the instruments. He said, I'm gonna go follow him. This is the true calling right here. This is my ministry right here. I'm gonna go up under that man so I could learn what he's doing. Why? Because he's a man of God.
 
 
-*[[46:26](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2786s)]* So Elisha understood the higher calling. That's why now it baffles me when you hear brothers with rank who are giving up their rank because their spouses, their wives are saying, look, you're not spending enough time with me. You're not moving in the spirit of Elisha. Where's your faith? Where's your wife's faith? Now, we're not saying to quit your job. Of course use discernment. But Elisha, he put everything to a halt to follow a greater purpose, a greater calling.
+*[[47:01](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2821s)]* So Elisha understood the higher calling. That's why now it baffles me when you hear brothers with rank who are giving up their rank because their spouses, their wives are saying, look, you're not spending enough time with me. You're not moving in the spirit of Elisha. Where's your faith? Where's your wife's faith? Now, we're not saying to quit your job. Of course use discernment. But Elisha, he put everything to a halt to follow a greater purpose, a greater calling.
 
-**[Luke 9:57-62](/bible/luke/9#v57)**  *[[47:58](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2878s)]*
+**[Luke 9:57-62](/bible/luke/9#v57)**  *[[48:17](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=2897s)]*
 
 > <sup>[57](/bible/luke/9#v57)</sup> And it came to pass, that, as they went in the way, a certain man said unto him, Lord, I will follow thee whithersoever thou goest.
 >
@@ -166,7 +166,7 @@ Reading from The words under the image of Elijah  *[[24:41](https://www.youtube.
 
 <div class="reading">
 
-Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3171s)]*
+Reading from The definition of furrow  *[[53:24](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3204s)]*
 
 > A long narrow trench made in the ground by a plow, especially for planting seeds or for irrigation.
 
@@ -175,7 +175,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 </div>
 
 
-**[Luke 9:62](/bible/luke/9#v62)**  *[[54:50](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3290s)]*
+**[Luke 9:62](/bible/luke/9#v62)**  *[[54:48](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3288s)]*
 
 > <sup>[62](/bible/luke/9#v62)</sup> And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.
 
@@ -191,14 +191,14 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - Remember Lot’s wife: What did she do? Use the same words that Christ just used in Luke 9:62. She looked back.
 
 
-**[1 Kings 19:19](/bible/1-kings/19#v19)**  *[[57:32](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3452s)]*
+**[1 Kings 19:19](/bible/1-kings/19#v19)**  *[[57:50](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3470s)]*
 
 > <sup>[19](/bible/1-kings/19#v19)</sup> So he departed thence, and found Elisha the son of Shaphat, who was plowing with twelve yoke of oxen before him, and he with the twelfth: and Elijah passed by him, and cast his mantle upon him.
 
 - twelve yoke of oxen: Representation of what, brothers? Twelve tribes of Israel, all throughout the Bible. There's one shepherd, there's twelve oxens. That requires extreme focus. It's a major responsibility we have, as the shepherds of Christ.
 
 
-**[Luke 14:28-30](/bible/luke/14#v28)**  *[[1:00:19](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3619s)]*
+**[Luke 14:28-30](/bible/luke/14#v28)**  *[[1:00:46](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3646s)]*
 
 > <sup>[28](/bible/luke/14#v28)</sup> For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?
 
@@ -213,14 +213,14 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 > <sup>[30](/bible/luke/14#v30)</sup> Saying, This man began to build, and was not able to finish.
 
 
-**[Luke 14:33](/bible/luke/14#v33)**  *[[1:03:21](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3801s)]*
+**[Luke 14:33](/bible/luke/14#v33)**  *[[1:03:33](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3813s)]*
 
 > <sup>[33](/bible/luke/14#v33)</sup> So likewise, whosoever he be of you that forsaketh not all that he hath, he cannot be my disciple.
 
 - he cannot be my disciple: Elisha understood that. He's like, no, I must be a disciple of this man.
 
 
-**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:03:21](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3801s)]*
+**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:03:58](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3838s)]*
 
 > <sup>[20](/bible/2-peter/2#v20)</sup> For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
 
@@ -231,7 +231,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - it had been better for them: It would have been better for you never to find Israel United in Christ on YouTube under Bishop Nathanyel. It would have been better for you never to click on a video.
 
 
-**[Sirach 38:24-25](/bible/sirach/38#v24)**  *[[1:04:56](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3896s)]*
+**[Sirach 38:24-25](/bible/sirach/38#v24)**  *[[1:05:44](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=3944s)]*
 
 > <sup>[24](/bible/sirach/38#v24)</sup> The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.
 
@@ -246,7 +246,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - whose talk is of bullocks?: So these brothers, all they do is talk about money-making opportunities with their job. They never talk about the scriptures.
 
 
-**[Sirach 38:33-34](/bible/sirach/38#v33)**  *[[1:08:44](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4124s)]*
+**[Sirach 38:33-34](/bible/sirach/38#v33)**  *[[1:08:51](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4131s)]*
 
 > <sup>[33](/bible/sirach/38#v33)</sup> They shall not be sought for in publick counsel, nor sit high in the congregation: they shall not sit on the judges’ seat, nor understand the sentence of judgment: they cannot declare justice and judgment; and they shall not be found where parables are spoken.
 
@@ -263,7 +263,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - the work of their craft: And Elisha understood that, and he gave all of that up.
 
 
-**[Sirach 6:34-37](/bible/sirach/6#v34)**  *[[1:11:14](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4274s)]*
+**[Sirach 6:34-37](/bible/sirach/6#v34)**  *[[1:11:18](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4278s)]*
 
 > <sup>[34](/bible/sirach/6#v34)</sup> Stand in the multitude of the elders; and cleave unto him that is wise.
 
@@ -282,7 +282,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - wisdom at thine own desire: You're gonna make time. You're not gonna have an excuse.
 
 
-**[James 1:5-8](/bible/james/1#v5)**  *[[1:13:51](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4431s)]*
+**[James 1:5-8](/bible/james/1#v5)**  *[[1:14:11](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4451s)]*
 
 > <sup>[5](/bible/james/1#v5)</sup> If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
 
@@ -299,7 +299,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - A double minded man: A man that's always occupied in his work is unstable in all his ways.
 
 
-**[Matthew 6:19-20](/bible/matthew/6#v19)**  *[[1:17:00](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4620s)]*
+**[Matthew 6:19-20](/bible/matthew/6#v19)**  *[[1:17:14](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4634s)]*
 
 > <sup>[19](/bible/matthew/6#v19)</sup> Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:
 >
@@ -308,60 +308,60 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - treasures in heaven: So that's the ultimate bank right there. The best money market account on this planet earth, not with Citibank or Bank of America, is with the bank of the Most High. Everlasting interest.
 
 
-**[1 Kings 19:20](/bible/1-kings/19#v20)**  *[[1:19:51](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4791s)]*
+**[1 Kings 19:20](/bible/1-kings/19#v20)**  *[[1:20:16](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4816s)]*
 
 > <sup>[20](/bible/1-kings/19#v20)</sup> And he left the oxen, and ran after Elijah, and said, Let me, I pray thee, kiss my father and my mother, and then I will follow thee. And he said unto him, Go back again: for what have I done to thee?
 
 - ran after Elijah: So this is one of the reasons why he ran after Elijah. Why? Because the prophets were the ones that wore the mantle. He knew this. So what he did is he correlated the mantle to the man that passed him. He's like, that man is a prophet.
 
 
-**[2 Kings 1:8](/bible/2-kings/1#v8)**  *[[1:21:39](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4899s)]*
+**[2 Kings 1:8](/bible/2-kings/1#v8)**  *[[1:21:56](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4916s)]*
 
 > <sup>[8](/bible/2-kings/1#v8)</sup> And they answered him, He was an hairy man, and girt with a girdle of leather about his loins. And he said, It is Elijah the Tishbite.
 
 - He was an hairy man: Elijah was not an Edomite. He was a hairy man because of what? The mantle that he wore. They had fur mantles as well.
 
 
-**[Matthew 3:4](/bible/matthew/3#v4)**  *[[1:22:24](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4944s)]*
+**[Matthew 3:4](/bible/matthew/3#v4)**  *[[1:23:04](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=4984s)]*
 
 > <sup>[4](/bible/matthew/3#v4)</sup> And the same John had his raiment of camel’s hair, and a leathern girdle about his loins; and his meat was locusts and wild honey.
 
 - a leathern girdle about his loins: Just like the forefather Elijah had. So this is how the prophets dressed. A lot of them wore mantles. So that's how Elisha knew: I got to run after this guy, because he's somebody special.
 
 
-*[[1:24:10](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5050s)]* Him being hesitant, that wasn't uncommon. Now he wasn't hesitant because he didn't want to do it. He's the one who ran after Elijah in the first place.
+*[[1:24:14](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5054s)]* Him being hesitant, that wasn't uncommon. Now he wasn't hesitant because he didn't want to do it. He's the one who ran after Elijah in the first place.
 
-**[Exodus 4:10](/bible/exodus/4#v10)**  *[[1:24:10](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5050s)]*
+**[Exodus 4:10](/bible/exodus/4#v10)**  *[[1:24:30](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5070s)]*
 
 > <sup>[10](/bible/exodus/4#v10)</sup> And Moses said unto the Lord, O my Lord, I am not eloquent, neither heretofore, nor since thou hast spoken unto thy servant: but I am slow of speech, and of a slow tongue.
 
 - I am slow of speech: Meaning he wasn't that fluent in the Hebrew.
 
 
-**[Exodus 4:14](/bible/exodus/4#v14)**  *[[1:25:02](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5102s)]*
+**[Exodus 4:14](/bible/exodus/4#v14)**  *[[1:25:25](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5125s)]*
 
 > <sup>[14](/bible/exodus/4#v14)</sup> And the anger of the Lord was kindled against Moses, and he said, Is not Aaron the Levite thy brother? I know that he can speak well. And also, behold, he cometh forth to meet thee: and when he seeth thee, he will be glad in his heart.
 
 - the anger of the Lord was kindled: Now the Most High is upset, because the Most High speaking to you face to face, and you're still questioning him, doubting him, doubting yourself.
 
 
-**[Jeremiah 1:6](/bible/jeremiah/1#v6)**  *[[1:25:47](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5147s)]*
+**[Jeremiah 1:6](/bible/jeremiah/1#v6)**  *[[1:26:09](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5169s)]*
 
 > <sup>[6](/bible/jeremiah/1#v6)</sup> Then said I, Ah, Lord God! behold, I cannot speak: for I am a child.
 
 - behold, I cannot speak: I'm just bringing this out to show you, brothers, that it wasn't uncommon for our forefathers to be hesitant.
 
 
-**[Jonah 1:3](/bible/jonah/1#v3)**  *[[1:26:48](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5208s)]*
+**[Jonah 1:3](/bible/jonah/1#v3)**  *[[1:26:50](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5210s)]*
 
 > <sup>[3](/bible/jonah/1#v3)</sup> But Jonah rose up to flee unto Tarshish from the presence of the Lord, and went down to Joppa; and he found a ship going to Tarshish: so he paid the fare thereof, and went down into it, to go with them unto Tarshish from the presence of the Lord.
 
 - But Jonah rose up to flee: So Jonah fled from the presence of the Lord.
 
 
-*[[1:27:48](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5268s)]* This is our mantle right here, the IUIC garment. There should be pride in this.
+*[[1:28:18](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5298s)]* This is our mantle right here, the IUIC garment. There should be pride in this.
 
-**[Sirach 19:29-30](/bible/sirach/19#v29)**  *[[1:27:48](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5268s)]*
+**[Sirach 19:29-30](/bible/sirach/19#v29)**  *[[1:28:38](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5318s)]*
 
 > <sup>[29](/bible/sirach/19#v29)</sup> A man may be known by his look, and one that hath understanding by his countenance, when thou meetest him.
 
@@ -372,7 +372,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - A man’s attire: And your attire tell you who you are.
 
 
-**[Proverbs 7:10](/bible/proverbs/7#v10)**  *[[1:28:41](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5321s)]*
+**[Proverbs 7:10](/bible/proverbs/7#v10)**  *[[1:29:14](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5354s)]*
 
 > <sup>[10](/bible/proverbs/7#v10)</sup> And, behold, there met him a woman with the attire of an harlot, and subtil of heart.
 
@@ -392,44 +392,44 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - make bare the leg: When your leg is bare and somebody can see your thighs, you are a. That's why in Proverbs 7 verse 10 it says the attire of a.
 
 
-*[[1:31:15](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5475s)]* So this is how the Israelites dressed. We had mantles. That was our thing. That's why the Most High put the spirit on the Bishop to create this garment. So Elisha answered the call that was bestowed upon him by the Most High, using the prophet Elijah.
+*[[1:31:36](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5496s)]* So this is how the Israelites dressed. We had mantles. That was our thing. That's why the Most High put the spirit on the Bishop to create this garment. So Elisha answered the call that was bestowed upon him by the Most High, using the prophet Elijah.
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[1:32:55](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5575s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[1:33:05](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5585s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
 - many are called, but few are chosen: Who called you, brothers in here? The Most High and Christ. But through what avenue? Did he put his big black hands through the atmosphere, through the skies, and told you, hey, do this, do that, like he did with our forefathers that we just read, Moses, Jeremiah, Jonah? Or did he use somebody? Me, it was YouTube.
 
 
-**[Isaiah 48:12](/bible/isaiah/48#v12)**  *[[1:33:50](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5630s)]*
+**[Isaiah 48:12](/bible/isaiah/48#v12)**  *[[1:34:11](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5651s)]*
 
 > <sup>[12](/bible/isaiah/48#v12)</sup> Hearken unto me, O Jacob and Israel, my called; I am he; I am the first, I also am the last.
 
 - O Jacob and Israel, my called: But your faith and your works is gonna establish if you are chosen or not. We are all called, but the Bible says many are called but few are chosen, and the many that's called is Israel.
 
 
-**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[1:34:42](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5682s)]*
+**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[1:34:40](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5680s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 
 - thine eyes shall see thy teachers: Your eyes is going to see your teachers, whether it be on YouTube, or whether it be right here. Maybe you seen a brother with fringes on. Same thing with Elisha. He knew what that mantle represented. You ain't supposed to be ashamed of who you are.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[1:35:28](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5728s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[1:36:03](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5763s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
 - But the Comforter, which is the Holy Ghost: So that's the Bible, the spirit of Christ that's in the Bible. That's the comforter. Thy teachers are going to be what? Reading out of the Bible.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:36:20](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5780s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:37:00](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5820s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
 - discontinue from thine heritage: Your heritage is your law, your customs, your land, your food that you eat. So God was prophesying to Jeremiah about a future tense that would happen to the children of Israel.
 
 
-**[1 Corinthians 1:26-28](/bible/1-corinthians/1#v26)**  *[[1:37:12](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5832s)]*
+**[1 Corinthians 1:26-28](/bible/1-corinthians/1#v26)**  *[[1:37:51](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5871s)]*
 
 > <sup>[26](/bible/1-corinthians/1#v26)</sup> For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:
 
@@ -444,7 +444,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - things which are despised, hath God chosen: And we are the despised, that God said he's gonna use us to confound the mighty. We're just vessels that the Most High is using.
 
 
-**[1 Timothy 6:12](/bible/1-timothy/6#v12)**  *[[1:39:35](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=5975s)]*
+**[1 Timothy 6:12](/bible/1-timothy/6#v12)**  *[[1:40:34](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6034s)]*
 
 > <sup>[12](/bible/1-timothy/6#v12)</sup> Fight the good fight of faith, lay hold on eternal life, whereunto thou art also called, and hast professed a good profession before many witnesses.
 
@@ -457,14 +457,14 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 
 *[[1:42:47](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6167s)]* **In The News: A scene from the movie 300, the men giving their professions: "I'm a potter." "I'm a sculptor." "I am a blacksmith."** — Remember the movie 300? The 300 were the Lacedemonians, which were the Israelites. You read about that in the book of Maccabees. They were black people. What is your profession? Because you know that's what brothers say, because they want to impress the woman: well, Bishop Nathanyel, I'm a civil engineer and I make 300, 300 a year. Nah, they do that for the woman. This is what y'all brothers should be doing when you go on the stage. Sisters, don't get hypnotized by the abs. It ain't real. So these men had jobs, they had occupations. Watch this. Pay attention. You hear that? That's some powerful stuff right there, brothers. Brothers, what's your profession? Man, we got a lot of work to do.
 
-**[2 Timothy 4:5](/bible/2-timothy/4#v5)**  *[[1:45:43](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6343s)]*
+**[2 Timothy 4:5](/bible/2-timothy/4#v5)**  *[[1:45:44](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6344s)]*
 
 > <sup>[5](/bible/2-timothy/4#v5)</sup> But watch thou in all things, endure afflictions, do the work of an evangelist, make full proof of thy ministry.
 
 - do the work of an evangelist: That's why Christ said, look, we don't have no homes.
 
 
-**[Romans 12:6-7](/bible/romans/12#v6)**  *[[1:45:43](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6343s)]*
+**[Romans 12:6-7](/bible/romans/12#v6)**  *[[1:46:22](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6382s)]*
 
 > <sup>[6](/bible/romans/12#v6)</sup> Having then gifts differing according to the grace that is given to us, whether prophecy, let us prophesy according to the proportion of faith;
 
@@ -475,7 +475,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - let us wait on our ministering: Wait on your ministry. That's what Elisha understood, and that's what he did.
 
 
-**[Galatians 4:1-2](/bible/galatians/4#v1)**  *[[1:46:39](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6399s)]*
+**[Galatians 4:1-2](/bible/galatians/4#v1)**  *[[1:47:28](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6448s)]*
 
 > <sup>[1](/bible/galatians/4#v1)</sup> Now I say, That the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all;
 
@@ -492,7 +492,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - under tutors and governors: So Elisha was under Elijah. Tutors and governors, the same way we're up under the bishop and deacons. You always gotta remember gratitude. We don't show respect. We like to show preeminence. We always have to show respect, no matter what.
 
 
-**[2 Kings 2:2-3](/bible/2-kings/2#v2)**  *[[1:50:55](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6655s)]*
+**[2 Kings 2:2-3](/bible/2-kings/2#v2)**  *[[1:51:23](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6683s)]*
 
 > <sup>[2](/bible/2-kings/2#v2)</sup> And Elijah said unto Elisha, Tarry here, I pray thee; for the Lord hath sent me to Beth–el. And Elisha said unto him, As the Lord liveth, and as thy soul liveth, I will not leave thee. So they went down to Beth–el.
 
@@ -503,7 +503,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - hold ye your peace: He said, yeah, I know it, but yo, just shut your mouth. I know that already. But I want to be with him. Because Elisha was always up under Elijah.
 
 
-**[2 Kings 2:9-13](/bible/2-kings/2#v9)**  *[[1:55:23](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6923s)]*
+**[2 Kings 2:9-13](/bible/2-kings/2#v9)**  *[[1:55:25](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=6925s)]*
 
 > <sup>[9](/bible/2-kings/2#v9)</sup> And it came to pass, when they were gone over, that Elijah said unto Elisha, Ask what I shall do for thee, before I be taken away from thee. And Elisha said, I pray thee, let a double portion of thy spirit be upon me.
 
@@ -526,9 +526,9 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - He took up also the mantle of Elijah: Now before, remember, when Elijah first seen him, Elijah put the mantle on him. Now the mantle drops, and he went and took it up, meaning now he was going to take on the role of the prophet, role of the teacher, take on Elijah's role, that double portion. He took it up willingly to take on those responsibilities.
 
 
-*[[1:59:22](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7162s)]* So all of this is faith. Imagine if Elisha lacked faith. His faith is what allowed him to move like Elijah. His faith is what allowed him to split the Jordan River again, being without Elijah's presence.
+*[[1:59:54](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7194s)]* So all of this is faith. Imagine if Elisha lacked faith. His faith is what allowed him to move like Elijah. His faith is what allowed him to split the Jordan River again, being without Elijah's presence.
 
-**[Hebrews 11:3-6](/bible/hebrews/11#v3)**  *[[2:00:13](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7213s)]*
+**[Hebrews 11:3-6](/bible/hebrews/11#v3)**  *[[2:00:39](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7239s)]*
 
 > <sup>[3](/bible/hebrews/11#v3)</sup> Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.
 
@@ -551,7 +551,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - a rewarder of them that diligently seek him: And you diligently seek him by keeping his commandments in the faith of Christ.
 
 
-**[Hebrews 11:7](/bible/hebrews/11#v7)**  *[[2:04:13](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7453s)]*
+**[Hebrews 11:7](/bible/hebrews/11#v7)**  *[[2:04:15](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7455s)]*
 
 > <sup>[7](/bible/hebrews/11#v7)</sup> By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned the world, and became heir of the righteousness which is by faith.
 
@@ -562,7 +562,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 
 *[[2:05:48](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7548s)]* **In The News: A pastor, in the clip: "Why is it red? Because God said in the 17th chapter that he made all nations of one blood." "They both got to obey God or they go into hell together."** — That crap that he was uttering, some of y'all might not believe, think we're making it up. Christianity is a hell of a drug. Sounds like some damn Uncle Ruckus from The Boondocks with that voice, man. Bishop Nathanyel says sharks got red blood too. This is what we deal with in the damn Christian church, man. Unbelievable. But hopefully our brother repents out of that, and get the yoke of bondage of the white man's hand from off his dirty black neck.
 
-**[Hebrews 11:11-13](/bible/hebrews/11#v11)**  *[[2:08:38](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7718s)]*
+**[Hebrews 11:11-13](/bible/hebrews/11#v11)**  *[[2:09:10](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7750s)]*
 
 > <sup>[11](/bible/hebrews/11#v11)</sup> Through faith also Sara herself received strength to conceive seed, and was delivered of a child when she was past age, because she judged him faithful who had promised.
 
@@ -577,7 +577,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - strangers and pilgrims on the earth: And that's what we do now. We are strangers and pilgrims right here in America.
 
 
-**[Hebrews 6:10-11](/bible/hebrews/6#v10)**  *[[2:10:56](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7856s)]*
+**[Hebrews 6:10-11](/bible/hebrews/6#v10)**  *[[2:11:12](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=7872s)]*
 
 > <sup>[10](/bible/hebrews/6#v10)</sup> For God is not unrighteous to forget your work and labour of love, which ye have shewed toward his name, in that ye have ministered to the saints, and do minister.
 >
@@ -595,44 +595,44 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - a double portion of thy spirit be upon me: Now because of his obedience, because of Elisha's diligence and obedience and faith, God put that double spirit of Elijah on him, and he was able to do more miracles than his teacher. And guess what? That is the job of every leader in Israel United in Christ: to produce more leaders, better leaders. Not even more leaders, better leaders than yourselves. You don't want them to be equal to you. Our job is to produce better leaders than ourselves.
 
 
-**[2 Kings 2:21](/bible/2-kings/2#v21)**  *[[2:14:00](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8040s)]*
+**[2 Kings 2:21](/bible/2-kings/2#v21)**  *[[2:14:32](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8072s)]*
 
 > <sup>[21](/bible/2-kings/2#v21)</sup> And he went forth unto the spring of the waters, and cast the salt in there, and said, Thus saith the Lord, I have healed these waters; there shall not be from thence any more death or barren land.
 
 - I have healed these waters: How was he able to do those things? Faith. It wasn't a magical cape. It wasn't a Doctor Strange mantle. It was the faith that was in him, in that double portion of Elijah's spirit.
 
 
-*[[2:16:26](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8186s)]* These are just some of the miracles that he performed.
+*[[2:16:51](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8211s)]* These are just some of the miracles that he performed.
 
-**[2 Kings 6:6](/bible/2-kings/6#v6)**  *[[2:17:12](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8232s)]*
+**[2 Kings 6:6](/bible/2-kings/6#v6)**  *[[2:17:49](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8269s)]*
 
 > <sup>[6](/bible/2-kings/6#v6)</sup> And the man of God said, Where fell it? And he shewed him the place. And he cut down a stick, and cast it in thither; and the iron did swim.
 
 - and the iron did swim: That was another miracle he did.
 
 
-**[2 Kings 6:17](/bible/2-kings/6#v17)**  *[[2:19:37](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8377s)]*
+**[2 Kings 6:17](/bible/2-kings/6#v17)**  *[[2:19:56](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8396s)]*
 
 > <sup>[17](/bible/2-kings/6#v17)</sup> And Elisha prayed, and said, Lord, I pray thee, open his eyes, that he may see. And the Lord opened the eyes of the young man; and he saw: and, behold, the mountain was full of horses and chariots of fire round about Elisha.
 
 - chariots of fire round about Elisha: Black angels surrounding Elisha. Black angels, what the world calls UFOs. I strongly believe this can happen again, if we strongly apply and have faith. One day Esau is gonna see us out there, and he's gonna see the chariots right behind us.
 
 
-**[2 Kings 4:34](/bible/2-kings/4#v34)**  *[[2:23:54](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8634s)]*
+**[2 Kings 4:34](/bible/2-kings/4#v34)**  *[[2:23:51](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8631s)]*
 
 > <sup>[34](/bible/2-kings/4#v34)</sup> And he went up, and lay upon the child, and put his mouth upon his mouth, and his eyes upon his eyes, and his hands upon his hands: and he stretched himself upon the child; and the flesh of the child waxed warm.
 
 - the flesh of the child waxed warm: So he brought that child back to life.
 
 
-**[2 Kings 5:14](/bible/2-kings/5#v14)**  *[[2:26:56](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8816s)]*
+**[2 Kings 5:14](/bible/2-kings/5#v14)**  *[[2:27:32](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8852s)]*
 
 > <sup>[14](/bible/2-kings/5#v14)</sup> Then went he down, and dipped himself seven times in Jordan, according to the saying of the man of God: and his flesh came again like unto the flesh of a little child, and he was clean.
 
 - like unto the flesh of a little child: So he was cured. Elisha used his faith. That double portion was added unto him, and he was able to do many miracles.
 
 
-**[John 14:12](/bible/john/14#v12)**  *[[2:27:44](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8864s)]*
+**[John 14:12](/bible/john/14#v12)**  *[[2:28:15](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=8895s)]*
 
 > <sup>[12](/bible/john/14#v12)</sup> Verily, verily, I say unto you, He that believeth on me, the works that I do shall he do also; and greater works than these shall he do; because I go unto my Father.
 
@@ -648,7 +648,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 - O my father, my father: Same thing that Elisha said, right? Remember when Elijah went up, what did he say? O my father, my father.
 
 
-**[2 Kings 13:19-20](/bible/2-kings/13#v19)**  *[[2:30:54](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=9054s)]*
+**[2 Kings 13:19-20](/bible/2-kings/13#v19)**  *[[2:31:20](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=9080s)]*
 
 > <sup>[19](/bible/2-kings/13#v19)</sup> And the man of God was wroth with him, and said, Thou shouldest have smitten five or six times; then hadst thou smitten Syria till thou hadst consumed it: whereas now thou shalt smite Syria but thrice.
 
@@ -665,7 +665,7 @@ Reading from The definition of furrow  *[[52:51](https://www.youtube.com/watch?v
 
 ## In Closing
 
-*[[2:31:43](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=9103s)]* So all praises to the Most High. We're gonna end it on that. Hopefully brothers and sisters got something.
+*[[2:32:13](https://www.youtube.com/watch?v=EjqGrbgaTaw&t=9133s)]* So all praises to the Most High. We're gonna end it on that. Hopefully brothers and sisters got something.
 
 ---
 

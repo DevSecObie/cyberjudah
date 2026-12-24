@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "egypt", "faith"]
 
 ## Introduction
 
-*[[7:32](https://www.youtube.com/watch?v=trxlr3EBggY&t=452s)]* All praises to the Most High. Glad to be back in Gastonia, all praise to the Most High. And we are here, and I'm going to actually continue a class that I did last week, but the title is different. We give thanks and honor and glory to our Father for allowing us to come together and fellowship. And we are in the season of our historical deliverance, the Passover season; we're coming up on it. Tonight's class is entitled Vision, Faith and Deliverance. So I'm going to deal with these three points: I'm going to deal with vision, faith and deliverance. I'm going to deal with them in stages. It's different from the title that I had last week, but it's a continuation in terms of the order that we were going in.
+*[[8:32](https://www.youtube.com/watch?v=trxlr3EBggY&t=512s)]* All praises to the Most High. Glad to be back in Gastonia, all praise to the Most High. And we are here, and I'm going to actually continue a class that I did last week, but the title is different. We give thanks and honor and glory to our Father for allowing us to come together and fellowship. And we are in the season of our historical deliverance, the Passover season; we're coming up on it. Tonight's class is entitled Vision, Faith and Deliverance. So I'm going to deal with these three points: I'm going to deal with vision, faith and deliverance. I'm going to deal with them in stages. It's different from the title that I had last week, but it's a continuation in terms of the order that we were going in.
 
 ## Scriptures Opened
 
-*[[12:14](https://www.youtube.com/watch?v=trxlr3EBggY&t=734s)]* **How do we fall?** — When we find ourselves living, or what I shall say merely existing, I'm talking about us as black people, as the Israelites: we're living in this society, we're living in this world, and we're not living according to what God made us to be; we're living according to someone else's definition. When we find ourselves living or merely existing outside of our creation, meaning the way God created us, it begs the question: how do we fall from what God created us to be? So that's what we first have to look at.
+*[[12:41](https://www.youtube.com/watch?v=trxlr3EBggY&t=761s)]* **How do we fall?** — When we find ourselves living, or what I shall say merely existing, I'm talking about us as black people, as the Israelites: we're living in this society, we're living in this world, and we're not living according to what God made us to be; we're living according to someone else's definition. When we find ourselves living or merely existing outside of our creation, meaning the way God created us, it begs the question: how do we fall from what God created us to be? So that's what we first have to look at.
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[14:44](https://www.youtube.com/watch?v=trxlr3EBggY&t=884s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[15:17](https://www.youtube.com/watch?v=trxlr3EBggY&t=917s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "egypt", "faith"]
 - out of the way of understanding: Outside of the way of understanding is talking about God's laws, God's commandments. God gave his people, his heritage, the Israelites.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[15:37](https://www.youtube.com/watch?v=trxlr3EBggY&t=937s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[15:52](https://www.youtube.com/watch?v=trxlr3EBggY&t=952s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -45,9 +45,9 @@ tags: ["IUIC in the ClassRoom", "egypt", "faith"]
 - where also our Lord was crucified: They did not crucify the physical Jesus here, but the truth about Jesus is not taught in this land at all, not even a little bit.
 
 
-*[[21:27](https://www.youtube.com/watch?v=trxlr3EBggY&t=1287s)]* I remember before I came to this truth I would ask those questions, even internally, spiritually: what did we do to be treated so badly? What did we do to catch so much hell? Why us? Why is it that I'm getting the mistreatment? Why am I getting the short end of the stick? These are questions that all our people have; they just haven't gotten to the solutions. The Bible would explain it, but our people walk around with these question marks in their heads, just like I did before I knew anything about the truth.
+*[[21:15](https://www.youtube.com/watch?v=trxlr3EBggY&t=1275s)]* I remember before I came to this truth I would ask those questions, even internally, spiritually: what did we do to be treated so badly? What did we do to catch so much hell? Why us? Why is it that I'm getting the mistreatment? Why am I getting the short end of the stick? These are questions that all our people have; they just haven't gotten to the solutions. The Bible would explain it, but our people walk around with these question marks in their heads, just like I did before I knew anything about the truth.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[25:18](https://www.youtube.com/watch?v=trxlr3EBggY&t=1518s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[25:54](https://www.youtube.com/watch?v=trxlr3EBggY&t=1554s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "egypt", "faith"]
 
 <div class="reading">
 
-Reading from A dictionary definition of wise  *[[29:30](https://www.youtube.com/watch?v=trxlr3EBggY&t=1770s)]*
+Reading from A dictionary definition of wise  *[[30:34](https://www.youtube.com/watch?v=trxlr3EBggY&t=1834s)]*
 
 > Having or showing experience, knowledge, and good judgment.
 
@@ -73,7 +73,7 @@ Reading from A dictionary definition of wise  *[[29:30](https://www.youtube.com/
 </div>
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[32:15](https://www.youtube.com/watch?v=trxlr3EBggY&t=1935s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[33:04](https://www.youtube.com/watch?v=trxlr3EBggY&t=1984s)]*
 
 > <sup>[7](/bible/malachi/2#v7)</sup> For the priest’s lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the Lord of hosts.
 
@@ -84,7 +84,7 @@ Reading from A dictionary definition of wise  *[[29:30](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from Dictionary definitions of wise, sagacious and wisdom  *[[34:41](https://www.youtube.com/watch?v=trxlr3EBggY&t=2081s)]*
+Reading from Dictionary definitions of wise, sagacious and wisdom  *[[35:14](https://www.youtube.com/watch?v=trxlr3EBggY&t=2114s)]*
 
 > Wise: having or showing experience, knowledge, and good judgment.
 
@@ -146,7 +146,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 </div>
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[56:49](https://www.youtube.com/watch?v=trxlr3EBggY&t=3409s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[57:01](https://www.youtube.com/watch?v=trxlr3EBggY&t=3421s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -161,7 +161,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 
 *[[1:08:48](https://www.youtube.com/watch?v=trxlr3EBggY&t=4128s)]* **In The News: A video Bishop Nathanyel sent: "White student throws cotton and whips black students"** — The reason why he's bold, because he knows all his white folks is behind him. People will be standing by and we'll watch that go down and be like, damn, that's terrible.
 
-**[Ecclesiastes 3:8](/bible/ecclesiastes/3#v8)**  *[[1:13:04](https://www.youtube.com/watch?v=trxlr3EBggY&t=4384s)]*
+**[Ecclesiastes 3:8](/bible/ecclesiastes/3#v8)**  *[[1:13:42](https://www.youtube.com/watch?v=trxlr3EBggY&t=4422s)]*
 
 > <sup>[8](/bible/ecclesiastes/3#v8)</sup> A time to love, and a time to hate; a time of war, and a time of peace.
 
@@ -174,7 +174,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - a time of war, and a time of peace: The scriptures said come out from among them. What in the world are we trying to join hands with these people for? They only mean our total death. The scriptures say, if at all, if it be possible, let us live at peace with all men.
 
 
-**[Isaiah 1:3-9](/bible/isaiah/1#v3)**  *[[1:19:30](https://www.youtube.com/watch?v=trxlr3EBggY&t=4770s)]*
+**[Isaiah 1:3-9](/bible/isaiah/1#v3)**  *[[1:20:08](https://www.youtube.com/watch?v=trxlr3EBggY&t=4808s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -239,7 +239,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - Except the Lord of hosts had left unto us a very small remnant: This is what we were getting to.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[1:41:16](https://www.youtube.com/watch?v=trxlr3EBggY&t=6076s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[1:41:31](https://www.youtube.com/watch?v=trxlr3EBggY&t=6091s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -250,16 +250,16 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - I sanctified thee, and I ordained thee a prophet unto the nations: I ordained you a prophet unto the nation. You men, and these women are supposed to have that respect about you, and they're supposed to have a respect about themselves.
 
 
-**[Isaiah 1:9](/bible/isaiah/1#v9)**  *[[1:44:29](https://www.youtube.com/watch?v=trxlr3EBggY&t=6269s)]*
+**[Isaiah 1:9](/bible/isaiah/1#v9)**  *[[1:44:52](https://www.youtube.com/watch?v=trxlr3EBggY&t=6292s)]*
 
 > <sup>[9](/bible/isaiah/1#v9)</sup> Except the Lord of hosts had left unto us a very small remnant, we should have been as Sodom, and we should have been like unto Gomorrah.
 
 - Except the Lord of hosts had left unto us a very small remnant: So the Lord had to set up a remnant that ain't going for the BS, and with this remnant we're going to employ the vision, and we're going to use faith to back us.
 
 
-*[[1:45:23](https://www.youtube.com/watch?v=trxlr3EBggY&t=6323s)]* **Organized unity** — What is it that all other nations, and even animals, and even insects practice that we don't do as a collective? We don't have organized unity. The insects have organized unity. You go out there and hit one of those wasp nests that be hanging on these trees and buildings: ain't one gonna sting you, the whole house gonna tear your behind up.
+*[[1:45:44](https://www.youtube.com/watch?v=trxlr3EBggY&t=6344s)]* **Organized unity** — What is it that all other nations, and even animals, and even insects practice that we don't do as a collective? We don't have organized unity. The insects have organized unity. You go out there and hit one of those wasp nests that be hanging on these trees and buildings: ain't one gonna sting you, the whole house gonna tear your behind up.
 
-**[1 Maccabees 2:48-51](/bible/1-maccabees/2#v48)**  *[[1:49:27](https://www.youtube.com/watch?v=trxlr3EBggY&t=6567s)]*
+**[1 Maccabees 2:48-51](/bible/1-maccabees/2#v48)**  *[[1:49:47](https://www.youtube.com/watch?v=trxlr3EBggY&t=6587s)]*
 
 > <sup>[48](/bible/1-maccabees/2#v48)</sup> So they recovered the law out of the hand of the Gentiles, and out of the hand of kings, neither suffered they the sinner to triumph.
 
@@ -286,7 +286,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - so shall ye receive great honour and an everlasting name: It boggles my mind how women have daughters, and they know the crap that they went through, and they don't teach their daughters a damn thing.
 
 
-**[1 Maccabees 2:52-61](/bible/1-maccabees/2#v52)**  *[[1:59:19](https://www.youtube.com/watch?v=trxlr3EBggY&t=7159s)]*
+**[1 Maccabees 2:52-61](/bible/1-maccabees/2#v52)**  *[[2:00:01](https://www.youtube.com/watch?v=trxlr3EBggY&t=7201s)]*
 
 > <sup>[52](/bible/1-maccabees/2#v52)</sup> Was not Abraham found faithful in temptation, and it was imputed unto him for righteousness?
 
@@ -323,7 +323,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 > <sup>[61](/bible/1-maccabees/2#v61)</sup> And thus consider ye throughout all ages, that none that put their trust in him shall be overcome.
 
 
-**[1 Maccabees 2:62-64](/bible/1-maccabees/2#v62)**  *[[2:03:52](https://www.youtube.com/watch?v=trxlr3EBggY&t=7432s)]*
+**[1 Maccabees 2:62-64](/bible/1-maccabees/2#v62)**  *[[2:04:29](https://www.youtube.com/watch?v=trxlr3EBggY&t=7469s)]*
 
 > <sup>[62](/bible/1-maccabees/2#v62)</sup> Fear not then the words of a sinful man: for his glory shall be dung and worms.
 
@@ -346,7 +346,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - for by it shall ye obtain glory: By it, the law and the commandments, in our history. We shall obtain glory. That's the kingdom of heaven. This is the good stuff, this is the medicine for the people.
 
 
-**[1 Maccabees 2:65-68](/bible/1-maccabees/2#v65)**  *[[2:08:27](https://www.youtube.com/watch?v=trxlr3EBggY&t=7707s)]*
+**[1 Maccabees 2:65-68](/bible/1-maccabees/2#v65)**  *[[2:08:30](https://www.youtube.com/watch?v=trxlr3EBggY&t=7710s)]*
 
 > <sup>[65](/bible/1-maccabees/2#v65)</sup> And, behold, I know that your brother Simon is a man of counsel, give ear unto him alway: he shall be a father unto you.
 
@@ -369,7 +369,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - Recompense fully the heathen: This is exactly what's going to go down. If justice is coming, but we got to get ourselves together first.
 
 
-*[[2:21:18](https://www.youtube.com/watch?v=trxlr3EBggY&t=8478s)]* So now that's what organized unity is all about, what we just saw: knowing how to set up the nation. That's what the vision is about, and we have faith in this vision to push it. Some might really see us as like dictators, so to speak, like we really push hard on you.
+*[[2:21:34](https://www.youtube.com/watch?v=trxlr3EBggY&t=8494s)]* So now that's what organized unity is all about, what we just saw: knowing how to set up the nation. That's what the vision is about, and we have faith in this vision to push it. Some might really see us as like dictators, so to speak, like we really push hard on you.
 
 **[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[2:24:05](https://www.youtube.com/watch?v=trxlr3EBggY&t=8645s)]*
 
@@ -384,7 +384,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - but he that keepeth the law, happy is he: So we're gonna keep these commandments. It is for us to be happy in keeping his commandments.
 
 
-**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[2:32:26](https://www.youtube.com/watch?v=trxlr3EBggY&t=9146s)]*
+**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[2:33:12](https://www.youtube.com/watch?v=trxlr3EBggY&t=9192s)]*
 
 > <sup>[7](/bible/proverbs/23#v7)</sup> For as he thinketh in his heart, so is he: Eat and drink, saith he to thee; but his heart is not with thee.
 
@@ -393,7 +393,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - Eat and drink, saith he to thee; but his heart is not with thee: His mind is not with you. That's how it goes: you're sitting with somebody who's not in the same mind as you.
 
 
-**[Romans 12:1-2](/bible/romans/12#v1)**  *[[2:35:12](https://www.youtube.com/watch?v=trxlr3EBggY&t=9312s)]*
+**[Romans 12:1-2](/bible/romans/12#v1)**  *[[2:35:43](https://www.youtube.com/watch?v=trxlr3EBggY&t=9343s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -410,9 +410,9 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 
 *[[2:37:53](https://www.youtube.com/watch?v=trxlr3EBggY&t=9473s)]* **In The News: A video from many years ago: a captain teaching discipline to the men standing at attention, while a drone flies above them** — The point was the brothers are supposed to be at attention, the brothers are supposed to be disciplined, but the drone was distracting them. This is how we are. You men are being trained that way: trained meaning groomed, taught how to be disciplined. In discipline you cannot allow distractions to take you off the vision, to break your faith. Same thing with your sisters: you're trying to go in a righteous direction, here comes some slick Willie going to get your number.
 
-*[[2:52:21](https://www.youtube.com/watch?v=trxlr3EBggY&t=10341s)]* Fathers are supposed to deal with their daughters like this here, because the last thing a father wants to hear is that you knocked up pregnant, and where's his husband at? That's just total shame.
+*[[2:52:22](https://www.youtube.com/watch?v=trxlr3EBggY&t=10342s)]* Fathers are supposed to deal with their daughters like this here, because the last thing a father wants to hear is that you knocked up pregnant, and where's his husband at? That's just total shame.
 
-**[Hebrews 11:1-3](/bible/hebrews/11#v1)**  *[[2:53:13](https://www.youtube.com/watch?v=trxlr3EBggY&t=10393s)]*
+**[Hebrews 11:1-3](/bible/hebrews/11#v1)**  *[[2:53:48](https://www.youtube.com/watch?v=trxlr3EBggY&t=10428s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 
@@ -427,7 +427,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 > <sup>[3](/bible/hebrews/11#v3)</sup> Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.
 
 
-**[Hebrews 11:7-10](/bible/hebrews/11#v7)**  *[[2:58:44](https://www.youtube.com/watch?v=trxlr3EBggY&t=10724s)]*
+**[Hebrews 11:7-10](/bible/hebrews/11#v7)**  *[[2:59:28](https://www.youtube.com/watch?v=trxlr3EBggY&t=10768s)]*
 
 > <sup>[7](/bible/hebrews/11#v7)</sup> By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned the world, and became heir of the righteousness which is by faith.
 
@@ -446,7 +446,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 - For he looked for a city which hath foundations, whose builder and maker is God: That's how we operate. We know that God is the captain of this ship.
 
 
-**[Sirach 36:1-6](/bible/sirach/36#v1)**  *[[3:03:24](https://www.youtube.com/watch?v=trxlr3EBggY&t=11004s)]*
+**[Sirach 36:1-6](/bible/sirach/36#v1)**  *[[3:03:51](https://www.youtube.com/watch?v=trxlr3EBggY&t=11031s)]*
 
 > <sup>[1](/bible/sirach/36#v1)</sup> Have mercy upon us, O Lord God of all, and behold us:
 
@@ -481,7 +481,7 @@ Reading from *The Complete Works of Flavius Josephus*  *[[43:20](https://www.you
 
 <div class="reading">
 
-Reading from *The Icon*  *[[3:06:37](https://www.youtube.com/watch?v=trxlr3EBggY&t=11197s)]*
+Reading from *The Icon*  *[[3:08:29](https://www.youtube.com/watch?v=trxlr3EBggY&t=11309s)]*
 
 > the Byzantine tradition in Europe, Russia and the Near East
 
@@ -529,7 +529,7 @@ Reading from *Early Spanish Manuscript Illumination*  *[[3:17:31](https://www.yo
 </div>
 
 
-*[[3:24:45](https://www.youtube.com/watch?v=trxlr3EBggY&t=12285s)]* **In The News: The Ten Commandments, the old one by Cecil B. DeMille, put out in the fifties: the scene about Moses** — Now remember, what's hard about this is that we just saw what's in the book. The blatant racism: that picture existed way before this movie was made, and these people have the records.
+*[[3:23:25](https://www.youtube.com/watch?v=trxlr3EBggY&t=12205s)]* **In The News: The Ten Commandments, the old one by Cecil B. DeMille, put out in the fifties: the scene about Moses** — Now remember, what's hard about this is that we just saw what's in the book. The blatant racism: that picture existed way before this movie was made, and these people have the records.
 
 *[[3:25:39](https://www.youtube.com/watch?v=trxlr3EBggY&t=12339s)]* **In The News: A skit Bishop sent, with Richard Pryor: a book is found that says the first people on earth were black, and the white men cover it up** — It's done in a skit, but what I'm showing you is real history, what they really did.
 
@@ -537,7 +537,7 @@ Reading from *Early Spanish Manuscript Illumination*  *[[3:17:31](https://www.yo
 
 <div class="reading">
 
-Reading from *Compact Bible Dictionary*  *[[3:35:04](https://www.youtube.com/watch?v=trxlr3EBggY&t=12904s)]*
+Reading from *Compact Bible Dictionary*  *[[3:35:46](https://www.youtube.com/watch?v=trxlr3EBggY&t=12946s)]*
 
 > Ham: the youngest son of Noah, born probably about 96 years before the flood, and one of eight persons to live through the flood.
 
@@ -564,9 +564,9 @@ Reading from *Compact Bible Dictionary*  *[[3:35:04](https://www.youtube.com/wat
 
 *[[3:40:02](https://www.youtube.com/watch?v=trxlr3EBggY&t=13202s)]* **In The News: A video of children asked which doll is the pretty doll, which is the bad doll, and which doll looks like them** — When people say color doesn't matter, that's a lie. I'm gonna show you the color matters. By them lying about what Moses looked like, even in the movie, it has a terrible effect on all of us.
 
-*[[3:42:18](https://www.youtube.com/watch?v=trxlr3EBggY&t=13338s)]* This is the damage that it does. This is not old. You ask yourself, how damaged are we, that our sisters are gonna do this? This is what we gotta fix, brothers. This is what we got to deal with.
+*[[3:42:45](https://www.youtube.com/watch?v=trxlr3EBggY&t=13365s)]* This is the damage that it does. This is not old. You ask yourself, how damaged are we, that our sisters are gonna do this? This is what we gotta fix, brothers. This is what we got to deal with.
 
-**[Jeremiah 16:10-15](/bible/jeremiah/16#v10)**  *[[3:44:17](https://www.youtube.com/watch?v=trxlr3EBggY&t=13457s)]*
+**[Jeremiah 16:10-15](/bible/jeremiah/16#v10)**  *[[3:44:58](https://www.youtube.com/watch?v=trxlr3EBggY&t=13498s)]*
 
 > <sup>[10](/bible/jeremiah/16#v10)</sup> And it shall come to pass, when thou shalt shew this people all these words, and they shall say unto thee, Wherefore hath the Lord pronounced all this great evil against us? or what is our iniquity? or what is our sin that we have committed against the Lord our God?
 
@@ -603,7 +603,7 @@ Reading from *Compact Bible Dictionary*  *[[3:35:04](https://www.youtube.com/wat
 - and I will bring them again into their land that I gave unto their fathers: The Most High gonna put us back in our homeland.
 
 
-**[Isaiah 31:4-5](/bible/isaiah/31#v4)**  *[[3:51:40](https://www.youtube.com/watch?v=trxlr3EBggY&t=13900s)]*
+**[Isaiah 31:4-5](/bible/isaiah/31#v4)**  *[[3:52:21](https://www.youtube.com/watch?v=trxlr3EBggY&t=13941s)]*
 
 > <sup>[4](/bible/isaiah/31#v4)</sup> For thus hath the Lord spoken unto me, Like as the lion and the young lion roaring on his prey, when a multitude of shepherds is called forth against him, he will not be afraid of their voice, nor abase himself for the noise of them: so shall the Lord of hosts come down to fight for mount Zion, and for the hill thereof.
 
@@ -614,7 +614,7 @@ Reading from *Compact Bible Dictionary*  *[[3:35:04](https://www.youtube.com/wat
 - As birds flying, so will the Lord of hosts defend Jerusalem: This Bible is beautiful, man. The Most High is going to show you how the Lord is going to defend Jerusalem.
 
 
-**[Revelation 11:11-14](/bible/revelation/11#v11)**  *[[3:55:05](https://www.youtube.com/watch?v=trxlr3EBggY&t=14105s)]*
+**[Revelation 11:11-14](/bible/revelation/11#v11)**  *[[3:55:23](https://www.youtube.com/watch?v=trxlr3EBggY&t=14123s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -637,7 +637,7 @@ Reading from *Compact Bible Dictionary*  *[[3:35:04](https://www.youtube.com/wat
 - The second woe is past; and, behold, the third woe cometh quickly: The scriptures say the second world, the world meaning World War Two. World War II is past. What is God doing? He's letting you know what time you're in.
 
 
-**[Isaiah 9:5](/bible/isaiah/9#v5)**  *[[3:58:20](https://www.youtube.com/watch?v=trxlr3EBggY&t=14300s)]*
+**[Isaiah 9:5](/bible/isaiah/9#v5)**  *[[3:59:00](https://www.youtube.com/watch?v=trxlr3EBggY&t=14340s)]*
 
 > <sup>[5](/bible/isaiah/9#v5)</sup> For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire.
 
@@ -648,14 +648,14 @@ Reading from *Compact Bible Dictionary*  *[[3:35:04](https://www.youtube.com/wat
 
 *[[4:01:07](https://www.youtube.com/watch?v=trxlr3EBggY&t=14467s)]* **In The News: A video from Israel: people asked to show in the Bible where Jesus looked like the white picture; one says, "I don't think it's possible that anyone from the bible were like europeans"** — As you can see, what we're talking about is not comic books. That's over there in Israel, and they got pictures of Christ over there as black. What the hell is this?
 
-**[Isaiah 31:5](/bible/isaiah/31#v5)**  *[[4:03:43](https://www.youtube.com/watch?v=trxlr3EBggY&t=14623s)]*
+**[Isaiah 31:5](/bible/isaiah/31#v5)**  *[[4:04:30](https://www.youtube.com/watch?v=trxlr3EBggY&t=14670s)]*
 
 > <sup>[5](/bible/isaiah/31#v5)</sup> As birds flying, so will the Lord of hosts defend Jerusalem; defending also he will deliver it; and passing over he will preserve it.
 
 - and passing over he will preserve it: And passing over, he will preserve Israel, just like he passed over us with the killing of the Egyptians when we were being delivered out of Egypt.
 
 
-**[1 Corinthians 5:6-8](/bible/1-corinthians/5#v6)**  *[[4:04:33](https://www.youtube.com/watch?v=trxlr3EBggY&t=14673s)]*
+**[1 Corinthians 5:6-8](/bible/1-corinthians/5#v6)**  *[[4:05:02](https://www.youtube.com/watch?v=trxlr3EBggY&t=14702s)]*
 
 > <sup>[6](/bible/1-corinthians/5#v6)</sup> Your glorying is not good. Know ye not that a little leaven leaveneth the whole lump?
 

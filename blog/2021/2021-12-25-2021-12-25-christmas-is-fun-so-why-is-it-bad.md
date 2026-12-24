@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "idolatry", "satan"]
 
 ## Introduction
 
-*[[12:59](https://www.youtube.com/watch?v=aijmA2A4ACA&t=779s)]* So I don't want to make this class too long, because I want to make it so that if you want to persuade a family member to watch, or to spark their curiosity, because I know when the sun comes up everybody will be bringing in their Christmas celebration. So I just wanted to touch on some stuff here, because the Christmas spirit is heavy.
+*[[12:55](https://www.youtube.com/watch?v=aijmA2A4ACA&t=775s)]* So I don't want to make this class too long, because I want to make it so that if you want to persuade a family member to watch, or to spark their curiosity, because I know when the sun comes up everybody will be bringing in their Christmas celebration. So I just wanted to touch on some stuff here, because the Christmas spirit is heavy.
 
 ## Scriptures Opened
 
-*[[16:01](https://www.youtube.com/watch?v=aijmA2A4ACA&t=961s)]* **Why the title** — But then I remember I have to look at things through their eyes, because I was once in that place. So a lot of us become fake now that we're in this truth and we're in this Bible, and we become high and mighty: I don't like that, it's bad, and how could you do that, and how could you celebrate that wicked abominable holiday. That's not how you was when you was walking around with that red Santa Claus hat at work and playing Mariah Carey, All I Want for Christmas.
+*[[17:36](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1056s)]* **Why the title** — But then I remember I have to look at things through their eyes, because I was once in that place. So a lot of us become fake now that we're in this truth and we're in this Bible, and we become high and mighty: I don't like that, it's bad, and how could you do that, and how could you celebrate that wicked abominable holiday. That's not how you was when you was walking around with that red Santa Claus hat at work and playing Mariah Carey, All I Want for Christmas.
 
-*[[18:34](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1114s)]* You need to stop lying about how bad Christmas is. You know you loved it. Now it's bad, and now you're telling everybody that's bad, you're wicked. And now we're gonna come with our Israelite life telling people it's wicked. It seems crazy now, right? Because what we was into, nobody could tell us it's wicked. So now we pointing fingers. So that's why the title came: Christmas is fun, and why is it bad? And we got to think like that the next time we approach somebody, because we got to remember when we was there.
+*[[18:50](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1130s)]* You need to stop lying about how bad Christmas is. You know you loved it. Now it's bad, and now you're telling everybody that's bad, you're wicked. And now we're gonna come with our Israelite life telling people it's wicked. It seems crazy now, right? Because what we was into, nobody could tell us it's wicked. So now we pointing fingers. So that's why the title came: Christmas is fun, and why is it bad? And we got to think like that the next time we approach somebody, because we got to remember when we was there.
 
-*[[22:21](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1341s)]* So I had to look at it. I was like, Christmas is fun, why are we saying it's bad? We're saying it's bad because we've been born again, and we now look at it through God's eyes. So remember, the next time that you're trying to explain to someone that Christmas is wicked, remember that you were there before. Okay, and you can only communicate that Christmas is bad to someone who believes in God. You cannot communicate to someone that does not.
+*[[22:32](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1352s)]* So I had to look at it. I was like, Christmas is fun, why are we saying it's bad? We're saying it's bad because we've been born again, and we now look at it through God's eyes. So remember, the next time that you're trying to explain to someone that Christmas is wicked, remember that you were there before. Okay, and you can only communicate that Christmas is bad to someone who believes in God. You cannot communicate to someone that does not.
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[26:14](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1574s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[27:32](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1652s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
@@ -38,16 +38,16 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "idolatry", "satan"]
 - who will stand up for me against the workers of iniquity: So us tearing down this Christmas, we are standing up for God against the workers of iniquity. Everybody that's in that Christmas, they're in sin.
 
 
-**[Matthew 10:11](/bible/matthew/10#v11)**  *[[29:04](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1744s)]*
+**[Matthew 10:11](/bible/matthew/10#v11)**  *[[29:15](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1755s)]*
 
 > <sup>[11](/bible/matthew/10#v11)</sup> And into whatsoever city or town ye shall enter, enquire who in it is worthy; and there abide till ye go thence.
 
 - enquire who in it is worthy: Everybody's not worthy of hearing the gospel. So Christ said, when he commissioned them to go out, inquire who is worthy, because some people will punch you in your face for telling them that Christmas is wicked. They waited all year, they saved their money, and they're gonna go broke.
 
 
-*[[31:12](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1872s)]* How is Christmas bad? Because God says it's bad, and that's how you have to approach it. You can only approach that Christmas is bad to the eyes of God. If you look at it through the world, they gonna look at you like you crazy.
+*[[31:34](https://www.youtube.com/watch?v=aijmA2A4ACA&t=1894s)]* How is Christmas bad? Because God says it's bad, and that's how you have to approach it. You can only approach that Christmas is bad to the eyes of God. If you look at it through the world, they gonna look at you like you crazy.
 
-**[Exodus 20:1-3](/bible/exodus/20#v1)**  *[[36:19](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2179s)]*
+**[Exodus 20:1-3](/bible/exodus/20#v1)**  *[[37:12](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2232s)]*
 
 > <sup>[1](/bible/exodus/20#v1)</sup> And God spake all these words, saying,
 >
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "idolatry", "satan"]
 - Thou shalt have no other gods before me: And he said we cannot follow no other gods. And this society in this world, because they don't know God, they make things up.
 
 
-**[Exodus 23:13](/bible/exodus/23#v13)**  *[[37:29](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2249s)]*
+**[Exodus 23:13](/bible/exodus/23#v13)**  *[[38:04](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2284s)]*
 
 > <sup>[13](/bible/exodus/23#v13)</sup> And in all things that I have said unto you be circumspect: and make no mention of the name of other gods, neither let it be heard out of thy mouth.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "idolatry", "satan"]
 
 <div class="reading">
 
-Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2249s)]*
+Reading from Dictionary: circumspect  *[[38:45](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2325s)]*
 
 > Wary and unwilling to take risks.
 >
@@ -86,7 +86,7 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Exodus 23:13](/bible/exodus/23#v13)**  *[[38:55](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2335s)]*
+**[Exodus 23:13](/bible/exodus/23#v13)**  *[[39:19](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2359s)]*
 
 > <sup>[13](/bible/exodus/23#v13)</sup> And in all things that I have said unto you be circumspect: and make no mention of the name of other gods, neither let it be heard out of thy mouth.
 
@@ -95,7 +95,7 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - neither let it be heard out of thy mouth: Because you have to search it out. You have to study it to talk about it. The worship of Christmas in Santa Claus is another god. It was created.
 
 
-**[Deuteronomy 5:6-9](/bible/deuteronomy/5#v6)**  *[[39:53](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2393s)]*
+**[Deuteronomy 5:6-9](/bible/deuteronomy/5#v6)**  *[[40:36](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2436s)]*
 
 > <sup>[6](/bible/deuteronomy/5#v6)</sup> I am the Lord thy God, which brought thee out of the land of Egypt, from the house of bondage.
 >
@@ -116,11 +116,11 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - for I the Lord thy God am a jealous God: And our God is jealous. He don't want you making nothing up, and Christmas is pagan and made up. He's jealous when you make things up. Why would you make up a fat man with a red costume to come and give you gifts, when God gave you the gift of life? You made up a fat man, a fat white man with a red costume, and said he gave you gifts, and God the creator gave you the gift of life. That's what it means, that I'm a jealous God.
 
 
-*[[44:50](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2690s)]* **The power of God** — How do we go from not to Christmas is bad? I had to stop and think about it. The Lord poured out his spirit on us and made us look differently at this. That's the power of God. Look how our mindset just changed, one generation to the next. When I was growing up nobody said Christmas was bad. Now Christmas is bad. That's the power of God. That's what makes the Bible real, because we are now condemning it with the word of God.
+*[[45:00](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2700s)]* **The power of God** — How do we go from not to Christmas is bad? I had to stop and think about it. The Lord poured out his spirit on us and made us look differently at this. That's the power of God. Look how our mindset just changed, one generation to the next. When I was growing up nobody said Christmas was bad. Now Christmas is bad. That's the power of God. That's what makes the Bible real, because we are now condemning it with the word of God.
 
-*[[47:41](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2861s)]* How did it become bad now? The power of God. The Lord poured out his spirit on people, reform their minds and their thoughts, and we went in the Bible and saw Christmas is bad. So the next time a negro try to tell you that Bible ain't real, tell them Christmas is bad. Think about it.
+*[[49:41](https://www.youtube.com/watch?v=aijmA2A4ACA&t=2981s)]* How did it become bad now? The power of God. The Lord poured out his spirit on people, reform their minds and their thoughts, and we went in the Bible and saw Christmas is bad. So the next time a negro try to tell you that Bible ain't real, tell them Christmas is bad. Think about it.
 
-**[Deuteronomy 11:16](/bible/deuteronomy/11#v16)**  *[[53:53](https://www.youtube.com/watch?v=aijmA2A4ACA&t=3233s)]*
+**[Deuteronomy 11:16](/bible/deuteronomy/11#v16)**  *[[53:51](https://www.youtube.com/watch?v=aijmA2A4ACA&t=3231s)]*
 
 > <sup>[16](/bible/deuteronomy/11#v16)</sup> Take heed to yourselves, that your heart be not deceived, and ye turn aside, and serve other gods, and worship them;
 
@@ -131,7 +131,7 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - and worship them: You worship a god when you set up a tree, when you're hanging up pictures of a fat white man with a red costume in your house and you're putting up lights. That's worship of a god.
 
 
-**[Deuteronomy 11:16-21](/bible/deuteronomy/11#v16)**  *[[1:00:41](https://www.youtube.com/watch?v=aijmA2A4ACA&t=3641s)]*
+**[Deuteronomy 11:16-21](/bible/deuteronomy/11#v16)**  *[[1:01:02](https://www.youtube.com/watch?v=aijmA2A4ACA&t=3662s)]*
 
 > <sup>[16](/bible/deuteronomy/11#v16)</sup> Take heed to yourselves, that your heart be not deceived, and ye turn aside, and serve other gods, and worship them;
 
@@ -192,7 +192,7 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - That your days may be multiplied: Our days will be multiplied when we stand up for God. God is the one who gave us life. He can cut our life short when we join in with the fakeness with the rest of the world. How many of you got sick this year and it got so bad you had to call on God? God will not answer your prayer.
 
 
-**[John 9:31](/bible/john/9#v31)**  *[[1:14:05](https://www.youtube.com/watch?v=aijmA2A4ACA&t=4445s)]*
+**[John 9:31](/bible/john/9#v31)**  *[[1:14:25](https://www.youtube.com/watch?v=aijmA2A4ACA&t=4465s)]*
 
 > <sup>[31](/bible/john/9#v31)</sup> Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.
 
@@ -207,7 +207,7 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - him he heareth: That's who he's gonna listen to. That's who he's gonna say: angels, send healing to this house, because they're doing my will. They're not in that Christmas spirit.
 
 
-**[Deuteronomy 11:21-25](/bible/deuteronomy/11#v21)**  *[[1:18:05](https://www.youtube.com/watch?v=aijmA2A4ACA&t=4685s)]*
+**[Deuteronomy 11:21-25](/bible/deuteronomy/11#v21)**  *[[1:18:19](https://www.youtube.com/watch?v=aijmA2A4ACA&t=4699s)]*
 
 > <sup>[21](/bible/deuteronomy/11#v21)</sup> That your days may be multiplied, and the days of your children, in the land which the Lord sware unto your fathers to give them, as the days of heaven upon the earth.
 
@@ -246,7 +246,7 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - as he hath said unto you: As he has promised unto us. So that is why Christmas is bad: because it goes against God. It's fake. We've been deceived into following it, and if we follow it there's consequences. If your children follow it there's consequences. They're going to grow up and keep that evil going. That's why they target the kids.
 
 
-**[Deuteronomy 11:26-28](/bible/deuteronomy/11#v26)**  *[[1:37:00](https://www.youtube.com/watch?v=aijmA2A4ACA&t=5820s)]*
+**[Deuteronomy 11:26-28](/bible/deuteronomy/11#v26)**  *[[1:37:17](https://www.youtube.com/watch?v=aijmA2A4ACA&t=5837s)]*
 
 > <sup>[26](/bible/deuteronomy/11#v26)</sup> Behold, I set before you this day a blessing and a curse;
 
@@ -265,7 +265,7 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - to go after other gods: We're not going after other gods. Santa Claus is another god. Christmas is another god. Saint Nick is another god. You think it's a coincidence that Santa and Satan have the exact same letters in it? All they did was say Satan and change the letters around and give you Santa. Any of you that's teaching your children about Santa, you're teaching about the devil. The word devil means deceiver. It's deception.
 
 
-**[Jeremiah 1:14](/bible/jeremiah/1#v14)**  *[[1:40:58](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6058s)]*
+**[Jeremiah 1:14](/bible/jeremiah/1#v14)**  *[[1:41:31](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6091s)]*
 
 > <sup>[14](/bible/jeremiah/1#v14)</sup> Then the Lord said unto me, Out of the north an evil shall break forth upon all the inhabitants of the land.
 
@@ -274,18 +274,18 @@ Reading from Dictionary: circumspect  *[[37:29](https://www.youtube.com/watch?v=
 - You think it's a coincidence that he climbed? Why he couldn't knock at the door or come through a window? Why is he in a red costume? And it describes a red dragon. That's described the devil as being red, and he's coming down where fire is. That makes no sense.
 
 
-**[Revelation 20:10](/bible/revelation/20#v10)**  *[[1:41:49](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6109s)]*
+**[Revelation 20:10](/bible/revelation/20#v10)**  *[[1:42:19](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6139s)]*
 
 > <sup>[10](/bible/revelation/20#v10)</sup> And the devil that deceived them was cast into the lake of fire and brimstone, where the beast and the false prophet are, and shall be tormented day and night for ever and ever.
 
 - And the devil that deceived them was cast into the lake of fire: That's the most dangerous place in your house to enter through. You got fire there, and I gotta climb into it with a red costume. You cannot make this stuff up. This is not coincidence. This is crystal clear.
 
 
-*[[1:42:53](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6173s)]* **December 25th** — Give me the book that I told you to bring up. I read this book 20 something years ago, maybe 25, 26 years ago. The Two Babylons, the papal worship, by Alexander Hislop. You think it's a coincidence that they tell you to bring the day in on December 25th? December 25th is the winter solstice. It's a day of pagan sun worship. They knew that we would follow the S-O-N. They knew that the Israelites was waiting for the S-O-N, Son of God, and they didn't have no god to follow, so they worshiped the S-U-N, sun in the sky, the sun god. They made up a god to follow, and they handed it to you ignorant negroes.
+*[[1:42:46](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6166s)]* **December 25th** — Give me the book that I told you to bring up. I read this book 20 something years ago, maybe 25, 26 years ago. The Two Babylons, the papal worship, by Alexander Hislop. You think it's a coincidence that they tell you to bring the day in on December 25th? December 25th is the winter solstice. It's a day of pagan sun worship. They knew that we would follow the S-O-N. They knew that the Israelites was waiting for the S-O-N, Son of God, and they didn't have no god to follow, so they worshiped the S-U-N, sun in the sky, the sun god. They made up a god to follow, and they handed it to you ignorant negroes.
 
 <div class="reading">
 
-Reading from A search: winter solstice, December 25th  *[[1:45:04](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6304s)]*
+Reading from A search: winter solstice, December 25th  *[[1:45:13](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6313s)]*
 
 > Romans celebrated winter solstice on December 25th.
 >
@@ -302,7 +302,7 @@ Reading from A search: winter solstice, December 25th  *[[1:45:04](https://www.y
 
 <div class="reading">
 
-Reading from *The Two Babylons* by Alexander Hislop  *[[1:46:01](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6361s)]*
+Reading from *The Two Babylons* by Alexander Hislop  *[[1:46:41](https://www.youtube.com/watch?v=aijmA2A4ACA&t=6401s)]*
 
 > Even where the sun was a favorite object of worship, as in Babylon itself and elsewhere, at this festival he was worshiped not merely as an orb of the day but as a god incarnate.
 
@@ -349,7 +349,7 @@ Reading from *The Two Babylons* by Alexander Hislop  *[[1:46:01](https://www.you
 </div>
 
 
-**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[1:58:31](https://www.youtube.com/watch?v=aijmA2A4ACA&t=7111s)]*
+**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[1:58:56](https://www.youtube.com/watch?v=aijmA2A4ACA&t=7136s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 
@@ -362,7 +362,7 @@ Reading from *The Two Babylons* by Alexander Hislop  *[[1:46:01](https://www.you
 
 <div class="reading">
 
-Reading from Dictionary: dismayed  *[[1:59:23](https://www.youtube.com/watch?v=aijmA2A4ACA&t=7163s)]*
+Reading from Dictionary: dismayed  *[[2:00:01](https://www.youtube.com/watch?v=aijmA2A4ACA&t=7201s)]*
 
 > Cause someone to feel consternation and distress.
 >
@@ -373,7 +373,7 @@ Reading from Dictionary: dismayed  *[[1:59:23](https://www.youtube.com/watch?v=a
 </div>
 
 
-**[Jeremiah 10:2-12](/bible/jeremiah/10#v2)**  *[[2:00:39](https://www.youtube.com/watch?v=aijmA2A4ACA&t=7239s)]*
+**[Jeremiah 10:2-12](/bible/jeremiah/10#v2)**  *[[2:00:30](https://www.youtube.com/watch?v=aijmA2A4ACA&t=7230s)]*
 
 > <sup>[2](/bible/jeremiah/10#v2)</sup> Thus saith the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them.
 
@@ -434,7 +434,7 @@ Reading from Dictionary: dismayed  *[[1:59:23](https://www.youtube.com/watch?v=a
 - He hath made the earth by his power: God made this earth by his power, not for us to follow lies. That's why he says he's a jealous God.
 
 
-**[Psalms 64:1-6](/bible/psalms/64#v1)**  *[[2:15:27](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8127s)]*
+**[Psalms 64:1-6](/bible/psalms/64#v1)**  *[[2:17:01](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8221s)]*
 
 > <sup>[1](/bible/psalms/64#v1)</sup> Hear my voice, O God, in my prayer: preserve my life from fear of the enemy.
 
@@ -471,7 +471,7 @@ Reading from Dictionary: dismayed  *[[1:59:23](https://www.youtube.com/watch?v=a
 - they accomplish a diligent search: They did a diligent search. They went all the way back to ancient Babylon and dug up the Christmas tree and brought it to you while you were slaves. That's why it's bad, because it goes against God, and God warned us not to deal with it.
 
 
-**[1 John 3:4](/bible/1-john/3#v4)**  *[[2:27:24](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8844s)]*
+**[1 John 3:4](/bible/1-john/3#v4)**  *[[2:27:53](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8873s)]*
 
 > <sup>[4](/bible/1-john/3#v4)</sup> Whosoever committeth sin transgresseth also the law: for sin is the transgression of the law.
 
@@ -480,7 +480,7 @@ Reading from Dictionary: dismayed  *[[1:59:23](https://www.youtube.com/watch?v=a
 - for sin is the transgression of the law: Sin is to break God's laws.
 
 
-**[1 John 3:8](/bible/1-john/3#v8)**  *[[2:27:24](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8844s)]*
+**[1 John 3:8](/bible/1-john/3#v8)**  *[[2:28:10](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8890s)]*
 
 > <sup>[8](/bible/1-john/3#v8)</sup> He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil.
 
@@ -491,7 +491,7 @@ Reading from Dictionary: dismayed  *[[1:59:23](https://www.youtube.com/watch?v=a
 
 <div class="reading">
 
-Reading from *The Two Babylons* by Alexander Hislop  *[[2:29:16](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8956s)]*
+Reading from *The Two Babylons* by Alexander Hislop  *[[2:29:56](https://www.youtube.com/watch?v=aijmA2A4ACA&t=8996s)]*
 
 > The Christmas tree now so common among us was equally common in pagan Rome and pagan Egypt. In Egypt that tree was the palm tree.
 
@@ -520,7 +520,7 @@ Reading from *The Two Babylons* by Alexander Hislop  *[[2:29:16](https://www.you
 </div>
 
 
-**[Deuteronomy 4:1-2](/bible/deuteronomy/4#v1)**  *[[2:34:01](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9241s)]*
+**[Deuteronomy 4:1-2](/bible/deuteronomy/4#v1)**  *[[2:34:46](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9286s)]*
 
 > <sup>[1](/bible/deuteronomy/4#v1)</sup> Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the Lord God of your fathers giveth you.
 
@@ -535,7 +535,7 @@ Reading from *The Two Babylons* by Alexander Hislop  *[[2:29:16](https://www.you
 - neither shall ye diminish ought from it: And that's why you have Methodist, Baptist, Catholic, Jehovah's Witness, Seventh-day Adventists, Protestant, Lutheran, all these other religions. They add and take away to make you feel good. As a repenting person, an Israelite living for God, you follow the instructions that God gave you.
 
 
-**[Deuteronomy 12:28-29](/bible/deuteronomy/12#v28)**  *[[2:36:48](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9408s)]*
+**[Deuteronomy 12:28-29](/bible/deuteronomy/12#v28)**  *[[2:37:17](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9437s)]*
 
 > <sup>[28](/bible/deuteronomy/12#v28)</sup> Observe and hear all these words which I command thee, that it may go well with thee, and with thy children after thee for ever, when thou doest that which is good and right in the sight of the Lord thy God.
 
@@ -554,7 +554,7 @@ Reading from *The Two Babylons* by Alexander Hislop  *[[2:29:16](https://www.you
 - When the Lord thy God shall cut off the nations from before thee: Because that is what God is promising: that all the nations that have lied to us and deceived us will be cut off. They're all going to get cut off. They've been ruling with the devil, and they're going to get cut off.
 
 
-**[Luke 1:68-72](/bible/luke/1#v68)**  *[[2:39:29](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9569s)]*
+**[Luke 1:68-72](/bible/luke/1#v68)**  *[[2:40:26](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9626s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -583,7 +583,7 @@ Reading from *The Two Babylons* by Alexander Hislop  *[[2:29:16](https://www.you
 
 ## In Closing
 
-*[[2:46:06](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9966s)]* So I said I'm not gonna make this video long, because I want y'all to be able to watch it with your family members. I didn't play no videos. I didn't go off, because I said I'm gonna do the video in a way where it stays in line with what we were teaching, so that you brothers and sisters who are fighting with family members and don't know how to present to them that you want to bring forth change, you can use this video. So Most High in Christ bless you, and shalom. Happy Sabbath. See you next week.
+*[[2:46:13](https://www.youtube.com/watch?v=aijmA2A4ACA&t=9973s)]* So I said I'm not gonna make this video long, because I want y'all to be able to watch it with your family members. I didn't play no videos. I didn't go off, because I said I'm gonna do the video in a way where it stays in line with what we were teaching, so that you brothers and sisters who are fighting with family members and don't know how to present to them that you want to bring forth change, you can use this video. So Most High in Christ bless you, and shalom. Happy Sabbath. See you next week.
 
 ---
 

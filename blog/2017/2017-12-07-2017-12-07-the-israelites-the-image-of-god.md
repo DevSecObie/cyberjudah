@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 
 ## Scriptures Opened
 
-**[1 Corinthians 15:39-41](/bible/1-corinthians/15#v39)**  *[[2:27](https://www.youtube.com/watch?v=G134IO9kOOg&t=147s)]*
+**[1 Corinthians 15:39-41](/bible/1-corinthians/15#v39)**  *[[2:18](https://www.youtube.com/watch?v=G134IO9kOOg&t=138s)]*
 
 > <sup>[39](/bible/1-corinthians/15#v39)</sup> All flesh is not the same flesh: but there is one kind of flesh of men, another flesh of beasts, another of fishes, and another of birds.
 
@@ -38,9 +38,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - for one star differeth from another star in glory: They are made to be all different glory; they're different among each other. The Sun, the Moon are different. Even they both give us light, they're both diverse lights. Likewise the Most High created creatures, man, beasts, birds, and they were diverse in creation. Diverse.
 
 
-*[[3:17](https://www.youtube.com/watch?v=G134IO9kOOg&t=197s)]* So now we're going to deal with the heavenly bodies, as in the Most High's creations, angels, spirits. They're made differently from us as well.
+*[[3:49](https://www.youtube.com/watch?v=G134IO9kOOg&t=229s)]* So now we're going to deal with the heavenly bodies, as in the Most High's creations, angels, spirits. They're made differently from us as well.
 
-**[Genesis 18:1-8](/bible/genesis/18#v1)**  *[[4:07](https://www.youtube.com/watch?v=G134IO9kOOg&t=247s)]*
+**[Genesis 18:1-8](/bible/genesis/18#v1)**  *[[4:16](https://www.youtube.com/watch?v=G134IO9kOOg&t=256s)]*
 
 > <sup>[1](/bible/genesis/18#v1)</sup> And the Lord appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day;
 >
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - and they did eat: So they ate. The angels ate, so they can eat, they can walk. Angels, spirits? Yes, they are.
 
 
-**[Genesis 19:1-11](/bible/genesis/19#v1)**  *[[6:47](https://www.youtube.com/watch?v=G134IO9kOOg&t=407s)]*
+**[Genesis 19:1-11](/bible/genesis/19#v1)**  *[[7:08](https://www.youtube.com/watch?v=G134IO9kOOg&t=428s)]*
 
 > <sup>[1](/bible/genesis/19#v1)</sup> And there came two angels to Sodom at even; and Lot sat in the gate of Sodom: and Lot seeing them rose up to meet them; and he bowed himself with his face toward the ground;
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - And they smote the men that were at the door of the house with blindness: These men was so disgusting, even the angels blinded him outside. They were still trying to rape somebody, blind. Disgusting, man, disgusting.
 
 
-**[Genesis 32:24-30](/bible/genesis/32#v24)**  *[[12:13](https://www.youtube.com/watch?v=G134IO9kOOg&t=733s)]*
+**[Genesis 32:24-30](/bible/genesis/32#v24)**  *[[12:20](https://www.youtube.com/watch?v=G134IO9kOOg&t=740s)]*
 
 > <sup>[24](/bible/genesis/32#v24)</sup> And Jacob was left alone; and there wrestled a man with him until the breaking of the day.
 >
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - for I have seen God face to face, and my life is preserved: He wasn't fighting an ordinary man. There was an angel.
 
 
-**[Hosea 12:3-4](/bible/hosea/12#v3)**  *[[13:53](https://www.youtube.com/watch?v=G134IO9kOOg&t=833s)]*
+**[Hosea 12:3-4](/bible/hosea/12#v3)**  *[[14:11](https://www.youtube.com/watch?v=G134IO9kOOg&t=851s)]*
 
 > <sup>[3](/bible/hosea/12#v3)</sup> He took his brother by the heel in the womb, and by his strength he had power with God:
 
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - Yea, he had power over the angel, and prevailed: The name is now Israel. He wasn't actually winning, right? That showed you that the angel wanted to bless him, because he said, I'm gonna lower myself enough for you to overcome, so that I can give you the blessing. He could have wiped them out with what? A thought, not even lift a finger. So the Most High allowed that thing. It was predestined.
 
 
-**[Judges 13:2-5](/bible/judges/13#v2)**  *[[15:40](https://www.youtube.com/watch?v=G134IO9kOOg&t=940s)]*
+**[Judges 13:2-5](/bible/judges/13#v2)**  *[[15:48](https://www.youtube.com/watch?v=G134IO9kOOg&t=948s)]*
 
 > <sup>[2](/bible/judges/13#v2)</sup> And there was a certain man of Zorah, of the family of the Danites, whose name was Manoah; and his wife was barren, and bare not.
 >
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - for the child shall be a Nazarite unto God from the womb: Just like Samuel was, like John the Baptist was.
 
 
-**[Judges 13:15-20](/bible/judges/13#v15)**  *[[18:01](https://www.youtube.com/watch?v=G134IO9kOOg&t=1081s)]*
+**[Judges 13:15-20](/bible/judges/13#v15)**  *[[18:10](https://www.youtube.com/watch?v=G134IO9kOOg&t=1090s)]*
 
 > <sup>[15](/bible/judges/13#v15)</sup> And Manoah said unto the angel of the Lord, I pray thee, let us detain thee, until we shall have made ready a kid for thee.
 
@@ -231,7 +231,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - my brother, thou art of a good stock: So this angel, when he came up, that means the angel looked like them. So the angel came in the form of a man. The angel was not his tribe at all, but he came in that form. Nothing new, cuz that's like they look like that naturally. Remember the woman said he looked terrible, but she knew there was a man.
 
 
-**[Psalms 104:3-4](/bible/psalms/104#v3)**  *[[23:20](https://www.youtube.com/watch?v=G134IO9kOOg&t=1400s)]*
+**[Psalms 104:3-4](/bible/psalms/104#v3)**  *[[24:22](https://www.youtube.com/watch?v=G134IO9kOOg&t=1462s)]*
 
 > <sup>[3](/bible/psalms/104#v3)</sup> Who layeth the beams of his chambers in the waters: who maketh the clouds his chariot: who walketh upon the wings of the wind:
 >
@@ -240,14 +240,14 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - Who maketh his angels spirits: All his angels are what? Spirits. And we read earlier throughout the scriptures that they were offered food, water to drink, feet to be washed; almost got raped by a bunch of wicked, wicked people. Oh, God says there is a spirit, but he has a body. Angels have bodies, but their celestial bodies, heavenly bodies, different kind from ours.
 
 
-**[Hebrews 13:2](/bible/hebrews/13#v2)**  *[[24:24](https://www.youtube.com/watch?v=G134IO9kOOg&t=1464s)]*
+**[Hebrews 13:2](/bible/hebrews/13#v2)**  *[[25:57](https://www.youtube.com/watch?v=G134IO9kOOg&t=1557s)]*
 
 > <sup>[2](/bible/hebrews/13#v2)</sup> Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.
 
 - for thereby some have entertained angels unawares: We were earlier regarding the situation with Samson's parents: they didn't know. Lot knew, Abraham knew, but Manoah and his wife did not know. And sometimes we don't know; most of the time we don't know. Sometimes you come across them. Angels come down and talk to you, give you certain advice, and it makes sense: like, good idea, thanks, man. You never see him again. So some of these angels were mistaken as strangers, meaning people. You just think it's just an ordinary brother, or there's an angel. So that's letting you know that, like what you read, the angels come in the forms of men. My Bible has Genesis 18 and 3 and 19 and 2, referring to Abraham and referring to Lot, as reference to entertaining angels unawares. Them appearing as men: that's the point.
 
 
-**[Hebrews 2:16-18](/bible/hebrews/2#v16)**  *[[27:13](https://www.youtube.com/watch?v=G134IO9kOOg&t=1633s)]*
+**[Hebrews 2:16-18](/bible/hebrews/2#v16)**  *[[27:22](https://www.youtube.com/watch?v=G134IO9kOOg&t=1642s)]*
 
 > <sup>[16](/bible/hebrews/2#v16)</sup> For verily he took not on him the nature of angels; but he took on him the seed of Abraham.
 
@@ -270,9 +270,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - he is able to succour them that are tempted: Or comfort them.
 
 
-*[[29:01](https://www.youtube.com/watch?v=G134IO9kOOg&t=1741s)]* Let's get some more confirmation on how he came into the world. This is when he returned back from the dead. The Messiah was killed, three days have gone by. He blinded their eyes. He talks to them and they realized, then he vanishes.
+*[[29:18](https://www.youtube.com/watch?v=G134IO9kOOg&t=1758s)]* Let's get some more confirmation on how he came into the world. This is when he returned back from the dead. The Messiah was killed, three days have gone by. He blinded their eyes. He talks to them and they realized, then he vanishes.
 
-**[Luke 24:36-39](/bible/luke/24#v36)**  *[[30:02](https://www.youtube.com/watch?v=G134IO9kOOg&t=1802s)]*
+**[Luke 24:36-39](/bible/luke/24#v36)**  *[[30:11](https://www.youtube.com/watch?v=G134IO9kOOg&t=1811s)]*
 
 > <sup>[36](/bible/luke/24#v36)</sup> And as they thus spake, Jesus himself stood in the midst of them, and saith unto them, Peace be unto you.
 
@@ -291,14 +291,14 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - handle me, and see; for a spirit hath not flesh and bones, as ye see me have: Touch me. Physical. He was killed that way and he came back the same way he was killed, with flesh and bone. For he took not on him the nature of angels: going right back to that. They pierced his feet, they pierced his hands; the holes are still there.
 
 
-**[Matthew 8:16](/bible/matthew/8#v16)**  *[[32:32](https://www.youtube.com/watch?v=G134IO9kOOg&t=1952s)]*
+**[Matthew 8:16](/bible/matthew/8#v16)**  *[[32:40](https://www.youtube.com/watch?v=G134IO9kOOg&t=1960s)]*
 
 > <sup>[16](/bible/matthew/8#v16)</sup> When the even was come, they brought unto him many that were possessed with devils: and he cast out the spirits with his word, and healed all that were sick:
 
 - and he cast out the spirits with his word: Devils are the spirits. In the same verse he did what? He cast out what? The spirits. Devil or unclean spirits.
 
 
-**[Matthew 10:1](/bible/matthew/10#v1)**  *[[32:32](https://www.youtube.com/watch?v=G134IO9kOOg&t=1952s)]*
+**[Matthew 10:1](/bible/matthew/10#v1)**  *[[33:27](https://www.youtube.com/watch?v=G134IO9kOOg&t=2007s)]*
 
 > <sup>[1](/bible/matthew/10#v1)</sup> And when he had called unto him his twelve disciples, he gave them power against unclean spirits, to cast them out, and to heal all manner of sickness and all manner of disease.
 
@@ -307,7 +307,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - to heal all manner of sickness and all manner of disease: Now you know what caused the disease: it's unclean spirits that cause disease, that reside within you. AIDS is a demon. All these diseases, major diseases, those are spirits. Mental diseases, mental illnesses: they hear voices. That's unclean spirits in the people talking to them. Our people get high on certain things and their mind is gone. They smoke the demon. The demon rolled up in that thing. They start seeing stuff. Those are unclean spirits. You start having paranoia. Who get too drunk, they call it spirits: it puts spirits on you.
 
 
-**[James 2:19](/bible/james/2#v19)**  *[[36:55](https://www.youtube.com/watch?v=G134IO9kOOg&t=2215s)]*
+**[James 2:19](/bible/james/2#v19)**  *[[37:03](https://www.youtube.com/watch?v=G134IO9kOOg&t=2223s)]*
 
 > <sup>[19](/bible/james/2#v19)</sup> Thou believest that there is one God; thou doest well: the devils also believe, and tremble.
 
@@ -316,14 +316,14 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - the devils also believe, and tremble: The devils believe in God, and they're scared of him, they fear him. Devils is unclean spirits. There's one God, and they fear him, they tremble at him.
 
 
-**[Psalms 78:49](/bible/psalms/78#v49)**  *[[37:15](https://www.youtube.com/watch?v=G134IO9kOOg&t=2235s)]*
+**[Psalms 78:49](/bible/psalms/78#v49)**  *[[37:50](https://www.youtube.com/watch?v=G134IO9kOOg&t=2270s)]*
 
 > <sup>[49](/bible/psalms/78#v49)</sup> He cast upon them the fierceness of his anger, wrath, and indignation, and trouble, by sending evil angels among them.
 
 - by sending evil angels among them: Sending what? Evil angels among them. The key word is sending. God sent them. That Greek mythology nonsense, like freakin Wonder Woman and immortals and Zeus, that garbage, Dante's Inferno, all that garbage, that ain't biblical. They follow orders. Evil and good alike follow God. They fear God, both sides, left and right side. They follow orders, including Satan. He follow orders. That's madness in itself. Edomite fairy tales. Rebellion in heaven? If he can't handle his own realm? It's madness, don't make no type of sense.
 
 
-**[Sirach 39:28-31](/bible/sirach/39#v28)**  *[[39:02](https://www.youtube.com/watch?v=G134IO9kOOg&t=2342s)]*
+**[Sirach 39:28-31](/bible/sirach/39#v28)**  *[[39:16](https://www.youtube.com/watch?v=G134IO9kOOg&t=2356s)]*
 
 > <sup>[28](/bible/sirach/39#v28)</sup> There be spirits that are created for vengeance, which in their fury lay on sore strokes; in the time of destruction they pour out their force, and appease the wrath of him that made them.
 
@@ -346,14 +346,14 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - they shall not transgress his word: They shall not go against what he says to do. So you have angels that do good and do bad, that follow orders, because they know it makes their God happy. It's no disorder in heaven; that's madness.
 
 
-**[Psalms 148:8](/bible/psalms/148#v8)**  *[[41:31](https://www.youtube.com/watch?v=G134IO9kOOg&t=2491s)]*
+**[Psalms 148:8](/bible/psalms/148#v8)**  *[[42:10](https://www.youtube.com/watch?v=G134IO9kOOg&t=2530s)]*
 
 > <sup>[8](/bible/psalms/148#v8)</sup> Fire, and hail; snow, and vapour; stormy wind fulfilling his word:
 
 - stormy wind fulfilling his word: Stormy wind, that's hurricane. What the wind does, hurricanes, they fulfill God's word. It's not out of nowhere. That's a disaster, that's the Lord's disaster, just like Sirach said.
 
 
-**[Genesis 1:26-27](/bible/genesis/1#v26)**  *[[42:31](https://www.youtube.com/watch?v=G134IO9kOOg&t=2551s)]*
+**[Genesis 1:26-27](/bible/genesis/1#v26)**  *[[42:48](https://www.youtube.com/watch?v=G134IO9kOOg&t=2568s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -364,7 +364,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - male and female created he them: So now God made man his image, right.
 
 
-**[Genesis 2:7-8](/bible/genesis/2#v7)**  *[[43:33](https://www.youtube.com/watch?v=G134IO9kOOg&t=2613s)]*
+**[Genesis 2:7-8](/bible/genesis/2#v7)**  *[[43:42](https://www.youtube.com/watch?v=G134IO9kOOg&t=2622s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -377,9 +377,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - and there he put the man whom he had formed: So he formed man, original man, from the dust of the earth. Each man back then range from a dark brown, dark. That simple. So the original men were black, period. All men who around at the time, all of them were made in the image of God.
 
 
-*[[44:31](https://www.youtube.com/watch?v=G134IO9kOOg&t=2671s)]* Now I made this point over time; I must say it again. Every nation on this earth except one had an origin of looking negroid or black. Asians have a history of looking black, Arabs, Hawaiians, Samoans, Japanese. Any nation outside of our own has a history of having a dark complexion. All but one. There's no record of any kind ever of the so-called white man ever look like a black man or looking negroid. Someone gotta be the devil. That's why he stands out among the rest like a sore thumb, literally. Everyone on the earth was made in the image of God, every one. Every man is pretty much black, all but one. One had to be the child of something else, in particular the devil.
+*[[44:36](https://www.youtube.com/watch?v=G134IO9kOOg&t=2676s)]* Now I made this point over time; I must say it again. Every nation on this earth except one had an origin of looking negroid or black. Asians have a history of looking black, Arabs, Hawaiians, Samoans, Japanese. Any nation outside of our own has a history of having a dark complexion. All but one. There's no record of any kind ever of the so-called white man ever look like a black man or looking negroid. Someone gotta be the devil. That's why he stands out among the rest like a sore thumb, literally. Everyone on the earth was made in the image of God, every one. Every man is pretty much black, all but one. One had to be the child of something else, in particular the devil.
 
-**[Exodus 2:15-18](/bible/exodus/2#v15)**  *[[46:20](https://www.youtube.com/watch?v=G134IO9kOOg&t=2780s)]*
+**[Exodus 2:15-18](/bible/exodus/2#v15)**  *[[47:00](https://www.youtube.com/watch?v=G134IO9kOOg&t=2820s)]*
 
 > <sup>[15](/bible/exodus/2#v15)</sup> Now when Pharaoh heard this thing, he sought to slay Moses. But Moses fled from the face of Pharaoh, and dwelt in the land of Midian: and he sat down by a well.
 >
@@ -394,7 +394,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - And when they came to Reuel their father: He's Jethro, same thing.
 
 
-**[Numbers 12:1](/bible/numbers/12#v1)**  *[[48:05](https://www.youtube.com/watch?v=G134IO9kOOg&t=2885s)]*
+**[Numbers 12:1](/bible/numbers/12#v1)**  *[[47:00](https://www.youtube.com/watch?v=G134IO9kOOg&t=2820s)]*
 
 > <sup>[1](/bible/numbers/12#v1)</sup> And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman.
 
@@ -403,7 +403,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - for he had married an Ethiopian woman: Cushite means Ethiopian woman. So that she was an Ethiopian woman. He was an Ethiopian priest over the people, children of Midian. He was a priest of the Midianites, which was Ethiopian.
 
 
-**[Exodus 2:19](/bible/exodus/2#v19)**  *[[48:56](https://www.youtube.com/watch?v=G134IO9kOOg&t=2936s)]*
+**[Exodus 2:19](/bible/exodus/2#v19)**  *[[47:53](https://www.youtube.com/watch?v=G134IO9kOOg&t=2873s)]*
 
 > <sup>[19](/bible/exodus/2#v19)</sup> And they said, An Egyptian delivered us out of the hand of the shepherds, and also drew water enough for us, and watered the flock.
 
@@ -412,7 +412,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 
 *[[50:44](https://www.youtube.com/watch?v=G134IO9kOOg&t=3044s)]* So Joseph married the Egyptian woman, so obviously its children came out looking like him or like her. Then you have Moses as well, Levi. So you have two different Israelites.
 
-**[Acts 21:37-39](/bible/acts/21#v37)**  *[[50:44](https://www.youtube.com/watch?v=G134IO9kOOg&t=3044s)]*
+**[Acts 21:37-39](/bible/acts/21#v37)**  *[[51:07](https://www.youtube.com/watch?v=G134IO9kOOg&t=3067s)]*
 
 > <sup>[37](/bible/acts/21#v37)</sup> And as Paul was to be led into the castle, he said unto the chief captain, May I speak unto thee? Who said, Canst thou speak Greek?
 
@@ -427,9 +427,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - a citizen of no mean city: My good city. I'm of a good, I'm not from the hood.
 
 
-*[[52:26](https://www.youtube.com/watch?v=G134IO9kOOg&t=3146s)]* Could you find a picture of a man of Sudan, put them up there, and then we're gonna read that again. Sometimes you gotta get the visuals, you know, loosen up the coagulated brain cells. Are y'all seeing what I'm seeing?
+*[[52:44](https://www.youtube.com/watch?v=G134IO9kOOg&t=3164s)]* Could you find a picture of a man of Sudan, put them up there, and then we're gonna read that again. Sometimes you gotta get the visuals, you know, loosen up the coagulated brain cells. Are y'all seeing what I'm seeing?
 
-**[Acts 21:38-39](/bible/acts/21#v38)**  *[[53:25](https://www.youtube.com/watch?v=G134IO9kOOg&t=3205s)]*
+**[Acts 21:38-39](/bible/acts/21#v38)**  *[[53:15](https://www.youtube.com/watch?v=G134IO9kOOg&t=3195s)]*
 
 > <sup>[38](/bible/acts/21#v38)</sup> Art not thou that Egyptian, which before these days madest an uproar, and leddest out into the wilderness four thousand men that were murderers?
 
@@ -440,7 +440,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - But Paul said, I am a man which am a Jew of Tarsus: He said, no, I'm not an Egyptian, I'm a Jew. But the man thought he was an Egyptian. So what is the Scriptures tell me? That the Jews and the Sudanese look the same. So you're looking at people: this is what Paul looked like to him. And Paul says, no, I'm not of Sudan, I'm not an Egyptian at all, I'm a Jew.
 
 
-*[[54:16](https://www.youtube.com/watch?v=G134IO9kOOg&t=3256s)]* So you have Joseph passing for one, Moses passing for one, and Paul. All Israelites, all three of them. Moses, Levi. Joseph is the progenitor of Ephraim and Manasseh.
+*[[54:17](https://www.youtube.com/watch?v=G134IO9kOOg&t=3257s)]* So you have Joseph passing for one, Moses passing for one, and Paul. All Israelites, all three of them. Moses, Levi. Joseph is the progenitor of Ephraim and Manasseh.
 
 **[Revelation 1:1](/bible/revelation/1#v1)**  *[[55:17](https://www.youtube.com/watch?v=G134IO9kOOg&t=3317s)]*
 
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - The Revelation of Jesus Christ: What was Christ's ethnicity? He was a Jew, right, just like Moses was, just like Joseph was, just like Paul was.
 
 
-**[Revelation 1:12-15](/bible/revelation/1#v12)**  *[[56:05](https://www.youtube.com/watch?v=G134IO9kOOg&t=3365s)]*
+**[Revelation 1:12-15](/bible/revelation/1#v12)**  *[[56:19](https://www.youtube.com/watch?v=G134IO9kOOg&t=3379s)]*
 
 > <sup>[12](/bible/revelation/1#v12)</sup> And I turned to see the voice that spake with me. And being turned, I saw seven golden candlesticks;
 >
@@ -464,9 +464,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - And his feet like unto fine brass, as if they burned in a furnace: Very dark. But they're gonna argue about the hair, because you argue their hair, then you're gonna make him white again. That's the objective. I'm not stupid up here; we do this for a long time.
 
 
-*[[58:48](https://www.youtube.com/watch?v=G134IO9kOOg&t=3528s)]* Let's take out the white. Let's just say you're right. Let's just say that's not referring to texture, that's referring to compare: white like wool, not the texture, but rather white the way wool is. So a scripture that leaves the word white out entirely: Daniel chapter 7 and verse 9.
+*[[59:06](https://www.youtube.com/watch?v=G134IO9kOOg&t=3546s)]* Let's take out the white. Let's just say you're right. Let's just say that's not referring to texture, that's referring to compare: white like wool, not the texture, but rather white the way wool is. So a scripture that leaves the word white out entirely: Daniel chapter 7 and verse 9.
 
-**[Daniel 7:9](/bible/daniel/7#v9)**  *[[59:33](https://www.youtube.com/watch?v=G134IO9kOOg&t=3573s)]*
+**[Daniel 7:9](/bible/daniel/7#v9)**  *[[59:44](https://www.youtube.com/watch?v=G134IO9kOOg&t=3584s)]*
 
 > <sup>[9](/bible/daniel/7#v9)</sup> I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
 
@@ -477,7 +477,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt"]
 - and the hair of his head like the pure wool: If he had a head, he had a body. Argue that now, argue that part. Explain this here. Explain that part there. You can't explain that part.
 
 
-*[[1:01:27](https://www.youtube.com/watch?v=G134IO9kOOg&t=3687s)]* Definition, please. I have an old dictionary. This one is from 1971, one from 1928 and one from 1913, but this one is the best one; it's more definitive. I have this at home; I scanned on my scanner. Simple people out there: once you put the word Oxford up there, you killed them. This is not a comic book. I opened the book, I turned the page, and that's what I see there: the compact edition of the Oxford English Dictionary, volume 2, P to Z, complete text reproduced micrographically. Oxford University Press, 1971.
+*[[1:01:31](https://www.youtube.com/watch?v=G134IO9kOOg&t=3691s)]* Definition, please. I have an old dictionary. This one is from 1971, one from 1928 and one from 1913, but this one is the best one; it's more definitive. I have this at home; I scanned on my scanner. Simple people out there: once you put the word Oxford up there, you killed them. This is not a comic book. I opened the book, I turned the page, and that's what I see there: the compact edition of the Oxford English Dictionary, volume 2, P to Z, complete text reproduced micrographically. Oxford University Press, 1971.
 
 <div class="reading">
 
@@ -500,7 +500,7 @@ Reading from *The Compact Edition of the Oxford English Dictionary*, Volume 2, P
 </div>
 
 
-**[Daniel 7:9](/bible/daniel/7#v9)**  *[[1:07:02](https://www.youtube.com/watch?v=G134IO9kOOg&t=4022s)]*
+**[Daniel 7:9](/bible/daniel/7#v9)**  *[[1:07:38](https://www.youtube.com/watch?v=G134IO9kOOg&t=4058s)]*
 
 > <sup>[9](/bible/daniel/7#v9)</sup> I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
 
@@ -509,7 +509,7 @@ Reading from *The Compact Edition of the Oxford English Dictionary*, Volume 2, P
 - and the hair of his head like the pure wool: He had Negro hair on his head. He made man in His image. So the original man was what? There's no argument there. It is what it is.
 
 
-*[[1:08:02](https://www.youtube.com/watch?v=G134IO9kOOg&t=4082s)]* So the Heavenly Father has hair. Let's see if we're wrong regarding the texture of the hair in Revelation 1:13. Watch this.
+*[[1:08:24](https://www.youtube.com/watch?v=G134IO9kOOg&t=4104s)]* So the Heavenly Father has hair. Let's see if we're wrong regarding the texture of the hair in Revelation 1:13. Watch this.
 
 **[Hebrews 1:1-3](/bible/hebrews/1#v1)**  *[[1:08:53](https://www.youtube.com/watch?v=G134IO9kOOg&t=4133s)]*
 
@@ -532,7 +532,7 @@ Reading from *The Compact Edition of the Oxford English Dictionary*, Volume 2, P
 
 <div class="reading">
 
-Reading from Strong's G5481, express image, in the Greek, on screen  *[[1:10:49](https://www.youtube.com/watch?v=G134IO9kOOg&t=4249s)]*
+Reading from Strong's G5481, express image, in the Greek, on screen  *[[1:11:52](https://www.youtube.com/watch?v=G134IO9kOOg&t=4312s)]*
 
 > The instrument used for engraving or carving.
 
@@ -558,7 +558,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from A dictionary definition of facsimile, on screen  *[[1:12:39](https://www.youtube.com/watch?v=G134IO9kOOg&t=4359s)]*
+Reading from A dictionary definition of facsimile, on screen  *[[1:12:51](https://www.youtube.com/watch?v=G134IO9kOOg&t=4371s)]*
 
 > An exact copy, especially of written or printed material.
 >
@@ -569,12 +569,12 @@ Reading from A dictionary definition of facsimile, on screen  *[[1:12:39](https:
 </div>
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:16:25](https://www.youtube.com/watch?v=G134IO9kOOg&t=4585s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:17:17](https://www.youtube.com/watch?v=G134IO9kOOg&t=4637s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 
-**[2 Maccabees 4:16](/bible/2-maccabees/4#v16)**  *[[1:18:52](https://www.youtube.com/watch?v=G134IO9kOOg&t=4732s)]*
+**[2 Maccabees 4:16](/bible/2-maccabees/4#v16)**  *[[1:19:27](https://www.youtube.com/watch?v=G134IO9kOOg&t=4767s)]*
 
 > <sup>[16](/bible/2-maccabees/4#v16)</sup> By reason whereof sore calamity came upon them: for they had them to be their enemies and avengers, whose custom they followed so earnestly, and unto whom they desired to be like in all things.
 
@@ -585,7 +585,7 @@ Reading from A dictionary definition of facsimile, on screen  *[[1:12:39](https:
 - and unto whom they desired to be like in all things: That's the result: they desire to be like the white man. Cuz you're Hellenized, modern-day Hellenized.
 
 
-**[Colossians 1:13-17](/bible/colossians/1#v13)**  *[[1:20:28](https://www.youtube.com/watch?v=G134IO9kOOg&t=4828s)]*
+**[Colossians 1:13-17](/bible/colossians/1#v13)**  *[[1:21:03](https://www.youtube.com/watch?v=G134IO9kOOg&t=4863s)]*
 
 > <sup>[13](/bible/colossians/1#v13)</sup> Who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son:
 
@@ -610,9 +610,9 @@ Reading from A dictionary definition of facsimile, on screen  *[[1:12:39](https:
 - and by him all things consist: All things were in existence because of him, his son.
 
 
-*[[1:23:06](https://www.youtube.com/watch?v=G134IO9kOOg&t=4986s)]* Not that Trinity crap, the Trinity nonsense. Two birds in one stone.
+*[[1:23:24](https://www.youtube.com/watch?v=G134IO9kOOg&t=5004s)]* Not that Trinity crap, the Trinity nonsense. Two birds in one stone.
 
-**[Daniel 7:13](/bible/daniel/7#v13)**  *[[1:23:06](https://www.youtube.com/watch?v=G134IO9kOOg&t=4986s)]*
+**[Daniel 7:13](/bible/daniel/7#v13)**  *[[1:23:37](https://www.youtube.com/watch?v=G134IO9kOOg&t=5017s)]*
 
 > <sup>[13](/bible/daniel/7#v13)</sup> I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him.
 
@@ -623,7 +623,7 @@ Reading from A dictionary definition of facsimile, on screen  *[[1:12:39](https:
 - and they brought him near before him: The angels he came with brought him near before his father. So the angels brought Christ to him, right. That's it. So it's two different. So you have Father and Son in one verse.
 
 
-**[2 Corinthians 4:4](/bible/2-corinthians/4#v4)**  *[[1:24:02](https://www.youtube.com/watch?v=G134IO9kOOg&t=5042s)]*
+**[2 Corinthians 4:4](/bible/2-corinthians/4#v4)**  *[[1:24:45](https://www.youtube.com/watch?v=G134IO9kOOg&t=5085s)]*
 
 > <sup>[4](/bible/2-corinthians/4#v4)</sup> In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them.
 
@@ -632,7 +632,7 @@ Reading from A dictionary definition of facsimile, on screen  *[[1:12:39](https:
 - who is the image of God: Paul said it over and over again.
 
 
-**[John 14:8-9](/bible/john/14#v8)**  *[[1:24:59](https://www.youtube.com/watch?v=G134IO9kOOg&t=5099s)]*
+**[John 14:8-9](/bible/john/14#v8)**  *[[1:25:37](https://www.youtube.com/watch?v=G134IO9kOOg&t=5137s)]*
 
 > <sup>[8](/bible/john/14#v8)</sup> Philip saith unto him, Lord, shew us the Father, and it sufficeth us.
 
@@ -645,7 +645,7 @@ Reading from A dictionary definition of facsimile, on screen  *[[1:12:39](https:
 
 ## In Closing
 
-*[[1:26:00](https://www.youtube.com/watch?v=G134IO9kOOg&t=5160s)]* He that has seen me has seen my father. Why? He is the express image of his person. So that's it.
+*[[1:26:11](https://www.youtube.com/watch?v=G134IO9kOOg&t=5171s)]* He that has seen me has seen my father. Why? He is the express image of his person. So that's it.
 
 ---
 

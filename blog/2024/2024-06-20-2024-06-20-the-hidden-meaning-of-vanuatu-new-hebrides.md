@@ -21,25 +21,25 @@ tags: ["IUIC in the ClassRoom", "false-religion", "passover-feasts"]
 
 ## Scriptures Opened
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[0:35](https://www.youtube.com/watch?v=4RNa82GoxEY&t=35s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[1:30](https://www.youtube.com/watch?v=4RNa82GoxEY&t=90s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
 - Until the times of the Gentiles be fulfilled: The times of the Gentiles will not be fulfilled until Christ returns for his second coming.
 
 
-*[[1:33](https://www.youtube.com/watch?v=4RNa82GoxEY&t=93s)]* So then you may ask yourself, well, if they're not in Jerusalem, where are they? The Bible answers that question as well.
+*[[1:51](https://www.youtube.com/watch?v=4RNa82GoxEY&t=111s)]* So then you may ask yourself, well, if they're not in Jerusalem, where are they? The Bible answers that question as well.
 
-**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[1:33](https://www.youtube.com/watch?v=4RNa82GoxEY&t=93s)]*
+**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[2:06](https://www.youtube.com/watch?v=4RNa82GoxEY&t=126s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
 - And from the islands of the sea: That's right, the Israelites will be scattered to the islands of the sea.
 
 
-*[[2:27](https://www.youtube.com/watch?v=4RNa82GoxEY&t=147s)]* Now no matter where they're scattered, to the four corners of the Earth, the Bible tells us they would suffer the exact same things: colonization, slavery and oppression. But again, don't take my word for it, let's let the Bible speak for itself.
+*[[2:31](https://www.youtube.com/watch?v=4RNa82GoxEY&t=151s)]* Now no matter where they're scattered, to the four corners of the Earth, the Bible tells us they would suffer the exact same things: colonization, slavery and oppression. But again, don't take my word for it, let's let the Bible speak for itself.
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[2:27](https://www.youtube.com/watch?v=4RNa82GoxEY&t=147s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[2:52](https://www.youtube.com/watch?v=4RNa82GoxEY&t=172s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "passover-feasts"]
 
 <div class="reading">
 
-Reading from *Encyclopaedia Britannica*  *[[3:22](https://www.youtube.com/watch?v=4RNa82GoxEY&t=202s)]*
+Reading from *Encyclopaedia Britannica*  *[[3:26](https://www.youtube.com/watch?v=4RNa82GoxEY&t=206s)]*
 
 > European contact began with the Portuguese explorer Pedro Fernandes de Queirós in 1606, followed by the French navigator Louis Antoine de Bougainville in 1768 and the British captain James Cook in 1774.
 
@@ -67,7 +67,7 @@ Reading from *Encyclopaedia Britannica*  *[[3:22](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from *Daily Post*  *[[4:20](https://www.youtube.com/watch?v=4RNa82GoxEY&t=260s)]*
+Reading from *Daily Post*  *[[4:38](https://www.youtube.com/watch?v=4RNa82GoxEY&t=278s)]*
 
 > Some religious historians or scholars reaffirm that some of the descendants of Zarah or Zara, plus others like descendants of Zebulon, one of Jacob's sons, who were seafarers, continued their fortune northward
 
@@ -84,30 +84,30 @@ Reading from *Daily Post*  *[[4:20](https://www.youtube.com/watch?v=4RNa82GoxEY&
 </div>
 
 
-*[[6:22](https://www.youtube.com/watch?v=4RNa82GoxEY&t=382s)]* Now one of those islands in that archipelago is named Pentecost, and that is very, very significant, because when we read in the scriptures about Pentecost, Christianity has used that to start a religion or a denomination called Pentecostal that anybody could be a part of. But biblically, in Acts chapter 2, what are we reading about? We read about Pentecost, especially now understanding Pentecost is an island found in the new Hebrew land. Now let's go to the scriptures, where we'll find out about the Feast Day called Pentecost, that just so happens to be the name of one of the islands of Vanuatu, which used to be called New Hebrides, or the new Hebrew land.
+*[[6:36](https://www.youtube.com/watch?v=4RNa82GoxEY&t=396s)]* Now one of those islands in that archipelago is named Pentecost, and that is very, very significant, because when we read in the scriptures about Pentecost, Christianity has used that to start a religion or a denomination called Pentecostal that anybody could be a part of. But biblically, in Acts chapter 2, what are we reading about? We read about Pentecost, especially now understanding Pentecost is an island found in the new Hebrew land. Now let's go to the scriptures, where we'll find out about the Feast Day called Pentecost, that just so happens to be the name of one of the islands of Vanuatu, which used to be called New Hebrides, or the new Hebrew land.
 
-**[Acts 2:1](/bible/acts/2#v1)**  *[[7:20](https://www.youtube.com/watch?v=4RNa82GoxEY&t=440s)]*
+**[Acts 2:1](/bible/acts/2#v1)**  *[[7:35](https://www.youtube.com/watch?v=4RNa82GoxEY&t=455s)]*
 
 > <sup>[1](/bible/acts/2#v1)</sup> And when the day of Pentecost was fully come, they were all with one accord in one place.
 
 - They were all with one accord in one place: Now who is the they that were in one accord in one place? Well, verse five is going to tell you.
 
 
-**[Acts 2:5](/bible/acts/2#v5)**  *[[7:20](https://www.youtube.com/watch?v=4RNa82GoxEY&t=440s)]*
+**[Acts 2:5](/bible/acts/2#v5)**  *[[7:51](https://www.youtube.com/watch?v=4RNa82GoxEY&t=471s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
 - And there were dwelling at Jerusalem Jews: Jews are who were dwelling at Jerusalem, celebrating the Feast of Pentecost.
 
 
-**[Acts 20:16](/bible/acts/20#v16)**  *[[7:20](https://www.youtube.com/watch?v=4RNa82GoxEY&t=440s)]*
+**[Acts 20:16](/bible/acts/20#v16)**  *[[8:19](https://www.youtube.com/watch?v=4RNa82GoxEY&t=499s)]*
 
 > <sup>[16](/bible/acts/20#v16)</sup> For Paul had determined to sail by Ephesus, because he would not spend the time in Asia: for he hasted, if it were possible for him, to be at Jerusalem the day of Pentecost.
 
 - To be at Jerusalem the day of Pentecost: Now why was it so important for Paul, who according to Romans 11 was an Israelite from the tribe of Benjamin, and all these other Jews, according to Acts 2 verse 5, to be at Jerusalem for Pentecost? The answer can be found in the Bible, because we're not reading about a religion of Christianity, we're reading about a feast day of the Hebrews, of the Israelites.
 
 
-**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[8:23](https://www.youtube.com/watch?v=4RNa82GoxEY&t=503s)]*
+**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[9:07](https://www.youtube.com/watch?v=4RNa82GoxEY&t=547s)]*
 
 > <sup>[16](/bible/deuteronomy/16#v16)</sup> Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose; in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: and they shall not appear before the Lord empty:
 
@@ -116,7 +116,7 @@ Reading from *Daily Post*  *[[4:20](https://www.youtube.com/watch?v=4RNa82GoxEY&
 - And in the feast of weeks: Which became known as Pentecost.
 
 
-*[[9:21](https://www.youtube.com/watch?v=4RNa82GoxEY&t=561s)]* **Pentecost** — Now the word Pentecost can't be found in the Old Testament, because the Old Testament was written in Hebrew. Pentecost is a Greek word that means 50th day: pent, 50th, cost, day. Now where can we read about 50 days and a celebration in the Bible? Well, we're going to go one book over, to the book of Leviticus chapter 23.
+*[[9:28](https://www.youtube.com/watch?v=4RNa82GoxEY&t=568s)]* **Pentecost** — Now the word Pentecost can't be found in the Old Testament, because the Old Testament was written in Hebrew. Pentecost is a Greek word that means 50th day: pent, 50th, cost, day. Now where can we read about 50 days and a celebration in the Bible? Well, we're going to go one book over, to the book of Leviticus chapter 23.
 
 <div class="reading">
 
@@ -127,7 +127,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Leviticus 23:2](/bible/leviticus/23#v2)**  *[[9:21](https://www.youtube.com/watch?v=4RNa82GoxEY&t=561s)]*
+**[Leviticus 23:2](/bible/leviticus/23#v2)**  *[[10:00](https://www.youtube.com/watch?v=4RNa82GoxEY&t=600s)]*
 
 > <sup>[2](/bible/leviticus/23#v2)</sup> Speak unto the children of Israel, and say unto them, Concerning the feasts of the Lord, which ye shall proclaim to be holy convocations, even these are my feasts.
 
@@ -136,7 +136,7 @@ Strong's Greek dictionary
 - Even these are my feasts: Now there's tons of feasts here, but we're just going to read about one that became known as Pentecost.
 
 
-**[Leviticus 23:15-16](/bible/leviticus/23#v15)**  *[[10:18](https://www.youtube.com/watch?v=4RNa82GoxEY&t=618s)]*
+**[Leviticus 23:15-16](/bible/leviticus/23#v15)**  *[[10:32](https://www.youtube.com/watch?v=4RNa82GoxEY&t=632s)]*
 
 > <sup>[15](/bible/leviticus/23#v15)</sup> And ye shall count unto you from the morrow after the sabbath, from the day that ye brought the sheaf of the wave offering; seven sabbaths shall be complete:
 
@@ -153,7 +153,7 @@ Strong's Greek dictionary
 
 ## In Closing
 
-*[[11:16](https://www.youtube.com/watch?v=4RNa82GoxEY&t=676s)]* So who is it that was celebrating Pentecost and Acts chapter 2? It was the Hebrews, it was the Jews, and according to Isaiah 11, those same Jews will be scattered to the islands of the sea. So what did we learn today? We learned that Pentecost is a feast day of the Israelites, and it's not a coincidence that Pentecost is the name of one of the islands found in the new Hebrew land that commonly has now become known as Vanuatu. So what must you do as the people of Vanuatu? You must acknowledge that your history is in the Bible, and you must return back to God as the children of Israel, to keep his Commandments in the faith of Jesus Christ, the black Messiah. And with that we say shalom.
+*[[11:23](https://www.youtube.com/watch?v=4RNa82GoxEY&t=683s)]* So who is it that was celebrating Pentecost and Acts chapter 2? It was the Hebrews, it was the Jews, and according to Isaiah 11, those same Jews will be scattered to the islands of the sea. So what did we learn today? We learned that Pentecost is a feast day of the Israelites, and it's not a coincidence that Pentecost is the name of one of the islands found in the new Hebrew land that commonly has now become known as Vanuatu. So what must you do as the people of Vanuatu? You must acknowledge that your history is in the Bible, and you must return back to God as the children of Israel, to keep his Commandments in the faith of Jesus Christ, the black Messiah. And with that we say shalom.
 
 ---
 

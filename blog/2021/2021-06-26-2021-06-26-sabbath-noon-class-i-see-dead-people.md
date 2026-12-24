@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 
 ## Introduction
 
-*[[6:47](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=407s)]* Shalom brothers, shalom sisters, shalom brothers and sisters online. Most High Christ bless. So I hope you're all having a blessed Sabbath thus far. I'm broadcasting from Jersey City right about now; this is my first broadcast from over here. So listen, some of you all amongst us is new, so I'm gonna take my time. The topic I'm gonna go over today is I see dead people. I was watching The Sixth Sense, and when he said that, I understand what he's saying. When I read Revelation I understand: okay, our people is in a dead state of mind, the way the Most High refers to us as being dead. So when you on the street, when you look around in society, you go down the street, you look at our people: they are dead men. They are dead spiritually. When you look at them they are dead; they just walking around like walking zombies, man. And that's what I'm going to touch on today.
+*[[7:40](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=460s)]* Shalom brothers, shalom sisters, shalom brothers and sisters online. Most High Christ bless. So I hope you're all having a blessed Sabbath thus far. I'm broadcasting from Jersey City right about now; this is my first broadcast from over here. So listen, some of you all amongst us is new, so I'm gonna take my time. The topic I'm gonna go over today is I see dead people. I was watching The Sixth Sense, and when he said that, I understand what he's saying. When I read Revelation I understand: okay, our people is in a dead state of mind, the way the Most High refers to us as being dead. So when you on the street, when you look around in society, you go down the street, you look at our people: they are dead men. They are dead spiritually. When you look at them they are dead; they just walking around like walking zombies, man. And that's what I'm going to touch on today.
 
 ## Scriptures Opened
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[9:26](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=566s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[10:12](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=612s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
@@ -30,9 +30,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - shall remain in the congregation of the dead: If you wander out of the way of understanding, the scripture says you shall remain in the congregation of the dead. You are in the congregation of the dead if you wander out of the way of understanding, meaning you forgot who you are, you are not keeping God laws. The Bible says you are in the congregation of the dead. That's what the Bible says.
 
 
-*[[11:26](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=686s)]* When Christ came on the earth, Christ even made mention of the congregation of the dead. Let me show you all: even Christ understood if you are not following after him, if you are not keeping the commandments, spiritually you are dead.
+*[[11:19](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=679s)]* When Christ came on the earth, Christ even made mention of the congregation of the dead. Let me show you all: even Christ understood if you are not following after him, if you are not keeping the commandments, spiritually you are dead.
 
-**[Luke 9:59-60](/bible/luke/9#v59)**  *[[11:26](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=686s)]*
+**[Luke 9:59-60](/bible/luke/9#v59)**  *[[12:00](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=720s)]*
 
 > <sup>[59](/bible/luke/9#v59)</sup> And he said unto another, Follow me. But he said, Lord, suffer me first to go and bury my father.
 
@@ -47,9 +47,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - but go thou and preach the kingdom of God: But you go and preach the kingdom of God. So you'll see Christ understood that there is a state where our people could be in, of being dead without literally being dead. So when you look around in society today, you see brothers with their pants below their ass, you see sisters twerking all over the place. The Bible says they are dead.
 
 
-*[[17:27](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1047s)]* Psalms 107 and 10 explain to you clearly what the valley of the shadow of death is.
+*[[18:15](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1095s)]* Psalms 107 and 10 explain to you clearly what the valley of the shadow of death is.
 
-**[Psalms 107:10](/bible/psalms/107#v10)**  *[[17:27](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1047s)]*
+**[Psalms 107:10](/bible/psalms/107#v10)**  *[[18:45](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1125s)]*
 
 > <sup>[10](/bible/psalms/107#v10)</sup> Such as sit in darkness and in the shadow of death, being bound in affliction and iron;
 
@@ -62,14 +62,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
     So the yoke of iron, the being bound in affliction and iron, is talking about slavery: us going into slavery and us having yokes of iron upon our necks until we have been destroyed.
 
 
-**[Psalms 23:4](/bible/psalms/23#v4)**  *[[19:41](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1181s)]*
+**[Psalms 23:4](/bible/psalms/23#v4)**  *[[20:24](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1224s)]*
 
 > <sup>[4](/bible/psalms/23#v4)</sup> Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.
 
 - Yea, though I walk through the valley of the shadow of death: The valley of the shadow of death is the land of our captivity. That's what it is. And why it's called the shadow of death is because in these lands that we are carried away as slaves, we are like the walking dead in these lands. It's like we dead in these lands; we have forgotten who we are, we are not keeping God laws. That's why it's called the valley of the shadow of death.
 
 
-**[Baruch 3:4](/bible/baruch/3#v4)**  *[[20:43](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1243s)]*
+**[Baruch 3:4](/bible/baruch/3#v4)**  *[[21:41](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1301s)]*
 
 > <sup>[4](/bible/baruch/3#v4)</sup> O Lord Almighty, thou God of Israel, hear now the prayers of the dead Israelites, and of their children, which have sinned before thee, and not hearkened unto the voice of thee their God: for the which cause these plagues cleave unto us.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
     So why doesn't God hear sinners? If you are an adulterer, you are a murderer, and you ain't trying to repent of these things, and you go talking about you praying to God, listen, he ain't hearing your prayers. So if you do the will of God, he's gonna hear your prayers.
 
 
-**[Baruch 3:4-7](/bible/baruch/3#v4)**  *[[23:46](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1426s)]*
+**[Baruch 3:4-7](/bible/baruch/3#v4)**  *[[24:27](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1467s)]*
 
 > <sup>[4](/bible/baruch/3#v4)</sup> O Lord Almighty, thou God of Israel, hear now the prayers of the dead Israelites, and of their children, which have sinned before thee, and not hearkened unto the voice of thee their God: for the which cause these plagues cleave unto us.
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - for we have called to mind all the iniquity of our forefathers: Because remember it says that in First Kings, if you remember the sins of your forefathers.
 
 
-**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[27:48](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1668s)]*
+**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[28:37](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=1717s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and repent: Repent mean to change your ways. Repent meaning you used to be an adulterer and you ain't doing that no more. Repent meaning you used to be a homosexual, you ain't doing that no more. Repent mean you was ruling over your husband, you was disrespecting your husband, you ain't doing that no more. That's what it mean to repent.
 
 
-**[Ezekiel 37:1-4](/bible/ezekiel/37#v1)**  *[[33:35](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2015s)]*
+**[Ezekiel 37:1-4](/bible/ezekiel/37#v1)**  *[[34:01](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2041s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 >
@@ -155,14 +155,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - We ain't waiting for nobody else; he raising us up to do that. That's our job. Years ago when I heard the gospel and I woke up, I was taught, and after I was taught, guess what? I had to go prophesy. Once you learn it, you got to go prophesy unto the dry bones, unto those dead Israelites. You're gonna learn and you're gonna go and prophesy unto these dry bones, because that's all of our jobs.
 
 
-**[Job 33:4](/bible/job/33#v4)**  *[[42:37](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2557s)]*
+**[Job 33:4](/bible/job/33#v4)**  *[[43:14](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2594s)]*
 
 > <sup>[4](/bible/job/33#v4)</sup> The Spirit of God hath made me, and the breath of the Almighty hath given me life.
 
 - and the breath of the Almighty hath given me life: What is the breath of the Almighty that give us life? His breath is the laws, man. That's what his breath is, and that's what give us life. So the breath of the Almighty is his laws; that's what bring us to life, man.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[43:37](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2617s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[44:16](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2656s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -171,16 +171,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and breathed into his nostrils the breath of life: So this is the breath of God he breathed into Adam's nostrils, the breath of life, meaning he gave Adam his laws. That's all it is saying: that God gave Adam laws, statutes and commandments. All these things was taught Adam by God. God breathed into Adam the breath of life, meaning he gave him his laws.
 
 
-*[[45:42](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2742s)]* So when you look around in society today, all you see is dead people, man, dead people walking up and down. It's our job, Israel, to prophesy unto the wind and wake up these brothers and sisters that's in that dead state of mind.
+*[[46:29](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2789s)]* So when you look around in society today, all you see is dead people, man, dead people walking up and down. It's our job, Israel, to prophesy unto the wind and wake up these brothers and sisters that's in that dead state of mind.
 
-**[Proverbs 7:2](/bible/proverbs/7#v2)**  *[[45:42](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2742s)]*
+**[Proverbs 7:2](/bible/proverbs/7#v2)**  *[[46:56](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2816s)]*
 
 > <sup>[2](/bible/proverbs/7#v2)</sup> Keep my commandments, and live; and my law as the apple of thine eye.
 
 - Keep my commandments, and live: So when you keep the commandments, that's when you get the life inside of you. So if you want to live, you want that breath of life inside of you, you have to keep God's commandments. What we are doing: we are keeping the laws. That's it. That's the secret recipe right there.
 
 
-**[Ezekiel 37:5-10](/bible/ezekiel/37#v5)**  *[[47:47](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2867s)]*
+**[Ezekiel 37:5-10](/bible/ezekiel/37#v5)**  *[[48:41](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=2921s)]*
 
 > <sup>[5](/bible/ezekiel/37#v5)</sup> Thus saith the Lord God unto these bones; Behold, I will cause breath to enter into you, and ye shall live:
 
@@ -209,11 +209,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and stood up upon their feet, an exceeding great army: I want to show you all the beginning of that exceeding great army.
 
 
-*[[54:27](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3267s)]* **In The News: The Memphis Blitz video** — This is the beginning of that great exceeding army. I just want you all to understand that.
+*[[56:03](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3363s)]* **In The News: The Memphis Blitz video** — This is the beginning of that great exceeding army. I just want you all to understand that.
 
-*[[56:29](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3389s)]* It's not just here in Babylon; it's all over the world. We got brothers rising up knowing that they Israel. That's the flesh upon them: once you know you Israel, the flesh is upon you. But guess what you need after the flesh is upon you? You need the breath in you. The breath is you stop being an adulterer, you stop fornicating; the breath is you stop carrying hatred, you stop stealing, you stop robbing; the breath is you stop following Babylon philosophies. So the flesh is upon a lot of people; there's a lot of people waking up to the truth that they are Israel, but how much people got the breath in them?
+*[[56:25](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3385s)]* It's not just here in Babylon; it's all over the world. We got brothers rising up knowing that they Israel. That's the flesh upon them: once you know you Israel, the flesh is upon you. But guess what you need after the flesh is upon you? You need the breath in you. The breath is you stop being an adulterer, you stop fornicating; the breath is you stop carrying hatred, you stop stealing, you stop robbing; the breath is you stop following Babylon philosophies. So the flesh is upon a lot of people; there's a lot of people waking up to the truth that they are Israel, but how much people got the breath in them?
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[57:18](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3438s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[57:53](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3473s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and stood up upon their feet, an exceeding great army: That's what the nations are seeing. Guess what, brothers: you are a threat. Once you come out of that dead state of mind, you become a threat to this society, you become a threat to the government. Understand this, brothers and sisters: it's gonna be a hard fight. It's not going to be easy. But if you want to make noise on this earth and you want to do what the Bible say to do, if you don't want to play it safe, this is where you need to be, man.
 
 
-**[Ezekiel 37:11-12](/bible/ezekiel/37#v11)**  *[[1:05:38](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3938s)]*
+**[Ezekiel 37:11-12](/bible/ezekiel/37#v11)**  *[[1:06:13](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=3973s)]*
 
 > <sup>[11](/bible/ezekiel/37#v11)</sup> Then he said unto me, Son of man, these bones are the whole house of Israel: behold, they say, Our bones are dried, and our hope is lost: we are cut off for our parts.
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and bring you into the land of Israel: And that is what's gonna ultimately happen in the end, because guess what: that is the kingdom of heaven. I hope you all understand that the kingdom of heaven is the Lord bringing us back in our land, the land of Jerusalem. But the land of Jerusalem is not going to be like how it is today.
 
 
-**[Hebrews 11:14-16](/bible/hebrews/11#v14)**  *[[1:08:21](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4101s)]*
+**[Hebrews 11:14-16](/bible/hebrews/11#v14)**  *[[1:10:14](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4214s)]*
 
 > <sup>[14](/bible/hebrews/11#v14)</sup> For they that say such things declare plainly that they seek a country.
 
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - But now they desire a better country, that is, an heavenly: Our country gonna be a better country. Heavenly, meaning we're gonna be rolling around in spaceships and stuff. Guess what: the Pentagon sees them, and they scared, and they released the tapes, and you all see the tapes, and you know that these vessels is not of the earth.
 
 
-**[Ezekiel 37:12-14](/bible/ezekiel/37#v12)**  *[[1:13:39](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4419s)]*
+**[Ezekiel 37:12-14](/bible/ezekiel/37#v12)**  *[[1:14:27](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4467s)]*
 
 > <sup>[12](/bible/ezekiel/37#v12)</sup> Therefore prophesy and say unto them, Thus saith the Lord God; Behold, O my people, I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel.
 
@@ -277,7 +277,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - And shall put my spirit in you: So the Lord said he's gonna put his spirit in us. So you'll understand what make us alive: the spirit of God is dwelling in you. That's the breath of life. When you keep the commandments, the spirit of God enter into you, and that is the Holy Ghost, the Holy Spirit. But you have to keep the commandments in order for the spirit of God to dwell in you.
 
 
-**[Wisdom of Solomon 1:4-6](/bible/wisdom-of-solomon/1#v4)**  *[[1:16:23](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4583s)]*
+**[Wisdom of Solomon 1:4-6](/bible/wisdom-of-solomon/1#v4)**  *[[1:16:48](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4608s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/1#v4)</sup> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.
 
@@ -294,14 +294,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and will not acquit a blasphemer of his words: Wisdom is not going to acquit you of your words. You are a blasphemer, meaning wisdom come and dwell with you and then you turn your back on wisdom. Wisdom would not acquit you for your words.
 
 
-**[Ezekiel 37:14](/bible/ezekiel/37#v14)**  *[[1:21:12](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4872s)]*
+**[Ezekiel 37:14](/bible/ezekiel/37#v14)**  *[[1:21:28](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=4888s)]*
 
 > <sup>[14](/bible/ezekiel/37#v14)</sup> And shall put my spirit in you, and ye shall live, and I shall place you in your own land: then shall ye know that I the Lord have spoken it, and performed it, saith the Lord.
 
 - And shall put my spirit in you, and ye shall live: So God says he's going to put his spirit in us, and we shall live. And that's what you see taking place today in society. When you go out on the street, you look at the condition of our people, all you see is dead people. I see dead people. That's all you see. I was once a walking dead. But guess what: the Lord used men to prophesy unto my dead bones, and I woke up. Same thing with all of you all inside here: the Lord used somebody to teach and you heard the word of God.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:24:17](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=5057s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:24:53](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=5093s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and he shall put a yoke of iron upon thy neck, until he have destroyed thee: So we had yokes of iron upon our necks until we have been destroyed. Another term for destroyed is we became dead, meaning we forgot who we are, we forgot we are the Israelites. That's why you could say we are The Walking Dead. And that's why the scripture says that all them dry bones is the twelve tribes of Israel, is the whole house of Israel: because the Israelites went into slavery and they were destroyed as a people, and they are in these different lands in a dead state.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:28:52](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=5332s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:29:16](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=5356s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -323,9 +323,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - In slavery, these is the things they did to keep us in that dead state. They said it's okay to eat pork: what God have cleansed, let no man call unclean. They say Sunday is the Sabbath day. This was a design by our enemy to keep us dead. They say the laws is done away with, teaching it to the slaves, to them Israelites, because you don't want them waking up. The laws of God, that's the breath of life: you don't want that to enter into them, and you don't want them to live, because if they start living, we gonna die.
 
 
-*[[1:35:01](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=5701s)]* So in society today they have set up all type of traps, they have set up all type of laws to keep us in the midst of sin, in the midst of all sorts of wickedness. They make it seem as it's cool to be a drug dealer, it's cool to be a gang member. That's Esau; Esau is behind all of that. Don't get me wrong: we are a wicked people, though. Our people is evil as hell, but Esau amplify it. He set up these industries, and he tell you, listen, man, I give you millions of dollars. We doing music about killing each other. And then he tell the sisters, Cardi B, Lil' Kim, Megan Thee Stallion: I give you millions of dollars, sing about shaking your ass. It's okay to be a hoe: that's what society is teaching these young sisters, man. Their job is to keep our people in that dead state. But the reason why that happened is because we have wandered out of the way of understanding. So we are in the congregation of the dead.
+*[[1:35:36](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=5736s)]* So in society today they have set up all type of traps, they have set up all type of laws to keep us in the midst of sin, in the midst of all sorts of wickedness. They make it seem as it's cool to be a drug dealer, it's cool to be a gang member. That's Esau; Esau is behind all of that. Don't get me wrong: we are a wicked people, though. Our people is evil as hell, but Esau amplify it. He set up these industries, and he tell you, listen, man, I give you millions of dollars. We doing music about killing each other. And then he tell the sisters, Cardi B, Lil' Kim, Megan Thee Stallion: I give you millions of dollars, sing about shaking your ass. It's okay to be a hoe: that's what society is teaching these young sisters, man. Their job is to keep our people in that dead state. But the reason why that happened is because we have wandered out of the way of understanding. So we are in the congregation of the dead.
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:41:04](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6064s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:41:35](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6095s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and their fear toward me is taught by the precept of men: Which men taught us how to fear God? Which men taught us the knowledge of God? Our enemy, the so-called white man. Anything you know about God was taught to you by the white man. You learn about God from the so-called white man, the man that enslaved you, and lynched you, and raped you, and abducted you, that is oppressing you unto this day. That's who you learn about God from.
 
 
-**[Ephesians 2:1-3](/bible/ephesians/2#v1)**  *[[1:44:43](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6283s)]*
+**[Ephesians 2:1-3](/bible/ephesians/2#v1)**  *[[1:45:41](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6341s)]*
 
 > <sup>[1](/bible/ephesians/2#v1)</sup> And you hath he quickened, who were dead in trespasses and sins;
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - Among whom also we all had our conversation in times past in the lusts of our flesh: So each one of us got different lusts inside of us, and in time past we all fulfilled these lusts, whatever these lusts are. Meaning we took part in evil one point in time.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:50:34](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6634s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:51:58](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6718s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -368,9 +368,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 > <sup>[11](/bible/1-corinthians/6#v11)</sup> And such were some of you: but ye are washed, but ye are sanctified, but ye are justified in the name of the Lord Jesus, and by the Spirit of our God.
 
 
-*[[1:54:18](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6858s)]* I always tell you all, IUIC, we are not perfect. Our job is to become perfect. Meaning people gonna make mistakes; some people gonna get it right, some people is not gonna get it right. But one thing we're going to do: we're gonna live by what this Bible say. You're not going to be a fornicator, an adulterer, and be sitting up amongst us like everything is good. That ain't happening. But the key thing is this: Christ came for who? Christ came for the sick. We all are sick; that's why we are here. But after a while, we hear you in the midst of certain things with us a year, two years: you gotta go, man. Some people we're going to be able to help, and some people the word of God is not going to help them, and we gonna just kick your behind up out of here, because God's word can't help you. Some of you are going to die in your sin.
+*[[1:54:43](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=6883s)]* I always tell you all, IUIC, we are not perfect. Our job is to become perfect. Meaning people gonna make mistakes; some people gonna get it right, some people is not gonna get it right. But one thing we're going to do: we're gonna live by what this Bible say. You're not going to be a fornicator, an adulterer, and be sitting up amongst us like everything is good. That ain't happening. But the key thing is this: Christ came for who? Christ came for the sick. We all are sick; that's why we are here. But after a while, we hear you in the midst of certain things with us a year, two years: you gotta go, man. Some people we're going to be able to help, and some people the word of God is not going to help them, and we gonna just kick your behind up out of here, because God's word can't help you. Some of you are going to die in your sin.
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:59:26](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=7166s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:59:39](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=7179s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -393,9 +393,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - And such were some of you: So some of you all inside here used to do some of these things. This is some of the lusts that you all dealing with. Some of you all used to be effeminate, some of you all used to be adulterers, some of you all used to be homosexuals, lesbians. Once you all don't do that stuff up in here, you repented: don't go back to it. Because you go back to that, guess what: you got to go. We not rolling in that spirit.
 
 
-*[[2:12:45](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=7965s)]* I ain't here to be liked by you; I'm here to do right by you. I'm here to give you the medicine: either you get healed or you hate me. It is what it is. You still want to fornicate and commit adultery, we don't want you around us. The Bible says you shall rule over her. The Bible says, woman, be in subjection to your husband.
+*[[2:13:43](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8023s)]* I ain't here to be liked by you; I'm here to do right by you. I'm here to give you the medicine: either you get healed or you hate me. It is what it is. You still want to fornicate and commit adultery, we don't want you around us. The Bible says you shall rule over her. The Bible says, woman, be in subjection to your husband.
 
-**[Jude 1:12](/bible/jude/1#v12)**  *[[2:12:45](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=7965s)]*
+**[Jude 1:12](/bible/jude/1#v12)**  *[[2:15:12](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8112s)]*
 
 > <sup>[12](/bible/jude/1#v12)</sup> These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;
 
@@ -418,23 +418,23 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - without fruit, twice dead: Twice dead, meaning you used to be dead in the world, you came into this truth, the breath of life entered into you, and guess what: you went back into the world, into the congregation of the dead. But guess what: it ain't too late for you, man. You all repent and get your crap together, because eventually you're gonna be just purged out. The Lord says, I'm going to spit you out.
 
 
-*[[2:20:31](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8431s)]* When you look at the churches, none of the churches in Revelation was perfect, man. They all had problems. But the letters was written to the leaders of the churches, to fix them problems that's going on in the churches. So that's our job: we see you all got spirits on you, it's our job to tell you you ain't right, fix that.
+*[[2:20:44](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8444s)]* When you look at the churches, none of the churches in Revelation was perfect, man. They all had problems. But the letters was written to the leaders of the churches, to fix them problems that's going on in the churches. So that's our job: we see you all got spirits on you, it's our job to tell you you ain't right, fix that.
 
-**[Revelation 3:1](/bible/revelation/3#v1)**  *[[2:20:31](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8431s)]*
+**[Revelation 3:1](/bible/revelation/3#v1)**  *[[2:21:15](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8475s)]*
 
 > <sup>[1](/bible/revelation/3#v1)</sup> And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead.
 
 - I know thy works, that thou hast a name that thou livest, and art dead: So Christ says this church, they had a name that they were alive, that they got the breath of life in them, but Christ says you all are dead. What make you alive? When you keep these commandments and the faith of Christ, that make you alive. But Christ said you all are dead, meaning this church, they were not keeping the commandments. You could be in this truth, you could be following after Christ, and you could be here thinking that I'm doing what's right, but guess what: you dead. It's our job to make sure that we don't fall into this category. Make sure you ain't that church, you ain't that person that is dead.
 
 
-**[John 14:6](/bible/john/14#v6)**  *[[2:23:02](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8582s)]*
+**[John 14:6](/bible/john/14#v6)**  *[[2:23:45](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8625s)]*
 
 > <sup>[6](/bible/john/14#v6)</sup> Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
 
 - I am the way, the truth, and the life: no man cometh unto the Father, but by me: So Christ said he's the way, he is the truth and he is the life. You can't go to the Most High unless you go through Christ. That life that we got, how we get that life is through Christ, man.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[2:24:11](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8651s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[2:24:26](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8666s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -443,14 +443,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - the words that I speak unto you, they are spirit, and they are life: What words was Christ speaking unto us? The commandments. They are spirit and they are life. That's what bring us alive: the words that was spoken unto us by the Lord.
 
 
-**[Colossians 2:13](/bible/colossians/2#v13)**  *[[2:29:15](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=8955s)]*
+**[Colossians 2:13](/bible/colossians/2#v13)**  *[[2:30:00](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=9000s)]*
 
 > <sup>[13](/bible/colossians/2#v13)</sup> And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;
 
 - And you, being dead in your sins: Us being dead in our sins. We were once dead in our sins, and we were forgiven all our sins that we committed against God.
 
 
-**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[2:30:17](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=9017s)]*
+**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[2:31:03](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=9063s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -489,7 +489,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 - and they stood upon their feet; and great fear fell upon them which saw them: As we wake up and as we start keeping these commandments, remember in Ezekiel he said that great exceeding army. Here it says when we stand upon our feet, great fear fell upon them that saw. And when we marched on the street and we chanting that we are the Israelites, and we keeping God laws, we have repented: that put chills in the enemy's heart, man. That's why I tell you, prepare your mind. You all can't be doing no evil stuff, because the evil stuff you all do, they're gonna use it to attack us.
 
 
-**[1 Corinthians 11:28](/bible/1-corinthians/11#v28)**  *[[2:41:14](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=9674s)]*
+**[1 Corinthians 11:28](/bible/1-corinthians/11#v28)**  *[[2:31:03](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=9063s)]*
 
 > <sup>[28](/bible/1-corinthians/11#v28)</sup> But let a man examine himself, and so let him eat of that bread, and drink of that cup.
 
@@ -498,7 +498,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "sabbath", "salvation", "the-body",
 
 ## In Closing
 
-*[[2:39:38](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=9578s)]* So with that I say shalom. Hope you all got some out of the class. Hopefully I don't see no dead people inside here. I see dead people. You all want to change, you all want to get your life right: this is the place for you.
+*[[2:40:21](https://www.youtube.com/watch?v=JQ0Y3lUV2zg&t=9621s)]* So with that I say shalom. Hope you all got some out of the class. Hopefully I don't see no dead people inside here. I see dead people. You all want to change, you all want to get your life right: this is the place for you.
 
 ---
 

@@ -17,22 +17,22 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 
 ## Introduction
 
-*[[13:50](https://www.youtube.com/watch?v=K5JM8YjH280&t=830s)]* How everybody doing? Everybody fighting the good fight? So I'm gonna do part two this week.
+*[[14:27](https://www.youtube.com/watch?v=K5JM8YjH280&t=867s)]* How everybody doing? Everybody fighting the good fight? So I'm gonna do part two this week.
 
 ## Scriptures Opened
 
-*[[17:30](https://www.youtube.com/watch?v=K5JM8YjH280&t=1050s)]* One of the affliction I touch on was family. Y'all remember that? Family. I wasn't able to touch on sickness, poverty and certain other things, so I'm gonna try to touch on them things today.
+*[[17:27](https://www.youtube.com/watch?v=K5JM8YjH280&t=1047s)]* One of the affliction I touch on was family. Y'all remember that? Family. I wasn't able to touch on sickness, poverty and certain other things, so I'm gonna try to touch on them things today.
 
-**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[17:30](https://www.youtube.com/watch?v=K5JM8YjH280&t=1050s)]*
+**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[18:19](https://www.youtube.com/watch?v=K5JM8YjH280&t=1099s)]*
 
 > <sup>[6](/bible/hebrews/12#v6)</sup> For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.
 
 - For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth: Are you all inside here, are you all the sons and daughters of God? So in order for the Lord to receive you as his son and for you to get the kingdom, guess what, you got to go to affliction. None of us is not just getting the kingdom of God by just sitting down in classes and learning precepts.
 
 
-*[[18:43](https://www.youtube.com/watch?v=K5JM8YjH280&t=1123s)]* The two main stuff that I went over was Job and David. Reason why I mentioned Job and David is because they too is an example for us when it comes to affliction, when it comes to tribulation, when it comes to being tried in this truth. Job and David, they are two of the perfect examples.
+*[[19:39](https://www.youtube.com/watch?v=K5JM8YjH280&t=1179s)]* The two main stuff that I went over was Job and David. Reason why I mentioned Job and David is because they too is an example for us when it comes to affliction, when it comes to tribulation, when it comes to being tried in this truth. Job and David, they are two of the perfect examples.
 
-**[Job 1:7-22](/bible/job/1#v7)**  *[[19:48](https://www.youtube.com/watch?v=K5JM8YjH280&t=1188s)]*
+**[Job 1:7-22](/bible/job/1#v7)**  *[[20:54](https://www.youtube.com/watch?v=K5JM8YjH280&t=1254s)]*
 
 > <sup>[7](/bible/job/1#v7)</sup> And the Lord said unto Satan, Whence comest thou? Then Satan answered the Lord, and said, From going to and fro in the earth, and from walking up and down in it.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - nor charged God foolishly: Meaning what? Meaning asking God why these things happening to him. Why, Lord? Because he understand: he said the Lord give it, the Lord take it, praise thee the Lord. That's what he did.
 
 
-**[Job 2:1-3](/bible/job/2#v1)**  *[[33:33](https://www.youtube.com/watch?v=K5JM8YjH280&t=2013s)]*
+**[Job 2:1-3](/bible/job/2#v1)**  *[[33:50](https://www.youtube.com/watch?v=K5JM8YjH280&t=2030s)]*
 
 > <sup>[1](/bible/job/2#v1)</sup> Again there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them to present himself before the Lord.
 >
@@ -98,9 +98,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - one that feareth God, and escheweth evil: He hates evil.
 
 
-*[[34:20](https://www.youtube.com/watch?v=K5JM8YjH280&t=2060s)]* Little simple stuff like this, man, I always wanna shout sisters out. Just a simple thing like giving the servants of God some to drink. There's a reward for that.
+*[[34:53](https://www.youtube.com/watch?v=K5JM8YjH280&t=2093s)]* Little simple stuff like this, man, I always wanna shout sisters out. Just a simple thing like giving the servants of God some to drink. There's a reward for that.
 
-**[Matthew 10:40-42](/bible/matthew/10#v40)**  *[[35:24](https://www.youtube.com/watch?v=K5JM8YjH280&t=2124s)]*
+**[Matthew 10:40-42](/bible/matthew/10#v40)**  *[[35:34](https://www.youtube.com/watch?v=K5JM8YjH280&t=2134s)]*
 
 > <sup>[40](/bible/matthew/10#v40)</sup> He that receiveth you receiveth me, and he that receiveth me receiveth him that sent me.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - verily I say unto you, he shall in no wise lose his reward: So you're gonna get the kingdom. Sisters, thank you for the water.
 
 
-**[Job 2:3-10](/bible/job/2#v3)**  *[[37:04](https://www.youtube.com/watch?v=K5JM8YjH280&t=2224s)]*
+**[Job 2:3-10](/bible/job/2#v3)**  *[[37:24](https://www.youtube.com/watch?v=K5JM8YjH280&t=2244s)]*
 
 > <sup>[3](/bible/job/2#v3)</sup> And the Lord said unto Satan, Hast thou considered my servant Job, that there is none like him in the earth, a perfect and an upright man, one that feareth God, and escheweth evil? and still he holdeth fast his integrity, although thou movedst me against him, to destroy him without cause.
 
@@ -148,14 +148,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - In all this did not Job sin with his lips: So what I wanted to show you all: Job did not sin, even though his wife came to him and his wife tell him, yo, why you don't curse God. When it says to curse God, what does it mean? It means like for him to say, God, why does this happen to me? God, why you did this to me? That's you questioning, cursing God.
 
 
-**[Job 32:1](/bible/job/32#v1)**  *[[46:01](https://www.youtube.com/watch?v=K5JM8YjH280&t=2761s)]*
+**[Job 32:1](/bible/job/32#v1)**  *[[46:15](https://www.youtube.com/watch?v=K5JM8YjH280&t=2775s)]*
 
 > <sup>[1](/bible/job/32#v1)</sup> So these three men ceased to answer Job, because he was righteous in his own eyes.
 
 - because he was righteous in his own eyes: Righteous in your own eyes, meaning you like, I did everything right, why is this happening to me? Job is questioning. He's asking why I was born. And Job said I'm righteous, why is this happening to me? But he never curse God, and he accepted it. Let me tell you something: when you're going through affliction you start questioning a lot of things. But let me tell you all what never to do: never question your God. Never lose faith in your God. We are not gonna get the kingdom unless we go through that affliction and we become perfect.
 
 
-**[2 Kings 20:1-6](/bible/2-kings/20#v1)**  *[[48:59](https://www.youtube.com/watch?v=K5JM8YjH280&t=2939s)]*
+**[2 Kings 20:1-6](/bible/2-kings/20#v1)**  *[[49:46](https://www.youtube.com/watch?v=K5JM8YjH280&t=2986s)]*
 
 > <sup>[1](/bible/2-kings/20#v1)</sup> In those days was Hezekiah sick unto death. And the prophet Isaiah the son of Amoz came to him, and said unto him, Thus saith the Lord, Set thine house in order; for thou shalt die, and not live.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - And I will add unto thy days fifteen years: God said I'm gonna give you another 15 years on this Earth, and then I'm going to take you with me. This is why, brothers and sisters, when Satan attack us, when we are being tried when it comes to sickness, first and foremost we must go to the Most High God. And he got the power to extend our lives. Or sometimes he might say, no, I'm not going to give you no more time, I'm gonna take you with me right now. We can't question God and the way he do things.
 
 
-**[Sirach 38:1-10](/bible/sirach/38#v1)**  *[[54:16](https://www.youtube.com/watch?v=K5JM8YjH280&t=3256s)]*
+**[Sirach 38:1-10](/bible/sirach/38#v1)**  *[[55:03](https://www.youtube.com/watch?v=K5JM8YjH280&t=3303s)]*
 
 > <sup>[1](/bible/sirach/38#v1)</sup> Honour a physician with the honour due unto him for the uses which ye may have of him: for the Lord hath created him.
 
@@ -217,30 +217,30 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - Leave off from sin: Sometimes the reason why we might get sick is because of sin. Not all the times, but sometimes. In Job situation, sin was not the reason why he got sick. He was being tried. Job went through all of that and he was found worthy. When Job got sick, was that just proving him? That was also proven his wife. When somebody gets sick, it usually affect everybody.
 
 
-**[1 Corinthians 12:26](/bible/1-corinthians/12#v26)**  *[[59:58](https://www.youtube.com/watch?v=K5JM8YjH280&t=3598s)]*
+**[1 Corinthians 12:26](/bible/1-corinthians/12#v26)**  *[[1:01:16](https://www.youtube.com/watch?v=K5JM8YjH280&t=3676s)]*
 
 > <sup>[26](/bible/1-corinthians/12#v26)</sup> And whether one member suffer, all the members suffer with it; or one member be honoured, all the members rejoice with it.
 
 - And whether one member suffer, all the members suffer with it: One man trial is everybody trial. Things don't really bother you unless it's you. Oh, that brother died last week, damn, that's messed up. But are you really feeling the pain that these brothers and sisters are suffering? Do you really care about your brothers and sisters? When you're praying in the morning, do you really pray for the brothers and sisters that's sick amongst us? When one brother is suffering, we all got to be suffering. When your brother's sick, you sick too, because when your brother going through that pain, guess what, it affects you too. We are not gonna just get the kingdom by learning precepts. The Lord is going to try every last one of us to see if we are worthy, including you sisters.
 
 
-*[[1:02:45](https://www.youtube.com/watch?v=K5JM8YjH280&t=3765s)]* King Hezekiah was sick, and the Lord gave him much more time, 15 years. Why? Because he prayed, and he was a righteous man. So we become perfect by going to affliction. That's the only way we become perfect.
+*[[1:03:27](https://www.youtube.com/watch?v=K5JM8YjH280&t=3807s)]* King Hezekiah was sick, and the Lord gave him much more time, 15 years. Why? Because he prayed, and he was a righteous man. So we become perfect by going to affliction. That's the only way we become perfect.
 
-**[2 Kings 13:14](/bible/2-kings/13#v14)**  *[[1:03:45](https://www.youtube.com/watch?v=K5JM8YjH280&t=3825s)]*
+**[2 Kings 13:14](/bible/2-kings/13#v14)**  *[[1:04:35](https://www.youtube.com/watch?v=K5JM8YjH280&t=3875s)]*
 
 > <sup>[14](/bible/2-kings/13#v14)</sup> Now Elisha was fallen sick of his sickness whereof he died. And Joash the king of Israel came down unto him, and wept over his face, and said, O my father, my father, the chariot of Israel, and the horsemen thereof.
 
 - Now Elisha was fallen sick of his sickness whereof he died: Elisha was a prophet of God. Showing you that even great men and prophets, great men of God, the Lord gonna take them from this Earth. So why didn't Elisha just heal himself? The reason why he could not heal himself, because was his time to go. And you cannot fight against the will of God. So our forefathers understanding of death was different from how we view death. We view death as a punishment, as something bad. Our forefathers view it as rest, as going to the Lord. And even in your sickness, that's you being tried too, like what Job went through.
 
 
-**[2 Kings 13:21](/bible/2-kings/13#v21)**  *[[1:06:55](https://www.youtube.com/watch?v=K5JM8YjH280&t=4015s)]*
+**[2 Kings 13:21](/bible/2-kings/13#v21)**  *[[1:07:00](https://www.youtube.com/watch?v=K5JM8YjH280&t=4020s)]*
 
 > <sup>[21](/bible/2-kings/13#v21)</sup> And it came to pass, as they were burying a man, that, behold, they spied a band of men; and they cast the man into the sepulchre of Elisha: and when the man was let down, and touched the bones of Elisha, he revived, and stood up on his feet.
 
 - touched the bones of Elisha, he revived: So Elisha was so bad his bones was healing people. But yet he was not able to heal himself. Why? Because it was time for him to leave the Earth. He was a prophet of God, and that's how God choose to take him from the Earth. As I said, Job is a template for all Israel. What Job went through, we all gonna go to on different levels. But everything we go through is to make us perfect, is to strengthen us. That's how God choose to strengthen us. And sometimes that affliction might be our health.
 
 
-**[Philippians 2:25-27](/bible/philippians/2#v25)**  *[[1:08:46](https://www.youtube.com/watch?v=K5JM8YjH280&t=4126s)]*
+**[Philippians 2:25-27](/bible/philippians/2#v25)**  *[[1:09:30](https://www.youtube.com/watch?v=K5JM8YjH280&t=4170s)]*
 
 > <sup>[25](/bible/philippians/2#v25)</sup> Yet I supposed it necessary to send to you Epaphroditus, my brother, and companion in labour, and fellowsoldier, but your messenger, and he that ministered to my wants.
 
@@ -261,7 +261,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - lest I should have sorrow upon sorrow: Because Paul already in prison, he already catching hell. Sometime the Lord gonna have mercy upon us for his own reasons. The Lord said, I was planning to take him from this Earth; I'm going to leave him a little longer until you brothers and sisters build yourself up, because sometimes if that brother is taken you're gonna add sorrow upon sorrow. So the Lord had mercy upon him. Sometimes brothers gonna get sick, and sometimes the Most High could heal and have mercy upon us.
 
 
-**[Isaiah 57:1](/bible/isaiah/57#v1)**  *[[1:12:32](https://www.youtube.com/watch?v=K5JM8YjH280&t=4352s)]*
+**[Isaiah 57:1](/bible/isaiah/57#v1)**  *[[1:12:57](https://www.youtube.com/watch?v=K5JM8YjH280&t=4377s)]*
 
 > <sup>[1](/bible/isaiah/57#v1)</sup> The righteous perisheth, and no man layeth it to heart: and merciful men are taken away, none considering that the righteous is taken away from the evil to come.
 
@@ -274,14 +274,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - the righteous is taken away from the evil to come: Sometimes the Lord will take you away from this Earth because there is evil coming. I don't want him to experience this evil that's coming on the Earth. I'm gonna give him a disease and take him from this Earth, and through that disease I'm gonna make him perfect.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:15:22](https://www.youtube.com/watch?v=K5JM8YjH280&t=4522s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:16:14](https://www.youtube.com/watch?v=K5JM8YjH280&t=4574s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - in their affliction they will seek me early: This is why everyone, when they get sick, when you go into things, you draw closer to God. That's why God do things to us, because when he put us through bad things we draw closer to him. And that affliction could be financial, it could be marital, or it could be sickness. Some of us may get sick, and it's not because we are evil. That's just how the Lord is bringing us to perfection. So what I'm trying to show you all is that when we are being afflicted, that's when we become perfect. In affliction, no matter what that affliction is, it could be sickness. Why? Because now we pray more, we draw closer to him. God said in his affliction we gonna seek him early.
 
 
-**[Job 36:15](/bible/job/36#v15)**  *[[1:18:51](https://www.youtube.com/watch?v=K5JM8YjH280&t=4731s)]*
+**[Job 36:15](/bible/job/36#v15)**  *[[1:19:32](https://www.youtube.com/watch?v=K5JM8YjH280&t=4772s)]*
 
 > <sup>[15](/bible/job/36#v15)</sup> He delivereth the poor in his affliction, and openeth their ears in oppression.
 
@@ -290,9 +290,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - and openeth their ears in oppression: So God open our ears in oppression. I'm gonna use me as an example. The Bishop and them used to be teaching for like two years, and I always see them and I never paid them no mind. It's not until I was afflicted, it's not until I start going to bad things in my life and I start getting afflicted, that's when I start hearing what was being said. My point is this: that's the time most of us, all of us, really start opening our ears. The Most High had to put me through some stuff for me to start say, okay, let me pick up this Bible and start seeking the Most High. Now all of a sudden you understand and you hear what we're saying. Why is that? Because your ears is open in affliction and oppression.
 
 
-*[[1:23:40](https://www.youtube.com/watch?v=K5JM8YjH280&t=5020s)]* So understand, brothers and sisters: some of us is going to get sick, some of us the Lord is going to heal, and some of us the Lord is gonna deliver. And when I say deliver, I mean he gonna take us from this Earth. So you brothers and sisters amongst us that sick: go to God, pray, fast. Remember with David's son: David fast and prayed for the Lord to have mercy on the kid, and the kid still died. What did David do? He said, I fast, I pray, listen, is the Lord's will. And that's a state of mind that we gotta have. When people die, we gotta watch at it as we gonna see them again, and they are delivered from affliction. Nobody really die.
+*[[1:23:59](https://www.youtube.com/watch?v=K5JM8YjH280&t=5039s)]* So understand, brothers and sisters: some of us is going to get sick, some of us the Lord is going to heal, and some of us the Lord is gonna deliver. And when I say deliver, I mean he gonna take us from this Earth. So you brothers and sisters amongst us that sick: go to God, pray, fast. Remember with David's son: David fast and prayed for the Lord to have mercy on the kid, and the kid still died. What did David do? He said, I fast, I pray, listen, is the Lord's will. And that's a state of mind that we gotta have. When people die, we gotta watch at it as we gonna see them again, and they are delivered from affliction. Nobody really die.
 
-**[Sirach 40:1](/bible/sirach/40#v1)**  *[[1:26:27](https://www.youtube.com/watch?v=K5JM8YjH280&t=5187s)]*
+**[Sirach 40:1](/bible/sirach/40#v1)**  *[[1:27:20](https://www.youtube.com/watch?v=K5JM8YjH280&t=5240s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -305,9 +305,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - till the day that they return to the mother of all things: To the mother of all things, meaning the Earth. From the day we were born to the day we leave this earth, great travail is going to happen to all of us, meaning bad things is going to happen in our lives. But let me tell you, brothers and sisters: do not be mad, don't hate it. Because when you grow up and you catch hell and you grow up in a rough life, it make you stronger. There's an old saying that says what don't kill you make you stronger. Well, that's scriptural. People that does not go through anything in their life is weak. Life is hard, especially for us that serving God, especially for us that came from Adam.
 
 
-*[[1:30:49](https://www.youtube.com/watch?v=K5JM8YjH280&t=5449s)]* The way how I was brought up, it made me appreciate the little things in life, and whatever little I have. My point is: hard life, it mold you into who you are. There's a saying that says hard times create strong men, and strong men create good times, and good times create weak men. So as I said, brothers, do not hate hard life. Do not hate where you come from. Embrace it, because it make you who you are.
+*[[1:30:58](https://www.youtube.com/watch?v=K5JM8YjH280&t=5458s)]* The way how I was brought up, it made me appreciate the little things in life, and whatever little I have. My point is: hard life, it mold you into who you are. There's a saying that says hard times create strong men, and strong men create good times, and good times create weak men. So as I said, brothers, do not hate hard life. Do not hate where you come from. Embrace it, because it make you who you are.
 
-**[Genesis 3:17-19](/bible/genesis/3#v17)**  *[[1:35:19](https://www.youtube.com/watch?v=K5JM8YjH280&t=5719s)]*
+**[Genesis 3:17-19](/bible/genesis/3#v17)**  *[[1:35:48](https://www.youtube.com/watch?v=K5JM8YjH280&t=5748s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 
@@ -324,40 +324,40 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - for dust thou art, and unto dust shalt thou return: So we gotta work hard, and we gonna go to the dust, to the ground. That's what's ordained for us.
 
 
-**[Proverbs 17:17](/bible/proverbs/17#v17)**  *[[1:40:13](https://www.youtube.com/watch?v=K5JM8YjH280&t=6013s)]*
+**[Proverbs 17:17](/bible/proverbs/17#v17)**  *[[1:40:57](https://www.youtube.com/watch?v=K5JM8YjH280&t=6057s)]*
 
 > <sup>[17](/bible/proverbs/17#v17)</sup> A friend loveth at all times, and a brother is born for adversity.
 
 - and a brother is born for adversity: So when we born into this Earth we're gonna go to adversities. We're gonna go through pains.
 
 
-**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[1:41:08](https://www.youtube.com/watch?v=K5JM8YjH280&t=6068s)]*
+**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[1:41:26](https://www.youtube.com/watch?v=K5JM8YjH280&t=6086s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
 - their rejoicing was as to devour the poor secretly: So this is heavy right here. What does it mean to devour the poor secretly? When it comes to sicknesses, what are the so-called white men doing to destroy us secretly? I want you all to think about it. This right here is a class by itself.
 
 
-*[[1:43:11](https://www.youtube.com/watch?v=K5JM8YjH280&t=6191s)]* **In The News: A news report: "A genetically engineered cousin is a step closer to the market."** — Who inside here likes salmon? I love salmon. The omega fatty oil in salmon, that's real good for your joints. So now they start to genetically engineer salmon. We gonna see what they doing. Y'all pay attention. Remember, I'm touching on sickness.
+*[[1:44:02](https://www.youtube.com/watch?v=K5JM8YjH280&t=6242s)]* **In The News: A news report: "A genetically engineered cousin is a step closer to the market."** — Who inside here likes salmon? I love salmon. The omega fatty oil in salmon, that's real good for your joints. So now they start to genetically engineer salmon. We gonna see what they doing. Y'all pay attention. Remember, I'm touching on sickness.
 
-*[[1:45:04](https://www.youtube.com/watch?v=K5JM8YjH280&t=6304s)]* **In The News: The report: "Now the Food and Drug Administration in the U.S. agrees, ruling there is no meaningful differences between the engineered salmon and its conventional counterpart."** — So the Food and Drug Administration says okay, there's no difference between genetically engineered salmon and the natural salmon. So the FDA is a damn devil. The Food and Drug Administration, they're the company that's being used to destroy us secretly.
+*[[1:45:10](https://www.youtube.com/watch?v=K5JM8YjH280&t=6310s)]* **In The News: The report: "Now the Food and Drug Administration in the U.S. agrees, ruling there is no meaningful differences between the engineered salmon and its conventional counterpart."** — So the Food and Drug Administration says okay, there's no difference between genetically engineered salmon and the natural salmon. So the FDA is a damn devil. The Food and Drug Administration, they're the company that's being used to destroy us secretly.
 
-*[[1:45:56](https://www.youtube.com/watch?v=K5JM8YjH280&t=6356s)]* **In The News: The report: "The eggs injected with a gene from an eel called an ocean pout and one from a chinook salmon are flown to tanks in Panama."** — You see why the Lord gotta return and bring judgment on this Earth. He said I will be like the Most High. This is what this white man is doing. He said I am God on this Earth. He's trying to play God. He said, let me mix the eel and salmon.
+*[[1:46:22](https://www.youtube.com/watch?v=K5JM8YjH280&t=6382s)]* **In The News: The report: "The eggs injected with a gene from an eel called an ocean pout and one from a chinook salmon are flown to tanks in Panama."** — You see why the Lord gotta return and bring judgment on this Earth. He said I will be like the Most High. This is what this white man is doing. He said I am God on this Earth. He's trying to play God. He said, let me mix the eel and salmon.
 
-*[[1:46:57](https://www.youtube.com/watch?v=K5JM8YjH280&t=6417s)]* **In The News: The report: "They are cleared for sale in the United States without any labeling required."** — Without any labeling required, sisters. So now they're selling salmon in the United States without no warning or labeling.
+*[[1:47:37](https://www.youtube.com/watch?v=K5JM8YjH280&t=6457s)]* **In The News: The report: "They are cleared for sale in the United States without any labeling required."** — Without any labeling required, sisters. So now they're selling salmon in the United States without no warning or labeling.
 
-*[[1:46:57](https://www.youtube.com/watch?v=K5JM8YjH280&t=6417s)]* **In The News: The report: "Genetically modified fish can grow to market size twice as fast."** — So you all see what's going on. It growing twice as fast in less time. You see what the white man is doing.
+*[[1:48:06](https://www.youtube.com/watch?v=K5JM8YjH280&t=6486s)]* **In The News: The report: "Genetically modified fish can grow to market size twice as fast."** — So you all see what's going on. It growing twice as fast in less time. You see what the white man is doing.
 
-*[[1:48:12](https://www.youtube.com/watch?v=K5JM8YjH280&t=6492s)]* **In The News: The report: "Our concern is the risk to wild Atlantic salmon, that these GM salmon can escape and can reproduce."** — They said the salmon can escape and go to Atlantic Ocean and mate with them. This is why Christ gotta return.
+*[[1:48:50](https://www.youtube.com/watch?v=K5JM8YjH280&t=6530s)]* **In The News: The report: "Our concern is the risk to wild Atlantic salmon, that these GM salmon can escape and can reproduce."** — They said the salmon can escape and go to Atlantic Ocean and mate with them. This is why Christ gotta return.
 
-**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:49:11](https://www.youtube.com/watch?v=K5JM8YjH280&t=6551s)]*
+**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:50:02](https://www.youtube.com/watch?v=K5JM8YjH280&t=6602s)]*
 
 > <sup>[13](/bible/ezekiel/4#v13)</sup> And the Lord said, Even thus shall the children of Israel eat their defiled bread among the Gentiles, whither I will drive them.
 
 - Even thus shall the children of Israel eat their defiled bread among the Gentiles: So the bread that we are eating amongst the Gentile is what? Defiled. The foods is defiled. A lot of us get sick. We are getting cancer, we are getting high blood pressure, diabetes, all these diseases, and I'm talking about young kids. These things come from the food that we are eating, which is defiled. Secretly they are putting things in the food to make you sister sterile. But what I want you all to see also is that it's coming from the food that we eat. Try to control the things you consume in your body.
 
 
-**[Sirach 41:2-3](/bible/sirach/41#v2)**  *[[1:53:51](https://www.youtube.com/watch?v=K5JM8YjH280&t=6831s)]*
+**[Sirach 41:2-3](/bible/sirach/41#v2)**  *[[1:54:13](https://www.youtube.com/watch?v=K5JM8YjH280&t=6853s)]*
 
 > <sup>[2](/bible/sirach/41#v2)</sup> O death, acceptable is thy sentence unto the needy, and unto him whose strength faileth, that is now in the last age, and is vexed with all things, and to him that despaireth, and hath lost patience!
 
@@ -376,18 +376,18 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 
 *[[1:58:41](https://www.youtube.com/watch?v=K5JM8YjH280&t=7121s)]* **In The News: A lab science director, in a video sent by the Bishop: "They've now found a way to cause food crops to grow RNA fragments that can be specifically targeted like bioweapons to interfere with the physiological processes of targeted species that might eat the food."** — As I tell you, the food we eat is defiled.
 
-*[[1:59:35](https://www.youtube.com/watch?v=K5JM8YjH280&t=7175s)]* **In The News: The lab science director: "Now what's disturbing about this is that this technology can be fine-tuned to target a specific race of humans who eat the food."** — So the food they are creating, the new technology is where they could use the food to target a certain group of people and get them sick. Why is the black woman got to get this disease? Why is black people getting all these disease, high blood pressure and this, that? Why is black people always dropping dead, always getting sick? Now you're seeing why. That's why we gotta pray over our food, and we got to pray for the Lord to return and bring judgment on these damn bastards.
+*[[1:58:53](https://www.youtube.com/watch?v=K5JM8YjH280&t=7133s)]* **In The News: The lab science director: "Now what's disturbing about this is that this technology can be fine-tuned to target a specific race of humans who eat the food."** — So the food they are creating, the new technology is where they could use the food to target a certain group of people and get them sick. Why is the black woman got to get this disease? Why is black people getting all these disease, high blood pressure and this, that? Why is black people always dropping dead, always getting sick? Now you're seeing why. That's why we gotta pray over our food, and we got to pray for the Lord to return and bring judgment on these damn bastards.
 
-*[[2:01:33](https://www.youtube.com/watch?v=K5JM8YjH280&t=7293s)]* So in order to become perfect, sometimes the Lord gonna make us go to sickness. He gonna get us sick, and we're gonna go through things, and it make us stronger and make us trust in him even more. Let me tell you all something: you cannot get the kingdom of God without going through affliction. You cannot attain perfection without going through affliction. Everything you learn and know in IUIC is the tools to fight when the real things happening to you.
+*[[2:02:12](https://www.youtube.com/watch?v=K5JM8YjH280&t=7332s)]* So in order to become perfect, sometimes the Lord gonna make us go to sickness. He gonna get us sick, and we're gonna go through things, and it make us stronger and make us trust in him even more. Let me tell you all something: you cannot get the kingdom of God without going through affliction. You cannot attain perfection without going through affliction. Everything you learn and know in IUIC is the tools to fight when the real things happening to you.
 
-**[Sirach 11:25](/bible/sirach/11#v25)**  *[[2:02:29](https://www.youtube.com/watch?v=K5JM8YjH280&t=7349s)]*
+**[Sirach 11:25](/bible/sirach/11#v25)**  *[[2:03:34](https://www.youtube.com/watch?v=K5JM8YjH280&t=7414s)]*
 
 > <sup>[25](/bible/sirach/11#v25)</sup> In the day of prosperity there is a forgetfulness of affliction: and in the day of affliction there is no more remembrance of prosperity.
 
 - In the day of prosperity there is a forgetfulness of affliction: A lot of the time when people in their prosperity forget about when you was once in that low state. When things get better in your life, a lot of times brothers and sisters forget about where they come from. They forget about the struggle. That's why the Lord says this in Proverbs 30 and 7.
 
 
-**[Proverbs 30:7-9](/bible/proverbs/30#v7)**  *[[2:03:31](https://www.youtube.com/watch?v=K5JM8YjH280&t=7411s)]*
+**[Proverbs 30:7-9](/bible/proverbs/30#v7)**  *[[2:04:32](https://www.youtube.com/watch?v=K5JM8YjH280&t=7472s)]*
 
 > <sup>[7](/bible/proverbs/30#v7)</sup> Two things have I required of thee; deny me them not before I die:
 
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - or lest I be poor, and steal: That's why when I look at crime, I look at crime differently. The reason why our people do evil stuff and sell drugs, and all these things is wrong, they steal, and all these things is wrong, but the reason why they do it is because they looking for a come up. So they're like, you know what, I'm gonna get rich or die trying.
 
 
-**[Sirach 2:1-8](/bible/sirach/2#v1)**  *[[2:08:09](https://www.youtube.com/watch?v=K5JM8YjH280&t=7689s)]*
+**[Sirach 2:1-8](/bible/sirach/2#v1)**  *[[2:09:00](https://www.youtube.com/watch?v=K5JM8YjH280&t=7740s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - and your reward shall not fail: What is the reward? The reward is the kingdom. Your reward will not fail if you cleave unto God when you are going to what? Affliction. Why? Because at the end you're going to have the increase, and that end might not be in this lifetime. But our reward, the increase in the end, is the kingdom of heaven.
 
 
-**[Isaiah 48:10](/bible/isaiah/48#v10)**  *[[2:15:29](https://www.youtube.com/watch?v=K5JM8YjH280&t=8129s)]*
+**[Isaiah 48:10](/bible/isaiah/48#v10)**  *[[2:16:33](https://www.youtube.com/watch?v=K5JM8YjH280&t=8193s)]*
 
 > <sup>[10](/bible/isaiah/48#v10)</sup> Behold, I have refined thee, but not with silver; I have chosen thee in the furnace of affliction.
 
@@ -458,7 +458,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - I have chosen thee in the furnace of affliction: So you see, we gonna be chosen when? In affliction. That's where God gonna choose us. He watching you going through the affliction and say, that's my servant, look how he taking it, look how he taking it. The same way how he was watching Job.
 
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:18:07](https://www.youtube.com/watch?v=K5JM8YjH280&t=8287s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:18:14](https://www.youtube.com/watch?v=K5JM8YjH280&t=8294s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -473,7 +473,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - Then shall they be known, who are my chosen: So in that affliction, when the dragon come against us, then you're gonna know who is God chosen. Why? Because they gonna endure, they gonna be fighting, they not gonna give up, they're gonna stand strong for the word of God. So brothers, make sure that you all endure.
 
 
-**[2 Esdras 7:6-12](/bible/2-esdras/7#v6)**  *[[2:19:01](https://www.youtube.com/watch?v=K5JM8YjH280&t=8341s)]*
+**[2 Esdras 7:6-12](/bible/2-esdras/7#v6)**  *[[2:19:56](https://www.youtube.com/watch?v=K5JM8YjH280&t=8396s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -512,7 +512,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 - full of perils and very painful: Brothers and sisters, we gonna go through a lot of pain, and my job is just to warn you or build your spirit up.
 
 
-**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:24:00](https://www.youtube.com/watch?v=K5JM8YjH280&t=8640s)]*
+**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:24:35](https://www.youtube.com/watch?v=K5JM8YjH280&t=8675s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -525,7 +525,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "mercy", "prayer", "satan
 
 ## In Closing
 
-*[[2:25:32](https://www.youtube.com/watch?v=K5JM8YjH280&t=8732s)]* Don't give up. Whatever you go through, whatever trials and tribulation, don't give up. Stay strong. Let no man take your crown. Don't let nobody come and put no evil in your mind. Leadership is evil? So what if I'm evil, would that make you turn your back on Christ? The Southern Poverty Law, they sent agents in here to try to paint leadership as evil. Brothers and sisters, the Lord called you. He calls you. You have been chosen from the foundation, from the beginning.
+*[[2:26:00](https://www.youtube.com/watch?v=K5JM8YjH280&t=8760s)]* Don't give up. Whatever you go through, whatever trials and tribulation, don't give up. Stay strong. Let no man take your crown. Don't let nobody come and put no evil in your mind. Leadership is evil? So what if I'm evil, would that make you turn your back on Christ? The Southern Poverty Law, they sent agents in here to try to paint leadership as evil. Brothers and sisters, the Lord called you. He calls you. You have been chosen from the foundation, from the beginning.
 
 ---
 

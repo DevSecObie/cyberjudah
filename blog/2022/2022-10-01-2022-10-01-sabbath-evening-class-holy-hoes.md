@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 
 ## Introduction
 
-*[[3:00](https://www.youtube.com/watch?v=yKKdyrND6OY&t=180s)]* I hope everybody being safe out there. As you all could see, we still out here in the wilderness. We got one more day to go, so I want all of you all to stay safe and keep having a blessed Feast, man. So we're gonna go into the topic. But before I go into that, I'm going to touch on a couple things concerning marriage.
+*[[3:07](https://www.youtube.com/watch?v=yKKdyrND6OY&t=187s)]* I hope everybody being safe out there. As you all could see, we still out here in the wilderness. We got one more day to go, so I want all of you all to stay safe and keep having a blessed Feast, man. So we're gonna go into the topic. But before I go into that, I'm going to touch on a couple things concerning marriage.
 
 ## Scriptures Opened
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - but whoremongers and adulterers God will judge: So what I want you all to always remember, always remember this: if you fall into adultery, God will judge you. God is the one that's ultimately going to judge you. We might put you out of the congregation for a year or two or so forth, but understand that their judgment is going to come to you from the most high God. That's for all you brothers and sisters.
 
 
-**[Sirach 23:17-22](/bible/sirach/23#v17)**  *[[4:45](https://www.youtube.com/watch?v=yKKdyrND6OY&t=285s)]*
+**[Sirach 23:17-22](/bible/sirach/23#v17)**  *[[5:09](https://www.youtube.com/watch?v=yKKdyrND6OY&t=309s)]*
 
 > <sup>[17](/bible/sirach/23#v17)</sup> All bread is sweet to a whoremonger, he will not leave off till he die.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - Thus shall it go also with the wife that leaveth her husband: That Wicked Woman that sleep around, that step out on a husband, is the same thing. God is going to judge you all.
 
 
-**[Matthew 19:6](/bible/matthew/19#v6)**  *[[9:33](https://www.youtube.com/watch?v=yKKdyrND6OY&t=573s)]*
+**[Matthew 19:6](/bible/matthew/19#v6)**  *[[9:57](https://www.youtube.com/watch?v=yKKdyrND6OY&t=597s)]*
 
 > <sup>[6](/bible/matthew/19#v6)</sup> Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
 
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - If that brother want to leave you, hey man, it is what it is. You shouldn't lie. Just be honest. That's all you got to do, be honest, man.
 
 
-**[1 Corinthians 7:8-11](/bible/1-corinthians/7#v8)**  *[[13:52](https://www.youtube.com/watch?v=yKKdyrND6OY&t=832s)]*
+**[1 Corinthians 7:8-11](/bible/1-corinthians/7#v8)**  *[[14:27](https://www.youtube.com/watch?v=yKKdyrND6OY&t=867s)]*
 
 > <sup>[8](/bible/1-corinthians/7#v8)</sup> I say therefore to the unmarried and widows, It is good for them if they abide even as I.
 
@@ -136,9 +136,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - A brother or a sister is not under bondage in such cases: The Bible says that we are not under bondage. The bondage of what? The bondage of marriage in such cases. And that depart, that first depart is departing from the faith, because you'll get some people, whether male or female, that says I'm not doing nothing that Bible says, but I'm not leaving this house. I'ma stay right in this house and make your life a living hell. We've had many cases like that.
 
 
-*[[23:53](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1433s)]* And why that is so important? Because it's expanding more on what Christ said in Matthew 19.
+*[[23:49](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1429s)]* And why that is so important? Because it's expanding more on what Christ said in Matthew 19.
 
-**[Matthew 19:9](/bible/matthew/19#v9)**  *[[23:53](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1433s)]*
+**[Matthew 19:9](/bible/matthew/19#v9)**  *[[24:12](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1452s)]*
 
 > <sup>[9](/bible/matthew/19#v9)</sup> And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - and shall marry another, committeth adultery: Christ said you commit adultery if you do that. But what I want you all to understand: when Christ was bringing us out, he was bringing it out for the Pharisees. But what we read Corinthians, Christ put the spirit on Paul to show you is another level, where you might have to put away your wife, or your husband. And that other level is what? Is unbelief.
 
 
-**[1 Corinthians 7:15](/bible/1-corinthians/7#v15)**  *[[24:47](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1487s)]*
+**[1 Corinthians 7:15](/bible/1-corinthians/7#v15)**  *[[25:20](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1520s)]*
 
 > <sup>[15](/bible/1-corinthians/7#v15)</sup> But if the unbelieving depart, let him depart. A brother or a sister is not under bondage in such cases: but God hath called us to peace.
 
@@ -156,9 +156,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - A brother or a sister is not under bondage in such cases: So you are not under bondage under Christ. The law of marriage under Christ is: if you have an unbelieving spouse, and that unbelieving spouse don't want to do what these scriptures say, according to the scripture you are at peace. They want to go, let them go.
 
 
-*[[31:53](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1913s)]* This is what the world is doing now. This is what our enemies is doing. They are attacking us and they are trying to say that we destroy families. Let me show you what Christ said concerning when you come to this truth.
+*[[32:06](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1926s)]* This is what the world is doing now. This is what our enemies is doing. They are attacking us and they are trying to say that we destroy families. Let me show you what Christ said concerning when you come to this truth.
 
-**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[31:53](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1913s)]*
+**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[32:29](https://www.youtube.com/watch?v=yKKdyrND6OY&t=1949s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - And a man’s foes shall be they of his own household: So first and foremost we must understand our foes gonna be those of our own house. Because why? Sometime the kids don't want to keep the Commandments. Sometimes your mother-in-law might be around you, she don't want to keep the Commandments. Sometimes your wife don't want to keep the Commandments. Sometime your husband don't want to keep the Commandments. They hate this Bible. What you gonna do? Now you're gonna have to make your own personal decision what you're gonna do. We ain't gonna tell you what to do. You got to read these scriptures. We bring it out and you gotta make your decision what you're gonna do.
 
 
-**[Matthew 19:29](/bible/matthew/19#v29)**  *[[34:47](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2087s)]*
+**[Matthew 19:29](/bible/matthew/19#v29)**  *[[34:52](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2092s)]*
 
 > <sup>[29](/bible/matthew/19#v29)</sup> And every one that hath forsaken houses, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, shall receive an hundredfold, and shall inherit everlasting life.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - shall receive an hundredfold, and shall inherit everlasting life: Christ said you're going to inherit everlasting life. So when you forsake, you brothers that your wife is a demon, she don't want to listen to what the Bible says, she don't want to keep none of these Commandments, she loved the so-called white men: when you do that, Christ said, listen man, you're gonna get eternal life. And when you're doing that, you're not doing it for us. You're doing it for Christ. Same thing goes for you sisters.
 
 
-**[Mark 4:14-17](/bible/mark/4#v14)**  *[[38:00](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2280s)]*
+**[Mark 4:14-17](/bible/mark/4#v14)**  *[[38:24](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2304s)]*
 
 > <sup>[14](/bible/mark/4#v14)</sup> The sower soweth the word.
 >
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - immediately they are offended: You are offended. Things happen in your marriage, you and your husband going through problems, you don't want to fix it. No, you want a divorce, you want to leave. So this type of Israelite right here also fall under what? Unbeliever. You in this truth and you believe, then what? You turn your back on what you believe.
 
 
-**[Mark 4:18-19](/bible/mark/4#v18)**  *[[42:54](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2574s)]*
+**[Mark 4:18-19](/bible/mark/4#v18)**  *[[42:49](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2569s)]*
 
 > <sup>[18](/bible/mark/4#v18)</sup> And these are they which are sown among thorns; such as hear the word,
 >
@@ -214,14 +214,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - So you're going to have spouses inside here that are going to be like, you know what, to hell with it, I'm going back and I'm going to worship Satan. Some of y'all gonna do that. And the thing about it, when you do that, you leave the spouse here. They in here for five years, ten years, and they got married and they leave the truth, they fall under being an unbeliever. That's what the scripture is saying.
 
 
-**[Deuteronomy 23:17](/bible/deuteronomy/23#v17)**  *[[44:28](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2668s)]*
+**[Deuteronomy 23:17](/bible/deuteronomy/23#v17)**  *[[44:38](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2678s)]*
 
 > <sup>[17](/bible/deuteronomy/23#v17)</sup> There shall be no whore of the daughters of Israel, nor a sodomite of the sons of Israel.
 
 - of the daughters of Israel: So that was a law that was set up amongst our people: there should be no amongst the Israelites. And not just out there, but you got some holy hoes, men and sisters that say they repented, but guess what, they got that same complex, that same all them attitude. They're yet to get rid of it. I'm going to touch on certain things, and if it fit you all, if it fit anywhere you are, just fix it, man. Just repent.
 
 
-**[Deuteronomy 22:13-17](/bible/deuteronomy/22#v13)**  *[[45:23](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2723s)]*
+**[Deuteronomy 22:13-17](/bible/deuteronomy/22#v13)**  *[[46:12](https://www.youtube.com/watch?v=yKKdyrND6OY&t=2772s)]*
 
 > <sup>[13](/bible/deuteronomy/22#v13)</sup> If any man take a wife, and go in unto her, and hate her,
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 > <sup>[17](/bible/deuteronomy/22#v17)</sup> And, lo, he hath given occasions of speech against her, saying, I found not thy daughter a maid; and yet these are the tokens of my daughter’s virginity. And they shall spread the cloth before the elders of the city.
 
 
-**[Deuteronomy 22:20-21](/bible/deuteronomy/22#v20)**  *[[50:22](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3022s)]*
+**[Deuteronomy 22:20-21](/bible/deuteronomy/22#v20)**  *[[51:03](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3063s)]*
 
 > <sup>[20](/bible/deuteronomy/22#v20)</sup> But if this thing be true, and the tokens of virginity be not found for the damsel:
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 
 *[[55:14](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3314s)]* Now I want you all to understand, you sisters in IUIC: one man you're supposed to deal with your whole life. You don't supposed to be, oh, I divorced, you go deal with another man. That's not the way it's supposed to be. And you young sisters that's coming up in IUIC, that's how it's supposed to be. Christ came and died to forgive you of that sin. Any one of you sisters that been with more than one man, you is a hoe, straight up. Christ came and die and give you repentance so you could change. You could repent, you could change, you could get the Kingdom of Heaven.
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[56:04](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3364s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[56:20](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3380s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - old things are passed away; behold, all things are become new: When it says all things has become new, he's talking about the things you used to do. It ain't talking about your body. It's talking about the things you used to do. Your spirit is supposed to change. Everything's supposed to become new. And the reason why that's important is because a lot of sisters, they all come inside IUIC and you all have not changed. The scripture says you are a new creature in Christ, meaning you are supposed to have change. Get your mind right.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[57:42](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3462s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[57:46](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3466s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -283,9 +283,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - I'm telling you, that's that Spirit. Them kind of sisters is them holy hoes. They're inside here, they keep the Sabbath, they got on fringes, but they are holy hoes. You have not been renewed in your mind. So brothers, beware.
 
 
-*[[1:00:19](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3619s)]* Now I want you to see how Christ said you should deal with hoes.
+*[[1:00:29](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3629s)]* Now I want you to see how Christ said you should deal with hoes.
 
-**[John 8:3-5](/bible/john/8#v3)**  *[[1:00:19](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3619s)]*
+**[John 8:3-5](/bible/john/8#v3)**  *[[1:00:54](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3654s)]*
 
 > <sup>[3](/bible/john/8#v3)</sup> And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst,
 >
@@ -296,7 +296,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 > <sup>[5](/bible/john/8#v5)</sup> Now Moses in the law commanded us, that such should be stoned: but what sayest thou?
 
 
-**[John 8:10-11](/bible/john/8#v10)**  *[[1:01:12](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3672s)]*
+**[John 8:10-11](/bible/john/8#v10)**  *[[1:01:25](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3685s)]*
 
 > <sup>[10](/bible/john/8#v10)</sup> When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee?
 >
@@ -305,19 +305,19 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "repentance", "sabbath", "sex
 - go, and sin no more: So that's the key thing right there. You tell them go and sin no more, meaning what? Stop committing adultery. Stop the activity. Stop it. That's how Christ deal with it, and it's the same way we're dealing it with you sisters. You got to stop that.
 
 
-*[[1:02:03](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3723s)]* **Signs you might be a holy hoe** — I'm going to mention couple of the signs that you might be a holy hoe. If you say you repented, you say you come to serve the Lord, you repented, and you still got the dildo, you're a holy hoe. You have not repented. You still got that dildo hiding in the closet. Get rid of it, because it's damaging you. It's damaging your body, it's damaging your mind, it's damaging the walls. You got to give that up.
+*[[1:02:24](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3744s)]* **Signs you might be a holy hoe** — I'm going to mention couple of the signs that you might be a holy hoe. If you say you repented, you say you come to serve the Lord, you repented, and you still got the dildo, you're a holy hoe. You have not repented. You still got that dildo hiding in the closet. Get rid of it, because it's damaging you. It's damaging your body, it's damaging your mind, it's damaging the walls. You got to give that up.
 
-*[[1:03:07](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3787s)]* So the second thing: you secretly having sex with your ex. A lot of y'all be doing that, you secretly having sex with your ex, with your baby daddy, and you come to school every Sabbath, you say shalom brothers. So why don't you just marry her baby daddy, keep the family together? Because the dude is no good. The dude is no good, but he got big feet. Some of these sisters have yet to repent, and they could tell by the way they carry themselves, the way they look.
+*[[1:03:57](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3837s)]* So the second thing: you secretly having sex with your ex. A lot of y'all be doing that, you secretly having sex with your ex, with your baby daddy, and you come to school every Sabbath, you say shalom brothers. So why don't you just marry her baby daddy, keep the family together? Because the dude is no good. The dude is no good, but he got big feet. Some of these sisters have yet to repent, and they could tell by the way they carry themselves, the way they look.
 
-*[[1:05:00](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3900s)]* You having phone sex, FaceTime sex, all of that stuff. You doing FaceTime and you showing a man your vagina, and you playing with yourself and stuff like that. You don't supposed to be doing them things, but secretly you and that brother, you all on the phone face timing.
+*[[1:05:19](https://www.youtube.com/watch?v=yKKdyrND6OY&t=3919s)]* You having phone sex, FaceTime sex, all of that stuff. You doing FaceTime and you showing a man your vagina, and you playing with yourself and stuff like that. You don't supposed to be doing them things, but secretly you and that brother, you all on the phone face timing.
 
-*[[1:10:15](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4215s)]* So if you're having phone sex, you on the phone and you're doing things you don't supposed to be doing, you showing things you don't supposed to be showing, listen man, sister, you are that holy hoe. All I could tell you, you have no changes yet. Brother, leave her alone, man. Leave her alone.
+*[[1:10:54](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4254s)]* So if you're having phone sex, you on the phone and you're doing things you don't supposed to be doing, you showing things you don't supposed to be showing, listen man, sister, you are that holy hoe. All I could tell you, you have no changes yet. Brother, leave her alone, man. Leave her alone.
 
-*[[1:11:05](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4265s)]* You commit fornication, then you come back, then you gotta put you out again. Now when you keep doing these things after you are repented, it destroy your spirit and it make it hard for you to get a husband, or a brother to take you serious, or a brother to marry you and you and that man to become one. It's gonna be hard for you to become one with any man. When you look at it today, most marriages fall apart. Marriages don't last no more. Why is that? Because a lot of sisters is having sex at a young age. They are promiscuous. So when they marry, most of the complaints is that the husband does not please them.
+*[[1:11:45](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4305s)]* You commit fornication, then you come back, then you gotta put you out again. Now when you keep doing these things after you are repented, it destroy your spirit and it make it hard for you to get a husband, or a brother to take you serious, or a brother to marry you and you and that man to become one. It's gonna be hard for you to become one with any man. When you look at it today, most marriages fall apart. Marriages don't last no more. Why is that? Because a lot of sisters is having sex at a young age. They are promiscuous. So when they marry, most of the complaints is that the husband does not please them.
 
 <div class="reading">
 
-Reading from An article he sent, on screen  *[[1:12:52](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4372s)]*
+Reading from An article he sent, on screen  *[[1:13:58](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4438s)]*
 
 > Pair bonding: repeated sexual encounters with multiple partners rewires the brain. When an individual chooses to engage in casual sex, breaking bond after bond with each new sexual partner, the brain forms a new synaptic map of one-night stands.
 
@@ -334,9 +334,9 @@ Reading from An article he sent, on screen  *[[1:12:52](https://www.youtube.com/
 
 *[[1:19:19](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4759s)]* **In The News: The woman in the video: "When you sleep with someone you're sleeping with everyone they've slept with."** — Both become one flesh. When you lay down with that woman, you and that woman become one. Brother, you want to know why your wife, when you come home, your wife picking an argument with you, and she can't stand you, and she fighting you for no reason, picking arguments and leaving the house? Most likely she committed adultery. Another man having sex with her. She just watch at you with disgust for no reason. She can't stand you. It's not really her. It's that other man that she banging spirit in her.
 
-*[[1:20:49](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4849s)]* So we've been teaching and saying that, listen, when a woman lay down with a man, she and that man become one. That man's spirit is joined, she's joined to that man, that man's spirit is in her. So they got scientific facts proven that.
+*[[1:21:02](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4862s)]* So we've been teaching and saying that, listen, when a woman lay down with a man, she and that man become one. That man's spirit is joined, she's joined to that man, that man's spirit is in her. So they got scientific facts proven that.
 
-**[Romans 7:14](/bible/romans/7#v14)**  *[[1:20:49](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4849s)]*
+**[Romans 7:14](/bible/romans/7#v14)**  *[[1:21:39](https://www.youtube.com/watch?v=yKKdyrND6OY&t=4899s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
@@ -347,16 +347,16 @@ Reading from An article he sent, on screen  *[[1:12:52](https://www.youtube.com/
 - It's hard for a woman to settle down and to have one man, to deal with that one man and love that one man. Your brain have been rewired from all the men that you've been laying down with. Now you come to the truth and you say you repented, but guess what, you still got that evil mind: what size is it, what size you got, I need at least 11. You must be at least seven feet tall? Why are you saying these things? You learn it in the world. All of that you got to let go.
 
 
-**[Matthew 19:5](/bible/matthew/19#v5)**  *[[1:23:30](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5010s)]*
+**[Matthew 19:5](/bible/matthew/19#v5)**  *[[1:23:51](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5031s)]*
 
 > <sup>[5](/bible/matthew/19#v5)</sup> And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?
 
 - and they twain shall be one flesh: So when it said both shall become one flesh, it literally means that. Becoming one flesh, meaning that woman become like that man. Whatever spirit that man have on him, whatever DNA he got into it, going into that woman. Whatever sexually transmitted diseases he got, she getting it too. When the Bible says you become one flesh, it literally means that.
 
 
-*[[1:24:30](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5070s)]* **A question from online** — Somebody online said, what about sisters that was rape, what about sisters that was molested? So I guess the sister wanted us to feel sorry for her. I'm not going over sister that was molested. Some of them say I turn out to be a hoe because I was molested, I had trauma when I was young. But guess what, when you come to this truth, you gotta cut that out.
+*[[1:24:36](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5076s)]* **A question from online** — Somebody online said, what about sisters that was rape, what about sisters that was molested? So I guess the sister wanted us to feel sorry for her. I'm not going over sister that was molested. Some of them say I turn out to be a hoe because I was molested, I had trauma when I was young. But guess what, when you come to this truth, you gotta cut that out.
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:25:20](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5120s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:25:41](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5141s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -367,23 +367,23 @@ Reading from An article he sent, on screen  *[[1:12:52](https://www.youtube.com/
 - behold, all things are become new: Everything has become new. You got a new mind, you got a new way of thinking. You got a new life. It's start over.
 
 
-*[[1:28:32](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5312s)]* **Pair bonding** — So concerning peer bonding: peer bonding is when the Bible says both shall become one flesh. You becoming one with that man, sister. It's hard to do that when you deal with a bunch of men and you sleep around with a bunch of men. Now it's harder for you to bond with a man. That's why you see in society today females act like men. Females have sex casually without no emotion. That's not how God wire a woman mind to be. If a woman lay down with a man, she developed emotional connection with that man after she laid on with that man. It's hard for you to become one with a man. Some of you sisters, you marry in the truth and you always fight it. Why? Because you know the kind of life you live, and all them spirits is fighting in you.
+*[[1:28:59](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5339s)]* **Pair bonding** — So concerning peer bonding: peer bonding is when the Bible says both shall become one flesh. You becoming one with that man, sister. It's hard to do that when you deal with a bunch of men and you sleep around with a bunch of men. Now it's harder for you to bond with a man. That's why you see in society today females act like men. Females have sex casually without no emotion. That's not how God wire a woman mind to be. If a woman lay down with a man, she developed emotional connection with that man after she laid on with that man. It's hard for you to become one with a man. Some of you sisters, you marry in the truth and you always fight it. Why? Because you know the kind of life you live, and all them spirits is fighting in you.
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:30:08](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5408s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:30:37](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5437s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
 - a man and a wife that agree together: So the key thing in becoming one is agreeing. That woman agreeing, you're all having one mind.
 
 
-**[Sirach 7:26](/bible/sirach/7#v26)**  *[[1:31:01](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5461s)]*
+**[Sirach 7:26](/bible/sirach/7#v26)**  *[[1:31:18](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5478s)]*
 
 > <sup>[26](/bible/sirach/7#v26)</sup> Hast thou a wife after thy mind? forsake her not: but give not thyself over to a light woman.
 
 - Hast thou a wife after thy mind?: If you have a wife after your mind, meaning that woman mind is after your mind. Today in society, sisters, y'all think that I got my own mind. You don't want to listen to no man. You got your own mind, you independent. America have destroyed you. You are rewired in the sense you don't have to listen no man. So it's hard for you to bond with that man. It's hard for you and that man to become one, one flesh, because you got your own mind. And I'm telling you, that way of thinking is wrong, and that way you're thinking is how the world teach you to think. That's how hoes think.
 
 
-**[Deuteronomy 22:29](/bible/deuteronomy/22#v29)**  *[[1:31:59](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5519s)]*
+**[Deuteronomy 22:29](/bible/deuteronomy/22#v29)**  *[[1:32:30](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5550s)]*
 
 > <sup>[29](/bible/deuteronomy/22#v29)</sup> Then the man that lay with her shall give unto the damsel’s father fifty shekels of silver, and she shall be his wife; because he hath humbled her, he may not put her away all his days.
 
@@ -392,13 +392,13 @@ Reading from An article he sent, on screen  *[[1:12:52](https://www.youtube.com/
 - The woman have a chemical in the body that is called oxytocin. Dopamine and oxytocin. Dopamine is the pleasure that you have during sex and all of that, but those two things that combine together, that's what make you feel that connection or that bond with your spouse. But what's been happening: the more sexual partners that a woman have, it decrease her oxytocin.
 
 
-*[[1:34:48](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5688s)]* **In The News: A TikTok video: "if you sleep with more than five guys your chance of a happy marriage after 10 years goes from 80 to 25"** — This is for you holy hoes. You sleep around, listen man, you get married, it's hard for you to bond with that man. Why? Because when you sleeping with this man, guess what you're thinking about? You thinking about the other man that you sleep with. Because guess what, you have the pleasure of all different sizes and different ranges of penis. So your husband, he might be regular size, but you don't like that, because the last dude you dealt with, he was extraordinary, and you like how that feel.
+*[[1:35:38](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5738s)]* **In The News: A TikTok video: "if you sleep with more than five guys your chance of a happy marriage after 10 years goes from 80 to 25"** — This is for you holy hoes. You sleep around, listen man, you get married, it's hard for you to bond with that man. Why? Because when you sleeping with this man, guess what you're thinking about? You thinking about the other man that you sleep with. Because guess what, you have the pleasure of all different sizes and different ranges of penis. So your husband, he might be regular size, but you don't like that, because the last dude you dealt with, he was extraordinary, and you like how that feel.
 
-*[[1:36:42](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5802s)]* **In The News: Another video: "the pair bonding comes with one person"** — Listen: the first person you dealt with, the first woman you dealt with, sister, the first man you deal with, that's the man you gonna love. That's why the Bible said both shall become one flesh.
+*[[1:37:45](https://www.youtube.com/watch?v=yKKdyrND6OY&t=5865s)]* **In The News: Another video: "the pair bonding comes with one person"** — Listen: the first person you dealt with, the first woman you dealt with, sister, the first man you deal with, that's the man you gonna love. That's why the Bible said both shall become one flesh.
 
 *[[1:41:12](https://www.youtube.com/watch?v=yKKdyrND6OY&t=6072s)]* **In The News: A woman in a video: "I lost my virginity at 12 years old"** — Some of these sisters belongs to the world, not the streets, the world. They belong to the Galaxy, man. So you all heard what she said: she lost her virginity at 12 years old. 12 years old, she having sex. This kind of behavior was unknown and uncommon amongst us. It's only coming amongst us today here in America because the so-called white men have created the Negro. A female that she's have sex with so much men, she have no emotional attachment no more when it comes to sex. Your peer bonding is gone.
 
-*[[1:43:09](https://www.youtube.com/watch?v=yKKdyrND6OY&t=6189s)]* **In The News: The same woman: "only God could judge me"** — You hear that? She slept with over 2,000 partners and then she said only God could judge her. This is what the world have turned to, brothers and sisters. But guess what, some of you sisters, you come from that life.
+*[[1:43:40](https://www.youtube.com/watch?v=yKKdyrND6OY&t=6220s)]* **In The News: The same woman: "only God could judge me"** — You hear that? She slept with over 2,000 partners and then she said only God could judge her. This is what the world have turned to, brothers and sisters. But guess what, some of you sisters, you come from that life.
 
 **[Sirach 26:25](/bible/sirach/26#v25)**  *[[1:44:51](https://www.youtube.com/watch?v=yKKdyrND6OY&t=6291s)]*
 
@@ -407,7 +407,7 @@ Reading from An article he sent, on screen  *[[1:12:52](https://www.youtube.com/
 - A shameless woman shall be counted as a dog: The Shameless woman gonna be counted as a dog.
 
 
-**[Sirach 26:9-12](/bible/sirach/26#v9)**  *[[1:44:51](https://www.youtube.com/watch?v=yKKdyrND6OY&t=6291s)]*
+**[Sirach 26:9-12](/bible/sirach/26#v9)**  *[[1:45:09](https://www.youtube.com/watch?v=yKKdyrND6OY&t=6309s)]*
 
 > <sup>[9](/bible/sirach/26#v9)</sup> The whoredom of a woman may be known in her haughty looks and eyelids.
 
@@ -430,11 +430,11 @@ Reading from An article he sent, on screen  *[[1:12:52](https://www.youtube.com/
 - Same thing for you brothers and sisters amongst us today that's fornicating on the low. Secretly you're doing all type of evil. Listen, if you don't repent and fix it, the Lord is going to judge you.
 
 
-*[[2:00:42](https://www.youtube.com/watch?v=yKKdyrND6OY&t=7242s)]* **In The News: A female rapper's video in front of Planned Parenthood** — So she talking about Plan B. She said she ain't got no baby. She in front of the Planned Parenthood talking about killing babies. Ain't no baby daddy gonna lock her down.
+*[[2:00:45](https://www.youtube.com/watch?v=yKKdyrND6OY&t=7245s)]* **In The News: A female rapper's video in front of Planned Parenthood** — So she talking about Plan B. She said she ain't got no baby. She in front of the Planned Parenthood talking about killing babies. Ain't no baby daddy gonna lock her down.
 
 ## In Closing
 
-*[[2:00:42](https://www.youtube.com/watch?v=yKKdyrND6OY&t=7242s)]* So that's what I'm saying: this is what we're dealing with with the black woman today, with the sisters today. That's why you all gotta change. You all have to change.
+*[[2:01:32](https://www.youtube.com/watch?v=yKKdyrND6OY&t=7292s)]* So that's what I'm saying: this is what we're dealing with with the black woman today, with the sisters today. That's why you all gotta change. You all have to change.
 
 ---
 

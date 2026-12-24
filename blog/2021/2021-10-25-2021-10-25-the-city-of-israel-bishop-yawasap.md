@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 
 ## Scriptures Opened
 
-*[[3:13](https://www.youtube.com/watch?v=olS_GlacdD0&t=193s)]* **Unity** — The essence of all of this understanding has to begin with unity, and oftentimes unity is a pretty dressed up word and it's not really dealt with seriously in terms of what it means to be in unity, what it means to be unified. So hold it now: you got different Israelite camps that all say they believe in the Most High, they believe in the Bible, but why is it that all camps are not together?
+*[[4:06](https://www.youtube.com/watch?v=olS_GlacdD0&t=246s)]* **Unity** — The essence of all of this understanding has to begin with unity, and oftentimes unity is a pretty dressed up word and it's not really dealt with seriously in terms of what it means to be in unity, what it means to be unified. So hold it now: you got different Israelite camps that all say they believe in the Most High, they believe in the Bible, but why is it that all camps are not together?
 
-**[2 Corinthians 10:4-6](/bible/2-corinthians/10#v4)**  *[[8:47](https://www.youtube.com/watch?v=olS_GlacdD0&t=527s)]*
+**[2 Corinthians 10:4-6](/bible/2-corinthians/10#v4)**  *[[9:44](https://www.youtube.com/watch?v=olS_GlacdD0&t=584s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -51,9 +51,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 - Gather yourselves together: This is that unity that we was talking about before. But how could you properly unite if there are still things that prevent you from truly uniting? And the question is, unite to what? You have to have a standard. You have to have something that says this is the way to go, and everybody else has to conform to that, and that's where the discipline comes in at.
 
 
-*[[24:39](https://www.youtube.com/watch?v=olS_GlacdD0&t=1479s)]* **The City of Israel** — So as we're reading, we're bringing out the fact that what we romantically call unity is not the real unity that we really want to be involved in, because if you really want to be unified, there's evil impediments, sins, desires, temptations, lusts, all kinds of things that prohibit us from properly uniting with the program of God.
+*[[25:04](https://www.youtube.com/watch?v=olS_GlacdD0&t=1504s)]* **The City of Israel** — So as we're reading, we're bringing out the fact that what we romantically call unity is not the real unity that we really want to be involved in, because if you really want to be unified, there's evil impediments, sins, desires, temptations, lusts, all kinds of things that prohibit us from properly uniting with the program of God.
 
-**[Romans 12:1](/bible/romans/12#v1)**  *[[27:06](https://www.youtube.com/watch?v=olS_GlacdD0&t=1626s)]*
+**[Romans 12:1](/bible/romans/12#v1)**  *[[27:26](https://www.youtube.com/watch?v=olS_GlacdD0&t=1646s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 - that ye present your bodies a living sacrifice: A living sacrifice: you're not dead. You didn't sacrifice the bullock or the lamb and it's gone; you are the representation of what you've done, and that takes work. That's why that beseech is so big.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[30:00](https://www.youtube.com/watch?v=olS_GlacdD0&t=1800s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[31:03](https://www.youtube.com/watch?v=olS_GlacdD0&t=1863s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 - cannot be hid: It cannot be hid, because the Most High is gonna grant favor to us when we conform to what he said. When we conform to what he's saying, no enemy gonna be able to stop it.
 
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[34:16](https://www.youtube.com/watch?v=olS_GlacdD0&t=2056s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[35:08](https://www.youtube.com/watch?v=olS_GlacdD0&t=2108s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -88,14 +88,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 - before the day of the Lord’s anger come upon you: All of these are the signals for us to gather ourselves together in the right way, not just saying it but into really being it. And yes, we're gonna have issues, yes, we're gonna have problems, but when we have those problems, bring those problems up so that I can be checked, so that I can examine myself, so that you can examine yourself.
 
 
-**[Zephaniah 2:3](/bible/zephaniah/2#v3)**  *[[40:32](https://www.youtube.com/watch?v=olS_GlacdD0&t=2432s)]*
+**[Zephaniah 2:3](/bible/zephaniah/2#v3)**  *[[40:54](https://www.youtube.com/watch?v=olS_GlacdD0&t=2454s)]*
 
 > <sup>[3](/bible/zephaniah/2#v3)</sup> Seek ye the Lord, all ye meek of the earth, which have wrought his judgment; seek righteousness, seek meekness: it may be ye shall be hid in the day of the Lord’s anger.
 
 - Seek ye the Lord, all ye meek of the earth, which have wrought his judgment: Is this talking about whoremongers? Is this talking about your drug dealers? Is this talking about those that teach the northern kingdom ain't the northern kingdom? Is this talking about those that teach, oh, the New Testament isn't biblical? That ain't sound; this ain't talking about them.
 
 
-**[Romans 12:1-2](/bible/romans/12#v1)**  *[[45:02](https://www.youtube.com/watch?v=olS_GlacdD0&t=2702s)]*
+**[Romans 12:1-2](/bible/romans/12#v1)**  *[[45:31](https://www.youtube.com/watch?v=olS_GlacdD0&t=2731s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 
 *[[49:24](https://www.youtube.com/watch?v=olS_GlacdD0&t=2964s)]* **In The News: A video on the Freaknik festival, put out with a comment warning festival-goers that they could end up outside with IUIC, who protested the festival's 2019 return** — The stronghold right here. These are the things that have to change.
 
-**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[52:46](https://www.youtube.com/watch?v=olS_GlacdD0&t=3166s)]*
+**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[53:44](https://www.youtube.com/watch?v=olS_GlacdD0&t=3224s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 - And for this cause God shall send them strong delusion: He's going to let your stronghold grab you and keep you and destroy you, and your latter end will be worse than anything you can imagine.
 
 
-**[2 Thessalonians 2:11-12](/bible/2-thessalonians/2#v11)**  *[[1:03:06](https://www.youtube.com/watch?v=olS_GlacdD0&t=3786s)]*
+**[2 Thessalonians 2:11-12](/bible/2-thessalonians/2#v11)**  *[[1:03:42](https://www.youtube.com/watch?v=olS_GlacdD0&t=3822s)]*
 
 > <sup>[11](/bible/2-thessalonians/2#v11)</sup> And for this cause God shall send them strong delusion, that they should believe a lie:
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
 - but had pleasure in unrighteousness: They have pleasure in their own strongholds, they have pleasure in their own temptations, they have pleasure in their sins and lusts, they have pleasure in their own imaginations. So you see the work that has to be done in order for us to be a city that nobody on the earth wants to see.
 
 
-**[2 Thessalonians 2:12-13](/bible/2-thessalonians/2#v12)**  *[[1:08:15](https://www.youtube.com/watch?v=olS_GlacdD0&t=4095s)]*
+**[2 Thessalonians 2:12-13](/bible/2-thessalonians/2#v12)**  *[[1:08:16](https://www.youtube.com/watch?v=olS_GlacdD0&t=4096s)]*
 
 > <sup>[12](/bible/2-thessalonians/2#v12)</sup> That they all might be damned who believed not the truth, but had pleasure in unrighteousness.
 >
@@ -163,9 +163,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "unity"]
     Sanctify the Israelites through the laws of the Most High, through the commandments. In other words, let the discipline of God's laws clean you up. Let the discipline of God's laws remove the impediments, remove the temptations, remove the strongholds, all the things that would keep us from properly being united. The commandments of God is what cleans us up.
 
 
-*[[1:10:05](https://www.youtube.com/watch?v=olS_GlacdD0&t=4205s)]* **Why we can't unite** — We would love to be able to unite with our brothers; we all came over here in a slave ship together. So why is it that we can't unite? Because a new program has been injected into our heads that caused us to be adverse from one another. In other words, we are taught to hate discipline, we're taught to hate unification in the spirit. And this was a design by our enemies, because our enemies read about who we are. They got their libraries full of books about who we are; they study about who we are. The reason why there was real segregation in the schools had nothing to really do with your skin color. They had just separated because they were studying about you, and they did not want you to know what they were studying about.
+*[[1:10:44](https://www.youtube.com/watch?v=olS_GlacdD0&t=4244s)]* **Why we can't unite** — We would love to be able to unite with our brothers; we all came over here in a slave ship together. So why is it that we can't unite? Because a new program has been injected into our heads that caused us to be adverse from one another. In other words, we are taught to hate discipline, we're taught to hate unification in the spirit. And this was a design by our enemies, because our enemies read about who we are. They got their libraries full of books about who we are; they study about who we are. The reason why there was real segregation in the schools had nothing to really do with your skin color. They had just separated because they were studying about you, and they did not want you to know what they were studying about.
 
-**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[1:13:13](https://www.youtube.com/watch?v=olS_GlacdD0&t=4393s)]*
+**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[1:13:22](https://www.youtube.com/watch?v=olS_GlacdD0&t=4402s)]*
 
 > <sup>[7](/bible/proverbs/23#v7)</sup> For as he thinketh in his heart, so is he: Eat and drink, saith he to thee; but his heart is not with thee.
 
@@ -193,7 +193,7 @@ Reading from A saying shown on screen  *[[1:17:20](https://www.youtube.com/watch
 </div>
 
 
-**[Mark 7:18-23](/bible/mark/7#v18)**  *[[1:19:33](https://www.youtube.com/watch?v=olS_GlacdD0&t=4773s)]*
+**[Mark 7:18-23](/bible/mark/7#v18)**  *[[1:20:34](https://www.youtube.com/watch?v=olS_GlacdD0&t=4834s)]*
 
 > <sup>[18](/bible/mark/7#v18)</sup> And he saith unto them, Are ye so without understanding also? Do ye not perceive, that whatsoever thing from without entereth into the man, it cannot defile him;
 
@@ -226,7 +226,7 @@ Reading from A saying shown on screen  *[[1:17:20](https://www.youtube.com/watch
 - All these evil things come from within, and defile the man: No, we're not supposed to eat the swine flesh and the rest of it, but the things that actually corrupt us in spirit are these thoughts. They say IUIC is a hate group. How does that make sense? We've learned nothing but hate going to church. We've learned to love you, Esau; we learned to love white Jesus, we've learned to love white angels, but we became a hate group to our own selves. That's the only hate group we are as a black people, as so-called black people: we hate each other, and we've been taught to love that. So we're trying to undo that hatred.
 
 
-**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:32:57](https://www.youtube.com/watch?v=olS_GlacdD0&t=5577s)]*
+**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:33:31](https://www.youtube.com/watch?v=olS_GlacdD0&t=5611s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -237,11 +237,11 @@ Reading from A saying shown on screen  *[[1:17:20](https://www.youtube.com/watch
 - Social experiments are designed to measure the intelligence of the people. Different things are pushed out to society and they watch the reaction of the people, and as they watch the reaction of the people they say, we need to tweak the books this way a little bit to put them back on the course of being perfect slaves. That's how that works.
 
 
-*[[1:36:28](https://www.youtube.com/watch?v=olS_GlacdD0&t=5788s)]* **Perpetual slavery** — This is a book entitled White America, They Stole It, But You Black America Must Return It. There's a part in this book that speaks about us not perpetuating the tenets of slavery. Freaknik guarantees our perpetual slavery, without a doubt. The things that we do, and us not being in unity, perpetuates our slavery. Us not being able to trust one another in righteousness perpetuates our slavery, because our enemies do exactly that: they trust each other. Our enemies have set up a system that allows us to perpetrate our own slavery, while at the same time it causes us to prefer that same system while rejecting proper thinking, meaning rejecting the Bible.
+*[[1:36:50](https://www.youtube.com/watch?v=olS_GlacdD0&t=5810s)]* **Perpetual slavery** — This is a book entitled White America, They Stole It, But You Black America Must Return It. There's a part in this book that speaks about us not perpetuating the tenets of slavery. Freaknik guarantees our perpetual slavery, without a doubt. The things that we do, and us not being in unity, perpetuates our slavery. Us not being able to trust one another in righteousness perpetuates our slavery, because our enemies do exactly that: they trust each other. Our enemies have set up a system that allows us to perpetrate our own slavery, while at the same time it causes us to prefer that same system while rejecting proper thinking, meaning rejecting the Bible.
 
-*[[1:39:04](https://www.youtube.com/watch?v=olS_GlacdD0&t=5944s)]* **Comfortably numb** — Now let's take a look at some of the things that cause us to become comfortably numb. Christianity definitely taught us to hate ourselves. This mis-educational system in this society: I listened to a comedian, Dick Gregory. He said, if this system doesn't teach us how to live, it teaches us how to make a living. We learn how to get a job, we learn how to make a living, so that we have to keep working for them, meanwhile doing nothing for ourselves. We don't even know that there's a difference between an education and an indoctrination. We've been indoctrinated and we call it education. And if we realize that we're at the bottom, then there must be a need for us to properly come together, like Zephaniah 2 said: O nation not desired.
+*[[1:39:17](https://www.youtube.com/watch?v=olS_GlacdD0&t=5957s)]* **Comfortably numb** — Now let's take a look at some of the things that cause us to become comfortably numb. Christianity definitely taught us to hate ourselves. This mis-educational system in this society: I listened to a comedian, Dick Gregory. He said, if this system doesn't teach us how to live, it teaches us how to make a living. We learn how to get a job, we learn how to make a living, so that we have to keep working for them, meanwhile doing nothing for ourselves. We don't even know that there's a difference between an education and an indoctrination. We've been indoctrinated and we call it education. And if we realize that we're at the bottom, then there must be a need for us to properly come together, like Zephaniah 2 said: O nation not desired.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:44:04](https://www.youtube.com/watch?v=olS_GlacdD0&t=6244s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:44:26](https://www.youtube.com/watch?v=olS_GlacdD0&t=6266s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -258,7 +258,7 @@ Reading from A saying shown on screen  *[[1:17:20](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from White America, They Stole It, But You Black America Must Return It, chapter two, shown on screen  *[[1:48:25](https://www.youtube.com/watch?v=olS_GlacdD0&t=6505s)]*
+Reading from White America, They Stole It, But You Black America Must Return It, chapter two, shown on screen  *[[1:49:14](https://www.youtube.com/watch?v=olS_GlacdD0&t=6554s)]*
 
 > The family is the most important social unit in any society.
 
@@ -275,14 +275,14 @@ Reading from White America, They Stole It, But You Black America Must Return It,
 </div>
 
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[1:50:43](https://www.youtube.com/watch?v=olS_GlacdD0&t=6643s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[1:51:31](https://www.youtube.com/watch?v=olS_GlacdD0&t=6691s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
 - And thou shalt grope at noonday, as the blind gropeth in darkness: This is the result of us growing up without a family: no stability, no laws, no knowledge, no correction, no nothing.
 
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:51:44](https://www.youtube.com/watch?v=olS_GlacdD0&t=6704s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:51:47](https://www.youtube.com/watch?v=olS_GlacdD0&t=6707s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
@@ -291,7 +291,7 @@ Reading from White America, They Stole It, But You Black America Must Return It,
 
 <div class="reading">
 
-Reading from The same book, shown on screen  *[[1:53:30](https://www.youtube.com/watch?v=olS_GlacdD0&t=6810s)]*
+Reading from The same book, shown on screen  *[[1:53:40](https://www.youtube.com/watch?v=olS_GlacdD0&t=6820s)]*
 
 > Then the Lord said it is not good for the man to be alone.
 
@@ -300,14 +300,14 @@ Reading from The same book, shown on screen  *[[1:53:30](https://www.youtube.com
 </div>
 
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[1:55:32](https://www.youtube.com/watch?v=olS_GlacdD0&t=6932s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[1:55:34](https://www.youtube.com/watch?v=olS_GlacdD0&t=6934s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
 - I will make him an help meet for him: This help goes into unity. This is the reason why marriages are supposed to be done properly, to make sure that when these two get together they have the proper understanding that you're bringing in nationhood. Meet means right: I will make him an help that is right for him.
 
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:56:28](https://www.youtube.com/watch?v=olS_GlacdD0&t=6988s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:56:40](https://www.youtube.com/watch?v=olS_GlacdD0&t=7000s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
@@ -316,7 +316,7 @@ Reading from The same book, shown on screen  *[[1:53:30](https://www.youtube.com
 - the love of neighbours: What does it mean to love your neighbor? Means that you have to be able to correct one another in love and not allow sin to be suffered upon him.
 
 
-**[Leviticus 19:14-18](/bible/leviticus/19#v14)**  *[[1:58:34](https://www.youtube.com/watch?v=olS_GlacdD0&t=7114s)]*
+**[Leviticus 19:14-18](/bible/leviticus/19#v14)**  *[[1:58:53](https://www.youtube.com/watch?v=olS_GlacdD0&t=7133s)]*
 
 > <sup>[14](/bible/leviticus/19#v14)</sup> Thou shalt not curse the deaf, nor put a stumblingblock before the blind, but shalt fear thy God: I am the Lord.
 
@@ -347,7 +347,7 @@ Reading from The same book, shown on screen  *[[1:53:30](https://www.youtube.com
 - but thou shalt love thy neighbour as thyself: The same thing that I would want for myself, I would want it for you. If I want to be your true united brother and there's things that I'm attached to, I have to sacrifice that so that we can really be proper brothers. This is the unity that Sirach was talking about: the unity of brethren.
 
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[2:15:09](https://www.youtube.com/watch?v=olS_GlacdD0&t=8109s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[2:15:32](https://www.youtube.com/watch?v=olS_GlacdD0&t=8132s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
@@ -358,7 +358,7 @@ Reading from The same book, shown on screen  *[[1:53:30](https://www.youtube.com
 
 <div class="reading">
 
-Reading from The same book, shown on screen  *[[2:17:02](https://www.youtube.com/watch?v=olS_GlacdD0&t=8222s)]*
+Reading from The same book, shown on screen  *[[2:17:32](https://www.youtube.com/watch?v=olS_GlacdD0&t=8252s)]*
 
 > A man without his family is like a lion without his teeth. He has the heart and he has the power, but he cannot overcome his prey.
 
@@ -377,7 +377,7 @@ Reading from The same book, shown on screen  *[[2:17:02](https://www.youtube.com
 
 <div class="reading">
 
-Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:20:03](https://www.youtube.com/watch?v=olS_GlacdD0&t=8403s)]*
+Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:21:24](https://www.youtube.com/watch?v=olS_GlacdD0&t=8484s)]*
 
 > Then more recently we stated that by reversing the positions of the male and the female savages
 
@@ -400,7 +400,7 @@ Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:20:03
 
 <div class="reading">
 
-Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:26:53](https://www.youtube.com/watch?v=olS_GlacdD0&t=8813s)]*
+Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:27:23](https://www.youtube.com/watch?v=olS_GlacdD0&t=8843s)]*
 
 > if it can touch substantial original historical base
 
@@ -424,7 +424,7 @@ Reading from Deuteronomy 28:68 in the NIV, shown on screen  *[[2:31:09](https://
 </div>
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:31:59](https://www.youtube.com/watch?v=olS_GlacdD0&t=9119s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:32:11](https://www.youtube.com/watch?v=olS_GlacdD0&t=9131s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -445,7 +445,7 @@ Reading from Deuteronomy 28:68 in the NIV, shown on screen  *[[2:31:09](https://
 
 <div class="reading">
 
-Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:36:47](https://www.youtube.com/watch?v=olS_GlacdD0&t=9407s)]*
+Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:37:26](https://www.youtube.com/watch?v=olS_GlacdD0&t=9446s)]*
 
 > and create a multiplicity of phenomena of illusions, that each illusion will twirl in its own orbit, something similar to floating balls in a vacuum
 
@@ -460,7 +460,7 @@ Reading from Willie Lynch and the Making of a Slave, shown on screen  *[[2:36:47
 
 ## In Closing
 
-*[[2:37:33](https://www.youtube.com/watch?v=olS_GlacdD0&t=9453s)]* Now I totally went almost all away from my class, but I'm gonna deal with this in a more perfect way next time I teach it. I'm gonna go through the whole thing, but I thought it was important. I kind of went off on a tangent a little bit, but I think it was important for me to go over these things here. So with that we say shalom, Most High Christ bless you all, happy Sabbath.
+*[[2:38:15](https://www.youtube.com/watch?v=olS_GlacdD0&t=9495s)]* Now I totally went almost all away from my class, but I'm gonna deal with this in a more perfect way next time I teach it. I'm gonna go through the whole thing, but I thought it was important. I kind of went off on a tangent a little bit, but I think it was important for me to go over these things here. So with that we say shalom, Most High Christ bless you all, happy Sabbath.
 
 ---
 

@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 
 ## Scriptures Opened
 
-*[[9:33](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=573s)]* **In The News: A video from IUIC Events of the brothers teaching in New York: "Who control the news? The Jewish media, like Kanye West said."** — The brothers went out and raised hell. Nobody came to the camp to contest with the brothers. Why is that? Because the brothers were bringing out factual evidence, factual proof. There's no denying that we are the biblical Israelites.
+*[[9:12](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=552s)]* **In The News: A video from IUIC Events of the brothers teaching in New York: "Who control the news? The Jewish media, like Kanye West said."** — The brothers went out and raised hell. Nobody came to the camp to contest with the brothers. Why is that? Because the brothers were bringing out factual evidence, factual proof. There's no denying that we are the biblical Israelites.
 
-**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[11:21](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=681s)]*
+**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[11:38](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=698s)]*
 
 > <sup>[14](/bible/isaiah/29#v14)</sup> Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
 
@@ -40,14 +40,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - shall perish: Because the wisdom of the wise men has taught us in America that we are so-called Negroes and we are so-called blacks. When we grew up in a Christian church we had identified as Gentiles. We identified as black American, Caribbean black and so forth.
 
 
-**[Isaiah 29:15](/bible/isaiah/29#v15)**  *[[14:47](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=887s)]*
+**[Isaiah 29:15](/bible/isaiah/29#v15)**  *[[15:04](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=904s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
 - Woe unto them that seek deep to hide their counsel from the Lord: So there's organizations out there, there's committees, there's think tanks out there that seek deep to hide their counsel from the Lord. What is the counsel that they're trying to hide? That they all are confederate against us.
 
 
-**[Psalms 83:3-6](/bible/psalms/83#v3)**  *[[15:25](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=925s)]*
+**[Psalms 83:3-6](/bible/psalms/83#v3)**  *[[16:05](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=965s)]*
 
 - Psalms 83 was not in my notes but it just popped up. Psalms the 83rd chapter gives you a list of nations, a list of heathens who conspired against the children of Israel to destroy us physically, mentally and spiritually.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - and Amalek: So this is who we were currently warring against, that you've been seeing in the news: the so-called Jewish people, the red Hebrew Amalekites. They descend from Esau. They are not the Jews, they are not Ani yahudi.
 
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[22:22](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1342s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[22:25](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1345s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - for shall the work say of him that made it, He made me not: So we have nothing to utter against God. The Most High is in charge of this whole master plan.
 
 
-**[Acts 17:1-6](/bible/acts/17#v1)**  *[[26:48](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1608s)]*
+**[Acts 17:1-6](/bible/acts/17#v1)**  *[[27:07](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1627s)]*
 
 > <sup>[1](/bible/acts/17#v1)</sup> Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews:
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - These that have turned the world upside down: So these men turned the world upside down. Now they turned the world right side up, that's what they were doing. The world is already upside down. Why? Because the Israelites are not ruling.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[31:33](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1893s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[32:06](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1926s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -146,14 +146,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - if not, where, and who is he: If it's not Esau, where and who is it?
 
 
-**[Acts 17:6](/bible/acts/17#v6)**  *[[32:57](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1977s)]*
+**[Acts 17:6](/bible/acts/17#v6)**  *[[33:02](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=1982s)]*
 
 > <sup>[6](/bible/acts/17#v6)</sup> And when they found them not, they drew Jason and certain brethren unto the rulers of the city, crying, These that have turned the world upside down are come hither also;
 
 - These that have turned the world upside down: They are trying to shut IUIC down. These men in purple and gold are turning the world upside down, when it's truly right side up.
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[33:53](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2033s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[34:30](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2070s)]*
 
 - Just to make sure, like I said, we have new people online from different walks of life, trying to overcome different spirits. This is not a physical fight.
 
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - Casting down imaginations: Casting down imaginations that we are nothing but black people. And the whole planet Earth is going to realize that you brothers and sisters are the Israelites, whether they like it or not.
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[37:45](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2265s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[37:55](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2275s)]*
 
 - What is the knowledge that we must profess? What is the knowledge that we must have? The Bible explains itself.
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - should keep knowledge: What kind of knowledge?
 
 
-**[Jeremiah 51:19-23](/bible/jeremiah/51#v19)**  *[[38:20](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2300s)]*
+**[Jeremiah 51:19-23](/bible/jeremiah/51#v19)**  *[[38:36](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2316s)]*
 
 > <sup>[19](/bible/jeremiah/51#v19)</sup> The portion of Jacob is not like them; for he is the former of all things: and Israel is the rod of his inheritance: the Lord of hosts is his name.
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - with thee will I break in pieces captains and rulers: The Most High is not playing around. He's hardening the heart of the so-called white man, because he is modern-day Pharaoh, because America is modern-day Babylon and Egypt, Sodom and Egypt. So what he's doing, he's hardening their hearts, and that's a beautiful thing.
 
 
-**[Jeremiah 23:29](/bible/jeremiah/23#v29)**  *[[46:02](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2762s)]*
+**[Jeremiah 23:29](/bible/jeremiah/23#v29)**  *[[46:50](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2810s)]*
 
 > <sup>[29](/bible/jeremiah/23#v29)</sup> Is not my word like as a fire? saith the Lord; and like a hammer that breaketh the rock in pieces?
 
@@ -223,7 +223,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - For those of you who are new, some of you might say, well, that can't be the Bible, I never heard this in Gino Jennings' church, or T.D. Jakes' church, or the Catholic church. Why? Because you haven't been taught the Bible. You've been just doing Sunday school.
 
 
-**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[47:24](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2844s)]*
+**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[47:56](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=2876s)]*
 
 > <sup>[10](/bible/jeremiah/1#v10)</sup> See, I have this day set thee over the nations and over the kingdoms, to root out, and to pull down, and to destroy, and to throw down, to build, and to plant.
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - and to plant: And that seed has been planted. That seed is out there, that seed has been planted. The end of the story is who wins, brothers? Israel wins. The true Israel, the so-called blacks, Hispanics and Natives.
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[50:48](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3048s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[51:04](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3064s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -253,14 +253,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - of war, and of evil, and of pestilence: So these are the things that we got to talk about. These are the times that we're living in.
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[52:12](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3132s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[52:30](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3150s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
 - That thou shalt take up this proverb against the king of Babylon: Thou shalt take up this proverb against who? The king of Babylon. Thou shalt, that's a commandment. So the Most High is commanding us to speak against the United States of America. So we're going to obey God or we're going to obey men?
 
 
-**[Acts 5:29](/bible/acts/5#v29)**  *[[52:50](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3170s)]*
+**[Acts 5:29](/bible/acts/5#v29)**  *[[52:30](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3150s)]*
 
 - The Most High said to prophesy against the kingdoms, against the countries, of the great evil and war and pestilence.
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - We ought to obey God rather than men: So we're not listening to you Christian pastors, we're not listening to you politicians, you other theologians out there, the coons and bootlegs of our people. We're going to do what God says.
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[53:33](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3213s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[52:30](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3150s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - the golden city ceased: The Golden City is the United States of America.
 
 
-**[Psalms 137:7-9](/bible/psalms/137#v7)**  *[[55:00](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3300s)]*
+**[Psalms 137:7-9](/bible/psalms/137#v7)**  *[[55:06](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3306s)]*
 
 - For those of you who are new, a lot of you might be saying, well, Babylon, wasn't Babylon ancient Iraq? Let me show you something.
 
@@ -303,14 +303,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - Happy shall he be, that taketh and dasheth thy little ones against the stones: They ain't reading that in church. But the Bible says we're going to be happy doing that. Why? Because they were happy when they were doing it to us. That's how God gets down.
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[56:54](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3414s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[56:58](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3418s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
 - How hath the oppressor ceased! the golden city ceased: So we got to speak about this pending destruction, the demise of Babylon the Great, and the resurrection and the saving of our people. God is commanding us to teach that.
 
 
-**[Jude 1:3](/bible/jude/1#v3)**  *[[57:27](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3447s)]*
+**[Jude 1:3](/bible/jude/1#v3)**  *[[57:36](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3456s)]*
 
 > <sup>[3](/bible/jude/1#v3)</sup> Beloved, when I gave all diligence to write unto you of the common salvation, it was needful for me to write unto you, and exhort you that ye should earnestly contend for the faith which was once delivered unto the saints.
 
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - which was once delivered unto the saints: Who's the saints, brothers? The Israelites.
 
 
-**[Jude 1:20-21](/bible/jude/1#v20)**  *[[58:22](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3502s)]*
+**[Jude 1:20-21](/bible/jude/1#v20)**  *[[58:29](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3509s)]*
 
 > <sup>[20](/bible/jude/1#v20)</sup> But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost,
 
@@ -330,14 +330,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - Keep yourselves in the love of God: Keep yourself in the commandments of God.
 
 
-**[Romans 10:17](/bible/romans/10#v17)**  *[[1:00:03](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3603s)]*
+**[Romans 10:17](/bible/romans/10#v17)**  *[[1:00:19](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3619s)]*
 
 > <sup>[17](/bible/romans/10#v17)</sup> So then faith cometh by hearing, and hearing by the word of God.
 
 - So then faith cometh by hearing, and hearing by the word of God: So faith cometh by hearing, and hearing the word of God. That's all we got to make sure: we watch these videos, study these lessons, meditate on the word of God, meditate on these classes that are up all over to watch, whether it be YouTube or IUIC TV.
 
 
-**[Malachi 3:16](/bible/malachi/3#v16)**  *[[1:01:01](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3661s)]*
+**[Malachi 3:16](/bible/malachi/3#v16)**  *[[1:01:18](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=3678s)]*
 
 - So these are some more steps to build up our faith.
 
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 
 *[[1:08:30](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4110s)]* **In The News: The same movie, Pharaoh to his son, of the slave deliverer: "You believe this slave deliverer is a myth."** — The son of Pharaoh right here, he mentions a slave deliverer. That slave deliverer is Moses. He says what matters is that the slaves believe on him. Build your faith, brothers, because the serpent, the devil, is after our faith, to destroy it. Fear and doubt is Satan's playground.
 
-**[Job 8:8](/bible/job/8#v8)**  *[[1:10:09](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4209s)]*
+**[Job 8:8](/bible/job/8#v8)**  *[[1:10:23](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4223s)]*
 
 > <sup>[8](/bible/job/8#v8)</sup> For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers:
 
@@ -367,7 +367,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - and prepare thyself to the search of their fathers: Prepare yourself to the search of your fathers. It's the same thing with our forefathers in this Bible. You got to open up the Bible and read, do your diligent search and research the history of your forefathers. You gotta go out and find out who you are, then you got to go back out and tell your brothers and sisters who they are, compel them to come into the house of the Lord.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[1:12:02](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4322s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[1:12:15](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4335s)]*
 
 - To those of you who are new online, we're gonna go over some color in the Bible.
 
@@ -376,21 +376,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - And the Lord God formed man of the dust of the ground: So the Most High formed man of the dust of the ground. The deeper you dig into Earth, brothers and sisters, the darker it gets.
 
 
-**[Genesis 2:10](/bible/genesis/2#v10)**  *[[1:12:38](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4358s)]*
+**[Genesis 2:10](/bible/genesis/2#v10)**  *[[1:13:05](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4385s)]*
 
 > <sup>[10](/bible/genesis/2#v10)</sup> And a river went out of Eden to water the garden; and from thence it was parted, and became into four heads.
 
 - So this whole Bible took place on the continent of Africa, there's no denying it. Israel is on the continent of Africa. Right now it's just separated by the man-made Suez Canal, a man-made river. Everything takes place on the continent of Africa.
 
 
-**[Genesis 2:13](/bible/genesis/2#v13)**  *[[1:13:33](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4413s)]*
+**[Genesis 2:13](/bible/genesis/2#v13)**  *[[1:13:18](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4398s)]*
 
 > <sup>[13](/bible/genesis/2#v13)</sup> And the name of the second river is Gihon: the same is it that compasseth the whole land of Ethiopia.
 
 - the same is it that compasseth the whole land of Ethiopia: Last time I checked was on the continent of Africa.
 
 
-**[Genesis 50:6-7](/bible/genesis/50#v6)**  *[[1:13:53](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4433s)]*
+**[Genesis 50:6-7](/bible/genesis/50#v6)**  *[[1:14:19](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4459s)]*
 
 - Brothers and sisters who are new, write this down. This is color in the Bible. The Bible is our book. That's why they call us colored people: the Bible's talking about us. There is color in the Bible.
 
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - and with him went up all the servants of Pharaoh: So the servants of Pharaoh went as well.
 
 
-**[Genesis 50:11](/bible/genesis/50#v11)**  *[[1:15:19](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4519s)]*
+**[Genesis 50:11](/bible/genesis/50#v11)**  *[[1:15:49](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4549s)]*
 
 > <sup>[11](/bible/genesis/50#v11)</sup> And when the inhabitants of the land, the Canaanites, saw the mourning in the floor of Atad, they said, This is a grievous mourning to the Egyptians: wherefore the name of it was called Abel–mizraim, which is beyond Jordan.
 
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - This is a grievous mourning to the Egyptians: He said this is a grievous mourning to the Egyptians. But was Joseph an Egyptian? No. But he blended in with the Egyptian, not only because of the apparel, no, because of his color. How come the sons of Canaan didn't mistake them and call them? Because the Israelites are black, just like the Canaanites, just like the Egyptians. Color in the Bible.
 
 
-**[Exodus 4:6](/bible/exodus/4#v6)**  *[[1:16:42](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4602s)]*
+**[Exodus 4:6](/bible/exodus/4#v6)**  *[[1:16:50](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4610s)]*
 
 > <sup>[6](/bible/exodus/4#v6)</sup> And the Lord said furthermore unto him, Put now thine hand into thy bosom. And he put his hand into his bosom: and when he took it out, behold, his hand was leprous as snow.
 
@@ -423,7 +423,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - his hand was leprous as snow: What color is snow, brothers? White. Leprous as snow.
 
 
-**[Numbers 12:10](/bible/numbers/12#v10)**  *[[1:17:42](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4662s)]*
+**[Numbers 12:10](/bible/numbers/12#v10)**  *[[1:17:53](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4673s)]*
 
 - Jump over to his sister Miriam. Remember, Moses passed for, sat in the house of Pharaoh as well.
 
@@ -432,21 +432,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - Miriam became leprous, white as snow: So the same thing that happened to Moses' hand happened to Miriam's whole body. She became leprous, white as snow. So in order for her to become white as snow, she had to be what color, brothers? Black. Blackety black black.
 
 
-**[Job 30:30](/bible/job/30#v30)**  *[[1:18:22](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4702s)]*
+**[Job 30:30](/bible/job/30#v30)**  *[[1:18:37](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4717s)]*
 
 > <sup>[30](/bible/job/30#v30)</sup> My skin is black upon me, and my bones are burned with heat.
 
 - My skin is black upon me: As the Bible says, my skin is black upon me. So Job was a black man.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:19:00](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4740s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:19:10](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4750s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
 - shalt discontinue from thine heritage that I gave thee: So we discontinued from our heritage, and part of our heritage is knowing the true pictorial guide of our people, of who we look like: black.
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[1:19:34](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4774s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[1:19:49](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4789s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
@@ -455,7 +455,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - they are black unto the ground: They are black unto the ground, because Genesis 2:7 stated man was formed from the dust of the ground. Different shades of brown.
 
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[1:20:24](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4824s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[1:20:34](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4834s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -466,7 +466,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - When black people go through famine, brothers and sisters, we get blacker. The melanin in our skin, we become darker. It's called hyperpigmentation. When red people go through famine they get pale. They don't get black.
 
 
-**[Lamentations 5:10](/bible/lamentations/5#v10)**  *[[1:21:48](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4908s)]*
+**[Lamentations 5:10](/bible/lamentations/5#v10)**  *[[1:21:53](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4913s)]*
 
 - To prove that. This is for the Ani yahudis out there.
 
@@ -477,7 +477,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 - Now you have another group. In the sublease land of Israel right now, which I'm going to refer to as the land of Canaan, because we're not there. So in the land of Canaan you have three groups mainly amongst the so-called Jewish people. They say Yehudi, Judah. They call themselves Benjamin, or Ben Amin for Benjamin. And then they say Levi, or refer to themselves as Cohens. Right now we just totally dismantled Judah. They're not Ani yahudi at all. Now Benjamin: let's see what our Benjamin brothers look like.
 
 
-**[Acts 21:37-38](/bible/acts/21#v37)**  *[[1:22:58](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=4978s)]*
+**[Acts 21:37-38](/bible/acts/21#v37)**  *[[1:23:25](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5005s)]*
 
 - So what is this? Truth campaign, not hate speech. Can't turn truth into hate unless you have something to hide. You've been lying a lot and hiding a lot.
 
@@ -496,7 +496,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "nations", "the-word
 
 <div class="reading">
 
-Reading from Wikipedia, on the word Cushi (on screen)  *[[1:24:32](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5072s)]*
+Reading from Wikipedia, on the word Cushi (on screen)  *[[1:25:21](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5121s)]*
 
 > The word Cushi or Kushi, Hebrew pronunciation, colloquial, is generally used in the Hebrew Bible to refer to a dark skinned person of African descent.
 
@@ -516,27 +516,27 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Psalms 7:1](/bible/psalms/7#v1)**  *[[1:26:09](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5169s)]*
+**[Psalms 7:1](/bible/psalms/7#v1)**  *[[1:26:16](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5176s)]*
 
 > <sup>[1](/bible/psalms/7#v1)</sup> O Lord my God, in thee do I put my trust: save me from all them that persecute me, and deliver me:
 
 - Write this down, brothers. It says, of David, which he sang unto the Lord concerning the words of Cush. But was he a Hamite? The Benjamite. So you had people from the tribe of Benjamin called Cush as well: black. You guys are lying, and guess what, your lies are being exposed by the word of God.
 
 
-**[Zephaniah 1:1](/bible/zephaniah/1#v1)**  *[[1:27:34](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5254s)]*
+**[Zephaniah 1:1](/bible/zephaniah/1#v1)**  *[[1:27:45](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5265s)]*
 
 > <sup>[1](/bible/zephaniah/1#v1)</sup> The word of the Lord which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hizkiah, in the days of Josiah the son of Amon, king of Judah.
 
 - The word of the Lord which came unto Zephaniah the son of Cushi: The son of who? The son of Cushi. So there's a lot of times throughout the Bible where you had Israelite brothers and sisters called Cushi, meaning they were just called black. That's it.
 
 
-*[[1:28:31](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5311s)]* **In The News: A video from the land of Israel** — Where's the uproar for this? Compared to African people to monkeys. So what was the word there that was translated as Cushi? Negro. But the Bible says Benjamin was called Cushi. So we have a problem: either the Bible is a lie, or these red demons in the land of Israel, in the land of Canaan, is a lie.
+*[[1:29:39](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5379s)]* **In The News: A video from the land of Israel** — Where's the uproar for this? Compared to African people to monkeys. So what was the word there that was translated as Cushi? Negro. But the Bible says Benjamin was called Cushi. So we have a problem: either the Bible is a lie, or these red demons in the land of Israel, in the land of Canaan, is a lie.
 
 *[[1:30:08](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5408s)]* **In The News: A news video on a temple organization in Jerusalem: "has a mission to rebuild a Jewish house of worship on Jerusalem's Temple Mount"** — So what they're trying to do, they're trying to build a third temple, the abomination that makes it desolate. And a lot of times they call themselves Cohen, which means priests, C-O-H-E-N.
 
 <div class="reading">
 
-Reading from *Our Living Bible* (on screen)  *[[1:32:15](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5535s)]*
+Reading from *Our Living Bible* (on screen)  *[[1:33:36](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5616s)]*
 
 > The vision of the dry bones. In chapter 37 Ezekiel gives us an impassioned description of his great vision of consolation and revival. He sees himself born by the spirit of the Lord to a valley full of dry bones, in order to prophesy to them that they will be restored to life. And the bones came together, bone to bone, and the sinews and the flesh came unto them, and the breath came into them, and they lived and stood up upon their feet and exceeding great army.
 
@@ -549,7 +549,7 @@ Reading from *Our Living Bible* (on screen)  *[[1:32:15](https://www.youtube.com
 
 <div class="reading">
 
-Reading from A website on the name Phinehas (on screen)  *[[1:36:54](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5814s)]*
+Reading from A website on the name Phinehas (on screen)  *[[1:37:38](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5858s)]*
 
 > Phinehas, meaning mouth of brass.
 
@@ -573,7 +573,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[1:38:48](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5928s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[1:39:10](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=5950s)]*
 
 - Then we're going to touch on our brothers and sisters who are black, the Israelites being scattered, God's jewels being scattered in the diaspora.
 
@@ -584,13 +584,13 @@ Strong's Hebrew dictionary
 - and Simeon that was called Niger: But I want to deal with the Simeon that was called.
 
 
-*[[1:40:12](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6012s)]* **The Negro land map** — Lord's will, maybe we could do a documentary in the future on that Negro land map that we all seen before, that whole area that we inhabited. It was Semitic with a mixture of Ham. I could say about 95 of the other words are all Hebrew words. We took over that whole kingdom. They're saying, well, just a little bit of the Igbo that came here on the transatlantic slave trade. That's not true. All of them were Israelites. How do we know that? Because that's what the Bible says.
+*[[1:40:11](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6011s)]* **The Negro land map** — Lord's will, maybe we could do a documentary in the future on that Negro land map that we all seen before, that whole area that we inhabited. It was Semitic with a mixture of Ham. I could say about 95 of the other words are all Hebrew words. We took over that whole kingdom. They're saying, well, just a little bit of the Igbo that came here on the transatlantic slave trade. That's not true. All of them were Israelites. How do we know that? Because that's what the Bible says.
 
-*[[1:41:07](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6067s)]* **BibleRef.com, Acts 13:1 in several versions** — Maybe it was a mistranslation, where they say, well, you guys are lying. So the NIV, what does the NIV say? Simeon called. KJV, of course, says the same thing.
+*[[1:41:15](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6075s)]* **BibleRef.com, Acts 13:1 in several versions** — Maybe it was a mistranslation, where they say, well, you guys are lying. So the NIV, what does the NIV say? Simeon called. KJV, of course, says the same thing.
 
 <div class="reading">
 
-Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6109s)]*
+Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:57](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6117s)]*
 
 > Among the prophets and teachers of the church at Antioch of Syria were Barnabas, Simeon called the black man.
 
@@ -599,7 +599,7 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 </div>
 
 
-**[Luke 21:21-22](/bible/luke/21#v21)**  *[[1:42:34](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6154s)]*
+**[Luke 21:21-22](/bible/luke/21#v21)**  *[[1:42:57](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6177s)]*
 
 > <sup>[21](/bible/luke/21#v21)</sup> Then let them which are in Judea flee to the mountains; and let them which are in the midst of it depart out; and let not them that are in the countries enter thereinto.
 
@@ -614,7 +614,7 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 - that all things which are written may be fulfilled: All things must be fulfilled.
 
 
-**[Matthew 2:13](/bible/matthew/2#v13)**  *[[1:44:01](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6241s)]*
+**[Matthew 2:13](/bible/matthew/2#v13)**  *[[1:44:17](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6257s)]*
 
 - These are scriptures we all should know, but of course we still got to go over them, because people tend to forget and we have new people online. So what mountains was Christ making reference to?
 
@@ -623,7 +623,7 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 - and flee into Egypt: And flee into where? Egypt.
 
 
-**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[1:44:33](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6273s)]*
+**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[1:45:18](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6318s)]*
 
 - So we broke the commandments of the heavenly Father. We despise God. So God put curses on us and he sent his enemies against us. This is why we're suffering these things. We brought that on ourselves because we didn't keep the commandments of God. But now it's redemption time.
 
@@ -644,7 +644,7 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 - the work of the hands of the potter: Who's the potter, brothers? God did this. But we are the ones who broke God's commandments. So God allowed the insignificant, less than the dust on a balance. When you break God's commandments, brother, we live like beasts. Now you're looking at the new animals: so-called blacks and Hispanics. But now we got to return back to the commandments of God.
 
 
-**[Jeremiah 6:22-23](/bible/jeremiah/6#v22)**  *[[1:48:48](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6528s)]*
+**[Jeremiah 6:22-23](/bible/jeremiah/6#v22)**  *[[1:49:01](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6541s)]*
 
 - So God compared us to fine jewels of gold. What else did God compare us to?
 
@@ -655,7 +655,7 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 - They shall lay hold on bow and spear: So this was Jeremiah prophesying about Nebuchadnezzar, Babylon, coming to destroy Israel.
 
 
-**[Jeremiah 6:30](/bible/jeremiah/6#v30)**  *[[1:49:44](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6584s)]*
+**[Jeremiah 6:30](/bible/jeremiah/6#v30)**  *[[1:50:14](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6614s)]*
 
 > <sup>[30](/bible/jeremiah/6#v30)</sup> Reprobate silver shall men call them, because the Lord hath rejected them.
 
@@ -664,11 +664,11 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 - because the Lord hath rejected them: The Lord has rejected us. Why? Because we rejected the Lord.
 
 
-*[[1:50:25](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6625s)]* **The Negro land map** — So God's jewels was scattered, his gold, his reprobate silver, scattered deeper into the interiors of Africa. This is the Negro land map. Like I said, brothers, 95 of this map is Hebrew words, and I'ma prove it. So we were scattered into the interiors.
+*[[1:51:08](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6668s)]* **The Negro land map** — So God's jewels was scattered, his gold, his reprobate silver, scattered deeper into the interiors of Africa. This is the Negro land map. Like I said, brothers, 95 of this map is Hebrew words, and I'ma prove it. So we were scattered into the interiors.
 
 *[[1:54:03](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6843s)]* **In The News: A Dutch film of Africa, from before 1948** — Let's see what the land look like prior to the invasion, colonization. Black people. Look at that, look like some of the sisters today. Look at the afro puffs, man.
 
-**[Wisdom of Solomon 12:4](/bible/wisdom-of-solomon/12#v4)**  *[[1:56:01](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6961s)]*
+**[Wisdom of Solomon 12:4](/bible/wisdom-of-solomon/12#v4)**  *[[1:56:23](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=6983s)]*
 
 - So when we ended up in the deeper recesses of Africa, we set up different kingdoms. We intermingled with the heathens and we picked up a lot of the Hamitic customs.
 
@@ -681,14 +681,14 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 - and wicked sacrifices: So this is why Joshua rooted them up out of the land. And guess where they fled, brothers? The Hamites that he was putting to death, those that he didn't kill, where do you think they fled? They fled deeper south into Africa, and a lot of them even went to the West Coast.
 
 
-**[Leviticus 18:3](/bible/leviticus/18#v3)**  *[[1:59:16](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=7156s)]*
+**[Leviticus 18:3](/bible/leviticus/18#v3)**  *[[1:59:30](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=7170s)]*
 
 > <sup>[3](/bible/leviticus/18#v3)</sup> After the doings of the land of Egypt, wherein ye dwelt, shall ye not do: and after the doings of the land of Canaan, whither I bring you, shall ye not do: neither shall ye walk in their ordinances.
 
 - after the doings of the land of Canaan, whither I bring you, shall ye not do: The same thing God is telling us for this time in America: do not follow the way of America. The same way when he led us into the land of Canaan: do not do what the Egyptians were doing, and do not follow after the inhabitants of the land of Canaan, which were Hamitic people. That's why Joshua was putting them to death, getting them out of the land. They weren't keeping the commandments.
 
 
-**[2 Corinthians 5:20](/bible/2-corinthians/5#v20)**  *[[2:00:54](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=7254s)]*
+**[2 Corinthians 5:20](/bible/2-corinthians/5#v20)**  *[[2:00:58](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=7258s)]*
 
 - A lot of stuff I gotta skip. Lord's will, we'll finish this next time. I pray you brothers and sisters were edified.
 
@@ -699,7 +699,7 @@ Reading from BibleRef.com, Acts 13:1, NLT (on screen)  *[[1:41:49](https://www.y
 - be ye reconciled to God: So we want our brothers and sisters online to be reconciled unto God. A great marvelous thing that the Most High is doing on this Earth right now. There's no better anything on this planet Earth than the nation of Israel. Joining the nation of Israel, prepare for the second coming of Christ.
 
 
-**[Jeremiah 18:11](/bible/jeremiah/18#v11)**  *[[2:01:57](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=7317s)]*
+**[Jeremiah 18:11](/bible/jeremiah/18#v11)**  *[[2:02:04](https://www.youtube.com/watch?v=X_sEWdHOXp4&t=7324s)]*
 
 > <sup>[11](/bible/jeremiah/18#v11)</sup> Now therefore go to, speak to the men of Judah, and to the inhabitants of Jerusalem, saying, Thus saith the Lord; Behold, I frame evil against you, and devise a device against you: return ye now every one from his evil way, and make your ways and your doings good.
 

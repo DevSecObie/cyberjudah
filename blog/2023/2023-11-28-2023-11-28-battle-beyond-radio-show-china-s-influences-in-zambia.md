@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "nations", "war"]
 
 <div class="reading">
 
-Reading from An article from 2018: Africans fear Zambia has become a Chinese colony  *[[5:02](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=302s)]*
+Reading from An article from 2018: Africans fear Zambia has become a Chinese colony  *[[6:26](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=386s)]*
 
 > China takes control of state-owned airport, electricity company, national media, and major roadway.
 >
@@ -59,7 +59,7 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
 </div>
 
 
-**[Deuteronomy 28:43](/bible/deuteronomy/28#v43)**  *[[16:49](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=1009s)]*
+**[Deuteronomy 28:43](/bible/deuteronomy/28#v43)**  *[[17:21](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=1041s)]*
 
 > <sup>[43](/bible/deuteronomy/28#v43)</sup> The stranger that is within thee shall get up above thee very high; and thou shalt come down very low.
 
@@ -78,7 +78,7 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
 
 *[[25:01](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=1501s)]* **In The News: This is Culture: Zambia's government newspaper publishing in Mandarin, and the Chinese national in Kenya who called Kenyans and President Uhuru Kenyatta monkeys, "poor and foolish and black"** — The whole newspaper in Chinese: that's disrespectful as hell. How does a Chinese man get so bold he curses the president? When you travel abroad they call you monkey, and in your own home they call you monkey.
 
-**[Jeremiah 48:29](/bible/jeremiah/48#v29)**  *[[29:11](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=1751s)]*
+**[Jeremiah 48:29](/bible/jeremiah/48#v29)**  *[[29:38](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=1778s)]*
 
 > <sup>[29](/bible/jeremiah/48#v29)</sup> We have heard the pride of Moab, (he is exceeding proud) his loftiness, and his arrogancy, and his pride, and the haughtiness of his heart.
 
@@ -111,23 +111,23 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
     Yet will I bring again the captivity of Moab in the latter days, and we live in the latter days.
 
 
-*[[34:53](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2093s)]* **In The News: Laura Miti on Zambians waking up to a newspaper in Chinese: shock, then disbelief; the minister said it was to raise coverage and business among the Chinese community** — That's a damn lie. They fear they'll wake up one day a Chinese colony, and they already own the main highway, the airport and the mines.
+*[[35:32](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2132s)]* **In The News: Laura Miti on Zambians waking up to a newspaper in Chinese: shock, then disbelief; the minister said it was to raise coverage and business among the Chinese community** — That's a damn lie. They fear they'll wake up one day a Chinese colony, and they already own the main highway, the airport and the mines.
 
-**[Ezekiel 22:29](/bible/ezekiel/22#v29)**  *[[43:02](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2582s)]*
+**[Ezekiel 22:29](/bible/ezekiel/22#v29)**  *[[43:46](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2626s)]*
 
 > <sup>[29](/bible/ezekiel/22#v29)</sup> The people of the land have used oppression, and exercised robbery, and have vexed the poor and needy: yea, they have oppressed the stranger wrongfully.
 
 - An officer: all this ownership by the strangers of the land is oppression. The people of the land, the foreigners, have used oppression and exercised robbery: Africa has been robbed of resources for centuries. The poor are the rightful people of the land, mainly the children of Israel, poor throughout the earth through captivity, colonialism and slavery.
 
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[44:46](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2686s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[45:37](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2737s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - Gather yourselves together, O nation not desired: Africa is divided, and the French, Dutch, Portuguese and English divided it so they could steal the land. That's why the countries are run by weak, corrupt leaders, printing newspapers in Chinese and English, the slave tongue.
 
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[46:30](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2790s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[47:30](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2850s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
@@ -138,7 +138,7 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
 - Zambia is a Protestant Christian nation: white Jesus is over there, that's why they're so docile. Repent, keep the commandments: Jesus is a black man according to the Bible.
 
 
-**[2 Kings 17:24](/bible/2-kings/17#v24)**  *[[49:58](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=2998s)]*
+**[2 Kings 17:24](/bible/2-kings/17#v24)**  *[[50:39](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3039s)]*
 
 > <sup>[24](/bible/2-kings/17#v24)</sup> And the king of Assyria brought men from Babylon, and from Cuthah, and from Ava, and from Hamath, and from Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel: and they possessed Samaria, and dwelt in the cities thereof.
 
@@ -147,21 +147,21 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
 - The Lord's judgment is like a ring, as Esdras says: the same thing in every captivity, the Maccabean, the Roman, and now.
 
 
-**[2 Maccabees 7:32](/bible/2-maccabees/7#v32)**  *[[52:05](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3125s)]*
+**[2 Maccabees 7:32](/bible/2-maccabees/7#v32)**  *[[52:38](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3158s)]*
 
 > <sup>[32](/bible/2-maccabees/7#v32)</sup> For we suffer because of our sins.
 
 - Why do we suffer? We suffer because of our sins: our people in Africa must know the reason we're at the bottom of society.
 
 
-**[1 John 3:4](/bible/1-john/3#v4)**  *[[52:42](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3162s)]*
+**[1 John 3:4](/bible/1-john/3#v4)**  *[[53:15](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3195s)]*
 
 > <sup>[4](/bible/1-john/3#v4)</sup> Whosoever committeth sin transgresseth also the law: for sin is the transgression of the law.
 
 - Sin is the transgression of the law: worshipping a white Jesus, going to church on Sunday, eating pork and defiled food and bush meat. When you defile God's laws he turns his back on you, like a father punishing a son, and lets the enemies rule over you.
 
 
-**[Nehemiah 9:36](/bible/nehemiah/9#v36)**  *[[54:19](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3259s)]*
+**[Nehemiah 9:36](/bible/nehemiah/9#v36)**  *[[54:41](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3281s)]*
 
 > <sup>[36](/bible/nehemiah/9#v36)</sup> Behold, we are servants this day, and for the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we are servants in it:
 
@@ -174,20 +174,20 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
     They have dominion over our bodies.
 
 
-**[Song of the Three Children 1:14](/bible/song-of-the-three-children/1#v14)**  *[[55:12](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3312s)]*
+**[Song of the Three Children 1:14](/bible/song-of-the-three-children/1#v14)**  *[[56:16](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3376s)]*
 
 > <sup>[14](/bible/song-of-the-three-children/1#v14)</sup> For we, O Lord, are become less than any nation, and be kept under this day in all the world because of our sins.
 
 - Officer Zerubbabel: we are become less than any nation, and be kept under this day in all the world because of our sins. All the nations look at us as the mud in the streets, in America, Africa, Australia, Europe, Asia, and that's how they treat the Zambians today.
 
 
-*[[57:30](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3450s)]* **In The News: Laura Miti: Zambians need to hold their own governments to account; the Chinese are in it for their own interest, and there is no transparency** — She's right: blame your own people, because they're greedy. The leaders travel and see how hospitals, roads and schools are supposed to be, then go right back to the bumpy roads.
+*[[57:59](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3479s)]* **In The News: Laura Miti: Zambians need to hold their own governments to account; the Chinese are in it for their own interest, and there is no transparency** — She's right: blame your own people, because they're greedy. The leaders travel and see how hospitals, roads and schools are supposed to be, then go right back to the bumpy roads.
 
 *[[1:01:55](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3715s)]* **In The News: A Chinese businessman: profits were falling in China, a friend said Zambia had many opportunities** — They look at us as consumers, and the government gives foreigners opportunity while being hard on its own people. One Chinese man had a child by a Zambian sister and offered to buy the child, like Killers of the Flower Moon.
 
-*[[1:06:36](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=3996s)]* **In The News: A Chinese resident: in the USA it's called lobbying, here it's called corruption; "you are safer being Chinese in Zambia than being a Zambian"** — That's their reality, like a white boy who can walk freely through the hood at night. The curse follows us everywhere we go.
+*[[1:08:09](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=4089s)]* **In The News: A Chinese resident: in the USA it's called lobbying, here it's called corruption; "you are safer being Chinese in Zambia than being a Zambian"** — That's their reality, like a white boy who can walk freely through the hood at night. The curse follows us everywhere we go.
 
-**[2 Maccabees 4:44](/bible/2-maccabees/4#v44)**  *[[1:09:14](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=4154s)]*
+**[2 Maccabees 4:44](/bible/2-maccabees/4#v44)**  *[[1:09:36](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=4176s)]*
 
 > <sup>[44](/bible/2-maccabees/4#v44)</sup> Now when the king came to Tyrus, three men that were sent from the senate pleaded the cause before him:
 
@@ -204,7 +204,7 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
     He condemned those poor men to death, who should have been judged innocent.
 
 
-**[Isaiah 9:16](/bible/isaiah/9#v16)**  *[[1:15:51](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=4551s)]*
+**[Isaiah 9:16](/bible/isaiah/9#v16)**  *[[1:16:18](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=4578s)]*
 
 > <sup>[16](/bible/isaiah/9#v16)</sup> For the leaders of this people cause them to err; and they that are led of them are destroyed.
 
@@ -215,21 +215,21 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
 
 *[[1:20:26](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=4826s)]* **In The News: Citizen video of a Chinese construction company forcing Zambian workers to move a heap of huge stones by hand** — They don't look at them as human beings, and they pay them dirt cheap, a dollar maybe, or skip months. If one of us is enslaved, we're all enslaved.
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:25:53](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5153s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:26:29](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5189s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
 - If you think God sent those people, you think of yourself as nothing. But Revelation 1 says Christ is a black man, and you are a holy people, chosen above all people upon the face of the earth: millions of Jews fled into Africa, west, north, central, east and south. Because of sin they're above you.
 
 
-**[Isaiah 51:23](/bible/isaiah/51#v23)**  *[[1:28:18](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5298s)]*
+**[Isaiah 51:23](/bible/isaiah/51#v23)**  *[[1:28:36](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5316s)]*
 
 > <sup>[23](/bible/isaiah/51#v23)</sup> But I will put it into the hand of them that afflict thee; which have said to thy soul, Bow down, that we may go over: and thou hast laid thy body as the ground, and as the street, to them that went over.
 
 - Which have said to thy soul, Bow down, that we may go over: pick up that rock. Thou hast laid thy body as the ground, as the street to them that went over.
 
 
-**[Isaiah 55:11](/bible/isaiah/55#v11)**  *[[1:30:04](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5404s)]*
+**[Isaiah 55:11](/bible/isaiah/55#v11)**  *[[1:30:36](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5436s)]*
 
 > <sup>[11](/bible/isaiah/55#v11)</sup> So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.
 
@@ -238,14 +238,14 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
 
 *[[1:31:01](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5461s)]* **In The News: Street video: "everywhere is Chinese, we are controlled by Chinese", Chinese writing and flags on the shops** — This isn't Chinatown; this is baby China in Africa. They come with their diet and traditions too.
 
-**[Lamentations 5:2](/bible/lamentations/5#v2)**  *[[1:34:44](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5684s)]*
+**[Lamentations 5:2](/bible/lamentations/5#v2)**  *[[1:35:21](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5721s)]*
 
 > <sup>[2](/bible/lamentations/5#v2)</sup> Our inheritance is turned to strangers, our houses to aliens.
 
 - Our inheritance is turned to strangers, our houses to aliens: a strange people with a different culture and diet, who think they're better than the people. The Lord called Moab a washpot.
 
 
-**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[1:36:22](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5782s)]*
+**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[1:36:31](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5791s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
@@ -262,7 +262,7 @@ Reading from An article from 2018: Africans fear Zambia has become a Chinese col
 
 *[[1:39:19](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=5959s)]* **In The News: A Zambian employee pulling his Chinese boss on a cart, and his later statement that it was a misunderstanding because his boss is old with weak legs** — He walked perfectly fine. The boss told him to fix it in the press, like Goodbye Uncle Tom.
 
-**[Proverbs 28:21](/bible/proverbs/28#v21)**  *[[1:45:46](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=6346s)]*
+**[Proverbs 28:21](/bible/proverbs/28#v21)**  *[[1:45:57](https://www.youtube.com/watch?v=y5YLHFj_Klw&t=6357s)]*
 
 > <sup>[21](/bible/proverbs/28#v21)</sup> To have respect of persons is not good: for for a piece of bread that man will transgress.
 

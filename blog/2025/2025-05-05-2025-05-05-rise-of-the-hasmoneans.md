@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "greece", "leadership"]
 
 ## Introduction
 
-*[[9:07](https://www.youtube.com/watch?v=56guZLeWU-4&t=547s)]* We in this building, all praises to the Most High. How's everybody feeling today? Happy day of Simon to everybody. All praises everybody online. Happy feast. It's good to keep the feast. We today is a great day. We celebrating the day of Simon. It started tonight. So tonight going to be more history. We going to go over the day of Simon. It might be the first time for some of you all that's tuning in right now. So you all might be asking yourself, what is the day of Simon? So we going to go into that today. But I'm going to do it a little different. Because the day of Simon, that day our forefathers ordained us, Simon, he ordained us to keep that day, and in that time was the time of the Greeks. That's the era that that holiday came about, in the time of the Greeks, the holiday that we celebrate today.
+*[[9:23](https://www.youtube.com/watch?v=56guZLeWU-4&t=563s)]* We in this building, all praises to the Most High. How's everybody feeling today? Happy day of Simon to everybody. All praises everybody online. Happy feast. It's good to keep the feast. We today is a great day. We celebrating the day of Simon. It started tonight. So tonight going to be more history. We going to go over the day of Simon. It might be the first time for some of you all that's tuning in right now. So you all might be asking yourself, what is the day of Simon? So we going to go into that today. But I'm going to do it a little different. Because the day of Simon, that day our forefathers ordained us, Simon, he ordained us to keep that day, and in that time was the time of the Greeks. That's the era that that holiday came about, in the time of the Greeks, the holiday that we celebrate today.
 
 ## Scriptures Opened
 
-*[[11:25](https://www.youtube.com/watch?v=56guZLeWU-4&t=685s)]* **The Apocrypha** — To understand the time of the Greeks, when you read Daniel, Daniel goes into the time of the Greeks. If you find original Bible, you're going to find the Apocrypha inside. In the Apocrypha you're going to find First and Second Maccabees. First and Second Maccabees tell you about the time of the Greeks. The Apocrypha was taken out by the Protestant Christians. It was taken out of the Bible because it shed light on who the Greeks are today. It shed light on who the white man is today. If you look at the original King James version Bible when they translated it they also included the Apocrypha. Apocrypha mean what? Hidden books.
+*[[11:29](https://www.youtube.com/watch?v=56guZLeWU-4&t=689s)]* **The Apocrypha** — To understand the time of the Greeks, when you read Daniel, Daniel goes into the time of the Greeks. If you find original Bible, you're going to find the Apocrypha inside. In the Apocrypha you're going to find First and Second Maccabees. First and Second Maccabees tell you about the time of the Greeks. The Apocrypha was taken out by the Protestant Christians. It was taken out of the Bible because it shed light on who the Greeks are today. It shed light on who the white man is today. If you look at the original King James version Bible when they translated it they also included the Apocrypha. Apocrypha mean what? Hidden books.
 
-*[[14:47](https://www.youtube.com/watch?v=56guZLeWU-4&t=887s)]* **The Bishop's book** — This is the book that Bishop wrote. It says Biblical Events from Assyria to America. Bishop went into the history, scriptural reference, date, time, and so forth, showing what happened to the 12 tribes of Israel from the Assyrian captivity all the way to us here in America today. You all think Bishop just start writing. No, Bishop wrote this book over 18 years ago. So what we going to do today, I'm going to go into the book and we're going to go over the Greek, because the day of Simon is the time of the Greek, that history.
+*[[14:55](https://www.youtube.com/watch?v=56guZLeWU-4&t=895s)]* **The Bishop's book** — This is the book that Bishop wrote. It says Biblical Events from Assyria to America. Bishop went into the history, scriptural reference, date, time, and so forth, showing what happened to the 12 tribes of Israel from the Assyrian captivity all the way to us here in America today. You all think Bishop just start writing. No, Bishop wrote this book over 18 years ago. So what we going to do today, I'm going to go into the book and we're going to go over the Greek, because the day of Simon is the time of the Greek, that history.
 
 <div class="reading">
 
-Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[17:26](https://www.youtube.com/watch?v=56guZLeWU-4&t=1046s)]*
+Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[18:29](https://www.youtube.com/watch?v=56guZLeWU-4&t=1109s)]*
 
 > The original Greeks were brownskinned children of Japheth.
 
@@ -45,7 +45,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - And the sons of Gomer; Ashkenaz, and Riphath, and Togarmah: So all of these is the names of the original sons of Japheth. Some people is confused and they say the white man is Japheth, the white man is not Esau. So if the original Greeks was dark-skinned people, the original people that was living even in Ashkenaz, you know how the people in Germany, they call themselves Ashkenazi Jews, that's where Ashkenaz was, in that region right there. So what happened over there? How come white people is called Greeks today?
 
 
-**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[20:40](https://www.youtube.com/watch?v=56guZLeWU-4&t=1240s)]*
+**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[20:57](https://www.youtube.com/watch?v=56guZLeWU-4&t=1257s)]*
 
 > <sup>[38](/bible/genesis/27#v38)</sup> And Esau said unto his father, Hast thou but one blessing, my father? bless me, even me also, O my father. And Esau lifted up his voice, and wept.
 
@@ -62,9 +62,9 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - And by thy sword shalt thou live: What does it mean he's going to live by the sword? The best places on the earth, he's going to get it through war. He's going to conquer these lands by force. When you go into history, the original sons of Japheth that was occupying the land of Greece and all these lands, they were conquered by Esau. They will conquer the Ashkenazis, the Gomer, Magog, all them lands, Tubal, all them lands that they were occupying, they were conquered by the so-called white men. All Europe, Spain, Greece, all these places was conquered by the so-called white men.
 
 
-*[[24:03](https://www.youtube.com/watch?v=56guZLeWU-4&t=1443s)]* **The four kingdoms** — As I said the other day, if you don't understand who the wicked is, if you don't know who Esau is, is no way you could understand the Bible prophecies. There's no way you could understand the Bible if you think that Esau or the so-called white man today is Japheth. Daniel talk about the four kingdoms that going to rose up. It ain't talk about Japheth rising up and rule this earth. You had the Babylonians. You have Persians, which is the bear. You got Greece, which is the leopard. And you got Rome and America, which their symbol is the eagle.
+*[[24:06](https://www.youtube.com/watch?v=56guZLeWU-4&t=1446s)]* **The four kingdoms** — As I said the other day, if you don't understand who the wicked is, if you don't know who Esau is, is no way you could understand the Bible prophecies. There's no way you could understand the Bible if you think that Esau or the so-called white man today is Japheth. Daniel talk about the four kingdoms that going to rose up. It ain't talk about Japheth rising up and rule this earth. You had the Babylonians. You have Persians, which is the bear. You got Greece, which is the leopard. And you got Rome and America, which their symbol is the eagle.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[24:55](https://www.youtube.com/watch?v=56guZLeWU-4&t=1495s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[25:41](https://www.youtube.com/watch?v=56guZLeWU-4&t=1541s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -75,7 +75,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - if not, where, and who is he: If the earth wasn't given into the hand of the wicked, it says where and who is he? Why the Bible says if not where and who is he? Because the so-called white man will be hiding the truth of who he really is. People will be confused today to who the so-called white man is. They don't understand that he is the wicked. He is Esau, Edom, the people that God hate forever. Why? Because he have disguised himself. He conquered the people in Europe and Greece and he took on their identity. They call themselves what? Americans. Are they really Americans? Do this land belong to them? It's the same thing with Greece, how they conquer Greece and took on the name of that land. Who Esau is is being hid from the world. The prophets of God, we know who they are.
 
 
-**[Obadiah 1:1-6](/bible/obadiah/1#v1)**  *[[28:52](https://www.youtube.com/watch?v=56guZLeWU-4&t=1732s)]*
+**[Obadiah 1:1-6](/bible/obadiah/1#v1)**  *[[28:58](https://www.youtube.com/watch?v=56guZLeWU-4&t=1738s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -108,7 +108,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - how are his hidden things sought up: What is the hidden things? The hidden things goes back to Job 9 and 24. If he is the wicked, where and who is he? Because he's hiding who he really is. Because the Bible says that God hate Esau forever. So the so-called white men have been hiding his identity. The Bible call him the wicked. The Bible call him Edom. But he call himself Greeks. He conquered the lands of the Greeks, the lands of Japheth, and took them people identity.
 
 
-**[Job 24:17](/bible/job/24#v17)**  *[[34:29](https://www.youtube.com/watch?v=56guZLeWU-4&t=2069s)]*
+**[Job 24:17](/bible/job/24#v17)**  *[[35:33](https://www.youtube.com/watch?v=56guZLeWU-4&t=2133s)]*
 
 > <sup>[17](/bible/job/24#v17)</sup> For the morning is to them even as the shadow of death: if one know them, they are in the terrors of the shadow of death.
 
@@ -119,9 +119,9 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - they are in the terrors of the shadow of death: They going to bring death to us. Once you know who them Europeans are, you are in danger of the shadow of death. Meaning they going to war against you. They going to destroy you. The scripture says the dragon going to make war with those that keep the commandments. Why? Because we know who Esau is. We know who the wicked is. They going to try to put us to death for teaching this gospel, and for revealing who them people that call themselves Greeks are.
 
 
-*[[38:07](https://www.youtube.com/watch?v=56guZLeWU-4&t=2287s)]* **Nations conquer nations** — The same way the original people of this land was who? The indigenous people. North American Indian. But they came and they took this land. The same way you go to Egypt today, the people that call themselves Egyptians, are they Egyptians? No, they are Arabs. What's so hard to understand? Over centuries nations conquer other nations and took their land and their nationality. Arabs rule in Egypt and they call themselves Egyptians. But are these Arabs Egyptians? No. In the same way, Esau, Edom conquer the sons of Japheth and took their land and call himself after them people.
+*[[38:18](https://www.youtube.com/watch?v=56guZLeWU-4&t=2298s)]* **Nations conquer nations** — The same way the original people of this land was who? The indigenous people. North American Indian. But they came and they took this land. The same way you go to Egypt today, the people that call themselves Egyptians, are they Egyptians? No, they are Arabs. What's so hard to understand? Over centuries nations conquer other nations and took their land and their nationality. Arabs rule in Egypt and they call themselves Egyptians. But are these Arabs Egyptians? No. In the same way, Esau, Edom conquer the sons of Japheth and took their land and call himself after them people.
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[39:00](https://www.youtube.com/watch?v=56guZLeWU-4&t=2340s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[39:31](https://www.youtube.com/watch?v=56guZLeWU-4&t=2371s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 
@@ -142,7 +142,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - and they shall call them, The border of wickedness: This is the key point. They shall call wherever Edom dwell the border of wickedness. Where Edom going to dwell, the scripture tell you the best places on the earth, all over the earth. So in America, Edom is dwelling here. Does you all see the wickedness here? You go to Europe, Spain, France, do you see the wickedness they push, homosexuality and all that filth? Is the Arabs doing them things? No. But wherever Esau dwell is wickedness being pushed there, all type and manner of sin. So this proved that Esau is the wicked and Esau is the so-called white man, not Japheth. Japheth been scattered.
 
 
-**[Joel 3:1-6](/bible/joel/3#v1)**  *[[42:40](https://www.youtube.com/watch?v=56guZLeWU-4&t=2560s)]*
+**[Joel 3:1-6](/bible/joel/3#v1)**  *[[43:37](https://www.youtube.com/watch?v=56guZLeWU-4&t=2617s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 
@@ -175,7 +175,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - The children also of Judah and the children of Jerusalem have ye sold unto the Grecians: So they sold us. Who is the Grecians that they sold us to? Is it Japheth? No, it's the so-called white man. At this point of time, the Grecians was Caucasian race. So Joel saw us being sold to white people in slavery, onto in slavery.
 
 
-**[Ezekiel 35:1-3](/bible/ezekiel/35#v1)**  *[[47:19](https://www.youtube.com/watch?v=56guZLeWU-4&t=2839s)]*
+**[Ezekiel 35:1-3](/bible/ezekiel/35#v1)**  *[[48:00](https://www.youtube.com/watch?v=56guZLeWU-4&t=2880s)]*
 
 > <sup>[1](/bible/ezekiel/35#v1)</sup> Moreover the word of the Lord came unto me, saying,
 >
@@ -188,7 +188,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - and I will make thee most desolate: So God says he's going to make the Caucasian race desolate.
 
 
-**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[48:14](https://www.youtube.com/watch?v=56guZLeWU-4&t=2894s)]*
+**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[48:51](https://www.youtube.com/watch?v=56guZLeWU-4&t=2931s)]*
 
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
@@ -197,7 +197,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - and these two countries shall be mine: The two countries, which is the land of Israel and America. This is a prophecy. It's talking about them conquering us on this side of the world, our brothers over here, and it's talking about them taking the land of Israel. When it says they shall be mine, we were their property. They had us as slaves. This is the same thing we read in Joel 3.
 
 
-**[Deuteronomy 32:8](/bible/deuteronomy/32#v8)**  *[[50:07](https://www.youtube.com/watch?v=56guZLeWU-4&t=3007s)]*
+**[Deuteronomy 32:8](/bible/deuteronomy/32#v8)**  *[[50:58](https://www.youtube.com/watch?v=56guZLeWU-4&t=3058s)]*
 
 > <sup>[8](/bible/deuteronomy/32#v8)</sup> When the most High divided to the nations their inheritance, when he separated the sons of Adam, he set the bounds of the people according to the number of the children of Israel.
 
@@ -206,9 +206,9 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 - he set the bounds of the people: Set land for everyone. The ancient Egyptians, they had their land. The Arabs, they had their land. But over time you had nations conquer other nations, took their land and so forth.
 
 
-*[[52:02](https://www.youtube.com/watch?v=56guZLeWU-4&t=3122s)]* **Every nation back in its border** — Like the Arabs, how they conquer almost half of Africa. When you look at North Africa, Algeria, Libya, Egypt, Morocco, Arabs control all these places. They got it by conquering. So a lot of these lands was conquered and the original people of these lands was displaced. But when Christ return and destroy the wicked, the original people for each land, Christ going to put them back in their land. So when Christ return everybody got to go back to their original land borders. Christ going to say, You are Moab. That's your real name. You is Esau, Edom. You going to be chained over there in the Caucasus mountain. You are Ishmael. This is your land over here.
+*[[51:55](https://www.youtube.com/watch?v=56guZLeWU-4&t=3115s)]* **Every nation back in its border** — Like the Arabs, how they conquer almost half of Africa. When you look at North Africa, Algeria, Libya, Egypt, Morocco, Arabs control all these places. They got it by conquering. So a lot of these lands was conquered and the original people of these lands was displaced. But when Christ return and destroy the wicked, the original people for each land, Christ going to put them back in their land. So when Christ return everybody got to go back to their original land borders. Christ going to say, You are Moab. That's your real name. You is Esau, Edom. You going to be chained over there in the Caucasus mountain. You are Ishmael. This is your land over here.
 
-**[Genesis 10:4-5](/bible/genesis/10#v4)**  *[[55:32](https://www.youtube.com/watch?v=56guZLeWU-4&t=3332s)]*
+**[Genesis 10:4-5](/bible/genesis/10#v4)**  *[[56:19](https://www.youtube.com/watch?v=56guZLeWU-4&t=3379s)]*
 
 > <sup>[4](/bible/genesis/10#v4)</sup> And the sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.
 
@@ -225,7 +225,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 53  *[[1
 
 <div class="reading">
 
-Reading from Biblical Events from Assyria to America, by the Bishop  *[[57:18](https://www.youtube.com/watch?v=56guZLeWU-4&t=3438s)]*
+Reading from Biblical Events from Assyria to America, by the Bishop  *[[57:30](https://www.youtube.com/watch?v=56guZLeWU-4&t=3450s)]*
 
 > Under the reign of Philip II, an Edomite, 359 to 336 BC, the ancient kingdom of Macedonia, initially at the periphery of the classical Greek affairs, came to dominate ancient Greece
 
@@ -238,7 +238,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[57:18](h
 </div>
 
 
-**[Genesis 25:24-26](/bible/genesis/25#v24)**  *[[59:13](https://www.youtube.com/watch?v=56guZLeWU-4&t=3553s)]*
+**[Genesis 25:24-26](/bible/genesis/25#v24)**  *[[59:10](https://www.youtube.com/watch?v=56guZLeWU-4&t=3550s)]*
 
 > <sup>[24](/bible/genesis/25#v24)</sup> And when her days to be delivered were fulfilled, behold, there were twins in her womb.
 >
@@ -251,7 +251,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[57:18](h
 
 <div class="reading">
 
-Reading from *The Rise of Christendom* by Edwin Johnson, published 1890, p. 208, as given in Biblical Events from Assyria to America, by the Bishop  *[[1:00:58](https://www.youtube.com/watch?v=56guZLeWU-4&t=3658s)]*
+Reading from *The Rise of Christendom* by Edwin Johnson, published 1890, p. 208, as given in Biblical Events from Assyria to America, by the Bishop  *[[1:01:30](https://www.youtube.com/watch?v=56guZLeWU-4&t=3690s)]*
 
 > King Philip was a descendant of Esau, son of Isaac.
 >
@@ -262,7 +262,7 @@ Reading from *The Rise of Christendom* by Edwin Johnson, published 1890, p. 208,
 </div>
 
 
-**[1 Maccabees 1:1-3](/bible/1-maccabees/1#v1)**  *[[1:02:55](https://www.youtube.com/watch?v=56guZLeWU-4&t=3775s)]*
+**[1 Maccabees 1:1-3](/bible/1-maccabees/1#v1)**  *[[1:02:52](https://www.youtube.com/watch?v=56guZLeWU-4&t=3772s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 
@@ -281,7 +281,7 @@ Reading from *The Rise of Christendom* by Edwin Johnson, published 1890, p. 208,
 
 <div class="reading">
 
-Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:07:27](https://www.youtube.com/watch?v=56guZLeWU-4&t=4047s)]*
+Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:07:56](https://www.youtube.com/watch?v=56guZLeWU-4&t=4076s)]*
 
 > The reason the Greeks ruled and conquered all the dark nations of the earth is because of the blessing the forefather Isaac gave him in Genesis chapter 27 verse 38 to 40.
 
@@ -303,7 +303,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:07:27]
 
 <div class="reading">
 
-Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:08:20](https://www.youtube.com/watch?v=56guZLeWU-4&t=4100s)]*
+Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:08:46](https://www.youtube.com/watch?v=56guZLeWU-4&t=4126s)]*
 
 > The Greeks were the beginning of white power, being united under Alexander.
 
@@ -330,14 +330,14 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:08:20]
 </div>
 
 
-**[Daniel 7:6](/bible/daniel/7#v6)**  *[[1:14:49](https://www.youtube.com/watch?v=56guZLeWU-4&t=4489s)]*
+**[Daniel 7:6](/bible/daniel/7#v6)**  *[[1:15:13](https://www.youtube.com/watch?v=56guZLeWU-4&t=4513s)]*
 
 > <sup>[6](/bible/daniel/7#v6)</sup> After this I beheld, and lo another, like a leopard, which had upon the back of it four wings of a fowl; the beast had also four heads; and dominion was given to it.
 
 - like a leopard, which had upon the back of it four wings of a fowl; the beast had also four heads: That's the Greeks. So the four heads is going into the four generals. It says Alexander divided his kingdom amongst the four generals. So giving you Bible reference to explain the scripture.
 
 
-**[Daniel 8:8-9](/bible/daniel/8#v8)**  *[[1:15:40](https://www.youtube.com/watch?v=56guZLeWU-4&t=4540s)]*
+**[Daniel 8:8-9](/bible/daniel/8#v8)**  *[[1:16:08](https://www.youtube.com/watch?v=56guZLeWU-4&t=4568s)]*
 
 > <sup>[8](/bible/daniel/8#v8)</sup> Therefore the he goat waxed very great: and when he was strong, the great horn was broken; and for it came up four notable ones toward the four winds of heaven.
 
@@ -354,7 +354,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:08:20]
 
 <div class="reading">
 
-Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27](https://www.youtube.com/watch?v=56guZLeWU-4&t=4647s)]*
+Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:42](https://www.youtube.com/watch?v=56guZLeWU-4&t=4662s)]*
 
 > Alexander the Great's generals argue over division of his empire. Ptolemy I Soter takes Egypt and rules as satrap, governor, in Egypt to 285. Cassander rules Macedonia and parts of southern Greece. Seleucus takes Syria, Babylonia, Persia, and Asia Minor.
 
@@ -363,7 +363,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27]
 </div>
 
 
-**[Matthew 15:21-23](/bible/matthew/15#v21)**  *[[1:19:26](https://www.youtube.com/watch?v=56guZLeWU-4&t=4766s)]*
+**[Matthew 15:21-23](/bible/matthew/15#v21)**  *[[1:19:51](https://www.youtube.com/watch?v=56guZLeWU-4&t=4791s)]*
 
 > <sup>[21](/bible/matthew/15#v21)</sup> Then Jesus went thence, and departed into the coasts of Tyre and Sidon.
 
@@ -386,7 +386,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27]
 
 *[[1:24:39](https://www.youtube.com/watch?v=56guZLeWU-4&t=5079s)]* **In The News: The woman pastor in the clip: "I look to this scripture not for Jesus's divinity, but for his humanity."** — She bugged out. So she said, basically she's saying Christ was evil. But let's get to the scripture. Remember it says was a woman from Canaan. Mark gave a more better account of it.
 
-**[Mark 7:24-28](/bible/mark/7#v24)**  *[[1:25:29](https://www.youtube.com/watch?v=56guZLeWU-4&t=5129s)]*
+**[Mark 7:24-28](/bible/mark/7#v24)**  *[[1:25:39](https://www.youtube.com/watch?v=56guZLeWU-4&t=5139s)]*
 
 > <sup>[24](/bible/mark/7#v24)</sup> And from thence he arose, and went into the borders of Tyre and Sidon, and entered into an house, and would have no man know it: but he could not be hid.
 
@@ -435,21 +435,21 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27]
 - and gathered unto him the whole band of soldiers: When he says dogs compassed me, who you talking about? Roman soldiers. So it's not just that woman is a dog, but her whole race, her whole people, Christ referred to them as dogs.
 
 
-**[Matthew 27:35](/bible/matthew/27#v35)**  *[[1:34:29](https://www.youtube.com/watch?v=56guZLeWU-4&t=5669s)]*
+**[Matthew 27:35](/bible/matthew/27#v35)**  *[[1:34:32](https://www.youtube.com/watch?v=56guZLeWU-4&t=5672s)]*
 
 > <sup>[35](/bible/matthew/27#v35)</sup> And they crucified him, and parted his garments, casting lots: that it might be fulfilled which was spoken by the prophet, They parted my garments among them, and upon my vesture did they cast lots.
 
 - And they crucified him, and parted his garments: They pierced his hand and his foot and they parted his garment. Who did this? Roman soldiers. White people, the Caucasian race,. So Christ referred to them as dogs. That's why Christ ignored that woman. He didn't want to heal her.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[1:35:31](https://www.youtube.com/watch?v=56guZLeWU-4&t=5731s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[1:35:38](https://www.youtube.com/watch?v=56guZLeWU-4&t=5738s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
 - But he answered and said, I am not sent but unto the lost sheep of the house of Israel: That's what he told the Edomite woman, that Greek woman. He said, I'm only sent to the lost sheep of the house of Israel. I ain't supposed to deal with you, a dog. So that proved everybody else that Christ was dealing with and healing was what? Israelites. So that's why this woman, she can't stand it. She like, I don't like that scripture right there, cuz that's plain.
 
 
-*[[1:36:24](https://www.youtube.com/watch?v=56guZLeWU-4&t=5784s)]* **The Bishop's book** — Now I'm going to show you all that the Israelites was people of color, because the Greeks was who? Caucasians,, so-called white people, cuz they not white, they red. When the Seleucid dynasty start ruling Syria, they came to make war with Israel. Antiochus rose up.
+*[[1:36:39](https://www.youtube.com/watch?v=56guZLeWU-4&t=5799s)]* **The Bishop's book** — Now I'm going to show you all that the Israelites was people of color, because the Greeks was who? Caucasians,, so-called white people, cuz they not white, they red. When the Seleucid dynasty start ruling Syria, they came to make war with Israel. Antiochus rose up.
 
 **[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:38:57](https://www.youtube.com/watch?v=56guZLeWU-4&t=5937s)]*
 
@@ -458,7 +458,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27]
 - And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images: So this prove who was the Greeks. Caucasians, people with no pigment in their skin. Now if the Israelites is the people who is in the land of Israel today, which is Caucasians,, why would they have to try to change the images of the people that's in the Bible? That's them covering the faces of the judges thereof. The reason why they had to do that is because the Israelites were people of color. So they tried to paint the Israelites as being them. When the Greeks came and was conquering us, they was also starting to whitewash history. They wasn't able to accomplish it in the time of the Greeks because we had Simon rose up, we had Judas Maccabeus, we had Mattathias, we had Jonathan. We had forefathers rose up and went and took the book of the law from them and fought them. Our forefathers was fighting with the so-called white man and they won because God was with them. It is because they were negroes. They were black people.
 
 
-**[1 Maccabees 13:1-9](/bible/1-maccabees/13#v1)**  *[[1:41:37](https://www.youtube.com/watch?v=56guZLeWU-4&t=6097s)]*
+**[1 Maccabees 13:1-9](/bible/1-maccabees/13#v1)**  *[[1:41:49](https://www.youtube.com/watch?v=56guZLeWU-4&t=6109s)]*
 
 > <sup>[1](/bible/1-maccabees/13#v1)</sup> Now when Simon heard that Tryphon had gathered together a great host to invade the land of Judea, and destroy it,
 
@@ -506,7 +506,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27]
 - Now when Tryphon knew that Simon was risen up instead of his brother Jonathan: Because they captured Jonathan. Jonathan was a prisoner of war here. But was Jonathan righteous? Yes, he was. He was being beaten and tortured. Even though you righteous, even though God is with you, the Lord going to allow you to go through things more times to try you. When you read Daniel, it says, Many shall be purified and be made white. So what Jonathan was going through was only to purify him and make him white.
 
 
-**[1 Maccabees 13:17-19](/bible/1-maccabees/13#v17)**  *[[1:50:55](https://www.youtube.com/watch?v=56guZLeWU-4&t=6655s)]*
+**[1 Maccabees 13:17-19](/bible/1-maccabees/13#v17)**  *[[1:51:26](https://www.youtube.com/watch?v=56guZLeWU-4&t=6686s)]*
 
 > <sup>[17](/bible/1-maccabees/13#v17)</sup> Hereupon Simon, albeit he perceived that they spake deceitfully unto him, yet sent he the money and the children, lest peradventure he should procure to himself great hatred of the people:
 
@@ -521,14 +521,14 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27]
 > <sup>[19](/bible/1-maccabees/13#v19)</sup> So he sent them the children and the hundred talents: howbeit Tryphon dissembled, neither would he let Jonathan go.
 
 
-**[1 Maccabees 13:23](/bible/1-maccabees/13#v23)**  *[[1:53:30](https://www.youtube.com/watch?v=56guZLeWU-4&t=6810s)]*
+**[1 Maccabees 13:23](/bible/1-maccabees/13#v23)**  *[[1:53:53](https://www.youtube.com/watch?v=56guZLeWU-4&t=6833s)]*
 
 > <sup>[23](/bible/1-maccabees/13#v23)</sup> And when he came near to Bascama, he slew Jonathan, who was buried there.
 
 - he slew Jonathan, who was buried there: So he still killed Jonathan. So Jonathan died, but he was a righteous man and he died for his people.
 
 
-**[1 Maccabees 13:28-30](/bible/1-maccabees/13#v28)**  *[[1:53:30](https://www.youtube.com/watch?v=56guZLeWU-4&t=6810s)]*
+**[1 Maccabees 13:28-30](/bible/1-maccabees/13#v28)**  *[[1:54:51](https://www.youtube.com/watch?v=56guZLeWU-4&t=6891s)]*
 
 > <sup>[28](/bible/1-maccabees/13#v28)</sup> Moreover he set up seven pyramids, one against another, for his father, and his mother, and his four brethren.
 
@@ -558,7 +558,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop  *[[1:17:27]
 
 <div class="reading">
 
-Reading from Biblical Events from Assyria to America, by the Bishop, p. 78  *[[1:59:38](https://www.youtube.com/watch?v=56guZLeWU-4&t=7178s)]*
+Reading from Biblical Events from Assyria to America, by the Bishop, p. 78  *[[2:00:24](https://www.youtube.com/watch?v=56guZLeWU-4&t=7224s)]*
 
 > The new heroes, Mattathias and his sons. Northwest of Jerusalem was the little town of Modin. Among the most devoted Jews were the Hasmoneans
 
@@ -571,7 +571,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 78  *[[1
 </div>
 
 
-**[1 Maccabees 13:49-53](/bible/1-maccabees/13#v49)**  *[[2:03:36](https://www.youtube.com/watch?v=56guZLeWU-4&t=7416s)]*
+**[1 Maccabees 13:49-53](/bible/1-maccabees/13#v49)**  *[[2:03:42](https://www.youtube.com/watch?v=56guZLeWU-4&t=7422s)]*
 
 > <sup>[49](/bible/1-maccabees/13#v49)</sup> They also of the tower in Jerusalem were kept so strait, that they could neither come forth, nor go into the country, nor buy, nor sell: wherefore they were in great distress for want of victuals, and a great number of them perished through famine.
 
@@ -598,7 +598,7 @@ Reading from Biblical Events from Assyria to America, by the Bishop, p. 78  *[[1
 
 ## In Closing
 
-*[[2:09:31](https://www.youtube.com/watch?v=56guZLeWU-4&t=7771s)]* As I said, it's going to help you brothers a lot to understand history. So you all make sure you all got it. So with that, brothers and sisters, have a blessed feast.
+*[[2:09:28](https://www.youtube.com/watch?v=56guZLeWU-4&t=7768s)]* As I said, it's going to help you brothers a lot to understand history. So you all make sure you all got it. So with that, brothers and sisters, have a blessed feast.
 
 ---
 

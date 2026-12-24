@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 
 ## Introduction
 
-*[[11:13](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=673s)]* Mothers, daughters of Israel, we say shalom, shalom, shalom Israel. Happy Sabbath. I'm gonna be holding down class of Bishop today. All praise to the Most High. Now, the topic I'm going to touch on today is the seven last plagues of God. That's what I'm going to touch on. Now, as you all could see what's been going on this last year with the virus and also with the vaccine. Listen, when I use that, I got to use another word for vaccine. I can't use that word. So when I say mosquito bite, know what I'm talking about. Because yo, they take your videos down for everything, man. The reason why I'm touching on this topic is because a lot of brothers and sisters been reaching out. A lot of you all is scared of what you all see coming on the earth. A lot of you all is being forced to take the mosquito bite. You all got to pay attention, man. You can't be in la la land.
+*[[11:52](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=712s)]* Mothers, daughters of Israel, we say shalom, shalom, shalom Israel. Happy Sabbath. I'm gonna be holding down class of Bishop today. All praise to the Most High. Now, the topic I'm going to touch on today is the seven last plagues of God. That's what I'm going to touch on. Now, as you all could see what's been going on this last year with the virus and also with the vaccine. Listen, when I use that, I got to use another word for vaccine. I can't use that word. So when I say mosquito bite, know what I'm talking about. Because yo, they take your videos down for everything, man. The reason why I'm touching on this topic is because a lot of brothers and sisters been reaching out. A lot of you all is scared of what you all see coming on the earth. A lot of you all is being forced to take the mosquito bite. You all got to pay attention, man. You can't be in la la land.
 
 ## Scriptures Opened
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[14:30](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=870s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[14:42](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=882s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - the things that are not yet done: Now when we see all these things taking place on the earth, you see the plague, you see people being forced to get the mosquito bite, all these things you see taking place on the earth, the prophet saw it. The Most High showed it to the prophets. This is what Daniel talk about.
 
 
-**[Amos 3:7](/bible/amos/3#v7)**  *[[15:27](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=927s)]*
+**[Amos 3:7](/bible/amos/3#v7)**  *[[16:30](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=990s)]*
 
 > <sup>[7](/bible/amos/3#v7)</sup> Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - revealeth his secret unto his servants the prophets: That's who the Lord revealed his secrets to, to the servants the prophets. Everybody cannot understand what this Bible is talking about. But guess who is going to understand? The servants, the God servants, the prophets. And that's who you all are. That's who we are.
 
 
-**[Luke 8:10](/bible/luke/8#v10)**  *[[17:21](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1041s)]*
+**[Luke 8:10](/bible/luke/8#v10)**  *[[17:30](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1050s)]*
 
 > <sup>[10](/bible/luke/8#v10)</sup> And he said, Unto you it is given to know the mysteries of the kingdom of God: but to others in parables; that seeing they might not see, and hearing they might not understand.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - that seeing they might not see: Don't matter how much you try to tell them that we are the Israelite, Christ is black, they can't understand. They ain't hearing that. But the servants of God gonna hear, gonna understand.
 
 
-**[Daniel 12:10](/bible/daniel/12#v10)**  *[[18:17](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1097s)]*
+**[Daniel 12:10](/bible/daniel/12#v10)**  *[[19:11](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1151s)]*
 
 > <sup>[10](/bible/daniel/12#v10)</sup> Many shall be purified, and made white, and tried; but the wicked shall do wickedly: and none of the wicked shall understand; but the wise shall understand.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - but the wise shall understand: We gonna understand when we see these things happening on the earth, when we see people dropping dead from the mosquito bite, when we see people dropping dead from the plague, when we see these storms, these floods, these wildfires, when we see these wars. The wise shall understand. We understand what time we're living in. We understand that Christ soon to return. That's what we understand.
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[21:03](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1263s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[21:52](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1312s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
@@ -78,9 +78,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
     When they see Christ invading this earth with his troops, they gonna be amazed at the strangeness of our salvation. It's strange because they ain't expecting a black man to come out of the sky with what they call UFOs, but the Bible call it chariots, to deliver those negroes that you see on the corner every day talking about repent, the kingdom of heaven is at hand.
 
 
-*[[27:16](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1636s)]* Now let me tell you all, the prophets, they saw America. John the Revelator, he saw America and he saw America being destroyed. America had different names in the Bible. America is called Mystery Babylon the Great. America is called the abomination of the earth, the eighth head. America is also referred to as the great city. The mother of harlot.
+*[[27:30](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1650s)]* Now let me tell you all, the prophets, they saw America. John the Revelator, he saw America and he saw America being destroyed. America had different names in the Bible. America is called Mystery Babylon the Great. America is called the abomination of the earth, the eighth head. America is also referred to as the great city. The mother of harlot.
 
-**[Daniel 12:4](/bible/daniel/12#v4)**  *[[29:05](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1745s)]*
+**[Daniel 12:4](/bible/daniel/12#v4)**  *[[29:54](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1794s)]*
 
 > <sup>[4](/bible/daniel/12#v4)</sup> But thou, O Daniel, shut up the words, and seal the book, even to the time of the end: many shall run to and fro, and knowledge shall be increased.
 
@@ -91,14 +91,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - knowledge shall be increased: And the knowledge that shall increase, is it the knowledge of the Bible? No, because the Bible is seal. So the knowledge that will increase is Esau knowledge. Ever since Daniel time, Esau knowledge have been increased. Their science is increased, through science and technology. I could call somebody and I could talk to them right now on my phone, face to face. That's the knowledge that have increased.
 
 
-**[Revelation 11:18](/bible/revelation/11#v18)**  *[[31:52](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1912s)]*
+**[Revelation 11:18](/bible/revelation/11#v18)**  *[[32:56](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=1976s)]*
 
 > <sup>[18](/bible/revelation/11#v18)</sup> And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.
 
 - shouldest destroy them which destroy the earth: So the Lord is going to destroy them that destroyed the earth. Now let me tell you all, Esau is destroying the earth with his knowledge, with his technology. The convenience that you all got with these cars that you'll be driving to work, that you even drive to came to class today, these things, they use gas. Gas come from oil. Oil is like the blood of the earth, and Esau is pumping that out. These is the things that is destroying the earth. The knowledge that Esau is using is the knowledge from Satan.
 
 
-**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[34:49](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2089s)]*
+**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[35:33](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2133s)]*
 
 > <sup>[39](/bible/2-esdras/11#v39)</sup> Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them?
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - that the end of their times might come through them: That's saying that I'm going to leave you to destroy yourself. How? Esau is creating all these technologies. They created what? The nuclear bomb, the atom bomb. They are going to use it on each other. The earth is crying out right now, brothers and sisters, because the earth is living.
 
 
-**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[37:49](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2269s)]*
+**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[39:06](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2346s)]*
 
 > <sup>[16](/bible/isaiah/54#v16)</sup> Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - I have created the waster to destroy: What is the waster? The waster is the nuclear bomb. When that drop, millions and millions of people won't drop dead. So understand that when the Bible says that his end shall come through him, they're going to use these bombs on each other. It's going to happen in World War Three. Later on I'm going to touch on the seven last plagues of God.
 
 
-**[Matthew 24:22](/bible/matthew/24#v22)**  *[[40:53](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2453s)]*
+**[Matthew 24:22](/bible/matthew/24#v22)**  *[[41:37](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2497s)]*
 
 > <sup>[22](/bible/matthew/24#v22)</sup> And except those days should be shortened, there should no flesh be saved: but for the elect’s sake those days shall be shortened.
 
@@ -129,9 +129,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 
 *[[44:31](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2671s)]* **In The News: A news report on man-made global warming and the wildfires in Turkey: "Our world is burning."** — As I said, the mosquito bite, the plague, everything ties into this right here. Guess what? The higher ups, they understand what's going on. The earth is being destroyed. Esau is destroying the earth.
 
-*[[49:06](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2946s)]* **In The News: The same report: "Heat waves and heavy rains are affecting more than ninety percent of the world's regions."** — That's why you all see in Mexico there was a flood, in China there was a flood, in New York there was a flood, in New Orleans it was flooded. This is why these things is happening, man. You all think things is bad? It's about to get worse.
+*[[49:04](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=2944s)]* **In The News: The same report: "Heat waves and heavy rains are affecting more than ninety percent of the world's regions."** — That's why you all see in Mexico there was a flood, in China there was a flood, in New York there was a flood, in New Orleans it was flooded. This is why these things is happening, man. You all think things is bad? It's about to get worse.
 
-**[Wisdom of Solomon 16:16-17](/bible/wisdom-of-solomon/16#v16)**  *[[52:32](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3152s)]*
+**[Wisdom of Solomon 16:16-17](/bible/wisdom-of-solomon/16#v16)**  *[[52:46](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3166s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/16#v16)</sup> For the ungodly, that denied to know thee, were scourged by the strength of thine arm: with strange rains, hails, and showers, were they persecuted, that they could not avoid, and through fire were they consumed.
 
@@ -142,21 +142,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 - the world fighteth for the righteous: So when you see these storms and these floods and these fire that's taking place all over the earth, the Bible says the world is fighting for the righteous.
 
 
-**[Romans 8:22](/bible/romans/8#v22)**  *[[53:23](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3203s)]*
+**[Romans 8:22](/bible/romans/8#v22)**  *[[54:28](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3268s)]*
 
 > <sup>[22](/bible/romans/8#v22)</sup> For we know that the whole creation groaneth and travaileth in pain together until now.
 
 - the whole creation groaneth and travaileth in pain together until now: The whole creation, meaning the whole planet earth, it's groaning. That's what you all see happening with these floods, with these fires. The earth is in pain, it's crying out. Till this day the earth is in pain.
 
 
-**[Romans 8:19](/bible/romans/8#v19)**  *[[54:23](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3263s)]*
+**[Romans 8:19](/bible/romans/8#v19)**  *[[55:12](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3312s)]*
 
 > <sup>[19](/bible/romans/8#v19)</sup> For the earnest expectation of the creature waiteth for the manifestation of the sons of God.
 
 - waiteth for the manifestation of the sons of God: So this earth is waiting for the manifestation of the sons of God. Because guess what, this earth was created for who? It was created for Israel. The scripture said that we are the salt of the earth. So all these floods, all these fires, is the earth crying out for the manifestation of the sons of God to return back into rulership of this earth. Because when the sons of God return back to rule in this earth, none of that gonna be happening. Esau technology is the left-hand side. Satan gave him that power.
 
 
-**[Ecclesiastes 1:7](/bible/ecclesiastes/1#v7)**  *[[58:04](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3484s)]*
+**[Ecclesiastes 1:7](/bible/ecclesiastes/1#v7)**  *[[58:23](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=3503s)]*
 
 > <sup>[7](/bible/ecclesiastes/1#v7)</sup> All the rivers run into the sea; yet the sea is not full; unto the place from whence the rivers come, thither they return again.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "prayer", "sabba
 
 <div class="reading">
 
-Reading from On-screen definition of gain of function research  *[[1:09:48](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4188s)]*
+Reading from On-screen definition of gain of function research  *[[1:10:54](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4254s)]*
 
 > Gain of function research, GoF research or GoFR, is medical research that genetically alters an organism in a way that may enhance the biological functions of gene products. This may include an altered pathogenesis, transmissibility or host range, the types of hosts that a microorganism can affect.
 
@@ -182,13 +182,13 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 </div>
 
 
-*[[1:11:22](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4282s)]* Now if you all don't know, HIV AIDS came from where? Monkeys. It's a virus that's found in monkeys. They did gain of function research on that virus and they make it transmittable through sex, to blood, bodily fluid. So AIDS is one point of gain of function. Anthrax, gain of function. Ebola, gain of function. The SARS. All these animal viruses that you see that our people is dropping dead from today, they are all gain of function, and they came to zoonosis.
+*[[1:12:16](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4336s)]* Now if you all don't know, HIV AIDS came from where? Monkeys. It's a virus that's found in monkeys. They did gain of function research on that virus and they make it transmittable through sex, to blood, bodily fluid. So AIDS is one point of gain of function. Anthrax, gain of function. Ebola, gain of function. The SARS. All these animal viruses that you see that our people is dropping dead from today, they are all gain of function, and they came to zoonosis.
 
 *[[1:15:08](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4508s)]* **In The News: The senator, at a hearing: "Dr. Fauci, knowing that it is a crime to lie to Congress, do you wish to retract your statement of May 11 where you claimed that the NIH never funded gain of function research in Wuhan?"** — Gain of function is when you take viruses and make it transmittable to humans. What viruses? Animal viruses. Zoonosis. That's what gain of function is, and there is record proving that that's what he was doing. Because if you go back, I think it's in 07, I think Obama made gain of function illegal in America. So what America did, they send the viruses to different countries to get developed, and they're doing it secretly.
 
 *[[1:18:25](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4705s)]* **In The News: Dr. Fauci, at the hearing: "I have never lied before the Congress and I do not retract that statement."** — The senator, you know, he know that, because he used to be a doctor. Yo, Esau be telling on themselves. You telling me nobody's arrested for that? You telling me nobody going to jail? You telling me nobody's being held accountable for all those millions of people that they say died from that virus?
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:21:35](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4895s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:22:07](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=4927s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -205,7 +205,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - with the beasts of the earth: So is beasts, monkeys and animals going around killing people? No. What the prophet saw, he saw them experimenting with animals and millions of people dropping dead. Even that plague was genetically engineered to attack us, to be transmittable to humans.
 
 
-**[Habakkuk 2:5](/bible/habakkuk/2#v5)**  *[[1:25:03](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5103s)]*
+**[Habakkuk 2:5](/bible/habakkuk/2#v5)**  *[[1:25:36](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5136s)]*
 
 > <sup>[5](/bible/habakkuk/2#v5)</sup> Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:
 
@@ -216,7 +216,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - gathereth unto him all nations: This is letting you know it's talking about America, who gathered to themselves all nations. What is this place called? The great melting pot.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[1:30:25](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5425s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[1:31:18](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5478s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -225,9 +225,9 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - He gonna try his best to take us out. A lot of evil stuff gonna take place on this earth.
 
 
-*[[1:35:11](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5711s)]* Now let me show you all some. As I said, what you see taking place all over the world, all governments on the earth is in agreeance with it, and any government that is not in agreeance with that mosquito bite is eliminated. Esau said, listen, we are destroying the earth, we need to reduce the earth population. All you leaders, you all fall in line. Many world leaders been assassinated because they rejected that mosquito bite.
+*[[1:35:31](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5731s)]* Now let me show you all some. As I said, what you see taking place all over the world, all governments on the earth is in agreeance with it, and any government that is not in agreeance with that mosquito bite is eliminated. Esau said, listen, we are destroying the earth, we need to reduce the earth population. All you leaders, you all fall in line. Many world leaders been assassinated because they rejected that mosquito bite.
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:36:55](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5815s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:37:31](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=5851s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -238,7 +238,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - spiritual wickedness in high places: That's going into governments, world governments. And these people that's in these high places, they got demons working with them, telling them what to do. That's what we fighting, man.
 
 
-**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[1:44:27](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6267s)]*
+**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[1:44:32](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6272s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/10#v5)</sup> Moreover, the nations in their wicked conspiracy being confounded, she found out the righteous, and preserved him blameless unto God, and kept him strong against his tender compassion toward his son.
 
@@ -247,7 +247,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - being confounded: The scriptures said they're gonna be confounded.
 
 
-**[Job 5:12](/bible/job/5#v12)**  *[[1:46:44](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6404s)]*
+**[Job 5:12](/bible/job/5#v12)**  *[[1:47:14](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6434s)]*
 
 > <sup>[12](/bible/job/5#v12)</sup> He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.
 
@@ -256,7 +256,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - their hands cannot perform their enterprise: The things they gonna put their hand to do, to perform their enterprises, whatever evil they're planning to do on this earth, the Lord says, yo, the hand is not going to be able to perform it, because I'm going to bring it to nothing. So whether they trying to give us that mosquito bite to make us sterile, we can't have kids, or whether they trying to wipe us out, listen, God says it's not gonna work.
 
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:48:32](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6512s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:49:04](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6544s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -269,7 +269,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - that the name of Israel may be no more in remembrance: You know what this is called? This is called genocide. The crafty counsel that they also took is that they wanted to wipe us off the face of the earth, and they tried it many times in history. They try that many time and they fail.
 
 
-**[Esther 3:9](/bible/esther/3#v9)**  *[[1:50:22](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6622s)]*
+**[Esther 3:9](/bible/esther/3#v9)**  *[[1:51:12](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6672s)]*
 
 > <sup>[9](/bible/esther/3#v9)</sup> If it please the king, let it be written that they may be destroyed: and I will pay ten thousand talents of silver to the hands of those that have the charge of the business, to bring it into the king’s treasuries.
 
@@ -278,7 +278,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - ten thousand talents of silver: So this is what was done under the Persians and the Medes, and the Lord rose up Mordecai and Queen Esther to save us. That's why we celebrate Purim. They're trying to wipe us out, because they understand once we start keeping these laws, what they call strange laws, listen, the end gonna come.
 
 
-**[Revelation 15:1](/bible/revelation/15#v1)**  *[[1:53:04](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6784s)]*
+**[Revelation 15:1](/bible/revelation/15#v1)**  *[[1:53:05](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6785s)]*
 
 > <sup>[1](/bible/revelation/15#v1)</sup> And I saw another sign in heaven, great and marvellous, seven angels having the seven last plagues; for in them is filled up the wrath of God.
 
@@ -287,9 +287,9 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - in them is filled up the wrath of God: And it says in these seven last plagues is filled up the wrath of God.
 
 
-*[[1:54:10](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6850s)]* **The seven last plagues** — Now, Bishop touched on this already. I really want to focus on the first plague. The first plague is genetically engineered virus, or zoonosis, plagues, sicknesses. The second plague is war on the ocean. Some of these plagues took place already. When you go back in history, you all remember Pearl Harbor, how much people died. The third plague is biological and nuclear weapon being used to poison the water supply, and the fishes and men. That have not happened as yet. That's gonna take place soon. And then you got the fourth plague, which is weapons, and that weapons goes into fire, goes into bombs and ballistic missiles. The fifth plague is civil uprising and unrest in America, what you all see happened these last couple years: what you all see happened with Trayvon Martin, what you all see happened with the Capitol Hill riot. The sixth plague is the preparation for World War Three. And the seventh plague is World War Three and the destruction of America.
+*[[1:54:09](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=6849s)]* **The seven last plagues** — Now, Bishop touched on this already. I really want to focus on the first plague. The first plague is genetically engineered virus, or zoonosis, plagues, sicknesses. The second plague is war on the ocean. Some of these plagues took place already. When you go back in history, you all remember Pearl Harbor, how much people died. The third plague is biological and nuclear weapon being used to poison the water supply, and the fishes and men. That have not happened as yet. That's gonna take place soon. And then you got the fourth plague, which is weapons, and that weapons goes into fire, goes into bombs and ballistic missiles. The fifth plague is civil uprising and unrest in America, what you all see happened these last couple years: what you all see happened with Trayvon Martin, what you all see happened with the Capitol Hill riot. The sixth plague is the preparation for World War Three. And the seventh plague is World War Three and the destruction of America.
 
-**[Revelation 16:2](/bible/revelation/16#v2)**  *[[1:57:03](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7023s)]*
+**[Revelation 16:2](/bible/revelation/16#v2)**  *[[1:56:59](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7019s)]*
 
 > <sup>[2](/bible/revelation/16#v2)</sup> And the first went, and poured out his vial upon the earth; and there fell a noisome and grievous sore upon the men which had the mark of the beast, and upon them which worshipped his image.
 
@@ -300,21 +300,21 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 - upon them which worshipped his image: So it says this noisome and grievous sore, which is going into diseases, it's going to fall on them that worship the beast and his image. We're dealing with those sicknesses, like the mosquito bite and the plague that's on the earth right now, the rona.
 
 
-**[Revelation 16:3](/bible/revelation/16#v3)**  *[[1:58:41](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7121s)]*
+**[Revelation 16:3](/bible/revelation/16#v3)**  *[[1:58:56](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7136s)]*
 
 > <sup>[3](/bible/revelation/16#v3)</sup> And the second angel poured out his vial upon the sea; and it became as the blood of a dead man: and every living soul died in the sea.
 
 - every living soul died in the sea: As I said, this is talking about war in the sea, war in the oceans.
 
 
-**[Revelation 16:6](/bible/revelation/16#v6)**  *[[1:59:27](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7167s)]*
+**[Revelation 16:6](/bible/revelation/16#v6)**  *[[1:59:25](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7165s)]*
 
 > <sup>[6](/bible/revelation/16#v6)</sup> For they have shed the blood of saints and prophets, and thou hast given them blood to drink; for they are worthy.
 
 - thou hast given them blood to drink: When he says he giving them blood to drink, meaning poisoned water. It's talking about Wormwood, that star that came down and hit the waters. It meaning you gave them poison to drink.
 
 
-**[Revelation 16:8](/bible/revelation/16#v8)**  *[[2:00:12](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7212s)]*
+**[Revelation 16:8](/bible/revelation/16#v8)**  *[[2:00:14](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7214s)]*
 
 > <sup>[8](/bible/revelation/16#v8)</sup> And the fourth angel poured out his vial upon the sun; and power was given unto him to scorch men with fire.
 
@@ -338,7 +338,7 @@ Reading from On-screen definition of gain of function research  *[[1:09:48](http
 
 <div class="reading">
 
-Reading from An article, *River Euphrates in Syria drying up, local populace affected*, published the 5th of September 2021  *[[2:07:21](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7641s)]*
+Reading from An article, *River Euphrates in Syria drying up, local populace affected*, published the 5th of September 2021  *[[2:08:09](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7689s)]*
 
 > River Euphrates in Syria drying up, local populace affected.
 
@@ -349,7 +349,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 
 *[[2:08:19](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7699s)]* **In The News: A news video on the Euphrates receding in Syria, leaving local farmers without water to drink and five million Syrians with power cuts** — Prophecy is being fulfilled, man. Now this is the sixth plague, but the sixth plague is not just this alone. Is other things fall behind it, because millions of people depend on the Euphrates for water, for their crops and so forth.
 
-**[Revelation 16:13-14](/bible/revelation/16#v13)**  *[[2:10:53](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7853s)]*
+**[Revelation 16:13-14](/bible/revelation/16#v13)**  *[[2:11:03](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7863s)]*
 
 > <sup>[13](/bible/revelation/16#v13)</sup> And I saw three unclean spirits like frogs come out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet.
 
@@ -360,7 +360,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - to gather them to the battle of that great day: So the sixth plague is these wars that you see taking place. It's all these things: the Iraq war, the Afghan war. All of these things that you see taking place in what they call the Middle East is preparing for World War Three.
 
 
-**[Revelation 16:17-19](/bible/revelation/16#v17)**  *[[2:12:30](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7950s)]*
+**[Revelation 16:17-19](/bible/revelation/16#v17)**  *[[2:13:16](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=7996s)]*
 
 > <sup>[17](/bible/revelation/16#v17)</sup> And the seventh angel poured out his vial into the air; and there came a great voice out of the temple of heaven, from the throne, saying, It is done.
 
@@ -379,7 +379,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - great Babylon came in remembrance before God: This place gonna be burned with fire by the European nation.
 
 
-**[Revelation 16:2](/bible/revelation/16#v2)**  *[[2:15:58](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8158s)]*
+**[Revelation 16:2](/bible/revelation/16#v2)**  *[[2:16:24](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8184s)]*
 
 > <sup>[2](/bible/revelation/16#v2)</sup> And the first went, and poured out his vial upon the earth; and there fell a noisome and grievous sore upon the men which had the mark of the beast, and upon them which worshipped his image.
 
@@ -388,7 +388,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - upon them which worshipped his image: All these plagues you read about that's coming on the earth, the wrath of God, they go and destroy you if you worship the beast and his image.
 
 
-**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[2:17:34](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8254s)]*
+**[Revelation 14:9-10](/bible/revelation/14#v9)**  *[[2:17:39](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8259s)]*
 
 > <sup>[9](/bible/revelation/14#v9)</sup> And the third angel followed them, saying with a loud voice, If any man worship the beast and his image, and receive his mark in his forehead, or in his hand,
 
@@ -399,7 +399,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - The same shall drink of the wine of the wrath of God: The wrath of God is them seven last plagues that's coming on the earth. You go and drink of them if you worship the beast and his image and you have his mark in your forehead, meaning you believe in the lies that's being pushed on the earth. You believe it's okay for a man to sleep with a man.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:20:08](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8408s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:20:18](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8418s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -410,9 +410,9 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - receive not of her plagues: What is her plagues? Her plagues is the last seven plagues of God that is sent forth on this earth. Her plagues is these sicknesses, these viruses. The Most High says, come out from amongst her and be you separate, that you receive not of her plagues.
 
 
-*[[2:20:53](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8453s)]* Now some of you all might say, but wait, we had 10 people died in IUIC. They had chronic illnesses and so forth, and they died from the plague. So what happened, Deacon? Does the Bible contradict itself? I'm going to show you all some heavy. Some people say the mark of the beast is that vaccine. Some of you all got bitten by the mosquito and thinking that's the mark of the beast. Now let's see.
+*[[2:21:27](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8487s)]* Now some of you all might say, but wait, we had 10 people died in IUIC. They had chronic illnesses and so forth, and they died from the plague. So what happened, Deacon? Does the Bible contradict itself? I'm going to show you all some heavy. Some people say the mark of the beast is that vaccine. Some of you all got bitten by the mosquito and thinking that's the mark of the beast. Now let's see.
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:23:33](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8613s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:23:47](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8627s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -423,7 +423,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - receive not of her plagues: Because if you worship the white image of Christ and you follow his democracy and all of that, you go and receive of the plagues that's coming on the earth, the last seven plagues of God.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:27:21](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8841s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:27:55](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8875s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -434,9 +434,9 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - that man of sin be revealed: The man of sin is America, and the EU and his European allies, which is the beast. That's the man of sin. The man of sin must be revealed. So when it says the mark of the beast, it's talking about the man of sin, and that man of sin is a so-called white man. That's who the man of sin is.
 
 
-*[[2:28:33](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8913s)]* So the point, as I said, is that these plagues that's coming, it don't supposed to hurt the Israelites that's keeping the commandments in the faith of Christ. So the key thing for these plagues not to touch us is that we got to come out of her. Some of us get touched, and it's not gonna be to condemn the person that get touched, but it's to shake you brothers and sisters up, for you to get your crap together.
+*[[2:29:13](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=8953s)]* So the point, as I said, is that these plagues that's coming, it don't supposed to hurt the Israelites that's keeping the commandments in the faith of Christ. So the key thing for these plagues not to touch us is that we got to come out of her. Some of us get touched, and it's not gonna be to condemn the person that get touched, but it's to shake you brothers and sisters up, for you to get your crap together.
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[2:32:23](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9143s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[2:33:30](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9210s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -451,7 +451,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - But God says that this place will pollute you. That's why some of us, the Lord take us away.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:37:02](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9422s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:37:25](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9445s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -462,7 +462,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - in their affliction they will seek me early: In our affliction, when people start dropping dead and we see how serious things is, we gonna understand this place is not our rest. That's the time we gonna start seeking after the Lord. We comfortable how he is right now, but guess what, the Most High gonna bring us to that level, and when we meet that level, that's when these sicknesses not gonna touch us.
 
 
-**[Exodus 3:9](/bible/exodus/3#v9)**  *[[2:38:42](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9522s)]*
+**[Exodus 3:9](/bible/exodus/3#v9)**  *[[2:39:22](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9562s)]*
 
 > <sup>[9](/bible/exodus/3#v9)</sup> Now therefore, behold, the cry of the children of Israel is come unto me: and I have also seen the oppression wherewith the Egyptians oppress them.
 
@@ -471,7 +471,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - I have also seen the oppression: And the Lord see the oppression, the things that we go into, the affliction.
 
 
-**[Luke 21:36](/bible/luke/21#v36)**  *[[2:41:04](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9664s)]*
+**[Luke 21:36](/bible/luke/21#v36)**  *[[2:41:36](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=9696s)]*
 
 > <sup>[36](/bible/luke/21#v36)</sup> Watch ye therefore, and pray always, that ye may be accounted worthy to escape all these things that shall come to pass, and to stand before the Son of man.
 
@@ -484,7 +484,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - to stand before the Son of man: And we going to stand before Christ.
 
 
-**[Luke 18:1](/bible/luke/18#v1)**  *[[2:47:57](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10077s)]*
+**[Luke 18:1](/bible/luke/18#v1)**  *[[2:48:42](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10122s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 
@@ -493,7 +493,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - and not to faint: Don't stop praying.
 
 
-**[Luke 18:7](/bible/luke/18#v7)**  *[[2:48:56](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10136s)]*
+**[Luke 18:7](/bible/luke/18#v7)**  *[[2:49:33](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10173s)]*
 
 > <sup>[7](/bible/luke/18#v7)</sup> And shall not God avenge his own elect, which cry day and night unto him, though he bear long with them?
 
@@ -502,21 +502,21 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - which cry day and night unto him: Do we cry day and night unto the Lord as yet? I don't think that's happening in us yet.
 
 
-**[Revelation 8:3](/bible/revelation/8#v3)**  *[[2:49:49](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10189s)]*
+**[Revelation 8:3](/bible/revelation/8#v3)**  *[[2:50:53](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10253s)]*
 
 > <sup>[3](/bible/revelation/8#v3)</sup> And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne.
 
 - the prayers of all saints: So the prayers of the saints, meaning the prayers of all of us.
 
 
-**[Revelation 8:5](/bible/revelation/8#v5)**  *[[2:50:42](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10242s)]*
+**[Revelation 8:5](/bible/revelation/8#v5)**  *[[2:51:24](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10284s)]*
 
 > <sup>[5](/bible/revelation/8#v5)</sup> And the angel took the censer, and filled it with fire of the altar, and cast it into the earth: and there were voices, and thunderings, and lightnings, and an earthquake.
 
 - cast it into the earth: So the angel took all the prayers of the saints and cast it into the earth. What is that going into? That's going into our prayers being answered. So when we start praying and keep nagging him and so forth, and we praying often and crying out to the Lord, he's going to answer our prayers. That's why you see brothers and sisters dying. But once we get to that point where we crying out to the Lord, where we praying, and the affliction hit us and we crying out to him, he's going to answer our prayers.
 
 
-**[Matthew 6:13](/bible/matthew/6#v13)**  *[[2:53:14](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10394s)]*
+**[Matthew 6:13](/bible/matthew/6#v13)**  *[[2:55:08](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10508s)]*
 
 > <sup>[13](/bible/matthew/6#v13)</sup> And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.
 
@@ -525,7 +525,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - deliver us from evil: So when we pray, do you pray to God and ask him to protect you from the mosquito bite, to protect you from the rona, to protect you from these evil that is coming on the earth? Are you praying for a new car and a new house?
 
 
-**[Psalms 91:1-2](/bible/psalms/91#v1)**  *[[2:54:54](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10494s)]*
+**[Psalms 91:1-2](/bible/psalms/91#v1)**  *[[2:55:55](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10555s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 
@@ -538,7 +538,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - He is my refuge and my fortress: So God is our refuge. He's the one we got to trust in. But a lot of you brothers and sisters, you want to trust in yourself. You don't want to trust in God.
 
 
-**[Amos 5:18-19](/bible/amos/5#v18)**  *[[2:57:34](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10654s)]*
+**[Amos 5:18-19](/bible/amos/5#v18)**  *[[2:57:20](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10640s)]*
 
 > <sup>[18](/bible/amos/5#v18)</sup> Woe unto you that desire the day of the Lord! to what end is it for you? the day of the Lord is darkness, and not light.
 
@@ -551,7 +551,7 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - As if a man did flee from a lion: You know what, let me go to Africa, I will escape in Africa. Let me go to the Caribbean islands. Let me go to Trinidad, I'll escape over there. Ain't nothing gonna happen to me over there.
 
 
-**[Psalms 91:3-7](/bible/psalms/91#v3)**  *[[3:00:39](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10839s)]*
+**[Psalms 91:3-7](/bible/psalms/91#v3)**  *[[3:01:10](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=10870s)]*
 
 > <sup>[3](/bible/psalms/91#v3)</sup> Surely he shall deliver thee from the snare of the fowler, and from the noisome pestilence.
 
@@ -590,11 +590,11 @@ Reading from An article, *River Euphrates in Syria drying up, local populace aff
 - The seven last plagues of God, the Bible says it's not gonna come near us. Because we come out of her. We come out of all of sins of America, and the Lord is gonna be protecting us. That ain't saying bad things ain't going to happen to us. It's just saying them seven last plagues that's purposely sent to destroy Esau, it's not gonna hurt us. But some of us gonna die from regular sickness. Some of us gonna be killed, because the Bible does says some of us got to be killed. But those seven last plagues that is sent forth on the earth, that's geared towards the beast and everybody that got the mark of the beast, those plagues is not going to touch us, such as that virus that everybody's talking about right now. That's noisome.
 
 
-*[[3:11:16](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=11476s)]* So those of you all that took that thing and you're worrying if it's the mark of the beast, it's not the mark of the beast. Listen, do you trust in the Lord? The scripture said the Lord won't disappoint their device. Even though they create some to wipe us out, do you know we could do a two days fast and get it out of our system? That's why the Lord said to fast. You do a two, three days fast, that mosquito bite is gone. It's not in your body no more. Whatever damage it did, the cells go repair it. Don't be scared and worry about these things.
+*[[3:11:37](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=11497s)]* So those of you all that took that thing and you're worrying if it's the mark of the beast, it's not the mark of the beast. Listen, do you trust in the Lord? The scripture said the Lord won't disappoint their device. Even though they create some to wipe us out, do you know we could do a two days fast and get it out of our system? That's why the Lord said to fast. You do a two, three days fast, that mosquito bite is gone. It's not in your body no more. Whatever damage it did, the cells go repair it. Don't be scared and worry about these things.
 
 ## In Closing
 
-*[[3:14:16](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=11656s)]* So with that, I hope you all got some out of the class. As I said, brothers and sisters, even if the Lord take us away from this earth, some of us he take us away from the evil to come. It's not to say you wicked. He want us to seek his face. He want us to cry out to him. But according to the scriptures, what we just read, the time gonna come where these plagues that is designed to hurt them that worship the beast and the image of the beast, it's not going to hurt us. So you're good.
+*[[3:14:41](https://www.youtube.com/watch?v=1Fhwv2ZsFSo&t=11681s)]* So with that, I hope you all got some out of the class. As I said, brothers and sisters, even if the Lord take us away from this earth, some of us he take us away from the evil to come. It's not to say you wicked. He want us to seek his face. He want us to cry out to him. But according to the scriptures, what we just read, the time gonna come where these plagues that is designed to hurt them that worship the beast and the image of the beast, it's not going to hurt us. So you're good.
 
 ---
 

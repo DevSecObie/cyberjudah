@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "salvation"]
 
 ## Introduction
 
-*[[0:59](https://www.youtube.com/watch?v=l0F7OE5bS44&t=59s)]* Shalom, this is Bishop Nathanyel. A lot of you, the people on Facebook, they have looked back. You're not doing the work, sitting on Facebook condemning us all. That's not the work of the Lord. You have looked back; you're not doing the work. Why don't you hit the streets, negro? Teach!
+*[[1:16](https://www.youtube.com/watch?v=l0F7OE5bS44&t=76s)]* Shalom, this is Bishop Nathanyel. A lot of you, the people on Facebook, they have looked back. You're not doing the work, sitting on Facebook condemning us all. That's not the work of the Lord. You have looked back; you're not doing the work. Why don't you hit the streets, negro? Teach!
 
 ## Scriptures Opened
 
@@ -28,9 +28,9 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "salvation"]
 - and looking back: They said, no, I don't want to do this work no more. I'd rather sit on Facebook and curse people out all day. They have looked back.
 
 
-*[[2:52](https://www.youtube.com/watch?v=l0F7OE5bS44&t=172s)]* Exactly, that's their agenda: stop the work of God. See, this is why, what Paul said in Romans 15 and 4. We keep forgetting this thing. We'll read the scriptures about Nehemiah and go, oh, that was for back then. Oh no, oh no, no, no. Relevant for today.
+*[[3:08](https://www.youtube.com/watch?v=l0F7OE5bS44&t=188s)]* Exactly, that's their agenda: stop the work of God. See, this is why, what Paul said in Romans 15 and 4. We keep forgetting this thing. We'll read the scriptures about Nehemiah and go, oh, that was for back then. Oh no, oh no, no, no. Relevant for today.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[3:40](https://www.youtube.com/watch?v=l0F7OE5bS44&t=220s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[3:37](https://www.youtube.com/watch?v=l0F7OE5bS44&t=217s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "salvation"]
 - and the rest of the prophets, that would have put me in fear: That was their agenda, to put him in fear. Stop the work, stop the work.
 
 
-**[Daniel 9:25](/bible/daniel/9#v25)**  *[[7:04](https://www.youtube.com/watch?v=l0F7OE5bS44&t=424s)]*
+**[Daniel 9:25](/bible/daniel/9#v25)**  *[[7:33](https://www.youtube.com/watch?v=l0F7OE5bS44&t=453s)]*
 
 > <sup>[25](/bible/daniel/9#v25)</sup> Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "salvation"]
 - the Messiah the Prince: We want to find, we want to see who that is. Who was this Messiah the Prince?
 
 
-**[John 1:41](/bible/john/1#v41)**  *[[8:02](https://www.youtube.com/watch?v=l0F7OE5bS44&t=482s)]*
+**[John 1:41](/bible/john/1#v41)**  *[[8:17](https://www.youtube.com/watch?v=l0F7OE5bS44&t=497s)]*
 
 > <sup>[41](/bible/john/1#v41)</sup> He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "salvation"]
 - I know that Messias cometh, which is called Christ: See that? I know that Messiah is coming, which is called Christ: anointed.
 
 
-*[[8:58](https://www.youtube.com/watch?v=l0F7OE5bS44&t=538s)]* **Messiah and Christ** — Messiah is a Hebrew word, Christ is a Greek word. Guess what? They both mean anointed. Write that down: anointed. People get bugged out over language: oh, you can't say Christ, it's Greek. So what? I'll say it in English: anointed. You mad now? Hebrew, Greek or English, now everybody mad. You simple, as simple as hell.
+*[[9:05](https://www.youtube.com/watch?v=l0F7OE5bS44&t=545s)]* **Messiah and Christ** — Messiah is a Hebrew word, Christ is a Greek word. Guess what? They both mean anointed. Write that down: anointed. People get bugged out over language: oh, you can't say Christ, it's Greek. So what? I'll say it in English: anointed. You mad now? Hebrew, Greek or English, now everybody mad. You simple, as simple as hell.
 
 <div class="reading">
 
@@ -90,9 +90,9 @@ Strong's Hebrew and Greek dictionaries
 </div>
 
 
-*[[9:45](https://www.youtube.com/watch?v=l0F7OE5bS44&t=585s)]* He will tell us all things. Very good. So Christ is the Messiah Daniel prophesied about.
+*[[9:53](https://www.youtube.com/watch?v=l0F7OE5bS44&t=593s)]* He will tell us all things. Very good. So Christ is the Messiah Daniel prophesied about.
 
-**[Daniel 9:25](/bible/daniel/9#v25)**  *[[9:45](https://www.youtube.com/watch?v=l0F7OE5bS44&t=585s)]*
+**[Daniel 9:25](/bible/daniel/9#v25)**  *[[10:02](https://www.youtube.com/watch?v=l0F7OE5bS44&t=602s)]*
 
 > <sup>[25](/bible/daniel/9#v25)</sup> Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times.
 
@@ -105,9 +105,9 @@ Strong's Hebrew and Greek dictionaries
 - and the wall: The wall. Nehemiah was dealing with the wall.
 
 
-*[[10:43](https://www.youtube.com/watch?v=l0F7OE5bS44&t=643s)]* A lot of times we will read things and not see the relation of then and now.
+*[[10:58](https://www.youtube.com/watch?v=l0F7OE5bS44&t=658s)]* A lot of times we will read things and not see the relation of then and now.
 
-**[Ezra 4:1-4](/bible/ezra/4#v1)**  *[[12:21](https://www.youtube.com/watch?v=l0F7OE5bS44&t=741s)]*
+**[Ezra 4:1-4](/bible/ezra/4#v1)**  *[[12:10](https://www.youtube.com/watch?v=l0F7OE5bS44&t=730s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 
@@ -130,7 +130,7 @@ Strong's Hebrew and Greek dictionaries
 > <sup>[4](/bible/ezra/4#v4)</sup> Then the people of the land weakened the hands of the people of Judah, and troubled them in building,
 
 
-**[Ezra 4:3](/bible/ezra/4#v3)**  *[[17:18](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1038s)]*
+**[Ezra 4:3](/bible/ezra/4#v3)**  *[[17:10](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1030s)]*
 
 > <sup>[3](/bible/ezra/4#v3)</sup> But Zerubbabel, and Jeshua, and the rest of the chief of the fathers of Israel, said unto them, Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the Lord God of Israel, as king Cyrus the king of Persia hath commanded us.
 
@@ -143,14 +143,14 @@ Strong's Hebrew and Greek dictionaries
 - You know what was funny about that whole theory? If you can't no longer prove that the white man is Esau, after a while, if you can't prove the white man is Esau, you can't prove you Israel. That's what's gonna happen. It's a domino effect.
 
 
-**[Ezra 4:4](/bible/ezra/4#v4)**  *[[21:16](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1276s)]*
+**[Ezra 4:4](/bible/ezra/4#v4)**  *[[21:32](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1292s)]*
 
 > <sup>[4](/bible/ezra/4#v4)</sup> Then the people of the land weakened the hands of the people of Judah, and troubled them in building,
 
 - and troubled them in building: See that word, and troubled them in building? There was so much trouble going on. We just read a little bit in the Bible. Remember, how did they have to build the wall? A brick in one hand, and what was in the other? They was being attacked, physically attacked. We ain't going through that right now. We got a little bit of squirm, it's just hearing it, but I'm telling you that to let you know it's going to escalate. We're not gonna get the kingdom just skating like this. It's going to escalate.
 
 
-**[Daniel 9:25](/bible/daniel/9#v25)**  *[[22:01](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1321s)]*
+**[Daniel 9:25](/bible/daniel/9#v25)**  *[[22:14](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1334s)]*
 
 > <sup>[25](/bible/daniel/9#v25)</sup> Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times.
 
@@ -163,7 +163,7 @@ Strong's Hebrew and Greek dictionaries
 - even in troublous times: The troublous times, what we just read about. Okay?
 
 
-**[Daniel 9:26](/bible/daniel/9#v26)**  *[[22:45](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1365s)]*
+**[Daniel 9:26](/bible/daniel/9#v26)**  *[[22:48](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1368s)]*
 
 > <sup>[26](/bible/daniel/9#v26)</sup> And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined.
 
@@ -172,7 +172,7 @@ Strong's Hebrew and Greek dictionaries
 - shall Messiah be cut off: What does that mean? Y'all should know what that means. He gets killed. Now Christ death, now watch what I'm about to say, was approximately 30 AD. You're gonna say, well, why was it a 33 AD? They changed the date of his birth, the year of his birth. Okay.
 
 
-**[Isaiah 53:10-11](/bible/isaiah/53#v10)**  *[[23:47](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1427s)]*
+**[Isaiah 53:10-11](/bible/isaiah/53#v10)**  *[[24:08](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1448s)]*
 
 > <sup>[10](/bible/isaiah/53#v10)</sup> Yet it pleased the Lord to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days, and the pleasure of the Lord shall prosper in his hand.
 
@@ -187,16 +187,16 @@ Strong's Hebrew and Greek dictionaries
 - for he shall bear their iniquities: Shall bear their sins. That's not King David. That has to be somebody that's sinless to do that. That ain't no man. We love King David. So this man here had to be sinless.
 
 
-**[Acts 5:31](/bible/acts/5#v31)**  *[[25:26](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1526s)]*
+**[Acts 5:31](/bible/acts/5#v31)**  *[[25:59](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1559s)]*
 
 > <sup>[31](/bible/acts/5#v31)</sup> Him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel, and forgiveness of sins.
 
 - for to give repentance to Israel, and forgiveness of sins: Y'all see now? All right, let's go back to Daniel. Now let's go right back to Daniel.
 
 
-*[[26:29](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1589s)]* **The timeline** — So the timeline, write this down: the timeline for 70 weeks is from 420 BC to approximately 70 AD. That's it right there. Write that down. You could put that to the beginning of your notes, as a matter of fact: 420 BC to 70 AD.
+*[[26:26](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1586s)]* **The timeline** — So the timeline, write this down: the timeline for 70 weeks is from 420 BC to approximately 70 AD. That's it right there. Write that down. You could put that to the beginning of your notes, as a matter of fact: 420 BC to 70 AD.
 
-**[Daniel 9:26](/bible/daniel/9#v26)**  *[[26:29](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1589s)]*
+**[Daniel 9:26](/bible/daniel/9#v26)**  *[[26:51](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1611s)]*
 
 > <sup>[26](/bible/daniel/9#v26)</sup> And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined.
 
@@ -207,7 +207,7 @@ Strong's Hebrew and Greek dictionaries
 - and the people of the prince that shall come shall destroy the city and the sanctuary: Write this down: 70 AD. Let's identify who the people is first off. It ain't gonna be no guessing game.
 
 
-**[John 11:47-48](/bible/john/11#v47)**  *[[27:31](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1651s)]*
+**[John 11:47-48](/bible/john/11#v47)**  *[[27:45](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1665s)]*
 
 > <sup>[47](/bible/john/11#v47)</sup> Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.
 
@@ -218,7 +218,7 @@ Strong's Hebrew and Greek dictionaries
 - and the Romans shall come and take away both our place and nation: So the people as the Romans, okay, they were under at that time. Write this down: Titus and Vespasian. Titus, and Vespasian was his father. You can even google them too. Those two were instrumental in the destruction of Jerusalem. So now we have identified the race of the people: it's the Romans. The leaders at that time of the Romans was Titus and Vespasian. Christ spoke about that thing.
 
 
-**[Luke 21:20-22](/bible/luke/21#v20)**  *[[28:28](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1708s)]*
+**[Luke 21:20-22](/bible/luke/21#v20)**  *[[29:15](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1755s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -237,7 +237,7 @@ Strong's Hebrew and Greek dictionaries
 - For these be the days of vengeance, that all things which are written may be fulfilled: Let me show you that.
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[30:20](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1820s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[30:28](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1828s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -248,9 +248,9 @@ Strong's Hebrew and Greek dictionaries
 - but to fulfil: But to make sure they come to pass. That's some heavy stuff right here.
 
 
-*[[30:20](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1820s)]* Watch this. I'm gonna show you John the Baptist, as great as John was.
+*[[30:49](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1849s)]* Watch this. I'm gonna show you John the Baptist, as great as John was.
 
-**[Matthew 11:1-6](/bible/matthew/11#v1)**  *[[31:08](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1868s)]*
+**[Matthew 11:1-6](/bible/matthew/11#v1)**  *[[31:11](https://www.youtube.com/watch?v=l0F7OE5bS44&t=1871s)]*
 
 > <sup>[1](/bible/matthew/11#v1)</sup> And it came to pass, when Jesus had made an end of commanding his twelve disciples, he departed thence to teach and to preach in their cities.
 >
@@ -283,7 +283,7 @@ Strong's Hebrew and Greek dictionaries
 - Lord, wilt thou at this time restore again the kingdom to Israel: The apostles thought. Everybody thought that was the time. Second Thessalonians: Paul had to check everybody. The apostle Paul said, let me help y'all out here, 'cause y'all missing something.
 
 
-**[2 Thessalonians 2:1-4](/bible/2-thessalonians/2#v1)**  *[[33:52](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2032s)]*
+**[2 Thessalonians 2:1-4](/bible/2-thessalonians/2#v1)**  *[[33:48](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2028s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 
@@ -308,7 +308,7 @@ Strong's Hebrew and Greek dictionaries
 - so that he as God sitteth in the temple of God: Because let me tell you something: when Rome destroyed Jerusalem, guess what they did? They sat in the temple as God. They put their idols in the temple as God. All that goes back to that time.
 
 
-**[Luke 21:22-24](/bible/luke/21#v22)**  *[[40:59](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2459s)]*
+**[Luke 21:22-24](/bible/luke/21#v22)**  *[[41:31](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2491s)]*
 
 > <sup>[22](/bible/luke/21#v22)</sup> For these be the days of vengeance, that all things which are written may be fulfilled.
 
@@ -329,7 +329,7 @@ Strong's Hebrew and Greek dictionaries
 - until the times of the Gentiles be fulfilled: Until the time of rulership is finished.
 
 
-**[1 Peter 4:17-18](/bible/1-peter/4#v17)**  *[[42:44](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2564s)]*
+**[1 Peter 4:17-18](/bible/1-peter/4#v17)**  *[[43:31](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2611s)]*
 
 > <sup>[17](/bible/1-peter/4#v17)</sup> For the time is come that judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel of God?
 
@@ -340,7 +340,7 @@ Strong's Hebrew and Greek dictionaries
 - And if the righteous scarcely be saved, where shall the ungodly and the sinner appear: So verse 17 and 18 have two-fold meaning. It's that literal thing that they were talking about, the destruction of Jerusalem, and going into the last days. He says the righteous shall scarcely be saved from it.
 
 
-**[Matthew 22:1-7](/bible/matthew/22#v1)**  *[[44:25](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2665s)]*
+**[Matthew 22:1-7](/bible/matthew/22#v1)**  *[[44:54](https://www.youtube.com/watch?v=l0F7OE5bS44&t=2694s)]*
 
 > <sup>[1](/bible/matthew/22#v1)</sup> And Jesus answered and spake unto them again by parables, and said,
 

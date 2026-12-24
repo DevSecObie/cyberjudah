@@ -18,13 +18,13 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "nations", "reparations", 
 
 ## Introduction
 
-*[[0:59](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=59s)]* Battle Beyond Radio Show, hosted by Captain Joel with Officer Amaziah and the officers, on the demands for slavery reparations growing louder in Africa: the African Union and the Caribbean community at the Accra reparations conference, Ghana's president, and the UN. More proof that we are the Israelites of the Bible and that nobody else cares about us. They will never pay, because every nation took part; our reparation is the Lord's vengeance.
+*[[1:20](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=80s)]* Battle Beyond Radio Show, hosted by Captain Joel with Officer Amaziah and the officers, on the demands for slavery reparations growing louder in Africa: the African Union and the Caribbean community at the Accra reparations conference, Ghana's president, and the UN. More proof that we are the Israelites of the Bible and that nobody else cares about us. They will never pay, because every nation took part; our reparation is the Lord's vengeance.
 
 ## Scriptures Opened
 
 *[[3:08](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=188s)]* **In The News: A video on reparations: Germany paid Holocaust victims and Israel, the US paid Japanese Americans held in internment camps, but African Americans never got reparations for 246 years of slavery; bills to study it languished** — The fake Jews got reparations for what they went through, and all the nations got theirs, but us that went in slavery over 400 years got not a damn thing.
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[4:43](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=283s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[5:08](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=308s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -35,7 +35,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "money", "nations", "reparations", 
 
 <div class="reading">
 
-Reading from An article: In Africa, demands for slavery reparations grow louder  *[[7:15](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=435s)]*
+Reading from An article: In Africa, demands for slavery reparations grow louder  *[[8:00](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=480s)]*
 
 > African leaders are leading a growing global movement demanding compensation for the slave trade and colonial-era injustices. The African Union and its Caribbean counterpart discussed plans to address reparations.
 >
@@ -62,7 +62,7 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
 </div>
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[9:44](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=584s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[10:00](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=600s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -84,14 +84,14 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
 - Give money to a people destroyed from their heritage, religion and language, and they'll buy shoes and turn it right back to them.
 
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[21:51](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=1311s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[22:46](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=1366s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
 - We want God's rightful vengeance on our enemies, not man's money or even the spoils: he that leadeth into captivity shall go into captivity, he that killeth with the sword must be killed with the sword. That's reparations for the Israelites, and the patience and faith of the saints, that the black Messiah will bring it.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[25:37](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=1537s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[26:41](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=1601s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -108,7 +108,7 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
     The Lord shall bring thee into Egypt again with ships, and there ye shall be sold unto your enemies, and no man shall buy you: from the Congo, Angola and Sierra Leone to the Americas and Europe. Nobody redeems us; great leaders in Africa who tried to bring their people together, they killed. But the Lord is raising up the 144,000 in Ghana, Liberia, Togo, South Africa, Malawi, Colombia, Costa Rica, Panama and Brazil.
 
 
-**[Jeremiah 22:10](/bible/jeremiah/22#v10)**  *[[30:21](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=1821s)]*
+**[Jeremiah 22:10](/bible/jeremiah/22#v10)**  *[[30:55](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=1855s)]*
 
 > <sup>[10](/bible/jeremiah/22#v10)</sup> Weep ye not for the dead, neither bemoan him: but weep sore for him that goeth away: for he shall return no more, nor see his native country.
 
@@ -117,7 +117,7 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
 
 *[[39:16](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=2356s)]* **In The News: News from the Accra conference: at least 12.5 million Africans kidnapped; Ghana's president says the West built its wealth and superpower on the exploitation of the continent; slave owners in Britain got 20 million pounds and in the US $300 a slave, and the enslaved got nothing** — He ain't wrong: free labor. They paid the slave owners for their slaves, and the slaves got nothing; then they gave us jobs, food stamps and WIC. It's a blessing that the Lord put it in their mouth, so his word is manifest.
 
-**[Psalms 83:1](/bible/psalms/83#v1)**  *[[46:08](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=2768s)]*
+**[Psalms 83:1](/bible/psalms/83#v1)**  *[[46:47](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=2807s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -134,44 +134,44 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
     They have consulted together with one consent: Edom, the Ishmaelites, Moab, the Hagarenes, Gebal, Ammon, Amalek and the Philistines.
 
 
-**[1 Maccabees 2:10](/bible/1-maccabees/2#v10)**  *[[50:44](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3044s)]*
+**[1 Maccabees 2:10](/bible/1-maccabees/2#v10)**  *[[51:33](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3093s)]*
 
 > <sup>[10](/bible/1-maccabees/2#v10)</sup> What nation hath not had a part in her kingdom and gotten of her spoils?
 
 - What nation hath not had a part in her kingdom, and gotten of her spoils? If Germany pays, France, Poland, Russia and Italy have to pay too, so they'll never give it. That's fine: vengeance is our reparation from God.
 
 
-**[Lamentations 2:16](/bible/lamentations/2#v16)**  *[[52:22](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3142s)]*
+**[Lamentations 2:16](/bible/lamentations/2#v16)**  *[[53:05](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3185s)]*
 
 > <sup>[16](/bible/lamentations/2#v16)</sup> All thine enemies have opened their mouth against thee: they hiss and gnash the teeth: they say, We have swallowed her up: certainly this is the day that we looked for; we have found, we have seen it.
 
 - An officer: the whole earth belongs to the Israelites. All thine enemies say we have swallowed her up: who's going to be their servants if they let us go? Did Pharaoh want to let us go? Certainly this is the day that we looked for: the day of vengeance, when Christ the black Messiah returns.
 
 
-*[[54:14](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3254s)]* **In The News: Ghana's president: much of Europe and the United States was built from the wealth harvested from the sweat, tears, blood and horrors of the slave trade and colonial exploitation, from nations whose natural resources were looted and people traded as commodities** — The so-called white man looted Africa like looters breaking a store window. Everybody in church says the Lord's Prayer: thy kingdom come means somebody's kingdom has got to go.
+*[[54:26](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3266s)]* **In The News: Ghana's president: much of Europe and the United States was built from the wealth harvested from the sweat, tears, blood and horrors of the slave trade and colonial exploitation, from nations whose natural resources were looted and people traded as commodities** — The so-called white man looted Africa like looters breaking a store window. Everybody in church says the Lord's Prayer: thy kingdom come means somebody's kingdom has got to go.
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[56:11](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3371s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[56:50](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3410s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
 - The fruit of thy land shall a nation eat up, and thou shalt be only oppressed and crushed alway: there are no reparations in oppression, only the faith of the saints in the black Messiah's return.
 
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[57:06](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3426s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[57:49](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3469s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
 - An officer: their inward thought is that their houses shall continue forever: they bring their policies and religion to Africa so the people depend on them. They call their lands after their own names: they looted, renamed and changed the people's dialects and religion, and they're still robbing them today.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[58:36](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3516s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[58:59](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3539s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
 - Edom saith we will build the desolate places: they built Europe with resources looted from Africa. They shall build, but I will throw down, and they shall be called the border of wickedness, the people against whom the Lord hath indignation for ever. Every new construction I see, I don't care: the Lord will throw it down.
 
 
-**[Revelation 18:10](/bible/revelation/18#v10)**  *[[1:00:03](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3603s)]*
+**[Revelation 18:10](/bible/revelation/18#v10)**  *[[1:00:54](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3654s)]*
 
 > <sup>[10](/bible/revelation/18#v10)</sup> Standing afar off for the fear of her torment, saying, Alas, alas, that great city Babylon, that mighty city! for in one hour is thy judgment come.
 
@@ -180,7 +180,7 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
 
 *[[1:02:46](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3766s)]* **In The News: Kenya: the Kipsigis evicted from their land, now a lucrative tea estate, for British settlers; an elder in tears asks Britain to bring their land back** — They took the most fertile land and broke the people. They will get it, trust and believe.
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[1:04:47](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3887s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[1:06:23](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=3983s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -197,9 +197,9 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
     They covet fields, and take them by violence; so they oppress a man and his house, even a man and his heritage.
 
 
-*[[1:07:53](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4073s)]* **In The News: The UN urging countries in the transatlantic slave trade to pay reparations: up to 30 million people uprooted, slavery a crime against humanity** — Then the criminal is supposed to pay the punishment. They charge others for human trafficking, and they created it, with the Bible in their hand that says don't steal a man.
+*[[1:08:31](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4111s)]* **In The News: The UN urging countries in the transatlantic slave trade to pay reparations: up to 30 million people uprooted, slavery a crime against humanity** — Then the criminal is supposed to pay the punishment. They charge others for human trafficking, and they created it, with the Bible in their hand that says don't steal a man.
 
-**[Isaiah 22:18](/bible/isaiah/22#v18)**  *[[1:10:23](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4223s)]*
+**[Isaiah 22:18](/bible/isaiah/22#v18)**  *[[1:11:16](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4276s)]*
 
 > <sup>[18](/bible/isaiah/22#v18)</sup> He will surely violently turn and toss thee like a ball into a large country: there shalt thou die, and there the chariots of thy glory shall be the shame of thy lord’s house.
 
@@ -208,21 +208,21 @@ Reading from An article: In Africa, demands for slavery reparations grow louder 
 
 *[[1:11:58](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4318s)]* **In The News: A TV host: why should somebody pay for what an ancestor did seven or eight generations ago, long, long ago? And the Ghanaian guest's answer: you are a prime beneficiary of the slave trade** — He's bold as hell saying it on national TV. Y'all are still profiting, and you still have the grandfathers on the wall. Nobody forgets the World Trade Center or Hitler; only when it's us is it long ago.
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:15:10](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4510s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:15:40](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4540s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
 - Prepare slaughter for his children for the iniquity of their fathers, regardless of how long ago: that they do not rise nor possess the land.
 
 
-**[Sirach 41:5](/bible/sirach/41#v5)**  *[[1:16:49](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4609s)]*
+**[Sirach 41:5](/bible/sirach/41#v5)**  *[[1:17:17](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4637s)]*
 
 > <sup>[5](/bible/sirach/41#v5)</sup> The children of sinners are abominable children, and they that are conversant in the dwelling of the ungodly.
 
 - The children of sinners are abominable children: that's why the Lord prepares slaughter for them. This is what we live for: our forefathers and foremothers didn't die in vain.
 
 
-**[Luke 18:5](/bible/luke/18#v5)**  *[[1:17:26](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4646s)]*
+**[Luke 18:5](/bible/luke/18#v5)**  *[[1:18:05](https://www.youtube.com/watch?v=VvmmcQDsgqY&t=4685s)]*
 
 > <sup>[5](/bible/luke/18#v5)</sup> Yet because this widow troubleth me, I will avenge her, lest by her continual coming she weary me.
 

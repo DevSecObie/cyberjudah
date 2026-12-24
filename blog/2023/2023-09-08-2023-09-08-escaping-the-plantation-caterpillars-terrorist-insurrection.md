@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "rome", "war"]
 
 *[[0:13](https://www.youtube.com/watch?v=fHKpLvRLv50&t=13s)]* **In The News: Article: the eighth reason Rome fell, the weakening of the Roman legions: emperors like Diocletian and Constantine hired foreign mercenaries, Germanic Goths and other barbarians who had little loyalty, and many who sacked Rome had served in its legions** — Rome wanted to be in everybody's business, and America does the same: any background can join its military, and that opens the door for sleeper cells who report its tactics back to their own lands.
 
-**[Jeremiah 51:6](/bible/jeremiah/51#v6)**  *[[1:46](https://www.youtube.com/watch?v=fHKpLvRLv50&t=106s)]*
+**[Jeremiah 51:6](/bible/jeremiah/51#v6)**  *[[2:01](https://www.youtube.com/watch?v=fHKpLvRLv50&t=121s)]*
 
 > <sup>[6](/bible/jeremiah/51#v6)</sup> Flee out of the midst of Babylon, and deliver every man his soul: be not cut off in her iniquity; for this is the time of the Lord’s vengeance; he will render unto her a recompence.
 
@@ -77,14 +77,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "rome", "war"]
 
 *[[15:41](https://www.youtube.com/watch?v=fHKpLvRLv50&t=941s)]* **In The News: News: a Human Rights Watch report says Saudi border guards killed unarmed Ethiopian asylum seekers at the Yemen border with artillery and point-blank shootings; Saudi Arabia denies it** — The Amharic and Tigre people of Ethiopia, Beta Israel, are our people, and that's why Ishmael and Babylon are angry with them. The Indian Ocean slave trade took our people to Yemen, Iran, Iraq and Sri Lanka. The oppression isn't just from Esau: Ishmael is in on it too.
 
-**[Habakkuk 2:12](/bible/habakkuk/2#v12)**  *[[18:59](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1139s)]*
+**[Habakkuk 2:12](/bible/habakkuk/2#v12)**  *[[19:51](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1191s)]*
 
 > <sup>[12](/bible/habakkuk/2#v12)</sup> Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!
 
 - He killed the Native American Indians and then set up a church and a government that puts you in jail for murder, the same thing he did to them. He's done so much wickedness he's paranoid and boosts his military, and in doing so lets the caterpillars in. God has him boxed in: his arms are too short to box with God.
 
 
-**[Sirach 34:21](/bible/sirach/34#v21)**  *[[20:24](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1224s)]*
+**[Sirach 34:21](/bible/sirach/34#v21)**  *[[20:50](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1250s)]*
 
 > <sup>[21](/bible/sirach/34#v21)</sup> The bread of the needy is their life: he that defraudeth him thereof is a man of blood.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "rome", "war"]
     He that taketh away his neighbour’s living slayeth him; and he that defraudeth the labourer of his hire is a bloodshedder.
 
 
-**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[21:39](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1299s)]*
+**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[22:10](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1330s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -118,21 +118,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "rome", "war"]
 
 *[[28:12](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1692s)]* **In The News: Clip: Kamala Harris on investing in clean energy and electric vehicles so children can breathe clean air and drink clean water** — She says reduce population: whose kids? It's the same thing they say about Bill Gates. These politicians have no power.
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[29:10](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1750s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[29:33](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1773s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
 - These politicians have no power. Spiritual wickedness in high places is what the world calls the Illuminati, the upper echelon of Amalek, who work in the shadows and report to Satan and his evil angels. Satan has realms and thrones: the spirit of homosexuality over San Francisco, the spirit of murder and violence over Chicago. Those spirits dwell in your Anthony Faucis and Bill Gateses, who have so much money they look for what to do next.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[30:36](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1836s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[31:07](https://www.youtube.com/watch?v=fHKpLvRLv50&t=1867s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
 - They know their time is short and that they'll be judged, so they want to take as many spirits down with them as they can. Don't be slothful in this truth. We're teaching thou shalt not kill and that lying with mankind is abomination, and it's changing the community: Esau tracks his key performance indicators and sees people who watch this page buying fewer Christmas gifts and killing their brother less. Every time the brothers do the work and the sisters dress in modest apparel, it's a dent in Babylon, like chopping a tree with consistent strokes until it falls and our King comes to redeem us.
 
 
-**[Wisdom of Solomon 5:1](/bible/wisdom-of-solomon/5#v1)**  *[[33:34](https://www.youtube.com/watch?v=fHKpLvRLv50&t=2014s)]*
+**[Wisdom of Solomon 5:1](/bible/wisdom-of-solomon/5#v1)**  *[[33:38](https://www.youtube.com/watch?v=fHKpLvRLv50&t=2018s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 

@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 
 ## Introduction
 
-*[[0:07](https://www.youtube.com/watch?v=p__ZvntUM1U&t=7s)]* The baptism and the receiving of the Holy Ghost. The Holy Ghost makes two references: one is spiritual understanding of the law and the scriptures, the other is spiritual power; the stipulation for receiving it is keeping God's commandments, it was poured upon Israelites only, and it is given by measure.
+*[[1:40](https://www.youtube.com/watch?v=p__ZvntUM1U&t=100s)]* The baptism and the receiving of the Holy Ghost. The Holy Ghost makes two references: one is spiritual understanding of the law and the scriptures, the other is spiritual power; the stipulation for receiving it is keeping God's commandments, it was poured upon Israelites only, and it is given by measure.
 
 ## Scriptures Opened
 
-**[Acts 19:1-6](/bible/acts/19#v1)**  *[[1:05](https://www.youtube.com/watch?v=p__ZvntUM1U&t=65s)]*
+**[Acts 19:1-6](/bible/acts/19#v1)**  *[[2:13](https://www.youtube.com/watch?v=p__ZvntUM1U&t=133s)]*
 
 > <sup>[1](/bible/acts/19#v1)</sup> And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus: and finding certain disciples,
 >
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - The Holy Ghost he's making reference to is the power that Joel was talking about.
 
 
-**[Psalms 51:11](/bible/psalms/51#v11)**  *[[4:58](https://www.youtube.com/watch?v=p__ZvntUM1U&t=298s)]*
+**[Psalms 51:11](/bible/psalms/51#v11)**  *[[5:16](https://www.youtube.com/watch?v=p__ZvntUM1U&t=316s)]*
 
 > <sup>[11](/bible/psalms/51#v11)</sup> Cast me not away from thy presence; and take not thy holy spirit from me.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - The Holy Ghost makes two references: one can be power, which is the one shown in Acts 19; the other can be a spiritual understanding of the scriptures, of the law. I want to start there.
 
 
-**[Acts 7:51-53](/bible/acts/7#v51)**  *[[6:28](https://www.youtube.com/watch?v=p__ZvntUM1U&t=388s)]*
+**[Acts 7:51-53](/bible/acts/7#v51)**  *[[7:29](https://www.youtube.com/watch?v=p__ZvntUM1U&t=449s)]*
 
 > <sup>[51](/bible/acts/7#v51)</sup> Ye stiffnecked and uncircumcised in heart and ears, ye do always resist the Holy Ghost: as your fathers did, so do ye.
 >
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - This is what most people don't understand. They hear Holy Ghost and automatically jump to power, but that's not the only reference.
 
 
-**[John 20:22-23](/bible/john/20#v22)**  *[[8:37](https://www.youtube.com/watch?v=p__ZvntUM1U&t=517s)]*
+**[John 20:22-23](/bible/john/20#v22)**  *[[8:52](https://www.youtube.com/watch?v=p__ZvntUM1U&t=532s)]*
 
 > <sup>[22](/bible/john/20#v22)</sup> And when he had said this, he breathed on them, and saith unto them, Receive ye the Holy Ghost:
 >
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - What I want you to see is Christ breathed on them and said, receive ye the Holy Ghost. So they received the Holy Ghost there.
 
 
-**[Acts 1:4-5](/bible/acts/1#v4)**  *[[9:20](https://www.youtube.com/watch?v=p__ZvntUM1U&t=560s)]*
+**[Acts 1:4-5](/bible/acts/1#v4)**  *[[9:47](https://www.youtube.com/watch?v=p__ZvntUM1U&t=587s)]*
 
 > <sup>[4](/bible/acts/1#v4)</sup> And, being assembled together with them, commanded them that they should not depart from Jerusalem, but wait for the promise of the Father, which, saith he, ye have heard of me.
 >
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - These are the different uses of the term Holy Ghost. One can be an understanding of the law, the other is power.
 
 
-**[Acts 1:7-8](/bible/acts/1#v7)**  *[[10:04](https://www.youtube.com/watch?v=p__ZvntUM1U&t=604s)]*
+**[Acts 1:7-8](/bible/acts/1#v7)**  *[[10:59](https://www.youtube.com/watch?v=p__ZvntUM1U&t=659s)]*
 
 > <sup>[7](/bible/acts/1#v7)</sup> And he said unto them, It is not for you to know the times or the seasons, which the Father hath put in his own power.
 >
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - Many people say they have the Holy Ghost, but the only context they're using is power, people always falling down. That's not what the Bible is talking about at all.
 
 
-**[John 14:15-16,26](/bible/john/14#v15)**  *[[11:09](https://www.youtube.com/watch?v=p__ZvntUM1U&t=669s)]*
+**[John 14:15-16,26](/bible/john/14#v15)**  *[[12:11](https://www.youtube.com/watch?v=p__ZvntUM1U&t=731s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 >
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - The Holy Ghost will bring the understanding that we are Israel. These people in these churches don't have that spirit of understanding; they've just got lip service.
 
 
-**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[14:46](https://www.youtube.com/watch?v=p__ZvntUM1U&t=886s)]*
+**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[15:27](https://www.youtube.com/watch?v=p__ZvntUM1U&t=927s)]*
 
 > <sup>[23](/bible/proverbs/1#v23)</sup> Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - When Christ breathed on the disciples they got understanding of the scriptures, like we read in John. These Christian churches, he's breathing on them and they're all falling down. I see the videos, thousands of people falling. There's no scripture to do that.
 
 
-**[John 3:34](/bible/john/3#v34)**  *[[18:06](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1086s)]*
+**[John 3:34](/bible/john/3#v34)**  *[[18:15](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1095s)]*
 
 > <sup>[34](/bible/john/3#v34)</sup> For he whom God hath sent speaketh the words of God: for God giveth not the Spirit by measure unto him.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - He had spiritual understanding and spiritual power. He had the full measure.
 
 
-**[Ephesians 4:7](/bible/ephesians/4#v7)**  *[[18:40](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1120s)]*
+**[Ephesians 4:7](/bible/ephesians/4#v7)**  *[[19:05](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1145s)]*
 
 > <sup>[7](/bible/ephesians/4#v7)</sup> But unto every one of us is given grace according to the measure of the gift of Christ.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - So depending upon the man or the woman, we are given the spirit by measure.
 
 
-**[Matthew 3:11-12](/bible/matthew/3#v11)**  *[[19:23](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1163s)]*
+**[Matthew 3:11-12](/bible/matthew/3#v11)**  *[[19:53](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1193s)]*
 
 > <sup>[11](/bible/matthew/3#v11)</sup> I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:
 >
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - John is explaining the fire that Christ is going to bring is destruction. The fire he is talking about is a thermonuclear destruction; that's why it says the fire is unquenchable fire.
 
 
-**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[21:19](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1279s)]*
+**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[21:51](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1311s)]*
 
 > <sup>[15](/bible/isaiah/66#v15)</sup> For, behold, the Lord will come with fire, and with his chariots like a whirlwind, to render his anger with fury, and his rebuke with flames of fire.
 >
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - I remember at church after Sunday school we would have a food sale, collard greens and …, and everything had pork in it. That's what verse 17 is talking about.
 
 
-**[Matthew 3:11](/bible/matthew/3#v11)**  *[[25:06](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1506s)]*
+**[Matthew 3:11](/bible/matthew/3#v11)**  *[[25:16](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1516s)]*
 
 > <sup>[11](/bible/matthew/3#v11)</sup> I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - **Host:** In the time of the apostles, when they baptized they laid their hands on them so that they received the Holy Ghost. Did all of them also have the power to heal?
 
 
-**[Acts 19:11-12](/bible/acts/19#v11)**  *[[27:13](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1633s)]*
+**[Acts 19:11-12](/bible/acts/19#v11)**  *[[27:33](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1653s)]*
 
 > <sup>[11](/bible/acts/19#v11)</sup> And God wrought special miracles by the hands of Paul:
 >
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - Remember Ephesians 4: we as men were given the spirit by measure, but Christ had it without measure. The power Paul had, everyone that got the Holy Ghost did not have that power.
 
 
-**[Acts 21:8-9](/bible/acts/21#v8)**  *[[28:09](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1689s)]*
+**[Acts 21:8-9](/bible/acts/21#v8)**  *[[28:40](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1720s)]*
 
 > <sup>[8](/bible/acts/21#v8)</sup> And the next day we that were of Paul’s company departed, and came unto Cesarea: and we entered into the house of Philip the evangelist, which was one of the seven; and abode with him.
 >
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
     For God giveth not the Spirit by measure unto him: Christ did not have it by measure.
 
 
-**[2 Kings 2:9](/bible/2-kings/2#v9)**  *[[30:23](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1823s)]*
+**[2 Kings 2:9](/bible/2-kings/2#v9)**  *[[30:31](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1831s)]*
 
 > <sup>[9](/bible/2-kings/2#v9)</sup> And it came to pass, when they were gone over, that Elijah said unto Elisha, Ask what I shall do for thee, before I be taken away from thee. And Elisha said, I pray thee, let a double portion of thy spirit be upon me.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - Not every dispensation had the power. During the time of Jeremiah, Jeremiah did not have that spirit in the context of power; he had the spirit in the context of understanding, but not spiritual power. … had the spirit of understanding but not power, and all those prophets.
 
 
-**[Joel 2:28-32](/bible/joel/2#v28)**  *[[32:36](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1956s)]*
+**[Joel 2:28-32](/bible/joel/2#v28)**  *[[33:12](https://www.youtube.com/watch?v=p__ZvntUM1U&t=1992s)]*
 
 > <sup>[28](/bible/joel/2#v28)</sup> And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:
 >
@@ -286,7 +286,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - There's no scripture where you can eat pork, swine's flesh, worship images and idols and get the Holy Ghost. There's no scripture where other races got the Holy Ghost. Even Cornelius of the Italian band was Israel.
 
 
-**[Acts 2:16-18](/bible/acts/2#v16)**  *[[36:15](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2175s)]*
+**[Acts 2:16-18](/bible/acts/2#v16)**  *[[37:10](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2230s)]*
 
 > <sup>[16](/bible/acts/2#v16)</sup> But this is that which was spoken by the prophet Joel;
 >
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - What we're reading about is talking about these last days: seeing visions, dreaming dreams and prophesying. Many people don't even understand what it means to prophesy.
 
 
-**[Revelation 19:10](/bible/revelation/19#v10)**  *[[38:20](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2300s)]*
+**[Revelation 19:10](/bible/revelation/19#v10)**  *[[39:15](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2355s)]*
 
 > <sup>[10](/bible/revelation/19#v10)</sup> And I fell at his feet to worship him. And he said unto me, See thou do it not: I am thy fellowservant, and of thy brethren that have the testimony of Jesus: worship God: for the testimony of Jesus is the spirit of prophecy.
 
@@ -318,7 +318,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - **Host:** Sometimes people say, we are concentrating on the teachings of the scripture, but people are suffering, people are sick. How come those people are healed if you just read the Bible and give meanings to prophecies?
 
 
-**[John 5:6-9,14](/bible/john/5#v6)**  *[[41:32](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2492s)]*
+**[John 5:6-9,14](/bible/john/5#v6)**  *[[42:30](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2550s)]*
 
 > <sup>[6](/bible/john/5#v6)</sup> When Jesus saw him lie, and knew that he had been now a long time in that case, he saith unto him, Wilt thou be made whole?
 >
@@ -341,14 +341,14 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - **Host:** When some people ask me questions they say, I just want you to tell me, not go into the scriptures. I tell them I am not in an examination room giving you definitions. The Bible is not about definition, the Bible is about precept. I don't speak my mind; the Bible speaks for itself.
 
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[45:20](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2720s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[45:36](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2736s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
 - These Christians you're talking to, there is no light in them. They don't want to speak according to the word.
 
 
-**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[45:49](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2749s)]*
+**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[46:31](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2791s)]*
 
 > <sup>[2](/bible/isaiah/65#v2)</sup> I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts;
 
@@ -357,7 +357,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 - That's how you know they're not the disciples of the Lord. They are not the servants of the Lord at all.
 
 
-**[1 Corinthians 13:8](/bible/1-corinthians/13#v8)**  *[[47:05](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2825s)]*
+**[1 Corinthians 13:8](/bible/1-corinthians/13#v8)**  *[[47:32](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2852s)]*
 
 > <sup>[8](/bible/1-corinthians/13#v8)</sup> Charity never faileth: but whether there be prophecies, they shall fail; whether there be tongues, they shall cease; whether there be knowledge, it shall vanish away.
 
@@ -374,7 +374,7 @@ tags: ["IUIC in the ClassRoom", "christ", "health", "prophecy", "the-law", "wisd
 
 ## In Closing
 
-*[[49:10](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2950s)]* First Corinthians 13 lets you know speaking in tongues will cease. How come ministers don't teach that? Because it's not lucrative for their money.
+*[[48:04](https://www.youtube.com/watch?v=p__ZvntUM1U&t=2884s)]* First Corinthians 13 lets you know speaking in tongues will cease. How come ministers don't teach that? Because it's not lucrative for their money.
 
 ## Announcements & References
 

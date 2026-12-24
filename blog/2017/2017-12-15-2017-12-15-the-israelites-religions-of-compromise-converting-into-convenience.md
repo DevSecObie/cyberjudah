@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 
 ## Introduction
 
-*[[2:01](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=121s)]* Attacking Christians, as I've heard from heathens on YouTube, that we're mad. These humans have no empathy whatsoever.
+*[[2:55](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=175s)]* Attacking Christians, as I've heard from heathens on YouTube, that we're mad. These humans have no empathy whatsoever.
 
 ## Scriptures Opened
 
-**[Deuteronomy 29:18-19](/bible/deuteronomy/29#v18)**  *[[3:53](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=233s)]*
+**[Deuteronomy 29:18-19](/bible/deuteronomy/29#v18)**  *[[4:39](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=279s)]*
 
 > <sup>[18](/bible/deuteronomy/29#v18)</sup> Lest there should be among you man, or woman, or family, or tribe, whose heart turneth away this day from the Lord our God, to go and serve the gods of these nations; lest there should be among you a root that beareth gall and wormwood;
 >
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - to add drunkenness to thirst: Now this is a spiritual statement. You're adding insult to injury, you're making things worse for yourself.
 
 
-**[Deuteronomy 30:19-20](/bible/deuteronomy/30#v19)**  *[[6:25](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=385s)]*
+**[Deuteronomy 30:19-20](/bible/deuteronomy/30#v19)**  *[[6:52](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=412s)]*
 
 > <sup>[19](/bible/deuteronomy/30#v19)</sup> I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live:
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - that thou mayest obey his voice: There is no gray area.
 
 
-**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[8:18](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=498s)]*
+**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[8:28](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=508s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -79,9 +79,9 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - and for the full are the full things: The fullness means the kingdom, the world, the planet and the fullness thereof.
 
 
-*[[13:18](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=798s)]* Notice this is gonna kind of turn into something else, but I probably going to that a little later on in the class, regarding what the class is leading into.
+*[[13:30](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=810s)]* Notice this is gonna kind of turn into something else, but I probably going to that a little later on in the class, regarding what the class is leading into.
 
-**[Joshua 24:14-15](/bible/joshua/24#v14)**  *[[13:18](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=798s)]*
+**[Joshua 24:14-15](/bible/joshua/24#v14)**  *[[13:48](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=828s)]*
 
 > <sup>[14](/bible/joshua/24#v14)</sup> Now therefore fear the Lord, and serve him in sincerity and in truth: and put away the gods which your fathers served on the other side of the flood, and in Egypt; and serve ye the Lord.
 >
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - but as for me and my house, we will serve the Lord: The Bible says we're not gonna go anywhere else aside from that.
 
 
-**[1 Kings 18:21-40](/bible/1-kings/18#v21)**  *[[14:51](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=891s)]*
+**[1 Kings 18:21-40](/bible/1-kings/18#v21)**  *[[15:14](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=914s)]*
 
 > <sup>[21](/bible/1-kings/18#v21)</sup> And Elijah came unto all the people, and said, How long halt ye between two opinions? if the Lord be God, follow him: but if Baal, then follow him. And the people answered him not a word.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - and Elijah brought them down to the brook Kishon, and slew them there: Killed all of them.
 
 
-**[Deuteronomy 7:1-3](/bible/deuteronomy/7#v1)**  *[[24:58](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=1498s)]*
+**[Deuteronomy 7:1-3](/bible/deuteronomy/7#v1)**  *[[25:45](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=1545s)]*
 
 > <sup>[1](/bible/deuteronomy/7#v1)</sup> When the Lord thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou;
 >
@@ -174,11 +174,11 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - Neither shalt thou make marriages with them: Do not intermarry with these people, that's racism. No matter how you spin it, flip it around, try to avoid an argument, that's what it is.
 
 
-*[[27:33](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=1653s)]* I mentioned Islam earlier, and Christianity before. That's a very, very violent militia. Mohammed was violent and seditious and murderous.
+*[[27:31](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=1651s)]* I mentioned Islam earlier, and Christianity before. That's a very, very violent militia. Mohammed was violent and seditious and murderous.
 
 *[[31:16](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=1876s)]* **Men cutting themselves with swords, shown on screen** — If that's the kind of God you want to serve, hey listen, great, good for you. The Lord says he's a wild man, he meant exactly what he said. It's the same thing as Baal, it's the same God, different name. It's the same exact God, different name.
 
-**[Revelation 3:14-16](/bible/revelation/3#v14)**  *[[33:20](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2000s)]*
+**[Revelation 3:14-16](/bible/revelation/3#v14)**  *[[34:11](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2051s)]*
 
 > <sup>[14](/bible/revelation/3#v14)</sup> And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 
 *[[39:18](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2358s)]* They have women pants, well, they also have men dresses too. Men dresses or men skirts, they have mantyhose now, they have guyliner, they have man spandex, now men's heels.
 
-**[Sirach 15:11-20](/bible/sirach/15#v11)**  *[[39:18](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2358s)]*
+**[Sirach 15:11-20](/bible/sirach/15#v11)**  *[[40:08](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2408s)]*
 
 > <sup>[11](/bible/sirach/15#v11)</sup> Say not thou, It is through the Lord that I fell away: for thou oughtest not to do the things that he hateth.
 
@@ -244,14 +244,14 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - licence to sin: In Christianity the doctrine is come as you are, and the doctrine also goes along with: come as you are and stay as you are. The Bible says come as you are and become somebody else, that's the Bible says: be born again. But Christianity, you just have faith, that's the doctrine. Converting into convenience.
 
 
-**[James 1:8](/bible/james/1#v8)**  *[[46:43](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2803s)]*
+**[James 1:8](/bible/james/1#v8)**  *[[46:45](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2805s)]*
 
 > <sup>[8](/bible/james/1#v8)</sup> A double minded man is unstable in all his ways.
 
 - A double minded man is unstable in all his ways: It cannot be one way and be another. Can't be evil and good at the same time. You are the one way or the other, or unstable, period. Like I said before, there's no gray area. You either do or don't.
 
 
-**[Sirach 9:12](/bible/sirach/9#v12)**  *[[46:43](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2803s)]*
+**[Sirach 9:12](/bible/sirach/9#v12)**  *[[47:24](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=2844s)]*
 
 > <sup>[12](/bible/sirach/9#v12)</sup> Delight not in the thing that the ungodly have pleasure in; but remember they shall not go unpunished unto their grave.
 
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - but remember they shall not go unpunished unto their grave: You'll see someone do something for a long, long time. It was hard for me, seeing evil go unpunished for a long, long time, you start getting mad. You sitting there mad. Be patient.
 
 
-**[1 Corinthians 10:20-22](/bible/1-corinthians/10#v20)**  *[[52:42](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=3162s)]*
+**[1 Corinthians 10:20-22](/bible/1-corinthians/10#v20)**  *[[52:58](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=3178s)]*
 
 > <sup>[20](/bible/1-corinthians/10#v20)</sup> But I say, that the things which the Gentiles sacrifice, they sacrifice to devils, and not to God: and I would not that ye should have fellowship with devils.
 >
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - Do we provoke the Lord to jealousy? are we stronger than he?: When you do that, you piss the Lord off. Are you stronger than him? No. So don't do that. How many of you had your relatives celebrate Passover with you in the world? You don't find it.
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:00:46](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=3646s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:01:19](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=3679s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
@@ -302,25 +302,25 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - seduceth them: They said, can you do me a favor please? Then they said, we need you this Saturday please. One more Saturday, one more Saturday: that's the devil who's talking.
 
 
-*[[1:06:05](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=3965s)]* Let me simplify. At your job they given you a bonus at Christmas time, correct? Okay, why are they giving you the bonus? Because you work there. What's the difference? They're giving you the bonus because of the job you did. It's your money. So you're gonna deny the bonus that they gave you, but next week give me my paycheck? You idiot.
+*[[1:06:23](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=3983s)]* Let me simplify. At your job they given you a bonus at Christmas time, correct? Okay, why are they giving you the bonus? Because you work there. What's the difference? They're giving you the bonus because of the job you did. It's your money. So you're gonna deny the bonus that they gave you, but next week give me my paycheck? You idiot.
 
-**[Colossians 2:16](/bible/colossians/2#v16)**  *[[1:07:02](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4022s)]*
+**[Colossians 2:16](/bible/colossians/2#v16)**  *[[1:07:36](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4056s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
 - or in respect of an holyday: So you hear in Christianity members on YouTube say, see, you can't be judged for celebrating Thanksgiving. Where is that in the Bible to determine that that's a holy day? Where is it? It should be written in the Bible that it's a holy day.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:08:37](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4117s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:08:54](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4134s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
 - Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men: But then in verse 16 he goes, no man can judge you for doing it. I'm confused. It's instability in a doctrine.
 
 
-*[[1:09:27](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4167s)]* How do we show respect towards an holy day in the Old Testament? The temple still stood during Paul's time. Come on, man, you Christians just stop, be quiet and learn already.
+*[[1:09:55](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4195s)]* How do we show respect towards an holy day in the Old Testament? The temple still stood during Paul's time. Come on, man, you Christians just stop, be quiet and learn already.
 
-**[Ezekiel 45:17](/bible/ezekiel/45#v17)**  *[[1:10:21](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4221s)]*
+**[Ezekiel 45:17](/bible/ezekiel/45#v17)**  *[[1:10:24](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4224s)]*
 
 > <sup>[17](/bible/ezekiel/45#v17)</sup> And it shall be the prince’s part to give burnt offerings, and meat offerings, and drink offerings, in the feasts, and in the new moons, and in the sabbaths, in all solemnities of the house of Israel: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel.
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - to make reconciliation for the house of Israel: So during these days Israel to offer up particular sacrifices to show respect towards it. The Israelites who accepted Christ stopped doing it, because they acknowledge that Christ the ultimate sacrifice. So they stopped offering up sacrifices in respect of those days, because they respect the Christ body over the sacrifices.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:11:14](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4274s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:11:30](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4290s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -342,7 +342,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - Which are a shadow of things to come: You all keep nothing, but you gonna fight with us, we're trying to keep it. Something wrong with that spirit. There's that demonic spirit.
 
 
-**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[1:12:55](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4375s)]*
+**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[1:14:45](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4485s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - and choose none of his ways: And do not follow any of his ways or his customs. Like in Colossians 2 and 8, saying the same exact thing.
 
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:18:59](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4739s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:19:05](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4745s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
@@ -364,7 +364,7 @@ tags: ["IUIC in the ClassRoom", "angels", "false-religion", "islam-arabs"]
 - neither shall a man put on a woman’s garment: If there's a such thing as women's pants, there's also such thing as a man's miniskirt, because they had that now. So therefore men can wear dresses now, because they have men dresses as well. See how you open the door to stupidity.
 
 
-*[[1:20:29](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4829s)]* **Man, in Deuteronomy 22:5** — Because they enjoyed seeing women's figures and their shapes behind these tight fitting pants, they justified: go to the Hebrew. Women can't wear armor. It says man, strong man, warrior, emphasizing strength or duty to fight. Man 64 times, mighty man is used twice. That pertains to man period, mighty, old, young, man in general. It's a man in general, all men, that's what I was talking about. But the lust will blind a man, even not seeing these things.
+*[[1:20:52](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=4852s)]* **Man, in Deuteronomy 22:5** — Because they enjoyed seeing women's figures and their shapes behind these tight fitting pants, they justified: go to the Hebrew. Women can't wear armor. It says man, strong man, warrior, emphasizing strength or duty to fight. Man 64 times, mighty man is used twice. That pertains to man period, mighty, old, young, man in general. It's a man in general, all men, that's what I was talking about. But the lust will blind a man, even not seeing these things.
 
 <div class="reading">
 
@@ -377,7 +377,7 @@ Strong's Hebrew dictionary
 
 ## In Closing
 
-*[[1:24:24](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=5064s)]* Women wearing pants again goes back to our women. And while the white woman wears her pants, she still subject to a man.
+*[[1:24:53](https://www.youtube.com/watch?v=BuE3zdB4XbE&t=5093s)]* Women wearing pants again goes back to our women. And while the white woman wears her pants, she still subject to a man.
 
 ---
 

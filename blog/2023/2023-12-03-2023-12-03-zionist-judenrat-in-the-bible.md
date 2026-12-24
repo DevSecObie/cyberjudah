@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "so-called-jews"]
 
 ## Scriptures Opened
 
-**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[12:43](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=763s)]*
+**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[13:30](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=810s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -30,21 +30,21 @@ tags: ["IUIC in the ClassRoom", "so-called-jews"]
 - no one of these shall fail: No one of the prophecies shall fail.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[14:04](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=844s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[14:37](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=877s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - if thou wilt not hearken unto the voice of the Lord thy God: That verse is very important because it doesn't give you a religious denomination. It says my commandment.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[14:53](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=893s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[15:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=917s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - And thou shalt become an astonishment, a proverb, and a byword: So meaning we would lose our identity. We would forget that we're the Israelites. We would be renamed, relabeled.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[15:35](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=935s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[16:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=977s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "so-called-jews"]
 
 <div class="reading">
 
-Reading from *The History of the Jews from the Destruction of Jerusalem to the Present Time* by Hannah Adams (1818)  *[[17:31](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1051s)]*
+Reading from *The History of the Jews from the Destruction of Jerusalem to the Present Time* by Hannah Adams (1818)  *[[18:02](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1082s)]*
 
 > According to the accounts of the Falasha, their sovereigns are of the tribe of Judah.
 
@@ -66,9 +66,9 @@ Reading from *The History of the Jews from the Destruction of Jerusalem to the P
 </div>
 
 
-*[[23:55](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1435s)]* So today's class is entitled Zionist Judenrat in the Bible. Zionist, that's a political term; I call it for white supremacy. Judenrat are the traitors amongst their own people that were working for the Germans, giving up other so-called Jews to be burnt. I'm going to show y'all that today.
+*[[24:18](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1458s)]* So today's class is entitled Zionist Judenrat in the Bible. Zionist, that's a political term; I call it for white supremacy. Judenrat are the traitors amongst their own people that were working for the Germans, giving up other so-called Jews to be burnt. I'm going to show y'all that today.
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[23:55](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1435s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[24:47](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1487s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -85,7 +85,7 @@ Reading from *The History of the Jews from the Destruction of Jerusalem to the P
 
 <div class="reading">
 
-Reading from *Chosen People from the Caucasus* by Michael Bradley  *[[25:42](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1542s)]*
+Reading from *Chosen People from the Caucasus* by Michael Bradley  *[[26:19](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1579s)]*
 
 > Being of highly aggressive Caucasoid genetic stock, modern Jews could be expected to be highly aggressive in consequence.
 
@@ -102,7 +102,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley  *[[25:42](htt
 </div>
 
 
-**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[32:15](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1935s)]*
+**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[33:10](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=1990s)]*
 
 > <sup>[27](/bible/leviticus/19#v27)</sup> Ye shall not round the corners of your heads, neither shalt thou mar the corners of thy beard.
 
@@ -117,7 +117,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley  *[[25:42](htt
 
 <div class="reading">
 
-Reading from the definition of Judenrat, on the screen  *[[34:16](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2056s)]*
+Reading from the definition of Judenrat, on the screen  *[[35:22](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2122s)]*
 
 > The early Judenräte were foremost to report numbers of their Jewish population, clear residences and turn them over, present workers for forced labor, confiscate valuables,
 
@@ -130,18 +130,18 @@ Reading from the definition of Judenrat, on the screen  *[[34:16](https://www.yo
 </div>
 
 
-**[Exodus 5:14](/bible/exodus/5#v14)**  *[[37:13](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2233s)]*
+**[Exodus 5:14](/bible/exodus/5#v14)**  *[[37:48](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2268s)]*
 
 > <sup>[14](/bible/exodus/5#v14)</sup> And the officers of the children of Israel, which Pharaoh’s taskmasters had set over them, were beaten, and demanded, Wherefore have ye not fulfilled your task in making brick both yesterday and to day, as heretofore?
 
 - And the officers of the children of Israel: Notice what it says: and the officers of who? The children of Israel. So in Egypt they had taskmasters, officers working with the Egyptians to make sure the rest of us worked.
 
 
-*[[38:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2297s)]* Zoom in on the brother with the stick on the right. What color is he? Look at the Israelites in the pit working. What color are they? So they got in their museums the actual color of the Israelites in Egypt as black people. This book is called Jewish Civilization, but when you open the book you don't see their image, you see our images.
+*[[38:27](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2307s)]* Zoom in on the brother with the stick on the right. What color is he? Look at the Israelites in the pit working. What color are they? So they got in their museums the actual color of the Israelites in Egypt as black people. This book is called Jewish Civilization, but when you open the book you don't see their image, you see our images.
 
 <div class="reading">
 
-Reading from *Picture History of Jewish Civilization*  *[[39:09](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2349s)]*
+Reading from *Picture History of Jewish Civilization*  *[[39:29](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2369s)]*
 
 > Chained captives are shown on these painted clay facing plaques from a building erected by Ramses II in honor of the king's brave warriors, from the period of the 19th Dynasty.
 
@@ -150,7 +150,7 @@ Reading from *Picture History of Jewish Civilization*  *[[39:09](https://www.you
 </div>
 
 
-**[John 11:48](/bible/john/11#v48)**  *[[46:53](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2813s)]*
+**[John 11:48](/bible/john/11#v48)**  *[[47:36](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2856s)]*
 
 > <sup>[48](/bible/john/11#v48)</sup> If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.
 
@@ -159,7 +159,7 @@ Reading from *Picture History of Jewish Civilization*  *[[39:09](https://www.you
 
 <div class="reading">
 
-Reading from *The Roman Empire, the Empire of the* (1853)  *[[47:46](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2866s)]*
+Reading from *The Roman Empire, the Empire of the* (1853)  *[[49:05](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2945s)]*
 
 > The descendants of Esau, say the Jewish rabbins, the sworn enemies of the descendants of Jacob even to the end of the world,
 
@@ -172,14 +172,14 @@ Reading from *The Roman Empire, the Empire of the* (1853)  *[[47:46](https://www
 </div>
 
 
-**[Acts 4:27](/bible/acts/4#v27)**  *[[49:40](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=2980s)]*
+**[Acts 4:27](/bible/acts/4#v27)**  *[[50:37](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3037s)]*
 
 > <sup>[27](/bible/acts/4#v27)</sup> For of a truth against thy holy child Jesus, whom thou hast anointed, both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel, were gathered together,
 
 - both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel: And you had Israelites. That's how I'm showing y'all how the same wicked spirit in our people will cause them to join with their sworn enemy to fight against the sons and daughters of God.
 
 
-**[Psalms 2:1-4](/bible/psalms/2#v1)**  *[[52:11](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3131s)]*
+**[Psalms 2:1-4](/bible/psalms/2#v1)**  *[[52:39](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3159s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -198,7 +198,7 @@ Reading from *The Roman Empire, the Empire of the* (1853)  *[[47:46](https://www
 - He that sitteth in the heavens shall laugh: So although they do this to us, God says he's laughing. Lord, why are you laughing? They are killing us, they're imprisoning our people. He knows something many of us forgotten: the righteous can never die.
 
 
-**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[57:33](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3453s)]*
+**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[57:49](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3469s)]*
 
 > <sup>[11](/bible/1-maccabees/1#v11)</sup> In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.
 
@@ -209,7 +209,7 @@ Reading from *The Roman Empire, the Empire of the* (1853)  *[[47:46](https://www
 
 <div class="reading">
 
-Reading from Zionism, on the screen  *[[1:01:10](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3670s)]*
+Reading from Zionism, on the screen  *[[1:01:25](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3685s)]*
 
 > Zionism, derived from Zion, is a nationalist movement that emerged in the 19th century
 
@@ -224,7 +224,7 @@ Reading from Zionism, on the screen  *[[1:01:10](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:02:50](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3770s)]*
+Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:03:41](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3821s)]*
 
 > The term anti-Semitism has been used by the Jews to counter and conceal God's natural order and plan in the world,
 
@@ -241,7 +241,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:02:50](https://www.
 </div>
 
 
-**[John 9:22](/bible/john/9#v22)**  *[[1:06:33](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=3993s)]*
+**[John 9:22](/bible/john/9#v22)**  *[[1:07:04](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4024s)]*
 
 > <sup>[22](/bible/john/9#v22)</sup> These words spake his parents, because they feared the Jews: for the Jews had agreed already, that if any man did confess that he was Christ, he should be put out of the synagogue.
 
@@ -250,7 +250,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:02:50](https://www.
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:07:38](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4058s)]*
+Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:08:56](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4136s)]*
 
 > forcing him into either silence or loss of status in society, business or politics.
 
@@ -261,21 +261,21 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:07:38](https://www.
 
 <div class="reading">
 
-Reading from the book, back on the screen  *[[1:12:02](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4322s)]*
+Reading from the book, back on the screen  *[[1:12:31](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4351s)]*
 
 > The highest of the ancient high places was now secure for Jews to immigrate into and occupy.
 
 </div>
 
 
-**[Ezekiel 36:2](/bible/ezekiel/36#v2)**  *[[1:12:56](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4376s)]*
+**[Ezekiel 36:2](/bible/ezekiel/36#v2)**  *[[1:13:27](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4407s)]*
 
 > <sup>[2](/bible/ezekiel/36#v2)</sup> Thus saith the Lord God; Because the enemy hath said against you, Aha, even the ancient high places are ours in possession:
 
 - Aha, even the ancient high places are ours in possession: I don't think this was a coincidence at all. So he's talking about how they took the ancient high places of Israel for these Khazar, and that's exactly what Ezekiel 36 is saying.
 
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[1:14:38](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4478s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[1:14:55](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4495s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -288,7 +288,7 @@ Reading from the book, back on the screen  *[[1:12:02](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4525s)]*
+Reading from the book, back on the screen  *[[1:17:18](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4638s)]*
 
 > The case of Zionism is no different from, say, a group of Cree Indians from northern Canada becoming converted to Catholicism and then demanding a piece of the Vatican as a Cree homeland.
 
@@ -297,14 +297,14 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 </div>
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[1:19:06](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4746s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[1:19:49](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4789s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
 - which deceiveth the whole world: That's the white man. Y'all read that and then you looking for some spirit in the air. The one that deceives the whole earth is the man that has control over the educational system and the mass media.
 
 
-**[John 8:44](/bible/john/8#v44)**  *[[1:20:01](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4801s)]*
+**[John 8:44](/bible/john/8#v44)**  *[[1:20:44](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4844s)]*
 
 > <sup>[44](/bible/john/8#v44)</sup> Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.
 
@@ -313,7 +313,7 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 - He was a murderer from the beginning: That wasn't a spirit. That was Cain. That was a man on earth.
 
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[1:21:35](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4895s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[1:22:28](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=4948s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
@@ -328,9 +328,9 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 - but he shall be broken without hand: Christ ain't going to have to lift a finger to destroy him.
 
 
-*[[1:24:57](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5097s)]* So the robbers of our people would establish the vision. Write this down: this craft goes into their crafty counsel, it goes into their policies. The first thing they all had to do was come together to destroy the Israelites. That's number one.
+*[[1:25:24](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5124s)]* So the robbers of our people would establish the vision. Write this down: this craft goes into their crafty counsel, it goes into their policies. The first thing they all had to do was come together to destroy the Israelites. That's number one.
 
-**[Psalms 83:3-6](/bible/psalms/83#v3)**  *[[1:25:40](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5140s)]*
+**[Psalms 83:3-6](/bible/psalms/83#v3)**  *[[1:26:03](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5163s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -349,23 +349,23 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 - and the Ishmaelites: The Arabs is number two. That's why I said don't be crying for the Palestinians. God says they're number two on his hit list 'cause they destroyed us.
 
 
-*[[1:29:27](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5367s)]* So the next thing on them establishing the vision: they had to take our identity.
+*[[1:29:52](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5392s)]* So the next thing on them establishing the vision: they had to take our identity.
 
-**[Luke 1:5](/bible/luke/1#v5)**  *[[1:29:27](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5367s)]*
+**[Luke 1:5](/bible/luke/1#v5)**  *[[1:30:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5417s)]*
 
 > <sup>[5](/bible/luke/1#v5)</sup> There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.
 
 - There was in the days of Herod, the king of Judea: Herod the king of Judea: this was an Edomite, a Jewish convert.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[1:31:36](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5496s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[1:31:54](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5514s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
 - and Manaen, which had been brought up with Herod the tetrarch: This shows you the family of Herod the Great. Notice Agrippa is right there, Agrippa the First and Agrippa the Second.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:32:40](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5560s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:33:22](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5602s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -374,7 +374,7 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 - but are the synagogue of Satan: That was Herod, that was Agrippa, that was Bernice. The whole family line. So what I wanted out of verse 9: to show that they stole our identity even back then.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[1:36:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5777s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[1:35:39](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5739s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
@@ -385,7 +385,7 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 - be thou faithful unto death, and I will give thee a crown of life: That's immortality. I'm giving you immortality, don't worry about it.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:37:05](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5825s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:37:48](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5868s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -394,13 +394,13 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 - behold, I will make them to come and worship before thy feet: So did this happen yet, brothers? No. Where is this in history that Christ came and made people bow and worship before our feet? It ain't happened yet.
 
 
-*[[1:37:52](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5872s)]* So now the next thing, establishing the vision: Eliezer Ben-Yehuda. This is the guy that created the new modern Hebrew language. It originally said plain: he took remnants of the Russian language, the Polish language, the English language, Spanish, French, Arabic, and he merged them together. Now they wording it real confusing. That's why I got the book on it already. I don't like that internet stuff. They go in and mess things up.
+*[[1:38:33](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=5913s)]* So now the next thing, establishing the vision: Eliezer Ben-Yehuda. This is the guy that created the new modern Hebrew language. It originally said plain: he took remnants of the Russian language, the Polish language, the English language, Spanish, French, Arabic, and he merged them together. Now they wording it real confusing. That's why I got the book on it already. I don't like that internet stuff. They go in and mess things up.
 
 *[[1:40:36](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6036s)]* **In The News: A video of an Israeli instruction day for Wikipedia editors: "We want to be the guys who influence what is written there, how it's written, and to ensure that it's balanced and Zionist in nature."** — That's how far they go to push their agenda.
 
-*[[1:43:01](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6181s)]* So the next thing under establishing the vision is take the Holy Land. They had to take the Holy Land.
+*[[1:43:21](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6201s)]* So the next thing under establishing the vision is take the Holy Land. They had to take the Holy Land.
 
-**[Deuteronomy 11:24](/bible/deuteronomy/11#v24)**  *[[1:44:08](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6248s)]*
+**[Deuteronomy 11:24](/bible/deuteronomy/11#v24)**  *[[1:44:11](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6251s)]*
 
 > <sup>[24](/bible/deuteronomy/11#v24)</sup> Every place whereon the soles of your feet shall tread shall be yours: from the wilderness and Lebanon, from the river, the river Euphrates, even unto the uttermost sea shall your coast be.
 
@@ -409,14 +409,14 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 - even unto the uttermost sea shall your coast be: The Mediterranean, that's the great sea. So y'all see how Israel is all jacked up. They don't own the West Bank and they don't own Lebanon, they don't own up towards the Euphrates River. But they're trying to get it.
 
 
-**[Genesis 27:40](/bible/genesis/27#v40)**  *[[1:49:23](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6563s)]*
+**[Genesis 27:40](/bible/genesis/27#v40)**  *[[1:50:35](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6635s)]*
 
 > <sup>[40](/bible/genesis/27#v40)</sup> And by thy sword shalt thou live, and shalt serve thy brother; and it shall come to pass when thou shalt have the dominion, that thou shalt break his yoke from off thy neck.
 
 - And by thy sword shalt thou live: But how would they get the fatness of the earth? Through the art of war. That's how they got South Africa, that's how they got North America, that's how they got Australia, that's how they got Canada. And y'all see how they trying to get Israel today. It's the same concept of white supremacy.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:52:10](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6730s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:52:57](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=6777s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -429,7 +429,7 @@ Reading from the book, back on the screen  *[[1:15:25](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7023s)]*
+Reading from Lebanon, on the screen  *[[1:57:28](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7048s)]*
 
 > Lebanon is a primarily Arab country.
 
@@ -445,14 +445,14 @@ Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v
 - because they carried away captive the whole captivity, to deliver them up to Edom: See what Gaza did: they delivered us up to the. God said I'm not forgetting that. Did the Arabs have a hand in enslaving us? You best believe it. So it still applies today.
 
 
-**[Amos 1:9](/bible/amos/1#v9)**  *[[2:03:08](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7388s)]*
+**[Amos 1:9](/bible/amos/1#v9)**  *[[2:03:40](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7420s)]*
 
 > <sup>[9](/bible/amos/1#v9)</sup> Thus saith the Lord; For three transgressions of Tyrus, and for four, I will not turn away the punishment thereof; because they delivered up the whole captivity to Edom, and remembered not the brotherly covenant:
 
 - For three transgressions of Tyrus: Tyrus is Tyre. Inside Lebanon you got Tyre right there. So that's all in Lebanon. That was all once our land. So now we understand why these Israelis are bombing the southern end of Lebanon. They want those lands to establish the vision that they are the sons and daughters of God.
 
 
-**[Jeremiah 47:4-5](/bible/jeremiah/47#v4)**  *[[2:05:06](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7506s)]*
+**[Jeremiah 47:4-5](/bible/jeremiah/47#v4)**  *[[2:05:53](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7553s)]*
 
 > <sup>[4](/bible/jeremiah/47#v4)</sup> Because of the day that cometh to spoil all the Philistines, and to cut off from Tyrus and Zidon every helper that remaineth: for the Lord will spoil the Philistines, the remnant of the country of Caphtor.
 
@@ -467,7 +467,7 @@ Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v
 - how long wilt thou cut thyself: Tatbir is a ritual that the Shiites, all Muslims don't do this, only the Shiites do this, where they cut themselves. So that's the Shiite Arabs.
 
 
-**[2 Esdras 15:20](/bible/2-esdras/15#v20)**  *[[2:10:08](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7808s)]*
+**[2 Esdras 15:20](/bible/2-esdras/15#v20)**  *[[2:10:51](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7851s)]*
 
 > <sup>[20](/bible/2-esdras/15#v20)</sup> Behold, saith God, I will call together all the kings of the earth to reverence me, which are from the rising of the sun, from the south, from the east, and Libanus; to turn themselves one against another, and repay the things that they have done to them.
 
@@ -476,7 +476,7 @@ Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v
 - to turn themselves one against another: So God's going to make all these nations fight each other, including Lebanon. Why? Because of what they did to God's chosen people. That's why I said don't cry for the Arabs. You may have forgotten, but God has not forgotten.
 
 
-**[Zechariah 10:10](/bible/zechariah/10#v10)**  *[[2:12:53](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7973s)]*
+**[Zechariah 10:10](/bible/zechariah/10#v10)**  *[[2:13:02](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=7982s)]*
 
 > <sup>[10](/bible/zechariah/10#v10)</sup> I will bring them again also out of the land of Egypt, and gather them out of Assyria; and I will bring them into the land of Gilead and Lebanon; and place shall not be found for them.
 
@@ -487,21 +487,21 @@ Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v
 - and place shall not be found for them: Ain't going to be enough room for us.
 
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[2:16:05](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8165s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[2:16:39](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8199s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
 - we must through much tribulation enter into the kingdom of God: Now we all want that good part. But there's a doorway for us to get there. That's what these classes are about: to instruct us, to prepare us for what is to come. How will you apply during the time of tribulation?
 
 
-**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[2:16:59](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8219s)]*
+**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[2:17:41](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8261s)]*
 
 > <sup>[22](/bible/lamentations/3#v22)</sup> It is of the Lord’s mercies that we are not consumed, because his compassions fail not.
 
 - It is of the Lord's mercies that we are not consumed: So brothers, it ain't up to Martin Luther King or Malcolm X or Marcus Garvey. We must always give credit and praise to the Lord.
 
 
-**[Lamentations 3:40-42](/bible/lamentations/3#v40)**  *[[2:17:59](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8279s)]*
+**[Lamentations 3:40-42](/bible/lamentations/3#v40)**  *[[2:18:16](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8296s)]*
 
 > <sup>[40](/bible/lamentations/3#v40)</sup> Let us search and try our ways, and turn again to the Lord.
 
@@ -516,7 +516,7 @@ Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v
 - We have transgressed and have rebelled: We got to admit that thing. That's what slavery is about. He didn't pardon us. In fact we still here.
 
 
-**[Lamentations 3:46](/bible/lamentations/3#v46)**  *[[2:20:44](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8444s)]*
+**[Lamentations 3:46](/bible/lamentations/3#v46)**  *[[2:21:10](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8470s)]*
 
 > <sup>[46](/bible/lamentations/3#v46)</sup> All our enemies have opened their mouths against us.
 
@@ -529,14 +529,14 @@ Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v
     So the first accusation: they accuse us of not being the people of God. They say you're Negroes, you're Puerto Ricans, you're not the people of God. All the other nations follow suit behind this white man and say the same talking points.
 
 
-**[Lamentations 3:53](/bible/lamentations/3#v53)**  *[[2:23:14](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8594s)]*
+**[Lamentations 3:53](/bible/lamentations/3#v53)**  *[[2:23:16](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8596s)]*
 
 > <sup>[53](/bible/lamentations/3#v53)</sup> They have cut off my life in the dungeon, and cast a stone upon me.
 
 - They have cut off my life in the dungeon, and cast a stone upon me: Prison. Cast a stone means you don't get out. How many black political leaders are in there to this day? Not because they hated white people, but because they love their own people.
 
 
-**[Matthew 23:37-38](/bible/matthew/23#v37)**  *[[2:25:58](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8758s)]*
+**[Matthew 23:37-38](/bible/matthew/23#v37)**  *[[2:26:02](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8762s)]*
 
 > <sup>[37](/bible/matthew/23#v37)</sup> O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!
 
@@ -551,7 +551,7 @@ Reading from Lebanon, on the screen  *[[1:57:03](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *Foxe's Book of Martyrs* by John Foxe  *[[2:26:46](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8806s)]*
+Reading from *Foxe's Book of Martyrs* by John Foxe  *[[2:28:39](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=8919s)]*
 
 > Jerome saith that he was crucified, his head being down and his feet upward, himself so requiring, because he was, he said, unworthy to be crucified after the same form and manner as the Lord was.
 
@@ -564,7 +564,7 @@ Reading from *Foxe's Book of Martyrs* by John Foxe  *[[2:26:46](https://www.yout
 </div>
 
 
-**[John 16:1-2](/bible/john/16#v1)**  *[[2:31:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=9077s)]*
+**[John 16:1-2](/bible/john/16#v1)**  *[[2:31:52](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=9112s)]*
 
 > <sup>[1](/bible/john/16#v1)</sup> These things have I spoken unto you, that ye should not be offended.
 
@@ -581,7 +581,7 @@ Reading from *Foxe's Book of Martyrs* by John Foxe  *[[2:26:46](https://www.yout
 - whosoever killeth you will think that he doeth God service: Like Paul: when he was Saul, he thought he was doing God's service.
 
 
-**[John 16:8](/bible/john/16#v8)**  *[[2:39:21](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=9561s)]*
+**[John 16:8](/bible/john/16#v8)**  *[[2:39:23](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=9563s)]*
 
 > <sup>[8](/bible/john/16#v8)</sup> And when he is come, he will reprove the world of sin, and of righteousness, and of judgment:
 
@@ -596,7 +596,7 @@ Reading from *Foxe's Book of Martyrs* by John Foxe  *[[2:26:46](https://www.yout
 - and of righteousness, and of judgment: Righteousness: keeping the commandments in Christ. Judgment: prophecies of what is to come. That's what your churches are not doing.
 
 
-**[John 16:13](/bible/john/16#v13)**  *[[2:42:05](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=9725s)]*
+**[John 16:13](/bible/john/16#v13)**  *[[2:41:57](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=9717s)]*
 
 > <sup>[13](/bible/john/16#v13)</sup> Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.
 
@@ -605,7 +605,7 @@ Reading from *Foxe's Book of Martyrs* by John Foxe  *[[2:26:46](https://www.yout
 - and he will shew you things to come: The Holy Spirit will show you prophecies of what's going to happen.
 
 
-**[Matthew 24:9-13](/bible/matthew/24#v9)**  *[[2:47:18](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=10038s)]*
+**[Matthew 24:9-13](/bible/matthew/24#v9)**  *[[2:47:09](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=10029s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
@@ -628,7 +628,7 @@ Reading from *Foxe's Book of Martyrs* by John Foxe  *[[2:26:46](https://www.yout
 
 <div class="reading">
 
-Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:03:22](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11002s)]*
+Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:03:53](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11033s)]*
 
 > 1. Prevent the coalition of militant black nationalist groups.
 
@@ -646,7 +646,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:03:22](https
 - and gnasheth upon him with his teeth: They accuse us of not being a people of God. They accuse us of being deadbeat dads.
 
 
-**[Psalms 64:2](/bible/psalms/64#v2)**  *[[3:06:07](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11167s)]*
+**[Psalms 64:2](/bible/psalms/64#v2)**  *[[3:06:27](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11187s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -655,7 +655,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:03:22](https
 
 <div class="reading">
 
-Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:07:55](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11275s)]*
+Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:08:00](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11280s)]*
 
 > In unity there is strength;
 
@@ -668,7 +668,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:07:55](https
 </div>
 
 
-**[Zechariah 13:7](/bible/zechariah/13#v7)**  *[[3:08:46](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11326s)]*
+**[Zechariah 13:7](/bible/zechariah/13#v7)**  *[[3:09:37](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11377s)]*
 
 > <sup>[7](/bible/zechariah/13#v7)</sup> Awake, O sword, against my shepherd, and against the man that is my fellow, saith the Lord of hosts: smite the shepherd, and the sheep shall be scattered: and I will turn mine hand upon the little ones.
 
@@ -677,39 +677,39 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:07:55](https
 - and I will turn mine hand upon the little ones: None of the righteous is going to fall by the wayside.
 
 
-**[Revelation 7:4](/bible/revelation/7#v4)**  *[[3:09:56](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11396s)]*
+**[Revelation 7:4](/bible/revelation/7#v4)**  *[[3:10:31](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11431s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
 - an hundred and forty and four thousand: Here's the mistake. 144,000 that's able to unify and electrify. It's not just one guy. You men are brought in here to do just that: to unify the people, electrify the people with the word of God.
 
 
-**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[3:11:46](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11506s)]*
+**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[3:12:58](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11578s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
 - Endeavouring to keep the unity of the Spirit: Our job, brothers, is to unify the people. It's about unifying the people all under the one true king, Christ.
 
 
-**[Luke 24:32](/bible/luke/24#v32)**  *[[3:12:46](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11566s)]*
+**[Luke 24:32](/bible/luke/24#v32)**  *[[3:13:18](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11598s)]*
 
 > <sup>[32](/bible/luke/24#v32)</sup> And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?
 
 - Did not our heart burn within us: I can't stand a boring teacher. When you teach the scriptures, brother, you're supposed to make people's heart burn within them.
 
 
-**[Jeremiah 20:9](/bible/jeremiah/20#v9)**  *[[3:13:34](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11614s)]*
+**[Jeremiah 20:9](/bible/jeremiah/20#v9)**  *[[3:14:03](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11643s)]*
 
 > <sup>[9](/bible/jeremiah/20#v9)</sup> Then I said, I will not make mention of him, nor speak any more in his name. But his word was in mine heart as a burning fire shut up in my bones, and I was weary with forbearing, and I could not stay.
 
 - and I could not stay: He said, I couldn't hold it back. If you're reading the Bible and you're falling asleep, that's the devil. That's the electrifying teacher the FBI is afraid of.
 
 
-*[[3:16:56](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11816s)]* Remember we went to 1 Corinthians 13: charity is not puffed up. So when the people come in, our job is not to me, me, me, me. Point to the King. Follow him. Make sure your house that you're building is not on me, 'cause as men we can fall. But as long as your house is built upon Christ, you're going to be good.
+*[[3:17:22](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11842s)]* Remember we went to 1 Corinthians 13: charity is not puffed up. So when the people come in, our job is not to me, me, me, me. Point to the King. Follow him. Make sure your house that you're building is not on me, 'cause as men we can fall. But as long as your house is built upon Christ, you're going to be good.
 
 <div class="reading">
 
-Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:18:08](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11888s)]*
+Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:18:22](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=11902s)]*
 
 > King could be a very real contender for this position should he abandon his supposed obedience to white liberal doctrines (nonviolence) and embrace black nationalism.
 
@@ -720,21 +720,21 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:18:08](https
 </div>
 
 
-**[Luke 16:9](/bible/luke/16#v9)**  *[[3:21:09](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12069s)]*
+**[Luke 16:9](/bible/luke/16#v9)**  *[[3:21:26](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12086s)]*
 
 > <sup>[9](/bible/luke/16#v9)</sup> And I say unto you, Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.
 
 - Make to yourselves friends of the mammon of unrighteousness: We don't always have to be an a-hole. Use wisdom with people. Sure, they're not your people, but use wisdom wherever you are.
 
 
-**[Ezra 4:3](/bible/ezra/4#v3)**  *[[3:23:05](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12185s)]*
+**[Ezra 4:3](/bible/ezra/4#v3)**  *[[3:24:00](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12240s)]*
 
 > <sup>[3](/bible/ezra/4#v3)</sup> But Zerubbabel, and Jeshua, and the rest of the chief of the fathers of Israel, said unto them, Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the Lord God of Israel, as king Cyrus the king of Persia hath commanded us.
 
 - Ye have nothing to do with us to build an house unto our God: So that's called nationalism. They were for their people and their people only.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[3:24:04](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12244s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[3:24:37](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12277s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
@@ -743,7 +743,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:18:08](https
 
 <div class="reading">
 
-Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12371s)]*
+Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:35](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12395s)]*
 
 > You must discredit those groups and individuals to, first, the responsible Negro community.
 
@@ -756,7 +756,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 </div>
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[3:28:51](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12531s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[3:29:41](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12581s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -767,21 +767,21 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - And he shall turn the heart of the fathers to the children: Because we would lose our identity. Elijah would have to come and restore that to us.
 
 
-**[Nehemiah 9:27](/bible/nehemiah/9#v27)**  *[[3:30:30](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12630s)]*
+**[Nehemiah 9:27](/bible/nehemiah/9#v27)**  *[[3:31:13](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12673s)]*
 
 > <sup>[27](/bible/nehemiah/9#v27)</sup> Therefore thou deliveredst them into the hand of their enemies, who vexed them: and in the time of their trouble, when they cried unto thee, thou heardest them from heaven; and according to thy manifold mercies thou gavest them saviours, who saved them out of the hand of their enemies.
 
 - thou gavest them saviours: Every captivity the Lord would send saviors. There was never a captivity when there were no saviors.
 
 
-**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[3:31:33](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12693s)]*
+**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[3:31:57](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12717s)]*
 
 > <sup>[21](/bible/obadiah/1#v21)</sup> And saviours shall come up on mount Zion to judge the mount of Esau; and the kingdom shall be the Lord’s.
 
 - And saviours shall come up on mount Zion: So those saviors from the past would come in these last days. So you men need to understand who you are in this truth.
 
 
-**[2 Esdras 1:35](/bible/2-esdras/1#v35)**  *[[3:31:33](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12693s)]*
+**[2 Esdras 1:35](/bible/2-esdras/1#v35)**  *[[3:32:28](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12748s)]*
 
 > <sup>[35](/bible/2-esdras/1#v35)</sup> Your houses will I give to a people that shall come; which not having heard of me yet shall believe me; to whom I have shewed no signs, yet they shall do that I have commanded them.
 
@@ -790,7 +790,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - which not having heard of me yet shall believe me: We didn't hear of the one true God who looked like us, his hair was like pure wool. But yet when we did hear it, we believed.
 
 
-**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[3:34:28](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12868s)]*
+**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[3:35:22](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=12922s)]*
 
 > <sup>[18](/bible/2-esdras/2#v18)</sup> For thy help will I send my servants Esay and Jeremy, after whose counsel I have sanctified and prepared for thee twelve trees laden with divers fruits,
 
@@ -799,7 +799,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - twelve trees laden with divers fruits: That's the 12 apostles. So in these last days everybody's coming back. Somewhere in this truth there's Abraham, there is an Isaac, there is Jacob, there is Isaiah, there's Jeremiah. Learn to honor and respect one another.
 
 
-**[Revelation 6:11](/bible/revelation/6#v11)**  *[[3:37:11](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13031s)]*
+**[Revelation 6:11](/bible/revelation/6#v11)**  *[[3:37:42](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13062s)]*
 
 > <sup>[11](/bible/revelation/6#v11)</sup> And white robes were given unto every one of them; and it was said unto them, that they should rest yet for a little season, until their fellowservants also and their brethren, that should be killed as they were, should be fulfilled.
 
@@ -808,7 +808,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - and their brethren, that should be killed as they were, should be fulfilled: That's you and I. There's a remnant of men and women alive to die, to perish through trials, tribulation, persecution.
 
 
-**[2 Esdras 16:70-71](/bible/2-esdras/16#v70)**  *[[3:38:01](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13081s)]*
+**[2 Esdras 16:70-71](/bible/2-esdras/16#v70)**  *[[3:38:41](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13121s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -819,14 +819,14 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - spoiling and destroying those that fear the Lord: We ain't going to sugarcoat it. All you men and women must know what you are involved in.
 
 
-**[Hebrews 12:4](/bible/hebrews/12#v4)**  *[[3:42:58](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13378s)]*
+**[Hebrews 12:4](/bible/hebrews/12#v4)**  *[[3:43:04](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13384s)]*
 
 > <sup>[4](/bible/hebrews/12#v4)</sup> Ye have not yet resisted unto blood, striving against sin.
 
 - Ye have not yet resisted unto blood, striving against sin: We have not yet gotten to this point like our foremothers, our forefathers. That's why I said there's no revolution without bloodshed.
 
 
-**[Wisdom of Solomon 3:5-6](/bible/wisdom-of-solomon/3#v5)**  *[[3:45:21](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13521s)]*
+**[Wisdom of Solomon 3:5-6](/bible/wisdom-of-solomon/3#v5)**  *[[3:45:11](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13511s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/3#v5)</sup> And having been a little chastised, they shall be greatly rewarded: for God proved them, and found them worthy for himself.
 
@@ -841,14 +841,14 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - and received them as a burnt offering: So our death is like a burnt offering to the Lord.
 
 
-**[Sirach 41:3](/bible/sirach/41#v3)**  *[[3:46:55](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13615s)]*
+**[Sirach 41:3](/bible/sirach/41#v3)**  *[[3:47:53](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13673s)]*
 
 > <sup>[3](/bible/sirach/41#v3)</sup> Fear not the sentence of death, remember them that have been before thee, and that come after; for this is the sentence of the Lord over all flesh.
 
 - for this is the sentence of the Lord over all flesh: All flesh dies. This flesh is not meant to go on.
 
 
-**[John 11:25-26](/bible/john/11#v25)**  *[[3:47:59](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13679s)]*
+**[John 11:25-26](/bible/john/11#v25)**  *[[3:48:24](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13704s)]*
 
 > <sup>[25](/bible/john/11#v25)</sup> Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:
 >
@@ -857,7 +857,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - And whosoever liveth and believeth in me shall never die. Believest thou this: That's a level of faith we all have to attain to. That comes through constant reading and meditating the scriptures, day in and day out.
 
 
-**[Isaiah 57:1-2](/bible/isaiah/57#v1)**  *[[3:49:36](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13776s)]*
+**[Isaiah 57:1-2](/bible/isaiah/57#v1)**  *[[3:49:49](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13789s)]*
 
 > <sup>[1](/bible/isaiah/57#v1)</sup> The righteous perisheth, and no man layeth it to heart: and merciful men are taken away, none considering that the righteous is taken away from the evil to come.
 
@@ -868,7 +868,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - each one walking in his uprightness: See that: each one walking. So that's the men and women who died keeping this truth.
 
 
-**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[3:51:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13877s)]*
+**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[3:51:37](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13897s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -877,7 +877,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - and yet shall not see the wide: What we see in Palestine is going to happen here eventually, just watch. They ain't going to differentiate.
 
 
-**[Revelation 18:21](/bible/revelation/18#v21)**  *[[3:53:05](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13985s)]*
+**[Revelation 18:21](/bible/revelation/18#v21)**  *[[3:53:14](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=13994s)]*
 
 > <sup>[21](/bible/revelation/18#v21)</sup> And a mighty angel took up a stone like a great millstone, and cast it into the sea, saying, Thus with violence shall that great city Babylon be thrown down, and shall be found no more at all.
 
@@ -890,7 +890,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
     NATO is going to turn on the United States of America. They're going to turn and burn this place down. That's the prophecy.
 
 
-**[Wisdom of Solomon 2:15-16](/bible/wisdom-of-solomon/2#v15)**  *[[3:57:55](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14275s)]*
+**[Wisdom of Solomon 2:15-16](/bible/wisdom-of-solomon/2#v15)**  *[[3:58:14](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14294s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/2#v15)</sup> He is grievous unto us even to behold: for his life is not like other men’s, his ways are of another fashion.
 
@@ -901,14 +901,14 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - We are esteemed of him as counterfeits: As fakes. They are not the Jews, they are fakes, they are phonies.
 
 
-**[Matthew 16:18](/bible/matthew/16#v18)**  *[[3:59:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14357s)]*
+**[Matthew 16:18](/bible/matthew/16#v18)**  *[[3:59:51](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14391s)]*
 
 > <sup>[18](/bible/matthew/16#v18)</sup> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 
 - and the gates of hell shall not prevail against it: Revelation 7:4: that's an example of the gates of hell will not prevail.
 
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[4:00:09](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14409s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[4:00:41](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14441s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -917,28 +917,28 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - but it shall break in pieces and consume all these kingdoms: We're going to break in pieces all the other nations.
 
 
-**[Wisdom of Solomon 2:19](/bible/wisdom-of-solomon/2#v19)**  *[[4:01:50](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14510s)]*
+**[Wisdom of Solomon 2:19](/bible/wisdom-of-solomon/2#v19)**  *[[4:02:01](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14521s)]*
 
 > <sup>[19](/bible/wisdom-of-solomon/2#v19)</sup> Let us examine him with despitefulness and torture, that we may know his meekness, and prove his patience.
 
 - Let us examine him with despitefulness and torture: They're going to torture some of us. COINTELPRO was just the beginning.
 
 
-**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[4:02:00](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14520s)]*
+**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[4:02:37](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14557s)]*
 
 > <sup>[26](/bible/2-esdras/6#v26)</sup> And the men that are received shall see it, who have not tasted death from their birth: and the heart of the inhabitants shall be changed, and turned into another meaning.
 
 - who have not tasted death from their birth: Our children will not taste death, meaning they going to see Christ when he returns.
 
 
-**[Zechariah 13:8](/bible/zechariah/13#v8)**  *[[4:02:37](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14557s)]*
+**[Zechariah 13:8](/bible/zechariah/13#v8)**  *[[4:03:10](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14590s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
 - two parts therein shall be cut off and die; but the third shall be left therein: Two thirds going to be cut off and die. The third part, they're going to be left.
 
 
-**[1 Thessalonians 4:16-17](/bible/1-thessalonians/4#v16)**  *[[4:04:17](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14657s)]*
+**[1 Thessalonians 4:16-17](/bible/1-thessalonians/4#v16)**  *[[4:05:00](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14700s)]*
 
 > <sup>[16](/bible/1-thessalonians/4#v16)</sup> For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:
 
@@ -949,21 +949,21 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 - shall be caught up together with them in the clouds: Where's the dead at? They in the clouds with the Lord. They were up on high already.
 
 
-**[Revelation 7:14](/bible/revelation/7#v14)**  *[[4:09:23](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=14963s)]*
+**[Revelation 7:14](/bible/revelation/7#v14)**  *[[4:10:13](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=15013s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
 - These are they which came out of great tribulation: So we took off the mortal body and got the celestial body.
 
 
-**[Deuteronomy 4:29](/bible/deuteronomy/4#v29)**  *[[4:10:11](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=15011s)]*
+**[Deuteronomy 4:29](/bible/deuteronomy/4#v29)**  *[[4:11:20](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=15080s)]*
 
 > <sup>[29](/bible/deuteronomy/4#v29)</sup> But if from thence thou shalt seek the Lord thy God, thou shalt find him, if thou seek him with all thy heart and with all thy soul.
 
 - But if from thence thou shalt seek the Lord thy God, thou shalt find him: If from the lands of our captivity we turn and seek the Lord our God, we shall find him.
 
 
-**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[4:11:47](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=15107s)]*
+**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[4:12:21](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=15141s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -978,7 +978,7 @@ Reading from The FBI sets goals for COINTELPRO, on the screen  *[[3:26:11](https
 
 ## In Closing
 
-*[[4:13:39](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=15219s)]* So we must build our faith, men and women, 'cause we know what's going to happen. We see judgment on the nations and we think we're going to be excluded. We're not going to be excluded. Only difference is we going to hope for the wide. We going to go through strait things, but we hope for the kingdom. So we must prepare our souls, our spirit, our children. 12 tribes, 12 tribes. Who are we? And with that we say shalom.
+*[[4:13:35](https://www.youtube.com/watch?v=SrkPVVmvyxY&t=15215s)]* So we must build our faith, men and women, 'cause we know what's going to happen. We see judgment on the nations and we think we're going to be excluded. We're not going to be excluded. Only difference is we going to hope for the wide. We going to go through strait things, but we hope for the kingdom. So we must prepare our souls, our spirit, our children. 12 tribes, 12 tribes. Who are we? And with that we say shalom.
 
 ---
 

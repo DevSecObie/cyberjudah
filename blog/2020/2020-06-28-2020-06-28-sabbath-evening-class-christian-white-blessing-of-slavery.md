@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "justic
 
 ## Introduction
 
-*[[31:54](https://www.youtube.com/watch?v=3e9juUt_UI0&t=1914s)]* All right, so we were gonna touch some heavy stuff today. Brothers, how you're doing this Sabbath day? Today we're gonna talk about one of my favorite topics besides the sisters: talking about Christianity. Another battle in the streets of Atlanta. Demons, demons, demons, from the time we opened to the time we closed out. All hell broke loose there, so you know we doing something right. We're gonna open up and talk about the white minister talked about the white blessings of slavery, so I wanted to definitely bring this out. Before we look at the videos, I want to preface today's class by reading this. I saw Deacon Abbayael's class yesterday. If you hadn't seen it, Deacon Abbayael's class, he went over this. But this is heavy.
+*[[32:00](https://www.youtube.com/watch?v=3e9juUt_UI0&t=1920s)]* All right, so we were gonna touch some heavy stuff today. Brothers, how you're doing this Sabbath day? Today we're gonna talk about one of my favorite topics besides the sisters: talking about Christianity. Another battle in the streets of Atlanta. Demons, demons, demons, from the time we opened to the time we closed out. All hell broke loose there, so you know we doing something right. We're gonna open up and talk about the white minister talked about the white blessings of slavery, so I wanted to definitely bring this out. Before we look at the videos, I want to preface today's class by reading this. I saw Deacon Abbayael's class yesterday. If you hadn't seen it, Deacon Abbayael's class, he went over this. But this is heavy.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[35:34](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2134s)]*
+Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[36:05](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2165s)]*
 
 > The Meritorious Manumission Act of 1710 was enacted in Virginia during the enslavement periods of Africans in America. It was a legal act of freeing a slave for good deeds, as defined by the National Public Policy, and could be granted to a slave who saved the life of a white master or his property
 
@@ -42,11 +42,11 @@ Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[35:34]
 
 *[[39:15](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2355s)]* **In The News: “The Beloved Community”: Dan Cathy, the CEO of Chick-fil-A, Pastor Louie Giglio and the Christian rapper Lecrae** — So this is Dan Cathy, he's the CEO of Chick-fil-A, that's him on the right. The man in the middle, Edomite in the middle, is Pastor Louie Giglio, and the black guy in the white t-shirt on your left is Lecrae. He's a Christian rapper.
 
-*[[44:22](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2662s)]* **In The News: Pastor Louie Giglio: “We understand the curse that was slavery, white people do, and we say that was bad, but we missed the blessing of slavery, that it actually built up the framework for the world that white people live in and lived in.”** — Y'all see the brother nodding his head? Black man is nodding his head in agreement.
+*[[44:57](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2697s)]* **In The News: Pastor Louie Giglio: “We understand the curse that was slavery, white people do, and we say that was bad, but we missed the blessing of slavery, that it actually built up the framework for the world that white people live in and lived in.”** — Y'all see the brother nodding his head? Black man is nodding his head in agreement.
 
 *[[46:11](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2771s)]* **In The News: Pastor Louie Giglio: “I think maybe a great thing for me is to call it white blessing.”** — So the white blessing, and the brother is nodding his head. See, this is that meritorious manumission: he will never speak against this man or white culture or whatever the hell it is. So he talked about the curse of slavery, and I'm glad he used those words. I want all you Christians to listen good: we gonna go over the curse of slavery.
 
-**[Sirach 41:6-7](/bible/sirach/41#v6)**  *[[46:57](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2817s)]*
+**[Sirach 41:6-7](/bible/sirach/41#v6)**  *[[47:32](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2852s)]*
 
 > <sup>[6](/bible/sirach/41#v6)</sup> The inheritance of sinners’ children shall perish, and their posterity shall have a perpetual reproach.
 
@@ -63,7 +63,7 @@ Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[35:34]
 
 *[[48:37](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2917s)]* Now what we want to do is talk about the curse of slavery, and I'm glad Pastor Louie Giglio used those words together, and I hope the brother Lecrae will pay close attention. We're gonna go through the curses.
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[48:37](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2917s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[49:09](https://www.youtube.com/watch?v=3e9juUt_UI0&t=2949s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -76,7 +76,7 @@ Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[35:34]
     When we get to chapter 28, verses 1 through 14 gives us the blessings if we keep God's commandments. But when we get to verse 15, Moses gives us the flipside, if we break those very same commandments.
 
 
-**[Deuteronomy 28:30](/bible/deuteronomy/28#v30)**  *[[50:15](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3015s)]*
+**[Deuteronomy 28:30](/bible/deuteronomy/28#v30)**  *[[50:34](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3034s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 
@@ -89,7 +89,7 @@ Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[35:34]
     Now this was said to one of the kings of Judah who was doing his wickedness. Woe unto him that buildeth his house by unrighteousness: did the white man have this place built up by unrighteousness? You better believe it. That useth his neighbour's service without wages: did the white man pay us anything for what our ancestors built here? Not a damn thing. None of our ancestors got paid. Look at that: men and women and children.
 
 
-**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[52:54](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3174s)]*
+**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[53:08](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3188s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -102,7 +102,7 @@ Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[35:34]
 - shall a nation which thou knowest not eat up: That's talking about the Dutch, the French, the Portuguese, the Spanish, the English, the British, the Germans. So when it talks about the fruit of thy land, it also goes into what's under the land: that's your diamonds, your gold, your minerals, your bauxite, your tin, your iron.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[56:25](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3385s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[56:38](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3398s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
@@ -117,7 +117,7 @@ Reading from The Meritorious Manumission Act of 1710, shown on screen  *[[35:34]
 
 <div class="reading">
 
-Reading from “The branding”, beside a sketch of branding irons, shown on screen  *[[57:28](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3448s)]*
+Reading from “The branding”, beside a sketch of branding irons, shown on screen  *[[57:58](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3478s)]*
 
 > Before embarking, slaves were branded with iron like those above so that dealers could identify their own slaves when property belonging to several dealers were shipped together.
 
@@ -126,16 +126,16 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 </div>
 
 
-*[[58:22](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3502s)]* And what they branded us with was Gentile names. The names we had, they changed and gave us Gentile names. So they branded us with the names like Smith, Johnson, Washington, Wilson.
+*[[58:51](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3531s)]* And what they branded us with was Gentile names. The names we had, they changed and gave us Gentile names. So they branded us with the names like Smith, Johnson, Washington, Wilson.
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[59:17](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3557s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[59:27](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3567s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - a proverb, and a byword: So our proverb and a byword also goes with, besides your family name being changed to Gentile names, it goes to your national names being changed. No longer were you an Israelite. If you went to Babylon, you were known as a Babylonian; modern day Babylon today is Iraq. Or they call us British citizens, American citizens, Jamaica citizens, Haitian citizens, Brazilian, so forth and so on. So our family name was changed, as well as our national names.
 
 
-**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[1:00:09](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3609s)]*
+**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[1:00:21](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3621s)]*
 
 > <sup>[43](/bible/deuteronomy/28#v43)</sup> The stranger that is within thee shall get up above thee very high; and thou shalt come down very low.
 
@@ -146,7 +146,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - He shall lend to thee, and thou shalt not lend to him: So that's why these banks are not owned by us. The IMF, the International Monetary Fund, and the World Bank is owned by the white man, where all nations money's filter through.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:00:59](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3659s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:01:15](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3675s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -161,7 +161,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - a yoke of iron upon thy neck: Look at these different types of yokes of iron that they put on us. In order to prove the Bible is a fairytale based on what we're reading, you would have to prove that slavery never happened, and you can't do that. So that means the Bible is 100% truth.
 
 
-**[Deuteronomy 28:23](/bible/deuteronomy/28#v23)**  *[[1:02:34](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3754s)]*
+**[Deuteronomy 28:23](/bible/deuteronomy/28#v23)**  *[[1:03:34](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3814s)]*
 
 > <sup>[23](/bible/deuteronomy/28#v23)</sup> And thy heaven that is over thy head shall be brass, and the earth that is under thee shall be iron.
 
@@ -170,7 +170,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - the earth that is under thee shall be iron: The words of God are twofold. Meaning we had brass bells over our head and iron shackles on our ankles.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:04:23](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3863s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:04:28](https://www.youtube.com/watch?v=3e9juUt_UI0&t=3868s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -185,7 +185,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
     This is in Mecca: the Kaaba stone, where people from all around the world who claim Islam go to kiss that black stone.
 
 
-**[Jeremiah 3:2](/bible/jeremiah/3#v2)**  *[[1:11:06](https://www.youtube.com/watch?v=3e9juUt_UI0&t=4266s)]*
+**[Jeremiah 3:2](/bible/jeremiah/3#v2)**  *[[1:11:25](https://www.youtube.com/watch?v=3e9juUt_UI0&t=4285s)]*
 
 > <sup>[2](/bible/jeremiah/3#v2)</sup> Lift up thine eyes unto the high places, and see where thou hast not been lien with. In the ways hast thou sat for them, as the Arabian in the wilderness; and thou hast polluted the land with thy whoredoms and with thy wickedness.
 
@@ -194,14 +194,14 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - as the Arabian in the wilderness: God has prophesied we sat for the Arabians in slavery in the wilderness. They even took us as far as Iran and Iraq, where they forced us to worship the Kaaba, they forced us to worship Allah. And they truly treated us ruthlessly: they were murdering us, killing us, castrating the men. We love our people, but we must convey the truth of history and the biblical prophecies to them, so that our people can repent. So we sat for them in slavery, and they taught us and forced Islam on us. Men and women, heads down, depressed, fear, sorrow. These are the poor in spirit.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:15:08](https://www.youtube.com/watch?v=3e9juUt_UI0&t=4508s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:15:46](https://www.youtube.com/watch?v=3e9juUt_UI0&t=4546s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
 - even wood and stone: Here's an example of us serving other gods, even wood and stone: they got the black woman kissing white Jesus. Although the rapper Lecrae doesn't realize it, this is him. That's spiritually him, that's Kirk Franklin, that's TD Jakes. This is what we're reading about: the curse that God put on us for breaking the commandments.
 
 
-**[Deuteronomy 28:65](/bible/deuteronomy/28#v65)**  *[[1:17:55](https://www.youtube.com/watch?v=3e9juUt_UI0&t=4675s)]*
+**[Deuteronomy 28:65](/bible/deuteronomy/28#v65)**  *[[1:18:19](https://www.youtube.com/watch?v=3e9juUt_UI0&t=4699s)]*
 
 > <sup>[65](/bible/deuteronomy/28#v65)</sup> And among these nations shalt thou find no ease, neither shall the sole of thy foot have rest: but the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind:
 
@@ -210,7 +210,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - find no ease: They cut our hands off. This is what the Belgians did to us under Leopold. And you Latinos, don't even dare laugh, because they did the same thing to you under the Spanish. This is what the white good Christians did to us under the curse that God put on the Israelites, and all this is verification of who we are. Good old Christian white folks. And they want to teach us about God.
 
 
-**[Lamentations 5:12](/bible/lamentations/5#v12)**  *[[1:23:37](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5017s)]*
+**[Lamentations 5:12](/bible/lamentations/5#v12)**  *[[1:23:40](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5020s)]*
 
 > <sup>[12](/bible/lamentations/5#v12)</sup> Princes are hanged up by their hand: the faces of elders were not honoured.
 
@@ -219,14 +219,14 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - the faces of elders were not honoured: Didn't give a damn, and they hung us up by our hands and went beat the hell out of us.
 
 
-**[Jeremiah 20:2](/bible/jeremiah/20#v2)**  *[[1:24:35](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5075s)]*
+**[Jeremiah 20:2](/bible/jeremiah/20#v2)**  *[[1:25:38](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5138s)]*
 
 > <sup>[2](/bible/jeremiah/20#v2)</sup> Then Pashur smote Jeremiah the prophet, and put him in the stocks that were in the high gate of Benjamin, which was by the house of the Lord.
 
 - Then Pashur smote Jeremiah the prophet, and put him in the stocks: So when it talks about the stocks, this is an example. Y'all see his feet, they got his hands: that's called the stocks. That's what they put Jeremiah in. We live the same atrocities that our forefathers went through.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:25:48](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5148s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:27:33](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5253s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -243,14 +243,14 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - and no man shall buy you: Meaning no man shall redeem you or save you from the curse that God put us under. A slave auction: Christian white evangelical Christians selling the Israelites in slavery. It was always sanctioned by the church.
 
 
-**[Deuteronomy 28:16](/bible/deuteronomy/28#v16)**  *[[1:30:27](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5427s)]*
+**[Deuteronomy 28:16](/bible/deuteronomy/28#v16)**  *[[1:30:45](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5445s)]*
 
 > <sup>[16](/bible/deuteronomy/28#v16)</sup> Cursed shalt thou be in the city, and cursed shalt thou be in the field.
 
 - Cursed shalt thou be in the city, and cursed shalt thou be in the field: So no matter what cities we were in, we were cursed. This is an example: being cursed in a city and in the field.
 
 
-**[Ecclesiastes 10:7](/bible/ecclesiastes/10#v7)**  *[[1:30:27](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5427s)]*
+**[Ecclesiastes 10:7](/bible/ecclesiastes/10#v7)**  *[[1:31:20](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5480s)]*
 
 > <sup>[7](/bible/ecclesiastes/10#v7)</sup> I have seen servants upon horses, and princes walking as servants upon the earth.
 
@@ -259,7 +259,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - and princes walking as servants upon the earth: Look at the brother and sister on the sides, all around them, picking cotton on the ground, but you've got the white man on the nag, on a horse. What are we reading? The Holy Bible.
 
 
-**[Galatians 3:10-11](/bible/galatians/3#v10)**  *[[1:34:09](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5649s)]*
+**[Galatians 3:10-11](/bible/galatians/3#v10)**  *[[1:35:04](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5704s)]*
 
 > <sup>[10](/bible/galatians/3#v10)</sup> For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.
 
@@ -278,7 +278,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - The just shall live by faith: The faith is talking about is Christ. The just, which is the Israelites, shall live by Christ. Write that down.
 
 
-**[Galatians 3:13-14](/bible/galatians/3#v13)**  *[[1:36:44](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5804s)]*
+**[Galatians 3:13-14](/bible/galatians/3#v13)**  *[[1:37:18](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5838s)]*
 
 > <sup>[13](/bible/galatians/3#v13)</sup> Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree:
 
@@ -291,9 +291,9 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - That the blessing of Abraham might come on the Gentiles: Remember in Deuteronomy 28 verse 37, when they changed our names, we would be known as proverbs and bywords, meaning what? We would become Gentiles. That's the Gentiles Paul is speaking about here in Galatians 3 verse 14.
 
 
-*[[1:38:24](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5904s)]* **In The News: “The Beloved Community”: “If we need to find somebody that needs to have this shoeshine, we need to just go right on over and shine their shoes”** — See, there's some of you right now going, oh look at that, see, they're remorseful. Y'all stupid as hell. This is the CEO of Chick-fil-A, white people bowing down putting polish: that means nothing to them. They are still millionaires and you will still get up be broke.
+*[[1:38:56](https://www.youtube.com/watch?v=3e9juUt_UI0&t=5936s)]* **In The News: “The Beloved Community”: “If we need to find somebody that needs to have this shoeshine, we need to just go right on over and shine their shoes”** — See, there's some of you right now going, oh look at that, see, they're remorseful. Y'all stupid as hell. This is the CEO of Chick-fil-A, white people bowing down putting polish: that means nothing to them. They are still millionaires and you will still get up be broke.
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:41:08](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6068s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:42:45](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6165s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -302,16 +302,16 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - for like as iron rusteth, so is his wickedness: Let's get a piece of iron. It's a good piece of iron, and I'll use it for something. And in time, it might not be today, it might be next week, or maybe a month or three months, rust will start to develop on that piece of iron. God is saying your enemies today, they may be real nice to you, they might polish your shoe, they might give you stock in Chick-fil-A.
 
 
-**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[1:43:45](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6225s)]*
+**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[1:44:10](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6250s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
 - The vile person shall be no more called liberal: The net worth of Dan Cathy of Chick-fil-A: six point nine billion dollars. Guess what, it's nothing for him to put polish on your shoe and give you a damn hug. It means nothing. I'm rich and you're not. You going back to the ghetto and do your rap again,, do your little song.
 
 
-*[[1:45:28](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6328s)]* **In The News: Pastor Louie Giglio: “The gospel is a justice proposition at its core... our gospel message at its core was a murder. A man got murdered in broad daylight in the street, and they say that he died, speaking of Jesus, by suffocation for the weight of our sin.”** — I want you to remember he said the gospel is a justice proposition. A lot of people thought he was talking about George Floyd, because the same thing: he died just like George Floyd died in the street. Okay, so did Christ: in the street, crucify, put to death by a mob, by the white man. So he said the gospel is interwoven with the justice proposition, which he is correct. But watch this, about the Israelites.
+*[[1:45:40](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6340s)]* **In The News: Pastor Louie Giglio: “The gospel is a justice proposition at its core... our gospel message at its core was a murder. A man got murdered in broad daylight in the street, and they say that he died, speaking of Jesus, by suffocation for the weight of our sin.”** — I want you to remember he said the gospel is a justice proposition. A lot of people thought he was talking about George Floyd, because the same thing: he died just like George Floyd died in the street. Okay, so did Christ: in the street, crucify, put to death by a mob, by the white man. So he said the gospel is interwoven with the justice proposition, which he is correct. But watch this, about the Israelites.
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:47:32](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6452s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:48:07](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6487s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -324,7 +324,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - for a spoil, and none saith, Restore: Nobody says restore. Restore what was taken from them. Dan Cathy of Chick-fil-A ain't saying give them back what was taken from them. Even Lecrae the rapper: he took a hug and a shoeshine. He would not dare say give me my people back. These Christians are hypocrites, all of them.
 
 
-**[Isaiah 59:4](/bible/isaiah/59#v4)**  *[[1:49:09](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6549s)]*
+**[Isaiah 59:4](/bible/isaiah/59#v4)**  *[[1:50:13](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6613s)]*
 
 > <sup>[4](/bible/isaiah/59#v4)</sup> None calleth for justice, nor any pleadeth for truth: they trust in vanity, and speak lies; they conceive mischief, and bring forth iniquity.
 
@@ -337,7 +337,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - bring forth iniquity: He said, okay, let's not call it white privilege, to me it should be called white blessing. He's making a mockery of the black man.
 
 
-**[Luke 1:68-72](/bible/luke/1#v68)**  *[[1:50:53](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6653s)]*
+**[Luke 1:68-72](/bible/luke/1#v68)**  *[[1:51:20](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6680s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -360,7 +360,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - the mercy promised to our fathers: Meaning the fathers Abraham, Isaac, Jacob. Not the fathers of Esau, but to Israel.
 
 
-**[Exodus 21:16](/bible/exodus/21#v16)**  *[[1:52:29](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6749s)]*
+**[Exodus 21:16](/bible/exodus/21#v16)**  *[[1:53:23](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6803s)]*
 
 > <sup>[16](/bible/exodus/21#v16)</sup> And he that stealeth a man, and selleth him, or if he be found in his hand, he shall surely be put to death.
 
@@ -371,7 +371,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - he shall surely be put to death: That's justice. You don't want justice.
 
 
-**[Psalms 149:6-9](/bible/psalms/149#v6)**  *[[1:54:20](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6860s)]*
+**[Psalms 149:6-9](/bible/psalms/149#v6)**  *[[1:54:45](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6885s)]*
 
 > <sup>[6](/bible/psalms/149#v6)</sup> Let the high praises of God be in their mouth, and a twoedged sword in their hand;
 
@@ -392,7 +392,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 
 *[[1:56:07](https://www.youtube.com/watch?v=3e9juUt_UI0&t=6967s)]* **In The News: A conversation with Pastor John Gray and Joel Osteen: “I can't pretend that I feel what you feel, John... because it's just, it's different. God made us different.”** — Remember meritorious manumission. Here's another white man who found a Negro who he pays to sit down and talk with him. Do you think these black brothers on the payroll will ever speak against? No, they're not gonna do it, cause they're getting that cheddar.
 
-**[Genesis 25:22-25](/bible/genesis/25#v22)**  *[[1:58:48](https://www.youtube.com/watch?v=3e9juUt_UI0&t=7128s)]*
+**[Genesis 25:22-25](/bible/genesis/25#v22)**  *[[1:58:57](https://www.youtube.com/watch?v=3e9juUt_UI0&t=7137s)]*
 
 > <sup>[22](/bible/genesis/25#v22)</sup> And the children struggled together within her; and she said, If it be so, why am I thus? And she went to enquire of the Lord.
 
@@ -413,11 +413,11 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - And the first came out red: Now Joel Osteen is red. His teeth might be white, his shirt has white lines in it, but his skin is red. Joel Osteen descends from Esau. And John Gray comes from Jacob.
 
 
-*[[2:02:47](https://www.youtube.com/watch?v=3e9juUt_UI0&t=7367s)]* **In The News: Joel Osteen: “We don't, I don't have the answers, but we're here to learn.”** — You ever notice how Esau, what they do, they feign ignorance when it comes to hatred and racism. These are well educated, Ivy League educated people, multimillionaires, some are billionaires, and when it comes to the Negro they always confused: I need your help. You're not gonna speak truth to power, as they say.
+*[[2:02:49](https://www.youtube.com/watch?v=3e9juUt_UI0&t=7369s)]* **In The News: Joel Osteen: “We don't, I don't have the answers, but we're here to learn.”** — You ever notice how Esau, what they do, they feign ignorance when it comes to hatred and racism. These are well educated, Ivy League educated people, multimillionaires, some are billionaires, and when it comes to the Negro they always confused: I need your help. You're not gonna speak truth to power, as they say.
 
-*[[2:11:40](https://www.youtube.com/watch?v=3e9juUt_UI0&t=7900s)]* **In The News: Pastor John Gray: “Let the tears flow from your eyelids, and then let it move your feet into action to get on the street”** — These are crocodile tears. Joel Osteen is paying this guy millions of dollars. When he said your tears, that was a cue.
+*[[2:10:48](https://www.youtube.com/watch?v=3e9juUt_UI0&t=7848s)]* **In The News: Pastor John Gray: “Let the tears flow from your eyelids, and then let it move your feet into action to get on the street”** — These are crocodile tears. Joel Osteen is paying this guy millions of dollars. When he said your tears, that was a cue.
 
-**[Sirach 12:16](/bible/sirach/12#v16)**  *[[2:13:39](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8019s)]*
+**[Sirach 12:16](/bible/sirach/12#v16)**  *[[2:14:50](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8090s)]*
 
 > <sup>[16](/bible/sirach/12#v16)</sup> An enemy speaketh sweetly with his lips, but in his heart he imagineth how to throw thee into a pit: he will weep with his eyes, but if he find opportunity, he will not be satisfied with blood.
 
@@ -426,7 +426,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - but if he find opportunity, he will not be satisfied with blood: You see there? I'm telling you: if you ever see the movies The Purge, you have neighbors that you thought was your friend, and then they flip on you. Same thing. Same thing.
 
 
-**[Psalms 58:3-5](/bible/psalms/58#v3)**  *[[2:15:47](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8147s)]*
+**[Psalms 58:3-5](/bible/psalms/58#v3)**  *[[2:16:17](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8177s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
@@ -443,7 +443,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - charming never so wisely: No matter how eloquent you speak, Lecrae or John Gray, the Bible says they cannot hear you. They weren't made to hear our pain.
 
 
-**[Jeremiah 2:33](/bible/jeremiah/2#v33)**  *[[2:19:04](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8344s)]*
+**[Jeremiah 2:33](/bible/jeremiah/2#v33)**  *[[2:19:16](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8356s)]*
 
 > <sup>[33](/bible/jeremiah/2#v33)</sup> Why trimmest thou thy way to seek love? therefore hast thou also taught the wicked ones thy ways.
 
@@ -452,7 +452,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 - taught the wicked ones thy ways: Cause the second John Gray or Lecrae said we want the justice God speaks of, watch how things turn over night.
 
 
-**[Isaiah 30:5](/bible/isaiah/30#v5)**  *[[2:19:56](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8396s)]*
+**[Isaiah 30:5](/bible/isaiah/30#v5)**  *[[2:20:13](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8413s)]*
 
 > <sup>[5](/bible/isaiah/30#v5)</sup> They were all ashamed of a people that could not profit them, nor be an help nor profit, but a shame, and also a reproach.
 
@@ -465,18 +465,18 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
     See that? That's black and Latin communities. We have watched for this white man, the Bible says, who could not save us. They can't save us.
 
 
-**[2 Chronicles 19:2](/bible/2-chronicles/19#v2)**  *[[2:21:18](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8478s)]*
+**[2 Chronicles 19:2](/bible/2-chronicles/19#v2)**  *[[2:21:52](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8512s)]*
 
 > <sup>[2](/bible/2-chronicles/19#v2)</sup> And Jehu the son of Hanani the seer went out to meet him, and said to king Jehoshaphat, Shouldest thou help the ungodly, and love them that hate the Lord? therefore is wrath upon thee from before the Lord.
 
 - Shouldest thou help the ungodly: Don't ever think that white people love the Lord, because if they love the Lord, they would know what true justice means, and they would return everything they stole. These black faces are puppets to bring our black audience in.
 
 
-*[[2:22:07](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8527s)]* **In The News: “Racism: Confessions of a Christian Nation”: Pastor Greg Boyd, Brian McLaren and Pastor Brian Zahnd: “I want to apologize to the African American community”** — Stop. Save your apologies. Chase Bank got started off the backs of slaves. Apologizing, yeah my bad, and still charge your late fees. The hell is this? The apologies is garbage.
+*[[2:22:41](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8561s)]* **In The News: “Racism: Confessions of a Christian Nation”: Pastor Greg Boyd, Brian McLaren and Pastor Brian Zahnd: “I want to apologize to the African American community”** — Stop. Save your apologies. Chase Bank got started off the backs of slaves. Apologizing, yeah my bad, and still charge your late fees. The hell is this? The apologies is garbage.
 
-*[[2:26:00](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8760s)]* **In The News: The same video: “this community of African Americans learned to love the real Jesus”** — Wait, wait, wait, wait. Did he say we learned to love the real Jesus? Now I wonder which one is the real Jesus, because they made us love this one on the left with the pink red skin and a yellow thin hair.
+*[[2:26:24](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8784s)]* **In The News: The same video: “this community of African Americans learned to love the real Jesus”** — Wait, wait, wait, wait. Did he say we learned to love the real Jesus? Now I wonder which one is the real Jesus, because they made us love this one on the left with the pink red skin and a yellow thin hair.
 
-**[Revelation 1:14](/bible/revelation/1#v14)**  *[[2:27:01](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8821s)]*
+**[Revelation 1:14](/bible/revelation/1#v14)**  *[[2:27:24](https://www.youtube.com/watch?v=3e9juUt_UI0&t=8844s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -487,7 +487,7 @@ Reading from “The branding”, beside a sketch of branding irons, shown on scr
 
 <div class="reading">
 
-Reading from A dictionary printed from the 1800s, shown on screen  *[[2:30:51](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9051s)]*
+Reading from A dictionary printed from the 1800s, shown on screen  *[[2:31:36](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9096s)]*
 
 > Some of them opened schools or houses of instruction, and there to their disciples they taught the pure religion of Moses
 
@@ -506,7 +506,7 @@ Reading from A dictionary printed from the 1800s, shown on screen  *[[2:30:51](h
 </div>
 
 
-**[Ezekiel 37:16-18](/bible/ezekiel/37#v16)**  *[[2:33:28](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9208s)]*
+**[Ezekiel 37:16-18](/bible/ezekiel/37#v16)**  *[[2:34:39](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9279s)]*
 
 > <sup>[16](/bible/ezekiel/37#v16)</sup> Moreover, thou son of man, take thee one stick, and write upon it, For Judah, and for the children of Israel his companions: then take another stick, and write upon it, For Joseph, the stick of Ephraim, and for all the house of Israel his companions:
 >
@@ -519,7 +519,7 @@ Reading from A dictionary printed from the 1800s, shown on screen  *[[2:30:51](h
 
 <div class="reading">
 
-Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9325s)]*
+Reading from The same dictionary, read on  *[[2:35:28](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9328s)]*
 
 > On some occasions the preachers appeared in public with visible signs, with implements of war, with the yokes of slavery, or something adapted to their subjects
 
@@ -536,7 +536,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 </div>
 
 
-**[Ezekiel 35:5-6](/bible/ezekiel/35#v5)**  *[[2:37:15](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9435s)]*
+**[Ezekiel 35:5-6](/bible/ezekiel/35#v5)**  *[[2:37:44](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9464s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
@@ -551,7 +551,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - sith thou hast not hated blood: He's been killing us from the beginning, and he's still doing it to this day. So black man, black woman, you can't save them.
 
 
-**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[2:39:46](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9586s)]*
+**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[2:39:54](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9594s)]*
 
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
@@ -562,14 +562,14 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - and we will possess it: You ever hear dumb black people say, don't talk about slavery, slavery was a long time ago? Excuse me, Mr., do you celebrate Thanksgiving? Well, that was started in the year 1620. That's slavery time too, by the way.
 
 
-**[Ezekiel 35:14](/bible/ezekiel/35#v14)**  *[[2:43:38](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9818s)]*
+**[Ezekiel 35:14](/bible/ezekiel/35#v14)**  *[[2:43:23](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9803s)]*
 
 > <sup>[14](/bible/ezekiel/35#v14)</sup> Thus saith the Lord God; When the whole earth rejoiceth, I will make thee desolate.
 
 - When the whole earth rejoiceth: The earth is gonna rejoice when the white man is brought down. That's what the Bible is saying.
 
 
-**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[2:44:29](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9869s)]*
+**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[2:45:26](https://www.youtube.com/watch?v=3e9juUt_UI0&t=9926s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -578,14 +578,14 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - the just shall live by his faith: Meaning the Israelites shall live by Christ.
 
 
-**[Obadiah 1:7](/bible/obadiah/1#v7)**  *[[2:47:24](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10044s)]*
+**[Obadiah 1:7](/bible/obadiah/1#v7)**  *[[2:47:36](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10056s)]*
 
 > <sup>[7](/bible/obadiah/1#v7)</sup> All the men of thy confederacy have brought thee even to the border: the men that were at peace with thee have deceived thee, and prevailed against thee; they that eat thy bread have laid a wound under thee: there is none understanding in him.
 
 - All the men of thy confederacy: That's the ten horns and ten common markets, NATO, the EU, cause they eat at the bread with America. They're gonna turn on America. That's what the prophecy is saying.
 
 
-**[Obadiah 1:3-4](/bible/obadiah/1#v3)**  *[[2:48:12](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10092s)]*
+**[Obadiah 1:3-4](/bible/obadiah/1#v3)**  *[[2:48:40](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10120s)]*
 
 > <sup>[3](/bible/obadiah/1#v3)</sup> The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
@@ -602,7 +602,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - set thy nest among the stars: When they landed on the moon in 1969, guess what they said: the eagle has landed.
 
 
-**[Habakkuk 2:5-6](/bible/habakkuk/2#v5)**  *[[2:49:44](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10184s)]*
+**[Habakkuk 2:5-6](/bible/habakkuk/2#v5)**  *[[2:49:46](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10186s)]*
 
 > <sup>[5](/bible/habakkuk/2#v5)</sup> Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:
 
@@ -619,7 +619,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - increaseth that which is not his: You get rich off these riches, but it's not yours, because you stole them.
 
 
-**[Amos 1:11](/bible/amos/1#v11)**  *[[2:52:08](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10328s)]*
+**[Amos 1:11](/bible/amos/1#v11)**  *[[2:52:31](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10351s)]*
 
 > <sup>[11](/bible/amos/1#v11)</sup> Thus saith the Lord; For three transgressions of Edom, and for four, I will not turn away the punishment thereof; because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever:
 
@@ -634,7 +634,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - and his anger did tear perpetually, and he kept his wrath for ever: See that? This man has always hated us and had an anger against us. What are we reading? The Bible.
 
 
-**[Jeremiah 50:24-26](/bible/jeremiah/50#v24)**  *[[2:52:58](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10378s)]*
+**[Jeremiah 50:24-26](/bible/jeremiah/50#v24)**  *[[2:53:18](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10398s)]*
 
 > <sup>[24](/bible/jeremiah/50#v24)</sup> I have laid a snare for thee, and thou art also taken, O Babylon, and thou wast not aware: thou art found, and also caught, because thou hast striven against the Lord.
 
@@ -653,7 +653,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - let nothing of her be left: Let nothing of America be left.
 
 
-**[Revelation 17:12-13](/bible/revelation/17#v12)**  *[[2:55:42](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10542s)]*
+**[Revelation 17:12-13](/bible/revelation/17#v12)**  *[[2:55:27](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10527s)]*
 
 > <sup>[12](/bible/revelation/17#v12)</sup> And the ten horns which thou sawest are ten kings, which have received no kingdom as yet; but receive power as kings one hour with the beast.
 
@@ -664,7 +664,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - give their power and strength unto the beast: Meaning the European Union, which support the United States of America.
 
 
-**[Revelation 17:16](/bible/revelation/17#v16)**  *[[2:56:47](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10607s)]*
+**[Revelation 17:16](/bible/revelation/17#v16)**  *[[2:57:22](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10642s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 
@@ -673,14 +673,14 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - burn her with fire: They gonna burn America with fire.
 
 
-**[Revelation 17:18](/bible/revelation/17#v18)**  *[[2:57:37](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10657s)]*
+**[Revelation 17:18](/bible/revelation/17#v18)**  *[[2:58:09](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10689s)]*
 
 > <sup>[18](/bible/revelation/17#v18)</sup> And the woman which thou sawest is that great city, which reigneth over the kings of the earth.
 
 - that great city: In case you didn't notice, was America. There's no nation on earth more powerful than United States of America.
 
 
-**[Revelation 18:2-3](/bible/revelation/18#v2)**  *[[2:59:20](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10760s)]*
+**[Revelation 18:2-3](/bible/revelation/18#v2)**  *[[2:59:23](https://www.youtube.com/watch?v=3e9juUt_UI0&t=10763s)]*
 
 > <sup>[2](/bible/revelation/18#v2)</sup> And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 
@@ -701,7 +701,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - the merchants of the earth: The merchants of the earth are the corporations, the companies.
 
 
-**[Revelation 18:6-7](/bible/revelation/18#v6)**  *[[3:03:46](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11026s)]*
+**[Revelation 18:6-7](/bible/revelation/18#v6)**  *[[3:04:20](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11060s)]*
 
 > <sup>[6](/bible/revelation/18#v6)</sup> Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double.
 
@@ -714,18 +714,18 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 - I sit a queen: That's that thing in the New York Harbor: I'm a queen.
 
 
-**[Revelation 18:13](/bible/revelation/18#v13)**  *[[3:08:16](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11296s)]*
+**[Revelation 18:13](/bible/revelation/18#v13)**  *[[3:08:43](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11323s)]*
 
 > <sup>[13](/bible/revelation/18#v13)</sup> And cinnamon, and odours, and ointments, and frankincense, and wine, and oil, and fine flour, and wheat, and beasts, and sheep, and horses, and chariots, and slaves, and souls of men.
 
 - and slaves, and souls of men: So the slaves came from the continent of Africa, and they took our souls. They took the souls of our people and put us in a Catholic Church, the Baptist Church, the Evangelical Protestant churches.
 
 
-*[[3:09:09](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11349s)]* **In The News: Joe Morton: “You people, you know the race, you are a virus. You destroy the world. Everything beautiful you poison.”** — If you don't know what to say and you can't get in touch with the Israelites, you can at least say what Joe Morton says. So if the Christian black man doesn't know what to say, watch the tape with Joe Morton.
+*[[3:10:07](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11407s)]* **In The News: Joe Morton: “You people, you know the race, you are a virus. You destroy the world. Everything beautiful you poison.”** — If you don't know what to say and you can't get in touch with the Israelites, you can at least say what Joe Morton says. So if the Christian black man doesn't know what to say, watch the tape with Joe Morton.
 
 *[[3:11:25](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11485s)]* **In The News: Fox News: the host answers that Jesus “was from the Middle East, we all know that”** — So you know that she threw in that Middle Eastern garbage. Remember, they created the Middle East, that whole term, in late 1800s when they created the Suez Canal. So y'all ain't fooling nobody.
 
-**[Jeremiah 30:16](/bible/jeremiah/30#v16)**  *[[3:17:39](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11859s)]*
+**[Jeremiah 30:16](/bible/jeremiah/30#v16)**  *[[3:17:56](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11876s)]*
 
 > <sup>[16](/bible/jeremiah/30#v16)</sup> Therefore all they that devour thee shall be devoured; and all thine adversaries, every one of them, shall go into captivity; and they that spoil thee shall be a spoil, and all that prey upon thee will I give for a prey.
 
@@ -738,7 +738,7 @@ Reading from The same dictionary, read on  *[[2:35:25](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from A book a deacon sent, shown on screen  *[[3:19:30](https://www.youtube.com/watch?v=3e9juUt_UI0&t=11970s)]*
+Reading from A book a deacon sent, shown on screen  *[[3:20:25](https://www.youtube.com/watch?v=3e9juUt_UI0&t=12025s)]*
 
 > the Roman Christian Dominion
 
@@ -751,9 +751,9 @@ Reading from A book a deacon sent, shown on screen  *[[3:19:30](https://www.yout
 </div>
 
 
-*[[3:21:52](https://www.youtube.com/watch?v=3e9juUt_UI0&t=12112s)]* **In The News: Malcolm: “These aren't leaders, these are puppets and clowns that have been set up over the black community by the white community”** — So Lecrae is a rapper, he's not a leader. And I'm glad he did preface it by saying I don't speak for all black people. I'm glad you did say that.
+*[[3:22:29](https://www.youtube.com/watch?v=3e9juUt_UI0&t=12149s)]* **In The News: Malcolm: “These aren't leaders, these are puppets and clowns that have been set up over the black community by the white community”** — So Lecrae is a rapper, he's not a leader. And I'm glad he did preface it by saying I don't speak for all black people. I'm glad you did say that.
 
-**[Psalms 137:3-4](/bible/psalms/137#v3)**  *[[3:22:39](https://www.youtube.com/watch?v=3e9juUt_UI0&t=12159s)]*
+**[Psalms 137:3-4](/bible/psalms/137#v3)**  *[[3:23:26](https://www.youtube.com/watch?v=3e9juUt_UI0&t=12206s)]*
 
 > <sup>[3](/bible/psalms/137#v3)</sup> For there they that carried us away captive required of us a song; and they that wasted us required of us mirth, saying, Sing us one of the songs of Zion.
 
@@ -772,7 +772,7 @@ Reading from A book a deacon sent, shown on screen  *[[3:19:30](https://www.yout
 
 ## In Closing
 
-*[[3:24:26](https://www.youtube.com/watch?v=3e9juUt_UI0&t=12266s)]* That's why there's gonna be total judgment. There's gonna be so much judgment. Hey, I pray you brothers just glean some from today's lesson. All praise the Lord.
+*[[3:24:40](https://www.youtube.com/watch?v=3e9juUt_UI0&t=12280s)]* That's why there's gonna be total judgment. There's gonna be so much judgment. Hey, I pray you brothers just glean some from today's lesson. All praise the Lord.
 
 ---
 

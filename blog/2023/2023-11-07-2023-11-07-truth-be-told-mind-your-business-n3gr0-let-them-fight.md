@@ -18,20 +18,20 @@ tags: ["IUIC in the ClassRoom", "false-religion", "prophecy"]
 
 ## Introduction
 
-*[[7:32](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=452s)]* Truth Be Told, back on the air from IUIC DC, hosted by Captain Matthew with Officer Mandel, Officer Daniel and Officer Michael, on minding our business while the nations fight: the war between the Palestinians and Amalek is the Lord's judgment and a sign of the times, not our fight. The Lord severed us from the other nations and deals only with Israel; come out of her, gather yourselves together, and repent before the decree.
+*[[8:07](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=487s)]* Truth Be Told, back on the air from IUIC DC, hosted by Captain Matthew with Officer Mandel, Officer Daniel and Officer Michael, on minding our business while the nations fight: the war between the Palestinians and Amalek is the Lord's judgment and a sign of the times, not our fight. The Lord severed us from the other nations and deals only with Israel; come out of her, gather yourselves together, and repent before the decree.
 
 ## Scriptures Opened
 
 *[[10:25](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=625s)]* **In The News: IUIC DC's Hidden Roots booth at the African-American Museum, showing the people their history from the 1400s back to the Bible, and a clip of a brother answering what happens to the white man with Obadiah 18 and the book The Roman Empire, the Empire of the Edomite** — The museum shows your history back to the 1400s and stops, like we popped out of a slave ship. People come looking for their history, and somehow they always ask about the white man. It used to be they hid the truth from black folks; now black folks hide from the truth.
 
-**[Genesis 36:1](/bible/genesis/36#v1)**  *[[12:29](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=749s)]*
+**[Genesis 36:1](/bible/genesis/36#v1)**  *[[12:53](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=773s)]*
 
 > <sup>[1](/bible/genesis/36#v1)</sup> Now these are the generations of Esau, who is Edom.
 
 - I've got to be able to prove everything: these are the generations of Esau, who is Edom. The Bible says they're going to be destroyed, and their scholars say the same thing. The nations understand deliverance is just for the Israelites; it's we who love our oppressor.
 
 
-**[Jeremiah 2:13](/bible/jeremiah/2#v13)**  *[[13:24](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=804s)]*
+**[Jeremiah 2:13](/bible/jeremiah/2#v13)**  *[[13:35](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=815s)]*
 
 > <sup>[13](/bible/jeremiah/2#v13)</sup> For my people have committed two evils; they have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "prophecy"]
 
 *[[16:53](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1013s)]* **In The News: Two captains, with Officer Yahoshua from Virginia, went across the pond to London** — They edified the brothers and sisters in London; that's the work of the prophets. You can't emulate the wisdom.
 
-**[Luke 7:35](/bible/luke/7#v35)**  *[[17:44](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1064s)]*
+**[Luke 7:35](/bible/luke/7#v35)**  *[[17:52](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1072s)]*
 
 > <sup>[35](/bible/luke/7#v35)</sup> But wisdom is justified of all her children.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "prophecy"]
 
 *[[23:01](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1381s)]* **In The News: Reports that shooters opened fire on the convoy of Palestinian president Mahmoud Abbas** — Esau got his hands in everything. We can't be asleep to what's going on outside of America, because these things are surely coming here.
 
-**[2 Esdras 9:1](/bible/2-esdras/9#v1)**  *[[25:23](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1523s)]*
+**[2 Esdras 9:1](/bible/2-esdras/9#v1)**  *[[25:56](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1556s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "prophecy"]
     Therefore when there shall be seen earthquakes and uproars of the people in the world:
 
 
-**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[27:29](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1649s)]*
+**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[27:36](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1656s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -97,25 +97,25 @@ tags: ["IUIC in the ClassRoom", "false-religion", "prophecy"]
 
 *[[30:19](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1819s)]* **In The News: Video of officers beating a 13-year-old Palestinian girl and the cameraman** — Three or four grown officers on a 13-year-old girl. Coming to a city near you.
 
-*[[31:41](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1901s)]* **In The News: Hundreds of thousands of Palestinians and sympathizers marching in Washington, DC, some rushing the White House gate** — They came right past our booth, and we packed up. We didn't call a unity camp to fight Ishmael: that ain't our fight, that's prophecy. We sit back with the popcorn and the scriptures open.
+*[[32:43](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=1963s)]* **In The News: Hundreds of thousands of Palestinians and sympathizers marching in Washington, DC, some rushing the White House gate** — They came right past our booth, and we packed up. We didn't call a unity camp to fight Ishmael: that ain't our fight, that's prophecy. We sit back with the popcorn and the scriptures open.
 
-*[[34:24](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2064s)]* **In The News: That Bama Got Cut, a new segment: Captain Joel at the Jersey camp asking a Muslim brother to name one prophecy in the Quran, and why the Arabs enslave black people in Libya** — When brothers come up against the prophets of the Most High, they get cut down with the scriptures. Leaving fake white Jesus for Islam is leaving one slave master's religion for another.
+*[[34:08](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2048s)]* **In The News: That Bama Got Cut, a new segment: Captain Joel at the Jersey camp asking a Muslim brother to name one prophecy in the Quran, and why the Arabs enslave black people in Libya** — When brothers come up against the prophets of the Most High, they get cut down with the scriptures. Leaving fake white Jesus for Islam is leaving one slave master's religion for another.
 
-**[Hosea 6:5](/bible/hosea/6#v5)**  *[[34:24](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2064s)]*
+**[Hosea 6:5](/bible/hosea/6#v5)**  *[[34:37](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2077s)]*
 
 > <sup>[5](/bible/hosea/6#v5)</sup> Therefore have I hewed them by the prophets; I have slain them by the words of my mouth: and thy judgments are as the light that goeth forth.
 
 - Therefore have I hewed them by the prophets; I have slain them by the words of my mouth: and thy judgments are as the light that goeth forth. You can't stop the light. In this segment you see a brother get cut and slain with the scriptures.
 
 
-**[Habakkuk 2:18](/bible/habakkuk/2#v18)**  *[[36:15](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2175s)]*
+**[Habakkuk 2:18](/bible/habakkuk/2#v18)**  *[[36:36](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2196s)]*
 
 > <sup>[18](/bible/habakkuk/2#v18)</sup> What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?
 
 - Why do our people love Islam, that slave religion? What profiteth the graven image, a teacher of lies: that black rock you bow down to. To make dumb idols: the Most High calls you dumb. Ask him to name one prophecy, and he can't.
 
 
-**[Psalms 97:7](/bible/psalms/97#v7)**  *[[37:36](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2256s)]*
+**[Psalms 97:7](/bible/psalms/97#v7)**  *[[37:43](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2263s)]*
 
 > <sup>[7](/bible/psalms/97#v7)</sup> Confounded be all they that serve graven images, that boast themselves of idols: worship him, all ye gods.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "prophecy"]
 
 <div class="reading">
 
-Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2426s)]*
+Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[41:47](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2507s)]*
 
 > Concerning the monster depicted in the 13th chapter of the Revelation of St. John, Bishop Newton writes: no doubt is to be made that the Beast is designed to represent the Roman Empire.
 
@@ -145,14 +145,14 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
 
 *[[48:01](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2881s)]* **In The News: A video of a church in Africa where men in robes are spanking each other with a belt** — That's the madness of Christianity: only in Christianity do you see madness like that, in the white man's garbs and the white man's religion.
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[49:20](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2960s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[49:59](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=2999s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
 - Our people overseas think Judah in America is so dumb, but y'all are in the white man's garbs and religion spanking each other in church. The Lord shall smite thee with madness, and blindness, and astonishment of heart.
 
 
-**[Sirach 11:9](/bible/sirach/11#v9)**  *[[50:46](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3046s)]*
+**[Sirach 11:9](/bible/sirach/11#v9)**  *[[51:15](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3075s)]*
 
 > <sup>[9](/bible/sirach/11#v9)</sup> Strive not in a matter that concerneth thee not; and sit not in judgment with sinners.
 
@@ -167,14 +167,14 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     My son, meddle not with many matters: for if thou meddle much, thou shalt not be innocent; and if thou follow after, thou shalt not obtain, neither shalt thou escape by fleeing.
 
 
-**[Proverbs 26:17](/bible/proverbs/26#v17)**  *[[52:08](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3128s)]*
+**[Proverbs 26:17](/bible/proverbs/26#v17)**  *[[52:23](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3143s)]*
 
 > <sup>[17](/bible/proverbs/26#v17)</sup> He that passeth by, and meddleth with strife belonging not to him, is like one that taketh a dog by the ears.
 
 - He that meddleth with strife belonging not to him is like one that taketh a dog by the ears: grab one of two pit bulls fighting and both of them tear you up. People are losing their jobs for being pro-Palestinian. What Israel is doing is not right, but those are the Lord's judgments: mind your business.
 
 
-**[Deuteronomy 7:1](/bible/deuteronomy/7#v1)**  *[[52:59](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3179s)]*
+**[Deuteronomy 7:1](/bible/deuteronomy/7#v1)**  *[[53:21](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3201s)]*
 
 > <sup>[1](/bible/deuteronomy/7#v1)</sup> When the Lord thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou;
 
@@ -187,7 +187,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     And when the Lord thy God shall deliver them before thee; thou shalt smite them, and utterly destroy them; thou shalt make no covenant with them, nor shew mercy unto them:
 
 
-**[Exodus 34:10](/bible/exodus/34#v10)**  *[[55:01](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3301s)]*
+**[Exodus 34:10](/bible/exodus/34#v10)**  *[[55:11](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3311s)]*
 
 > <sup>[10](/bible/exodus/34#v10)</sup> And he said, Behold, I make a covenant: before all thy people I will do marvels, such as have not been done in all the earth, nor in any nation: and all the people among which thou art shall see the work of the Lord: for it is a terrible thing that I will do with thee.
 
@@ -200,7 +200,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     Take heed to thyself, lest thou make a covenant with the inhabitants of the land whither thou goest, lest it be for a snare in the midst of thee:
 
 
-**[Judges 2:1](/bible/judges/2#v1)**  *[[56:26](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3386s)]*
+**[Judges 2:1](/bible/judges/2#v1)**  *[[56:50](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3410s)]*
 
 > <sup>[1](/bible/judges/2#v1)</sup> And an angel of the Lord came up from Gilgal to Bochim, and said, I made you to go up out of Egypt, and have brought you unto the land which I sware unto your fathers; and I said, I will never break my covenant with you.
 
@@ -230,7 +230,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     And when they had laid many stripes upon them, they cast them into prison, charging the jailor to keep them safely: that's what's coming.
 
 
-**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[1:01:14](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3674s)]*
+**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[1:01:48](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3708s)]*
 
 > <sup>[73](/bible/1-esdras/5#v73)</sup> And by their secret plots, and popular persuasions and commotions, they hindered the finishing of the building all the time that king Cyrus lived: so they were hindered from building for the space of two years, until the reign of Darius.
 
@@ -239,7 +239,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
 
 *[[1:02:43](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3763s)]* **In The News: The Libyan slave trade: migrants from West Africa sold in Libya for $150 to $700, and resold** — We're still in bondage right next to Palestine, and no other nation stands up for us. He specifically said West Africa: those are our people.
 
-**[Nehemiah 4:6](/bible/nehemiah/4#v6)**  *[[1:05:16](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3916s)]*
+**[Nehemiah 4:6](/bible/nehemiah/4#v6)**  *[[1:05:44](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=3944s)]*
 
 > <sup>[6](/bible/nehemiah/4#v6)</sup> So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.
 
@@ -252,21 +252,21 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     But it came to pass, that when Sanballat, and Tobiah, and the Arabians, and the Ammonites, and the Ashdodites, heard that the walls of Jerusalem were made up, and that the breaches began to be stopped, then they were very wroth,
 
 
-**[Leviticus 20:26](/bible/leviticus/20#v26)**  *[[1:06:46](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4006s)]*
+**[Leviticus 20:26](/bible/leviticus/20#v26)**  *[[1:07:04](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4024s)]*
 
 > <sup>[26](/bible/leviticus/20#v26)</sup> And ye shall be holy unto me: for I the Lord am holy, and have severed you from other people, that ye should be mine.
 
 - The Lord have severed you from other people, that ye should be mine: God never made all the nations to be together. The Negro thinks he's going to vote himself equal with the white man; it's not going to happen.
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[1:07:31](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4051s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[1:07:38](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4058s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
 - I am in the midst of Israel, and I am the Lord your God, and none else: God is only dealing with the Israelites. Our people always want to include everybody else, mainly the white man, when they're always excluded.
 
 
-**[Psalms 147:19](/bible/psalms/147#v19)**  *[[1:08:16](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4096s)]*
+**[Psalms 147:19](/bible/psalms/147#v19)**  *[[1:08:34](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4114s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
@@ -279,7 +279,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     He hath not dealt so with any nation: and as for his judgments, they have not known them. Praise ye the Lord.
 
 
-**[Amos 3:1](/bible/amos/3#v1)**  *[[1:09:05](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4145s)]*
+**[Amos 3:1](/bible/amos/3#v1)**  *[[1:09:19](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4159s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 
@@ -292,7 +292,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     You only have I known of all the families of the earth: therefore I will punish you for all your iniquities.
 
 
-**[Daniel 9:11](/bible/daniel/9#v11)**  *[[1:09:44](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4184s)]*
+**[Daniel 9:11](/bible/daniel/9#v11)**  *[[1:10:18](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4218s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 
@@ -305,7 +305,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     For under the whole heaven hath not been done as hath been done upon Jerusalem.
 
 
-**[Romans 3:1](/bible/romans/3#v1)**  *[[1:11:16](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4276s)]*
+**[Romans 3:1](/bible/romans/3#v1)**  *[[1:11:26](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4286s)]*
 
 > <sup>[1](/bible/romans/3#v1)</sup> What advantage then hath the Jew? or what profit is there of circumcision?
 
@@ -318,7 +318,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     God forbid: yea, let God be true, but every man a liar; as it is written, That thou mightest be justified in thy sayings, and mightest overcome when thou art judged.
 
 
-**[Hebrews 8:8](/bible/hebrews/8#v8)**  *[[1:12:43](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4363s)]*
+**[Hebrews 8:8](/bible/hebrews/8#v8)**  *[[1:12:58](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4378s)]*
 
 > <sup>[8](/bible/hebrews/8#v8)</sup> For finding fault with them, he saith, Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah:
 
@@ -333,7 +333,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
 
 *[[1:13:24](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4404s)]* **In The News: A white pastor telling his black congregation their bloodline is priesthood, and asking why out of thousands of preachers not one had the revelation** — Even he knows the Negro is going to reject it, because we hate ourselves. Y'all don't want to listen to the prophets, so listen to your god.
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:16:40](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4600s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:17:05](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4625s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -348,7 +348,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law: according to the flesh, so the covenant goes by the bloodline.
 
 
-**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[1:18:08](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4688s)]*
+**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[1:18:29](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4709s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -363,7 +363,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     (For the Lord thy God is a merciful God;) he will not forsake thee, neither destroy thee, nor forget the covenant of thy fathers which he sware unto them.
 
 
-**[Ezekiel 3:4](/bible/ezekiel/3#v4)**  *[[1:21:29](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4889s)]*
+**[Ezekiel 3:4](/bible/ezekiel/3#v4)**  *[[1:22:07](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=4927s)]*
 
 > <sup>[4](/bible/ezekiel/3#v4)</sup> And he said unto me, Son of man, go, get thee unto the house of Israel, and speak with my words unto them.
 
@@ -378,14 +378,14 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     But the house of Israel will not hearken unto thee; for they will not hearken unto me: for all the house of Israel are impudent and hardhearted.
 
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[1:23:32](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5012s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[1:23:41](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5021s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
 - As for us: it's always possessive in the Bible. We have watched for a nation that could not save us: we keep trusting the white men and the Arabs, and they fail us every time. We have battered woman syndrome, Stockholm syndrome; we're gluttons for punishment.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:24:12](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5052s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:24:30](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5070s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -405,7 +405,7 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     Before the decree bring forth, before the day pass as the chaff, before the fierce anger of the Lord come upon you, before the day of the Lord's anger come upon you.
 
 
-**[Isaiah 13:13](/bible/isaiah/13#v13)**  *[[1:27:01](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5221s)]*
+**[Isaiah 13:13](/bible/isaiah/13#v13)**  *[[1:27:28](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5248s)]*
 
 > <sup>[13](/bible/isaiah/13#v13)</sup> Therefore I will shake the heavens, and the earth shall remove out of her place, in the wrath of the Lord of hosts, and in the day of his fierce anger.
 
@@ -418,14 +418,14 @@ Reading from The Roman Empire, the Empire of the Edomite (1853)  *[[40:26](https
     Every one that is found shall be thrust through; and every one that is joined unto them shall fall by the sword.
 
 
-**[Deuteronomy 32:8](/bible/deuteronomy/32#v8)**  *[[1:28:30](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5310s)]*
+**[Deuteronomy 32:8](/bible/deuteronomy/32#v8)**  *[[1:29:12](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5352s)]*
 
 > <sup>[8](/bible/deuteronomy/32#v8)</sup> When the most High divided to the nations their inheritance, when he separated the sons of Adam, he set the bounds of the people according to the number of the children of Israel.
 
 - When the most High divided to the nations their inheritance: he gave each nation its own land, and set the bounds of the people according to the number of the children of Israel, giving us the best portion. If all nations were meant to be together, China and Pakistan and India wouldn't fight on their borders.
 
 
-**[Revelation 21:1](/bible/revelation/21#v1)**  *[[1:29:52](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5392s)]*
+**[Revelation 21:1](/bible/revelation/21#v1)**  *[[1:30:17](https://www.youtube.com/watch?v=b8RkNKtz2Nw&t=5417s)]*
 
 > <sup>[1](/bible/revelation/21#v1)</sup> And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.
 

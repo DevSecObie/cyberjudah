@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 ## Introduction
 
-*[[0:00](https://www.youtube.com/watch?v=gp9q99PSU48&t=0s)]* A lot of you all say Lord, Lord, but you aren't going to do the thing he said. Some of you sisters, you get angry, mad at your husband, you pack your stuff up and you leave: I don't want to deal with this no more, I don't want to deal with the trouble no more, with the trials and tribulations of marriage, I hate him now. So you leave. Some of you brothers, you all do the same thing too. So for all the years I've been in the truth, I came to one conclusion: brothers and sisters, when you all got problems in your marriage, there's no way it's going to be fixed unless you believe in what the Bible say. Because we go and give counsel, and a lot of you all, you all don't listen to nothing that we say.
+*[[0:01](https://www.youtube.com/watch?v=gp9q99PSU48&t=1s)]* A lot of you all say Lord, Lord, but you aren't going to do the thing he said. Some of you sisters, you get angry, mad at your husband, you pack your stuff up and you leave: I don't want to deal with this no more, I don't want to deal with the trouble no more, with the trials and tribulations of marriage, I hate him now. So you leave. Some of you brothers, you all do the same thing too. So for all the years I've been in the truth, I came to one conclusion: brothers and sisters, when you all got problems in your marriage, there's no way it's going to be fixed unless you believe in what the Bible say. Because we go and give counsel, and a lot of you all, you all don't listen to nothing that we say.
 
 ## Scriptures Opened
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[0:49](https://www.youtube.com/watch?v=gp9q99PSU48&t=49s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[1:19](https://www.youtube.com/watch?v=gp9q99PSU48&t=79s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -30,16 +30,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Marriage is honourable in all, and the bed undefiled: So the Bible says marriage is an honorable thing. When a man and a woman come together and they both say, listen, we gonna serve God, we're gonna spend the rest of our life together, no matter what we go through we gonna stick it all together, that's an honorable thing in the sight of the Most High.
 
 
-*[[2:53](https://www.youtube.com/watch?v=gp9q99PSU48&t=173s)]* Let me show you when marriage is honorable, because I see a lot of marriages that's not honorable. I see a lot of dishonorable marriages. So when the Bible says marriage is honorable, let's give an example of that.
+*[[2:49](https://www.youtube.com/watch?v=gp9q99PSU48&t=169s)]* Let me show you when marriage is honorable, because I see a lot of marriages that's not honorable. I see a lot of dishonorable marriages. So when the Bible says marriage is honorable, let's give an example of that.
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[2:53](https://www.youtube.com/watch?v=gp9q99PSU48&t=173s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[3:20](https://www.youtube.com/watch?v=gp9q99PSU48&t=200s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
 - a man and a wife that agree together: So that's honorable in the sight of God. What's honorable in the sight of God is when a man and his wife, they agree together.
 
 
-**[Sirach 7:26](/bible/sirach/7#v26)**  *[[4:00](https://www.youtube.com/watch?v=gp9q99PSU48&t=240s)]*
+**[Sirach 7:26](/bible/sirach/7#v26)**  *[[4:39](https://www.youtube.com/watch?v=gp9q99PSU48&t=279s)]*
 
 > <sup>[26](/bible/sirach/7#v26)</sup> Hast thou a wife after thy mind? forsake her not: but give not thyself over to a light woman.
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Hast thou a wife after thy mind: Does it say do your mind after your wife mind? No, your wife's supposed to mold herself after you. So your mind don't supposed to be changing to your wife mind; your wife mind supposed to be changing to your mind.
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[6:13](https://www.youtube.com/watch?v=gp9q99PSU48&t=373s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[6:40](https://www.youtube.com/watch?v=gp9q99PSU48&t=400s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - So we weren't created for no woman. Woman was created for us. Hope you brothers understand that.
 
 
-**[Sirach 7:26](/bible/sirach/7#v26)**  *[[8:22](https://www.youtube.com/watch?v=gp9q99PSU48&t=502s)]*
+**[Sirach 7:26](/bible/sirach/7#v26)**  *[[8:56](https://www.youtube.com/watch?v=gp9q99PSU48&t=536s)]*
 
 > <sup>[26](/bible/sirach/7#v26)</sup> Hast thou a wife after thy mind? forsake her not: but give not thyself over to a light woman.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Remember why I went there: because I went to Sirach 25:1. It says how beautiful it is when a man and a woman agree together. When it says they agree together, it mean that woman have the mind of that man. That's what it mean.
 
 
-**[Matthew 19:5-6](/bible/matthew/19#v5)**  *[[9:11](https://www.youtube.com/watch?v=gp9q99PSU48&t=551s)]*
+**[Matthew 19:5-6](/bible/matthew/19#v5)**  *[[10:13](https://www.youtube.com/watch?v=gp9q99PSU48&t=613s)]*
 
 > <sup>[5](/bible/matthew/19#v5)</sup> And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Even though you listen to counsel, sometimes the marriage still fall apart. So my question is, how do you know what God brought together? Because when God brought some together, it's not gonna fall apart. That's what I mean by let no man put asunder: meaning it's not going to fall apart. If God brought your marriage together, it's not going to fall apart.
 
 
-**[Genesis 3:17](/bible/genesis/3#v17)**  *[[20:09](https://www.youtube.com/watch?v=gp9q99PSU48&t=1209s)]*
+**[Genesis 3:17](/bible/genesis/3#v17)**  *[[20:29](https://www.youtube.com/watch?v=gp9q99PSU48&t=1229s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 
@@ -108,14 +108,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - cursed is the ground for thy sake: So because of that, Adam took part in the evil too.
 
 
-**[Genesis 3:21](/bible/genesis/3#v21)**  *[[20:09](https://www.youtube.com/watch?v=gp9q99PSU48&t=1209s)]*
+**[Genesis 3:21](/bible/genesis/3#v21)**  *[[21:08](https://www.youtube.com/watch?v=gp9q99PSU48&t=1268s)]*
 
 > <sup>[21](/bible/genesis/3#v21)</sup> Unto Adam also and to his wife did the Lord God make coats of skins, and clothed them.
 
 - did the Lord God make coats of skins, and clothed them: Sacrifice is for sin. When you commit sin you gotta do what? Sacrifice. And when you sacrifice you get what? Forgiveness. You get forgiveness, meaning you do what? You repent. That's what it says: she repented. So Eve repented. She was rebellious, but she repented.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[22:14](https://www.youtube.com/watch?v=gp9q99PSU48&t=1334s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[22:58](https://www.youtube.com/watch?v=gp9q99PSU48&t=1378s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -128,14 +128,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - So Eve was going off in the beginning, and yes, God brought them together, because there were other men and women there on the earth, but she was specially made just for him.
 
 
-**[Matthew 1:20](/bible/matthew/1#v20)**  *[[26:06](https://www.youtube.com/watch?v=gp9q99PSU48&t=1566s)]*
+**[Matthew 1:20](/bible/matthew/1#v20)**  *[[26:58](https://www.youtube.com/watch?v=gp9q99PSU48&t=1618s)]*
 
 > <sup>[20](/bible/matthew/1#v20)</sup> But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost.
 
 - fear not to take unto thee Mary thy wife: It's because she was promised to him, right? She was betrothed. The parents arranged that marriage before they even knew. God did bring that union together. She was promised unto Joseph by the parents.
 
 
-**[Amos 3:3](/bible/amos/3#v3)**  *[[31:51](https://www.youtube.com/watch?v=gp9q99PSU48&t=1911s)]*
+**[Amos 3:3](/bible/amos/3#v3)**  *[[32:39](https://www.youtube.com/watch?v=gp9q99PSU48&t=1959s)]*
 
 > <sup>[3](/bible/amos/3#v3)</sup> Can two walk together, except they be agreed?
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - except they be agreed: If your woman agree with what Christ say and agree with the scriptures, guess what, your marriage going last, and nobody could destroy that marriage, and nothing could destroy that marriage. That's why he said what God have joined together let no man put asunder, meaning nothing would be able to destroy that marriage. But you know why some brothers and sisters marriage is getting destroyed? Is because they both don't agree. That woman do not want to conform to what the Bible say, or that brother do not want to conform to what that Bible say; thus the marriage is not gone last.
 
 
-**[Matthew 10:22](/bible/matthew/10#v22)**  *[[34:37](https://www.youtube.com/watch?v=gp9q99PSU48&t=2077s)]*
+**[Matthew 10:22](/bible/matthew/10#v22)**  *[[34:50](https://www.youtube.com/watch?v=gp9q99PSU48&t=2090s)]*
 
 > <sup>[22](/bible/matthew/10#v22)</sup> And ye shall be hated of all men for my name’s sake: but he that endureth to the end shall be saved.
 
@@ -159,27 +159,27 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Brothers, let me tell you also: if you deal evil with a sister, guess what gonna happen, brother? Eventually she gonna leave you. Once a woman mind already left you, she gone. The Bible said they the weaker vessel. A woman going do whatever you say and do right with you; you start being abusive and dealing evil with her, she gone. I see it happen over and over, in the truth and out of the truth.
 
 
-*[[40:51](https://www.youtube.com/watch?v=gp9q99PSU48&t=2451s)]* You brothers, you deal evil with your wife, you gonna lose her, man.
+*[[39:38](https://www.youtube.com/watch?v=gp9q99PSU48&t=2378s)]* You brothers, you deal evil with your wife, you gonna lose her, man.
 
-**[Proverbs 11:29](/bible/proverbs/11#v29)**  *[[40:51](https://www.youtube.com/watch?v=gp9q99PSU48&t=2451s)]*
+**[Proverbs 11:29](/bible/proverbs/11#v29)**  *[[41:22](https://www.youtube.com/watch?v=gp9q99PSU48&t=2482s)]*
 
 > <sup>[29](/bible/proverbs/11#v29)</sup> He that troubleth his own house shall inherit the wind: and the fool shall be servant to the wise of heart.
 
 - He that troubleth his own house shall inherit the wind: So the scripture says if you trouble your house, you will inherit the wind. As I said, I see many marriages fall apart. I see some brothers was verbally abusive, some brothers physically abusive, and the outcome of those marriages is that these brothers inherit the wind, meaning the sister gone, she left. I'm talking about in the truth, since I've been in this truth.
 
 
-*[[41:44](https://www.youtube.com/watch?v=gp9q99PSU48&t=2504s)]* As I said, my job, the bishop and the deacons, our job is to show you what the scriptures say. We could give you the scriptures, show you what the scriptures say, but you gotta apply it. And the thing is, if you and your wife believe, guess what, that marriage gone last. If you and your wife believe what God say, the marriage is going last; no man could put it asunder. You all think I don't get little arguments with my wife? We fix it when they come up. So the thing is, it's not whether or not problems gonna arise in your marriage; it's what you do when them problems arise. Would you fix it, sister? Problems in the flesh gonna rise, but it's how you deal with them problems when they arise tell if you are called or if you are chosen.
+*[[42:11](https://www.youtube.com/watch?v=gp9q99PSU48&t=2531s)]* As I said, my job, the bishop and the deacons, our job is to show you what the scriptures say. We could give you the scriptures, show you what the scriptures say, but you gotta apply it. And the thing is, if you and your wife believe, guess what, that marriage gone last. If you and your wife believe what God say, the marriage is going last; no man could put it asunder. You all think I don't get little arguments with my wife? We fix it when they come up. So the thing is, it's not whether or not problems gonna arise in your marriage; it's what you do when them problems arise. Would you fix it, sister? Problems in the flesh gonna rise, but it's how you deal with them problems when they arise tell if you are called or if you are chosen.
 
-**[Matthew 19:6](/bible/matthew/19#v6)**  *[[43:40](https://www.youtube.com/watch?v=gp9q99PSU48&t=2620s)]*
+**[Matthew 19:6](/bible/matthew/19#v6)**  *[[44:14](https://www.youtube.com/watch?v=gp9q99PSU48&t=2654s)]*
 
 > <sup>[6](/bible/matthew/19#v6)</sup> Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
 
 - What therefore God hath joined together: So when it says what God joined together, ain't talking about you getting a paperwork and you coming here and saying we married now. You're talking about that righteous brother and sister: they go into their problems in their marriage, they both are chosen by God, they applying God laws to their marriage.
 
 
-*[[44:35](https://www.youtube.com/watch?v=gp9q99PSU48&t=2675s)]* Let me tell you also, sometime a sister could say something to get you mad as a man. A woman does that, they say slick stuff.
+*[[44:55](https://www.youtube.com/watch?v=gp9q99PSU48&t=2695s)]* Let me tell you also, sometime a sister could say something to get you mad as a man. A woman does that, they say slick stuff.
 
-**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[45:34](https://www.youtube.com/watch?v=gp9q99PSU48&t=2734s)]*
+**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[45:40](https://www.youtube.com/watch?v=gp9q99PSU48&t=2740s)]*
 
 > <sup>[8](/bible/1-peter/3#v8)</sup> Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous:
 
@@ -200,16 +200,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - or railing for railing: If you believe, if you are chosen, you're gonna apply that. If you are not chosen, you're gonna be in the house cursing your wife out and she cursing you, you all up in each other face.
 
 
-*[[54:46](https://www.youtube.com/watch?v=gp9q99PSU48&t=3286s)]* We try to teach you all right, but it's up to you all to apply what you all been learning. As I said, the reason I'm going over this topic, sustaining a healthy marriage, is because I see a lot of problems been going on these last couple weeks, especially in New York here, with some of you brothers and sisters. Some of you brothers falling in adultery, and we ain't playing no games. But again, I understand why some of these things is happening, because you all do not know how to sustain a healthy marriage. That's why I tell you all, some of your marriage is going to fall apart and there's nothing we could do to stop it. It's up to you to take the counsel whether or not, but a lot of you all don't take it.
+*[[54:48](https://www.youtube.com/watch?v=gp9q99PSU48&t=3288s)]* We try to teach you all right, but it's up to you all to apply what you all been learning. As I said, the reason I'm going over this topic, sustaining a healthy marriage, is because I see a lot of problems been going on these last couple weeks, especially in New York here, with some of you brothers and sisters. Some of you brothers falling in adultery, and we ain't playing no games. But again, I understand why some of these things is happening, because you all do not know how to sustain a healthy marriage. That's why I tell you all, some of your marriage is going to fall apart and there's nothing we could do to stop it. It's up to you to take the counsel whether or not, but a lot of you all don't take it.
 
-**[Matthew 19:6](/bible/matthew/19#v6)**  *[[56:15](https://www.youtube.com/watch?v=gp9q99PSU48&t=3375s)]*
+**[Matthew 19:6](/bible/matthew/19#v6)**  *[[56:45](https://www.youtube.com/watch?v=gp9q99PSU48&t=3405s)]*
 
 > <sup>[6](/bible/matthew/19#v6)</sup> Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
 
 - What therefore God hath joined together: So he said what God joined together, no man could put asunder, meaning that marriage is not gonna be destroyed, nobody could destroy that marriage, because God brought that marriage together. All marriages God have not brought together. Some of you all got married for the wrong reason and your marriage is gonna fail, whether you were Israelite or not. Your marriage is gonna fail, I just letting you know, because you got married for the wrong reason. And not just that: because you don't fear God, and you don't believe in the Bible. If you don't believe in what the word of God says, your marriage is not going to last.
 
 
-**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[58:00](https://www.youtube.com/watch?v=gp9q99PSU48&t=3480s)]*
+**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[58:19](https://www.youtube.com/watch?v=gp9q99PSU48&t=3499s)]*
 
 > <sup>[28](/bible/1-corinthians/7#v28)</sup> But and if thou marry, thou hast not sinned; and if a virgin marry, she hath not sinned. Nevertheless such shall have trouble in the flesh: but I spare you.
 
@@ -222,9 +222,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Nevertheless such shall have trouble in the flesh: So you're gonna have trouble in the flesh once you married, and that trouble is usually money or finances.
 
 
-*[[1:06:11](https://www.youtube.com/watch?v=gp9q99PSU48&t=3971s)]* There's some brothers that don't like working; they sit on home all day and play damn video games.
+*[[1:06:10](https://www.youtube.com/watch?v=gp9q99PSU48&t=3970s)]* There's some brothers that don't like working; they sit on home all day and play damn video games.
 
-**[Proverbs 6:6-9](/bible/proverbs/6#v6)**  *[[1:06:11](https://www.youtube.com/watch?v=gp9q99PSU48&t=3971s)]*
+**[Proverbs 6:6-9](/bible/proverbs/6#v6)**  *[[1:06:38](https://www.youtube.com/watch?v=gp9q99PSU48&t=3998s)]*
 
 > <sup>[6](/bible/proverbs/6#v6)</sup> Go to the ant, thou sluggard; consider her ways, and be wise:
 
@@ -243,7 +243,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 *[[1:10:28](https://www.youtube.com/watch?v=gp9q99PSU48&t=4228s)]* Me as a man, all of us as men, don't get me wrong, sometimes you on a low level, your woman will go get a job to help out, like if you fall on hard times, you get fired or something like that. But she know, listen, my dude ain't no bum, he handle business, he trying.
 
-**[Sirach 25:22](/bible/sirach/25#v22)**  *[[1:10:28](https://www.youtube.com/watch?v=gp9q99PSU48&t=4228s)]*
+**[Sirach 25:22](/bible/sirach/25#v22)**  *[[1:10:54](https://www.youtube.com/watch?v=gp9q99PSU48&t=4254s)]*
 
 > <sup>[22](/bible/sirach/25#v22)</sup> A woman, if she maintain her husband, is full of anger, impudence, and much reproach.
 
@@ -256,7 +256,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - A woman supposed to feel protected, right? A man is the protector, the provider. They want to feel that security; that's what women want to feel. But if you ain't supplying that as a man, they sisters watch at you less than a man, and that's when they start disrespecting you. Now you know why she ain't listening to nothing you say: because she don't respect you, because she don't look at you as a man. Why? Because she paying the light bill, she paying the phone bill, she paying the rent, she buying you Nikes, she buying you food, she taking care of you. So you can't say nothing to her. You can't correct that woman.
 
 
-**[Proverbs 6:9-11](/bible/proverbs/6#v9)**  *[[1:16:27](https://www.youtube.com/watch?v=gp9q99PSU48&t=4587s)]*
+**[Proverbs 6:9-11](/bible/proverbs/6#v9)**  *[[1:16:52](https://www.youtube.com/watch?v=gp9q99PSU48&t=4612s)]*
 
 > <sup>[9](/bible/proverbs/6#v9)</sup> How long wilt thou sleep, O sluggard? when wilt thou arise out of thy sleep?
 
@@ -273,14 +273,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - So shall thy poverty come: Your poverty gonna come on you. You're gonna be a poor ass dude, man.
 
 
-**[Sirach 29:22](/bible/sirach/29#v22)**  *[[1:17:22](https://www.youtube.com/watch?v=gp9q99PSU48&t=4642s)]*
+**[Sirach 29:22](/bible/sirach/29#v22)**  *[[1:18:05](https://www.youtube.com/watch?v=gp9q99PSU48&t=4685s)]*
 
 > <sup>[22](/bible/sirach/29#v22)</sup> Better is the life of a poor man in a mean cottage, than delicate fare in another man’s house.
 
 - Better is the life of a poor man in a mean cottage: Meaning you living in a rat, roach infested apartment, but it's yours; you ain't gotta worry about nobody. Sister, listen, you just get married. You and that man gotta build your life together. It's gonna take time to put things together. Stop watching what other people have and comparing it to yourself and going to your husband and oppressing him.
 
 
-**[1 Timothy 6:6-8](/bible/1-timothy/6#v6)**  *[[1:20:05](https://www.youtube.com/watch?v=gp9q99PSU48&t=4805s)]*
+**[1 Timothy 6:6-8](/bible/1-timothy/6#v6)**  *[[1:20:35](https://www.youtube.com/watch?v=gp9q99PSU48&t=4835s)]*
 
 > <sup>[6](/bible/1-timothy/6#v6)</sup> But godliness with contentment is great gain.
 
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - We as men, we don't want to hear complaints; come to us with solutions. You our help meet; you supposed to help us. Solutions, not complaints. When you come and complain to us, it doesn't fix the problem. Sometimes all what you does is make your man feel less than a man, because the worst thing a man could feel is like he can't provide for his house.
 
 
-**[1 Corinthians 7:2-5](/bible/1-corinthians/7#v2)**  *[[1:25:56](https://www.youtube.com/watch?v=gp9q99PSU48&t=5156s)]*
+**[1 Corinthians 7:2-5](/bible/1-corinthians/7#v2)**  *[[1:26:28](https://www.youtube.com/watch?v=gp9q99PSU48&t=5188s)]*
 
 > <sup>[2](/bible/1-corinthians/7#v2)</sup> Nevertheless, to avoid fornication, let every man have his own wife, and let every woman have her own husband.
 
@@ -324,20 +324,20 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - So let me tell you sister something: when you use that thing to control your husband and play games with him, every day you tired, eventually Satan go and destroy your husband. And when we find out, we going to kick him to hell up out of here, and God is going to bring judgment on his dumb behind, and it going to be your fault, sister, and his fault. And you supposed to know better than to be withholding sex from your husband.
 
 
-*[[1:38:54](https://www.youtube.com/watch?v=gp9q99PSU48&t=5934s)]* That's why I tell you all, don't think marriage is a fairy tale. Everything ain't gonna be fireworks all the time. After the baby come, guess what happen? Every night she's up with the baby. That thing throw you off, man, and you got to go through that thing for years until they get older. So this is the solutions right now to sustain a healthy marriage. I remember after my second kid, I said to hell with that. I think I went to the Poconos for a week. So you do stuff like that to help. You do stuff like that to sustain a healthy relationship.
+*[[1:38:58](https://www.youtube.com/watch?v=gp9q99PSU48&t=5938s)]* That's why I tell you all, don't think marriage is a fairy tale. Everything ain't gonna be fireworks all the time. After the baby come, guess what happen? Every night she's up with the baby. That thing throw you off, man, and you got to go through that thing for years until they get older. So this is the solutions right now to sustain a healthy marriage. I remember after my second kid, I said to hell with that. I think I went to the Poconos for a week. So you do stuff like that to help. You do stuff like that to sustain a healthy relationship.
 
-*[[1:44:57](https://www.youtube.com/watch?v=gp9q99PSU48&t=6297s)]* Now let me show you all what we try to do for those of you that got a bunch of kids. You all remember date night, right? What we try to do is date night once or a couple times a year. We had the date night where we had all the married couples; somebody could watch their kids and they spend that whole evening, very romantic. Because let me tell you all, with the kids and the work and all of that, it'd be hard. So you got to find a way to keep your marriage healthy. I hope you brothers and sisters understand that there got to be a balance in everything.
+*[[1:45:29](https://www.youtube.com/watch?v=gp9q99PSU48&t=6329s)]* Now let me show you all what we try to do for those of you that got a bunch of kids. You all remember date night, right? What we try to do is date night once or a couple times a year. We had the date night where we had all the married couples; somebody could watch their kids and they spend that whole evening, very romantic. Because let me tell you all, with the kids and the work and all of that, it'd be hard. So you got to find a way to keep your marriage healthy. I hope you brothers and sisters understand that there got to be a balance in everything.
 
 *[[1:49:04](https://www.youtube.com/watch?v=gp9q99PSU48&t=6544s)]* **In The News: Video of a couples' cabin retreat: the brothers and their wives arriving at the cabin** — What the brothers did, they all came together in Oklahoma, them and their wives, and they went to the cabin. They all did like a cabin retreat, try to keep things spicy, try to keep things healthy in their relationship. I do think all you schools should set these things up, because in order to sustain a healthy marriage, all of these things have to be implemented. What I'm trying to show you all is that all you schools, especially you schools that got couples with problems in their marriages, I think you all should also have these cabin trips set up. We got cabins in New York too. It's gonna be nice where you can leave your kids with the grandmoms or with a brother or sister or somebody for a couple of days, and you go and you spend some time with your wife in the cabin and sustain your relationship.
 
-**[1 Corinthians 7:33](/bible/1-corinthians/7#v33)**  *[[1:52:50](https://www.youtube.com/watch?v=gp9q99PSU48&t=6770s)]*
+**[1 Corinthians 7:33](/bible/1-corinthians/7#v33)**  *[[1:53:12](https://www.youtube.com/watch?v=gp9q99PSU48&t=6792s)]*
 
 > <sup>[33](/bible/1-corinthians/7#v33)</sup> But he that is married careth for the things that are of the world, how he may please his wife.
 
 - how he may please his wife: He's not talking about in an ungodly way. Meaning, brothers, sometimes you gotta do things to please your wife. Things that they like: can we go to dinner once a month, can we go to the movies, can we go on a vacation? Sometimes you might gotta do stuff to please them. Nothing wrong in pleasing your wife. I ain't talking about you being a simp and she manipulating you on some evil stuff. I'm talking about doing nice stuff with her.
 
 
-**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[1:54:40](https://www.youtube.com/watch?v=gp9q99PSU48&t=6880s)]*
+**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[1:54:52](https://www.youtube.com/watch?v=gp9q99PSU48&t=6892s)]*
 
 > <sup>[9](/bible/ecclesiastes/9#v9)</sup> Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that is thy portion in this life, and in thy labour which thou takest under the sun.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - which he hath given thee under the sun: The scripture says live joyfully with the woman whom the Lord give you under the sun. And if you righteous, if God brought your marriage together, guess what, you gonna do that: you will live joyfully with the woman that the Lord gave you. That's if God brought you together.
 
 
-**[Proverbs 5:18-19](/bible/proverbs/5#v18)**  *[[1:55:32](https://www.youtube.com/watch?v=gp9q99PSU48&t=6932s)]*
+**[Proverbs 5:18-19](/bible/proverbs/5#v18)**  *[[1:56:30](https://www.youtube.com/watch?v=gp9q99PSU48&t=6990s)]*
 
 > <sup>[18](/bible/proverbs/5#v18)</sup> Let thy fountain be blessed: and rejoice with the wife of thy youth.
 
@@ -359,11 +359,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - be thou ravished always with her love: So that's okay to do, brothers.
 
 
-*[[1:57:28](https://www.youtube.com/watch?v=gp9q99PSU48&t=7048s)]* This right here is geared towards the woman. Let me tell you what I have seen over the years with a lot of sisters. A lot of sisters, they be looking fine. They looking for a husband, they eating right, they hit in the gym, they nails did. They come to me like, yo Deacon, can you find me a husband? So these same sisters, after they marry that brother, they gain a hundred pounds, they stop dressing nice, they stop getting their nails done, and they start looking busted. It's like they were just doing that just to get the brother; it was a act. Brothers, do we like that? We don't like that. And I'm telling you sisters, that's evil. If you marry your brother and turn around and say you got to love me how I am and all of that, that's false advertisement, man. Now I do understand sisters give birth and they put on baby weight and they change over time; I'm not talking about that. But I'm talking about when somebody just let they self go. Why is the reason a woman supposed to dress right? To please her husband. You want to look good for your man.
+*[[1:58:14](https://www.youtube.com/watch?v=gp9q99PSU48&t=7094s)]* This right here is geared towards the woman. Let me tell you what I have seen over the years with a lot of sisters. A lot of sisters, they be looking fine. They looking for a husband, they eating right, they hit in the gym, they nails did. They come to me like, yo Deacon, can you find me a husband? So these same sisters, after they marry that brother, they gain a hundred pounds, they stop dressing nice, they stop getting their nails done, and they start looking busted. It's like they were just doing that just to get the brother; it was a act. Brothers, do we like that? We don't like that. And I'm telling you sisters, that's evil. If you marry your brother and turn around and say you got to love me how I am and all of that, that's false advertisement, man. Now I do understand sisters give birth and they put on baby weight and they change over time; I'm not talking about that. But I'm talking about when somebody just let they self go. Why is the reason a woman supposed to dress right? To please her husband. You want to look good for your man.
 
-*[[2:00:25](https://www.youtube.com/watch?v=gp9q99PSU48&t=7225s)]* You want to wonder why your husband went out and commit adultery? That brother gonna be judged for what he did, and we kicking him up out of here. But sit down and ask yourself: did I contribute to my husband stepping out? Do I please my husband? Is my desire unto my husband?
+*[[2:00:54](https://www.youtube.com/watch?v=gp9q99PSU48&t=7254s)]* You want to wonder why your husband went out and commit adultery? That brother gonna be judged for what he did, and we kicking him up out of here. But sit down and ask yourself: did I contribute to my husband stepping out? Do I please my husband? Is my desire unto my husband?
 
-**[Sirach 36:22](/bible/sirach/36#v22)**  *[[2:03:07](https://www.youtube.com/watch?v=gp9q99PSU48&t=7387s)]*
+**[Sirach 36:22](/bible/sirach/36#v22)**  *[[2:03:24](https://www.youtube.com/watch?v=gp9q99PSU48&t=7404s)]*
 
 > <sup>[22](/bible/sirach/36#v22)</sup> The beauty of a woman cheereth the countenance, and a man loveth nothing better.
 
@@ -372,7 +372,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - and a man loveth nothing better: So for those of you sisters, you all get married and you all start to carry yourself like you don't care, and you start looking busted, now you catch your husband watching porn. That is wrong; he gonna get judged for that. But ask yourself, am I contributing to that? So that's one thing I see with you sisters: you all after you all get married, you all gain weight and you all let yourself go, and you all think, oh, my husband gotta love me still the same way. I'm telling you all, you're playing a dangerous game.
 
 
-**[Judith 10:3](/bible/judith/10#v3)**  *[[2:08:16](https://www.youtube.com/watch?v=gp9q99PSU48&t=7696s)]*
+**[Judith 10:3](/bible/judith/10#v3)**  *[[2:08:46](https://www.youtube.com/watch?v=gp9q99PSU48&t=7726s)]*
 
 > <sup>[3](/bible/judith/10#v3)</sup> And pulled off the sackcloth which she had on, and put off the garments of her widowhood, and washed her body all over with water, and anointed herself with precious ointment, and braided the hair of her head, and put on a tire upon it, and put on her garments of gladness, wherewith she was clad during the life of Manasses her husband.
 
@@ -387,9 +387,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - wherewith she was clad during the life of Manasses her husband: Is the garments, the clothing you wear to appease your husband; that's the garment of gladness. The scripture says live joyfully with thy wife that the Lord gave it to you all the days of your life. So the garment of gladness is them nice clothing, because you want to look good for your man, not nobody else. Your husband, you want to appease him. You want him to look at you like a eye candy. That's what you want.
 
 
-*[[2:12:36](https://www.youtube.com/watch?v=gp9q99PSU48&t=7956s)]* I'm giving you solutions to avoid unhealthy marriages and divorces. As I tell you, if your wife is a believer, she gonna stick it out with you. If you're a believer, you gonna stick it out with her. You all gonna stick it out together, and you all going enduring this truth, your marriage is not gonna fall apart. That's what God brought together.
+*[[2:13:00](https://www.youtube.com/watch?v=gp9q99PSU48&t=7980s)]* I'm giving you solutions to avoid unhealthy marriages and divorces. As I tell you, if your wife is a believer, she gonna stick it out with you. If you're a believer, you gonna stick it out with her. You all gonna stick it out together, and you all going enduring this truth, your marriage is not gonna fall apart. That's what God brought together.
 
-**[Colossians 3:18-19](/bible/colossians/3#v18)**  *[[2:13:27](https://www.youtube.com/watch?v=gp9q99PSU48&t=8007s)]*
+**[Colossians 3:18-19](/bible/colossians/3#v18)**  *[[2:13:31](https://www.youtube.com/watch?v=gp9q99PSU48&t=8011s)]*
 
 > <sup>[18](/bible/colossians/3#v18)</sup> Wives, submit yourselves unto your own husbands, as it is fit in the Lord.
 
@@ -411,7 +411,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 ## In Closing
 
-*[[2:18:55](https://www.youtube.com/watch?v=gp9q99PSU48&t=8335s)]* The things I touch on, I can go into it more depth, but I gotta just keep it kosher like that. So Lord's will, you all got some out of that. And with that I say shalom.
+*[[2:19:36](https://www.youtube.com/watch?v=gp9q99PSU48&t=8376s)]* The things I touch on, I can go into it more depth, but I gotta just keep it kosher like that. So Lord's will, you all got some out of that. And with that I say shalom.
 
 ---
 

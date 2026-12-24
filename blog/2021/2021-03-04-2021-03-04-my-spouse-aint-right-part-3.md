@@ -21,14 +21,14 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 
 ## Scriptures Opened
 
-**[1 Corinthians 7:10](/bible/1-corinthians/7#v10)**  *[[0:04](https://www.youtube.com/watch?v=XjqPJViDFy0&t=4s)]*
+**[1 Corinthians 7:10](/bible/1-corinthians/7#v10)**  *[[0:54](https://www.youtube.com/watch?v=XjqPJViDFy0&t=54s)]*
 
 > <sup>[10](/bible/1-corinthians/7#v10)</sup> And unto the married I command, yet not I, but the Lord, Let not the wife depart from her husband:
 
 - let not the wife depart from her husband: Y'all get with these women and they abandon you and they leave you when you ain't got nothing. Watch them women. Don't get back with them. I don't care. Leave them where they at.
 
 
-**[Judges 19:1-3](/bible/judges/19#v1)**  *[[1:24](https://www.youtube.com/watch?v=XjqPJViDFy0&t=84s)]*
+**[Judges 19:1-3](/bible/judges/19#v1)**  *[[1:33](https://www.youtube.com/watch?v=XjqPJViDFy0&t=93s)]*
 
 > <sup>[1](/bible/judges/19#v1)</sup> And it came to pass in those days, when there was no king in Israel, that there was a certain Levite sojourning on the side of mount Ephraim, who took to him a concubine out of Beth–lehem–judah.
 >
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - went after her, to speak friendly unto her: So he simped. He became a simp. That's what he did. Yeah, he simped. He went talking nice to her. Come on back, baby. Baby, please. Baby, please.
 
 
-**[Judges 19:22-30](/bible/judges/19#v22)**  *[[2:18](https://www.youtube.com/watch?v=XjqPJViDFy0&t=138s)]*
+**[Judges 19:22-30](/bible/judges/19#v22)**  *[[2:37](https://www.youtube.com/watch?v=XjqPJViDFy0&t=157s)]*
 
 > <sup>[22](/bible/judges/19#v22)</sup> Now as they were making their hearts merry, behold, the men of the city, certain sons of Belial, beset the house round about, and beat at the door, and spake to the master of the house, the old man, saying, Bring forth the man that came into thine house, that we may know him.
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - consider of it, take advice, and speak your minds: Consider it, take advice, and speak your minds. This woman abandoned her husband. Left him. For how long? Four months. Now, how can you really reconcile? You don't know what she's doing. But God brought this judgment. That whole situation that happened, you got to see the hand of the Lord was behind it. And he brought forth a terrible judgment on her.
 
 
-**[1 Corinthians 7:10-11](/bible/1-corinthians/7#v10)**  *[[5:25](https://www.youtube.com/watch?v=XjqPJViDFy0&t=325s)]*
+**[1 Corinthians 7:10-11](/bible/1-corinthians/7#v10)**  *[[5:40](https://www.youtube.com/watch?v=XjqPJViDFy0&t=340s)]*
 
 > <sup>[10](/bible/1-corinthians/7#v10)</sup> And unto the married I command, yet not I, but the Lord, Let not the wife depart from her husband:
 >
@@ -85,14 +85,14 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - But and if she depart: Cuz you might think she left for argument there. But look at verse 28.
 
 
-**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[6:19](https://www.youtube.com/watch?v=XjqPJViDFy0&t=379s)]*
+**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[6:52](https://www.youtube.com/watch?v=XjqPJViDFy0&t=412s)]*
 
 > <sup>[28](/bible/1-corinthians/7#v28)</sup> But and if thou marry, thou hast not sinned; and if a virgin marry, she hath not sinned. Nevertheless such shall have trouble in the flesh: but I spare you.
 
 - such shall have trouble in the flesh: Now, that trouble in the flesh deals with arguing, whether it's about money or sex, whatever. There's arguments.
 
 
-**[1 Corinthians 7:11](/bible/1-corinthians/7#v11)**  *[[7:07](https://www.youtube.com/watch?v=XjqPJViDFy0&t=427s)]*
+**[1 Corinthians 7:11](/bible/1-corinthians/7#v11)**  *[[7:13](https://www.youtube.com/watch?v=XjqPJViDFy0&t=433s)]*
 
 > <sup>[11](/bible/1-corinthians/7#v11)</sup> But and if she depart, let her remain unmarried, or be reconciled to her husband: and let not the husband put away his wife.
 
@@ -103,9 +103,9 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - I'm talking about reconciling. I didn't forget the topic. Every time you try to reconcile with this woman, you call her on FaceTime. This is all you see while she's talking to you. That's some BS right there. Where you at? What you doing? She's back here doing some God knows what. Reconciling deals with primarily face-to-face, not face-to-Facebook or face-to-FaceTime. Okay? Meaning y'all got to sit down and talk and discuss.
 
 
-*[[11:27](https://www.youtube.com/watch?v=XjqPJViDFy0&t=687s)]* I'm going to tell you something, sisters. With brothers is different. They will always be different than women. Let me explain something to you, sisters. Brother go through a bad marriage, whatever it is. He goes to talk to a sister. Women generally understand that. But with brothers, you tell them about this sister, she been with that brother over there, it didn't work out. Been with that brother. She was with him for a year. Brothers be like, "I'm not getting with her." It's the creepy brothers that'll be "I don't care. I'll get with her." Y'all creepy little brothers in here want seconds. Nobody wants seconds. The hell is this?
+*[[11:37](https://www.youtube.com/watch?v=XjqPJViDFy0&t=697s)]* I'm going to tell you something, sisters. With brothers is different. They will always be different than women. Let me explain something to you, sisters. Brother go through a bad marriage, whatever it is. He goes to talk to a sister. Women generally understand that. But with brothers, you tell them about this sister, she been with that brother over there, it didn't work out. Been with that brother. She was with him for a year. Brothers be like, "I'm not getting with her." It's the creepy brothers that'll be "I don't care. I'll get with her." Y'all creepy little brothers in here want seconds. Nobody wants seconds. The hell is this?
 
-**[1 Corinthians 7:11-12](/bible/1-corinthians/7#v11)**  *[[12:52](https://www.youtube.com/watch?v=XjqPJViDFy0&t=772s)]*
+**[1 Corinthians 7:11-12](/bible/1-corinthians/7#v11)**  *[[13:29](https://www.youtube.com/watch?v=XjqPJViDFy0&t=809s)]*
 
 > <sup>[11](/bible/1-corinthians/7#v11)</sup> But and if she depart, let her remain unmarried, or be reconciled to her husband: and let not the husband put away his wife.
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - and she be pleased to dwell with him: I want y'all to underline that part. "And she be pleased to dwell with him." That's where the confusion always comes in because you have some black Hebrew Israelites that say, "Your wife don't believe, she could worship the devil and or Buddha and it's okay with God." Really? Is that what that's talking about? Let's find out.
 
 
-**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[15:10](https://www.youtube.com/watch?v=XjqPJViDFy0&t=910s)]*
+**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[15:29](https://www.youtube.com/watch?v=XjqPJViDFy0&t=929s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
@@ -129,14 +129,14 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - for what fellowship hath righteousness with unrighteousness: So, the Bible already says don't get married to unbelievers. So now, that should be the mindset. But now, when we go back to 1 Corinthians, Paul is dealing with a situation you came into the truth and you're already married to this woman. She says, "I don't believe in Christ. I don't believe in keeping the commandments. I don't believe that." That's what's happening today.
 
 
-**[1 Corinthians 7:12](/bible/1-corinthians/7#v12)**  *[[15:59](https://www.youtube.com/watch?v=XjqPJViDFy0&t=959s)]*
+**[1 Corinthians 7:12](/bible/1-corinthians/7#v12)**  *[[16:07](https://www.youtube.com/watch?v=XjqPJViDFy0&t=967s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 
 - let him not put her away: So, let me give you an example. You going to find out something about our foremothers.
 
 
-**[Genesis 35:1-2](/bible/genesis/35#v1)**  *[[16:12](https://www.youtube.com/watch?v=XjqPJViDFy0&t=972s)]*
+**[Genesis 35:1-2](/bible/genesis/35#v1)**  *[[16:35](https://www.youtube.com/watch?v=XjqPJViDFy0&t=995s)]*
 
 > <sup>[1](/bible/genesis/35#v1)</sup> And God said unto Jacob, Arise, go up to Beth–el, and dwell there: and make there an altar unto God, that appeared unto thee when thou fleddest from the face of Esau thy brother.
 >
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - change your garments: Change your garments. Yeah, change your clothes. Garments is clothes.
 
 
-**[1 Corinthians 7:12-15](/bible/1-corinthians/7#v12)**  *[[17:34](https://www.youtube.com/watch?v=XjqPJViDFy0&t=1054s)]*
+**[1 Corinthians 7:12-15](/bible/1-corinthians/7#v12)**  *[[18:02](https://www.youtube.com/watch?v=XjqPJViDFy0&t=1082s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 
 *[[31:04](https://www.youtube.com/watch?v=XjqPJViDFy0&t=1864s)]* **In The News: The pastor, in the clip: "The best thing to do is make sure that in the dating process you talk through this and understand your core beliefs are not going to change just because you fell in love with somebody."** — So we want to thank Pastor Dumbass for not knowing the Bible, not knowing the scriptures. And there's no discussion. You don't believe in the Bible. There's no reason for us to sit down and try to make a marriage together, because 2 Corinthians 6:14, once again, God has laid it out for you right here.
 
-**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[31:45](https://www.youtube.com/watch?v=XjqPJViDFy0&t=1905s)]*
+**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[32:11](https://www.youtube.com/watch?v=XjqPJViDFy0&t=1931s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 
 *[[34:43](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2083s)]* **In The News: A Jewish mother on the panel: "My husband will choose to eat that, but outside of the home, he won't bring it into the home and he sets a good example for the kids."** — He sets a good example for the kids. That's what I wanted to get to. She's saying in the house, believe it or not, this is what we're reading.
 
-**[1 Corinthians 7:13](/bible/1-corinthians/7#v13)**  *[[34:43](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2083s)]*
+**[1 Corinthians 7:13](/bible/1-corinthians/7#v13)**  *[[35:22](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2122s)]*
 
 > <sup>[13](/bible/1-corinthians/7#v13)</sup> And the woman which hath an husband that believeth not, and if he be pleased to dwell with her, let her not leave him.
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 
 *[[39:19](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2359s)]* Sisters, when you decide to marry, did you find this good looking man, you know he believes in nothing, but you decide you want to join with this man. This is what happened with this sister and it's going to happen with you sisters if you don't listen.
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[39:19](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2359s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[39:36](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2376s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - but the way of the wicked seduceth them: You hook up with a man or woman that believes nothing or they lapsed. It says they will seduce you. So, that's what's going to happen. It's not if, ands or buts.
 
 
-**[1 Corinthians 7:12-14](/bible/1-corinthians/7#v12)**  *[[43:23](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2603s)]*
+**[1 Corinthians 7:12-14](/bible/1-corinthians/7#v12)**  *[[44:09](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2649s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 >
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - For the unbelieving husband is sanctified by the wife: Why? Why are they sanctified? Because given time, that unbeliever could start going, "You know what? There's something to this. I see what you've been saying all this time." Here's the proof, the evidence to explain. Now, First Corinthians 7:13 goes with First Peter 3 and 1. Going to explain the pleased to dwell.
 
 
-**[1 Peter 3:1-2](/bible/1-peter/3#v1)**  *[[45:10](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2710s)]*
+**[1 Peter 3:1-2](/bible/1-peter/3#v1)**  *[[45:35](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2735s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 - coupled with fear: Coupled with fear means he's watching you, observing you. Keep not just talk the commandments, you are living it, sister. You are living it. You don't talk the way you used to talk. In fact, you don't dress the way you used to dress. He says, "This woman done did a whole 180 on me. She has changed. And guess what? She ain't that rabble-rouser she used to be, always giving me hell. She's quiet now. Man, I got me a queen up in here." That man will say, "You know what? There's something to that."
 
 
-**[1 Corinthians 7:14-40](/bible/1-corinthians/7#v14)**  *[[47:09](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2829s)]*
+**[1 Corinthians 7:14-40](/bible/1-corinthians/7#v14)**  *[[47:11](https://www.youtube.com/watch?v=XjqPJViDFy0&t=2831s)]*
 
 > <sup>[14](/bible/1-corinthians/7#v14)</sup> For the unbelieving husband is sanctified by the wife, and the unbelieving wife is sanctified by the husband: else were your children unclean; but now are they holy.
 
@@ -394,7 +394,7 @@ tags: ["IUIC in the ClassRoom", "faith", "false-religion", "heaven-hell", "marri
 
 ## In Closing
 
-*[[59:35](https://www.youtube.com/watch?v=XjqPJViDFy0&t=3575s)]* So, with that, brothers and sisters, we say shalom. All praises.
+*[[59:58](https://www.youtube.com/watch?v=XjqPJViDFy0&t=3598s)]* So, with that, brothers and sisters, we say shalom. All praises.
 
 ---
 

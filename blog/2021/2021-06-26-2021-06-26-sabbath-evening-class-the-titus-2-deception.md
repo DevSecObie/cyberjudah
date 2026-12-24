@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 
 ## Introduction
 
-*[[23:26](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1406s)]* Well, praise the Most High. How you sisters doing the Sabbath day? Brothers, how are you doing? How many brothers married in here? Raise your hand. How many of your wives are in Titus 2? Raise your hand. Okay, well, I got several complaints for the past several months now. Some of you may know about these complaints, some of you may not know. Well, there have been complaints like: Titus about to go on, the husband says, "Hey babe, can you make some dinner?" She says, "You're gonna have to order out right now or cook something, because I have Titus 2 to attend." Anybody heard anything like that? They've also said, "I need you to watch the kids while I'm doing Titus 2." That is what we're going to talk about: Titus 2.
+*[[23:41](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1421s)]* Well, praise the Most High. How you sisters doing the Sabbath day? Brothers, how are you doing? How many brothers married in here? Raise your hand. How many of your wives are in Titus 2? Raise your hand. Okay, well, I got several complaints for the past several months now. Some of you may know about these complaints, some of you may not know. Well, there have been complaints like: Titus about to go on, the husband says, "Hey babe, can you make some dinner?" She says, "You're gonna have to order out right now or cook something, because I have Titus 2 to attend." Anybody heard anything like that? They've also said, "I need you to watch the kids while I'm doing Titus 2." That is what we're going to talk about: Titus 2.
 
 ## Scriptures Opened
 
-*[[24:20](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1460s)]* **Where is the sisterhood?** — We decided to take a listen last week at Titus. We listened to it, and the topic was friendship. Where is the sisterhood? I want you to do a word search in the Bible for brotherhood. Now I want you to type in sisterhood. Sisterhood: zero results. There is no such thing as sisterhood. Now I know that might sound mean-spirited, but it's not in the Bible.
+*[[25:05](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1505s)]* **Where is the sisterhood?** — We decided to take a listen last week at Titus. We listened to it, and the topic was friendship. Where is the sisterhood? I want you to do a word search in the Bible for brotherhood. Now I want you to type in sisterhood. Sisterhood: zero results. There is no such thing as sisterhood. Now I know that might sound mean-spirited, but it's not in the Bible.
 
 **[Sirach 42:12-13](/bible/sirach/42#v12)**  *[[27:43](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1663s)]*
 
@@ -34,21 +34,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - from women wickedness: Oh, sisterhood, sisterhood. God is saying do not sit in the midst of women, because wickedness will come from there. You ever hear women say a lot of us don't get along? Where's the sisterhood? It doesn't exist. Why? Because women were not made for women.
 
 
-**[1 Corinthians 11:9](/bible/1-corinthians/11#v9)**  *[[28:45](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1725s)]*
+**[1 Corinthians 11:9](/bible/1-corinthians/11#v9)**  *[[29:06](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1746s)]*
 
 > <sup>[9](/bible/1-corinthians/11#v9)</sup> Neither was the man created for the woman; but the woman for the man.
 
 - the woman for the man: We got to bring this back to basics, because it seems like some sisters, you have left the Bible and you have followed Christianity with a flag with a cross on it, and you're waving it. The woman was only created for the man. She was not created for nothing called sisterhood. That is a figment of feminism. Let me say it again: the sisterhood is a figment of feminism.
 
 
-**[1 Corinthians 14:35](/bible/1-corinthians/14#v35)**  *[[29:41](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1781s)]*
+**[1 Corinthians 14:35](/bible/1-corinthians/14#v35)**  *[[29:59](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1799s)]*
 
 > <sup>[35](/bible/1-corinthians/14#v35)</sup> And if they will learn any thing, let them ask their husbands at home: for it is a shame for women to speak in the church.
 
 - let them ask their husbands at home: Brothers, let me tell y'all what's been going on. They're not asking y'all questions; they're going to my wife or his wife or his wife. You are not their husband. These women are supposed to ask their husbands, not you. We gotta put everything back in perspective, because chaos is a brewing.
 
 
-**[Titus 2:1-2](/bible/titus/2#v1)**  *[[30:27](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1827s)]*
+**[Titus 2:1-2](/bible/titus/2#v1)**  *[[31:24](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=1884s)]*
 
 > <sup>[1](/bible/titus/2#v1)</sup> But speak thou the things which become sound doctrine:
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - sound in faith, in charity, in patience: So these aged men are supposed to be on the same path as the bishops are.
 
 
-**[Titus 2:3-5](/bible/titus/2#v3)**  *[[33:52](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=2032s)]*
+**[Titus 2:3-5](/bible/titus/2#v3)**  *[[34:09](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=2049s)]*
 
 > <sup>[3](/bible/titus/2#v3)</sup> The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;
 
@@ -116,9 +116,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
     Wandering about from house to house, and not only idle, but tattlers also. These are signs that some of these sisters are out, the hell out of order. This is out of order, this is insane, and nobody sees nothing wrong.
 
 
-*[[41:47](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=2507s)]* Remember we just read: these older women are to teach these young women how to love their husbands. That has to be taught. It does not come naturally. Sisters, to respect the white man comes natural to you, but not your man. You go to work, you will smile and be submissive. These are Titus 2 sisters. I'm like, what are they learning? Something's wrong. So what I'm learning: some of this is a waste of time. This is just occupying time, something to do.
+*[[42:04](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=2524s)]* Remember we just read: these older women are to teach these young women how to love their husbands. That has to be taught. It does not come naturally. Sisters, to respect the white man comes natural to you, but not your man. You go to work, you will smile and be submissive. These are Titus 2 sisters. I'm like, what are they learning? Something's wrong. So what I'm learning: some of this is a waste of time. This is just occupying time, something to do.
 
-**[Proverbs 21:19](/bible/proverbs/21#v19)**  *[[46:35](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=2795s)]*
+**[Proverbs 21:19](/bible/proverbs/21#v19)**  *[[46:40](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=2800s)]*
 
 > <sup>[19](/bible/proverbs/21#v19)</sup> It is better to dwell in the wilderness, than with a contentious and an angry woman.
 
@@ -129,21 +129,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 
 *[[53:23](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3203s)]* **In The News: A father and his little girl, on screen: "Don't try to make my mama kick y'all out this house."** — And they think that is funny. You're training the baby girl, five, six years old, to throw a negro out, and everybody's giggling. He even giggling himself. That's not funny. He's an all-star athlete. He's like six foot seven, 280 pounds, huge, and yet he's bowing down to the will of a girl child.
 
-**[Titus 2:4](/bible/titus/2#v4)**  *[[58:17](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3497s)]*
+**[Titus 2:4](/bible/titus/2#v4)**  *[[58:42](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3522s)]*
 
 > <sup>[4](/bible/titus/2#v4)</sup> That they may teach the young women to be sober, to love their husbands, to love their children,
 
 - to love their husbands: Women got to be taught how to love their husbands. Husbands like feminine women, submissive women, cooperative women, women that know how to cook, quiet, take correction. But that's not being taught. Pleasant women, women that take accountability for their own BS: that's what men like. That has to be taught to them.
 
 
-**[Proverbs 10:19](/bible/proverbs/10#v19)**  *[[59:09](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3549s)]*
+**[Proverbs 10:19](/bible/proverbs/10#v19)**  *[[59:25](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3565s)]*
 
 > <sup>[19](/bible/proverbs/10#v19)</sup> In the multitude of words there wanteth not sin: but he that refraineth his lips is wise.
 
 - In the multitude of words there wanteth not sin: In the multitude of words they're wanted, meaning lacks not sin. You ever notice when you try to correct your wife or a woman, for every five words you have, she has 105. They're taught that from these older women: Girl, just talk, just talk him to death. And never take accountability for nothing. They taught that from watching their mothers, their grandmothers.
 
 
-**[Titus 2:5](/bible/titus/2#v5)**  *[[1:00:10](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3610s)]*
+**[Titus 2:5](/bible/titus/2#v5)**  *[[1:00:43](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3643s)]*
 
 > <sup>[5](/bible/titus/2#v5)</sup> To be discreet, chaste, keepers at home, good, obedient to their own husbands, that the word of God be not blasphemed.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - obedient to their own husbands: You see the part, obedient to their own husbands? So brothers, if you tell your wife, I want dinner cooked, and she responds, I have a Titus 2 meeting, I cannot, she's out of order, and they're not teaching her correctly. And why is Titus 2 six freaking hours? This is crazy. Insane.
 
 
-**[Titus 2:9](/bible/titus/2#v9)**  *[[1:05:35](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3935s)]*
+**[Titus 2:9](/bible/titus/2#v9)**  *[[1:05:57](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=3957s)]*
 
 > <sup>[9](/bible/titus/2#v9)</sup> Exhort servants to be obedient unto their own masters, and to please them well in all things; not answering again;
 
@@ -175,7 +175,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
     You shall not compel him to serve as a slave; that's what a bondservant is. As he works for you, you're his boss. So now when we go back to Titus chapter 2 verse 9, that's what Paul is addressing.
 
 
-**[Titus 2:11-12](/bible/titus/2#v11)**  *[[1:07:25](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4045s)]*
+**[Titus 2:11-12](/bible/titus/2#v11)**  *[[1:07:53](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4073s)]*
 
 > <sup>[11](/bible/titus/2#v11)</sup> For the grace of God that bringeth salvation hath appeared to all men,
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - we should live soberly, righteously, and godly, in this present world: What is the subject? Grace. Grace teaches us that, denying ungodliness and worldly lusts, we should live soberly, righteously and godly in this present world. So now grace in the context of the Bible teaches us to keep the commandments. Why? Because we have been liars, thieves, adulterers, whoremongers, drug dealers, drug users. Now grace comes. This grace period teaches me to live godly, meaning thou shalt not steal, thou shalt not commit adultery, thou shalt not bear false witness against thy neighbour. That's what grace does. They still: well, grace means you don't got to keep nothing. That's not what that means. Just read the book.
 
 
-**[Luke 11:27-28](/bible/luke/11#v27)**  *[[1:10:53](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4253s)]*
+**[Luke 11:27-28](/bible/luke/11#v27)**  *[[1:11:30](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4290s)]*
 
 > <sup>[27](/bible/luke/11#v27)</sup> And it came to pass, as he spake these things, a certain woman of the company lifted up her voice, and said unto him, Blessed is the womb that bare thee, and the paps which thou hast sucked.
 
@@ -199,16 +199,16 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - blessed are they that hear the word of God, and keep it: Christ said that's what a blessing comes: hear the word of God and keep it. This sister tried to glorify Mary above the Son of God. Why do we bring that up? Some of our sisters talk about the foremothers. It's not that our foremothers were submissive, feminine, had respect for the men. It's: Hail Mary, mother of God. This is out of order. Now you come in Israel: Oh my, the foremothers, the foremothers. What was their interaction with the man?
 
 
-**[Titus 2:4](/bible/titus/2#v4)**  *[[1:12:44](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4364s)]*
+**[Titus 2:4](/bible/titus/2#v4)**  *[[1:13:09](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4389s)]*
 
 > <sup>[4](/bible/titus/2#v4)</sup> That they may teach the young women to be sober, to love their husbands, to love their children,
 
 - That they may teach the young women to be sober, to love their husbands, to love their children: Whatever the sisters are to bring out, there must be a lesson on how our foremothers love their husbands and children. If that lesson is missing, if it's just praise the woman, praise the woman, you are nothing but Juanita Bynums in here. You are with T.D. Jakes. You are a Creflo Dollar and Taffy. So what would you learn in Titus 2? Well, we praised the woman all day, and we cried the other half. What the hell is going on here? Is this psych therapy?
 
 
-*[[1:13:33](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4413s)]* Back then, just as now, many of our foreparents expected the kingdom of heaven to come back then, right away. And you hear brothers and sisters say, I want the kingdom to come right away. No, you don't. You might think you're ready, but you're not. Why is Titus 2 very important for the sisters? Because of what Eve did in the garden. They have not learned their lesson. Some of these sisters who punch their husbands in the mouth, they didn't learn a damn thing.
+*[[1:14:15](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4455s)]* Back then, just as now, many of our foreparents expected the kingdom of heaven to come back then, right away. And you hear brothers and sisters say, I want the kingdom to come right away. No, you don't. You might think you're ready, but you're not. Why is Titus 2 very important for the sisters? Because of what Eve did in the garden. They have not learned their lesson. Some of these sisters who punch their husbands in the mouth, they didn't learn a damn thing.
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:14:27](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4467s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:15:07](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4507s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - in sorrow thou shalt bring forth children: Childbearing. That is to remind them of their unsubmissiveness to their husband. The pain that they get every month or every nine months is to remind them of the lack of respect the woman had for the man. Three quarters of them ain't learned a damn thing. These are the women that punch you in the mouth. These are the women that put Titus 2 above you. What are they learning? Nothing.
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:19:23](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4763s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:19:39](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=4779s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -241,28 +241,28 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - whosoever shall lose his life shall preserve it: You might lose a wife, a husband, mom, dad or kids. Christ said you're gonna preserve your life; you're gonna get everlasting life. That's the message. Don't worry about the things you have lost. You get back a hundredfold.
 
 
-**[Luke 19:11](/bible/luke/19#v11)**  *[[1:25:18](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5118s)]*
+**[Luke 19:11](/bible/luke/19#v11)**  *[[1:25:31](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5131s)]*
 
 > <sup>[11](/bible/luke/19#v11)</sup> And as they heard these things, he added and spake a parable, because he was nigh to Jerusalem, and because they thought that the kingdom of God should immediately appear.
 
 - they thought that the kingdom of God should immediately appear: You see that? Back then many people thought the kingdom of God should immediately appear, just like us when we come into this truth. There's many prophecies that have not come into effect yet. The ten tribes of Israel have sprinkles of them, but the masses of them, they're not in yet.
 
 
-**[Acts 1:6](/bible/acts/1#v6)**  *[[1:26:11](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5171s)]*
+**[Acts 1:6](/bible/acts/1#v6)**  *[[1:26:45](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5205s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
 - restore again the kingdom to Israel: See that? The people always knew the kingdom was for Israel. But the issue was they thought it was coming then, at that time. So how you going to read John 3:16, then read Acts 1:6, and say the kingdom's for everybody? You Christian idiots out there.
 
 
-**[1 Chronicles 28:5](/bible/1-chronicles/28#v5)**  *[[1:29:19](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5359s)]*
+**[1 Chronicles 28:5](/bible/1-chronicles/28#v5)**  *[[1:29:38](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5378s)]*
 
 > <sup>[5](/bible/1-chronicles/28#v5)</sup> And of all my sons, (for the Lord hath given me many sons,) he hath chosen Solomon my son to sit upon the throne of the kingdom of the Lord over Israel.
 
 - the kingdom of the Lord over Israel: The kingdom of the Lord is Israel. It's not all nationality. It is not all races. We are the kingdom of the Lord. And like Christ said, it does not come with observation; it's within you, meaning bring out the fruit of the spirit. We gotta bring those attributes out.
 
 
-**[Matthew 11:2-6](/bible/matthew/11#v2)**  *[[1:30:09](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5409s)]*
+**[Matthew 11:2-6](/bible/matthew/11#v2)**  *[[1:30:35](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5435s)]*
 
 > <sup>[2](/bible/matthew/11#v2)</sup> Now when John had heard in the prison the works of Christ, he sent two of his disciples,
 
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - blessed is he, whosoever shall not be offended in me: People got offended because Christ didn't establish the kingdom right then. John was one of those spirits that thought it was going to be now. In other words, don't be offended, John. This has to go the way it has to go. You cannot rush the prophecies.
 
 
-**[2 Timothy 2:17-18](/bible/2-timothy/2#v17)**  *[[1:33:42](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5622s)]*
+**[2 Timothy 2:17-18](/bible/2-timothy/2#v17)**  *[[1:34:13](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5653s)]*
 
 > <sup>[17](/bible/2-timothy/2#v17)</sup> And their word will eat as doth a canker: of whom is Hymeneus and Philetus;
 
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - and overthrow the faith of some: Now you see that word some? Some is two or more. Compare to what's going on today. In 2018, was it just two people that fell out this truth? Oh no. Damn near a hundred fell out. You got to relate what we went through to the things that occurred back then.
 
 
-**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[1:36:15](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5775s)]*
+**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[1:36:43](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5803s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 
@@ -333,21 +333,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 
 *[[1:39:50](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=5990s)]* **In The News: A woman on a talk show, on screen: "I hate when people talk about black women being obese. I hate it because it becomes a way to blame us for a set of conditions that we didn't create. We're moving, we're taking care of kids, but our food quality suffers. We are living in the Trump era, and look, those policies kill our people."** — So let me get this straight: Trump tell you to go across the street, eat Popeye's fried chicken? No accountability.
 
-**[Proverbs 31:14](/bible/proverbs/31#v14)**  *[[1:46:27](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6387s)]*
+**[Proverbs 31:14](/bible/proverbs/31#v14)**  *[[1:47:16](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6436s)]*
 
 > <sup>[14](/bible/proverbs/31#v14)</sup> She is like the merchants’ ships; she bringeth her food from afar.
 
 - she bringeth her food from afar: Now she said the food in the black community is not the best. She bringeth her food from afar, meaning she goes to the other communities, brings the best food back. The virtuous woman don't make excuses for being fat. She don't blame racism. You might be asking, what has that got to do with the man of sin being revealed? Those same women who talked about racism, listen what I'm about to say: when we are on the street saying who the man of sin is, what do the majority of these black women say? You're wrong. Everybody can be saved. The white man is not the devil. She's the first one against us.
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:49:09](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6549s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:49:36](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6576s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
 - that I might rest in the day of trouble: See that? Habakkuk said he wants to be dead. That's what rest means: he wants to be at rest in death when the Lord returns. That's how terrible the day is going to be. And this is the type of day that we will not be able to say, Oh, I'll be virtuous today, I'll be that virtuous woman. Now it's too late.
 
 
-**[Amos 5:18](/bible/amos/5#v18)**  *[[1:51:08](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6668s)]*
+**[Amos 5:18](/bible/amos/5#v18)**  *[[1:51:33](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6693s)]*
 
 > <sup>[18](/bible/amos/5#v18)</sup> Woe unto you that desire the day of the Lord! to what end is it for you? the day of the Lord is darkness, and not light.
 
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - to what end is it for you: You are the rebellious Israelites that say on one hand, I want the day of the Lord, but on the other hand they're disrespectful. That's why it says, what end is it for you?
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:53:47](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6827s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:53:55](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6835s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -365,7 +365,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 
 *[[1:56:27](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=6987s)]* **Gloria Steinem** — Gloria Steinem, the white woman on the left, was a CIA agent. She was used to destroy the black family by introducing feminism. What she did was get the black woman to join in her feminist ideas and ideology. Some of these black women are freaking idiots. They will destroy their race to support white supremacy.
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:59:05](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7145s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:59:58](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7198s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -374,9 +374,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - and great fear fell upon them which saw them: Because people like Gloria Steinem gonna be: How did these women get back in order with their men? Now they're standing together in solidarity, and that's what the Bible's about: bringing a man and woman together in a proper order.
 
 
-*[[2:01:47](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7307s)]* The question is always asked: what about my family? Everybody wonders about their family, especially sisters. I believe the truth; my husband may not believe. What about my family?
+*[[2:02:32](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7352s)]* The question is always asked: what about my family? Everybody wonders about their family, especially sisters. I believe the truth; my husband may not believe. What about my family?
 
-**[2 Esdras 7:5-9](/bible/2-esdras/7#v5)**  *[[2:02:39](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7359s)]*
+**[2 Esdras 7:5-9](/bible/2-esdras/7#v5)**  *[[2:03:23](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7403s)]*
 
 > <sup>[5](/bible/2-esdras/7#v5)</sup> Who then could go into the sea to look upon it, and to rule it? if he went not through the narrow, how could he come into the broad?
 
@@ -397,7 +397,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - if he never shall pass the danger set before it: So if you don't want to pass the danger set before it, you're not going to get the kingdom. You took the easy way out. Our portion in this life is that to get the kingdom we must walk in narrow path where it's dangerous to walk: fire on one side, water on the other.
 
 
-**[Ezekiel 14:13-14](/bible/ezekiel/14#v13)**  *[[2:07:03](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7623s)]*
+**[Ezekiel 14:13-14](/bible/ezekiel/14#v13)**  *[[2:07:35](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7655s)]*
 
 > <sup>[13](/bible/ezekiel/14#v13)</sup> Son of man, when the land sinneth against me by trespassing grievously, then will I stretch out mine hand upon it, and will break the staff of the bread thereof, and will send famine upon it, and will cut off man and beast from it:
 
@@ -410,14 +410,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - they should deliver but their own souls by their righteousness: So you can only save yourself. That's what God is telling Ezekiel. You cannot save your family member.
 
 
-**[2 Esdras 7:8](/bible/2-esdras/7#v8)**  *[[2:09:43](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7783s)]*
+**[2 Esdras 7:8](/bible/2-esdras/7#v8)**  *[[2:10:41](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7841s)]*
 
 > <sup>[8](/bible/2-esdras/7#v8)</sup> And one only path between them both, even between the fire and the water, so small that there could but one man go there at once.
 
 - so small that there could but one man go there at once: Now why does it say about one man go through there at once? You're worried about your families. There's a narrow path, right? You can only go through one at a time.
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[2:10:32](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7832s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[2:11:39](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7899s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -426,7 +426,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - the head of the woman is the man: So if there's a narrow path, you got your family: who's supposed to go through first? The man. You try to walk by your man's side during these tribulations, you're going to fall into the fire or the water.
 
 
-**[Ephesians 5:23](/bible/ephesians/5#v23)**  *[[2:13:07](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=7987s)]*
+**[Ephesians 5:23](/bible/ephesians/5#v23)**  *[[2:13:58](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=8038s)]*
 
 > <sup>[23](/bible/ephesians/5#v23)</sup> For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body.
 
@@ -435,7 +435,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - even as Christ is the head of the church: Now here's the question: can a believing spouse become an unbeliever? Because I remember growing up in church they say, once saved, always saved. And that mindset, believe it or not, is in Israel. Once you come into this truth, you're always in.
 
 
-**[Matthew 19:7-9](/bible/matthew/19#v7)**  *[[2:15:00](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=8100s)]*
+**[Matthew 19:7-9](/bible/matthew/19#v7)**  *[[2:15:53](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=8153s)]*
 
 > <sup>[7](/bible/matthew/19#v7)</sup> They say unto him, Why did Moses then command to give a writing of divorcement, and to put her away?
 >
@@ -448,7 +448,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - except it be for fornication: All sisters are excellent at quoting that verse right there. All sisters across this nation, across Babylon, can quote Matthew 19:9, and they say, As long as I don't commit fornication, I can be the devil around you. But you forgot: why did God allow Moses to introduce divorce? Because of evil. The hardness of your heart.
 
 
-**[1 Corinthians 7:12-14](/bible/1-corinthians/7#v12)**  *[[2:17:00](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=8220s)]*
+**[1 Corinthians 7:12-14](/bible/1-corinthians/7#v12)**  *[[2:18:00](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=8280s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 - but now are they holy: But if both parties say, Okay, although I don't believe the Bible, babe, I'll go to what you're saying: you want to keep Passover, we'll keep Passover. That's what it means when it says, but now are they holy. Because now the children are growing up with one focused train of thought. There's no double mindedness.
 
 
-**[Mark 4:16-19](/bible/mark/4#v16)**  *[[2:25:16](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=8716s)]*
+**[Mark 4:16-19](/bible/mark/4#v16)**  *[[2:25:48](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=8748s)]*
 
 > <sup>[16](/bible/mark/4#v16)</sup> And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;
 
@@ -490,14 +490,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 
 *[[2:34:40](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9280s)]* We're trying to help these sisters get the kingdom. What we're giving you is good Bible facts. Sisters, in case you didn't know it, men control marriage. Marriage is a male oriented thing. When you get married, sister, he does not take your name. You, sister, take on his name. That is the institution of marriage.
 
-**[Sirach 36:24](/bible/sirach/36#v24)**  *[[2:35:34](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9334s)]*
+**[Sirach 36:24](/bible/sirach/36#v24)**  *[[2:36:15](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9375s)]*
 
 > <sup>[24](/bible/sirach/36#v24)</sup> He that getteth a wife beginneth a possession, a help like unto himself, and a pillar of rest.
 
 - He that getteth a wife beginneth a possession: The man is the one that decides whether or not he wants to provide for you. Let me say it this way: you're going to take his name, he's going to provide for you, he's going to sacrifice himself for you. You are his possession. That's why you take on his name. He does not take on yours. He's not your possession.
 
 
-**[1 Corinthians 11:9](/bible/1-corinthians/11#v9)**  *[[2:36:31](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9391s)]*
+**[1 Corinthians 11:9](/bible/1-corinthians/11#v9)**  *[[2:36:47](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9407s)]*
 
 > <sup>[9](/bible/1-corinthians/11#v9)</sup> Neither was the man created for the woman; but the woman for the man.
 
@@ -506,7 +506,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "sabbath", "salvati
 
 <div class="reading">
 
-Reading from An article on screen: DMX's fiancee denied control of his estate and common law wife status, with a comment  *[[2:39:21](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9561s)]*
+Reading from An article on screen: DMX's fiancee denied control of his estate and common law wife status, with a comment  *[[2:40:17](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9617s)]*
 
 > DMX's fiancee, Desiree Lindstrom, denied control of X's estate, common law wife status.
 
@@ -519,16 +519,16 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 </div>
 
 
-**[Exodus 22:16](/bible/exodus/22#v16)**  *[[2:42:08](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9728s)]*
+**[Exodus 22:16](/bible/exodus/22#v16)**  *[[2:42:36](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9756s)]*
 
 > <sup>[16](/bible/exodus/22#v16)</sup> And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife.
 
 - he shall surely endow her to be his wife: You see that part? Meaning once they had sex, that wasn't it. That's not marriage yet. So this was one of those laws about the hardness. This scenario that we just read, it didn't go through the family. This dude got it on the side, and then they said, Listen, you have to marry her. You lay down with her, you're gonna take her to be your wife.
 
 
-*[[2:43:03](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9783s)]* You ain't got no paperwork. If he dropped that today, you're done. Everything he has, you're not going to have. You need paperwork. That ring is a promise, and negroes break promises every day. Promises, promises, and women fall for it. So sister, before you get married you need to understand the dynamics of marriage, and if you don't understand it, my suggestion is don't get married.
+*[[2:43:52](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9832s)]* You ain't got no paperwork. If he dropped that today, you're done. Everything he has, you're not going to have. You need paperwork. That ring is a promise, and negroes break promises every day. Promises, promises, and women fall for it. So sister, before you get married you need to understand the dynamics of marriage, and if you don't understand it, my suggestion is don't get married.
 
-**[Genesis 2:23-24](/bible/genesis/2#v23)**  *[[2:44:35](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9875s)]*
+**[Genesis 2:23-24](/bible/genesis/2#v23)**  *[[2:44:53](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9893s)]*
 
 > <sup>[23](/bible/genesis/2#v23)</sup> And Adam said, This is now bone of my bones, and flesh of my flesh: she shall be called Woman, because she was taken out of Man.
 
@@ -539,7 +539,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - Therefore shall a man leave his father and his mother, and shall cleave unto his wife: The next thing, sister: if the man you are interested in is living at home with his mommy or daddy, leave him alone until he's able to stand on his own two feet. Because in order for him to leave father and mother and cleave to you, he must be able to support himself financially.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:46:23](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=9983s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:46:40](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10000s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -548,7 +548,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - in sorrow thou shalt bring forth children: Who's doing that? Who said that? God is saying that. So if God can't help these women, what do you think you brothers can do? She's supposed to be reminded: this pain is to remind me to be submissive to my husband.
 
 
-**[Genesis 18:9-11](/bible/genesis/18#v9)**  *[[2:50:35](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10235s)]*
+**[Genesis 18:9-11](/bible/genesis/18#v9)**  *[[2:52:18](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10338s)]*
 
 > <sup>[9](/bible/genesis/18#v9)</sup> And they said unto him, Where is Sarah thy wife? And he said, Behold, in the tent.
 
@@ -561,7 +561,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - it ceased to be with Sarah after the manner of women: What is that talking about? Her menopause period is over. That means she could no longer have children. Women have a biological clock. Men do not have one.
 
 
-**[Genesis 25:1-2](/bible/genesis/25#v1)**  *[[2:53:39](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10419s)]*
+**[Genesis 25:1-2](/bible/genesis/25#v1)**  *[[2:54:46](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10486s)]*
 
 > <sup>[1](/bible/genesis/25#v1)</sup> Then again Abraham took a wife, and her name was Keturah.
 
@@ -572,7 +572,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - And she bare him: She gave Abraham six sons. Do you think her and Sarah were the same age? No. She had to be a lot younger, because she had six children with no angelic intervention. So I'mma say it again: women have a biological clock; men don't have one. In their twenties they're real cute, but the clock is ticking.
 
 
-**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:56:53](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10613s)]*
+**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:57:38](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10658s)]*
 
 > <sup>[15](/bible/1-timothy/2#v15)</sup> Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.
 
@@ -581,7 +581,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - if they continue in faith and charity and holiness with sobriety: That's for women specifically, if they want salvation. That verse is specifically for women.
 
 
-**[2 Esdras 2:43-47](/bible/2-esdras/2#v43)**  *[[2:58:37](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10717s)]*
+**[2 Esdras 2:43-47](/bible/2-esdras/2#v43)**  *[[2:59:45](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10785s)]*
 
 > <sup>[43](/bible/2-esdras/2#v43)</sup> And in the midst of them there was a young man of a high stature, taller than all the rest, and upon every one of their heads he set crowns, and was more exalted; which I marvelled at greatly.
 
@@ -598,7 +598,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - Then began I greatly to commend them that stood so stiffly for the name of the Lord: To stand so stiffly for the name of God: you must confess what is written and stand firm in what is written, obedience to the law, males and females. There are laws for men; there's laws for women. If any one of us decide, I'm not going to fulfill my God-given role, we're not going to be crowned.
 
 
-**[1 Esdras 4:27-30](/bible/1-esdras/4#v27)**  *[[3:00:40](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10840s)]*
+**[1 Esdras 4:27-30](/bible/1-esdras/4#v27)**  *[[3:01:37](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=10897s)]*
 
 > <sup>[27](/bible/1-esdras/4#v27)</sup> Many also have perished, have erred, and sinned, for women.
 
@@ -615,7 +615,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - she also struck the king with her left hand: She punched him in the mouth. Your wife has taken a crown off your head that Christ is going to give all of us. That's the epitome of a simp.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:09:06](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11346s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:09:55](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11395s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -624,7 +624,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - These are they which follow the Lamb whithersoever he goeth: We are there to follow Christ whithersoever he goeth, meaning whatever is said in the bible we're going to obey it. If it's in our power to obey, we will obey.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[3:11:40](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11500s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[3:12:20](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11540s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -635,9 +635,9 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 - but the sinner shall be taken by her: You wicked brothers, you're the ones that stay with the woman and punch you in the mouth, curse you out and disrespect you in front of everybody. That proves you a sinner, cause you scared of doing what Christ said: put her to the side.
 
 
-*[[3:13:21](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11601s)]* **Sisters that leave and come back with a baby** — Sisters that leave this truth, let me tell you what they do, brothers. They look across the room and they go: The picking pool is kind of thin here; this is not my type. Then she get pregnant. I'mma translate for you: that brother right there look like a simp, a sucker that idolizes mediocre punani. Remember, she didn't want you in the first place.
+*[[3:13:34](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11614s)]* **Sisters that leave and come back with a baby** — Sisters that leave this truth, let me tell you what they do, brothers. They look across the room and they go: The picking pool is kind of thin here; this is not my type. Then she get pregnant. I'mma translate for you: that brother right there look like a simp, a sucker that idolizes mediocre punani. Remember, she didn't want you in the first place.
 
-**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[3:16:14](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11774s)]*
+**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[3:16:32](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11792s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 
@@ -657,7 +657,7 @@ Reading from An article on screen: DMX's fiancee denied control of his estate an
 
 ## In Closing
 
-*[[3:17:57](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11877s)]* This is what we're gonna do with you women: you women like that, you have to go, because you're a burden. You're like an albatross around the neck. You sisters need to go get married out in the world, then come back. Don't come in here with your filth. Brothers, what I'm doing now is helping you brothers. These women like that don't believe. They're just using you as a sucker to take care of their bastard baby. So all you captains in IUIC, listen good: if you have a case like that currently now, put those women out and let them get married. We did it with the men; guess what, now we're doing it with you sisters, cause y'all are trying to turn Israel into a whorehouse, and we're not letting you do it. So let's see. Brothers, did y'all learn anything from today's class? Sisters, did y'all learn anything out of today's class?
+*[[3:18:28](https://www.youtube.com/watch?v=jyvmTMT2aHg&t=11908s)]* This is what we're gonna do with you women: you women like that, you have to go, because you're a burden. You're like an albatross around the neck. You sisters need to go get married out in the world, then come back. Don't come in here with your filth. Brothers, what I'm doing now is helping you brothers. These women like that don't believe. They're just using you as a sucker to take care of their bastard baby. So all you captains in IUIC, listen good: if you have a case like that currently now, put those women out and let them get married. We did it with the men; guess what, now we're doing it with you sisters, cause y'all are trying to turn Israel into a whorehouse, and we're not letting you do it. So let's see. Brothers, did y'all learn anything from today's class? Sisters, did y'all learn anything out of today's class?
 
 ---
 

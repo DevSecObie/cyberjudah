@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "idolatry", "sabbath"]
 
 ## Introduction
 
-*[[22:15](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1335s)]* Sisters, how y'all doing this Sabbath day? Good. Brothers, how are y'all doing? And we say shalom to our online brothers and sisters, friends and foes, shalom. We're going to open up Wisdom of Solomon chapter 14 and verse 27. So today's class is going to be entitled Let the Fire Burn. It's going to be a study of Isaiah the 46th chapter and Isaiah the 47th chapter.
+*[[22:33](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1353s)]* Sisters, how y'all doing this Sabbath day? Good. Brothers, how are y'all doing? And we say shalom to our online brothers and sisters, friends and foes, shalom. We're going to open up Wisdom of Solomon chapter 14 and verse 27. So today's class is going to be entitled Let the Fire Burn. It's going to be a study of Isaiah the 46th chapter and Isaiah the 47th chapter.
 
 ## Scriptures Opened
 
-**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[22:15](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1335s)]*
+**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[23:08](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1388s)]*
 
 > <sup>[27](/bible/wisdom-of-solomon/14#v27)</sup> For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
 - For the worshipping of: So we're preceding everything with the worshipping of idols, which is not to be named. And when it says not to be named, it's talking about in terms of worship and admiration. Okay, it says it's the beginning, the cause and the end of all evil. So idolatry was the first sin; that's what it's telling you. So people wonder what Eve did, and God, no, she didn't eat no damn apple. She dealt with idolatry; that's what she did.
 
 
-**[Isaiah 46:1](/bible/isaiah/46#v1)**  *[[24:06](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1446s)]*
+**[Isaiah 46:1](/bible/isaiah/46#v1)**  *[[24:16](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1456s)]*
 
 > <sup>[1](/bible/isaiah/46#v1)</sup> Bel boweth down, Nebo stoopeth, their idols were upon the beasts, and upon the cattle: your carriages were heavy loaden; they are a burden to the weary beast.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "idolatry", "sabbath"]
 
 <div class="reading">
 
-Reading from A dictionary entry for "Chaldean", shown on screen · read by Officer Solomon  *[[25:03](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1503s)]*
+Reading from A dictionary entry for "Chaldean", shown on screen · read by Officer Solomon  *[[26:19](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1579s)]*
 
 > Chaldean, noun: a member of an ancient Semitic people that became dominant in Babylonia; the Semitic language of the Chaldeans; a person versed in the occult arts.
 
@@ -48,7 +48,7 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 </div>
 
 
-**[Jeremiah 50:1-2](/bible/jeremiah/50#v1)**  *[[26:25](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1585s)]*
+**[Jeremiah 50:1-2](/bible/jeremiah/50#v1)**  *[[26:48](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1608s)]*
 
 > <sup>[1](/bible/jeremiah/50#v1)</sup> The word that the Lord spake against Babylon and against the land of the Chaldeans by Jeremiah the prophet.
 >
@@ -61,14 +61,14 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - Bel is confounded: Baal is confounded.
 
 
-**[Jeremiah 51:44](/bible/jeremiah/51#v44)**  *[[27:18](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1638s)]*
+**[Jeremiah 51:44](/bible/jeremiah/51#v44)**  *[[27:37](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1657s)]*
 
 > <sup>[44](/bible/jeremiah/51#v44)</sup> And I will punish Bel in Babylon, and I will bring forth out of his mouth that which he hath swallowed up: and the nations shall not flow together any more unto him: yea, the wall of Babylon shall fall.
 
 
-*[[27:18](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1638s)]* So idolatry is a heavy thing, idolatry, and I'ma show you the correlation between the Baal and Nebo as well in conjunction with America.
+*[[27:58](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1678s)]* So idolatry is a heavy thing, idolatry, and I'ma show you the correlation between the Baal and Nebo as well in conjunction with America.
 
-**[Isaiah 46:3-7](/bible/isaiah/46#v3)**  *[[27:18](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1638s)]*
+**[Isaiah 46:3-7](/bible/isaiah/46#v3)**  *[[28:26](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1706s)]*
 
 > <sup>[3](/bible/isaiah/46#v3)</sup> Hearken unto me, O house of Jacob, and all the remnant of the house of Israel, which are borne by me from the belly, which are carried from the womb:
 
@@ -99,11 +99,11 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - yet can he not: So the Lord is mocking the gods of Babylon, and this is to make sure Israel, we don't have that fear of them ancient and stupid gods as well.
 
 
-*[[30:46](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1846s)]* **Idols in America** — Now it says idolatry takes many forms. The first form of what Isaiah 46 is talking about: this is the fake image of who the world thinks is Christ. This is a famous one in downtown New York around Wall Street: the bull. This is Baal. So America's filled with all manner of idols.
+*[[31:32](https://www.youtube.com/watch?v=E_BLmb22vV0&t=1892s)]* **Idols in America** — Now it says idolatry takes many forms. The first form of what Isaiah 46 is talking about: this is the fake image of who the world thinks is Christ. This is a famous one in downtown New York around Wall Street: the bull. This is Baal. So America's filled with all manner of idols.
 
-*[[37:05](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2225s)]* This is New York City around 42nd Street, Grand Central Station. There's Hermes, the Greek god, the messenger, and all the other Greek gods are around him. And these all evoke spiritual things. We might look at it as nothing, because idol is nothing, but for some people it has great importance to them, and to the elite that put these things up, there's meanings behind each and every one of these idols. Oh, you know, this most famous one of all: Cesare Borgia. How can you forget this demon that the world thinks is Jesus Christ?
+*[[37:24](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2244s)]* This is New York City around 42nd Street, Grand Central Station. There's Hermes, the Greek god, the messenger, and all the other Greek gods are around him. And these all evoke spiritual things. We might look at it as nothing, because idol is nothing, but for some people it has great importance to them, and to the elite that put these things up, there's meanings behind each and every one of these idols. Oh, you know, this most famous one of all: Cesare Borgia. How can you forget this demon that the world thinks is Jesus Christ?
 
-**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[38:59](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2339s)]*
+**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[39:26](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2366s)]*
 
 > <sup>[8](/bible/isaiah/46#v8)</sup> Remember this, and shew yourselves men: bring it again to mind, O ye transgressors.
 
@@ -126,28 +126,28 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - My counsel shall stand: Let me give an example.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[41:32](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2492s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[42:07](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2527s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - if thou wilt not: So on the continent of Africa, northeast Africa, this is where this is occurring, by the way, in case you didn't know. Moses is telling the 12 tribes of Israel what will befall us if we break God's commandments.
 
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[42:22](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2542s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[42:41](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2561s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
 - thou shalt not prosper: So we would not prosper if we break God's commandment. And we would only be oppressed and crushed always. Remember, we came out of Egypt victorious. God had just destroyed the world superpower at the time. So we were victorious, we were rejoicing, we heard these words, and little did we know, we did not believe what Moses was telling us.
 
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[43:12](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2592s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[43:29](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2609s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
 - shall a nation which: Think about it. We also were about to destroy the Jebusites, the Hittites, out of the land of Canaan, the Canaanites. We was wiping them out. We took them out; I ain't listening what Moses said.
 
 
-**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[44:00](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2640s)]*
+**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[44:05](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2645s)]*
 
 > <sup>[41](/bible/deuteronomy/28#v41)</sup> Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
@@ -156,9 +156,9 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 
 *[[45:44](https://www.youtube.com/watch?v=E_BLmb22vV0&t=2744s)]* **In The News: A video on the slave trade on Wall Street in lower Manhattan** — And the reason I want to bring this out is because I remember growing up, going through school, they always taught us that there was no slavery in the North. They always taught us that's the reason Harriet Tubman tried to take the slaves to the North, because there was no slavery there. That's what they taught us.
 
-*[[52:08](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3128s)]* **In The News: A video on the African Burial Ground National Monument in lower Manhattan** — Right there, I want y'all to see. They gave Jake that little burial ground right there with arrows pointed, but all the bones of our brothers and sisters, sons and daughters, extend this whole area. And on the right, that's a church built up over it. Enslave us, murder us, torture us, or torture us and murder us, then build a church on top of us and say, I'm gonna teach you the way to salvation. It makes no sense, no sense at all.
+*[[52:22](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3142s)]* **In The News: A video on the African Burial Ground National Monument in lower Manhattan** — Right there, I want y'all to see. They gave Jake that little burial ground right there with arrows pointed, but all the bones of our brothers and sisters, sons and daughters, extend this whole area. And on the right, that's a church built up over it. Enslave us, murder us, torture us, or torture us and murder us, then build a church on top of us and say, I'm gonna teach you the way to salvation. It makes no sense, no sense at all.
 
-**[Isaiah 46:11-12](/bible/isaiah/46#v11)**  *[[53:36](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3216s)]*
+**[Isaiah 46:11-12](/bible/isaiah/46#v11)**  *[[54:15](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3255s)]*
 
 > <sup>[11](/bible/isaiah/46#v11)</sup> Calling a ravenous bird from the east, the man that executeth my counsel from a far country: yea, I have spoken it, I will also bring it to pass; I have purposed it, I will also do it.
 
@@ -175,7 +175,7 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - Hearken unto me, ye: So the stouthearted at that time was ancient Babylon, and this time is talking about Babylon the Great also.
 
 
-**[Psalms 12:5-8](/bible/psalms/12#v5)**  *[[55:28](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3328s)]*
+**[Psalms 12:5-8](/bible/psalms/12#v5)**  *[[55:57](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3357s)]*
 
 > <sup>[5](/bible/psalms/12#v5)</sup> For the oppression of the poor, for the sighing of the needy, now will I arise, saith the Lord; I will set him in safety from him that puffeth at him.
 
@@ -204,7 +204,7 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - The wicked walk on: Right now, the Bible says the vilest men are exalted. That's Esau. Okay, beginning with the United States of America, this is the most vilest nation on earth, and the white man is the most vilest men on earth.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[58:50](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3530s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[59:03](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3543s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -215,7 +215,7 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - if not, where, and: Since you doubt my exegesis: where and who is he? Who's the wicked then that's ruling the earth? The hell is this?
 
 
-**[Psalms 44:24-26](/bible/psalms/44#v24)**  *[[59:46](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3586s)]*
+**[Psalms 44:24-26](/bible/psalms/44#v24)**  *[[1:00:30](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3630s)]*
 
 > <sup>[24](/bible/psalms/44#v24)</sup> Wherefore hidest thou thy face, and forgettest our affliction and our oppression?
 
@@ -228,9 +228,9 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - Arise for our help: So this is what we say now in the truth: arise for our help, O Lord.
 
 
-*[[1:00:45](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3645s)]* One of the political activists that I like, I really like, was Assata Shakur. She said the less you think about your oppression, the more your tolerance for it grows. And after a while our people just think oppression is normal; oppression's become a normal way of life. But to be free, she said, you must be acutely aware of being a slave. In order to be set free, you got to be acutely aware that you are a slave. And a lot of times our people like to forget the oppression; they've accepted it as normal.
+*[[1:01:27](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3687s)]* One of the political activists that I like, I really like, was Assata Shakur. She said the less you think about your oppression, the more your tolerance for it grows. And after a while our people just think oppression is normal; oppression's become a normal way of life. But to be free, she said, you must be acutely aware of being a slave. In order to be set free, you got to be acutely aware that you are a slave. And a lot of times our people like to forget the oppression; they've accepted it as normal.
 
-**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[1:01:37](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3697s)]*
+**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[1:02:23](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3743s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
@@ -243,7 +243,7 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - and stay thereon: We want to stay here. We don't want to go. Even our people in Christianity, that filthy religion: there's no Christians saying God should destroy this place and deliver us out of here. No Christian on earth says that; they saying God bless America. But nobody's talking about leaving America on their own or through the power of God. Nobody.
 
 
-**[Psalms 62:10](/bible/psalms/62#v10)**  *[[1:04:54](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3894s)]*
+**[Psalms 62:10](/bible/psalms/62#v10)**  *[[1:05:27](https://www.youtube.com/watch?v=E_BLmb22vV0&t=3927s)]*
 
 > <sup>[10](/bible/psalms/62#v10)</sup> Trust not in oppression, and become not vain in robbery: if riches increase, set not your heart upon them.
 
@@ -252,25 +252,25 @@ Reading from A dictionary entry for "Chaldean", shown on screen · read by Offic
 - if riches increase, set: Ask Oprah. Ask Byron Allen. You got a lot of wealthy blacks, and they are not planning on leaving this place.
 
 
-**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[1:09:54](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4194s)]*
+**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[1:10:50](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4250s)]*
 
 > <sup>[41](/bible/deuteronomy/28#v41)</sup> Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
 - for they shall go: A lot of times we overlook what they actually did to our children. And this is why a lot of us come from broken, dysfunctional backgrounds, families, and we really have not been taught how to heal and break the cycle of fornication, lack of responsibility, things of that nature. Only the Bible can truly, truly heal us.
 
 
-**[Psalms 119:134](/bible/psalms/119#v134)**  *[[1:11:41](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4301s)]*
+**[Psalms 119:134](/bible/psalms/119#v134)**  *[[1:12:15](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4335s)]*
 
 > <sup>[134](/bible/psalms/119#v134)</sup> Deliver me from the oppression of man: so will I keep thy precepts.
 
 - Deliver me from the: What David said in the spirit: deliver me from the oppression of man, so will I keep thy precepts. This is something we need to meditate on. Psalm 119 is a heavy, heavy chapter.
 
 
-*[[1:12:32](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4352s)]* The oppression. A lot of times, see, we went from slavery; I'm gonna bring it all the way up to today, because a lot of times our people say we're not oppressed no more, like I was saying earlier, especially those of us, our people that are rich and those who are middle class. This is the recovering of sight to the blind.
+*[[1:12:53](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4373s)]* The oppression. A lot of times, see, we went from slavery; I'm gonna bring it all the way up to today, because a lot of times our people say we're not oppressed no more, like I was saying earlier, especially those of us, our people that are rich and those who are middle class. This is the recovering of sight to the blind.
 
 <div class="reading">
 
-Reading from An article shown on screen: "In Memoriam" · read by Officer Solomon  *[[1:12:32](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4352s)]*
+Reading from An article shown on screen: "In Memoriam" · read by Officer Solomon  *[[1:13:21](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4401s)]*
 
 > I can't breathe. I am angry, I am anguished, I am heartbroken, I am hollowed out. I am sick and tired of police needlessly killing black and brown people.
 
@@ -283,7 +283,7 @@ Reading from An article shown on screen: "In Memoriam" · read by Officer Solomo
 </div>
 
 
-**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[1:15:15](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4515s)]*
+**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[1:16:06](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4566s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -292,7 +292,7 @@ Reading from An article shown on screen: "In Memoriam" · read by Officer Solomo
 
 <div class="reading">
 
-Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[[1:16:13](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4573s)]*
+Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[[1:17:53](https://www.youtube.com/watch?v=E_BLmb22vV0&t=4673s)]*
 
 > Black lives matter every second, every minute, every hour, every day.
 
@@ -303,7 +303,7 @@ Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[
 </div>
 
 
-**[Job 35:9](/bible/job/35#v9)**  *[[1:28:47](https://www.youtube.com/watch?v=E_BLmb22vV0&t=5327s)]*
+**[Job 35:9](/bible/job/35#v9)**  *[[1:29:44](https://www.youtube.com/watch?v=E_BLmb22vV0&t=5384s)]*
 
 > <sup>[9](/bible/job/35#v9)</sup> By reason of the multitude of oppressions they make the oppressed to cry: they cry out by reason of the arm of the mighty.
 
@@ -314,7 +314,7 @@ Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[
 
 *[[1:29:52](https://www.youtube.com/watch?v=E_BLmb22vV0&t=5392s)]* **In The News: Stokely Carmichael, in a video: "In order for non-violence to work, your opponent must have a conscience. The United States has none."** — There you go. Black people be waiting, black and brown: doesn't he see our sorrow, pain? Don't you feel for us? No, no. This is why when they get arrested now for whatever crime they did against us, they get a GoFundMe, their house is paid for in full, they get their pension, and we're sitting there like, well, but... What the hell is going on here?
 
-**[Isaiah 47:1-3](/bible/isaiah/47#v1)**  *[[1:32:53](https://www.youtube.com/watch?v=E_BLmb22vV0&t=5573s)]*
+**[Isaiah 47:1-3](/bible/isaiah/47#v1)**  *[[1:33:09](https://www.youtube.com/watch?v=E_BLmb22vV0&t=5589s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -349,7 +349,7 @@ Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[
 - I will take vengeance: So the Lord said, I will take vengeance on you and I will not meet thee as a man. Because when the white man put Christ to death initially, yes, it was the white man, Rome put him to death on the cross. He said, I will not meet thee as a man: he ain't coming back as a human. He said, I'm gonna come back as God. That's the way he's coming back.
 
 
-**[2 Esdras 13:10-11](/bible/2-esdras/13#v10)**  *[[1:38:49](https://www.youtube.com/watch?v=E_BLmb22vV0&t=5929s)]*
+**[2 Esdras 13:10-11](/bible/2-esdras/13#v10)**  *[[1:40:02](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6002s)]*
 
 > <sup>[10](/bible/2-esdras/13#v10)</sup> But only I saw that he sent out of his mouth as it had been a blast of fire, and out of his lips a flaming breath, and out of his tongue he cast out sparks and tempests.
 >
@@ -358,7 +358,7 @@ Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[
 - but only dust and: You hear what Ezra said? He said the only thing you could perceive was what? Dust and the smell of smoke. Christ going to kill every last one of them; that's what the Bible's prophesying going to happen.
 
 
-**[Isaiah 47:4-6](/bible/isaiah/47#v4)**  *[[1:40:34](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6034s)]*
+**[Isaiah 47:4-6](/bible/isaiah/47#v4)**  *[[1:41:27](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6087s)]*
 
 > <sup>[4](/bible/isaiah/47#v4)</sup> As for our redeemer, the Lord of hosts is his name, the Holy One of Israel.
 >
@@ -399,7 +399,7 @@ Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[
 - thou didst shew them: That God says this white man has showed us no mercy.
 
 
-**[Deuteronomy 28:48-50](/bible/deuteronomy/28#v48)**  *[[1:45:12](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6312s)]*
+**[Deuteronomy 28:48-50](/bible/deuteronomy/28#v48)**  *[[1:46:22](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6382s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -430,7 +430,7 @@ Reading from The "In Memoriam" article, continued · read by Officer Solomon  *[
 
 <div class="reading">
 
-Reading from An article on MOVE, read on screen · read by Officer Solomon  *[[1:50:49](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6649s)]*
+Reading from An article on MOVE, read on screen · read by Officer Solomon  *[[1:51:46](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6706s)]*
 
 > Group founded in 1972 in Philadelphia, Pennsylvania, by John Africa, born Vincent Leaphart.
 
@@ -441,15 +441,15 @@ Reading from An article on MOVE, read on screen · read by Officer Solomon  *[[1
 
 *[[1:52:43](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6763s)]* **In The News: The trailer for the documentary "Let the Fire Burn", on the 1985 bombing of MOVE in Philadelphia** — If y'all see the documentary in its entirety, it's called Let the Fire Burn, and they didn't give a damn if it was old people or children. They killed them.
 
-*[[1:54:26](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6866s)]* **MOVE** — So in the 70s there was a mayor of Philadelphia named Rizzo. He was a stark white supremacy, hated black people. And MOVE, on Osage Avenue, I believe it was, they had purchased a building and they were living in there. So then Rizzo lost the election, and a black guy came in named Mayor Goode, black guy, who's a minister now. They dropped C4 on the building, C4, and killed five children and six adults, burnt them up. Disclaimer, please: we're not saying we are in agreement with MOVE's ideology, because there'll be an idiot out there saying they agree with what MOVE did.
+*[[1:55:29](https://www.youtube.com/watch?v=E_BLmb22vV0&t=6929s)]* **MOVE** — So in the 70s there was a mayor of Philadelphia named Rizzo. He was a stark white supremacy, hated black people. And MOVE, on Osage Avenue, I believe it was, they had purchased a building and they were living in there. So then Rizzo lost the election, and a black guy came in named Mayor Goode, black guy, who's a minister now. They dropped C4 on the building, C4, and killed five children and six adults, burnt them up. Disclaimer, please: we're not saying we are in agreement with MOVE's ideology, because there'll be an idiot out there saying they agree with what MOVE did.
 
 *[[1:57:14](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7034s)]* **In The News: Democracy Now!, "the MOVE bombing at 30": the dropping of an incendiary device on the MOVE house** — You know what I just thought about? When you had, quote unquote, good black folks set up their own community, business and all that, they still dropped the bomb on them. So then why'd you drop bombs on them in Greenville? These people don't have a conscience.
 
-*[[2:03:40](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7420s)]* **In The News: Democracy Now!: "the mayor at the time was Wilson Goode, the first African-American mayor of the city"** — Now what they did was, Rizzo, this Italian guy who was a racist, they didn't let him do the evil when he was in power, because they said, oh, it's racist. They waited till the black man won, then they dropped, and the black man allegedly was not the one in control; it was the police commission that dropped it. But the black man was the one blamed, because he was the mayor at the time. That's what they do.
+*[[2:03:56](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7436s)]* **In The News: Democracy Now!: "the mayor at the time was Wilson Goode, the first African-American mayor of the city"** — Now what they did was, Rizzo, this Italian guy who was a racist, they didn't let him do the evil when he was in power, because they said, oh, it's racist. They waited till the black man won, then they dropped, and the black man allegedly was not the one in control; it was the police commission that dropped it. But the black man was the one blamed, because he was the mayor at the time. That's what they do.
 
-*[[2:07:32](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7652s)]* **In The News: Democracy Now!: "There was a child named Birdie Africa, who later became Michael Ward"** — Now Birdie Africa, he was a child at the time. He was a kid, he was like seven, eight years old, and when they had him adopted, they changed his name. And they were against their religion. I keep thinking that this place is about freedom of religion: that don't apply to black and Latinos. It don't apply to our people.
+*[[2:08:01](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7681s)]* **In The News: Democracy Now!: "There was a child named Birdie Africa, who later became Michael Ward"** — Now Birdie Africa, he was a child at the time. He was a kid, he was like seven, eight years old, and when they had him adopted, they changed his name. And they were against their religion. I keep thinking that this place is about freedom of religion: that don't apply to black and Latinos. It don't apply to our people.
 
-*[[2:08:23](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7703s)]* **In The News: Democracy Now!: "police fired on the escaping MOVE members, driving some of them back into the house"** — The people were trying to escape with the kids, the cops were firing at them, so they were forced to run back into the house so they don't get shot, and that's when they burnt up in there. You don't think they would feel that there's children, women and children? They said, we don't give a damn, kill them. That's what they did.
+*[[2:08:48](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7728s)]* **In The News: Democracy Now!: "police fired on the escaping MOVE members, driving some of them back into the house"** — The people were trying to escape with the kids, the cops were firing at them, so they were forced to run back into the house so they don't get shot, and that's when they burnt up in there. You don't think they would feel that there's children, women and children? They said, we don't give a damn, kill them. That's what they did.
 
 *[[2:09:03](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7743s)]* **In The News: Democracy Now!: the grand jury found that MOVE members "ran back to intentionally commit suicide"** — Did you hear that? They went back in the house to intentionally commit suicide. Y'all think these white people got a conscience? You better think again.
 
@@ -457,7 +457,7 @@ Reading from An article on MOVE, read on screen · read by Officer Solomon  *[[1
 
 *[[2:12:01](https://www.youtube.com/watch?v=E_BLmb22vV0&t=7921s)]* **In The News: Democracy Now!: the imprisoned journalist Mumia Abu-Jamal** — I remember when he was trying to get out, fighting his case, and all the cops was going down, and they said, hey, Israel, you coming? I said no, because I don't believe he did it. Remember what Moses did with the Egyptian that was beating: he looked around and put this dude to death, and then Moses had his head for the hills. A lot of these so-called political prisoners, they have these trumped-up charges.
 
-**[Sirach 12:10-11](/bible/sirach/12#v10)**  *[[2:20:07](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8407s)]*
+**[Sirach 12:10-11](/bible/sirach/12#v10)**  *[[2:20:31](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8431s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -472,11 +472,11 @@ Reading from An article on MOVE, read on screen · read by Officer Solomon  *[[1
 - his rust hath not: Meaning his wickedness has not altogether been wiped away. So while he nice to you, you better ride that nice train today, but you better be aware of them. That niceness can be over next week; they'll flip on you real quick.
 
 
-*[[2:22:41](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8561s)]* When I first heard that sort of thing, I said, this is a nice good white woman, how you not gonna love her? Then I read the scripture and said never mind. She is so nice and wonderful, she stands on the side of black people: don't you believe that thing. Y'all better believe what God says.
+*[[2:23:08](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8588s)]* When I first heard that sort of thing, I said, this is a nice good white woman, how you not gonna love her? Then I read the scripture and said never mind. She is so nice and wonderful, she stands on the side of black people: don't you believe that thing. Y'all better believe what God says.
 
 <div class="reading">
 
-Reading from An article title shown on screen · read by Officer Solomon  *[[2:28:51](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8931s)]*
+Reading from An article title shown on screen · read by Officer Solomon  *[[2:29:09](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8949s)]*
 
 > 35 years after MOVE bombing that killed 11, Philadelphia apologized.
 
@@ -485,7 +485,7 @@ Reading from An article title shown on screen · read by Officer Solomon  *[[2:2
 </div>
 
 
-**[Psalms 44:9-14](/bible/psalms/44#v9)**  *[[2:28:51](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8931s)]*
+**[Psalms 44:9-14](/bible/psalms/44#v9)**  *[[2:29:47](https://www.youtube.com/watch?v=E_BLmb22vV0&t=8987s)]*
 
 > <sup>[9](/bible/psalms/44#v9)</sup> But thou hast cast off, and put us to shame; and goest not forth with our armies.
 
@@ -524,7 +524,7 @@ Reading from An article title shown on screen · read by Officer Solomon  *[[2:2
 - a shaking of the: You know what it means, to shake in the head? When we come around, when we move into a neighborhood of white people: here they come. That's what they do.
 
 
-**[Psalms 44:22](/bible/psalms/44#v22)**  *[[2:34:47](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9287s)]*
+**[Psalms 44:22](/bible/psalms/44#v22)**  *[[2:34:56](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9296s)]*
 
 > <sup>[22](/bible/psalms/44#v22)</sup> Yea, for thy sake are we killed all the day long; we are counted as sheep for the slaughter.
 
@@ -535,17 +535,17 @@ Reading from An article title shown on screen · read by Officer Solomon  *[[2:2
 
 *[[2:38:34](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9514s)]* **In The News: The report: Emmett Till was murdered "for allegedly whistling at a white woman in Mississippi"** — And that was a lie. How come they didn't throw her in jail? Bill Cosby, how old is he, almost 80 years old: he in jail, but the white woman, she stays out. These people hate our guts, brothers.
 
-*[[2:39:21](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9561s)]* **In The News: The report: "We have opted not to show that image of Quawan"** — See this: they look for black people to say, we have opted not to show it. No, white folks have opted not to show it.
+*[[2:39:25](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9565s)]* **In The News: The report: "We have opted not to show that image of Quawan"** — See this: they look for black people to say, we have opted not to show it. No, white folks have opted not to show it.
 
 *[[2:40:24](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9624s)]* **In The News: The photo of Quawan Charles, shown on screen** — It looks very similar to Emmett Till's situation. Look at that: 15-year-old boy taken from his home. He's a juvenile. This white woman and her 70 year old son put the little boy in the car and drove him somewhere. So it ain't always, that's what I'm saying, just the police; is white folks in general, in general.
 
-*[[2:42:25](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9745s)]* That's the little boy's face, 15-year-old boy. That's his face right there. Don't play with these white folks. They're the wicked the Bible speaks of. They did this to him, and they're gonna make like they don't know who did it. And you might say to yourself right now, that's not my son. No, that is your son. That son is our son. That's how we gotta look at it: he's our son.
+*[[2:42:49](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9769s)]* That's the little boy's face, 15-year-old boy. That's his face right there. Don't play with these white folks. They're the wicked the Bible speaks of. They did this to him, and they're gonna make like they don't know who did it. And you might say to yourself right now, that's not my son. No, that is your son. That son is our son. That's how we gotta look at it: he's our son.
 
-*[[2:44:12](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9852s)]* So here it is, in the scope of what we're talking about, trusting your enemy: this sister went to a sleepover of all Edomite women. She ends up dead. None of them know anything. Listen, you keep trusting these folks, man, whether you trust your children with them or you yourself trust them, your end is inevitable.
+*[[2:44:16](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9856s)]* So here it is, in the scope of what we're talking about, trusting your enemy: this sister went to a sleepover of all Edomite women. She ends up dead. None of them know anything. Listen, you keep trusting these folks, man, whether you trust your children with them or you yourself trust them, your end is inevitable.
 
 <div class="reading">
 
-Reading from An article: "Remembering Tamla Horsford, the black woman killed in the company of seven white women" · read by Officer Solomon  *[[2:44:12](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9852s)]*
+Reading from An article: "Remembering Tamla Horsford, the black woman killed in the company of seven white women" · read by Officer Solomon  *[[2:45:48](https://www.youtube.com/watch?v=E_BLmb22vV0&t=9948s)]*
 
 > Out of the 10 people who attended the party, no one could offer the police any answers as to how Tamla passed away. A murder investigation was never conducted, the news refused to cover the story, and her family never received Tamla's autopsy report. The families involved have tight political ties and lots of money.
 
@@ -560,7 +560,7 @@ Reading from An article: "Remembering Tamla Horsford, the black woman killed in 
 
 *[[2:47:57](https://www.youtube.com/watch?v=E_BLmb22vV0&t=10077s)]* **In The News: A nurse on a COVID ward: the one patient who made it out alive was "the VIP patient", a doctor's wife** — So they saved the doctor's white wife. But all the black ones that went in there, they died. They put it in the pit: well, guess what, God gonna put Esau in the pit. The Bible got a pit too.
 
-**[Isaiah 24:20-22](/bible/isaiah/24#v20)**  *[[2:50:30](https://www.youtube.com/watch?v=E_BLmb22vV0&t=10230s)]*
+**[Isaiah 24:20-22](/bible/isaiah/24#v20)**  *[[2:52:28](https://www.youtube.com/watch?v=E_BLmb22vV0&t=10348s)]*
 
 > <sup>[20](/bible/isaiah/24#v20)</sup> The earth shall reel to and fro like a drunkard, and shall be removed like a cottage; and the transgression thereof shall be heavy upon it; and it shall fall, and not rise again.
 
@@ -585,7 +585,7 @@ Reading from An article: "Remembering Tamla Horsford, the black woman killed in 
     Those are the precepts for that.
 
 
-**[Isaiah 47:7-10](/bible/isaiah/47#v7)**  *[[2:54:01](https://www.youtube.com/watch?v=E_BLmb22vV0&t=10441s)]*
+**[Isaiah 47:7-10](/bible/isaiah/47#v7)**  *[[2:54:04](https://www.youtube.com/watch?v=E_BLmb22vV0&t=10444s)]*
 
 > <sup>[7](/bible/isaiah/47#v7)</sup> And thou saidst, I shall be a lady for ever: so that thou didst not lay these things to thy heart, neither didst remember the latter end of it.
 
@@ -626,7 +626,7 @@ Reading from An article: "Remembering Tamla Horsford, the black woman killed in 
 
 *[[2:58:37](https://www.youtube.com/watch?v=E_BLmb22vV0&t=10717s)]* **In The News: A NASA video of the crew launch to the International Space Station** — They got a space crew called the Dragon, in other words, Leviathan. This is an example of their wisdom and their knowledge, which has perverted them.
 
-**[Isaiah 47:10-12](/bible/isaiah/47#v10)**  *[[3:03:56](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11036s)]*
+**[Isaiah 47:10-12](/bible/isaiah/47#v10)**  *[[3:04:06](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11046s)]*
 
 > <sup>[10](/bible/isaiah/47#v10)</sup> For thou hast trusted in thy wickedness: thou hast said, None seeth me. Thy wisdom and thy knowledge, it hath perverted thee; and thou hast said in thine heart, I am, and none else beside me.
 
@@ -651,7 +651,7 @@ Reading from An article: "Remembering Tamla Horsford, the black woman killed in 
 
 <div class="reading">
 
-Reading from Two snapshots from a book, shown on screen · read by Officer Solomon  *[[3:10:29](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11429s)]*
+Reading from Two snapshots from a book, shown on screen · read by Officer Solomon  *[[3:11:10](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11470s)]*
 
 > Highlighted below are Massachusetts and Connecticut Avenues radiating from the upper left circle, Rhode Island and Vermont Avenues radiating from the upper right circle, and the horizontal street is K Street. The White House is located at the apex of the pentagram.
 
@@ -666,7 +666,7 @@ Reading from Two snapshots from a book, shown on screen · read by Officer Solom
 </div>
 
 
-**[Isaiah 47:12-15](/bible/isaiah/47#v12)**  *[[3:14:35](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11675s)]*
+**[Isaiah 47:12-15](/bible/isaiah/47#v12)**  *[[3:15:08](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11708s)]*
 
 > <sup>[12](/bible/isaiah/47#v12)</sup> Stand now with thine enchantments, and with the multitude of thy sorceries, wherein thou hast laboured from thy youth; if so be thou shalt be able to profit, if so be thou mayest prevail.
 
@@ -689,7 +689,7 @@ Reading from Two snapshots from a book, shown on screen · read by Officer Solom
 - they shall wander every: You know, that's saying the same thing in Revelation 18. Saying the same exact thing that Revelation 18 said about them wandering from their quarters, the fire that's going to come down.
 
 
-**[Revelation 18:9-11](/bible/revelation/18#v9)**  *[[3:17:05](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11825s)]*
+**[Revelation 18:9-11](/bible/revelation/18#v9)**  *[[3:17:43](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11863s)]*
 
 > <sup>[9](/bible/revelation/18#v9)</sup> And the kings of the earth, who have committed fornication and lived deliciously with her, shall bewail her, and lament for her, when they shall see the smoke of her burning,
 
@@ -706,7 +706,7 @@ Reading from Two snapshots from a book, shown on screen · read by Officer Solom
 - for no man buyeth: See, that's what's gonna happen. This is why the Lord warns us in verse four.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[3:18:39](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11919s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[3:18:43](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11923s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -721,7 +721,7 @@ Reading from Two snapshots from a book, shown on screen · read by Officer Solom
 
 ## In Closing
 
-*[[3:18:39](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11919s)]* Brothers and sisters, I hope you all glean something from today's lesson.
+*[[3:18:58](https://www.youtube.com/watch?v=E_BLmb22vV0&t=11938s)]* Brothers and sisters, I hope you all glean something from today's lesson.
 
 ---
 

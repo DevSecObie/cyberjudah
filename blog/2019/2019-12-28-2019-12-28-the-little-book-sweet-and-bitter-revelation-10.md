@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 
 ## Introduction
 
-*[[18:05](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=1085s)]* Sisters, to the honorable mothers, daughters of Israel, we say Shalom. All praise the Most High. It's good to be back here in Riverdale. How your sisters doing this Sabbath? Brothers, how are y'all doing? We say Shalom to our brothers and sisters online, and to our friends and enemies. Greetings. A lot of things been going on recently. I know you have seen the increased security and may be wondering why. I want to open up with First Esdras chapter 5. When you read the Holy Scriptures, it is very reminiscent of things that have taken place in recent times. During the time of the turbulent 60s and 70s, we are fully aware of what has occurred under the auspices of COINTELPRO. You saw with Malcolm X, it was envy and jealousy amongst the Nation of Islam. Okay, and we're seeing such things reminisce today, where you have Israelite camps speaking evil. They believe that by speaking evil, people will not come to IUIC and they will go to them. If you're using any tactics like that, that is not of God, that is not of the Bible.
+*[[18:51](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=1131s)]* Sisters, to the honorable mothers, daughters of Israel, we say Shalom. All praise the Most High. It's good to be back here in Riverdale. How your sisters doing this Sabbath? Brothers, how are y'all doing? We say Shalom to our brothers and sisters online, and to our friends and enemies. Greetings. A lot of things been going on recently. I know you have seen the increased security and may be wondering why. I want to open up with First Esdras chapter 5. When you read the Holy Scriptures, it is very reminiscent of things that have taken place in recent times. During the time of the turbulent 60s and 70s, we are fully aware of what has occurred under the auspices of COINTELPRO. You saw with Malcolm X, it was envy and jealousy amongst the Nation of Islam. Okay, and we're seeing such things reminisce today, where you have Israelite camps speaking evil. They believe that by speaking evil, people will not come to IUIC and they will go to them. If you're using any tactics like that, that is not of God, that is not of the Bible.
 
 ## Scriptures Opened
 
-**[2 Timothy 2:5](/bible/2-timothy/2#v5)**  *[[22:15](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=1335s)]*
+**[2 Timothy 2:5](/bible/2-timothy/2#v5)**  *[[23:00](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=1380s)]*
 
 > <sup>[5](/bible/2-timothy/2#v5)</sup> And if a man also strive for masteries, yet is he not crowned, except he strive lawfully.
 
 - yet is he not crowned, except he strive lawfully: So unless you're operating in the laws of God, you will not be crowned in the coming Kingdom. Those are brothers, and we want all the people out there to understand that we believe and understand we are one people, and we must come together as one. If that group don't see that, avoid them like the plague. That's you, brothers and sisters online.
 
 
-**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[24:16](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=1456s)]*
+**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[24:31](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=1471s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 >
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - the finishing of the building: So what I want out of there is the secret plots, that part right there. And this has got to be the second time where something has occurred with somebody: the police, or I'll just say law enforcement, ask the person that got arrested to either inform or plant something in our congregations. That's why it's very important when you brothers do the deep clean: clean up, check under these chairs, check everything. Y'all know each other, but you really don't know each other. You don't know what's going on behind the scenes.
 
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[37:42](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=2262s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[38:18](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=2298s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
@@ -48,9 +48,9 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - we must through much tribulation enter into the kingdom of God: Tribulation means discomfort. That's what it's talking about: discomfort. Things are gonna pop off, things are gonna happen, and we have to adjust to it, because we understand the purpose of where we're going. That's how we're going to enter into the kingdom of God: through much tribulation, because we're fighting against all the evils that's designed to keep us down.
 
 
-*[[43:10](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=2590s)]* So tonight we're going to open up with Revelation 10. Class is entitled The Little Book: Sweet and Bitter.
+*[[43:36](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=2616s)]* So tonight we're going to open up with Revelation 10. Class is entitled The Little Book: Sweet and Bitter.
 
-**[Revelation 10:1-4](/bible/revelation/10#v1)**  *[[43:59](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=2639s)]*
+**[Revelation 10:1-4](/bible/revelation/10#v1)**  *[[43:57](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=2637s)]*
 
 > <sup>[1](/bible/revelation/10#v1)</sup> And I saw another mighty angel come down from heaven, clothed with a cloud: and a rainbow was upon his head, and his face was as it were the sun, and his feet as pillars of fire:
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
     A lot of you men and women say, what do I need to do to make sure I endure to the end? The secret's right there. We've all been called in the truth. For if you do these things: if you do what? Be diligent in this truth. Always have a ready mind to stand fast and do the work, no matter what it is in this truth. If it's for the betterment of this truth, do it. Be diligent about that thing.
 
 
-**[Revelation 10:5-6](/bible/revelation/10#v5)**  *[[1:03:27](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=3807s)]*
+**[Revelation 10:5-6](/bible/revelation/10#v5)**  *[[1:03:34](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=3814s)]*
 
 > <sup>[5](/bible/revelation/10#v5)</sup> And the angel which I saw stand upon the sea and upon the earth lifted up his hand to heaven,
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
     Those that are gonna be safe have been sanctified from the beginning. This is what some people don't understand: the elect has already been chosen. You might say, well, if they've already been chosen from the beginning, then why do we need to have works and faith? The works and faith is evident that you're part of the elect. Understand that thing. That's what Peter said: give diligence to make your calling and election sure, for if you do these things you shall never fall. There's gonna be judgment when these Gentile kingdoms go down. So if your mama heard the truth and she understood not, she rejected it, oh, she gonna get judged for that. We always get the emails: can you pray for my momma? She reject the truth. I don't got no magic verse.
 
 
-**[Revelation 10:7](/bible/revelation/10#v7)**  *[[1:24:11](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=5051s)]*
+**[Revelation 10:7](/bible/revelation/10#v7)**  *[[1:24:13](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=5053s)]*
 
 > <sup>[7](/bible/revelation/10#v7)</sup> But in the days of the voice of the seventh angel, when he shall begin to sound, the mystery of God should be finished, as he hath declared to his servants the prophets.
 
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
     Chiefly, mainly, the main reason that you have an advantage: because unto them, the Jews, the Israelites, were committed the oracles of God. The Bible was committed to the Israelites. It was not given to all nationalities on earth. So when you read in Colossians 1:26, that we just read, where it talked about every man, it's talking about every man of the children of Israel. It's not talking about the Moab, Esau, the Philistines, or Jebusites, or Ishmael. It's talking about the Israelites.
 
 
-**[Revelation 10:8-9](/bible/revelation/10#v8)**  *[[1:29:25](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=5365s)]*
+**[Revelation 10:8-9](/bible/revelation/10#v8)**  *[[1:30:17](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=5417s)]*
 
 > <sup>[8](/bible/revelation/10#v8)</sup> And the voice which I heard from heaven spake unto me again, and said, Go and take the little book which is open in the hand of the angel which standeth upon the sea and upon the earth.
 >
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
     See that? That's the will of God.
 
 
-**[Revelation 10:10](/bible/revelation/10#v10)**  *[[1:43:47](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=6227s)]*
+**[Revelation 10:10](/bible/revelation/10#v10)**  *[[1:44:27](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=6267s)]*
 
 > <sup>[10](/bible/revelation/10#v10)</sup> And I took the little book out of the angel’s hand, and ate it up; and it was in my mouth sweet as honey: and as soon as I had eaten it, my belly was bitter.
 
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 
 *[[2:18:00](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=8280s)]* **In The News: Greenleaf: the man asks whether to make the check out to her or to her husband** — When a man says, should I make this out to you or your husband, now he's testing you right there. She said make it out to me. That means what? She ain't gonna tell her husband about this extra dough.
 
-**[Sirach 9:9](/bible/sirach/9#v9)**  *[[2:20:11](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=8411s)]*
+**[Sirach 9:9](/bible/sirach/9#v9)**  *[[2:20:19](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=8419s)]*
 
 > <sup>[9](/bible/sirach/9#v9)</sup> Sit not at all with another man’s wife, nor sit down with her in thine arms, and spend not thy money with her at the wine; lest thine heart incline unto her, and so through thy desire thou fall into destruction.
 
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - spend not thy money with her: And what did he spend money on her? He gave her a big check.
 
 
-**[Sirach 26:26](/bible/sirach/26#v26)**  *[[2:42:08](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=9728s)]*
+**[Sirach 26:26](/bible/sirach/26#v26)**  *[[2:43:19](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=9799s)]*
 
 > <sup>[26](/bible/sirach/26#v26)</sup> A woman that honoureth her husband shall be judged wise of all; but she that dishonoureth him in her pride shall be counted ungodly of all.
 
@@ -397,7 +397,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - but she that dishonoureth him in her pride shall be counted ungodly of all: She's an ungodly woman, and she's filled with pride. What we just saw there was pride. She didn't want to eat the humble pie. She didn't want to admit I'm wrong, I'm sorry, I'm sorry. She's gonna flip it, cause he raised his voice: flip it back on him.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[2:47:19](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=10039s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[2:47:53](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=10073s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - So now that goes back to why it's bitter. Let's say you planned on growing old with her, you thought she was the one, you might even had kids. Now you got to put her away, cuz you know the law now. You like, damn, I spent 10 years with this woman, we got a house together, we got kids together, now look what she done did. Now the Bible becomes what? Bitter.
 
 
-**[Deuteronomy 18:10-11](/bible/deuteronomy/18#v10)**  *[[3:00:40](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=10840s)]*
+**[Deuteronomy 18:10-11](/bible/deuteronomy/18#v10)**  *[[3:01:26](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=10886s)]*
 
 > <sup>[10](/bible/deuteronomy/18#v10)</sup> There shall not be found among you any one that maketh his son or his daughter to pass through the fire, or that useth divination, or an observer of times, or an enchanter, or a witch,
 
@@ -453,7 +453,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - So the point of this thus far is that once you repent and you realize you have to apply the scriptures, all of us going to be tried. You're going to be tried as an individual, you're going to be tried amongst friends, and you're going to be tried in your family, in marriage. And some decisions are hard decisions. It may be easy to cut a friend off, or a distant family member, but it's not so hard to cut off a spouse or a child. That's a true test of your faith, and that's the Lord trying you, male and female.
 
 
-**[Zechariah 13:8](/bible/zechariah/13#v8)**  *[[3:09:20](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=11360s)]*
+**[Zechariah 13:8](/bible/zechariah/13#v8)**  *[[3:09:46](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=11386s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -470,7 +470,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
     Deceivableness means deceit. Unrighteousness means breaking God's commandments. So it's literally saying, with all deceit of breaking God's law. That's what it's saying. Them that perish: it's talking about our people. Why? Because they received not the love of the truth, that they might be saved. Two-thirds of our people here will not receive the love of the truth that they might be saved. Some examples of a strong delusion is white man Jesus. Some of them you could never get them from believing in that. Some of them, it's witchcraft and voodoo. There's no magic scripture; there's no way we can help somebody, spirits like that. If you got a son like that, a daughter like that, a husband or wife like that, you got to cut them off, and you don't need to call us. You got to do what you got to do.
 
 
-**[Habakkuk 3:14-16](/bible/habakkuk/3#v14)**  *[[3:12:50](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=11570s)]*
+**[Habakkuk 3:14-16](/bible/habakkuk/3#v14)**  *[[3:13:21](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=11601s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
@@ -489,7 +489,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - rottenness entered into my bones: You get that sick feeling. He saw so much death and destruction. So that's what John was saying when he ate the book; he said it was bitter in my belly. That's the next level. You got to cut certain things off, with a friend, family, cousins, aunts, uncles, sons and daughters. To follow Christ, he said, if you're not willing to do that, you cannot be my disciple. That's some heavy stuff. Then just knowing that two out of every three here in America is gonna get put to death. You'll be talking to the walking dead.
 
 
-**[Daniel 7:27-28](/bible/daniel/7#v27)**  *[[3:18:27](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=11907s)]*
+**[Daniel 7:27-28](/bible/daniel/7#v27)**  *[[3:18:46](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=11926s)]*
 
 > <sup>[27](/bible/daniel/7#v27)</sup> And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the most High, whose kingdom is an everlasting kingdom, and all dominions shall serve and obey him.
 
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 - my cogitations much troubled me, and my countenance changed in me: You know why he said his thoughts troubled him? Because when you read above it, he saw a lot of death and destruction. He saw a whole lot of killing. He was glad about the earth, give it to us, but about the death and destruction, he said my thoughts troubled me about that thing. There's gonna be so much killing, like in Revelation 19: the blood's gonna be up to the horse's bridle.
 
 
-**[Revelation 10:11](/bible/revelation/10#v11)**  *[[3:42:08](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=13328s)]*
+**[Revelation 10:11](/bible/revelation/10#v11)**  *[[3:42:34](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=13354s)]*
 
 > <sup>[11](/bible/revelation/10#v11)</sup> And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.
 
@@ -517,7 +517,7 @@ tags: ["IUIC in the ClassRoom", "angels", "bitterness", "faith", "heaven-hell"]
 
 ## In Closing
 
-*[[3:44:22](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=13462s)]* I'm just going to drop that on you right there and leave it right there on the table. We'll go over that in more detail in another class.
+*[[3:44:49](https://www.youtube.com/watch?v=iUHXT7i0-0A&t=13489s)]* I'm just going to drop that on you right there and leave it right there on the table. We'll go over that in more detail in another class.
 
 ---
 

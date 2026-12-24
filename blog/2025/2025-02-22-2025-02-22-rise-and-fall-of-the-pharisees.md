@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "rome", "the-law"]
 
 ## Introduction
 
-*[[11:51](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=711s)]* Today class is going to be fire. You got to take good notes. Put this precept next to each other. Today's class is entitled the rise and fall of the Pharisees. It's going to be one of those read, read, read classes.
+*[[12:39](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=759s)]* Today class is going to be fire. You got to take good notes. Put this precept next to each other. Today's class is entitled the rise and fall of the Pharisees. It's going to be one of those read, read, read classes.
 
 ## Scriptures Opened
 
-*[[14:12](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=852s)]* **Black images in the monasteries of Bulgaria** — It's from Bulgaria, it's in Eastern Europe, where we once ruled. How do we know we once ruled here? By the black images on these monasteries. You got Christ at the top, you have saints and prophets on the left, all black. The ones at the bottom were whitewashed. Why are they black in Bulgaria? 'Cause we ruled Bulgaria.
+*[[14:22](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=862s)]* **Black images in the monasteries of Bulgaria** — It's from Bulgaria, it's in Eastern Europe, where we once ruled. How do we know we once ruled here? By the black images on these monasteries. You got Christ at the top, you have saints and prophets on the left, all black. The ones at the bottom were whitewashed. Why are they black in Bulgaria? 'Cause we ruled Bulgaria.
 
 *[[15:58](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=958s)]* **In The News: A clip sent in by a brother: “Majority dark skinned.”** —
 
@@ -29,7 +29,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "rome", "the-law"]
 
 <div class="reading">
 
-Reading from *Compact Bible Dictionary*, on the Pharisees and the Assideans  *[[19:26](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1166s)]*
+Reading from *Compact Bible Dictionary*, on the Pharisees and the Assideans  *[[19:43](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1183s)]*
 
 > Of the three prominent societies of Judaism at the time of Christ, Pharisees, Sadducees and Essenes, the Pharisees were by far the most influential. The name Pharisee, which in its Semitic form means “the separated ones, separatists,” first appears during the reign of John Hyrcanus, 135 BC.
 
@@ -42,14 +42,14 @@ Reading from *Compact Bible Dictionary*, on the Pharisees and the Assideans  *[[
 </div>
 
 
-**[Acts 23:8](/bible/acts/23#v8)**  *[[23:18](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1398s)]*
+**[Acts 23:8](/bible/acts/23#v8)**  *[[23:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1430s)]*
 
 > <sup>[8](/bible/acts/23#v8)</sup> For the Sadducees say that there is no resurrection, neither angel, nor spirit: but the Pharisees confess both.
 
 - For the Sadducees say: The Sadducees didn't believe that there was any resurrection, they didn't believe in angels or spirits, but the Pharisees did.
 
 
-**[Matthew 23:3-5](/bible/matthew/23#v3)**  *[[24:10](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1450s)]*
+**[Matthew 23:3-5](/bible/matthew/23#v3)**  *[[24:31](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1471s)]*
 
 > <sup>[3](/bible/matthew/23#v3)</sup> All therefore whatsoever they bid you observe, that observe and do; but do not ye after their works: for they say, and do not.
 
@@ -68,7 +68,7 @@ Reading from *Compact Bible Dictionary*, on the Pharisees and the Assideans  *[[
 - Enlarge the borders of their garments: The hems of their garments was real wide. So hypocrisy.
 
 
-**[Matthew 15:2-3](/bible/matthew/15#v2)**  *[[27:31](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1651s)]*
+**[Matthew 15:2-3](/bible/matthew/15#v2)**  *[[27:51](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1671s)]*
 
 > <sup>[2](/bible/matthew/15#v2)</sup> Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.
 
@@ -79,7 +79,7 @@ Reading from *Compact Bible Dictionary*, on the Pharisees and the Assideans  *[[
 - Transgress the commandment of God by your tradition: You want to know who the Pharisees are today? Christmas is a tradition of men. Our people are taught to keep that in the black church, but it's not biblical. Christ rising Easter Sunday with bunny rabbits and eggs, that is a tradition that is not biblical. Mother's Day, a tradition of men that is not Bible based. Father's Day, Valentine's, these are all church celebrations. New Year's Eve, Ash Wednesday, these are traditions that the church upholds, but they are not biblically based. You going to call us the Pharisees? Are you kidding me?
 
 
-**[Matthew 16:12](/bible/matthew/16#v12)**  *[[30:52](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1852s)]*
+**[Matthew 16:12](/bible/matthew/16#v12)**  *[[32:31](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1951s)]*
 
 > <sup>[12](/bible/matthew/16#v12)</sup> Then understood they how that he bade them not beware of the leaven of bread, but of the doctrine of the Pharisees and of the Sadducees.
 
@@ -88,7 +88,7 @@ Reading from *Compact Bible Dictionary*, on the Pharisees and the Assideans  *[[
 
 <div class="reading">
 
-Reading from *The Complete Works of the Learned and Authentic Jewish Historian Flavius Josephus*, *Antiquities of the Jews*  *[[32:27](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1947s)]*
+Reading from *The Complete Works of the Learned and Authentic Jewish Historian Flavius Josephus*, *Antiquities of the Jews*  *[[33:17](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=1997s)]*
 
 > What I would now explain is this, that the Pharisees have delivered to the people a great many observances by succession from their fathers, which are not written in the laws of Moses;
 
@@ -97,7 +97,7 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 </div>
 
 
-**[John 4:25-26](/bible/john/4#v25)**  *[[34:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2090s)]*
+**[John 4:25-26](/bible/john/4#v25)**  *[[35:20](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2120s)]*
 
 > <sup>[25](/bible/john/4#v25)</sup> The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things.
 
@@ -108,14 +108,14 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - I that speak unto thee am he: It amazes me how people read this and say she was not an Israelite. Why would Christ reveal himself to another race of people?
 
 
-**[John 14:6](/bible/john/14#v6)**  *[[35:47](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2147s)]*
+**[John 14:6](/bible/john/14#v6)**  *[[36:15](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2175s)]*
 
 > <sup>[6](/bible/john/14#v6)</sup> Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
 
 - No man cometh unto the Father, but by me: People say, I don't need this Messiah, I go straight to the father on my own. No you don't. We've never dealt with the father ever, and that's what a lot of Israelites don't understand, and a lot of Christians don't understand that either.
 
 
-**[John 8:58-59](/bible/john/8#v58)**  *[[36:45](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2205s)]*
+**[John 8:58-59](/bible/john/8#v58)**  *[[37:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2257s)]*
 
 > <sup>[58](/bible/john/8#v58)</sup> Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am.
 
@@ -126,14 +126,14 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - Then took they up stones: He's revealing that he is the creator. He's not the father, but he is the creator.
 
 
-**[John 1:3](/bible/john/1#v3)**  *[[37:40](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2260s)]*
+**[John 1:3](/bible/john/1#v3)**  *[[38:32](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2312s)]*
 
 > <sup>[3](/bible/john/1#v3)</sup> All things were made by him; and without him was not any thing made that was made.
 
 - All things were made by him: Christ created us.
 
 
-**[John 3:16](/bible/john/3#v16)**  *[[38:36](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2316s)]*
+**[John 3:16](/bible/john/3#v16)**  *[[38:56](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2336s)]*
 
 > <sup>[16](/bible/john/3#v16)</sup> For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.
 
@@ -150,14 +150,14 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
     So Christ is the beginning of the creation of the father.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[40:38](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2438s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[40:49](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2449s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
 - He shall save his people from their sins: So he was coming to save his people, not every race on the planet.
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[41:36](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2496s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[41:23](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2483s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -170,7 +170,7 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
     What did Christ fulfill? So he fulfilled the law of sacrifice.
 
 
-**[Hebrews 10:8-9](/bible/hebrews/10#v8)**  *[[42:38](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2558s)]*
+**[Hebrews 10:8-9](/bible/hebrews/10#v8)**  *[[42:51](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2571s)]*
 
 > <sup>[8](/bible/hebrews/10#v8)</sup> Above when he said, Sacrifice and offering and burnt offerings and offering for sin thou wouldest not, neither hadst pleasure therein; which are offered by the law;
 
@@ -181,7 +181,7 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - He taketh away the first: Meaning first covenant.
 
 
-**[Matthew 5:18-19](/bible/matthew/5#v18)**  *[[43:27](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2607s)]*
+**[Matthew 5:18-19](/bible/matthew/5#v18)**  *[[43:58](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2638s)]*
 
 > <sup>[18](/bible/matthew/5#v18)</sup> For verily I say unto you, Till heaven and earth pass, one jot or one tittle shall in no wise pass from the law, till all be fulfilled.
 
@@ -196,35 +196,35 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - The same shall be called great in the kingdom of heaven: Now I don't know about you men or sisters, but I want to be great in the kingdom. We all should aspire to being great in the kingdom on earth, 'cause he's telling you what to teach. If you want to be great, he said teach the commandments.
 
 
-**[Matthew 5:22](/bible/matthew/5#v22)**  *[[46:31](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2791s)]*
+**[Matthew 5:22](/bible/matthew/5#v22)**  *[[47:17](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2837s)]*
 
 > <sup>[22](/bible/matthew/5#v22)</sup> But I say unto you, That whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell fire.
 
 - Whosoever is angry with his brother without a cause: He's magnifying the law. Christ said if you're angry without a cause, that is the root of murder. You never met these people, you don't know these people, but you are filled with hatred. Christ said that's murder right there.
 
 
-**[Matthew 5:28](/bible/matthew/5#v28)**  *[[48:09](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2889s)]*
+**[Matthew 5:28](/bible/matthew/5#v28)**  *[[47:47](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2867s)]*
 
 > <sup>[28](/bible/matthew/5#v28)</sup> But I say unto you, That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.
 
 - Whosoever looketh on a woman to lust after her: So he says if you're looking at porn, it's the same thing. Christ said, I'm going to tell you the root of it is lust after a woman.
 
 
-**[Matthew 5:44](/bible/matthew/5#v44)**  *[[49:44](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2984s)]*
+**[Matthew 5:44](/bible/matthew/5#v44)**  *[[49:28](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=2968s)]*
 
 > <sup>[44](/bible/matthew/5#v44)</sup> But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;
 
 - Love your enemies: The enemies he's talking about is the enemies amongst your people. And this is why we pray for all the Israelite camps.
 
 
-**[Matthew 19:17](/bible/matthew/19#v17)**  *[[50:43](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3043s)]*
+**[Matthew 19:17](/bible/matthew/19#v17)**  *[[51:21](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3081s)]*
 
 > <sup>[17](/bible/matthew/19#v17)</sup> And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.
 
 - Keep the commandments: He's telling us what to teach, what to keep. This is Christ's doctrine.
 
 
-**[Acts 15:19-20](/bible/acts/15#v19)**  *[[51:39](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3099s)]*
+**[Acts 15:19-20](/bible/acts/15#v19)**  *[[52:44](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3164s)]*
 
 > <sup>[19](/bible/acts/15#v19)</sup> Wherefore my sentence is, that we trouble not them, which from among the Gentiles are turned to God:
 
@@ -239,7 +239,7 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - From things strangled, and from blood: That's the dietary law.
 
 
-**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[54:23](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3263s)]*
+**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[55:15](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3315s)]*
 
 > <sup>[9](/bible/1-timothy/1#v9)</sup> Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,
 
@@ -256,14 +256,14 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - According to the glorious gospel: God's law is according to the glorious gospel. That has never been taught in any church on earth. The good news is we can get ourselves right in the name of the Lord. You might have been a whoremonger, a thief, a robber, a murderer: get yourself fixed now in the name of the Lord. That's good news. That is the doctrine of Christ. None of you men should be on a street getting stumped by a dumb Christian. Christians do not know the Bible.
 
 
-**[Matthew 26:29](/bible/matthew/26#v29)**  *[[58:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3530s)]*
+**[Matthew 26:29](/bible/matthew/26#v29)**  *[[58:52](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3532s)]*
 
 > <sup>[29](/bible/matthew/26#v29)</sup> But I say unto you, I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in my Father’s kingdom.
 
 - Until that day when I drink it new: Christ said I'm not going to drink it till I'm with y'all in the kingdom. That's the beginning of the New Covenant. Covenant and testament is the same.
 
 
-**[Hebrews 8:6-8](/bible/hebrews/8#v6)**  *[[58:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3530s)]*
+**[Hebrews 8:6-8](/bible/hebrews/8#v6)**  *[[59:33](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3573s)]*
 
 > <sup>[6](/bible/hebrews/8#v6)</sup> But now hath he obtained a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises.
 >
@@ -274,7 +274,7 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - I will make a new covenant: Now notice the wording. In verse six it said he is the mediator of a better covenant. Verse 8 it says he will make a new covenant. Future tense.
 
 
-**[Hebrews 9:15](/bible/hebrews/9#v15)**  *[[1:02:05](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3725s)]*
+**[Hebrews 9:15](/bible/hebrews/9#v15)**  *[[1:02:59](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3779s)]*
 
 > <sup>[15](/bible/hebrews/9#v15)</sup> And for this cause he is the mediator of the new testament, that by means of death, for the redemption of the transgressions that were under the first testament, they which are called might receive the promise of eternal inheritance.
 
@@ -285,11 +285,11 @@ Reading from *The Complete Works of the Learned and Authentic Jewish Historian F
 - Might receive the promise: It is a might, because we got to struggle in this fight. Some of us going to make it, some of us might not.
 
 
-*[[1:04:35](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3875s)]* I saw a debate, and it was the stupidest debate I ever witnessed. The dude went so far, he said covenant and testament do not mean the same thing. He said covenant means agreement, but testament in Hebrew means a story.
+*[[1:05:14](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3914s)]* I saw a debate, and it was the stupidest debate I ever witnessed. The dude went so far, he said covenant and testament do not mean the same thing. He said covenant means agreement, but testament in Hebrew means a story.
 
 <div class="reading">
 
-Reading from *Zondervan Compact Bible Dictionary*  *[[1:06:24](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=3984s)]*
+Reading from *Zondervan Compact Bible Dictionary*  *[[1:07:10](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4030s)]*
 
 > Covenant: a mutual agreement between two or more persons to do or refrain from doing certain acts.
 
@@ -302,49 +302,49 @@ Reading from *Zondervan Compact Bible Dictionary*  *[[1:06:24](https://www.youtu
 </div>
 
 
-**[Acts 9:2](/bible/acts/9#v2)**  *[[1:09:11](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4151s)]*
+**[Acts 9:2](/bible/acts/9#v2)**  *[[1:10:42](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4242s)]*
 
 > <sup>[2](/bible/acts/9#v2)</sup> And desired of him letters to Damascus to the synagogues, that if he found any of this way, whether they were men or women, he might bring them bound unto Jerusalem.
 
 - He might bring them bound unto Jerusalem: So Paul had the power to arrest. He was like a bounty hunter.
 
 
-**[Acts 23:6](/bible/acts/23#v6)**  *[[1:10:58](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4258s)]*
+**[Acts 23:6](/bible/acts/23#v6)**  *[[1:11:12](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4272s)]*
 
 > <sup>[6](/bible/acts/23#v6)</sup> But when Paul perceived that the one part were Sadducees, and the other Pharisees, he cried out in the council, Men and brethren, I am a Pharisee, the son of a Pharisee: of the hope and resurrection of the dead I am called in question.
 
 - I am a Pharisee, the son of a Pharisee: Paul used wisdom to get out of this predicament. He let them know he was a Pharisee, so they were on his side.
 
 
-**[Acts 26:5](/bible/acts/26#v5)**  *[[1:11:55](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4315s)]*
+**[Acts 26:5](/bible/acts/26#v5)**  *[[1:12:31](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4351s)]*
 
 > <sup>[5](/bible/acts/26#v5)</sup> Which knew me from the beginning, if they would testify, that after the most straitest sect of our religion I lived a Pharisee.
 
 - I lived a Pharisee: So Paul said he lived a Pharisee.
 
 
-**[Philippians 3:8](/bible/philippians/3#v8)**  *[[1:12:51](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4371s)]*
+**[Philippians 3:8](/bible/philippians/3#v8)**  *[[1:13:31](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4411s)]*
 
 > <sup>[8](/bible/philippians/3#v8)</sup> Yea doubtless, and I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord: for whom I have suffered the loss of all things, and do count them but dung, that I may win Christ,
 
 - And do count them but dung: So Paul gave up his life as a Pharisee. Now remember the Pharisees were wealthy and famous. Paul gave that life up for the knowledge of Christ.
 
 
-**[Romans 2:13](/bible/romans/2#v13)**  *[[1:13:44](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4424s)]*
+**[Romans 2:13](/bible/romans/2#v13)**  *[[1:14:38](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4478s)]*
 
 > <sup>[13](/bible/romans/2#v13)</sup> (For not the hearers of the law are just before God, but the doers of the law shall be justified.
 
 - The doers of the law shall be justified: So he was teaching to keep the law.
 
 
-**[Romans 3:31](/bible/romans/3#v31)**  *[[1:14:41](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4481s)]*
+**[Romans 3:31](/bible/romans/3#v31)**  *[[1:14:49](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4489s)]*
 
 > <sup>[31](/bible/romans/3#v31)</sup> Do we then make void the law through faith? God forbid: yea, we establish the law.
 
 - We establish the law: So he was teaching God's laws.
 
 
-**[John 3:2-3](/bible/john/3#v2)**  *[[1:14:41](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4481s)]*
+**[John 3:2-3](/bible/john/3#v2)**  *[[1:15:48](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4548s)]*
 
 > <sup>[2](/bible/john/3#v2)</sup> The same came to Jesus by night, and said unto him, Rabbi, we know that thou art a teacher come from God: for no man can do these miracles that thou doest, except God be with him.
 
@@ -357,7 +357,7 @@ Reading from *Zondervan Compact Bible Dictionary*  *[[1:06:24](https://www.youtu
 
 <div class="reading">
 
-Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Josephus*  *[[1:16:38](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4598s)]*
+Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Josephus*  *[[1:17:01](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4621s)]*
 
 > I returned back to the city, being now nineteen years old, and began to conduct myself according to the rules of the sect of the Pharisees,
 
@@ -366,7 +366,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 </div>
 
 
-**[Isaiah 28:14-15](/bible/isaiah/28#v14)**  *[[1:17:30](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4650s)]*
+**[Isaiah 28:14-15](/bible/isaiah/28#v14)**  *[[1:17:44](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4664s)]*
 
 > <sup>[14](/bible/isaiah/28#v14)</sup> Wherefore hear the word of the Lord, ye scornful men, that rule this people which is in Jerusalem.
 
@@ -379,7 +379,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - For we have made lies our refuge: So they taught so many lies they started to believe those lies.
 
 
-**[Isaiah 28:17-18](/bible/isaiah/28#v17)**  *[[1:20:23](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4823s)]*
+**[Isaiah 28:17-18](/bible/isaiah/28#v17)**  *[[1:20:20](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4820s)]*
 
 > <sup>[17](/bible/isaiah/28#v17)</sup> Judgment also will I lay to the line, and righteousness to the plummet: and the hail shall sweep away the refuge of lies, and the waters shall overflow the hiding place.
 
@@ -390,7 +390,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - Then ye shall be trodden down by it: They going to get judged.
 
 
-**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:21:52](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4912s)]*
+**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:22:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=4957s)]*
 
 > <sup>[10](/bible/isaiah/56#v10)</sup> His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber.
 
@@ -403,14 +403,14 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - Greedy dogs which can never have enough: It's all about the money.
 
 
-**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[1:24:27](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5067s)]*
+**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[1:24:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5090s)]*
 
 > <sup>[11](/bible/1-maccabees/1#v11)</sup> In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.
 
 - Let us go and make a covenant with the heathen: Remember what we read earlier, it said they made a covenant with death. Who was the heathen at this time? The white man.
 
 
-**[Daniel 9:24](/bible/daniel/9#v24)**  *[[1:25:23](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5123s)]*
+**[Daniel 9:24](/bible/daniel/9#v24)**  *[[1:26:01](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5161s)]*
 
 > <sup>[24](/bible/daniel/9#v24)</sup> Seventy weeks are determined upon thy people and upon thy holy city, to finish the transgression, and to make an end of sins, and to make reconciliation for iniquity, and to bring in everlasting righteousness, and to seal up the vision and prophecy, and to anoint the most Holy.
 
@@ -427,7 +427,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - And to anoint the most Holy: That's Christ.
 
 
-**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[1:29:33](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5373s)]*
+**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[1:30:20](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5420s)]*
 
 > <sup>[26](/bible/daniel/9#v26)</sup> And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined.
 
@@ -442,7 +442,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - He shall make it desolate: That's 70 AD. So the Pharisees and Rome did have a covenant and agreement. It was broken.
 
 
-**[John 11:48](/bible/john/11#v48)**  *[[1:32:10](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5530s)]*
+**[John 11:48](/bible/john/11#v48)**  *[[1:32:38](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5558s)]*
 
 > <sup>[48](/bible/john/11#v48)</sup> If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.
 
@@ -456,7 +456,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - Took counsel with the Herodians: These political blacks, be mindful of them.
 
 
-**[Mark 12:13](/bible/mark/12#v13)**  *[[1:36:49](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5809s)]*
+**[Mark 12:13](/bible/mark/12#v13)**  *[[1:37:03](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5823s)]*
 
 > <sup>[13](/bible/mark/12#v13)</sup> And they send unto him certain of the Pharisees and of the Herodians, to catch him in his words.
 
@@ -465,14 +465,14 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 
 *[[1:37:56](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5876s)]* **In The News: A pastor's prayer at the White House: “Let freedom ring.”** — Now that type of black people make you mad. They embarrass the hell out of us.
 
-**[Micah 5:1](/bible/micah/5#v1)**  *[[1:38:10](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5890s)]*
+**[Micah 5:1](/bible/micah/5#v1)**  *[[1:38:48](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5928s)]*
 
 > <sup>[1](/bible/micah/5#v1)</sup> Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek.
 
 - He hath laid siege against us: So this is talking about 70 AD. What Rome did.
 
 
-**[Luke 21:21-22](/bible/luke/21#v21)**  *[[1:39:07](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5947s)]*
+**[Luke 21:21-22](/bible/luke/21#v21)**  *[[1:39:44](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=5984s)]*
 
 > <sup>[21](/bible/luke/21#v21)</sup> Then let them which are in Judea flee to the mountains; and let them which are in the midst of it depart out; and let not them that are in the countries enter thereinto.
 
@@ -483,14 +483,14 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - That all things which are written may be fulfilled: Everything the prophets said would happen to us must come to pass. When I was watching that stupid debate, they said if Christ died on the cross for us, why are we still oppressed? And I'm like, don't these guys know the scriptures? All that would end when he returns, but until that day we have to go through the oppression, the hatred. Everything that we're going through is Bible prophecy.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[1:41:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6097s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[1:41:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6110s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
 - They shall fall by the edge of the sword: This is the group of Israelites that said, I don't believe nothing Christ said. I ain't running.
 
 
-**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:42:20](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6140s)]*
+**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:43:09](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6189s)]*
 
 > <sup>[17](/bible/1-peter/4#v17)</sup> For the time is come that judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel of God?
 
@@ -499,7 +499,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 
 <div class="reading">
 
-Reading from On-screen text on Flavius Josephus  *[[1:43:13](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6193s)]*
+Reading from On-screen text on Flavius Josephus  *[[1:44:10](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6250s)]*
 
 > Flavius Josephus was held as a slave by the Romans for a time, but he later became a Roman citizen and historian.
 >
@@ -533,7 +533,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 </div>
 
 
-**[Zechariah 11:6](/bible/zechariah/11#v6)**  *[[1:54:43](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6883s)]*
+**[Zechariah 11:6](/bible/zechariah/11#v6)**  *[[1:55:07](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=6907s)]*
 
 > <sup>[6](/bible/zechariah/11#v6)</sup> For I will no more pity the inhabitants of the land, saith the Lord: but, lo, I will deliver the men every one into his neighbour’s hand, and into the hand of his king: and they shall smite the land, and out of their hand I will not deliver them.
 
@@ -548,7 +548,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 - Out of their hand I will not deliver them: So when Rome came against us, the Lord did not deliver us. 70 AD.
 
 
-**[Zechariah 11:7-8](/bible/zechariah/11#v7)**  *[[1:57:22](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7042s)]*
+**[Zechariah 11:7-8](/bible/zechariah/11#v7)**  *[[1:57:41](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7061s)]*
 
 > <sup>[7](/bible/zechariah/11#v7)</sup> And I will feed the flock of slaughter, even you, O poor of the flock. And I took unto me two staves; the one I called Beauty, and the other I called Bands; and I fed the flock.
 
@@ -563,7 +563,7 @@ Reading from *The Complete Works of Flavius Josephus*, *The Life of Flavius Jose
 
 <div class="reading">
 
-Reading from *That the World May Know*, Jewish revolts: the end of the revolt  *[[1:58:11](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7091s)]*
+Reading from *That the World May Know*, Jewish revolts: the end of the revolt  *[[1:59:16](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7156s)]*
 
 > The Antonia Fortress fell in mid-July.
 
@@ -576,14 +576,14 @@ Reading from *That the World May Know*, Jewish revolts: the end of the revolt  *
 </div>
 
 
-**[Mark 3:26](/bible/mark/3#v26)**  *[[2:04:24](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7464s)]*
+**[Mark 3:26](/bible/mark/3#v26)**  *[[2:04:48](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7488s)]*
 
 > <sup>[26](/bible/mark/3#v26)</sup> And if Satan rise up against himself, and be divided, he cannot stand, but hath an end.
 
 - And be divided, he cannot stand: So Christ is teaching unity. Even amongst our people we were divided, and we hated each other. So when Rome came against us, we fell.
 
 
-**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[2:06:55](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7615s)]*
+**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[2:07:13](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7633s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
@@ -596,7 +596,7 @@ Reading from *That the World May Know*, Jewish revolts: the end of the revolt  *
 
 <div class="reading">
 
-Reading from *The Complete Works of Flavius Josephus*, on the Galileans in Jerusalem  *[[2:08:28](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7708s)]*
+Reading from *The Complete Works of Flavius Josephus*, on the Galileans in Jerusalem  *[[2:09:48](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7788s)]*
 
 > and for the murdering of the men, and abusing of the women, it was sport to them.
 
@@ -615,7 +615,7 @@ Reading from *The Complete Works of Flavius Josephus*, on the Galileans in Jerus
 </div>
 
 
-**[Zechariah 11:9](/bible/zechariah/11#v9)**  *[[2:11:47](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7907s)]*
+**[Zechariah 11:9](/bible/zechariah/11#v9)**  *[[2:12:58](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7978s)]*
 
 > <sup>[9](/bible/zechariah/11#v9)</sup> Then said I, I will not feed you: that that dieth, let it die; and that that is to be cut off, let it be cut off; and let the rest eat every one the flesh of another.
 
@@ -624,14 +624,14 @@ Reading from *The Complete Works of Flavius Josephus*, on the Galileans in Jerus
 - Let the rest eat every one the flesh of another: Cannibalism. Famine causes cannibalism.
 
 
-**[Deuteronomy 28:49](/bible/deuteronomy/28#v49)**  *[[2:12:52](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=7972s)]*
+**[Deuteronomy 28:49](/bible/deuteronomy/28#v49)**  *[[2:13:34](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8014s)]*
 
 > <sup>[49](/bible/deuteronomy/28#v49)</sup> The Lord shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand;
 
 - A nation whose tongue thou shalt not understand: They spoke Latin, and this is why they had Flavius Josephus as an interpreter.
 
 
-**[Deuteronomy 28:53](/bible/deuteronomy/28#v53)**  *[[2:13:49](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8029s)]*
+**[Deuteronomy 28:53](/bible/deuteronomy/28#v53)**  *[[2:14:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8077s)]*
 
 > <sup>[53](/bible/deuteronomy/28#v53)</sup> And thou shalt eat the fruit of thine own body, the flesh of thy sons and of thy daughters, which the Lord thy God hath given thee, in the siege, and in the straitness, wherewith thine enemies shall distress thee:
 
@@ -640,7 +640,7 @@ Reading from *The Complete Works of Flavius Josephus*, on the Galileans in Jerus
 
 <div class="reading">
 
-Reading from *The Complete Works of Flavius Josephus*, p. 561  *[[2:15:29](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8129s)]*
+Reading from *The Complete Works of Flavius Josephus*, p. 561  *[[2:16:18](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8178s)]*
 
 > for if so much as the shadow of any kind of food did any where appear, a war was commenced presently,
 
@@ -651,16 +651,16 @@ Reading from *The Complete Works of Flavius Josephus*, p. 561  *[[2:15:29](https
 </div>
 
 
-*[[2:19:43](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8383s)]* Remember when Canada stopped the trucks from bringing food into Canada? And y'all think that can't happen here? If those trucks don't come bring the food in, where you going to get your food from? 'Cause the supermarkets will run out. All they got to do is stop food from entering these cities. They'll starve out, and they'll kill each other.
+*[[2:19:46](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8386s)]* Remember when Canada stopped the trucks from bringing food into Canada? And y'all think that can't happen here? If those trucks don't come bring the food in, where you going to get your food from? 'Cause the supermarkets will run out. All they got to do is stop food from entering these cities. They'll starve out, and they'll kill each other.
 
-**[Zechariah 11:11](/bible/zechariah/11#v11)**  *[[2:20:25](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8425s)]*
+**[Zechariah 11:11](/bible/zechariah/11#v11)**  *[[2:20:51](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8451s)]*
 
 > <sup>[11](/bible/zechariah/11#v11)</sup> And it was broken in that day: and so the poor of the flock that waited upon me knew that it was the word of the Lord.
 
 - Knew that it was the word of the Lord: Believers. They left when they saw the Romans coming. But those rebellious ones that stayed to fight, they got caught up.
 
 
-**[Zechariah 11:12](/bible/zechariah/11#v12)**  *[[2:22:11](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8531s)]*
+**[Zechariah 11:12](/bible/zechariah/11#v12)**  *[[2:22:21](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8541s)]*
 
 > <sup>[12](/bible/zechariah/11#v12)</sup> And I said unto them, If ye think good, give me my price; and if not, forbear. So they weighed for my price thirty pieces of silver.
 
@@ -671,7 +671,7 @@ Reading from *The Complete Works of Flavius Josephus*, p. 561  *[[2:15:29](https
     I always say everybody has the potential to be a Judas Iscariot.
 
 
-**[John 4:21](/bible/john/4#v21)**  *[[2:25:49](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8749s)]*
+**[John 4:21](/bible/john/4#v21)**  *[[2:26:12](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8772s)]*
 
 > <sup>[21](/bible/john/4#v21)</sup> Jesus saith unto her, Woman, believe me, the hour cometh, when ye shall neither in this mountain, nor yet at Jerusalem, worship the Father.
 
@@ -680,7 +680,7 @@ Reading from *The Complete Works of Flavius Josephus*, p. 561  *[[2:15:29](https
 
 <div class="reading">
 
-Reading from *The Complete Works of Flavius Josephus*, p. 526  *[[2:26:46](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8806s)]*
+Reading from *The Complete Works of Flavius Josephus*, p. 526  *[[2:26:51](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8811s)]*
 
 > Nor did the Samaritans escape their share of misfortunes at this time;
 
@@ -693,14 +693,14 @@ Reading from *The Complete Works of Flavius Josephus*, p. 526  *[[2:26:46](https
 </div>
 
 
-**[Zechariah 11:14](/bible/zechariah/11#v14)**  *[[2:29:07](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8947s)]*
+**[Zechariah 11:14](/bible/zechariah/11#v14)**  *[[2:29:33](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=8973s)]*
 
 > <sup>[14](/bible/zechariah/11#v14)</sup> Then I cut asunder mine other staff, even Bands, that I might break the brotherhood between Judah and Israel.
 
 - Break the brotherhood between Judah and Israel: Because remember, Christ was bringing them together. He said, you know what, I'm breaking that again.
 
 
-**[Ezekiel 34:4](/bible/ezekiel/34#v4)**  *[[2:31:34](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9094s)]*
+**[Ezekiel 34:4](/bible/ezekiel/34#v4)**  *[[2:31:30](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9090s)]*
 
 > <sup>[4](/bible/ezekiel/34#v4)</sup> The diseased have ye not strengthened, neither have ye healed that which was sick, neither have ye bound up that which was broken, neither have ye brought again that which was driven away, neither have ye sought that which was lost; but with force and with cruelty have ye ruled them.
 
@@ -711,7 +711,7 @@ Reading from *The Complete Works of Flavius Josephus*, p. 526  *[[2:26:46](https
 - With force and with cruelty have ye ruled them: Our religious leaders, political leaders, they rule our people with force.
 
 
-**[Zechariah 11:16-17](/bible/zechariah/11#v16)**  *[[2:34:36](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9276s)]*
+**[Zechariah 11:16-17](/bible/zechariah/11#v16)**  *[[2:35:19](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9319s)]*
 
 > <sup>[16](/bible/zechariah/11#v16)</sup> For, lo, I will raise up a shepherd in the land, which shall not visit those that be cut off, neither shall seek the young one, nor heal that that is broken, nor feed that that standeth still: but he shall eat the flesh of the fat, and tear their claws in pieces.
 
@@ -726,7 +726,7 @@ Reading from *The Complete Works of Flavius Josephus*, p. 526  *[[2:26:46](https
 
 <div class="reading">
 
-Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9373s)]*
+Reading from On-screen text, *idle* and *idol*  *[[2:37:02](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9422s)]*
 
 > Essentially, idle is about inactivity, while idol is about misplaced worship.
 
@@ -735,7 +735,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 </div>
 
 
-**[Micah 5:2](/bible/micah/5#v2)**  *[[2:40:59](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9659s)]*
+**[Micah 5:2](/bible/micah/5#v2)**  *[[2:41:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9697s)]*
 
 > <sup>[2](/bible/micah/5#v2)</sup> But thou, Beth–lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.
 
@@ -750,7 +750,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 - From everlasting: Meaning Christ was with the father from everlasting, from the beginning.
 
 
-**[Micah 5:3](/bible/micah/5#v3)**  *[[2:42:51](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9771s)]*
+**[Micah 5:3](/bible/micah/5#v3)**  *[[2:43:12](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=9792s)]*
 
 > <sup>[3](/bible/micah/5#v3)</sup> Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel.
 
@@ -779,7 +779,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
     Every time they say you are African-American or Puerto Rican or Mexican, they're saying you are not God's people.
 
 
-**[Micah 5:4-5](/bible/micah/5#v4)**  *[[2:47:12](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=10032s)]*
+**[Micah 5:4-5](/bible/micah/5#v4)**  *[[2:47:40](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=10060s)]*
 
 > <sup>[4](/bible/micah/5#v4)</sup> And he shall stand and feed in the strength of the Lord, in the majesty of the name of the Lord his God; and they shall abide: for now shall he be great unto the ends of the earth.
 
@@ -818,7 +818,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
     Oh, but there's more.
 
 
-**[Micah 5:6](/bible/micah/5#v6)**  *[[2:57:39](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=10659s)]*
+**[Micah 5:6](/bible/micah/5#v6)**  *[[2:58:03](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=10683s)]*
 
 > <sup>[6](/bible/micah/5#v6)</sup> And they shall waste the land of Assyria with the sword, and the land of Nimrod in the entrances thereof: thus shall he deliver us from the Assyrian, when he cometh into our land, and when he treadeth within our borders.
 
@@ -835,16 +835,16 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 
 *[[2:59:23](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=10763s)]* **In The News: A congressional hearing, the director: “Those individuals were associated themselves with something called the Black Hebrew Israelite.”** — You can't make this stuff up. There was no association at all. These people, they just lie, lie, lie.
 
-*[[3:07:22](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11242s)]* The Assyrian here is referring to the Israelis. This group, this is one of the main groups who's working with the FBI to make new laws about hate speech. Canary Mission, Israel Project and AIPAC, all of them work together.
+*[[3:07:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11257s)]* The Assyrian here is referring to the Israelis. This group, this is one of the main groups who's working with the FBI to make new laws about hate speech. Canary Mission, Israel Project and AIPAC, all of them work together.
 
-**[Wisdom of Solomon 2:11](/bible/wisdom-of-solomon/2#v11)**  *[[3:08:13](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11293s)]*
+**[Wisdom of Solomon 2:11](/bible/wisdom-of-solomon/2#v11)**  *[[3:09:25](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11365s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/2#v11)</sup> Let our strength be the law of justice: for that which is feeble is found to be nothing worth.
 
 - Let our strength be the law of justice: That's why I said the ADL's working with the FBI to create new legislation, new laws, to call the Bible hate speech, and they not going to get away with that. But there's certain verses, like Revelation 2:9, Revelation 3:9, they don't want that read ever again.
 
 
-**[Wisdom of Solomon 2:16](/bible/wisdom-of-solomon/2#v16)**  *[[3:10:48](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11448s)]*
+**[Wisdom of Solomon 2:16](/bible/wisdom-of-solomon/2#v16)**  *[[3:10:49](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11449s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/2#v16)</sup> We are esteemed of him as counterfeits: he abstaineth from our ways as from filthiness: he pronounceth the end of the just to be blessed, and maketh his boast that God is his father.
 
@@ -857,7 +857,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
     These are impostors. They are not the Jews.
 
 
-**[Isaiah 19:19-20](/bible/isaiah/19#v19)**  *[[3:13:32](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11612s)]*
+**[Isaiah 19:19-20](/bible/isaiah/19#v19)**  *[[3:13:35](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11615s)]*
 
 > <sup>[19](/bible/isaiah/19#v19)</sup> In that day shall there be an altar to the Lord in the midst of the land of Egypt, and a pillar at the border thereof to the Lord.
 
@@ -868,14 +868,14 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 - He shall send them a saviour, and a great one: That's Christ.
 
 
-**[Wisdom of Solomon 2:20](/bible/wisdom-of-solomon/2#v20)**  *[[3:15:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11750s)]*
+**[Wisdom of Solomon 2:20](/bible/wisdom-of-solomon/2#v20)**  *[[3:15:54](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11754s)]*
 
 > <sup>[20](/bible/wisdom-of-solomon/2#v20)</sup> Let us condemn him with a shameful death: for by his own saying he shall be respected.
 
 - Let us condemn him with a shameful death: That's their goal. That's their agenda, to put us to death.
 
 
-**[Wisdom of Solomon 3:1](/bible/wisdom-of-solomon/3#v1)**  *[[3:15:50](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11750s)]*
+**[Wisdom of Solomon 3:1](/bible/wisdom-of-solomon/3#v1)**  *[[3:16:24](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11784s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/3#v1)</sup> But the souls of the righteous are in the hand of God, and there shall no torment touch them.
 
@@ -891,7 +891,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 - Received them as a burnt offering: That's what the altar was in Isaiah 19.
 
 
-**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[3:19:44](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11984s)]*
+**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[3:19:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11977s)]*
 
 > <sup>[37](/bible/ezekiel/20#v37)</sup> And I will cause you to pass under the rod, and I will bring you into the bond of the covenant:
 
@@ -902,28 +902,28 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 - I will purge out from among you the rebels: Imagine being saved, being delivered, just to be an example on the other side. Don't let that be you.
 
 
-**[Luke 19:14](/bible/luke/19#v14)**  *[[3:23:52](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12232s)]*
+**[Luke 19:14](/bible/luke/19#v14)**  *[[3:19:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=11977s)]*
 
 > <sup>[14](/bible/luke/19#v14)</sup> But his citizens hated him, and sent a message after him, saying, We will not have this man to reign over us.
 
 - But his citizens hated him: Israelites hated Christ.
 
 
-**[Luke 19:27](/bible/luke/19#v27)**  *[[3:24:41](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12281s)]*
+**[Luke 19:27](/bible/luke/19#v27)**  *[[3:23:24](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12204s)]*
 
 > <sup>[27](/bible/luke/19#v27)</sup> But those mine enemies, which would not that I should reign over them, bring hither, and slay them before me.
 
 - Slay them before me: So that's saying Christ is going to deliver some of those big mouth Israelites. We going to see killing like we've never seen.
 
 
-**[Isaiah 56:7](/bible/isaiah/56#v7)**  *[[3:27:13](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12433s)]*
+**[Isaiah 56:7](/bible/isaiah/56#v7)**  *[[3:27:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12457s)]*
 
 > <sup>[7](/bible/isaiah/56#v7)</sup> Even them will I bring to my holy mountain, and make them joyful in my house of prayer: their burnt offerings and their sacrifices shall be accepted upon mine altar; for mine house shall be called an house of prayer for all people.
 
 - An house of prayer for all people: This is the scripture they use for all nations being accepted. That all people ain't all people meaning all races.
 
 
-**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[3:28:05](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12485s)]*
+**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[3:28:37](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12517s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
@@ -934,14 +934,14 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 - Gather together the dispersed of Judah: Notice it went from the outcasts of Israel to Judah.
 
 
-**[John 11:52](/bible/john/11#v52)**  *[[3:29:44](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12584s)]*
+**[John 11:52](/bible/john/11#v52)**  *[[3:30:12](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12612s)]*
 
 > <sup>[52](/bible/john/11#v52)</sup> And not for that nation only, but that also he should gather together in one the children of God that were scattered abroad.
 
 - Gather together in one the children of God that were scattered abroad: That's the outcasts of Israel.
 
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[3:30:39](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12639s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[3:30:56](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12656s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -952,14 +952,14 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 - The kingdom shall not be left to other people: Stop listening to orphan camps. They don't know the Bible.
 
 
-**[Revelation 2:26](/bible/revelation/2#v26)**  *[[3:31:31](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12691s)]*
+**[Revelation 2:26](/bible/revelation/2#v26)**  *[[3:31:49](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12709s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
 - Power over the nations: So who we going to have power over, if everybody's in the kingdom?
 
 
-**[Revelation 21:12](/bible/revelation/21#v12)**  *[[3:32:22](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12742s)]*
+**[Revelation 21:12](/bible/revelation/21#v12)**  *[[3:32:35](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12755s)]*
 
 > <sup>[12](/bible/revelation/21#v12)</sup> And had a wall great and high, and had twelve gates, and at the gates twelve angels, and names written thereon, which are the names of the twelve tribes of the children of Israel:
 
@@ -975,7 +975,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 - Whosoever loveth and maketh a lie: You lying orphan Israelites, you better stop lying on the word of God.
 
 
-**[Micah 5:8](/bible/micah/5#v8)**  *[[3:34:00](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12840s)]*
+**[Micah 5:8](/bible/micah/5#v8)**  *[[3:34:10](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=12850s)]*
 
 > <sup>[8](/bible/micah/5#v8)</sup> And the remnant of Jacob shall be among the Gentiles in the midst of many people as a lion among the beasts of the forest, as a young lion among the flocks of sheep: who, if he go through, both treadeth down, and teareth in pieces, and none can deliver.
 
@@ -990,7 +990,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
     Israelites talking about we going to have white women as concubines. No. We get the best woman on the earth. What the hell we need the white woman for?
 
 
-**[Micah 5:12-14](/bible/micah/5#v12)**  *[[3:37:34](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=13054s)]*
+**[Micah 5:12-14](/bible/micah/5#v12)**  *[[3:37:58](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=13078s)]*
 
 > <sup>[12](/bible/micah/5#v12)</sup> And I will cut off witchcrafts out of thine hand; and thou shalt have no more soothsayers:
 
@@ -1009,7 +1009,7 @@ Reading from On-screen text, *idle* and *idol*  *[[2:36:13](https://www.youtube.
 
 ## In Closing
 
-*[[3:40:00](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=13200s)]* And with that we say shalom. Hope y'all took notes. Take notes.
+*[[3:40:24](https://www.youtube.com/watch?v=DyzYPqC3mPs&t=13224s)]* And with that we say shalom. Hope y'all took notes. Take notes.
 
 ---
 

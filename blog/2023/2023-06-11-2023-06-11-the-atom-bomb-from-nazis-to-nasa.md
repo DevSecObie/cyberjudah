@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "adversity", "deceit", "edom-esau", "satan", "so
 
 ## Introduction
 
-*[[29:19](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=1759s)]* All praises. How are your sisters doing this Sabbath? All praises. Brothers, how you're doing? All right. Brothers and sisters at the venue, we say shalom. I apologize for not being there. We will be over there, God willing, right after class. Today's lesson is going to go into a little bit of history, so I need you to pay close attention. We are going to discuss the atom bomb: from Nazis to NASA.
+*[[29:15](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=1755s)]* All praises. How are your sisters doing this Sabbath? All praises. Brothers, how you're doing? All right. Brothers and sisters at the venue, we say shalom. I apologize for not being there. We will be over there, God willing, right after class. Today's lesson is going to go into a little bit of history, so I need you to pay close attention. We are going to discuss the atom bomb: from Nazis to NASA.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from *Critical Review, or Annals of Literature*, by a Society of Gentlemen · read by Captain Gedaliah  *[[30:12](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=1812s)]*
+Reading from *Critical Review, or Annals of Literature*, by a Society of Gentlemen · read by Captain Gedaliah  *[[32:03](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=1923s)]*
 
 > And from these banished Jews the black Portuguese, as they are called, and the Jews in Loango, who are despised even by the very Negroes, are descended.
 
@@ -36,11 +36,11 @@ Reading from *Critical Review, or Annals of Literature*, by a Society of Gentlem
 </div>
 
 
-*[[32:55](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=1975s)]* This is in Russia. Now I want y'all to see the black images. We ruled Russia. We ruled all Europe for over a thousand years. No, we weren't the most righteous people, but one thing we did know is that we have always known we were the Israelites, the Jews.
+*[[33:20](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2000s)]* This is in Russia. Now I want y'all to see the black images. We ruled Russia. We ruled all Europe for over a thousand years. No, we weren't the most righteous people, but one thing we did know is that we have always known we were the Israelites, the Jews.
 
 <div class="reading">
 
-Reading from Negro Judaism (from another book)  *[[33:52](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2032s)]*
+Reading from Negro Judaism (from another book)  *[[34:40](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2080s)]*
 
 > A Gold Coast chief. He came 100 miles to Accra on the coast to have his picture taken.
 
@@ -51,7 +51,7 @@ Reading from Negro Judaism (from another book)  *[[33:52](https://www.youtube.co
 
 <div class="reading">
 
-Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (The Walter Scott Publishing Company, 1911), p. 64  *[[35:51](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2151s)]*
+Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (The Walter Scott Publishing Company, 1911), p. 64  *[[36:40](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2200s)]*
 
 > These fair-haired Jews created a problem for anthropologists.
 
@@ -60,7 +60,7 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (Th
 </div>
 
 
-**[Genesis 25:23-26](/bible/genesis/25#v23)**  *[[37:44](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2264s)]*
+**[Genesis 25:23-26](/bible/genesis/25#v23)**  *[[38:13](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2293s)]*
 
 > <sup>[23](/bible/genesis/25#v23)</sup> And the Lord said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.
 
@@ -81,21 +81,21 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (Th
 - And Isaac was threescore years old when she bare them: They never give the color of Jacob. They gave the color of Esau being red. Why didn't they give the color of Jacob? Because he was the same complexion as his mother and father and everybody else from Genesis 2 verse 7.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[39:20](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2360s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[39:59](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2399s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
 - And the Lord God formed man of the dust of the ground: Notice the soil. That's the color Adam was. Now look at the black man holding the earth. So the dust of the ground is the same color as the man.
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[41:26](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2486s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[41:50](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2510s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
 - And God said, Let us make man in our image, after our likeness: So Adam looked just like God. Same complexion. You ain't got to be ashamed to say it.
 
 
-**[Genesis 25:30](/bible/genesis/25#v30)**  *[[42:15](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2535s)]*
+**[Genesis 25:30](/bible/genesis/25#v30)**  *[[42:48](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2568s)]*
 
 > <sup>[30](/bible/genesis/25#v30)</sup> And Esau said to Jacob, Feed me, I pray thee, with that same red pottage; for I am faint: therefore was his name called Edom.
 
@@ -109,7 +109,7 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (Th
 - Thus dwelt Esau in mount Seir: Write this down: Seir, S-E-I-R, means hairy. It was a range of mountains that was sharp, and it looked like hair.
 
 
-**[Genesis 36:15-16](/bible/genesis/36#v15)**  *[[44:19](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2659s)]*
+**[Genesis 36:15-16](/bible/genesis/36#v15)**  *[[44:27](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2667s)]*
 
 > <sup>[15](/bible/genesis/36#v15)</sup> These were dukes of the sons of Esau: the sons of Eliphaz the firstborn son of Esau; duke Teman, duke Omar, duke Zepho, duke Kenaz,
 
@@ -120,7 +120,7 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (Th
 - And duke Amalek: We gonna write down Duke Amalek. We're going to talk about them too.
 
 
-**[1 Esdras 4:45](/bible/1-esdras/4#v45)**  *[[45:17](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2717s)]*
+**[1 Esdras 4:45](/bible/1-esdras/4#v45)**  *[[47:09](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=2829s)]*
 
 > <sup>[45](/bible/1-esdras/4#v45)</sup> Thou also hast vowed to build up the temple, which the Edomites burned when Judea was made desolate by the Chaldees.
 
@@ -134,7 +134,7 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (Th
 - And that all the country which they hold should be free without tribute: So when Babylon destroyed Israel, the took over the land. That's what I want y'all to see. So now we're coming back to land, but in order to get back, those took our land. So the king made a decree to get rid of those out of the land.
 
 
-**[Esther 8:17](/bible/esther/8#v17)**  *[[50:25](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3025s)]*
+**[Esther 8:17](/bible/esther/8#v17)**  *[[50:39](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3039s)]*
 
 > <sup>[17](/bible/esther/8#v17)</sup> And in every province, and in every city, whithersoever the king’s commandment and his decree came, the Jews had joy and gladness, a feast and a good day. And many of the people of the land became Jews; for the fear of the Jews fell upon them.
 
@@ -143,7 +143,7 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (Th
 - And many of the people of the land became Jews; for the fear of the Jews fell upon them: So I want y'all to notice: this was a time of conversion. Many of the people followed our customs, our traditions. They were not Jews. So remember, during the Babylonian captivity Esau took the land. During Persian captivity many people became Jews.
 
 
-**[1 Maccabees 13:53](/bible/1-maccabees/13#v53)**  *[[52:18](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3138s)]*
+**[1 Maccabees 13:53](/bible/1-maccabees/13#v53)**  *[[52:23](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3143s)]*
 
 > <sup>[53](/bible/1-maccabees/13#v53)</sup> And when Simon saw that John his son was a valiant man, he made him captain of all the hosts; and he dwelt in Gazara.
 
@@ -152,7 +152,7 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg (Th
 
 <div class="reading">
 
-Reading from John Hyrcanus I, King of Judea (Britannica)  *[[52:18](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3138s)]*
+Reading from John Hyrcanus I, King of Judea (Britannica)  *[[53:24](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3204s)]*
 
 > John Hyrcanus I, high priest and ruler of the Jewish nation from 135/134 to 104 BC.
 
@@ -171,7 +171,7 @@ Reading from John Hyrcanus I, King of Judea (Britannica)  *[[52:18](https://www.
 
 <div class="reading">
 
-Reading from Converts among Semitic tribes (the next book)  *[[56:16](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3376s)]*
+Reading from Converts among Semitic tribes (the next book)  *[[57:17](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3437s)]*
 
 > In this way the Idumeans, descendants of Esau, became Jews by force rather than by choice.
 
@@ -182,7 +182,7 @@ Reading from Converts among Semitic tribes (the next book)  *[[56:16](https://ww
 
 <div class="reading">
 
-Reading from Antipater (Wikipedia), Background  *[[58:07](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3487s)]*
+Reading from Antipater (Wikipedia), Background  *[[58:31](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3511s)]*
 
 > Nicolaus of Damascus, the court historian for Herod, wrote that Herod's ancestors were among the historical elite in Jerusalem who had been taken by King Nebuchadnezzar into Babylonian captivity.
 
@@ -203,7 +203,7 @@ Reading from Antipater (Wikipedia), Background  *[[58:07](https://www.youtube.co
 </div>
 
 
-**[Luke 1:5](/bible/luke/1#v5)**  *[[1:02:22](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3742s)]*
+**[Luke 1:5](/bible/luke/1#v5)**  *[[1:02:56](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3776s)]*
 
 > <sup>[5](/bible/luke/1#v5)</sup> There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.
 
@@ -212,7 +212,7 @@ Reading from Antipater (Wikipedia), Background  *[[58:07](https://www.youtube.co
 
 <div class="reading">
 
-Reading from The genealogy of Herod (on screen) · read by Captain Gedaliah  *[[1:03:21](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3801s)]*
+Reading from The genealogy of Herod (on screen) · read by Captain Gedaliah  *[[1:03:46](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3826s)]*
 
 > Herod the Great: Matthew 2:1-22 and Luke 1:5. Herod the Great had five other wives and 15 children in all.
 
@@ -221,14 +221,14 @@ Reading from The genealogy of Herod (on screen) · read by Captain Gedaliah  *[[
 </div>
 
 
-**[Acts 26:3](/bible/acts/26#v3)**  *[[1:06:25](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=3985s)]*
+**[Acts 26:3](/bible/acts/26#v3)**  *[[1:07:17](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4037s)]*
 
 > <sup>[3](/bible/acts/26#v3)</sup> Especially because I know thee to be expert in all customs and questions which are among the Jews: wherefore I beseech thee to hear me patiently.
 
 - Especially because I know thee to be expert in all customs and questions which are among the Jews: Why was he expert? Because he was raised learning Judean laws and customs.
 
 
-**[Acts 25:23](/bible/acts/25#v23)**  *[[1:07:23](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4043s)]*
+**[Acts 25:23](/bible/acts/25#v23)**  *[[1:07:54](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4074s)]*
 
 > <sup>[23](/bible/acts/25#v23)</sup> And on the morrow, when Agrippa was come, and Bernice, with great pomp, and was entered into the place of hearing, with the chief captains, and principal men of the city, at Festus’ commandment Paul was brought forth.
 
@@ -237,7 +237,7 @@ Reading from The genealogy of Herod (on screen) · read by Captain Gedaliah  *[[
 
 <div class="reading">
 
-Reading from The Khazar Empire (on screen)  *[[1:09:04](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4144s)]*
+Reading from The Khazar Empire (on screen)  *[[1:09:22](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4162s)]*
 
 > The Khazar Empire, ca. 650 to ca. 965/968, one of the largest states of medieval Eurasia, dominated a region from the Ukrainian steppes.
 
@@ -258,11 +258,11 @@ Reading from The Khazar Empire (on screen)  *[[1:09:04](https://www.youtube.com/
 </div>
 
 
-*[[1:13:47](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4427s)]* The way they dress, with that hat, with the curly locks: none of that is biblical. None of that is God's law. That's all Khazar. Ask these people where's that dress code in the Bible. It's not in there, but the world believes it.
+*[[1:13:50](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4430s)]* The way they dress, with that hat, with the curly locks: none of that is biblical. None of that is God's law. That's all Khazar. Ask these people where's that dress code in the Bible. It's not in there, but the world believes it.
 
 <div class="reading">
 
-Reading from *The Jewish Encyclopedia*  *[[1:14:40](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4480s)]*
+Reading from *The Jewish Encyclopedia*  *[[1:15:50](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4550s)]*
 
 > It was probably about that time that the chagan of the Chazars and his grandees, together with a large number of his heathen people, embraced the Jewish religion.
 
@@ -282,7 +282,7 @@ Reading from *The Jewish Encyclopedia*  *[[1:14:40](https://www.youtube.com/watc
 - Thus dwelt Esau in mount Seir: So they know that these people are. So what happened? How did they become the Jews and we became and?
 
 
-**[Sirach 12:10-12](/bible/sirach/12#v10)**  *[[1:16:35](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4595s)]*
+**[Sirach 12:10-12](/bible/sirach/12#v10)**  *[[1:17:11](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4631s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -299,21 +299,21 @@ Reading from *The Jewish Encyclopedia*  *[[1:14:40](https://www.youtube.com/watc
 - And thou at the last remember my words, and be pricked therewith: Your God says your enemy will take your place. We didn't believe that. In fact, Lord, we converted them to being Jewish. They're nice to us. Well, what happened?
 
 
-**[Psalms 83:3](/bible/psalms/83#v3)**  *[[1:19:13](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4753s)]*
+**[Psalms 83:3](/bible/psalms/83#v3)**  *[[1:20:09](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4809s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
 - And consulted against thy hidden ones: Because the truth of who we are has been hidden in the earth.
 
 
-**[Psalms 83:6](/bible/psalms/83#v6)**  *[[1:20:14](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4814s)]*
+**[Psalms 83:6](/bible/psalms/83#v6)**  *[[1:20:45](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4845s)]*
 
 > <sup>[6](/bible/psalms/83#v6)</sup> The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes;
 
 - The tabernacles of Edom: Enemy Number One, Edom. God warned us from way back when: don't set them by you, they'll seek to take your place.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:21:00](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4860s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:21:17](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4877s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -326,7 +326,7 @@ Reading from *The Jewish Encyclopedia*  *[[1:14:40](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from J. A. Rogers  *[[1:22:47](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=4967s)]*
+Reading from J. A. Rogers  *[[1:23:38](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5018s)]*
 
 > The Duchess d'Abrantès, wife of Napoleon's ambassador to Portugal, said that the Jew, the Negro and the Portuguese could be seen in a single person.
 
@@ -341,7 +341,7 @@ Reading from J. A. Rogers  *[[1:22:47](https://www.youtube.com/watch?v=bNTEOl-K0
 
 <div class="reading">
 
-Reading from The next book, p. 212  *[[1:23:38](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5018s)]*
+Reading from The next book, p. 212  *[[1:25:00](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5100s)]*
 
 > The spirituals never sing of African rivers; it's always of the Jordan or the Red Sea.
 
@@ -352,7 +352,7 @@ Reading from The next book, p. 212  *[[1:23:38](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from *The Fate of the Jews: A People Torn Between Israeli Power and Jewish Ethics* by Roberta Strauss Feuerlicht  *[[1:25:22](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5122s)]*
+Reading from *The Fate of the Jews: A People Torn Between Israeli Power and Jewish Ethics* by Roberta Strauss Feuerlicht  *[[1:26:09](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5169s)]*
 
 > Not only were a disproportionate number of Jews slave owners, slave traders, slave auctioneers, but when the line was drawn between the races, they were on the white side.
 
@@ -361,7 +361,7 @@ Reading from *The Fate of the Jews: A People Torn Between Israeli Power and Jewi
 </div>
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:26:12](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5172s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:27:31](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5251s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -370,7 +370,7 @@ Reading from *The Fate of the Jews: A People Torn Between Israeli Power and Jewi
 - And no man shall buy you: No man shall redeem you from the curses God put on us for breaking God's commandments. So I wanted these pictures because they show you actual slave ships, because you got this Negro jailhouse talk that slave ships never existed. You lying bunch of Negroes out there. Look at us. These are children on slave ships.
 
 
-**[Zechariah 1:15](/bible/zechariah/1#v15)**  *[[1:28:56](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5336s)]*
+**[Zechariah 1:15](/bible/zechariah/1#v15)**  *[[1:29:13](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5353s)]*
 
 > <sup>[15](/bible/zechariah/1#v15)</sup> And I am very sore displeased with the heathen that are at ease: for I was but a little displeased, and they helped forward the affliction.
 
@@ -379,7 +379,7 @@ Reading from *The Fate of the Jews: A People Torn Between Israeli Power and Jewi
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:29:47](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5387s)]*
+Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:30:38](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5438s)]*
 
 > There is not one favorable or positive statement in the Bible in relation to Esau-Edom.
 
@@ -392,14 +392,14 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:29:47](https://www.
 </div>
 
 
-**[Romans 9:13](/bible/romans/9#v13)**  *[[1:31:31](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5491s)]*
+**[Romans 9:13](/bible/romans/9#v13)**  *[[1:31:37](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5497s)]*
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 
 - Jacob have I loved, but Esau have I hated: You know what they thinking right now? That's only Esau.
 
 
-**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[1:31:31](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5491s)]*
+**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[1:32:14](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5534s)]*
 
 > <sup>[3](/bible/malachi/1#v3)</sup> And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.
 
@@ -416,7 +416,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman  *[[1:29:47](https://www.
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?*, continued  *[[1:33:15](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5595s)]*
+Reading from *Who Is Esau-Edom?*, continued  *[[1:34:03](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5643s)]*
 
 > Only one group of people reacts as though God has a hatred for them: that is the Jews.
 
@@ -431,14 +431,14 @@ Reading from *Who Is Esau-Edom?*, continued  *[[1:33:15](https://www.youtube.com
 
 *[[1:35:52](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5752s)]* **How the ADL started** — Here's how the Anti-Defamation League got started. A young white girl named Mary Phagan was raped, horribly raped and murdered. Jim Conley says it was Leo Frank that did it. All the workers testified against Leo Frank. Guess who Leo Frank said it was? Jim Conley. When it went to court, at least 25 came out and testified against Leo Frank, women who worked at the factory, and said no, everyone felt uneasy around Leo Frank. He was a pervert. Leo Frank blame the Negro, blame a, blame a. But in court it didn't work. White folks lynched Leo Frank, and that's how the ADL was created. They were like never again: no so-called Jewish man will ever be convicted. Jonathan Greenblatt talked about how the ADL was founded, but he never revealed they blamed a black man, Jim Conley, for the murder of Mary Phagan.
 
-**[Revelation 13:1](/bible/revelation/13#v1)**  *[[1:39:58](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=5998s)]*
+**[Revelation 13:1](/bible/revelation/13#v1)**  *[[1:40:38](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6038s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
 - Having seven heads and ten horns: Write this down. The seven heads: you got Greece, Rome, Spain, France, Germany, Russia, Britain.
 
 
-**[Revelation 13:2](/bible/revelation/13#v2)**  *[[1:42:14](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6134s)]*
+**[Revelation 13:2](/bible/revelation/13#v2)**  *[[1:43:10](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6190s)]*
 
 > <sup>[2](/bible/revelation/13#v2)</sup> And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.
 
@@ -457,7 +457,7 @@ Reading from *Who Is Esau-Edom?*, continued  *[[1:33:15](https://www.youtube.com
     Here's the precept. Even him, talking about Esau Edom. I'm gonna give you an example.
 
 
-**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[1:43:52](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6232s)]*
+**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[1:44:54](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6294s)]*
 
 > <sup>[16](/bible/isaiah/54#v16)</sup> Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy.
 
@@ -466,7 +466,7 @@ Reading from *Who Is Esau-Edom?*, continued  *[[1:33:15](https://www.youtube.com
 - And I have created the waster to destroy: What kind of weapon can waste?
 
 
-**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[1:45:46](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6346s)]*
+**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[1:46:24](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6384s)]*
 
 > <sup>[12](/bible/zechariah/14#v12)</sup> And this shall be the plague wherewith the Lord will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
 
@@ -482,13 +482,13 @@ Reading from *Who Is Esau-Edom?*, continued  *[[1:33:15](https://www.youtube.com
 - And I have created the waster to destroy: So the question is: who is the smith by name that God created, and that God allowed Satan to give power to? Write this down: this smith, his name was Oppenheimer.
 
 
-*[[1:51:17](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6677s)]* **In The News: The video "How the atomic bomb" on Oppenheimer: "He will forever be remembered as the father of the atomic bomb, the man who gave people the power to destroy themselves."** — So he gave them the power of the atomic bomb. Remember what we read in Revelation 13:2: and Satan, the dragon, gave them their power. We read in Second Thessalonians 2 and 9: whose coming is after the workings of Satan, with all power, with all signs and lying wonders.
+*[[1:50:45](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6645s)]* **In The News: The video "How the atomic bomb" on Oppenheimer: "He will forever be remembered as the father of the atomic bomb, the man who gave people the power to destroy themselves."** — So he gave them the power of the atomic bomb. Remember what we read in Revelation 13:2: and Satan, the dragon, gave them their power. We read in Second Thessalonians 2 and 9: whose coming is after the workings of Satan, with all power, with all signs and lying wonders.
 
-*[[1:53:18](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6798s)]* **In The News: The same video: "He was born in New York on April 22nd 1904, the older son of German Jewish immigrants."** — In case y'all didn't know, Oppenheimer was a Jewish German.
+*[[1:53:29](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6809s)]* **In The News: The same video: "He was born in New York on April 22nd 1904, the older son of German Jewish immigrants."** — In case y'all didn't know, Oppenheimer was a Jewish German.
 
-*[[1:54:09](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6849s)]* **In The News: The same video: "Oppenheimer agreed with Einstein that German scientists could make a nuclear weapon, and Hitler was prepared to use it."** — And the Germans had the first. They created first the conventional ballistic missile. It was the Germans. The Germans are Teman, T-E-M-A-N, that we read about in Genesis 36. That's them. Oppenheimer was one of them, that his family converted to being Jewish.
+*[[1:54:27](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=6867s)]* **In The News: The same video: "Oppenheimer agreed with Einstein that German scientists could make a nuclear weapon, and Hitler was prepared to use it."** — And the Germans had the first. They created first the conventional ballistic missile. It was the Germans. The Germans are Teman, T-E-M-A-N, that we read about in Genesis 36. That's them. Oppenheimer was one of them, that his family converted to being Jewish.
 
-**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[1:59:25](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7165s)]*
+**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[2:00:08](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7208s)]*
 
 > <sup>[39](/bible/genesis/27#v39)</sup> And Isaac his father answered and said unto him, Behold, thy dwelling shall be the fatness of the earth, and of the dew of heaven from above;
 
@@ -501,7 +501,7 @@ Reading from *Who Is Esau-Edom?*, continued  *[[1:33:15](https://www.youtube.com
 
 *[[2:00:25](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7225s)]* **In The News: The trailer for the new Oppenheimer movie: "I can perform this miracle."** — Listen good to what he calls it. He said I can perform this what? Miracle.
 
-**[Revelation 13:13-14](/bible/revelation/13#v13)**  *[[2:02:57](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7377s)]*
+**[Revelation 13:13-14](/bible/revelation/13#v13)**  *[[2:03:49](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7429s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
@@ -516,7 +516,7 @@ Reading from *Who Is Esau-Edom?*, continued  *[[1:33:15](https://www.youtube.com
 
 <div class="reading">
 
-Reading from Head of Christ (on screen)  *[[2:05:01](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7501s)]*
+Reading from Head of Christ (on screen)  *[[2:06:25](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7585s)]*
 
 > The Salvation Army and the YMCA, as members of the USO, handed out pocket-sized versions of the painting to American servicemen heading overseas during World War II.
 
@@ -525,28 +525,28 @@ Reading from Head of Christ (on screen)  *[[2:05:01](https://www.youtube.com/wat
 </div>
 
 
-**[Revelation 13:14](/bible/revelation/13#v14)**  *[[2:07:00](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7620s)]*
+**[Revelation 13:14](/bible/revelation/13#v14)**  *[[2:07:04](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7624s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 
 - That they should make an image to the beast, which had the wound by a sword, and did live: Because that image comes from Rome. Rome had the wound by a sword, meaning it fell, and it was resurrected during the Renaissance.
 
 
-**[Psalms 64:2](/bible/psalms/64#v2)**  *[[2:08:53](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7733s)]*
+**[Psalms 64:2](/bible/psalms/64#v2)**  *[[2:09:27](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7767s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
 - Hide me from the secret counsel of the wicked: Esau Edom has secret counsels, and one of the secret councils is called Operation Paperclip.
 
 
-**[Isaiah 29:15](/bible/isaiah/29#v15)**  *[[2:09:47](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7787s)]*
+**[Isaiah 29:15](/bible/isaiah/29#v15)**  *[[2:09:56](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7796s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
 - Woe unto them that seek deep to hide their counsel from the Lord: So again, more secret counsels.
 
 
-**[Isaiah 47:10](/bible/isaiah/47#v10)**  *[[2:09:47](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7787s)]*
+**[Isaiah 47:10](/bible/isaiah/47#v10)**  *[[2:10:12](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=7812s)]*
 
 > <sup>[10](/bible/isaiah/47#v10)</sup> For thou hast trusted in thy wickedness: thou hast said, None seeth me. Thy wisdom and thy knowledge, it hath perverted thee; and thou hast said in thine heart, I am, and none else beside me.
 
@@ -559,7 +559,7 @@ Reading from Head of Christ (on screen)  *[[2:05:01](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8481s)]*
+Reading from Newspapers, 1948  *[[2:21:55](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8515s)]*
 
 > Its name is Israel. U.S. recognizes Jewish state.
 
@@ -568,7 +568,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 </div>
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[2:22:42](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8562s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[2:23:08](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8588s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -581,42 +581,42 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - But they shall fall: When it talks about the robbers of thy people, that extends from the time of the Herodians, from Antipater, to the Khazars, to 1948.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:25:37](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8737s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:25:58](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8758s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
 - Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity: Remember during the time of Babylon what the did. They helped Babylon overthrow us. Remember, when we were emancipated, that wasn't it. They wasn't finished with us. They said no, no, let's don our hoods, let's set up Black Codes and Jim Crow laws, and let's kill us some. That's what they did.
 
 
-**[Ezekiel 35:8](/bible/ezekiel/35#v8)**  *[[2:27:08](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8828s)]*
+**[Ezekiel 35:8](/bible/ezekiel/35#v8)**  *[[2:27:39](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8859s)]*
 
 > <sup>[8](/bible/ezekiel/35#v8)</sup> And I will fill his mountains with his slain men: in thy hills, and in thy valleys, and in all thy rivers, shall they fall that are slain with the sword.
 
 - And I will fill his mountains with his slain men: So his mountains, we know ain't nobody living over there now. Christianity had got you looking in Mount Seir. There's nobody over there. So God is letting you know, if you know the Bible, you know they will live everywhere: France, Germany, Russia, America, Canada, Australia.
 
 
-**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[2:28:53](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8933s)]*
+**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[2:29:37](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=8977s)]*
 
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
 - Because thou hast said, These two nations and these two countries shall be mine: What are the two countries talking about? Israel and America. Why America? Because the northern kingdom dwells here on this side of the earth. They took the land of Israel how? As Jews, Jewish people. They took America as what? Christians. They said we're the people of God in both areas, and the Lord is with us.
 
 
-**[Ezekiel 35:15](/bible/ezekiel/35#v15)**  *[[2:31:23](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9083s)]*
+**[Ezekiel 35:15](/bible/ezekiel/35#v15)**  *[[2:31:42](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9102s)]*
 
 > <sup>[15](/bible/ezekiel/35#v15)</sup> As thou didst rejoice at the inheritance of the house of Israel, because it was desolate, so will I do unto thee: thou shalt be desolate, O mount Seir, and all Idumea, even all of it: and they shall know that I am the Lord.
 
 - O mount Seir, and all Idumea, even all of it: Idumea, Bible meaning red, or Edom. That's the God's talking about.
 
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[2:32:10](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9130s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[2:32:39](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9159s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
 - Which have appointed my land into their possession: Not only did they possess the land during the time of Babylon, they did during the time of Rome, and during the time in 1948 to this day.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:35:02](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9302s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:35:03](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9303s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -625,14 +625,14 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - And I know the blasphemy of them which say they are Jews, and are not: The genealogy: these are all converts. All these people lived during the time when John wrote this thing.
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[2:36:43](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9403s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[2:37:16](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9436s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
 - Which deceiveth the whole world: This race, this people, the Bible tells us, has deceived the whole world. Guess what that includes? CNN, BBC, NBC, ABC, all of them.
 
 
-**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:37:36](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9456s)]*
+**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:38:24](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9504s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -649,7 +649,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - And the dragon was wroth with the woman, and went to make war: Make war. We ain't got to that point yet. We have not entered that yet. But 17 is coming.
 
 
-**[Wisdom of Solomon 2:10-16](/bible/wisdom-of-solomon/2#v10)**  *[[2:41:10](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9670s)]*
+**[Wisdom of Solomon 2:10-16](/bible/wisdom-of-solomon/2#v10)**  *[[2:41:25](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9685s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/2#v10)</sup> Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient gray hairs of the aged.
 
@@ -696,14 +696,14 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - And maketh his boast that God is his father: Yes, we do boast, and God is our father, and not yours.
 
 
-**[Wisdom of Solomon 2:20](/bible/wisdom-of-solomon/2#v20)**  *[[2:45:09](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9909s)]*
+**[Wisdom of Solomon 2:20](/bible/wisdom-of-solomon/2#v20)**  *[[2:45:12](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9912s)]*
 
 > <sup>[20](/bible/wisdom-of-solomon/2#v20)</sup> Let us condemn him with a shameful death: for by his own saying he shall be respected.
 
 - Let us condemn him with a shameful death: This is the war. This is the hands-on war. They ain't gonna be talking to us no more. They're gonna lay hands on men and women. I hope you'll understand what you're in for, what you signed up for.
 
 
-*[[2:45:53](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9953s)]* **Not ready yet** — There's a sister in South Carolina. She fell on hard times with her rent. She decided to marry a pork-chop-eating, white-Jesus-worshiping preacher. He telling her she can only worship white Jesus. If you will betray the Son of God for a dollar, what will you do to save your life? The physical war, of them laying hands on us, the Lord's holding it back now for many of us to build our spirits up. You ain't ready yet.
+*[[2:46:14](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=9974s)]* **Not ready yet** — There's a sister in South Carolina. She fell on hard times with her rent. She decided to marry a pork-chop-eating, white-Jesus-worshiping preacher. He telling her she can only worship white Jesus. If you will betray the Son of God for a dollar, what will you do to save your life? The physical war, of them laying hands on us, the Lord's holding it back now for many of us to build our spirits up. You ain't ready yet.
 
 **[Matthew 10:33](/bible/matthew/10#v33)**  *[[2:48:38](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10118s)]*
 
@@ -712,7 +712,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - But whosoever shall deny me before men, him will I also deny before my Father which is in heaven: Christ said if you won't confess him, he won't confess you either. That's why I says we ain't ready yet. These classes are meant to build you up. You men: study, pray, apply. You women: study, pray, apply. Because if it happens today, you'll be kissing the dirt from the white man's feet, and you'll be cast into the Lake of Fire.
 
 
-**[Matthew 16:24-25](/bible/matthew/16#v24)**  *[[2:52:03](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10323s)]*
+**[Matthew 16:24-25](/bible/matthew/16#v24)**  *[[2:52:25](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10345s)]*
 
 > <sup>[24](/bible/matthew/16#v24)</sup> Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.
 
@@ -725,13 +725,13 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - And whosoever will lose his life for my sake shall find it: Meaning eternal life, the Kingdom of Heaven on Earth.
 
 
-*[[2:53:35](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10415s)]* **Khazaria today** — Look what Khazaria is: Ukraine. Ukraine and Russia, all of that is Khazaria. You see how America backs them? Because they're all in it together. Germany wore that cross. That's the German Cross. These are your old Nazis.
+*[[2:54:51](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10491s)]* **Khazaria today** — Look what Khazaria is: Ukraine. Ukraine and Russia, all of that is Khazaria. You see how America backs them? Because they're all in it together. Germany wore that cross. That's the German Cross. These are your old Nazis.
 
-*[[2:59:00](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10740s)]* **In The News: A TikTok video** — Do y'all see what he did? He smacked him and made him take a banana, calling him what? A monkey. That's what he's doing.
+*[[2:59:40](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10780s)]* **In The News: A TikTok video** — Do y'all see what he did? He smacked him and made him take a banana, calling him what? A monkey. That's what he's doing.
 
 *[[3:00:07](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=10807s)]* **In The News: A news report on foreign students at Ukraine's border: "Augustine's university lectures for medicine were due to start properly in March, aspirations derailed for now by war."** — Well, you understand, these are students in school to become doctors.
 
-**[Job 5:11-12](/bible/job/5#v11)**  *[[3:07:14](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11234s)]*
+**[Job 5:11-12](/bible/job/5#v11)**  *[[3:07:40](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11260s)]*
 
 > <sup>[11](/bible/job/5#v11)</sup> To set up on high those that be low; that those which mourn may be exalted to safety.
 
@@ -742,7 +742,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - So that their hands cannot perform their enterprise: So the Lord said he's going to disappoint them. They're not going to finish what they're attempting to do to our people.
 
 
-**[Job 5:15-16](/bible/job/5#v15)**  *[[3:09:58](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11398s)]*
+**[Job 5:15-16](/bible/job/5#v15)**  *[[3:10:47](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11447s)]*
 
 > <sup>[15](/bible/job/5#v15)</sup> But he saveth the poor from the sword, from their mouth, and from the hand of the mighty.
 
@@ -757,28 +757,28 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - And iniquity stoppeth her mouth: And iniquity shall shut the hell up.
 
 
-**[Romans 5:3](/bible/romans/5#v3)**  *[[3:11:28](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11488s)]*
+**[Romans 5:3](/bible/romans/5#v3)**  *[[3:11:32](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11492s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
 - Knowing that tribulation worketh patience: So when we go through hardships, hard times, that ain't the Lord hating us. That's the Lord trying to build us into the perfect man of Israel, the perfect woman of Israel.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[3:11:28](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11488s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[3:12:08](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11528s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
 - For gold is tried in the fire, and acceptable men in the furnace of adversity: We must go through adversity to be built, to prepare ourselves, our souls, our minds for what is to come.
 
 
-**[Job 5:17](/bible/job/5#v17)**  *[[3:12:21](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11541s)]*
+**[Job 5:17](/bible/job/5#v17)**  *[[3:12:44](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11564s)]*
 
 > <sup>[17](/bible/job/5#v17)</sup> Behold, happy is the man whom God correcteth: therefore despise not thou the chastening of the Almighty:
 
 - Behold, happy is the man whom God correcteth: God corrects us for a reason. The correction has a purpose behind it. My wife left me. My husband left me. Oh my God, I'm sick. The Lord's trying to build you into something. He's trying to make a new creature out of you. That only comes through tribulation. That only comes through trials.
 
 
-**[Job 5:19-21](/bible/job/5#v19)**  *[[3:13:16](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11596s)]*
+**[Job 5:19-21](/bible/job/5#v19)**  *[[3:13:24](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11604s)]*
 
 > <sup>[19](/bible/job/5#v19)</sup> He shall deliver thee in six troubles: yea, in seven there shall no evil touch thee.
 
@@ -801,7 +801,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - Neither shalt thou be afraid of destruction when it cometh: When destruction comes, brothers and sisters, when we see the missiles come.
 
 
-**[Job 5:24](/bible/job/5#v24)**  *[[3:16:36](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11796s)]*
+**[Job 5:24](/bible/job/5#v24)**  *[[3:16:24](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=11784s)]*
 
 > <sup>[24](/bible/job/5#v24)</sup> And thou shalt know that thy tabernacle shall be in peace; and thou shalt visit thy habitation, and shalt not sin.
 
@@ -833,7 +833,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - It shall go ill with him that is left in his tabernacle: Anybody left here in America, it's going to go ill with him.
 
 
-**[Jeremiah 49:7-8](/bible/jeremiah/49#v7)**  *[[3:20:43](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12043s)]*
+**[Jeremiah 49:7-8](/bible/jeremiah/49#v7)**  *[[3:21:32](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12092s)]*
 
 > <sup>[7](/bible/jeremiah/49#v7)</sup> Concerning Edom, thus saith the Lord of hosts; Is wisdom no more in Teman? is counsel perished from the prudent? is their wisdom vanished?
 
@@ -852,21 +852,21 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - For I will bring the calamity of Esau upon him: I'm gonna bring Esau's calamity on you, you Arabs.
 
 
-**[Jeremiah 49:16](/bible/jeremiah/49#v16)**  *[[3:24:58](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12298s)]*
+**[Jeremiah 49:16](/bible/jeremiah/49#v16)**  *[[3:25:04](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12304s)]*
 
 > <sup>[16](/bible/jeremiah/49#v16)</sup> Thy terribleness hath deceived thee, and the pride of thine heart, O thou that dwellest in the clefts of the rock, that holdest the height of the hill: though thou shouldest make thy nest as high as the eagle, I will bring thee down from thence, saith the Lord.
 
 - Though thou shouldest make thy nest as high as the eagle: They landed on the moon and said the eagle has landed. So we're talking about America right here.
 
 
-**[Jeremiah 49:20](/bible/jeremiah/49#v20)**  *[[3:27:31](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12451s)]*
+**[Jeremiah 49:20](/bible/jeremiah/49#v20)**  *[[3:27:16](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12436s)]*
 
 > <sup>[20](/bible/jeremiah/49#v20)</sup> Therefore hear the counsel of the Lord, that he hath taken against Edom; and his purposes, that he hath purposed against the inhabitants of Teman: Surely the least of the flock shall draw them out: surely he shall make their habitations desolate with them.
 
 - Surely the least of the flock shall draw them out: That's the Israelis, modern-day Israel. So when Israel goes to war, it's going to draw America into the war.
 
 
-**[Obadiah 1:7-8](/bible/obadiah/1#v7)**  *[[3:28:27](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12507s)]*
+**[Obadiah 1:7-8](/bible/obadiah/1#v7)**  *[[3:28:40](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12520s)]*
 
 > <sup>[7](/bible/obadiah/1#v7)</sup> All the men of thy confederacy have brought thee even to the border: the men that were at peace with thee have deceived thee, and prevailed against thee; they that eat thy bread have laid a wound under thee: there is none understanding in him.
 
@@ -879,21 +879,21 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - Even destroy the wise men out of Edom: Their wise men are their scientists, their astrologists, things of that nature. Those same scientists and their kids that came here to make America great, the Lord said I'm gonna destroy your wise men.
 
 
-**[Revelation 17:16](/bible/revelation/17#v16)**  *[[3:30:14](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12614s)]*
+**[Revelation 17:16](/bible/revelation/17#v16)**  *[[3:30:51](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12651s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 
 - And shall make her desolate and naked, and shall eat her flesh, and burn her with fire: America is the. They're gonna burn America with fire.
 
 
-**[Revelation 6:15](/bible/revelation/6#v15)**  *[[3:32:40](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12760s)]*
+**[Revelation 6:15](/bible/revelation/6#v15)**  *[[3:33:02](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12782s)]*
 
 > <sup>[15](/bible/revelation/6#v15)</sup> And the kings of the earth, and the great men, and the rich men, and the chief captains, and the mighty men, and every bondman, and every free man, hid themselves in the dens and in the rocks of the mountains;
 
 - Hid themselves in the dens and in the rocks of the mountains: This is what they're going to hide in.
 
 
-**[Zephaniah 2:1-3](/bible/zephaniah/2#v1)**  *[[3:33:32](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12812s)]*
+**[Zephaniah 2:1-3](/bible/zephaniah/2#v1)**  *[[3:34:15](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12855s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -910,7 +910,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 - It may be ye shall be hid in the day of the Lord's anger: I want to be hid in the day of the Lord's anger, because when the day of the Lord's anger comes, there's gonna be a mighty destruction.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[3:35:03](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12903s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[3:35:39](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12939s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -919,7 +919,7 @@ Reading from Newspapers, 1948  *[[2:21:21](https://www.youtube.com/watch?v=bNTEO
 
 ## In Closing
 
-*[[3:35:49](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12949s)]* So now, 12 tribes: never give up, never give up. And with that we say shalom.
+*[[3:35:58](https://www.youtube.com/watch?v=bNTEOl-K0MI&t=12958s)]* So now, 12 tribes: never give up, never give up. And with that we say shalom.
 
 ---
 

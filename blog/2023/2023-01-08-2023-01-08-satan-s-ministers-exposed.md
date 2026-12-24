@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "purpose", "satan", "spa
 
 ## Introduction
 
-*[[8:38](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=518s)]* Shalom Israel. Most High in Christ bless you all. I'm hoping you do have your pen and your notebook. So today we're going to talk about Satan's ministers exposed. Satan's ministers, write that down. Satan's ministers exposed. This is going to be a lesson on history, so pay very close attention.
+*[[9:42](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=582s)]* Shalom Israel. Most High in Christ bless you all. I'm hoping you do have your pen and your notebook. So today we're going to talk about Satan's ministers exposed. Satan's ministers, write that down. Satan's ministers exposed. This is going to be a lesson on history, so pay very close attention.
 
 ## Scriptures Opened
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[16:10](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=970s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[16:16](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=976s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "purpose", "satan", "spa
 - even wood and stone: So during the sub-Saharan slave trade, that was the Arab captivities, wherein they scattered us from Saudi Arabia, Afghanistan, Iran, Iraq, India and Pakistan, so forth, and so in many other places where we worshiped Allah. That's how many of our people became Islamic. After that you had the transatlantic slave trade, when we learned to worship a white Jesus, European Jesus from Rome, and it had us worship the wooden cross, things of that nature.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[18:45](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1125s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[18:51](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1131s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "purpose", "satan", "spa
 - no man shall buy you: No man shall save you. That's what buy means.
 
 
-**[Matthew 1:17](/bible/matthew/1#v17)**  *[[19:39](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1179s)]*
+**[Matthew 1:17](/bible/matthew/1#v17)**  *[[20:12](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1212s)]*
 
 > <sup>[17](/bible/matthew/1#v17)</sup> So all the generations from Abraham to David are fourteen generations; and from David until the carrying away into Babylon are fourteen generations; and from the carrying away into Babylon unto Christ are fourteen generations.
 
@@ -52,21 +52,21 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "purpose", "satan", "spa
 - from the carrying away into Babylon unto Christ: From Babylon you had Persian Medes, Greek and then Rome. Christ was born during a time of Rome.
 
 
-**[Esther 1:1](/bible/esther/1#v1)**  *[[21:17](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1277s)]*
+**[Esther 1:1](/bible/esther/1#v1)**  *[[21:31](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1291s)]*
 
 > <sup>[1](/bible/esther/1#v1)</sup> Now it came to pass in the days of Ahasuerus, (this is Ahasuerus which reigned, from India even unto Ethiopia, over an hundred and seven and twenty provinces:)
 
 - from India even unto Ethiopia: So during this time, that's where Israel was scattered. There were Israelites scattered from India unto Ethiopia.
 
 
-**[1 Maccabees 3:41](/bible/1-maccabees/3#v41)**  *[[21:17](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1277s)]*
+**[1 Maccabees 3:41](/bible/1-maccabees/3#v41)**  *[[22:01](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1321s)]*
 
 > <sup>[41](/bible/1-maccabees/3#v41)</sup> And the merchants of the country, hearing the fame of them, took silver and gold very much, with servants, and came into the camp to buy the children of Israel for slaves: a power also of Syria and of the land of the Philistines joined themselves unto them.
 
 - to buy the children of Israel for slaves: All nations was buying us as slaves during the time of the Greek captivity.
 
 
-**[Luke 21:20-24](/bible/luke/21#v20)**  *[[22:18](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1338s)]*
+**[Luke 21:20-24](/bible/luke/21#v20)**  *[[23:01](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1381s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -89,21 +89,21 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "purpose", "satan", "spa
 - Jerusalem shall be trodden down of the Gentiles: So now we know who's in Jerusalem today.
 
 
-**[Matthew 2:13](/bible/matthew/2#v13)**  *[[24:50](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1490s)]*
+**[Matthew 2:13](/bible/matthew/2#v13)**  *[[25:15](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1515s)]*
 
 > <sup>[13](/bible/matthew/2#v13)</sup> And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him.
 
 - flee into Egypt: Into Africa. So at that time, this was just predated the Suez Canal, which is built in the late 1800s. Prior to that you could walk from Israel into Egypt. It's one land mass.
 
 
-**[Psalms 106:35](/bible/psalms/106#v35)**  *[[25:39](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1539s)]*
+**[Psalms 106:35](/bible/psalms/106#v35)**  *[[26:11](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1571s)]*
 
 > <sup>[35](/bible/psalms/106#v35)</sup> But were mingled among the heathen, and learned their works.
 
 - mingled among the heathen: So notice what it says about the Israelites. It says we were mingled among the heathen and learned their work.
 
 
-*[[27:24](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1644s)]* **The map of Jewish communities in Africa** — You had a large remnant of Ephraim that fled. That's why in John 4 you read about the Ephraimites in Samaria. So a large remnant of them that did not get captured fled into Africa. You see the evidence right there. Now understand, in the Dahomey Empire you did have Israelites. Remember, we just read we mingled among them and learned their work, so there's a lot of intermarrying in there. So be careful when y'all are teaching. Don't make it seem like all of the Dahomey were Hamites. That's not true. Some of them were Israelites.
+*[[27:29](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=1649s)]* **The map of Jewish communities in Africa** — You had a large remnant of Ephraim that fled. That's why in John 4 you read about the Ephraimites in Samaria. So a large remnant of them that did not get captured fled into Africa. You see the evidence right there. Now understand, in the Dahomey Empire you did have Israelites. Remember, we just read we mingled among them and learned their work, so there's a lot of intermarrying in there. So be careful when y'all are teaching. Don't make it seem like all of the Dahomey were Hamites. That's not true. Some of them were Israelites.
 
 <div class="reading">
 
@@ -118,7 +118,7 @@ Reading from On-screen text on the word ruddy  *[[31:50](https://www.youtube.com
 
 <div class="reading">
 
-Reading from The Spanish and Portuguese Jews (on-screen book)  *[[33:39](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2019s)]*
+Reading from The Spanish and Portuguese Jews (on-screen book)  *[[34:01](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2041s)]*
 
 > was sent into Spain at the time of the Babylonian captivity
 
@@ -127,7 +127,7 @@ Reading from The Spanish and Portuguese Jews (on-screen book)  *[[33:39](https:/
 </div>
 
 
-**[Romans 15:24](/bible/romans/15#v24)**  *[[33:39](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2019s)]*
+**[Romans 15:24](/bible/romans/15#v24)**  *[[34:26](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2066s)]*
 
 > <sup>[24](/bible/romans/15#v24)</sup> Whensoever I take my journey into Spain, I will come to you: for I trust to see you in my journey, and to be brought on my way thitherward by you, if first I be somewhat filled with your company.
 
@@ -136,7 +136,7 @@ Reading from The Spanish and Portuguese Jews (on-screen book)  *[[33:39](https:/
 
 <div class="reading">
 
-Reading from The Spanish and Portuguese Jews (continued)  *[[35:24](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2124s)]*
+Reading from The Spanish and Portuguese Jews (continued)  *[[35:49](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2149s)]*
 
 > In Portugal the name of a Jew is a term of such high reproach
 >
@@ -147,7 +147,7 @@ Reading from The Spanish and Portuguese Jews (continued)  *[[35:24](https://www.
 </div>
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[36:13](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2173s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[36:31](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2191s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -156,7 +156,7 @@ Reading from The Spanish and Portuguese Jews (continued)  *[[35:24](https://www.
 
 <div class="reading">
 
-Reading from *Critical Review, or Annals of Literature*  *[[37:02](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2222s)]*
+Reading from *Critical Review, or Annals of Literature*  *[[38:08](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2288s)]*
 
 > it forced them also to extend themselves on the coasts, and to settle colonies in Congo, Angola, and other places
 
@@ -177,11 +177,11 @@ Reading from *Critical Review, or Annals of Literature*  *[[37:02](https://www.y
 </div>
 
 
-*[[41:25](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2485s)]* Many black historians don't call it the transatlantic slave trade. They call it the they call it the transatlantic slave war, 'cause think about it: nobody could just walk up to you and put a shackle on your neck. It was war. They've made an agreement, a pact with the Hamites to round us up. They didn't call us Israelites. They call us Bantus.
+*[[42:11](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2531s)]* Many black historians don't call it the transatlantic slave trade. They call it the they call it the transatlantic slave war, 'cause think about it: nobody could just walk up to you and put a shackle on your neck. It was war. They've made an agreement, a pact with the Hamites to round us up. They didn't call us Israelites. They call us Bantus.
 
 <div class="reading">
 
-Reading from Wikipedia, "Dum Diversas"  *[[42:58](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2578s)]*
+Reading from Wikipedia, "Dum Diversas"  *[[43:17](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2597s)]*
 
 > It authorized Alfonso V of Portugal to conquer Saracens and pagans and consign them to "perpetual servitude".
 
@@ -194,7 +194,7 @@ Reading from Wikipedia, "Dum Diversas"  *[[42:58](https://www.youtube.com/watch?
 </div>
 
 
-**[Isaiah 10:1-2](/bible/isaiah/10#v1)**  *[[46:41](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2801s)]*
+**[Isaiah 10:1-2](/bible/isaiah/10#v1)**  *[[46:55](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2815s)]*
 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
@@ -207,7 +207,7 @@ Reading from Wikipedia, "Dum Diversas"  *[[42:58](https://www.youtube.com/watch?
 - take away the right from the poor of my people: So all these decrees was against God's people, the Israelites. Us.
 
 
-**[Isaiah 10:5-7](/bible/isaiah/10#v5)**  *[[48:16](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2896s)]*
+**[Isaiah 10:5-7](/bible/isaiah/10#v5)**  *[[48:28](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2908s)]*
 
 > <sup>[5](/bible/isaiah/10#v5)</sup> O Assyrian, the rod of mine anger, and the staff in their hand is mine indignation.
 
@@ -220,7 +220,7 @@ Reading from Wikipedia, "Dum Diversas"  *[[42:58](https://www.youtube.com/watch?
 - cut off nations not a few: That's how America thinks: cut off nations and destroy, not just a few nations either.
 
 
-**[2 Corinthians 11:14-15](/bible/2-corinthians/11#v14)**  *[[49:00](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2940s)]*
+**[2 Corinthians 11:14-15](/bible/2-corinthians/11#v14)**  *[[49:31](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=2971s)]*
 
 > <sup>[14](/bible/2-corinthians/11#v14)</sup> And no marvel; for Satan himself is transformed into an angel of light.
 
@@ -231,7 +231,7 @@ Reading from Wikipedia, "Dum Diversas"  *[[42:58](https://www.youtube.com/watch?
 - if his ministers also be transformed: It's no wonder if even his ministers are transformed into what? As the ministers of righteousness. So now we want to go into their ministers. Who are their ministers?
 
 
-**[Deuteronomy 28:33-34](/bible/deuteronomy/28#v33)**  *[[50:35](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3035s)]*
+**[Deuteronomy 28:33-34](/bible/deuteronomy/28#v33)**  *[[50:50](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3050s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
@@ -249,11 +249,11 @@ Reading from Wikipedia, "Dum Diversas"  *[[42:58](https://www.youtube.com/watch?
 - Surely oppression maketh a wise man mad: Only if you're wise will you be angry. Like when we go throughout the continent of Africa, the people ain't mad. They're not mad until they learn the scriptures. That's when they can clearly see the injustice that's being done.
 
 
-*[[52:14](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3134s)]* **King Leopold II** — Here is one of Satan's ministers: King Leopold II. This is a father whose daughter had her hands and foot cut off, because she did not bring back enough rubber to the colonizers. Now notice, these are not grown people. These are kids. These are unrighteous decrees that Belgium had set forth. And this is what Christianity never talks about. Your churches never talk about. Let's just sweep it under the rug and make believe it never happened.
+*[[52:11](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3131s)]* **King Leopold II** — Here is one of Satan's ministers: King Leopold II. This is a father whose daughter had her hands and foot cut off, because she did not bring back enough rubber to the colonizers. Now notice, these are not grown people. These are kids. These are unrighteous decrees that Belgium had set forth. And this is what Christianity never talks about. Your churches never talk about. Let's just sweep it under the rug and make believe it never happened.
 
 <div class="reading">
 
-Reading from Letter from King Leopold II of Belgium to Colonial Missionaries, 1883  *[[54:56](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3296s)]*
+Reading from Letter from King Leopold II of Belgium to Colonial Missionaries, 1883  *[[55:13](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3313s)]*
 
 > Your principal objective and our mission in the Congo is never to teach the to know God.
 
@@ -264,7 +264,7 @@ Reading from Letter from King Leopold II of Belgium to Colonial Missionaries, 18
 </div>
 
 
-**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[55:50](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3350s)]*
+**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[56:04](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3364s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 
@@ -275,14 +275,14 @@ Reading from Letter from King Leopold II of Belgium to Colonial Missionaries, 18
 - would pervert the gospel of Christ: Who is perverting the gospel of Christ? It's this white man.
 
 
-**[Romans 2:14](/bible/romans/2#v14)**  *[[56:40](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3400s)]*
+**[Romans 2:14](/bible/romans/2#v14)**  *[[57:11](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3431s)]*
 
 > <sup>[14](/bible/romans/2#v14)</sup> For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves:
 
 - are a law unto themselves: They were Israelites Paul encountered that were not under the law of Moses, but they knew not to lie. They knew that adultery was wrong. They knew that to kill was wrong.
 
 
-**[Acts 28:4](/bible/acts/28#v4)**  *[[58:17](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3497s)]*
+**[Acts 28:4](/bible/acts/28#v4)**  *[[58:39](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3519s)]*
 
 > <sup>[4](/bible/acts/28#v4)</sup> And when the barbarians saw the venomous beast hang on his hand, they said among themselves, No doubt this man is a murderer, whom, though he hath escaped the sea, yet vengeance suffereth not to live.
 
@@ -291,7 +291,7 @@ Reading from Letter from King Leopold II of Belgium to Colonial Missionaries, 18
 
 <div class="reading">
 
-Reading from Letter from King Leopold II (continued)  *[[58:58](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3538s)]*
+Reading from Letter from King Leopold II (continued)  *[[59:19](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3559s)]*
 
 > Your essential role is to facilitate the task of administrators and industrials, which means you will go to interpret the gospel in the way it will be the best to protect your interests in that part of the world.
 
@@ -304,14 +304,14 @@ Reading from Letter from King Leopold II (continued)  *[[58:58](https://www.yout
 </div>
 
 
-**[Luke 6:20](/bible/luke/6#v20)**  *[[1:00:32](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3632s)]*
+**[Luke 6:20](/bible/luke/6#v20)**  *[[1:01:09](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3669s)]*
 
 > <sup>[20](/bible/luke/6#v20)</sup> And he lifted up his eyes on his disciples, and said, Blessed be ye poor: for yours is the kingdom of God.
 
 - Blessed be ye poor: Let them think it's good to be poor. Poor in spirit, by the way, meaning what? You lost your heritage and culture, but guess what, you're gonna get the kingdom.
 
 
-**[Matthew 19:23](/bible/matthew/19#v23)**  *[[1:01:18](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3678s)]*
+**[Matthew 19:23](/bible/matthew/19#v23)**  *[[1:01:47](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3707s)]*
 
 > <sup>[23](/bible/matthew/19#v23)</sup> Then said Jesus unto his disciples, Verily I say unto you, That a rich man shall hardly enter into the kingdom of heaven.
 
@@ -320,7 +320,7 @@ Reading from Letter from King Leopold II (continued)  *[[58:58](https://www.yout
 
 <div class="reading">
 
-Reading from Letter from King Leopold II (continued)  *[[1:02:53](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3773s)]*
+Reading from Letter from King Leopold II (continued)  *[[1:03:12](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3792s)]*
 
 > Your action will be directed essentially to the younger one
 
@@ -345,7 +345,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:02:53](https://www.yo
 </div>
 
 
-**[Luke 6:21](/bible/luke/6#v21)**  *[[1:05:17](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3917s)]*
+**[Luke 6:21](/bible/luke/6#v21)**  *[[1:05:49](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3949s)]*
 
 > <sup>[21](/bible/luke/6#v21)</sup> Blessed are ye that hunger now: for ye shall be filled. Blessed are ye that weep now: for ye shall laugh.
 
@@ -354,7 +354,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:02:53](https://www.yo
 
 <div class="reading">
 
-Reading from Letter from King Leopold II (continued)  *[[1:06:05](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3965s)]*
+Reading from Letter from King Leopold II (continued)  *[[1:06:18](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=3978s)]*
 
 > Convert always the blacks by using the whip.
 
@@ -371,7 +371,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:06:05](https://www.yo
 </div>
 
 
-**[Malachi 3:10](/bible/malachi/3#v10)**  *[[1:07:38](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4058s)]*
+**[Malachi 3:10](/bible/malachi/3#v10)**  *[[1:08:08](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4088s)]*
 
 > <sup>[10](/bible/malachi/3#v10)</sup> Bring ye all the tithes into the storehouse, that there may be meat in mine house, and prove me now herewith, saith the Lord of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it.
 
@@ -380,7 +380,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:06:05](https://www.yo
 - that there may be meat in mine house: Talking about food. That's crops.
 
 
-**[Deuteronomy 14:24-28](/bible/deuteronomy/14#v24)**  *[[1:09:15](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4155s)]*
+**[Deuteronomy 14:24-28](/bible/deuteronomy/14#v24)**  *[[1:09:27](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4167s)]*
 
 > <sup>[24](/bible/deuteronomy/14#v24)</sup> And if the way be too long for thee, so that thou art not able to carry it; or if the place be too far from thee, which the Lord thy God shall choose to set his name there, when the Lord thy God hath blessed thee:
 
@@ -401,7 +401,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:06:05](https://www.yo
 - At the end of three years: Tithing was at the end of every three years. What is this every Sunday garbage they do? It ain't biblical.
 
 
-**[James 5:16](/bible/james/5#v16)**  *[[1:11:30](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4290s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[1:12:00](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4320s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -410,7 +410,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:06:05](https://www.yo
 
 <div class="reading">
 
-Reading from Letter from King Leopold II (continued)  *[[1:12:23](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4343s)]*
+Reading from Letter from King Leopold II (continued)  *[[1:12:55](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4375s)]*
 
 > Institute a confessional system, which allows you to be good detectives denouncing any black that has a different consciousness contrary to that of the decision maker.
 
@@ -423,7 +423,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:12:23](https://www.yo
 </div>
 
 
-**[2 Maccabees 4:15](/bible/2-maccabees/4#v15)**  *[[1:16:24](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4584s)]*
+**[2 Maccabees 4:15](/bible/2-maccabees/4#v15)**  *[[1:16:28](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4588s)]*
 
 > <sup>[15](/bible/2-maccabees/4#v15)</sup> Not setting by the honours of their fathers, but liking the glory of the Grecians best of all.
 
@@ -432,7 +432,7 @@ Reading from Letter from King Leopold II (continued)  *[[1:12:23](https://www.yo
 
 <div class="reading">
 
-Reading from A commentary on King Leopold's letter  *[[1:18:08](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4688s)]*
+Reading from A commentary on King Leopold's letter  *[[1:18:22](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4702s)]*
 
 > that all missionaries carried out and still carry out that mandate
 
@@ -447,7 +447,7 @@ Reading from A commentary on King Leopold's letter  *[[1:18:08](https://www.yout
 
 <div class="reading">
 
-Reading from BBC World Service, *The Story of Africa*: King Alfonso I  *[[1:20:49](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4849s)]*
+Reading from BBC World Service, *The Story of Africa*: King Alfonso I  *[[1:21:19](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=4879s)]*
 
 > When Alfonso became king in 1506 he set out to learn everything there was to learn about the Portuguese ruling class, court etiquette, the laws of the country and the Catholic church.
 
@@ -462,16 +462,16 @@ Reading from BBC World Service, *The Story of Africa*: King Alfonso I  *[[1:20:4
 
 *[[1:23:21](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5001s)]* **In The News: A video on King Alfonso and the slave trade: "Africans were fully involved in the slave trade and even aided it in many ways, but we can't take away the fact that the Europeans provided the incentives that made this activity thrive."** — It says Africans were complicit in it, but the Europeans did what? They gave them the incentive to do it. That's Psalms 83.
 
-*[[1:25:43](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5143s)]* **In The News: The video: "Despite the vast consequences of the transatlantic slave trade, there have been worldwide apologies from different nations."** — We don't care about your apologies. To hell with your apologies.
+*[[1:25:45](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5145s)]* **In The News: The video: "Despite the vast consequences of the transatlantic slave trade, there have been worldwide apologies from different nations."** — We don't care about your apologies. To hell with your apologies.
 
-**[Mark 13:12](/bible/mark/13#v12)**  *[[1:26:28](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5188s)]*
+**[Mark 13:12](/bible/mark/13#v12)**  *[[1:26:36](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5196s)]*
 
 > <sup>[12](/bible/mark/13#v12)</sup> Now the brother shall betray the brother to death, and the father the son; and children shall rise up against their parents, and shall cause them to be put to death.
 
 
 <div class="reading">
 
-Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5234s)]*
+Reading from A commentary on King Leopold's letter (continued)  *[[1:27:19](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5239s)]*
 
 > such as Alfonso the First of the Bakongo in the 15th century, probably did not discern the purpose of the brand of Christianity that was supplied to them
 
@@ -492,9 +492,9 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 </div>
 
 
-*[[1:34:29](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5669s)]* **The pastors and the missionaries** — Now these are the pastors who are the most effective preachers for white supremacy: TD Jakes, Creflo Dollar, Jamal Bryant, Tony Evans, Sharpton. This is them teaching them to read but not to reason. This is all throughout Africa. Rome sent these bastards everywhere. Belgium sent their bastards everywhere.
+*[[1:34:43](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=5683s)]* **The pastors and the missionaries** — Now these are the pastors who are the most effective preachers for white supremacy: TD Jakes, Creflo Dollar, Jamal Bryant, Tony Evans, Sharpton. This is them teaching them to read but not to reason. This is all throughout Africa. Rome sent these bastards everywhere. Belgium sent their bastards everywhere.
 
-**[Daniel 11:37-39](/bible/daniel/11#v37)**  *[[1:46:28](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6388s)]*
+**[Daniel 11:37-39](/bible/daniel/11#v37)**  *[[1:47:05](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6425s)]*
 
 > <sup>[37](/bible/daniel/11#v37)</sup> Neither shall he regard the God of his fathers, nor the desire of women, nor regard any god: for he shall magnify himself above all.
 
@@ -515,7 +515,7 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 - divide the land for gain: That's the Belgian conference, the Scramble for Africa. That's what they all get rich from, then to now. All prophetic in the Bible.
 
 
-**[Micah 2:1-3](/bible/micah/2#v1)**  *[[1:48:59](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6539s)]*
+**[Micah 2:1-3](/bible/micah/2#v1)**  *[[1:49:09](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6549s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -534,14 +534,14 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 - ye shall not remove your necks: We try to remove our necks from under this white man, and we can't do it without the Lord helping us.
 
 
-**[Lamentations 3:24](/bible/lamentations/3#v24)**  *[[1:50:25](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6625s)]*
+**[Lamentations 3:24](/bible/lamentations/3#v24)**  *[[1:50:38](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6638s)]*
 
 > <sup>[24](/bible/lamentations/3#v24)</sup> The Lord is my portion, saith my soul; therefore will I hope in him.
 
 - The Lord is my portion: He's the only one that can remove these curses from off of us. You can't pick up a gun or a bazooka. That ain't gonna do nothing, because when you run out of bullets, you finished.
 
 
-**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:51:20](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6680s)]*
+**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:51:17](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6677s)]*
 
 > <sup>[10](/bible/isaiah/56#v10)</sup> His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber.
 
@@ -554,7 +554,7 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 - greedy dogs: That's why every Sunday, ten, tithes.
 
 
-**[Micah 3:11](/bible/micah/3#v11)**  *[[1:52:04](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6724s)]*
+**[Micah 3:11](/bible/micah/3#v11)**  *[[1:52:40](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6760s)]*
 
 > <sup>[11](/bible/micah/3#v11)</sup> The heads thereof judge for reward, and the priests thereof teach for hire, and the prophets thereof divine for money: yet will they lean upon the Lord, and say, Is not the Lord among us? none evil can come upon us.
 
@@ -565,7 +565,7 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 - none evil can come upon us: They say, you see all this money we got? That proves God is with us.
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[1:53:44](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6824s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[1:54:29](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6869s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -574,7 +574,7 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 - fail with longing for them: What happened to the parents? They stayed back there in Africa, and guess what, they had kids.
 
 
-**[Ezekiel 37:7-8](/bible/ezekiel/37#v7)**  *[[1:55:29](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6929s)]*
+**[Ezekiel 37:7-8](/bible/ezekiel/37#v7)**  *[[1:56:02](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=6962s)]*
 
 > <sup>[7](/bible/ezekiel/37#v7)</sup> So I prophesied as I was commanded: and as I prophesied, there was a noise, and behold a shaking, and the bones came together, bone to his bone.
 
@@ -595,9 +595,9 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 - there was no breath in them: The wisdom of God was not in them, which means what? The Commandments of God was not in them. They didn't know that they were Israel, that need to keep the Commandments. So there's an example here in America: you had the Black Panther Party. They came together nationally as black people.
 
 
-*[[1:59:43](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7183s)]* **African leaders** — That's Patrice Lumumba. He was assassinated in 1961 by Belgium. Thomas Sankara. He was assassinated in 1987. They paid his best friend, his best friend from childhood, to murder him. Steve Biko. He was assassinated in prison in 1977. I didn't put Nelson Mandela up there because when he got in prison they broke him, and he came out a totally different man. Kwame Nkrumah. He was trying to unite all Africa, and kick all white folks out. He said, I'm gonna throw all these Europeans out the country. And what they did, they had him exiled in Guinea.
+*[[1:59:39](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7179s)]* **African leaders** — That's Patrice Lumumba. He was assassinated in 1961 by Belgium. Thomas Sankara. He was assassinated in 1987. They paid his best friend, his best friend from childhood, to murder him. Steve Biko. He was assassinated in prison in 1977. I didn't put Nelson Mandela up there because when he got in prison they broke him, and he came out a totally different man. Kwame Nkrumah. He was trying to unite all Africa, and kick all white folks out. He said, I'm gonna throw all these Europeans out the country. And what they did, they had him exiled in Guinea.
 
-**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[2:03:54](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7434s)]*
+**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[2:04:22](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7462s)]*
 
 > <sup>[17](/bible/deuteronomy/33#v17)</sup> His glory is like the firstling of his bullock, and his horns are like the horns of unicorns: with them he shall push the people together to the ends of the earth: and they are the ten thousands of Ephraim, and they are the thousands of Manasseh.
 
@@ -606,7 +606,7 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 - push the people together to the ends of the earth: So with his horn he shall push the people to the ends of the earth, meaning the West. Joseph's sons would be used to push the people to the ends of the earth, meaning the other side of the earth.
 
 
-**[2 Esdras 13:40-42](/bible/2-esdras/13#v40)**  *[[2:04:38](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7478s)]*
+**[2 Esdras 13:40-42](/bible/2-esdras/13#v40)**  *[[2:05:22](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7522s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 >
@@ -619,9 +619,9 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 > <sup>[42](/bible/2-esdras/13#v42)</sup> That they might there keep their statutes, which they never kept in their own land.
 
 
-*[[2:07:56](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7676s)]* **The map of their route** — When you travel for a long distance, when you run out of supplies, you have to do what? You gotta stop and dock and get supplies. Remember, this is a year's journey, and it's not just a ship with 60 people. These are ships of millions of people. Ships go around South Africa. So they came around and entered the Atlantic Ocean.
+*[[2:08:32](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7712s)]* **The map of their route** — When you travel for a long distance, when you run out of supplies, you have to do what? You gotta stop and dock and get supplies. Remember, this is a year's journey, and it's not just a ship with 60 people. These are ships of millions of people. Ships go around South Africa. So they came around and entered the Atlantic Ocean.
 
-**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[2:10:38](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7838s)]*
+**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[2:11:17](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7877s)]*
 
 > <sup>[20](/bible/deuteronomy/33#v20)</sup> And of Gad he said, Blessed be he that enlargeth Gad: he dwelleth as a lion, and teareth the arm with the crown of the head.
 
@@ -636,7 +636,7 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
     So they will put the war paint on to mimic that of a lion.
 
 
-**[2 Esdras 13:43-45](/bible/2-esdras/13#v43)**  *[[2:13:14](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=7994s)]*
+**[2 Esdras 13:43-45](/bible/2-esdras/13#v43)**  *[[2:14:20](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=8060s)]*
 
 > <sup>[43](/bible/2-esdras/13#v43)</sup> And they entered into Euphrates by the narrow passages of the river.
 
@@ -653,7 +653,7 @@ Reading from A commentary on King Leopold's letter (continued)  *[[1:27:14](http
 
 <div class="reading">
 
-Reading from *The Jewish Encyclopedia*, "Arsareth"  *[[2:19:54](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=8394s)]*
+Reading from *The Jewish Encyclopedia*, "Arsareth"  *[[2:20:41](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=8441s)]*
 
 > Columbus identified America with this land.
 
@@ -662,14 +662,14 @@ Reading from *The Jewish Encyclopedia*, "Arsareth"  *[[2:19:54](https://www.yout
 </div>
 
 
-**[Hosea 11:10](/bible/hosea/11#v10)**  *[[2:20:41](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=8441s)]*
+**[Hosea 11:10](/bible/hosea/11#v10)**  *[[2:21:25](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=8485s)]*
 
 > <sup>[10](/bible/hosea/11#v10)</sup> They shall walk after the Lord: he shall roar like a lion: when he shall roar, then the children shall tremble from the west.
 
 - tremble from the west: How we get to the West, because according to Deuteronomy 33:17, 2 Esdras 13:40 to 45.
 
 
-**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[2:24:15](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=8655s)]*
+**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[2:23:20](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=8600s)]*
 
 > <sup>[6](/bible/habakkuk/1#v6)</sup> For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.
 
@@ -716,13 +716,13 @@ Reading from *The Jewish Encyclopedia*, "Arsareth"  *[[2:19:54](https://www.yout
 - Then shall his mind change: They said, you know what, we can manipulate them with the Bible. We can pervert the scriptures with these priests and missionaries.
 
 
-*[[2:32:07](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9127s)]* That's King Atahualpa being burned. So you're going to accept our Christian religion or we're going to kill you. Christianity is a damnable religion. That's what we're reading in Habakkuk chapter one. The same thing the Babylonians did, the same thing the white man did on this side of the world.
+*[[2:32:45](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9165s)]* That's King Atahualpa being burned. So you're going to accept our Christian religion or we're going to kill you. Christianity is a damnable religion. That's what we're reading in Habakkuk chapter one. The same thing the Babylonians did, the same thing the white man did on this side of the world.
 
-*[[2:34:00](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9240s)]* You can't look at nobody and tell them they're not Israel. Andrew Tate and his brother Tristan are black regardless of their complexion. Their mama white.
+*[[2:34:50](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9290s)]* You can't look at nobody and tell them they're not Israel. Andrew Tate and his brother Tristan are black regardless of their complexion. Their mama white.
 
 <div class="reading">
 
-Reading from BBC News, "Canada: 751 unmarked graves found at residential school"  *[[2:37:04](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9424s)]*
+Reading from BBC News, "Canada: 751 unmarked graves found at residential school"  *[[2:37:28](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9448s)]*
 
 > The Marieval Indian Residential School was operated by the Roman Catholic Church
 
@@ -737,7 +737,7 @@ Reading from BBC News, "Canada: 751 unmarked graves found at residential school"
 
 <div class="reading">
 
-Reading from What did the Spanish conquistadors do (on-screen article)  *[[2:44:09](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9849s)]*
+Reading from What did the Spanish conquistadors do (on-screen article)  *[[2:44:04](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=9844s)]*
 
 > soon enough the Spanish Empire justified their invasions and stealing with evangelization
 
@@ -752,7 +752,7 @@ Reading from What did the Spanish conquistadors do (on-screen article)  *[[2:44:
 
 <div class="reading">
 
-Reading from *The Guardian*: Mayan slave ship  *[[2:55:19](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=10519s)]*
+Reading from *The Guardian*: Mayan slave ship  *[[2:55:54](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=10554s)]*
 
 > Archaeologists in Mexico have identified a ship that carried Mayan people into virtual slavery in the 1850s.
 
@@ -761,7 +761,7 @@ Reading from *The Guardian*: Mayan slave ship  *[[2:55:19](https://www.youtube.c
 </div>
 
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[2:56:59](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=10619s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[2:57:49](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=10669s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
@@ -772,7 +772,7 @@ Reading from *The Guardian*: Mayan slave ship  *[[2:55:19](https://www.youtube.c
 
 <div class="reading">
 
-Reading from The true and bloody story behind the origins of Thanksgiving (on-screen article)  *[[2:59:24](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=10764s)]*
+Reading from The true and bloody story behind the origins of Thanksgiving (on-screen article)  *[[2:59:48](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=10788s)]*
 
 > it is often said that the current American tradition of Thanksgiving dates back to the establishment of the Plymouth Colony
 
@@ -785,7 +785,7 @@ Reading from The true and bloody story behind the origins of Thanksgiving (on-sc
 </div>
 
 
-**[Lamentations 4:18-22](/bible/lamentations/4#v18)**  *[[3:11:56](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=11516s)]*
+**[Lamentations 4:18-22](/bible/lamentations/4#v18)**  *[[3:12:16](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=11536s)]*
 
 > <sup>[18](/bible/lamentations/4#v18)</sup> They hunt our steps, that we cannot go in our streets: our end is near, our days are fulfilled; for our end is come.
 
@@ -810,7 +810,7 @@ Reading from The true and bloody story behind the origins of Thanksgiving (on-sc
 - he will discover thy sins: Now it's gonna be the white man's judgment.
 
 
-**[Lamentations 5:2-10](/bible/lamentations/5#v2)**  *[[3:14:22](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=11662s)]*
+**[Lamentations 5:2-10](/bible/lamentations/5#v2)**  *[[3:14:11](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=11651s)]*
 
 > <sup>[2](/bible/lamentations/5#v2)</sup> Our inheritance is turned to strangers, our houses to aliens.
 
@@ -843,14 +843,14 @@ Reading from The true and bloody story behind the origins of Thanksgiving (on-sc
 - Our skin was black like an oven: They started out that way.
 
 
-**[Lamentations 5:13](/bible/lamentations/5#v13)**  *[[3:19:02](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=11942s)]*
+**[Lamentations 5:13](/bible/lamentations/5#v13)**  *[[3:19:25](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=11965s)]*
 
 > <sup>[13](/bible/lamentations/5#v13)</sup> They took the young men to grind, and the children fell under the wood.
 
 - the children fell under the wood: That's the wood they were forcing us to carry. You Black Hebrew Israelites that keep trying to say that Hispanics or Latins are not a part of the curses: how are you going to argue that?
 
 
-**[Lamentations 5:16-18](/bible/lamentations/5#v16)**  *[[3:21:34](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12094s)]*
+**[Lamentations 5:16-18](/bible/lamentations/5#v16)**  *[[3:22:09](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12129s)]*
 
 > <sup>[16](/bible/lamentations/5#v16)</sup> The crown is fallen from our head: woe unto us, that we have sinned!
 
@@ -863,21 +863,21 @@ Reading from The true and bloody story behind the origins of Thanksgiving (on-sc
 - the foxes walk upon it: It's calling the white man foxes. To call somebody the name of an animal was one of the highest insults. Like when Christ said about Herod, tell that fox.
 
 
-**[Lamentations 5:21](/bible/lamentations/5#v21)**  *[[3:23:03](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12183s)]*
+**[Lamentations 5:21](/bible/lamentations/5#v21)**  *[[3:23:14](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12194s)]*
 
 > <sup>[21](/bible/lamentations/5#v21)</sup> Turn thou us unto thee, O Lord, and we shall be turned; renew our days as of old.
 
 - Turn thou us unto thee, O Lord, and we shall be turned: This is what's happening right now. We're being turned.
 
 
-**[Jeremiah 7:29](/bible/jeremiah/7#v29)**  *[[3:26:13](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12373s)]*
+**[Jeremiah 7:29](/bible/jeremiah/7#v29)**  *[[3:26:27](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12387s)]*
 
 > <sup>[29](/bible/jeremiah/7#v29)</sup> Cut off thine hair, O Jerusalem, and cast it away, and take up a lamentation on high places; for the Lord hath rejected and forsaken the generation of his wrath.
 
 - Cut off thine hair: It was a sign of mourning, but now when we came under this white man, they forced us and cut our hair.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[3:26:55](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12415s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[3:27:07](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12427s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -886,7 +886,7 @@ Reading from The true and bloody story behind the origins of Thanksgiving (on-sc
 - not after Christ: They follow nothing after Christ. It's all after the world.
 
 
-**[Galatians 1:7](/bible/galatians/1#v7)**  *[[3:27:41](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12461s)]*
+**[Galatians 1:7](/bible/galatians/1#v7)**  *[[3:27:47](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12467s)]*
 
 > <sup>[7](/bible/galatians/1#v7)</sup> Which is not another; but there be some that trouble you, and would pervert the gospel of Christ.
 
@@ -895,7 +895,7 @@ Reading from The true and bloody story behind the origins of Thanksgiving (on-sc
 - would pervert the gospel of Christ: The one that pervert the gospel of Christ is this white man.
 
 
-**[2 Thessalonians 1:6-10](/bible/2-thessalonians/1#v6)**  *[[3:29:12](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12552s)]*
+**[2 Thessalonians 1:6-10](/bible/2-thessalonians/1#v6)**  *[[3:29:22](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12562s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 
@@ -918,7 +918,7 @@ Reading from The true and bloody story behind the origins of Thanksgiving (on-sc
 
 ## In Closing
 
-*[[3:30:39](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12639s)]* So brothers, never give up. Unity. And with that I'll say shalom.
+*[[3:31:03](https://www.youtube.com/watch?v=BjIzWM_gPwE&t=12663s)]* So brothers, never give up. Unity. And with that I'll say shalom.
 
 ---
 

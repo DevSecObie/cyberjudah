@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 
 ## Scriptures Opened
 
-**[Genesis 32:28](/bible/genesis/32#v28)**  *[[40:33](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=2433s)]*
+**[Genesis 32:28](/bible/genesis/32#v28)**  *[[40:37](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=2437s)]*
 
 > <sup>[28](/bible/genesis/32#v28)</sup> And he said, Thy name shall be called no more Jacob, but Israel: for as a prince hast thou power with God and with men, and hast prevailed.
 
@@ -33,7 +33,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 - The Young Lords came together because they saw something wasn't right, children poisoned by lead paint chips, and went door to door. This history isn't taught, and it's for a reason.
 
 
-**[Deuteronomy 28:45](/bible/deuteronomy/28#v45)**  *[[46:32](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=2792s)]*
+**[Deuteronomy 28:45](/bible/deuteronomy/28#v45)**  *[[46:53](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=2813s)]*
 
 > <sup>[45](/bible/deuteronomy/28#v45)</sup> Moreover all these curses shall come upon thee, and shall pursue thee, and overtake thee, till thou be destroyed; because thou hearkenedst not unto the voice of the Lord thy God, to keep his commandments and his statutes which he commanded thee:
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
     And they shall be upon thee for a sign and for a wonder, and upon thy seed for ever.
 
 
-**[Exodus 34:29](/bible/exodus/34#v29)**  *[[1:06:21](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=3981s)]*
+**[Exodus 34:29](/bible/exodus/34#v29)**  *[[1:06:22](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=3982s)]*
 
 > <sup>[29](/bible/exodus/34#v29)</sup> And it came to pass, when Moses came down from mount Sinai with the two tables of testimony in Moses’ hand, when he came down from the mount, that Moses wist not that the skin of his face shone while he talked with him.
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 
 *[[1:16:29](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=4589s)]* **In The News: Clip from the interview: Cha-Cha Jimenez, briefly shown in Judas and the Black Messiah, radicalized in prison, met Fred Hampton, the linchpin of the Rainbow Coalition** — The Panthers had northern-kingdom offshoots and supported each other, the "exchange of talents" Dr. Sanchez of the Brown Berets described.
 
-**[Genesis 49:8](/bible/genesis/49#v8)**  *[[1:22:49](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=4969s)]*
+**[Genesis 49:8](/bible/genesis/49#v8)**  *[[1:23:09](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=4989s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 - To say the so-called Hispanics and natives aren't Israelites against all that evidence is to be out the spirit: flesh upon the bones but no breath of life.
 
 
-**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[1:24:28](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5068s)]*
+**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[1:25:01](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5101s)]*
 
 > <sup>[7](/bible/zechariah/12#v7)</sup> The Lord also shall save the tents of Judah first, that the glory of the house of David and the glory of the inhabitants of Jerusalem do not magnify themselves against Judah.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 - Cha-Cha was in a gang until he saw what the Panthers were doing, and the gang galvanized behind him after a member was killed by the police.
 
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:26:36](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5196s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:26:57](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5217s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 - That's what happened in the 60s with the Black Panthers, Malcolm and Martin Luther King, and the tents of Judah raised first: they set an example, stand up against oppression and do breakfast programs for your people.
 
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[1:28:16](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5296s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[1:28:45](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5325s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 - The children of Israel and the children of Judah were oppressed together, and all that took them captives refused to let them go: because if they let them go, we unify and the prophecies are fulfilled.
 
 
-**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[1:30:27](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5427s)]*
+**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[1:30:40](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5440s)]*
 
 > <sup>[13](/bible/isaiah/11#v13)</sup> The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Ephraim shall not envy Judah, and Judah shall not vex Ephraim.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 - The scoffing at black and brown together comes from the Judah side. There's no kingdom without all the tribes.
 
 
-**[Amos 9:11](/bible/amos/9#v11)**  *[[1:34:01](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5641s)]*
+**[Amos 9:11](/bible/amos/9#v11)**  *[[1:34:36](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=5676s)]*
 
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
 
 *[[1:43:53](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6233s)]* **In The News: The dictionary definition of radical: advocating thorough or complete political or social change; synonyms revolutionary, progressive, reforming, fanatical, extreme** — Take the politics out and it's social reform, the kingdom we seek.
 
-**[Hebrews 11:13](/bible/hebrews/11#v13)**  *[[1:45:27](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6327s)]*
+**[Hebrews 11:13](/bible/hebrews/11#v13)**  *[[1:46:11](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6371s)]*
 
 > <sup>[13](/bible/hebrews/11#v13)</sup> These all died in faith, not having received the promises, but having seen them afar off, and were persuaded of them, and embraced them, and confessed that they were strangers and pilgrims on the earth.
 
@@ -164,16 +164,16 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
     For they that say such things declare plainly that they seek a country.
 
 
-**[Acts 17:6](/bible/acts/17#v6)**  *[[1:48:06](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6486s)]*
+**[Acts 17:6](/bible/acts/17#v6)**  *[[1:48:33](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6513s)]*
 
 > <sup>[6](/bible/acts/17#v6)</sup> And when they found them not, they drew Jason and certain brethren unto the rulers of the city, crying, These that have turned the world upside down are come hither also;
 
 - These that have turned the world upside down: that's how they referred to the apostles. Militant, die-hard, extremist: all trigger words. If you're controversial that way you're headed in the right direction, because it upsets the white supremacist ideology.
 
 
-*[[1:50:39](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6639s)]* **In The News: Clip from the interview: the Young Lords, like the Panthers, were self-proclaimed revolutionaries who believed capitalism is organized around profit and ignores human need** — This kingdom is capitalist; we need a new mindset, and even after years it's an everyday fight, as Paul said I die daily.
+*[[1:50:37](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6637s)]* **In The News: Clip from the interview: the Young Lords, like the Panthers, were self-proclaimed revolutionaries who believed capitalism is organized around profit and ignores human need** — This kingdom is capitalist; we need a new mindset, and even after years it's an everyday fight, as Paul said I die daily.
 
-**[Matthew 6:32](/bible/matthew/6#v32)**  *[[1:51:37](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6697s)]*
+**[Matthew 6:32](/bible/matthew/6#v32)**  *[[1:52:22](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=6742s)]*
 
 > <sup>[32](/bible/matthew/6#v32)</sup> (For after all these things do the Gentiles seek:) for your heavenly Father knoweth that ye have need of all these things.
 
@@ -190,7 +190,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
     But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
 
 
-**[Acts 2:41](/bible/acts/2#v41)**  *[[1:57:08](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=7028s)]*
+**[Acts 2:41](/bible/acts/2#v41)**  *[[1:57:39](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=7059s)]*
 
 > <sup>[41](/bible/acts/2#v41)</sup> Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls.
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
     And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart,
 
 
-**[Acts 4:34](/bible/acts/4#v34)**  *[[2:01:15](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=7275s)]*
+**[Acts 4:34](/bible/acts/4#v34)**  *[[2:01:50](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=7310s)]*
 
 > <sup>[34](/bible/acts/4#v34)</sup> Neither was there any among them that lacked: for as many as were possessors of lands or houses sold them, and brought the prices of the things that were sold,
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "the-law"]
     And laid them down at the apostles’ feet: and distribution was made unto every man according as he had need.
 
 
-**[Isaiah 55:8](/bible/isaiah/55#v8)**  *[[2:09:34](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=7774s)]*
+**[Isaiah 55:8](/bible/isaiah/55#v8)**  *[[2:09:52](https://www.youtube.com/watch?v=A1hIyF0_8mo&t=7792s)]*
 
 > <sup>[8](/bible/isaiah/55#v8)</sup> For my thoughts are not your thoughts, neither are your ways my ways, saith the Lord.
 

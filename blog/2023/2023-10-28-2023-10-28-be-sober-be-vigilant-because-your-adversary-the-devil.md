@@ -17,19 +17,19 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 
 ## Introduction
 
-*[[6:25](https://www.youtube.com/watch?v=IP-lwsPS15s&t=385s)]* We had to change the title like three times cuz the people were clueless. They had no idea what was going on. There was a mass shooting and nobody knew. People came in the room and nobody knew that a man had just killed almost 20, 20 something people, shot over 50 something people, and there was a massive manhunt for him. So that's what we tried to talk about, but people were coming to room like, what, when did this happen? Just play that clip for them, cuz nobody, everybody was clueless. Nobody's doing what God is saying as far as watching.
+*[[7:43](https://www.youtube.com/watch?v=IP-lwsPS15s&t=463s)]* We had to change the title like three times cuz the people were clueless. They had no idea what was going on. There was a mass shooting and nobody knew. People came in the room and nobody knew that a man had just killed almost 20, 20 something people, shot over 50 something people, and there was a massive manhunt for him. So that's what we tried to talk about, but people were coming to room like, what, when did this happen? Just play that clip for them, cuz nobody, everybody was clueless. Nobody's doing what God is saying as far as watching.
 
 ## Scriptures Opened
 
-*[[7:59](https://www.youtube.com/watch?v=IP-lwsPS15s&t=479s)]* **In The News: A CBS News report: "...about 48 hours after a gunman killed 18 people police say they have now found him dead."** — So they were on high alert. Large police presence from Maine all the way down to New York was in place searching for this man. I haven't saw no faces of no victims, no nothing, which is strange. We don't know the ethnicity of who he killed. It just broke so fast and they were searching for him for a long time and then he just winds up dead.
+*[[9:03](https://www.youtube.com/watch?v=IP-lwsPS15s&t=543s)]* **In The News: A CBS News report: "...about 48 hours after a gunman killed 18 people police say they have now found him dead."** — So they were on high alert. Large police presence from Maine all the way down to New York was in place searching for this man. I haven't saw no faces of no victims, no nothing, which is strange. We don't know the ethnicity of who he killed. It just broke so fast and they were searching for him for a long time and then he just winds up dead.
 
-*[[12:07](https://www.youtube.com/watch?v=IP-lwsPS15s&t=727s)]* Like I said, nobody knew what was going on. As far as when we tried to discuss it on the clubhouse, literally we had to drop the topic because every single person kept coming in the room clueless. A lot of you are not sober. You're not vigilant. You're clueless to what's going on around you. You know more about the foolishness of the world than the life-changing incidents that's taking place that will impact your life.
+*[[12:29](https://www.youtube.com/watch?v=IP-lwsPS15s&t=749s)]* Like I said, nobody knew what was going on. As far as when we tried to discuss it on the clubhouse, literally we had to drop the topic because every single person kept coming in the room clueless. A lot of you are not sober. You're not vigilant. You're clueless to what's going on around you. You know more about the foolishness of the world than the life-changing incidents that's taking place that will impact your life.
 
 *[[13:04](https://www.youtube.com/watch?v=IP-lwsPS15s&t=784s)]* **In The News: A news report on the victims: "...who was enjoying a night off with her sister at the local bowling alley. Her mom says she was shot trying to call 911."** — Now I'm seeing faces and victims, cuz I was curious to see was it racially motivated, what was the reason.
 
-*[[18:56](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1136s)]* As quick as that started and as much death and carnage that took place, now just hours before we came here they said that he killed himself. And these acts of violence is what the scriptures is warning us about in the last days. I don't even think the media has time to keep up with what's taking place.
+*[[18:52](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1132s)]* As quick as that started and as much death and carnage that took place, now just hours before we came here they said that he killed himself. And these acts of violence is what the scriptures is warning us about in the last days. I don't even think the media has time to keep up with what's taking place.
 
-**[2 Timothy 3:1-2](/bible/2-timothy/3#v1)**  *[[18:56](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1136s)]*
+**[2 Timothy 3:1-2](/bible/2-timothy/3#v1)**  *[[19:47](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1187s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 
@@ -42,9 +42,9 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 
 *[[21:55](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1315s)]* **In The News: A video on a man found hanged in Baldwin, Florida: "He voiced his concerns many times to his family, even tried to reach out to HR regarding the harassment and the racism that he was facing at his job."** — Stop it. Was that not the same thing that happened with Rasheem Carter? He goes someplace for work, he complains that the employees that he's around are being racist to him, and he contacts his family to tell him that they're being racist. You can't make this up. This is the exact same blueprint. There's not somebody selling drugs, there's not somebody gang banging, there's not somebody doing wickedness. This is somebody that went from one location to another location for work, and there's some wicked evil white people being racist to him.
 
-*[[28:45](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1725s)]* **In The News: The video: "...even tried to reach out to HR regarding the harassment and the racism that he was facing."** — Some of you need to know how I know. If my son call me and tell me, Dad, such and such, I'm going live on Facebook, I'm going live on YouTube, I'm telling everybody I know with a channel, yo, they picking on my son, this company here is allowing this. This is what we got to do. We got to be more vocal. But again I'm saying we're not sober, we're not vigilant. Our voices are not being heard.
+*[[29:00](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1740s)]* **In The News: The video: "...even tried to reach out to HR regarding the harassment and the racism that he was facing."** — Some of you need to know how I know. If my son call me and tell me, Dad, such and such, I'm going live on Facebook, I'm going live on YouTube, I'm telling everybody I know with a channel, yo, they picking on my son, this company here is allowing this. This is what we got to do. We got to be more vocal. But again I'm saying we're not sober, we're not vigilant. Our voices are not being heard.
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[30:29](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1829s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[31:27](https://www.youtube.com/watch?v=IP-lwsPS15s&t=1887s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - in their affliction they will seek me early: The Lord is allowing us to get afflicted. So the Most High is going to let these things happen so that we're going to stop being distracted by TV, by music, by Hollywood, by sports, by entertainment, and start seeking God's face. So the Lord is showing us, yo, these people don't care about you. A lot of you, if it's not happening to you personally, you don't care.
 
 
-**[2 Thessalonians 3:1-3](/bible/2-thessalonians/3#v1)**  *[[41:45](https://www.youtube.com/watch?v=IP-lwsPS15s&t=2505s)]*
+**[2 Thessalonians 3:1-3](/bible/2-thessalonians/3#v1)**  *[[44:07](https://www.youtube.com/watch?v=IP-lwsPS15s&t=2647s)]*
 
 > <sup>[1](/bible/2-thessalonians/3#v1)</sup> Finally, brethren, pray for us, that the word of the Lord may have free course, and be glorified, even as it is with you:
 
@@ -80,13 +80,13 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - and keep you from evil: So for us to stay away from evil, we got to pray to God against it. So the interference that we're getting, the Bible says you have to pray to God to stop it and pray against these people. And if we pray in union and the Most High see us come together, that's how things get done.
 
 
-*[[55:15](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3315s)]* The scripture say to pray against these people for God to disrupt their life. That's what the Bible says. This happened to Rasheem Carter because our people are not unified. Y'all like to blame the white man, but look at how much energy is putting into stopping the word of God from going out and not paying attention to our people. I'm trying to point out to you that your priorities are in the wrong place and y'all need to stay focused. Y'all need to care about the people that's around you. When it's foolishness, everybody's on board with the foolishness. When it's something serious, nobody don't care.
+*[[55:30](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3330s)]* The scripture say to pray against these people for God to disrupt their life. That's what the Bible says. This happened to Rasheem Carter because our people are not unified. Y'all like to blame the white man, but look at how much energy is putting into stopping the word of God from going out and not paying attention to our people. I'm trying to point out to you that your priorities are in the wrong place and y'all need to stay focused. Y'all need to care about the people that's around you. When it's foolishness, everybody's on board with the foolishness. When it's something serious, nobody don't care.
 
-*[[58:06](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3486s)]* **In The News: The video: "...but nobody was listening at his job. His family was, but at his job they wasn't. They failed him."** — If he would have been complaining about some LGBTQ stuff, there would have been people dressed, men dressed like women there. The company would have jumped in real quick. But what did HR say? Ah, it's just a complaining, who cares. It would have been some LGBT or some homosexual stuff at the job, HR would have came in like a knight in shining armor.
+*[[58:18](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3498s)]* **In The News: The video: "...but nobody was listening at his job. His family was, but at his job they wasn't. They failed him."** — If he would have been complaining about some LGBTQ stuff, there would have been people dressed, men dressed like women there. The company would have jumped in real quick. But what did HR say? Ah, it's just a complaining, who cares. It would have been some LGBT or some homosexual stuff at the job, HR would have came in like a knight in shining armor.
 
-*[[1:01:41](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3701s)]* As soon as I complain to HR and they not doing nothing, I'm out. I'm not staying there. I know everybody can't just up and leave, but at one point you got to value your life. If you see that they're being racist there, at one point you got to ask yourself, is this worth my life? Stop being these we shall overcome marching Negroes. Start calling on God to bring judgment. That's what God wants. God wants us to call out to him to bring judgment.
+*[[1:02:01](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3721s)]* As soon as I complain to HR and they not doing nothing, I'm out. I'm not staying there. I know everybody can't just up and leave, but at one point you got to value your life. If you see that they're being racist there, at one point you got to ask yourself, is this worth my life? Stop being these we shall overcome marching Negroes. Start calling on God to bring judgment. That's what God wants. God wants us to call out to him to bring judgment.
 
-**[Luke 18:1-8](/bible/luke/18#v1)**  *[[1:02:40](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3760s)]*
+**[Luke 18:1-8](/bible/luke/18#v1)**  *[[1:03:58](https://www.youtube.com/watch?v=IP-lwsPS15s&t=3838s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 
@@ -127,9 +127,9 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 
 *[[1:18:34](https://www.youtube.com/watch?v=IP-lwsPS15s&t=4714s)]* **In The News: A report from Al-Shifa hospital in Gaza City: "This is the largest medical complex and is the central hospital in the entire Gaza Strip."** — I ain't taking no sides. I'm not on the Palestinian side. I'm not on the Israeli side. But I just want you people to be aware of what we may be facing. If they will do this to them, imagine what they'll do to us, because the Bible says that we shall be hated of all men.
 
-*[[1:23:56](https://www.youtube.com/watch?v=IP-lwsPS15s&t=5036s)]* **In The News: The report: "...the tactic, which is something Israel has done multiple times in the past, is to ramp up pressure and misery on the Palestinian society."** — So that's what I'm trying to explain to you. Don't think that just because that tactic is done to them it will not happen to us. That's the reason why I'm showing you this, because I want you to see the brutality. I want you to see the extent. God said that there is a wicked unleashed on this earth and y'all are going to meet the wickedness. So if y'all don't know how to cry out now from a few scoffers that's following us, y'all going to learn how to cry out when Satan comes to your doorstep.
+*[[1:24:00](https://www.youtube.com/watch?v=IP-lwsPS15s&t=5040s)]* **In The News: The report: "...the tactic, which is something Israel has done multiple times in the past, is to ramp up pressure and misery on the Palestinian society."** — So that's what I'm trying to explain to you. Don't think that just because that tactic is done to them it will not happen to us. That's the reason why I'm showing you this, because I want you to see the brutality. I want you to see the extent. God said that there is a wicked unleashed on this earth and y'all are going to meet the wickedness. So if y'all don't know how to cry out now from a few scoffers that's following us, y'all going to learn how to cry out when Satan comes to your doorstep.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:27:39](https://www.youtube.com/watch?v=IP-lwsPS15s&t=5259s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:28:09](https://www.youtube.com/watch?v=IP-lwsPS15s&t=5289s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - he covereth the faces of the judges thereof: And he covered our faces. We were supposed to be the rightful judges. So you got wicked people ruling the earth, and that's why people feel so embolden to lynch a man that's complaining at his job over racism multiple times, because they feel there is no God and they don't have to answer to nobody, and they can do and say whatever they want.
 
 
-**[Wisdom of Solomon 12:19-22](/bible/wisdom-of-solomon/12#v19)**  *[[1:28:32](https://www.youtube.com/watch?v=IP-lwsPS15s&t=5312s)]*
+**[Wisdom of Solomon 12:19-22](/bible/wisdom-of-solomon/12#v19)**  *[[1:29:08](https://www.youtube.com/watch?v=IP-lwsPS15s&t=5348s)]*
 
 > <sup>[19](/bible/wisdom-of-solomon/12#v19)</sup> But by such works hast thou taught thy people that the just man should be merciful, and hast made thy children to be of a good hope that thou givest repentance for sins.
 
@@ -182,11 +182,11 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - we should look for mercy: Because ain't no mercy being shown to them, and Allah ain't doing nothing for them. That's the point of what I'm trying to show you. Our God, the God of Abraham, Isaac and Jacob, got our back. We just got to know how to act. Now we can see in the scriptures what it's like to not have a God on your side and how bad things can get, and you should consider in your heart now mercy and the goodness that God has displayed on you and your people.
 
 
-*[[1:52:37](https://www.youtube.com/watch?v=IP-lwsPS15s&t=6757s)]* **In The News: The report: "...once the fuel runs out, all 65 babies will be dead within 5 minutes."** — So that's the point that I wanted to get to. When we was watching that about them saying that Hamas chopped off 40 babies' heads, it was to counter this truth that's taking place with video documented evidence. Now proof is being provided for 65 babies that are about to die, and you got to blur it and you can't show it. You see how these people are, how evil these people are and demonic.
+*[[1:52:34](https://www.youtube.com/watch?v=IP-lwsPS15s&t=6754s)]* **In The News: The report: "...once the fuel runs out, all 65 babies will be dead within 5 minutes."** — So that's the point that I wanted to get to. When we was watching that about them saying that Hamas chopped off 40 babies' heads, it was to counter this truth that's taking place with video documented evidence. Now proof is being provided for 65 babies that are about to die, and you got to blur it and you can't show it. You see how these people are, how evil these people are and demonic.
 
-*[[2:03:00](https://www.youtube.com/watch?v=IP-lwsPS15s&t=7380s)]* I just wanted you clueless black people to be aware of what's taking place. If y'all didn't know that a gunman came and killed almost 20 people less than 48 hours ago, y'all definitely don't know what's going on on the other side of the world. So understand, the Lord is allowing us to see how vengeful and evil things can get, because a lot of you are not vigilant, you're not sober, you don't know your adversary the devil.
+*[[2:03:03](https://www.youtube.com/watch?v=IP-lwsPS15s&t=7383s)]* I just wanted you clueless black people to be aware of what's taking place. If y'all didn't know that a gunman came and killed almost 20 people less than 48 hours ago, y'all definitely don't know what's going on on the other side of the world. So understand, the Lord is allowing us to see how vengeful and evil things can get, because a lot of you are not vigilant, you're not sober, you don't know your adversary the devil.
 
-**[1 Peter 5:6-11](/bible/1-peter/5#v6)**  *[[2:03:00](https://www.youtube.com/watch?v=IP-lwsPS15s&t=7380s)]*
+**[1 Peter 5:6-11](/bible/1-peter/5#v6)**  *[[2:04:19](https://www.youtube.com/watch?v=IP-lwsPS15s&t=7459s)]*
 
 > <sup>[6](/bible/1-peter/5#v6)</sup> Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:
 
@@ -237,7 +237,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - To him be glory and dominion for ever and ever: So we give glory and dominion to the Father and the Son forever and ever.
 
 
-**[Habakkuk 3:14-18](/bible/habakkuk/3#v14)**  *[[2:11:32](https://www.youtube.com/watch?v=IP-lwsPS15s&t=7892s)]*
+**[Habakkuk 3:14-18](/bible/habakkuk/3#v14)**  *[[2:12:12](https://www.youtube.com/watch?v=IP-lwsPS15s&t=7932s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
@@ -262,7 +262,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - I will joy in the God of my salvation: And we got to joy in that, that there's a God who's going to bring salvation to us while the world is falling apart.
 
 
-**[Luke 4:7-8](/bible/luke/4#v7)**  *[[2:20:18](https://www.youtube.com/watch?v=IP-lwsPS15s&t=8418s)]*
+**[Luke 4:7-8](/bible/luke/4#v7)**  *[[2:20:55](https://www.youtube.com/watch?v=IP-lwsPS15s&t=8455s)]*
 
 > <sup>[7](/bible/luke/4#v7)</sup> If thou therefore wilt worship me, all shall be thine.
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - and him only shalt thou serve: You're only supposed to be focused on God's words. Why are you paying attention to Satan? Y'all giving Satan the glory.
 
 
-**[Mark 4:13-15](/bible/mark/4#v13)**  *[[2:23:06](https://www.youtube.com/watch?v=IP-lwsPS15s&t=8586s)]*
+**[Mark 4:13-15](/bible/mark/4#v13)**  *[[2:24:25](https://www.youtube.com/watch?v=IP-lwsPS15s&t=8665s)]*
 
 > <sup>[13](/bible/mark/4#v13)</sup> And he said unto them, Know ye not this parable? and how then will ye know all parables?
 
@@ -300,9 +300,9 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - Satan cometh immediately, and taketh away the word that was sown in their hearts: You should be ashamed of yourself if you let a witch and a take the word out your heart. You should be ashamed of yourself if y'all paying more attention to their comments than the word that is being sown in your heart.
 
 
-*[[2:26:38](https://www.youtube.com/watch?v=IP-lwsPS15s&t=8798s)]* Don't let these people take the word that's sown in your heart. I already told y'all the blueprint. We on the fast this week. You cry out to God for judgment against these people. Y'all rather go to church and pay a lying pastor money to fix your problems that will never get fixed, than follow the instruction that the Bible says.
+*[[2:26:59](https://www.youtube.com/watch?v=IP-lwsPS15s&t=8819s)]* Don't let these people take the word that's sown in your heart. I already told y'all the blueprint. We on the fast this week. You cry out to God for judgment against these people. Y'all rather go to church and pay a lying pastor money to fix your problems that will never get fixed, than follow the instruction that the Bible says.
 
-**[Matthew 10:5-10](/bible/matthew/10#v5)**  *[[2:29:30](https://www.youtube.com/watch?v=IP-lwsPS15s&t=8970s)]*
+**[Matthew 10:5-10](/bible/matthew/10#v5)**  *[[2:30:21](https://www.youtube.com/watch?v=IP-lwsPS15s&t=9021s)]*
 
 > <sup>[5](/bible/matthew/10#v5)</sup> These twelve Jesus sent forth, and commanded them, saying, Go not into the way of the Gentiles, and into any city of the Samaritans enter ye not:
 
@@ -333,13 +333,13 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - for the workman is worthy of his meat: Meaning the people that I'm providing provisions to, they should be helping me. The Lord said that the workman is worthy of his meat. Meaning you people are supposed to support us. And we're not doing like what T.D. Jakes or Creflo Dollar is doing. He's in $5,000 suits, he's in chauffeur driven limousines. We not doing none of that. It's just going to be a small few people that's going to support the prophets of God, and they're going to get the great reward in the kingdom.
 
 
-*[[2:35:03](https://www.youtube.com/watch?v=IP-lwsPS15s&t=9303s)]* **In The News: Democracy Now: "...whose job offer at the corporate law firm Winston & Strawn was withdrawn after they sent a newsletter to classmates expressing unwavering and absolute solidarity with Palestinians."** — This black woman, she had a good job lined up, and when she started to speak about the same things I'm showing you now, they said we're not going to hire you at this place. What did she do wrong? Nothing. She just pointed out the dead babies dying and asked, look, just stop. She said we're not taking sides, we're just showing you that this is a humanitarian crisis, and have compassion on the people. And what happened? No, we're going to fire you for asking us to be humane.
+*[[2:34:55](https://www.youtube.com/watch?v=IP-lwsPS15s&t=9295s)]* **In The News: Democracy Now: "...whose job offer at the corporate law firm Winston & Strawn was withdrawn after they sent a newsletter to classmates expressing unwavering and absolute solidarity with Palestinians."** — This black woman, she had a good job lined up, and when she started to speak about the same things I'm showing you now, they said we're not going to hire you at this place. What did she do wrong? Nothing. She just pointed out the dead babies dying and asked, look, just stop. She said we're not taking sides, we're just showing you that this is a humanitarian crisis, and have compassion on the people. And what happened? No, we're going to fire you for asking us to be humane.
 
-*[[2:36:48](https://www.youtube.com/watch?v=IP-lwsPS15s&t=9408s)]* **In The News: Democracy Now: "This comes as doxing trucks target people at Ivy League universities who signed Palestinian solidarity statements."** — In case y'all don't know what a doxing truck is, they found out that she was sympathetic to the destruction that was happened to those people, and they put her picture on a truck and drove it through the community to make her look like she was evil. So they will destroy your life for pointing out the strife. And y'all think they won't do that to the Israelites? Be sober, be vigilant. Your adversary the devil is moving like a roaring lion. If I didn't show this to y'all, y'all wouldn't have said that it was real and you wouldn't have believed it.
+*[[2:36:30](https://www.youtube.com/watch?v=IP-lwsPS15s&t=9390s)]* **In The News: Democracy Now: "This comes as doxing trucks target people at Ivy League universities who signed Palestinian solidarity statements."** — In case y'all don't know what a doxing truck is, they found out that she was sympathetic to the destruction that was happened to those people, and they put her picture on a truck and drove it through the community to make her look like she was evil. So they will destroy your life for pointing out the strife. And y'all think they won't do that to the Israelites? Be sober, be vigilant. Your adversary the devil is moving like a roaring lion. If I didn't show this to y'all, y'all wouldn't have said that it was real and you wouldn't have believed it.
 
-*[[2:55:36](https://www.youtube.com/watch?v=IP-lwsPS15s&t=10536s)]* What's being done to her is wrong. What's being done to those people is wrong. And y'all missing the big picture. The big picture is, if they will do that to them and her, what will they do to us? Because the problem with the brother that got killed in Florida, Rasheem Carter, is they're not aware of the evil that's around them. And that's why it says be sober, be vigilant, for your adversary the devil is trying to see who he may devour. Rasheem Carter was not aware of how evil the people were around them. All I could do at this point is make my audience aware, so that when something goes wrong we'll see the ones who are aware and they'll show that they care. The enemy is working overtime to destroy her and us and everyone, and you people are clueless.
+*[[2:55:38](https://www.youtube.com/watch?v=IP-lwsPS15s&t=10538s)]* What's being done to her is wrong. What's being done to those people is wrong. And y'all missing the big picture. The big picture is, if they will do that to them and her, what will they do to us? Because the problem with the brother that got killed in Florida, Rasheem Carter, is they're not aware of the evil that's around them. And that's why it says be sober, be vigilant, for your adversary the devil is trying to see who he may devour. Rasheem Carter was not aware of how evil the people were around them. All I could do at this point is make my audience aware, so that when something goes wrong we'll see the ones who are aware and they'll show that they care. The enemy is working overtime to destroy her and us and everyone, and you people are clueless.
 
-**[Isaiah 1:3-4](/bible/isaiah/1#v3)**  *[[2:58:35](https://www.youtube.com/watch?v=IP-lwsPS15s&t=10715s)]*
+**[Isaiah 1:3-4](/bible/isaiah/1#v3)**  *[[2:59:48](https://www.youtube.com/watch?v=IP-lwsPS15s&t=10788s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - Ah sinful nation, a people laden with iniquity: Because you're a sinful nation. I bet you that person that's saying don't say the f word eat pork, shrimp, crab, lobster, break the Sabbath, shave his beard off his face, do holidays, do Christmas, get ready for Thanksgiving.
 
 
-**[Revelation 14:1-5](/bible/revelation/14#v1)**  *[[3:17:29](https://www.youtube.com/watch?v=IP-lwsPS15s&t=11849s)]*
+**[Revelation 14:1-5](/bible/revelation/14#v1)**  *[[3:18:04](https://www.youtube.com/watch?v=IP-lwsPS15s&t=11884s)]*
 
 > <sup>[1](/bible/revelation/14#v1)</sup> And I looked, and, lo, a Lamb stood on the mount Sion, and with him an hundred forty and four thousand, having his Father’s name written in their foreheads.
 
@@ -391,7 +391,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - And in their mouth was found no guile: They're not talking about raping women, having sex with little children, arguing about what God's name is, trying to attack other Israelite camps. That's all guile. They're going to be teaching the people, reaching the people. That's how you're going to get your position. We want that coveted position to be in the presence of God.
 
 
-**[Job 31:1-2](/bible/job/31#v1)**  *[[3:28:47](https://www.youtube.com/watch?v=IP-lwsPS15s&t=12527s)]*
+**[Job 31:1-2](/bible/job/31#v1)**  *[[3:29:02](https://www.youtube.com/watch?v=IP-lwsPS15s&t=12542s)]*
 
 > <sup>[1](/bible/job/31#v1)</sup> I made a covenant with mine eyes; why then should I think upon a maid?
 
@@ -406,7 +406,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - and what inheritance of the Almighty from on high: What am I going to get from the Almighty on high when he's promising me paradise? You picking your sexual pleasures over everlasting life.
 
 
-**[Sirach 20:22](/bible/sirach/20#v22)**  *[[3:36:45](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13005s)]*
+**[Sirach 20:22](/bible/sirach/20#v22)**  *[[3:37:07](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13027s)]*
 
 > <sup>[22](/bible/sirach/20#v22)</sup> There is that destroyeth his own soul through bashfulness, and by accepting of persons overthroweth himself.
 
@@ -419,7 +419,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - overthroweth himself: You destroy your own self. So at least you had enough sense to say let me ask the Deacon.
 
 
-**[Revelation 21:7-8](/bible/revelation/21#v7)**  *[[3:38:25](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13105s)]*
+**[Revelation 21:7-8](/bible/revelation/21#v7)**  *[[3:39:47](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13187s)]*
 
 > <sup>[7](/bible/revelation/21#v7)</sup> He that overcometh shall inherit all things; and I will be his God, and he shall be my son.
 
@@ -448,7 +448,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - which is the second death: Which there's no escape from that death. God has you, that's it. No exchanges, no do-overs.
 
 
-**[Matthew 10:28](/bible/matthew/10#v28)**  *[[3:46:39](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13599s)]*
+**[Matthew 10:28](/bible/matthew/10#v28)**  *[[3:47:31](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13651s)]*
 
 > <sup>[28](/bible/matthew/10#v28)</sup> And fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell.
 
@@ -459,7 +459,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - but rather fear him which is able to destroy both soul and body in hell: I don't want to know what that feels like, for my soul to be in hell for all eternity because I can't control my sexual lust.
 
 
-**[1 Corinthians 7:15-16](/bible/1-corinthians/7#v15)**  *[[3:48:32](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13712s)]*
+**[1 Corinthians 7:15-16](/bible/1-corinthians/7#v15)**  *[[3:49:18](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13758s)]*
 
 > <sup>[15](/bible/1-corinthians/7#v15)</sup> But if the unbelieving depart, let him depart. A brother or a sister is not under bondage in such cases: but God hath called us to peace.
 
@@ -476,7 +476,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - or how knowest thou, O man, whether thou shalt save thy wife: So that's the answer. If your wife is wicked, get away from her. If your husband's wicked, get away from him.
 
 
-**[James 5:14-15](/bible/james/5#v14)**  *[[3:49:38](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13778s)]*
+**[James 5:14-15](/bible/james/5#v14)**  *[[3:50:25](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13825s)]*
 
 > <sup>[14](/bible/james/5#v14)</sup> Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
 
@@ -491,7 +491,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - shall save the sick: So you got to get a man or a woman of faith to pray for you, and they'll save you. You can't just get any person to go and pray for you. God is a respect of person when it comes to prayer.
 
 
-**[John 9:31](/bible/john/9#v31)**  *[[3:51:56](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13916s)]*
+**[John 9:31](/bible/john/9#v31)**  *[[3:52:22](https://www.youtube.com/watch?v=IP-lwsPS15s&t=13942s)]*
 
 > <sup>[31](/bible/john/9#v31)</sup> Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.
 
@@ -504,7 +504,7 @@ tags: ["IUIC in the ClassRoom", "faith", "mercy", "prayer", "satan", "the-word"]
 - him he heareth: That's who God listens to. So God don't listen to everybody's prayer, contrary to popular belief. Most of your prayers are not being heard cuz you wicked as hell.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[3:56:26](https://www.youtube.com/watch?v=IP-lwsPS15s&t=14186s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[3:57:29](https://www.youtube.com/watch?v=IP-lwsPS15s&t=14249s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 

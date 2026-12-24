@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "mercy", "prophecy"]
 
 ## Introduction
 
-*[[6:51](https://www.youtube.com/watch?v=mucBwf2P-zk&t=411s)]* Shalom family. Most High in Christ bless you. Happy Sabbath. I got a class today. I'm assuming everybody's paying attention to what's going on in the world. But all praise, this place is malfunctioning right before us. And we catching hell. But we deserve it. And in it, hopefully, it'll teach us how to serve God better. We are the afflicted ones. We are the ones abused. There's a judgment coming to the nation. So today's class is entitled The Red, the White, and the Bruised. The title of the class, the red, the white, the bruised, is a play on the American flag. Lord, put the spirit on this class that it might be edifying.
+*[[7:35](https://www.youtube.com/watch?v=mucBwf2P-zk&t=455s)]* Shalom family. Most High in Christ bless you. Happy Sabbath. I got a class today. I'm assuming everybody's paying attention to what's going on in the world. But all praise, this place is malfunctioning right before us. And we catching hell. But we deserve it. And in it, hopefully, it'll teach us how to serve God better. We are the afflicted ones. We are the ones abused. There's a judgment coming to the nation. So today's class is entitled The Red, the White, and the Bruised. The title of the class, the red, the white, the bruised, is a play on the American flag. Lord, put the spirit on this class that it might be edifying.
 
 ## Scriptures Opened
 
-**[Genesis 25:25](/bible/genesis/25#v25)**  *[[8:57](https://www.youtube.com/watch?v=mucBwf2P-zk&t=537s)]*
+**[Genesis 25:25](/bible/genesis/25#v25)**  *[[9:26](https://www.youtube.com/watch?v=mucBwf2P-zk&t=566s)]*
 
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
 - And the first came out red, all over like an hairy garment; and they called his name Esau: I've heard over the years people trying to disprove that Esau is what we call today the so-called Caucasian man. The reason why they describe Jacob's color because everybody on earth was people of color. There's a reason why there's distinction, red all over. These are identifying signs of making him look distinctively different from everybody else on the earth.
 
 
-**[Revelation 12:3](/bible/revelation/12#v3)**  *[[11:40](https://www.youtube.com/watch?v=mucBwf2P-zk&t=700s)]*
+**[Revelation 12:3](/bible/revelation/12#v3)**  *[[12:10](https://www.youtube.com/watch?v=mucBwf2P-zk&t=730s)]*
 
 > <sup>[3](/bible/revelation/12#v3)</sup> And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
 
@@ -41,14 +41,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "mercy", "prophecy"]
     So now he's explaining that Israel, Job in particular, was a brother to a dragon. So then if I was there I'd have been like, oh, you talking about Esau. Esau coming out red. Only in this time we confused, that we think we're African-Americans and they think they're the Jews. And our job is to reveal who they are.
 
 
-**[Revelation 12:4](/bible/revelation/12#v4)**  *[[15:27](https://www.youtube.com/watch?v=mucBwf2P-zk&t=927s)]*
+**[Revelation 12:4](/bible/revelation/12#v4)**  *[[16:03](https://www.youtube.com/watch?v=mucBwf2P-zk&t=963s)]*
 
 > <sup>[4](/bible/revelation/12#v4)</sup> And his tail drew the third part of the stars of heaven, and did cast them to the earth: and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born.
 
 - and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born: So remember he's speaking in hip talk because he can't explain these things open like that.
 
 
-**[Matthew 2:7-8](/bible/matthew/2#v7)**  *[[17:24](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1044s)]*
+**[Matthew 2:7-8](/bible/matthew/2#v7)**  *[[18:05](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1085s)]*
 
 > <sup>[7](/bible/matthew/2#v7)</sup> Then Herod, when he had privily called the wise men, enquired of them diligently what time the star appeared.
 
@@ -59,35 +59,35 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "mercy", "prophecy"]
 - that I may come and worship him also: Don't think they don't believe this Bible. I heard everybody's talking about the promise of the Messiah coming, the king of the Jews. Well, I'm supposed to be the king. Yo, find out where's this kid at that's born.
 
 
-**[Matthew 2:13](/bible/matthew/2#v13)**  *[[20:04](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1204s)]*
+**[Matthew 2:13](/bible/matthew/2#v13)**  *[[20:46](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1246s)]*
 
 > <sup>[13](/bible/matthew/2#v13)</sup> And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him.
 
 - for Herod will seek the young child to destroy him: to try to stop the prophecy.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[20:46](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1246s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[21:13](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1273s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
 - for he shall save his people from their sins: Wait a second. He would understand we need to keep them in sin. We don't need them to get their mind right. We got to keep them in sin.
 
 
-**[Matthew 2:16](/bible/matthew/2#v16)**  *[[24:52](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1492s)]*
+**[Matthew 2:16](/bible/matthew/2#v16)**  *[[25:26](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1526s)]*
 
 > <sup>[16](/bible/matthew/2#v16)</sup> Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.
 
 - and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under: Every child from two years old and younger we have to kill. This is that red dragon.
 
 
-**[Malachi 1:3](/bible/malachi/1#v3)**  *[[28:08](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1688s)]*
+**[Malachi 1:3](/bible/malachi/1#v3)**  *[[29:14](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1754s)]*
 
 > <sup>[3](/bible/malachi/1#v3)</sup> And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.
 
 - and laid his mountains and his heritage waste for the dragons of the wilderness: He said, I hated Esau. Why did you hate him? You hate me for what? I didn't do nothing. I just choose to hate you. Well, God, I can't fight you. Where do I take out the anger at? His children. They're never going to stop. That's the only play they have, is to destroy us.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[31:14](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1874s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[31:32](https://www.youtube.com/watch?v=mucBwf2P-zk&t=1892s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "mercy", "prophecy"]
 - to kill with sword: I'm saying it's Esau. That's what we're teaching.
 
 
-**[Genesis 27:40](/bible/genesis/27#v40)**  *[[33:30](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2010s)]*
+**[Genesis 27:40](/bible/genesis/27#v40)**  *[[34:42](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2082s)]*
 
 > <sup>[40](/bible/genesis/27#v40)</sup> And by thy sword shalt thou live, and shalt serve thy brother; and it shall come to pass when thou shalt have the dominion, that thou shalt break his yoke from off thy neck.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "mercy", "prophecy"]
 
 <div class="reading">
 
-Reading from On-screen list he sent in: "Major European colonialism conquest"  *[[37:53](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2273s)]*
+Reading from On-screen list he sent in: "Major European colonialism conquest"  *[[37:56](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2276s)]*
 
 > The Americas. Spanish: much of Central and South America, Mexico, Peru, Argentina, Colombia, etc. Caribbean islands, parts of North America, Florida, Southwest USA. Portuguese: Brazil. British: Canada, United States (colonial period), Caribbean islands, Belize, etc. French: parts of Canada (Quebec), Louisiana, Caribbean islands, French Guiana. Dutch: Suriname, Dutch Caribbean islands. Others: Swedish, Danish, etc. had small colonies in the Caribbean.
 >
@@ -122,7 +122,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 </div>
 
 
-**[Genesis 27:41](/bible/genesis/27#v41)**  *[[39:48](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2388s)]*
+**[Genesis 27:41](/bible/genesis/27#v41)**  *[[41:22](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2482s)]*
 
   Precepts:
   - **[Job 9:24](/bible/job/9#v24)**
@@ -135,7 +135,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - And Esau hated Jacob because of the blessing wherewith his father blessed him: We just read that Esau got blessed. So why is he hating his brother?
 
 
-**[Genesis 27:29](/bible/genesis/27#v29)**  *[[41:02](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2462s)]*
+**[Genesis 27:29](/bible/genesis/27#v29)**  *[[41:50](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2510s)]*
 
 > <sup>[29](/bible/genesis/27#v29)</sup> Let people serve thee, and nations bow down to thee: be lord over thy brethren, and let thy mother’s sons bow down to thee: cursed be every one that curseth thee, and blessed be he that blesseth thee.
 
@@ -144,7 +144,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - cursed be every one that curseth thee, and blessed be he that blesseth thee: Notice he said very similar to Esau, but he didn't say that last part. You nations curse us. You put us in captivity. This movie doesn't end like that.
 
 
-**[Genesis 27:42](/bible/genesis/27#v42)**  *[[42:49](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2569s)]*
+**[Genesis 27:42](/bible/genesis/27#v42)**  *[[43:22](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2602s)]*
 
 > <sup>[42](/bible/genesis/27#v42)</sup> And these words of Esau her elder son were told to Rebekah: and she sent and called Jacob her younger son, and said unto him, Behold, thy brother Esau, as touching thee, doth comfort himself, purposing to kill thee.
 
@@ -153,9 +153,9 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 
 *[[45:29](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2729s)]* **In The News: Terry Bradshaw, in the clip, eating from the same spoon as his dog: "He's my boy. That half is his. This half is mine."** — Who does that? This is another species. You think he'd do that with you? And here's the thing. Nobody sees nothing wrong with it.
 
-*[[46:32](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2792s)]* So, we started with the red, then we read the pale, which is the white. Now, we going to deal with the bruised.
+*[[47:14](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2834s)]* So, we started with the red, then we read the pale, which is the white. Now, we going to deal with the bruised.
 
-**[Luke 4:18](/bible/luke/4#v18)**  *[[46:32](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2792s)]*
+**[Luke 4:18](/bible/luke/4#v18)**  *[[47:26](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2846s)]*
 
 > <sup>[18](/bible/luke/4#v18)</sup> The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,
 
@@ -166,7 +166,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - to set at liberty them that are bruised: We are the bruised. We are comfortable here.
 
 
-**[Numbers 11:5-6](/bible/numbers/11#v5)**  *[[48:17](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2897s)]*
+**[Numbers 11:5-6](/bible/numbers/11#v5)**  *[[48:38](https://www.youtube.com/watch?v=mucBwf2P-zk&t=2918s)]*
 
 > <sup>[5](/bible/numbers/11#v5)</sup> We remember the fish, which we did eat in Egypt freely; the cucumbers, and the melons, and the leeks, and the onions, and the garlick:
 
@@ -193,7 +193,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 
 *[[56:23](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3383s)]* I'm going to start getting into the class now. Try to understand why they hate us. Why do they kill us? So we gonna start knocking these down.
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[56:23](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3383s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[56:49](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3409s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
@@ -202,14 +202,14 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and my people shall never be ashamed: I'm not ashamed. Cuz I'm Israel. So we can at least identify that God has a people that he loves and nobody else. Well, then if I were the other nations and I heard that, I would give y'all the finger. I would hate y'all.
 
 
-**[Amos 3:2](/bible/amos/3#v2)**  *[[58:03](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3483s)]*
+**[Amos 3:2](/bible/amos/3#v2)**  *[[58:47](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3527s)]*
 
 > <sup>[2](/bible/amos/3#v2)</sup> You only have I known of all the families of the earth: therefore I will punish you for all your iniquities.
 
 - therefore I will punish you for all your iniquities: Meaning he made all the families of the earth, but he only knows you all. So I would think they would think, I can't stand God. I hate him and I hate his people that he said he loves.
 
 
-**[2 Esdras 6:56-57](/bible/2-esdras/6#v56)**  *[[58:57](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3537s)]*
+**[2 Esdras 6:56-57](/bible/2-esdras/6#v56)**  *[[59:45](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3585s)]*
 
 > <sup>[56](/bible/2-esdras/6#v56)</sup> As for the other people, which also come of Adam, thou hast said that they are nothing, but be like unto spittle: and hast likened the abundance of them unto a drop that falleth from a vessel.
 
@@ -226,7 +226,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - have begun to be lords over us: How the hell are people who was nothing and spit is over us? We did something wrong. And they know that. Because white people read. They're like, Okay, we read these records. As long as we keep them in sin, we can rule over them. Thus Halloween, Christmas, Thanksgiving. Keep you eating unlawful foods, keep you twerking. And we have fallen from grace.
 
 
-**[Sirach 33:13-14](/bible/sirach/33#v13)**  *[[1:06:06](https://www.youtube.com/watch?v=mucBwf2P-zk&t=3966s)]*
+**[Sirach 33:13-14](/bible/sirach/33#v13)**  *[[1:06:53](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4013s)]*
 
 > <sup>[13](/bible/sirach/33#v13)</sup> As the clay is in the potter’s hand, to fashion it at his pleasure: so man is in the hand of him that made him, to render to them as liketh him best.
 
@@ -237,7 +237,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - Good is set against evil: I am the potter and I formed some to be good and I formed some to be evil and I'm gonna set them against each other. Ain't that what he did with Esau and Jacob.
 
 
-**[Genesis 25:22-23](/bible/genesis/25#v22)**  *[[1:09:39](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4179s)]*
+**[Genesis 25:22-23](/bible/genesis/25#v22)**  *[[1:09:51](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4191s)]*
 
 > <sup>[22](/bible/genesis/25#v22)</sup> And the children struggled together within her; and she said, If it be so, why am I thus? And she went to enquire of the Lord.
 
@@ -254,28 +254,28 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and the elder shall serve the younger: Well, if the elder is going to serve the younger, that means the younger is stronger than the elder. But don't fool yourself. Esau is a killer. He's a natural born killer and he'll eat you too.
 
 
-**[Sirach 33:15](/bible/sirach/33#v15)**  *[[1:12:14](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4334s)]*
+**[Sirach 33:15](/bible/sirach/33#v15)**  *[[1:13:03](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4383s)]*
 
 > <sup>[15](/bible/sirach/33#v15)</sup> So look upon all the works of the most High; and there are two and two, one against another.
 
 - So look upon all the works of the most High; and there are two and two, one against another: Look at how God works. He always makes two against two. There's one against in everything he does.
 
 
-**[Isaiah 45:7](/bible/isaiah/45#v7)**  *[[1:13:05](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4385s)]*
+**[Isaiah 45:7](/bible/isaiah/45#v7)**  *[[1:13:33](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4413s)]*
 
 > <sup>[7](/bible/isaiah/45#v7)</sup> I form the light, and create darkness: I make peace, and create evil: I the Lord do all these things.
 
 - I make peace, and create evil: So God, you created evil. Yes, I did. I created them evil. They can never be good. It's not in their nature. You learn to be evil.
 
 
-**[Ecclesiastes 3:1](/bible/ecclesiastes/3#v1)**  *[[1:14:09](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4449s)]*
+**[Ecclesiastes 3:1](/bible/ecclesiastes/3#v1)**  *[[1:14:37](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4477s)]*
 
 > <sup>[1](/bible/ecclesiastes/3#v1)</sup> To every thing there is a season, and a time to every purpose under the heaven:
 
 - To every thing there is a season: Two and two.
 
 
-**[Ecclesiastes 3:8](/bible/ecclesiastes/3#v8)**  *[[1:14:09](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4449s)]*
+**[Ecclesiastes 3:8](/bible/ecclesiastes/3#v8)**  *[[1:15:00](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4500s)]*
 
 > <sup>[8](/bible/ecclesiastes/3#v8)</sup> A time to love, and a time to hate; a time of war, and a time of peace.
 
@@ -284,7 +284,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - a time of war, and a time of peace: The war is coming to this earth. You see when Christ come, you see the real war.
 
 
-**[Romans 9:22](/bible/romans/9#v22)**  *[[1:16:57](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4617s)]*
+**[Romans 9:22](/bible/romans/9#v22)**  *[[1:18:00](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4680s)]*
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
@@ -293,7 +293,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - the vessels of wrath fitted to destruction: There's no other endgame for them but to be destroyed. So they got to keep them in sin. But they forgot one thing. God was going to raise back the prophets up in the last days. We back, And we ain't going to shut up.
 
 
-**[Romans 9:15-17](/bible/romans/9#v15)**  *[[1:18:59](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4739s)]*
+**[Romans 9:15-17](/bible/romans/9#v15)**  *[[1:21:11](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4871s)]*
 
 > <sup>[15](/bible/romans/9#v15)</sup> For he saith to Moses, I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion.
 
@@ -314,7 +314,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - that I might shew my power in thee, and that my name might be declared throughout all the earth: He wants it to happen like this so all the world will learn that there is a true and only one God, like he did in Egypt. I'm going to let you rise up. I'm going to give you the skill to make weapons of mass destruction. And then I'm going to come and smash you.
 
 
-**[Romans 9:21](/bible/romans/9#v21)**  *[[1:18:59](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4739s)]*
+**[Romans 9:21](/bible/romans/9#v21)**  *[[1:21:11](https://www.youtube.com/watch?v=mucBwf2P-zk&t=4871s)]*
 
 > <sup>[21](/bible/romans/9#v21)</sup> Hath not the potter power over the clay, of the same lump to make one vessel unto honour, and another unto dishonour?
 
@@ -339,7 +339,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and was continually honoured of all men, as the next person unto the king: His only issue was with the Jews and Mordecai, because Mordecai would not bow down to him, because our law teaches that we not to bow down to no man. I have a perpetual hatred for you, and I want all of you all dead. It's in their nature. They are fitted like this.
 
 
-**[Lamentations 4:21-22](/bible/lamentations/4#v21)**  *[[1:29:03](https://www.youtube.com/watch?v=mucBwf2P-zk&t=5343s)]*
+**[Lamentations 4:21-22](/bible/lamentations/4#v21)**  *[[1:31:27](https://www.youtube.com/watch?v=mucBwf2P-zk&t=5487s)]*
 
 > <sup>[21](/bible/lamentations/4#v21)</sup> Rejoice and be glad, O daughter of Edom, that dwellest in the land of Uz; the cup also shall pass through unto thee: thou shalt be drunken, and shalt make thyself naked.
 
@@ -354,14 +354,14 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - he will discover thy sins: So, what is he saying? Payback. He's going to turn it back on you, Esau. So, they're going to continue bruising us as long as they can.
 
 
-**[1 Kings 11:16](/bible/1-kings/11#v16)**  *[[1:35:26](https://www.youtube.com/watch?v=mucBwf2P-zk&t=5726s)]*
+**[1 Kings 11:16](/bible/1-kings/11#v16)**  *[[1:35:54](https://www.youtube.com/watch?v=mucBwf2P-zk&t=5754s)]*
 
 > <sup>[16](/bible/1-kings/11#v16)</sup> (For six months did Joab remain there with all Israel, until he had cut off every male in Edom:)
 
 - until he had cut off every male in Edom: So the point I want to make was that we subdued them at one point and we had them under subjection. You think they forgot that? They don't forget the Holocaust, right? They know their time is coming to end.
 
 
-**[Psalms 137:7](/bible/psalms/137#v7)**  *[[1:37:14](https://www.youtube.com/watch?v=mucBwf2P-zk&t=5834s)]*
+**[Psalms 137:7](/bible/psalms/137#v7)**  *[[1:37:47](https://www.youtube.com/watch?v=mucBwf2P-zk&t=5867s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 
@@ -372,25 +372,25 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 
 *[[1:40:56](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6056s)]* **In The News: A commentator in the clip: "David Ellison, the son of Larry Ellison, the largest single donor to the IDF, and he is the largest shareholder in TikTok."** — Do you know what the IDF is? He's the largest donor to them.
 
-*[[1:41:41](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6101s)]* **In The News: The commentator: "Larry Ellison and family own Paramount Skydance, a massive corporation which holds these brands."** — He owns BET. That's why you have the programming is just pure stupidity and debauchery under the Paramount brand. They control how the masses thinks.
+*[[1:41:33](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6093s)]* **In The News: The commentator: "Larry Ellison and family own Paramount Skydance, a massive corporation which holds these brands."** — He owns BET. That's why you have the programming is just pure stupidity and debauchery under the Paramount brand. They control how the masses thinks.
 
 *[[1:46:11](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6371s)]* **In The News: The commentator: "How are they allowed to acquire practically all of American media and social media and run it under their Israeli thumbs?"** — Okay, this is what I believe, take that with a grain of salt. Amalek is the blue blood of Esau. The family of Amalek out of the Edomite clan are the brains. They own America. They have all these politicians on the hook for doing all type of sexual immorality, and they got video. They have drawn America into wars. America's imploding on itself, and we're living in it right now.
 
-**[Luke 21:20](/bible/luke/21#v20)**  *[[1:47:57](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6477s)]*
+**[Luke 21:20](/bible/luke/21#v20)**  *[[1:49:02](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6542s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
 - And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh: That's 70 AD. It fell under Titus and Vespasian, Romans, It has always been systematically that they have played a hand in the destruction of the land of Israel. Esau has kept their hands on the neck as long as they can.
 
 
-**[Ezekiel 21:31](/bible/ezekiel/21#v31)**  *[[1:49:55](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6595s)]*
+**[Ezekiel 21:31](/bible/ezekiel/21#v31)**  *[[1:50:15](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6615s)]*
 
 > <sup>[31](/bible/ezekiel/21#v31)</sup> And I will pour out mine indignation upon thee, I will blow against thee in the fire of my wrath, and deliver thee into the hand of brutish men, and skilful to destroy.
 
 - and deliver thee into the hand of brutish men, and skilful to destroy: That's why I said these people are wise killers. They know what they doing and they will not spare young or old. They don't have no compassion in them. They are made like this.
 
 
-**[Isaiah 9:7-8](/bible/isaiah/9#v7)**  *[[1:50:43](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6643s)]*
+**[Isaiah 9:7-8](/bible/isaiah/9#v7)**  *[[1:51:59](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6719s)]*
 
 > <sup>[7](/bible/isaiah/9#v7)</sup> Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the Lord of hosts will perform this.
 
@@ -401,21 +401,21 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - The Lord sent a word into Jacob, and it hath lighted upon Israel: It says to order it with judgment and justice from henceforth forever and forever. They understand that.
 
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[1:52:29](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6749s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[1:53:03](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6783s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
 - and the kingdom shall not be left to other people: Who are these people that's going to be ruler forever? We're the only ones that don't know it's us. We think we're Jamaicans. We think we're African-Americans or Mexicans or whatever. But they understand that.
 
 
-**[Ezekiel 7:24](/bible/ezekiel/7#v24)**  *[[1:53:24](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6804s)]*
+**[Ezekiel 7:24](/bible/ezekiel/7#v24)**  *[[1:54:23](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6863s)]*
 
 > <sup>[24](/bible/ezekiel/7#v24)</sup> Wherefore I will bring the worst of the heathen, and they shall possess their houses: I will also make the pomp of the strong to cease; and their holy places shall be defiled.
 
 - Wherefore I will bring the worst of the heathen, and they shall possess their houses: Who came into the land and took the land? That's how you know that they're not the people of the promise. Because if they were, there wouldn't be no wars. These people are counterfeits. They are the worst of all the heathens.
 
 
-**[Zechariah 1:15](/bible/zechariah/1#v15)**  *[[1:55:08](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6908s)]*
+**[Zechariah 1:15](/bible/zechariah/1#v15)**  *[[1:55:17](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6917s)]*
 
 > <sup>[15](/bible/zechariah/1#v15)</sup> And I am very sore displeased with the heathen that are at ease: for I was but a little displeased, and they helped forward the affliction.
 
@@ -426,7 +426,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and they helped forward the affliction: Meaning they went overboard. They began to say, I'm God. And I painted him to look like me and I can do with this people whatever I want. Lord said, Oh boy, you went too far. You think that didn't displease God?
 
 
-**[Deuteronomy 32:26-27](/bible/deuteronomy/32#v26)**  *[[1:56:00](https://www.youtube.com/watch?v=mucBwf2P-zk&t=6960s)]*
+**[Deuteronomy 32:26-27](/bible/deuteronomy/32#v26)**  *[[1:56:42](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7002s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -437,14 +437,14 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - lest they should say, Our hand is high, and the Lord hath not done all this: And that's why the Lord said, I got to stop them, because they think it's them.
 
 
-**[Psalms 69:26](/bible/psalms/69#v26)**  *[[1:57:04](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7024s)]*
+**[Psalms 69:26](/bible/psalms/69#v26)**  *[[1:57:52](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7072s)]*
 
 > <sup>[26](/bible/psalms/69#v26)</sup> For they persecute him whom thou hast smitten; and they talk to the grief of those whom thou hast wounded.
 
 - For they persecute him whom thou hast smitten: It says they, Esau, have persecuted them, which is us, whom God has punished or smitten.
 
 
-**[Daniel 7:23-25](/bible/daniel/7#v23)**  *[[1:59:06](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7146s)]*
+**[Daniel 7:23-25](/bible/daniel/7#v23)**  *[[1:59:32](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7172s)]*
 
 > <sup>[23](/bible/daniel/7#v23)</sup> Thus he said, The fourth beast shall be the fourth kingdom upon earth, which shall be diverse from all kingdoms, and shall devour the whole earth, and shall tread it down, and break it in pieces.
 
@@ -463,7 +463,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and they shall be given into his hand until a time and times and the dividing of time: 350 years.
 
 
-**[Psalms 94:20-21](/bible/psalms/94#v20)**  *[[2:02:15](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7335s)]*
+**[Psalms 94:20-21](/bible/psalms/94#v20)**  *[[2:03:10](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7390s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
@@ -474,14 +474,14 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - They gather themselves together against the soul of the righteous: They are in concert. The Black Panthers were formed in response to the KKK to give us some type of protection. The Black Panthers are null and void, but the KKK is still standing. The government that destroyed the Black Panthers, same government that kept the KKK running.
 
 
-**[Matthew 24:22](/bible/matthew/24#v22)**  *[[2:06:12](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7572s)]*
+**[Matthew 24:22](/bible/matthew/24#v22)**  *[[2:07:02](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7622s)]*
 
 > <sup>[22](/bible/matthew/24#v22)</sup> And except those days should be shortened, there should no flesh be saved: but for the elect’s sake those days shall be shortened.
 
 - And except those days should be shortened, there should no flesh be saved: If they wasn't shortened, certainly Esau would kill us all off. They're going to become very desperate very soon. You just heard Trump say, We need to send the troops into Chicago and start getting practice. There's too many of us. They understand they're fighting for survival. They're afraid that their race is going to come to an end.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:10:51](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7851s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:11:37](https://www.youtube.com/watch?v=mucBwf2P-zk&t=7897s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -490,7 +490,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - which keep the commandments of God: I got to start killing because they're keeping the commandments.
 
 
-**[Revelation 12:15-16](/bible/revelation/12#v15)**  *[[2:14:40](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8080s)]*
+**[Revelation 12:15-16](/bible/revelation/12#v15)**  *[[2:14:50](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8090s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -519,7 +519,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and the earth opened her mouth, and swallowed up the flood which the dragon cast out of his mouth: And all the flood or lies that Christianity pushes out, this Bible swallows it up. We have a precept for everything they say. What about For God so loved the world? The world is Israel. Color doesn't matter? He explained his color in the Bible.
 
 
-**[Judith 5:20-21](/bible/judith/5#v20)**  *[[2:18:40](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8320s)]*
+**[Judith 5:20-21](/bible/judith/5#v20)**  *[[2:19:26](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8366s)]*
 
 > <sup>[20](/bible/judith/5#v20)</sup> Now therefore, my lord and governor, if there be any error in this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them.
 
@@ -530,7 +530,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - But if there be no iniquity in their nation, let my lord now pass by, lest their Lord defend them: If they come back to the laws of God, their God is going to defend them. It is each one of y'all job to bring somebody to repentance, to teach them the laws of God, because that's how we get up out of here.
 
 
-**[1 Maccabees 1:56-57](/bible/1-maccabees/1#v56)**  *[[2:21:17](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8477s)]*
+**[1 Maccabees 1:56-57](/bible/1-maccabees/1#v56)**  *[[2:22:03](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8523s)]*
 
 > <sup>[56](/bible/1-maccabees/1#v56)</sup> And when they had rent in pieces the books of the law which they found, they burnt them with fire.
 
@@ -541,42 +541,42 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - the king's commandment was, that they should put him to death: Out of all the raping and the murdering and the gold, the most important thing is get that book. We going to keep a copy and we going to paint our images in it. The next generation, we going to show them white Jesus, white Moses, everything white. They know this book is real.
 
 
-**[1 Maccabees 1:49](/bible/1-maccabees/1#v49)**  *[[2:24:04](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8644s)]*
+**[1 Maccabees 1:49](/bible/1-maccabees/1#v49)**  *[[2:24:24](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8664s)]*
 
 > <sup>[49](/bible/1-maccabees/1#v49)</sup> To the end they might forget the law, and change all the ordinances.
 
 - To the end they might forget the law, and change all the ordinances: They want to forget the laws and change. Destroy the book, forget the law.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[2:24:04](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8644s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[2:24:34](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8674s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 - wherein the heathen had sought to paint the likeness of their images: So all that war and you want to color in a book you believe.
 
 
-**[Revelation 18:13](/bible/revelation/18#v13)**  *[[2:24:53](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8693s)]*
+**[Revelation 18:13](/bible/revelation/18#v13)**  *[[2:25:10](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8710s)]*
 
 > <sup>[13](/bible/revelation/18#v13)</sup> And cinnamon, and odours, and ointments, and frankincense, and wine, and oil, and fine flour, and wheat, and beasts, and sheep, and horses, and chariots, and slaves, and souls of men.
 
 - and slaves, and souls of men: That's what they want. Slaves and souls of men. The souls of men is the mind caught up in Christianity.
 
 
-**[Job 23:13](/bible/job/23#v13)**  *[[2:24:53](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8693s)]*
+**[Job 23:13](/bible/job/23#v13)**  *[[2:25:36](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8736s)]*
 
 > <sup>[13](/bible/job/23#v13)</sup> But he is in one mind, and who can turn him? and what his soul desireth, even that he doeth.
 
 - and what his soul desireth, even that he doeth: That goes back to the souls of men. You read one Bible, you could see the color of Christ is in the Bible. They got you, bro. They got you in a trick bag.
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[2:25:46](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8746s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[2:26:14](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8774s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
 - which deceiveth the whole world: He deceiveth the whole world with his lies.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[2:26:28](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8788s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[2:26:32](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8792s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -587,28 +587,28 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and great fear fell upon them which saw them: You better be afraid. You thought you gonna deceive us. You thought you gonna keep us in Christianity.
 
 
-**[Ezekiel 37:12](/bible/ezekiel/37#v12)**  *[[2:27:59](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8879s)]*
+**[Ezekiel 37:12](/bible/ezekiel/37#v12)**  *[[2:28:28](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8908s)]*
 
 > <sup>[12](/bible/ezekiel/37#v12)</sup> Therefore prophesy and say unto them, Thus saith the Lord God; Behold, O my people, I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel.
 
 - Behold, O my people, I will open your graves: The grave is America for us. Wake up. Get up. You're the children of the promise. The kingdom belongs to us. That army is being risen up right now.
 
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[2:28:50](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8930s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[2:29:04](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8944s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
 - for the accuser of our brethren is cast down: It says accuser is cast down.
 
 
-**[Obadiah 1:18](/bible/obadiah/1#v18)**  *[[2:29:35](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8975s)]*
+**[Obadiah 1:18](/bible/obadiah/1#v18)**  *[[2:29:38](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8978s)]*
 
 > <sup>[18](/bible/obadiah/1#v18)</sup> And the house of Jacob shall be a fire, and the house of Joseph a flame, and the house of Esau for stubble, and they shall kindle in them, and devour them; and there shall not be any remaining of the house of Esau; for the Lord hath spoken it.
 
 - And the house of Jacob shall be a fire, and the house of Joseph a flame: You don't think they believe that?
 
 
-**[Jeremiah 50:33-34](/bible/jeremiah/50#v33)**  *[[2:29:35](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8975s)]*
+**[Jeremiah 50:33-34](/bible/jeremiah/50#v33)**  *[[2:29:38](https://www.youtube.com/watch?v=mucBwf2P-zk&t=8978s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
@@ -625,14 +625,14 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - and disquiet the inhabitants of Babylon: And that's not ancient Babylon. That's modern-day Babylon. God is going to redeem us. He is strong.
 
 
-**[Obadiah 1:20](/bible/obadiah/1#v20)**  *[[2:31:03](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9063s)]*
+**[Obadiah 1:20](/bible/obadiah/1#v20)**  *[[2:31:36](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9096s)]*
 
 > <sup>[20](/bible/obadiah/1#v20)</sup> And the captivity of this host of the children of Israel shall possess that of the Canaanites, even unto Zarephath; and the captivity of Jerusalem, which is in Sepharad, shall possess the cities of the south.
 
 - and the captivity of Jerusalem, which is in Sepharad, shall possess the cities of the south: We're taking everything.
 
 
-**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[2:31:47](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9107s)]*
+**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[2:32:14](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9134s)]*
 
 > <sup>[9](/bible/revelation/13#v9)</sup> If any man have an ear, let him hear.
 
@@ -645,14 +645,14 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - Here is the patience and the faith of the saints: That's what we're waiting on.
 
 
-**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:32:31](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9151s)]*
+**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:32:40](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9160s)]*
 
 > <sup>[14](/bible/revelation/12#v14)</sup> And to the woman were given two wings of a great eagle, that she might fly into the wilderness, into her place, where she is nourished for a time, and times, and half a time, from the face of the serpent.
 
 - into her place, where she is nourished for a time, and times, and half a time: We ended up here in America.
 
 
-**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[2:33:11](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9191s)]*
+**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[2:33:44](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9224s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -669,7 +669,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - be thou faithful unto death: So wait a second. They going to kill us because they're not the Jews. They going to throw us in prison because they're not the Jews.
 
 
-**[Revelation 3:8](/bible/revelation/3#v8)**  *[[2:34:37](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9277s)]*
+**[Revelation 3:8](/bible/revelation/3#v8)**  *[[2:35:19](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9319s)]*
 
 > <sup>[8](/bible/revelation/3#v8)</sup> I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.
 
@@ -680,14 +680,14 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - for thou hast a little strength: We don't got no army.
 
 
-**[Revelation 2:27](/bible/revelation/2#v27)**  *[[2:35:25](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9325s)]*
+**[Revelation 2:27](/bible/revelation/2#v27)**  *[[2:35:55](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9355s)]*
 
 > <sup>[27](/bible/revelation/2#v27)</sup> And he shall rule them with a rod of iron; as the vessels of a potter shall they be broken to shivers: even as I received of my Father.
 
 - even as I received of my Father: As he received dominion of his father, it's going to be given to us.
 
 
-**[1 John 4:18](/bible/1-john/4#v18)**  *[[2:36:09](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9369s)]*
+**[1 John 4:18](/bible/1-john/4#v18)**  *[[2:36:36](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9396s)]*
 
 > <sup>[18](/bible/1-john/4#v18)</sup> There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.
 
@@ -696,35 +696,35 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 - because fear hath torment: You're not going to shut us up. We know that you are not the Jews. We know the real Jews are black. We are the children of the promise. The land that you're in does not belong to you. But don't worry. God is going to take a hold on us tight.
 
 
-**[1 John 2:14](/bible/1-john/2#v14)**  *[[2:36:51](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9411s)]*
+**[1 John 2:14](/bible/1-john/2#v14)**  *[[2:37:19](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9439s)]*
 
 > <sup>[14](/bible/1-john/2#v14)</sup> I have written unto you, fathers, because ye have known him that is from the beginning. I have written unto you, young men, because ye are strong, and the word of God abideth in you, and ye have overcome the wicked one.
 
 - and ye have overcome the wicked one: We overcome. Who's the wicked one?
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[2:37:38](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9458s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[2:37:41](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9461s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
 - and they shall call them, The border of wickedness: That's the wicked one. Esau is the border of wickedness.
 
 
-**[1 Peter 3:15](/bible/1-peter/3#v15)**  *[[2:37:38](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9458s)]*
+**[1 Peter 3:15](/bible/1-peter/3#v15)**  *[[2:38:32](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9512s)]*
 
 > <sup>[15](/bible/1-peter/3#v15)</sup> But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:
 
 - and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear: We're never going to be afraid to speak the truth of this Bible. We're not going to be afraid to say, You ain't the Jew. You a counterfeit.
 
 
-**[Wisdom of Solomon 2:16](/bible/wisdom-of-solomon/2#v16)**  *[[2:38:30](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9510s)]*
+**[Wisdom of Solomon 2:16](/bible/wisdom-of-solomon/2#v16)**  *[[2:39:06](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9546s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/2#v16)</sup> We are esteemed of him as counterfeits: he abstaineth from our ways as from filthiness: he pronounceth the end of the just to be blessed, and maketh his boast that God is his father.
 
 - We are esteemed of him as counterfeits: It says he's a counterfeit. Counterfeit. Fake.
 
 
-**[Hebrews 11:39-40](/bible/hebrews/11#v39)**  *[[2:39:16](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9556s)]*
+**[Hebrews 11:39-40](/bible/hebrews/11#v39)**  *[[2:41:09](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9669s)]*
 
 > <sup>[39](/bible/hebrews/11#v39)</sup> And these all, having obtained a good report through faith, received not the promise:
 >
@@ -744,7 +744,7 @@ Reading from On-screen list he sent in: "Major European colonialism conquest"  *
 
 ## In Closing
 
-*[[2:41:34](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9694s)]* So we ain't going to keep quiet. This is it. This is what we signed up for. I pray y'all learn something. Christ bless you all.
+*[[2:41:49](https://www.youtube.com/watch?v=mucBwf2P-zk&t=9709s)]* So we ain't going to keep quiet. This is it. This is what we signed up for. I pray y'all learn something. Christ bless you all.
 
 ---
 

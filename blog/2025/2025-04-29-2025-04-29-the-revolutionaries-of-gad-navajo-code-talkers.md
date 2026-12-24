@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom"]
 
 ## Scriptures Opened
 
-**[Baruch 3:36](/bible/baruch/3#v36)**  *[[1:27](https://www.youtube.com/watch?v=IDPM2zzSSvU&t=87s)]*
+**[Baruch 3:36](/bible/baruch/3#v36)**  *[[2:12](https://www.youtube.com/watch?v=IDPM2zzSSvU&t=132s)]*
 
 > <sup>[36](/bible/baruch/3#v36)</sup> He hath found out all the way of knowledge, and hath given it unto Jacob his servant, and to Israel his beloved.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom"]
 - Codes like Morse code kept being broken, and they were ambushed and losing battles; when all else failed, they came to the Navajo Code Talkers, and the enemy's most skilled cryptographers couldn't break it.
 
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[3:15](https://www.youtube.com/watch?v=IDPM2zzSSvU&t=195s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[4:02](https://www.youtube.com/watch?v=IDPM2zzSSvU&t=242s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 

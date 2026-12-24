@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 
 ## Scriptures Opened
 
-**[2 Timothy 2:19-21](/bible/2-timothy/2#v19)**  *[[14:53](https://www.youtube.com/watch?v=D8RSC47zvjk&t=893s)]*
+**[2 Timothy 2:19-21](/bible/2-timothy/2#v19)**  *[[15:08](https://www.youtube.com/watch?v=D8RSC47zvjk&t=908s)]*
 
 > <sup>[19](/bible/2-timothy/2#v19)</sup> Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.
 
@@ -76,9 +76,9 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - sanctified, and meet for the master's use: Meet for the master's use, meaning you're going to be good for the master's use.
 
 
-*[[33:07](https://www.youtube.com/watch?v=D8RSC47zvjk&t=1987s)]* The last time I went over this topic, I touch on heresies and congregational. I touched on that two weeks ago. Those of you all that missed the class, go back two weeks ago so you could get that part of it. Today I'm gonna touch on personal and marriage. You understand? Now these things that I'm going over is usually things that you're going to go through in the truth that go and define whether you are a vessel to honor or a vessel to dishonor. Today what I'm going to touch on, I'm going to touch on your personal. The personal things that we deal with inside here, that you deal with, that are going to determine whether you are a vessel to honor or a vessel to dishonor.
+*[[33:20](https://www.youtube.com/watch?v=D8RSC47zvjk&t=2000s)]* The last time I went over this topic, I touch on heresies and congregational. I touched on that two weeks ago. Those of you all that missed the class, go back two weeks ago so you could get that part of it. Today I'm gonna touch on personal and marriage. You understand? Now these things that I'm going over is usually things that you're going to go through in the truth that go and define whether you are a vessel to honor or a vessel to dishonor. Today what I'm going to touch on, I'm going to touch on your personal. The personal things that we deal with inside here, that you deal with, that are going to determine whether you are a vessel to honor or a vessel to dishonor.
 
-**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[35:05](https://www.youtube.com/watch?v=D8RSC47zvjk&t=2105s)]*
+**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[35:19](https://www.youtube.com/watch?v=D8RSC47zvjk&t=2119s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -105,9 +105,9 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - even denying the Lord that bought them, and bring upon themselves swift destruction: Some people even say, we don't believe in Jesus Christ, we ain't following Christ. That's what they say. But the scripture said when you do that you bring upon themselves swift destruction. You gonna be destroyed. You're not gonna get confused by no heresies. That's why we read in Timothy early on, it says that the Lord know those that are his. Because if you are his, you're not gonna get caught up in no heresy, and nobody gonna come and tell you the Sabbath start in the morning and all of a sudden you believe that. If you are elect, then nobody could confuse you with them doctrines, man.
 
 
-*[[52:05](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3125s)]* So I'm going to deal with personal. We're dealing with your personal problems that you deal with. A lot of time the personal things that you brothers and sisters is going through, those things going to define whether you're going to get the kingdom. Those things going to define whether you are vessel to honor or a vessel to dishonor.
+*[[51:50](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3110s)]* So I'm going to deal with personal. We're dealing with your personal problems that you deal with. A lot of time the personal things that you brothers and sisters is going through, those things going to define whether you're going to get the kingdom. Those things going to define whether you are vessel to honor or a vessel to dishonor.
 
-**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[52:42](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3162s)]*
+**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[52:50](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3170s)]*
 
 > <sup>[13](/bible/proverbs/28#v13)</sup> He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.
 
@@ -120,9 +120,9 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - shall have mercy: So if you confess and forsake, that's when you're gonna have mercy, man. So the vessels to honor, they gonna confess and they're gonna forsake it. The vessels to dishonor is you brothers and sisters, you're not gonna confess, you're not gonna forsake. You're gonna just keep doing what you're doing. You're going to keep doing it on the low and think nobody see me. I just come to class on Saturdays. Why is he so confused? Because you've been having sex with hoes on the low secretly and you got Satan on you. So now your mind is not clear to see that doctrine that was just brought out as a heresy. So no, you're not gonna prosper. That's what it mean.
 
 
-*[[59:42](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3582s)]* Ask yourself, you brothers and sisters. Ask yourself, what vessel am I? Am I a vessel to dishonor? Am I that vessel that God created just for destruction? If you sitting down there and you speaking evil about men that the Lord put over you, guess what, nine out of ten time you are that vessel to dishonor. If you sit back speaking evil about any of your brothers and sisters, you understand, most likely you are a vessel to dishonor.
+*[[59:32](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3572s)]* Ask yourself, you brothers and sisters. Ask yourself, what vessel am I? Am I a vessel to dishonor? Am I that vessel that God created just for destruction? If you sitting down there and you speaking evil about men that the Lord put over you, guess what, nine out of ten time you are that vessel to dishonor. If you sit back speaking evil about any of your brothers and sisters, you understand, most likely you are a vessel to dishonor.
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:01:05](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3665s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:01:12](https://www.youtube.com/watch?v=D8RSC47zvjk&t=3672s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - All these evil things come from within, and defile the man: So all these things come from within you. But it's up to you all to control these things, these things that's inside of you, because each one of you all got different things. Some of you sisters used to be a lesbian. What you gonna do? Would you repent, get a husband, have a family as the scripture say, and do what's right? So that's why I'm telling you all, these personal things that you're dealing with inside are going to determine what vessel you are.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:15:55](https://www.youtube.com/watch?v=D8RSC47zvjk&t=4555s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:16:12](https://www.youtube.com/watch?v=D8RSC47zvjk&t=4572s)]*
 
   Precepts:
   - **[Psalms 119:142](/bible/psalms/119#v142)**
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - And such were some of you: All right, let me just be straight. They mean that some of you brothers inside, you probably used to live that life. Some of you all probably used to go down that road. That's what Paul is letting us know here in the church of Corinth. You had ex-thieves, you had ex-extortioners, you had ex-drunkards, you had ex-brothers that were effeminate, and you had also ex-homosexuals. But guess what, they repented. So the same thing back then, the same thing today. The thing is, is that once you repent, that should no more be there, man. Let me just say this. All of you all dealing with things inside here, do not let your sins overcome you. If you allow your sins to overcome you, you become a vessel to dishonor. As I said, everything we just read in Second Corinthians six and nine, them spirits is inside here. But you brothers and sisters, you all gotta overcome. You gotta fight these demons. Do not let these demons rise upon you and overtake you and overcome you.
 
 
-**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:27:08](https://www.youtube.com/watch?v=D8RSC47zvjk&t=5228s)]*
+**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:27:18](https://www.youtube.com/watch?v=D8RSC47zvjk&t=5238s)]*
 
 > <sup>[20](/bible/2-peter/2#v20)</sup> For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
 
@@ -201,7 +201,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - to turn from the holy commandment delivered unto them: So it's best you never knew it, then you knew it and then turn from it. You end up turning when you are that vessel to dishonor. You don't want to overcome or fight your personal sins, your personal demons you dealing with.
 
 
-**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[1:33:28](https://www.youtube.com/watch?v=D8RSC47zvjk&t=5608s)]*
+**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[1:33:40](https://www.youtube.com/watch?v=D8RSC47zvjk&t=5620s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - seven other spirits more wicked than himself: You overcome something, your demon, and then that demon come back, and guess what, you empty and swept. You have been infiltrated by Satan. You got seven more demons worse than the first on you right now, and you have become a vessel to dishonor.
 
 
-**[Matthew 13:22](/bible/matthew/13#v22)**  *[[1:43:41](https://www.youtube.com/watch?v=D8RSC47zvjk&t=6221s)]*
+**[Matthew 13:22](/bible/matthew/13#v22)**  *[[1:44:05](https://www.youtube.com/watch?v=D8RSC47zvjk&t=6245s)]*
 
 > <sup>[22](/bible/matthew/13#v22)</sup> He also that received seed among the thorns is he that heareth the word; and the care of this world, and the deceitfulness of riches, choke the word, and he becometh unfruitful.
 
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - and he becometh unfruitful: If you are that vessel to dishonor, you gonna be that brother that the deceitfulness of riches and the cares of this world choke the word that been planted in you, and you're going to become unfruitful. Unfruitful meaning you're not going to bring forth the fruits of the spirit. Why are you going to become unfruitful? Because you love this world. You not seeking first the kingdom of God and his righteousness. The first thing you seeking is your own.
 
 
-**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[1:53:30](https://www.youtube.com/watch?v=D8RSC47zvjk&t=6810s)]*
+**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[1:53:55](https://www.youtube.com/watch?v=D8RSC47zvjk&t=6835s)]*
 
 > <sup>[10](/bible/2-timothy/4#v10)</sup> For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - Titus unto Dalmatia: So Titus left and went back into the world. Titus was there with Paul to help and to set up the churches. Titus was setting up the bishops in the churches. But it says that Titus, he end up loving the world and he end up going back into the world. And that showed that Titus was a vessel to dishonor. He was not a vessel to honor. If he was a vessel to honor he would endure to the end. He went back in the world because he loved the present world. You all think it was bad today, but back then they had orgies in public.
 
 
-**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:59:08](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7148s)]*
+**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:59:28](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7168s)]*
 
 > <sup>[12](/bible/1-corinthians/10#v12)</sup> Wherefore let him that thinketh he standeth take heed lest he fall.
 
@@ -257,23 +257,23 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
 
-**[Titus 3:15](/bible/titus/3#v15)**  *[[2:01:45](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7305s)]*
+**[Titus 3:15](/bible/titus/3#v15)**  *[[2:02:15](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7335s)]*
 
 > <sup>[15](/bible/titus/3#v15)</sup> All that are with me salute thee. Greet them that love us in the faith. Grace be with you all. Amen. It was written to Titus, ordained the first bishop of the church of the Cretians, from Nicopolis of Macedonia.
 
 - It was written to Titus, ordained the first bishop of the church of the Cretians: When you read the book of Titus, this is a brother that used to rule with Paul. But Titus went back into the world. This letter was written to Titus. He was ordained the first bishop of the church of Crete, Cretians. So Titus, he was the first bishop, meaning he was the top bishop of the church in that area. So in all of this, Titus, he loved this world and he ended up going back into the world.
 
 
-*[[2:04:06](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7446s)]* So all of you brothers and sisters got to examine yourself and ask yourself, what vessel am I? Am I a vessel to honor or am I a vessel to dishonor? Do I love this world? Would I let my sins overcome me, and would I go backward into this world? Am I going to overcome the things that I'm dealing with right now? When brothers and sisters know that I'm wrong, would I fight and overcome these things? This is what you got to ask yourself.
+*[[2:04:08](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7448s)]* So all of you brothers and sisters got to examine yourself and ask yourself, what vessel am I? Am I a vessel to honor or am I a vessel to dishonor? Do I love this world? Would I let my sins overcome me, and would I go backward into this world? Am I going to overcome the things that I'm dealing with right now? When brothers and sisters know that I'm wrong, would I fight and overcome these things? This is what you got to ask yourself.
 
-**[1 Corinthians 10:12](/bible/1-corinthians/10#v12)**  *[[2:04:51](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7491s)]*
+**[1 Corinthians 10:12](/bible/1-corinthians/10#v12)**  *[[2:04:54](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7494s)]*
 
 > <sup>[12](/bible/1-corinthians/10#v12)</sup> Wherefore let him that thinketh he standeth take heed lest he fall.
 
 - Wherefore let him that thinketh he standeth take heed lest he fall: So brothers, always remember this, man, you coming to the truth. Understand, listen, if you don't take heed and examine yourself, you're gonna end up falling, man. You think you stand, take heed lest you fall.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[2:05:19](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7519s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[2:05:38](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7538s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
@@ -282,7 +282,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - but the wicked shall fall into mischief: But if you wicked, guess what, you're gonna fall into mischief. You ain't gonna get back up and repent from that thing you fall from, from that mistake. You're gonna just fall into mischief and keep doing evil upon evil upon evil. But the scripture says a just man going to fall and he gonna get up back, man.
 
 
-**[2 Timothy 4:3-5](/bible/2-timothy/4#v3)**  *[[2:07:58](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7678s)]*
+**[2 Timothy 4:3-5](/bible/2-timothy/4#v3)**  *[[2:08:05](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7685s)]*
 
 > <sup>[3](/bible/2-timothy/4#v3)</sup> For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;
 
@@ -301,7 +301,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - endure afflictions, do the work of an evangelist, make full proof of thy ministry: So the scripture says to endure affliction. Do the work of an evangelist, meaning travel and teach the world. Each one of us in here got to make full proof of our ministry.
 
 
-**[Romans 1:28-31](/bible/romans/1#v28)**  *[[2:11:20](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7880s)]*
+**[Romans 1:28-31](/bible/romans/1#v28)**  *[[2:11:24](https://www.youtube.com/watch?v=D8RSC47zvjk&t=7884s)]*
 
 > <sup>[28](/bible/romans/1#v28)</sup> And even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient;
 
@@ -326,11 +326,11 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 > <sup>[31](/bible/romans/1#v31)</sup> Without understanding, covenantbreakers, without natural affection, implacable, unmerciful:
 
 
-*[[2:15:15](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8115s)]* This is what I want you all to understand. The vessel to dishonor, God will use that vessel. The reason why you here is because God called you here and you are being tried. But whether you are the vessel to honor or to dishonor is going to be proved by your actions. But one thing I know for sure: God is gonna use you once you here. So my point is that even though you are a vessel to dishonor, the Lord is gonna use you.
+*[[2:15:41](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8141s)]* This is what I want you all to understand. The vessel to dishonor, God will use that vessel. The reason why you here is because God called you here and you are being tried. But whether you are the vessel to honor or to dishonor is going to be proved by your actions. But one thing I know for sure: God is gonna use you once you here. So my point is that even though you are a vessel to dishonor, the Lord is gonna use you.
 
 *[[2:17:51](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8271s)]* Did Judas get super powers? Yes. Judas Iscariot had superpowers. He had healing powers. Judas was used. So Judas was used. God used them for what he used them for. So as I said, if you are a vessel to honor or to dishonor, you're going to be used, man. God will use you.
 
-**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[2:19:01](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8341s)]*
+**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[2:19:11](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8351s)]*
 
 > <sup>[15](/bible/revelation/3#v15)</sup> I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.
 >
@@ -339,14 +339,14 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - I will spue thee out of my mouth: So this is what Christ is saying to us. Christ said, listen, a lot of y'all I'm gonna reject, man. I'm gonna use you and spit you out. That's showing you that the Lord, he going to use you to do what he wants in this truth. That's just what it is. I see it happen over and over and over and over. And who does he do that to? He does that to the vessel to dishonor. You're gonna be here a year, two years, three years, or even longer, sometime eight, nine years, but something happened to offend him, then he turned.
 
 
-**[Philippians 1:15](/bible/philippians/1#v15)**  *[[2:20:47](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8447s)]*
+**[Philippians 1:15](/bible/philippians/1#v15)**  *[[2:20:55](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8455s)]*
 
 > <sup>[15](/bible/philippians/1#v15)</sup> Some indeed preach Christ even of envy and strife; and some also of good will:
 
 - Some indeed preach Christ even of envy and strife: So you got some people, they teach Christ in envy and they teach Christ in strife. And some teach Christ and they have a good will.
 
 
-**[Galatians 5:26](/bible/galatians/5#v26)**  *[[2:22:32](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8552s)]*
+**[Galatians 5:26](/bible/galatians/5#v26)**  *[[2:23:03](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8583s)]*
 
 > <sup>[26](/bible/galatians/5#v26)</sup> Let us not be desirous of vain glory, provoking one another, envying one another.
 
@@ -357,7 +357,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - envying one another: Everybody's not going to be on the same level of understanding. The Lord gave different brothers different gifts for his glory and for his reason. What you should be doing is watching another brother gift and being like, you know what, I want to learn, I could learn from him. Your brother got a gift, he got a skill that God gave him, learn from him. Don't envy him.
 
 
-**[Philippians 1:15-18](/bible/philippians/1#v15)**  *[[2:26:20](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8780s)]*
+**[Philippians 1:15-18](/bible/philippians/1#v15)**  *[[2:26:28](https://www.youtube.com/watch?v=D8RSC47zvjk&t=8788s)]*
 
 > <sup>[15](/bible/philippians/1#v15)</sup> Some indeed preach Christ even of envy and strife; and some also of good will:
 
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "money", "sabbath", "sexua
 - whether in pretence, or in truth, Christ is preached: Teaching in pretense, meaning you don't really believe. You faking it. You don't really believe in the Bible. You believe in science and DNA. Once Christ is being preached, that's all we care about.
 
 
-**[1 Corinthians 9:17](/bible/1-corinthians/9#v17)**  *[[2:32:40](https://www.youtube.com/watch?v=D8RSC47zvjk&t=9160s)]*
+**[1 Corinthians 9:17](/bible/1-corinthians/9#v17)**  *[[2:32:48](https://www.youtube.com/watch?v=D8RSC47zvjk&t=9168s)]*
 
 > <sup>[17](/bible/1-corinthians/9#v17)</sup> For if I do this thing willingly, I have a reward: but if against my will, a dispensation of the gospel is committed unto me.
 

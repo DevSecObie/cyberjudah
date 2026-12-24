@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 
 ## Introduction
 
-*[[15:14](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=914s)]* Men of Israel, sons of God, patient saints, sons of God, salute down face. Sisters, to the honorable daughters of Sarah, we say shalom, shalom, shalom. Happy Sabbath to you all, man. Happy Sabbath to you all online. Right now I'm in Jersey. I hope you brothers and sisters having a blessed Sabbath. Hope you all is in the spirit on the Lord's day. Now the topic I'm touching on is bastards. I'm going to touch on that today, bastards. I want you to go to Hebrews 12 and 8 and start off there.
+*[[15:42](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=942s)]* Men of Israel, sons of God, patient saints, sons of God, salute down face. Sisters, to the honorable daughters of Sarah, we say shalom, shalom, shalom. Happy Sabbath to you all, man. Happy Sabbath to you all online. Right now I'm in Jersey. I hope you brothers and sisters having a blessed Sabbath. Hope you all is in the spirit on the Lord's day. Now the topic I'm touching on is bastards. I'm going to touch on that today, bastards. I want you to go to Hebrews 12 and 8 and start off there.
 
 ## Scriptures Opened
 
-**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[16:46](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1006s)]*
+**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[17:33](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1053s)]*
 
 > <sup>[8](/bible/hebrews/12#v8)</sup> But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - But if ye be without chastisement: This is giving you an idea of a role that a father supposed to play. A father supposed to be in a kid life to correct him, to guide him.
 
 
-**[Numbers 1:18](/bible/numbers/1#v18)**  *[[21:46](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1306s)]*
+**[Numbers 1:18](/bible/numbers/1#v18)**  *[[22:27](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1347s)]*
 
 > <sup>[18](/bible/numbers/1#v18)</sup> And they assembled all the congregation together on the first day of the second month, and they declared their pedigrees after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, by their polls.
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - they declared their pedigrees after their families: Because what if me as a brother go deal with somebody of another nation? That's wrong, don't get me wrong, that's don't supposed to be done, but our forefathers did that in the past, and thus that's why we got our people looking different. You see how the Puerto Ricans look, you see how Dominicans look, you see how we got some brothers and sisters that look like Moab. So that's from mixing with the nations. But the point is that if the father is Israel, then that kid is Israel.
 
 
-**[1 Esdras 8:69-70](/bible/1-esdras/8#v69)**  *[[23:35](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1415s)]*
+**[1 Esdras 8:69-70](/bible/1-esdras/8#v69)**  *[[24:34](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1474s)]*
 
 > <sup>[69](/bible/1-esdras/8#v69)</sup> The nation of Israel, the princes, the priests and Levites, have not put away from them the strange people of the land, nor the pollutions of the Gentiles, to wit, of the Canaanites, Hittites, Pheresites, Jebusites, and the Moabites, Egyptians, and Edomites.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - the holy seed is mixed with the strange people of the land: So this is what Israel did. This is what we did. Even back then we was mixing our seed with the strange people of the land. And if you mix your seed with the seed of the people of the land, what's going to end up happening? You end up looking like the people of the land. Some of us mix with East Indian. Some of us mix with Esau. So there's different looks amongst Israel, but it's all stem from us mixing amongst the nation when the Lord told us not to do that.
 
 
-**[Hosea 7:8](/bible/hosea/7#v8)**  *[[25:50](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1550s)]*
+**[Hosea 7:8](/bible/hosea/7#v8)**  *[[26:20](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1580s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - Ephraim is a cake not turned: We cannot judge when it comes to Israel by how somebody look. The phenotype. Because the thing is that we have mixed ourselves amongst the nations. The seed of Israel have mingled among the nation, thus the children of Israel look different and some of us looking like the other nations. We are like a cake unturned. Some of us dark, some of us is light-skinned. So we cannot judge by appearance. And a momser is not somebody that is mixed.
 
 
-**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[29:36](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1776s)]*
+**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[30:12](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=1812s)]*
 
 > <sup>[8](/bible/hebrews/12#v8)</sup> But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons.
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - then are ye bastards: If you're in this truth and you ain't going through the same thing that everybody is going through, the chastening, you got to sit down and ask yourself, "Am I a bastard?"
 
 
-**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[33:32](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=2012s)]*
+**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[34:04](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=2044s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - acceptable men in the furnace of adversity: If nothing bad ain't happening to you, you is a bastard. If everything is happy-go-lucky, no, that's what they teach in the Christian church. You come to serve the Lord, the Bible said prepare your soul for temptation. First and foremost, your family members and everybody, they're going to say, "Oh, you in a cult."
 
 
-**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[42:00](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=2520s)]*
+**[Hebrews 12:8](/bible/hebrews/12#v8)**  *[[42:30](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=2550s)]*
 
 > <sup>[8](/bible/hebrews/12#v8)</sup> But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - then are ye bastards: They came, they learned this gospel, they came into the truth, they say they repented, and God became their father. And whatever sins they was dealing with, they never overcame it, and because they never overcame their sins, they became bastards, meaning the Lord stopped dealing with them. They are not partaker of the same affliction that everybody going through. Why? Because the Lord don't give a damn about them no more.
 
 
-**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[43:52](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=2632s)]*
+**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[44:36](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=2676s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
@@ -139,7 +139,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - let us lay aside every weight, and the sin which doth so easily beset us: None of y'all is perfect. All of you all got issues. All of you are sick. That's why you all here. Each one of you all got to deal with it and overcome it.
 
 
-**[2 Esdras 14:14-16](/bible/2-esdras/14#v14)**  *[[49:24](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=2964s)]*
+**[2 Esdras 14:14-16](/bible/2-esdras/14#v14)**  *[[50:13](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3013s)]*
 
 > <sup>[14](/bible/2-esdras/14#v14)</sup> Let go from thee mortal thoughts, cast away the burdens of man, put off now the weak nature,
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - For yet greater evils than those which thou hast seen happen shall be done hereafter: So we are living in the greater evils. You got the coronavirus. You got all these wars taking place. You got them natural disasters, them tsunamis, earthquakes. So we all must prepare ourselves to escape from these evils, because we want the Lord to protect us when these things take place.
 
 
-**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[54:42](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3282s)]*
+**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[54:54](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3294s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
@@ -169,7 +169,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - let us run with patience the race that is set before us: There is a race set before us, brothers. The Bible says we gotta run that race with patience.
 
 
-**[Ecclesiastes 9:11](/bible/ecclesiastes/9#v11)**  *[[57:34](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3454s)]*
+**[Ecclesiastes 9:11](/bible/ecclesiastes/9#v11)**  *[[57:59](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3479s)]*
 
 > <sup>[11](/bible/ecclesiastes/9#v11)</sup> I returned, and saw under the sun, that the race is not to the swift, nor the battle to the strong, neither yet bread to the wise, nor yet riches to men of understanding, nor yet favour to men of skill; but time and chance happeneth to them all.
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - the race is not to the swift: The zeal is when you just come in, you always want to do something for the truth. But as time goes on, the zeal start dying. Your zeal from the first time you come into this truth, it does decrease over time. That's why the scripture says the race is not for the swift, but for those that are going to endure. When you go through these trials and tribulations and chastisement, would you endure? That's what it is about.
 
 
-**[Hebrews 12:1-2](/bible/hebrews/12#v1)**  *[[1:01:10](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3670s)]*
+**[Hebrews 12:1-2](/bible/hebrews/12#v1)**  *[[1:01:49](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3709s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - Looking unto Jesus the author and finisher of our faith: Christ understand everything that we are going through. None of us could make no excuse. He was in the flesh, and the same things we going through, he was going through. You think he didn't get horny? He got horny, but he maintained. You understand the kind of power Christ had, but he controlled himself. It's the same way all you brothers have to learn to control yourself.
 
 
-**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:04:46](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3886s)]*
+**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:05:09](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3909s)]*
 
 > <sup>[15](/bible/hebrews/4#v15)</sup> For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - but was in all points tempted like as we are: So Christ was tempted on all points the same way how we are. Satan said, "Listen, I give you all the riches and all of that. Just bow down and worship me." Christ was tempted on every different level, but he overcame.
 
 
-**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[1:06:22](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=3982s)]*
+**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[1:06:47](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4007s)]*
 
 > <sup>[2](/bible/hebrews/12#v2)</sup> Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - and is set down at the right hand of the throne of God: So after all of that Christ went through, right now Christ is sitting on the right hand of the throne of God. And he had to endure all these things, the cross, the contradiction of men, of evil men.
 
 
-**[Mark 15:16-20](/bible/mark/15#v16)**  *[[1:09:32](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4172s)]*
+**[Mark 15:16-20](/bible/mark/15#v16)**  *[[1:09:56](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4196s)]*
 
 > <sup>[16](/bible/mark/15#v16)</sup> And the soldiers led him away into the hall, called Pretorium; and they call together the whole band.
 >
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - and led him out to crucify him: That's what they did to Christ. They made fun of him, they spit on him, they put thorns upon his head, and this man was a Black man. If Christ was here today, he would have been a revolutionary, just like what you see we doing right now. He would not be up in the Christianity church. We the Israelites be the only realest thing on this earth.
 
 
-**[Hebrews 12:3](/bible/hebrews/12#v3)**  *[[1:14:11](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4451s)]*
+**[Hebrews 12:3](/bible/hebrews/12#v3)**  *[[1:14:36](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4476s)]*
 
 > <sup>[3](/bible/hebrews/12#v3)</sup> For consider him that endured such contradiction of sinners against himself, lest ye be wearied and faint in your minds.
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - lest ye be wearied and faint in your minds: Because the same thing they did to him, they gone do to you. So you see how the sinners was coming against him, and the same thing the followers of Christ is gonna go through.
 
 
-**[John 16:2](/bible/john/16#v2)**  *[[1:15:56](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4556s)]*
+**[John 16:2](/bible/john/16#v2)**  *[[1:17:20](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4640s)]*
 
 > <sup>[2](/bible/john/16#v2)</sup> They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.
 
@@ -256,7 +256,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - whosoever killeth you will think that he doeth God service: Satan gonna put that illusion on you for you to think that you're doing God's will, but you're really working for Satan. People are going to attack you, people going to kill you, and they're going to think that they are doing God's service. They really think they are doing God's will, but they are doing the will of the devil, the will of Satan. They really are bastards.
 
 
-**[Isaiah 53:1-3](/bible/isaiah/53#v1)**  *[[1:18:24](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4704s)]*
+**[Isaiah 53:1-3](/bible/isaiah/53#v1)**  *[[1:19:26](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=4766s)]*
 
 > <sup>[1](/bible/isaiah/53#v1)</sup> Who hath believed our report? and to whom is the arm of the Lord revealed?
 
@@ -285,9 +285,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - a man of sorrows: So Christ was full of sorrows, the same way how all of us be following after Christ. If they hate him, they're going to hate us. If we're really following after Christ, we're gonna suffer. Some of us, our wives gonna leave us. A bunch of brothers amongst us, guess what, our house is gonna get touched.
 
 
-*[[1:31:44](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=5504s)]* Let me tell you all something about the righteous: when bad things happen to the righteous, it's always for the good. Don't matter what it is. You get sick, whatever bad happened to you, and you keeping God laws, it's happening for the good, for the best.
+*[[1:32:02](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=5522s)]* Let me tell you all something about the righteous: when bad things happen to the righteous, it's always for the good. Don't matter what it is. You get sick, whatever bad happened to you, and you keeping God laws, it's happening for the good, for the best.
 
-**[Matthew 19:27-29](/bible/matthew/19#v27)**  *[[1:32:37](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=5557s)]*
+**[Matthew 19:27-29](/bible/matthew/19#v27)**  *[[1:32:35](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=5555s)]*
 
 > <sup>[27](/bible/matthew/19#v27)</sup> Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee; what shall we have therefore?
 
@@ -306,7 +306,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - for my name’s sake: We try to control our spirit. We try not to be brawlers. Sometimes I wanna punch people in their face. Sometimes people do and say stuff, I want to beat them up, man. But you have to control your spirit. You got to keep correcting yourself. You cannot let people pull you into your emotions where you want to put hands on somebody.
 
 
-**[Hebrews 12:3-6](/bible/hebrews/12#v3)**  *[[1:49:07](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=6547s)]*
+**[Hebrews 12:3-6](/bible/hebrews/12#v3)**  *[[1:49:10](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=6550s)]*
 
 > <sup>[3](/bible/hebrews/12#v3)</sup> For consider him that endured such contradiction of sinners against himself, lest ye be wearied and faint in your minds.
 
@@ -333,14 +333,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - For whom the Lord loveth he chasteneth: Remember King David. Was God dealing with King David? Yes. Did King David go off? Yes. After he went off, the Lord jack him up. The Lord corrected King David. The Lord touched him. The Lord chastened him. But when the Lord chastened him, was that to destroy King David? That was to make David even stronger. Some of you brothers that go there and commit adultery and fornication and thinking that, "Oh, God forgive David, he gonna forgive me." Yeah, God forgive David, but David still got judged. God killed his kid. It says the sword never left David house. David had problems his whole life after that, and David was a prophet.
 
 
-**[Psalms 119:71](/bible/psalms/119#v71)**  *[[1:57:27](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7047s)]*
+**[Psalms 119:71](/bible/psalms/119#v71)**  *[[1:57:31](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7051s)]*
 
 > <sup>[71](/bible/psalms/119#v71)</sup> It is good for me that I have been afflicted; that I might learn thy statutes.
 
 - It is good for me that I have been afflicted: David said it's good that I was afflicted. When David went off, the Lord afflicted him. Why? Because the Lord loved David, because the Lord dealing with David as a son, because David is not a bastard. The only time you could do and say evil stuff about other men and not anything happened to you is because, listen, man, you were bastard. You spiritually a momser.
 
 
-**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[1:58:22](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7102s)]*
+**[Hebrews 12:6](/bible/hebrews/12#v6)**  *[[1:58:53](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7133s)]*
 
 > <sup>[6](/bible/hebrews/12#v6)</sup> For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.
 
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - and scourgeth every son whom he receiveth: If you are bastard, it's gonna show you as a bastard, because a bastard always regress. They go back into the world. That's why I tell you, in time everybody reveal themselves.
 
 
-**[Romans 16:17](/bible/romans/16#v17)**  *[[2:01:46](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7306s)]*
+**[Romans 16:17](/bible/romans/16#v17)**  *[[2:03:23](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7403s)]*
 
 > <sup>[17](/bible/romans/16#v17)</sup> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
 
@@ -366,9 +366,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - and avoid them: What we mention you here is for the brothers and sisters amongst us, for them to see what could happen to them if they go along the same road that you went down. When we mention you is for an example for the congregation, for them to know who not to follow after.
 
 
-*[[2:08:41](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7721s)]* Judas, right? Judas is over two thousand years now. Are we still mentioning Judas? He's still being mentioned. The Lord is watching everything and see how we dealing with each other. This is a trial, a test, man. Because the Bible talk about the records that's written in heaven. There's records written in heaven about your behind.
+*[[2:09:19](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7759s)]* Judas, right? Judas is over two thousand years now. Are we still mentioning Judas? He's still being mentioned. The Lord is watching everything and see how we dealing with each other. This is a trial, a test, man. Because the Bible talk about the records that's written in heaven. There's records written in heaven about your behind.
 
-**[1 Timothy 1:20](/bible/1-timothy/1#v20)**  *[[2:11:06](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7866s)]*
+**[1 Timothy 1:20](/bible/1-timothy/1#v20)**  *[[2:12:40](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7960s)]*
 
 > <sup>[20](/bible/1-timothy/1#v20)</sup> Of whom is Hymeneus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.
 
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - whom I have delivered unto Satan: You being evil, you don't want to change, we going to deliver you up to Satan, meaning what? Satan could have you. In this truth you're going to have people that the Lord just don't give a damn about them, because they are bastards.
 
 
-**[Romans 1:24](/bible/romans/1#v24)**  *[[2:12:40](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=7960s)]*
+**[Romans 1:24](/bible/romans/1#v24)**  *[[2:13:36](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=8016s)]*
 
 > <sup>[24](/bible/romans/1#v24)</sup> Wherefore God also gave them up to uncleanness through the lusts of their own hearts, to dishonour their own bodies between themselves:
 
@@ -392,7 +392,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - to dishonour their own bodies between themselves: This going into homosexuality or whatever sin you want to talk about. God gonna give you up to your own devices. Why he's gonna give you up to your own devices? Because you don't want to change. You don't want to fix yourself.
 
 
-**[Wisdom of Solomon 1:4-5](/bible/wisdom-of-solomon/1#v4)**  *[[2:16:12](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=8172s)]*
+**[Wisdom of Solomon 1:4-5](/bible/wisdom-of-solomon/1#v4)**  *[[2:17:27](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=8247s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/1#v4)</sup> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.
 
@@ -409,7 +409,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - For the holy spirit of discipline will flee deceit: You're going to only be who you are. That's who God created you to be. Is some things I will never do as a man, because it's not in me to do certain things. Some of you are going to do that, and you're going to do it with no remorse. Why? Because that's how you were created. It's in you to just be evil and wicked.
 
 
-**[Hebrews 12:7-15](/bible/hebrews/12#v7)**  *[[2:20:56](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=8456s)]*
+**[Hebrews 12:7-15](/bible/hebrews/12#v7)**  *[[2:21:46](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=8506s)]*
 
 > <sup>[7](/bible/hebrews/12#v7)</sup> If ye endure chastening, God dealeth with you as with sons; for what son is he whom the father chasteneth not?
 
@@ -466,7 +466,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - and thereby many be defiled: Many brothers and sisters is defiled because you allow that bitterness to creep up in you, because you got corrected, and instead that you fix the problem, you want to blame everybody else around you. We're gonna say, "Yo, you off. You're wrong. Fix it. Just fix it, man."
 
 
-**[Proverbs 15:10](/bible/proverbs/15#v10)**  *[[2:34:10](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=9250s)]*
+**[Proverbs 15:10](/bible/proverbs/15#v10)**  *[[2:34:43](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=9283s)]*
 
 > <sup>[10](/bible/proverbs/15#v10)</sup> Correction is grievous unto him that forsaketh the way: and he that hateth reproof shall die.
 
@@ -475,7 +475,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 - Correction is grievous unto him that forsaketh the way: That's why we tell a lot of you dudes, listen, man, you're not in the truth. Why? Because you got corrected and you run up over the IUIC: "I'm going to start my own camp." And we say, "Yo, you see this dude right here? Mark him."
 
 
-**[Psalms 51:11](/bible/psalms/51#v11)**  *[[2:35:58](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=9358s)]*
+**[Psalms 51:11](/bible/psalms/51#v11)**  *[[2:36:46](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=9406s)]*
 
 > <sup>[11](/bible/psalms/51#v11)</sup> Cast me not away from thy presence; and take not thy holy spirit from me.
 
@@ -490,7 +490,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "endurance", "sabbath", "sexual-pu
 
 ## In Closing
 
-*[[2:42:24](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=9744s)]* Some of these sisters, they do not believe in the Bible. You gotta prove them. If you believe in the Bible, you're going to do what the Bible say, man. You're going to honor your husband. You're going to respect your husband. That's what this is about. You brothers, make your decision, man. Make a decision. Take up your cross and follow after Christ. But sisters that is righteous, that love your husband, honor your husband, respect your husband, guide the house, we gonna hold you all down, man. Ain't nobody doing nothing to you. Some of you independent sisters, you all get upset when we talk like this, man, but it is what it is. We ain't going to be like Adam, and neither we will we allow no Jezebel evil manipulative woman to come up in here and run nothing. With that, I say shalom, man. Shalom.
+*[[2:42:27](https://www.youtube.com/watch?v=WsdoGVOL2W0&t=9747s)]* Some of these sisters, they do not believe in the Bible. You gotta prove them. If you believe in the Bible, you're going to do what the Bible say, man. You're going to honor your husband. You're going to respect your husband. That's what this is about. You brothers, make your decision, man. Make a decision. Take up your cross and follow after Christ. But sisters that is righteous, that love your husband, honor your husband, respect your husband, guide the house, we gonna hold you all down, man. Ain't nobody doing nothing to you. Some of you independent sisters, you all get upset when we talk like this, man, but it is what it is. We ain't going to be like Adam, and neither we will we allow no Jezebel evil manipulative woman to come up in here and run nothing. With that, I say shalom, man. Shalom.
 
 ---
 

@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 
 ## Introduction
 
-*[[0:09](https://www.youtube.com/watch?v=9llsVmdsPWo&t=9s)]* Happy Feast of Tabernacles, brothers and sisters, and give thanks and glory to our Father for redeeming us from the spiritual destruction and the wicked path that we were on, because we broke the Commandments of God. We are celebrating our Feast of Tabernacles, so we'll talk a little bit about that. We're going to go through the scriptures. So like I said, we are in God's time of restoration. We are in God's time of being returned back to him.
+*[[0:21](https://www.youtube.com/watch?v=9llsVmdsPWo&t=21s)]* Happy Feast of Tabernacles, brothers and sisters, and give thanks and glory to our Father for redeeming us from the spiritual destruction and the wicked path that we were on, because we broke the Commandments of God. We are celebrating our Feast of Tabernacles, so we'll talk a little bit about that. We're going to go through the scriptures. So like I said, we are in God's time of restoration. We are in God's time of being returned back to him.
 
 ## Scriptures Opened
 
 *[[1:20](https://www.youtube.com/watch?v=9llsVmdsPWo&t=80s)]* We're not on this Earth as an accident. There's a reason why the spirit that dwells in your body is here today. God has a meaning to everything, and you are the direct response to God's plans. So you were born, and God knew you before you were born. So we do have a purpose on this planet. And we went away from the directions that God told us to follow, and when we went away from that, we strayed away from God. And as we strayed away from God, our Father said, because you don't want to obey me as a father, I'm going to punish you until you get it right. I will turn my back on you, and for you to feel the afflictions, and then you will seek me early. That's Hosea 5:15.
 
-**[Luke 19:27](/bible/luke/19#v27)**  *[[3:10](https://www.youtube.com/watch?v=9llsVmdsPWo&t=190s)]*
+**[Luke 19:27](/bible/luke/19#v27)**  *[[4:35](https://www.youtube.com/watch?v=9llsVmdsPWo&t=275s)]*
 
 > <sup>[27](/bible/luke/19#v27)</sup> But those mine enemies, which would not that I should reign over them, bring hither, and slay them before me.
 
@@ -32,14 +32,14 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - bring hither, and slay them before me: These are Israelites that the Lord is talking about. But this is talking about the Israelites that said, we don't want him. So the point here is that we don't have a choice. That's what I'm saying. The Bible talks about who to fear. He said, don't fear one who could kill the body, but fear him that can kill the body and the soul. That's what happens in the second death. So in that second death you don't exist no more. Your spirit just gonna catch hell for eternity. So how important it is for us to realize who we are as the Israelites.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[5:46](https://www.youtube.com/watch?v=9llsVmdsPWo&t=346s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[6:21](https://www.youtube.com/watch?v=9llsVmdsPWo&t=381s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
 - Before I formed thee in the belly I knew thee: There's a purpose as to why God commanded you. So that means we existed in the spirit world with the Most High. We existed with the angels. So Jeremiah existed. You sisters, you existed. You brothers, you existed. We all existed.
 
 
-**[Exodus 34:7](/bible/exodus/34#v7)**  *[[6:41](https://www.youtube.com/watch?v=9llsVmdsPWo&t=401s)]*
+**[Exodus 34:7](/bible/exodus/34#v7)**  *[[7:02](https://www.youtube.com/watch?v=9llsVmdsPWo&t=422s)]*
 
 > <sup>[7](/bible/exodus/34#v7)</sup> Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children’s children, unto the third and to the fourth generation.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - unto the third and to the fourth generation: He was literally talking to the Israelites, a generation of people, right then. He said that the Lord will bring you into Egypt, meaning bondage, again with ships, if you break these laws. That group just died in the wilderness. So our generation went into captivity, all of us. So we felt what Moses said literally.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[11:39](https://www.youtube.com/watch?v=9llsVmdsPWo&t=699s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[13:28](https://www.youtube.com/watch?v=9llsVmdsPWo&t=808s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -73,14 +73,14 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - and I ordained thee a prophet unto the nations: That's what he told Jeremiah, I ordained you a prophet unto the nation. So all of us have our directions, all of us have our blueprint. And when we decide to deviate from that, we're in serious trouble. Christ was sacrificed so that we could get the chance to get ourselves together. So he was put on the cross for our transgressions. He was wounded for our transgressions. So being that Christ died on the cross, this gave us the opportunity to repent, to get ourselves right.
 
 
-**[Baruch 4:28](/bible/baruch/4#v28)**  *[[15:35](https://www.youtube.com/watch?v=9llsVmdsPWo&t=935s)]*
+**[Baruch 4:28](/bible/baruch/4#v28)**  *[[16:07](https://www.youtube.com/watch?v=9llsVmdsPWo&t=967s)]*
 
 > <sup>[28](/bible/baruch/4#v28)</sup> For as it was your mind to go astray from God: so, being returned, seek him ten times more.
 
 - so, being returned, seek him ten times more: So this is where we're at now, because we understand the price that Christ paid. I want you to really relish in that for just a second.
 
 
-**[Hebrews 10:4-5](/bible/hebrews/10#v4)**  *[[16:30](https://www.youtube.com/watch?v=9llsVmdsPWo&t=990s)]*
+**[Hebrews 10:4-5](/bible/hebrews/10#v4)**  *[[16:54](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1014s)]*
 
 > <sup>[4](/bible/hebrews/10#v4)</sup> For it is not possible that the blood of bulls and of goats should take away sins.
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - but a body hast thou prepared me: That's the part I want to zero in on. But a body has thou, God, prepared me. Christ said, God, you prepared a body for my spirit to go into, that will grow up and literally sacrificed for the nation of Israel. That body was created through the sexual union of Mary and Joseph. So as he grew up in that body, that body was later sacrificed. That means all of us had a chance to get the kingdom. That's a big price, ain't it?
 
 
-**[Baruch 4:27-28](/bible/baruch/4#v27)**  *[[19:24](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1164s)]*
+**[Baruch 4:27-28](/bible/baruch/4#v27)**  *[[20:22](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1222s)]*
 
 > <sup>[27](/bible/baruch/4#v27)</sup> Be of good comfort, O my children, and cry unto God: for ye shall be remembered of him that brought these things upon you.
 
@@ -106,9 +106,9 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - so, being returned, seek him ten times more: So as we return, we have to seek him ten times more. So that means not seek him one times more, seek him ten times more. Put your all into it. Because God so loved the world, John 3:16, that he gave his only begotten son. We are to seek God ten times more.
 
 
-*[[22:21](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1341s)]* Today's topic is called the Saints and the City. The Saints and the City. Let's read about the Saints.
+*[[22:27](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1347s)]* Today's topic is called the Saints and the City. The Saints and the City. Let's read about the Saints.
 
-**[Psalms 148:14](/bible/psalms/148#v14)**  *[[22:21](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1341s)]*
+**[Psalms 148:14](/bible/psalms/148#v14)**  *[[22:55](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1375s)]*
 
 > <sup>[14](/bible/psalms/148#v14)</sup> He also exalteth the horn of his people, the praise of all his saints; even of the children of Israel, a people near unto him. Praise ye the Lord.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - a people near unto him: If the Israelites are a people near unto God, where's everybody else at? Far away from God. If it's making the point that you are near God, compare that to everybody else. It's saying that you're the people of the Most High. You're his saints.
 
 
-**[Psalms 50:5](/bible/psalms/50#v5)**  *[[23:29](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1409s)]*
+**[Psalms 50:5](/bible/psalms/50#v5)**  *[[24:15](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1455s)]*
 
 > <sup>[5](/bible/psalms/50#v5)</sup> Gather my saints together unto me; those that have made a covenant with me by sacrifice.
 
@@ -128,11 +128,11 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - those that have made a covenant with me by sacrifice: The covenant that was made with the Most High was through the sacrificing of animals. That was from Abraham coming on down. Those, meaning the ones, those people, who are they? The ones that made a covenant with me by sacrifice. That's the Israelites. So those are the saints that we're reading about in this lesson.
 
 
-*[[24:29](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1469s)]* So we're talking about the Saints and the City. Now we're in the Feast of Tabernacles 2022. The Feast of Tabernacles came five days after the day of atonement. The Tabernacles is the Church of Israel. The Tabernacles is the gathering of the nation of Israel. And the Most High gathered us together because he wants us to learn how to be a nation, learn how to be a righteous nation, learn how to be the people of God again, because we've done it before when we came out of ancient Egypt. The Most High said, I got to pull you out of that and give you your identity, give you who you are. Today, same situation. We're in the company of Babylon the great, and our minds is all about the captivity that we're in as a people. But as we return, our minds are still encapsulated with the captivity that we were born in, that we were bred in. So we have to come away from that.
+*[[25:20](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1520s)]* So we're talking about the Saints and the City. Now we're in the Feast of Tabernacles 2022. The Feast of Tabernacles came five days after the day of atonement. The Tabernacles is the Church of Israel. The Tabernacles is the gathering of the nation of Israel. And the Most High gathered us together because he wants us to learn how to be a nation, learn how to be a righteous nation, learn how to be the people of God again, because we've done it before when we came out of ancient Egypt. The Most High said, I got to pull you out of that and give you your identity, give you who you are. Today, same situation. We're in the company of Babylon the great, and our minds is all about the captivity that we're in as a people. But as we return, our minds are still encapsulated with the captivity that we were born in, that we were bred in. So we have to come away from that.
 
-*[[27:27](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1647s)]* So the point is for us to be gathered back to the Most High. So like I'm saying, when we was in Egypt the Most High brought us out of that, and first he wanted us to learn how to atone for our sins. That's what the day of atonement is about. Then five days later he brings on the Feast of Tabernacles. And in this Feast of Tabernacles, one of the things that we had to learn is about how to be a nation in the wilderness. Because what literally happened when we came out of ancient Egypt, we went into the wilderness, and we have to pass under the rod. So here we are again, same situation. That's what Romans 15:4 is about. But God has a different plan for you. You're gonna either do it the Most High said or you will not live.
+*[[27:33](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1653s)]* So the point is for us to be gathered back to the Most High. So like I'm saying, when we was in Egypt the Most High brought us out of that, and first he wanted us to learn how to atone for our sins. That's what the day of atonement is about. Then five days later he brings on the Feast of Tabernacles. And in this Feast of Tabernacles, one of the things that we had to learn is about how to be a nation in the wilderness. Because what literally happened when we came out of ancient Egypt, we went into the wilderness, and we have to pass under the rod. So here we are again, same situation. That's what Romans 15:4 is about. But God has a different plan for you. You're gonna either do it the Most High said or you will not live.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[30:00](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1800s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[30:07](https://www.youtube.com/watch?v=9llsVmdsPWo&t=1807s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - but when the desire cometh, it is a tree of life: When you desire hope and you actually get it, it's a tree of life. It is the life that was breathed into the valley of the dry bones when you read Ezekiel 37. And this hope is not deferred, because it's right before us.
 
 
-**[Leviticus 23:27-36](/bible/leviticus/23#v27)**  *[[35:28](https://www.youtube.com/watch?v=9llsVmdsPWo&t=2128s)]*
+**[Leviticus 23:27-36](/bible/leviticus/23#v27)**  *[[36:24](https://www.youtube.com/watch?v=9llsVmdsPWo&t=2184s)]*
 
 > <sup>[27](/bible/leviticus/23#v27)</sup> Also on the tenth day of this seventh month there shall be a day of atonement: it shall be an holy convocation unto you; and ye shall afflict your souls, and offer an offering made by fire unto the Lord.
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - Seven days ye shall offer an offering made by fire unto the Lord: So seven days back then we had to burn animals. But why are we not doing that anymore? Because Christ was that ultimate sacrifice. So how do we keep this part of it? So how do we make that sacrifice without the animals?
 
 
-**[Romans 12:1](/bible/romans/12#v1)**  *[[45:10](https://www.youtube.com/watch?v=9llsVmdsPWo&t=2710s)]*
+**[Romans 12:1](/bible/romans/12#v1)**  *[[45:45](https://www.youtube.com/watch?v=9llsVmdsPWo&t=2745s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - which is your reasonable service: It's reasonable because that's the least we can do, because he died on the cross for us. He's not asking for us to be a physical sacrifice. He said be a living sacrifice, and simply sacrifice evils, sacrifice lying. All of this is what has to be sacrificed. Well, the fruits of the spirit is what you want. The fruits of the flesh is what has to be sacrificed.
 
 
-**[1 Peter 2:1](/bible/1-peter/2#v1)**  *[[50:06](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3006s)]*
+**[1 Peter 2:1](/bible/1-peter/2#v1)**  *[[50:29](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3029s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - and all evil speakings: How we speak evil of each other. How we speak evil of officers, captains, Bishops, deacons. How we speak evil of sisters. And you see, when our people don't learn this and they begin to wax worse and worse, they leave the congregation.
 
 
-**[1 Peter 2:2](/bible/1-peter/2#v2)**  *[[54:21](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3261s)]*
+**[1 Peter 2:2](/bible/1-peter/2#v2)**  *[[55:22](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3322s)]*
 
 > <sup>[2](/bible/1-peter/2#v2)</sup> As newborn babes, desire the sincere milk of the word, that ye may grow thereby:
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - that ye may grow thereby: That's the word I want to focus on. That you may grow into what God actually meant for you to be when he formed you in the belly. In our spiritual DNA we are great people, but we have yet to realize that. So as we come back and we get rid of the evils that plague us in spirit, as we begin to learn how to be real righteous brothers and sisters, we end up growing to be even better and better and better. That's what the mission is about.
 
 
-**[Romans 12:1-2](/bible/romans/12#v1)**  *[[57:03](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3423s)]*
+**[Romans 12:1-2](/bible/romans/12#v1)**  *[[57:21](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3441s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -261,7 +261,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - that ye may prove what is that good, and acceptable, and perfect, will of God: We have to prove that, and the Most High shines favor upon that thing. That's how we keep Leviticus.
 
 
-**[Leviticus 23:36-37](/bible/leviticus/23#v36)**  *[[59:42](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3582s)]*
+**[Leviticus 23:36-37](/bible/leviticus/23#v36)**  *[[1:01:17](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3677s)]*
 
 > <sup>[36](/bible/leviticus/23#v36)</sup> Seven days ye shall offer an offering made by fire unto the Lord: on the eighth day shall be an holy convocation unto you; and ye shall offer an offering made by fire unto the Lord: it is a solemn assembly; and ye shall do no servile work therein.
 
@@ -276,21 +276,21 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - a burnt offering, and a meat offering, a sacrifice, and drink offerings, every thing upon his day: All of this was pertaining to the laws of sacrifice.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:03:54](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3834s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:04:16](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3856s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
 - Come out of her, my people, that ye be not partakers of her sins: Because before we came and we returned to the Lord, we were in congruence with Babylon. We were in agreement. We were like one with Babylon the great. Come out of her, the Lord says. Separate from that, separate from the evil thoughts and come back to me. So as it was your way to go astray from the Lord, in your return seek him ten times more.
 
 
-**[Ephesians 4:23](/bible/ephesians/4#v23)**  *[[1:06:03](https://www.youtube.com/watch?v=9llsVmdsPWo&t=3963s)]*
+**[Ephesians 4:23](/bible/ephesians/4#v23)**  *[[1:07:00](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4020s)]*
 
 > <sup>[23](/bible/ephesians/4#v23)</sup> And be renewed in the spirit of your mind;
 
 - And be renewed in the spirit of your mind: So that's what Romans is talking about.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:06:51](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4011s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:07:28](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4048s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -299,7 +299,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - by the renewing of your mind: To renew means to bring back. It means to restore to its original state, because it was new, but you've gotten old. You waxing old in a strange country. We've wax older, and we got ourselves destroyed. And we waxing old in a strange country. Now the Lord says, I need you to renew. I need you to be brought back to the way I meant for you to be.
 
 
-**[Leviticus 23:42-43](/bible/leviticus/23#v42)**  *[[1:08:29](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4109s)]*
+**[Leviticus 23:42-43](/bible/leviticus/23#v42)**  *[[1:09:36](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4176s)]*
 
 > <sup>[42](/bible/leviticus/23#v42)</sup> Ye shall dwell in booths seven days; all that are Israelites born shall dwell in booths:
 
@@ -310,7 +310,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - That your generations may know that I made the children of Israel to dwell in booths: Why did God make us to dwell in booths? At some point you're gonna have to communicate with your neighbors. This is the reason why the day of atonement was so important. You're gonna have to learn how to forgive your neighbors. We have to know how to deal properly with our neighbors. Thou shall not hate thy neighbor in thy heart. We have to learn that, and we have to learn that before we get to Kingdom.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:13:46](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4426s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:14:19](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4459s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - Ye are the light of the world: You Israelites are the lights of the world. We are supposed to be the one that's showing everybody how to do it, not them showing us. When the Bible talks about the earth being out of course, it's because we're not doing our job.
 
 
-**[Sirach 29:21](/bible/sirach/29#v21)**  *[[1:22:36](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4956s)]*
+**[Sirach 29:21](/bible/sirach/29#v21)**  *[[1:22:41](https://www.youtube.com/watch?v=9llsVmdsPWo&t=4961s)]*
 
 > <sup>[21](/bible/sirach/29#v21)</sup> The chief thing for life is water, and bread, and clothing, and an house to cover shame.
 
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - and an house to cover shame: The brothers that put the tents together, but the houses that have the house built, as carpenters, electricians, plumbers. That's the essentials that you need in a city. But like I said, we don't learn these things.
 
 
-**[Sirach 39:26](/bible/sirach/39#v26)**  *[[1:24:39](https://www.youtube.com/watch?v=9llsVmdsPWo&t=5079s)]*
+**[Sirach 39:26](/bible/sirach/39#v26)**  *[[1:24:36](https://www.youtube.com/watch?v=9llsVmdsPWo&t=5076s)]*
 
 > <sup>[26](/bible/sirach/39#v26)</sup> The principal things for the whole use of man’s life are water, fire, iron, and salt, flour of wheat, honey, milk, and the blood of the grape, and oil, and clothing.
 
@@ -343,7 +343,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - and the blood of the grape: All of these are essentials. It says you are the light of the world, then it says you are a city. There's a reason why God is saying that. We have some work that we have to continue to do, and keep on building.
 
 
-**[Luke 19:11-17](/bible/luke/19#v11)**  *[[1:26:42](https://www.youtube.com/watch?v=9llsVmdsPWo&t=5202s)]*
+**[Luke 19:11-17](/bible/luke/19#v11)**  *[[1:26:54](https://www.youtube.com/watch?v=9llsVmdsPWo&t=5214s)]*
 
 > <sup>[11](/bible/luke/19#v11)</sup> And as they heard these things, he added and spake a parable, because he was nigh to Jerusalem, and because they thought that the kingdom of God should immediately appear.
 
@@ -387,7 +387,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - and ordain elders in every city: In every city. Set up elders in every city. Y'all are not here to be students. There's work to be done to build this city, because you are the city that the Bible's talking about. There's a lot of work out in front of us, but we have to think like real men, we have to think like real women, and understand what our purpose is, and learn how to work with each other, so that we can be that proper city in righteousness.
 
 
-**[Luke 19:17-27](/bible/luke/19#v17)**  *[[1:37:03](https://www.youtube.com/watch?v=9llsVmdsPWo&t=5823s)]*
+**[Luke 19:17-27](/bible/luke/19#v17)**  *[[1:37:35](https://www.youtube.com/watch?v=9llsVmdsPWo&t=5855s)]*
 
 > <sup>[17](/bible/luke/19#v17)</sup> And he said unto him, Well, thou good servant: because thou hast been faithful in a very little, have thou authority over ten cities.
 
@@ -440,7 +440,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - bring hither, and slay them before me: Bring them here and slay them before me. You got a number line, the zero, then you got one, two, three, four, five on the positive side, one, two, three, four, five on the negative side, and the center of that is zero. Well, if somebody tricks me and says, no, neutral is negative three, the communication is done. But you believe that the zero reference is negative three. You've been delusioned. And you can no longer have a conversation with them. They will believe that until they actually get put to death by Christ in the second death, because they once knew the way of righteousness, but they turned away from righteousness to serve evil.
 
 
-**[Psalms 149:1-5](/bible/psalms/149#v1)**  *[[2:05:19](https://www.youtube.com/watch?v=9llsVmdsPWo&t=7519s)]*
+**[Psalms 149:1-5](/bible/psalms/149#v1)**  *[[2:05:27](https://www.youtube.com/watch?v=9llsVmdsPWo&t=7527s)]*
 
 > <sup>[1](/bible/psalms/149#v1)</sup> Praise ye the Lord. Sing unto the Lord a new song, and his praise in the congregation of saints.
 
@@ -467,7 +467,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - Let the saints be joyful in glory: The Saints and the City. Let the saints be joyful in glory. That's the kingdom of heaven.
 
 
-**[Luke 16:10-12](/bible/luke/16#v10)**  *[[2:08:29](https://www.youtube.com/watch?v=9llsVmdsPWo&t=7709s)]*
+**[Luke 16:10-12](/bible/luke/16#v10)**  *[[2:09:02](https://www.youtube.com/watch?v=9llsVmdsPWo&t=7742s)]*
 
 > <sup>[10](/bible/luke/16#v10)</sup> He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.
 
@@ -486,7 +486,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 - And if ye have not been faithful in that which is another man's: We got to be right with how we deal. The point is, you never want them to be able to righteously say that group is wicked, these guys did this, these guys did that. Let it be lies. But as long as we're doing what we're supposed to do, we're going to be good. That's the reason why the Lord will continue to bless us every year.
 
 
-**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[2:14:57](https://www.youtube.com/watch?v=9llsVmdsPWo&t=8097s)]*
+**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[2:15:00](https://www.youtube.com/watch?v=9llsVmdsPWo&t=8100s)]*
 
 > <sup>[5](/bible/psalms/149#v5)</sup> Let the saints be joyful in glory: let them sing aloud upon their beds.
 
@@ -527,7 +527,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "purpose", "sabbath"]
 
 ## In Closing
 
-*[[2:18:16](https://www.youtube.com/watch?v=9llsVmdsPWo&t=8296s)]* You brothers out here fighting the world. Doing the things that we all need, because as we fight for the kingdom, you will get the kingdom as well. So you do your part, so that we can get this job done. Praise ye the Lord. So we praise God for that. So all praises to the Most High.
+*[[2:18:49](https://www.youtube.com/watch?v=9llsVmdsPWo&t=8329s)]* You brothers out here fighting the world. Doing the things that we all need, because as we fight for the kingdom, you will get the kingdom as well. So you do your part, so that we can get this job done. Praise ye the Lord. So we praise God for that. So all praises to the Most High.
 
 ---
 

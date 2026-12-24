@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 
 ## Introduction
 
-*[[10:18](https://www.youtube.com/watch?v=bevqP7FrAOI&t=618s)]* How you sisters doing this sabbath day? Brothers, how y'all doing this sabbath? All praises to the Lord. Brothers and sisters online, we say shalom to you. We should say shalom to our frenemies as well. We're going to cover a lot today. I'm going to try and get through it. If I don't, I'll just cut it short. And let's open up with Jeremiah chapter five and verse four. The name of the class is God's Law Is Like Fire. That is the name of the class.
+*[[10:26](https://www.youtube.com/watch?v=bevqP7FrAOI&t=626s)]* How you sisters doing this sabbath day? Brothers, how y'all doing this sabbath? All praises to the Lord. Brothers and sisters online, we say shalom to you. We should say shalom to our frenemies as well. We're going to cover a lot today. I'm going to try and get through it. If I don't, I'll just cut it short. And let's open up with Jeremiah chapter five and verse four. The name of the class is God's Law Is Like Fire. That is the name of the class.
 
 ## Scriptures Opened
 
-**[Jeremiah 5:4-5](/bible/jeremiah/5#v4)**  *[[11:22](https://www.youtube.com/watch?v=bevqP7FrAOI&t=682s)]*
+**[Jeremiah 5:4-5](/bible/jeremiah/5#v4)**  *[[11:32](https://www.youtube.com/watch?v=bevqP7FrAOI&t=692s)]*
 
 > <sup>[4](/bible/jeremiah/5#v4)</sup> Therefore I said, Surely these are poor; they are foolish: for they know not the way of the Lord, nor the judgment of their God.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - I will get me unto the great men, and will speak unto them: A lot of you brothers don't realize you are the great man. The Lord said he's gonna speak to you, you coming in this truth. Come out of that puddle of low self-esteem.
 
 
-**[Jeremiah 23:29](/bible/jeremiah/23#v29)**  *[[12:17](https://www.youtube.com/watch?v=bevqP7FrAOI&t=737s)]*
+**[Jeremiah 23:29](/bible/jeremiah/23#v29)**  *[[13:02](https://www.youtube.com/watch?v=bevqP7FrAOI&t=782s)]*
 
 > <sup>[29](/bible/jeremiah/23#v29)</sup> Is not my word like as a fire? saith the Lord; and like a hammer that breaketh the rock in pieces?
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - like a hammer that breaketh the rock in pieces: We see the Bible like words in a book, but it's more than that. These are spiritual words. These are not our words. These are the words from the one true God, the creator of heaven and earth.
 
 
-**[Jeremiah 20:7-9](/bible/jeremiah/20#v7)**  *[[13:13](https://www.youtube.com/watch?v=bevqP7FrAOI&t=793s)]*
+**[Jeremiah 20:7-9](/bible/jeremiah/20#v7)**  *[[13:58](https://www.youtube.com/watch?v=bevqP7FrAOI&t=838s)]*
 
 > <sup>[7](/bible/jeremiah/20#v7)</sup> O Lord, thou hast deceived me, and I was deceived: thou art stronger than I, and hast prevailed: I am in derision daily, every one mocketh me.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - and I could not stay: I couldn't stay back. I had to bring the scriptures out, whether they hear it or whether they forbear it.
 
 
-**[Luke 24:32](/bible/luke/24#v32)**  *[[15:41](https://www.youtube.com/watch?v=bevqP7FrAOI&t=941s)]*
+**[Luke 24:32](/bible/luke/24#v32)**  *[[15:47](https://www.youtube.com/watch?v=bevqP7FrAOI&t=947s)]*
 
 > <sup>[32](/bible/luke/24#v32)</sup> And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - The people against whom the Lord hath indignation for ever: Does it say the person? Does it say the individual? The people. That's male and female, man, woman, boy, girl. The Lord got righteous anger against them forever.
 
 
-**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[17:24](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1044s)]*
+**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[16:44](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1004s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - and shall destroy with the brightness of his coming: So as we are teaching, and this is why we're hated, because we are consuming them with the spirit of the Lord's mouth. We're revealing. Because people say, who is the wicked? You see that white man you married to? You see that white woman you married to? That's the wicked. And we're hated for, because why? Speaking the truth. They go, oh, that's hate speech. No, this is true speech. We ain't twisted scriptures.
 
 
-**[2 Esdras 13:37-38](/bible/2-esdras/13#v37)**  *[[18:16](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1096s)]*
+**[2 Esdras 13:37-38](/bible/2-esdras/13#v37)**  *[[19:21](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1161s)]*
 
 > <sup>[37](/bible/2-esdras/13#v37)</sup> And this my Son shall rebuke the wicked inventions of those nations, which for their wicked life are fallen into the tempest;
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - he shall destroy them without labour by the law which is like unto fire: See, we don't realize that God's law is like unto fire, spiritual fire. If you didn't realize it, fire is a spirit. It is not something you can hold in your hand. That's why when an angel asks Ezra what is the weight of a flame, he couldn't answer that. There is no measurement of weight for fire. Why? Because it's spirit.
 
 
-**[Ezekiel 3:4](/bible/ezekiel/3#v4)**  *[[21:32](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1292s)]*
+**[Ezekiel 3:4](/bible/ezekiel/3#v4)**  *[[21:43](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1303s)]*
 
 > <sup>[4](/bible/ezekiel/3#v4)</sup> And he said unto me, Son of man, go, get thee unto the house of Israel, and speak with my words unto them.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - and speak with my words unto them: He told the prophets to speak with his words. Let his words speak. That way, when they got an attitude, their fight is not against you, it's against the Lord. Notice what they say on the street: I don't want to hear what the Bible says, tell me what you have to say. I have no thought, I have no opinion but what the Bible says. See, they don't want to hear that, because the spirit within them knows their fight will be against God.
 
 
-**[Psalms 78:5](/bible/psalms/78#v5)**  *[[22:29](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1349s)]*
+**[Psalms 78:5](/bible/psalms/78#v5)**  *[[23:21](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1401s)]*
 
 > <sup>[5](/bible/psalms/78#v5)</sup> For he established a testimony in Jacob, and appointed a law in Israel, which he commanded our fathers, that they should make them known to their children:
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - that they should make them known to their children: So our children must know God's law. That's going to keep him out of a whole lot of trouble.
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[23:14](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1394s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[24:04](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1444s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 >
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - Praise ye the Lord: You're supposed to praise the Lord for that thing and say hallelujah. God said, I gave you some understanding I didn't give to nobody else on the planet.
 
 
-**[Baruch 3:36](/bible/baruch/3#v36)**  *[[24:52](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1492s)]*
+**[Baruch 3:36](/bible/baruch/3#v36)**  *[[25:07](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1507s)]*
 
 > <sup>[36](/bible/baruch/3#v36)</sup> He hath found out all the way of knowledge, and hath given it unto Jacob his servant, and to Israel his beloved.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - chiefly, because that unto them were committed the oracles of God: Chiefly, meaning the main advantage you have over the other nations. The Bible was given to you. The scriptures was only given to you and your ancestors. That's what it's saying.
 
 
-**[John 17:8](/bible/john/17#v8)**  *[[26:35](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1595s)]*
+**[John 17:8](/bible/john/17#v8)**  *[[27:00](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1620s)]*
 
 > <sup>[8](/bible/john/17#v8)</sup> For I have given unto them the words which thou gavest me; and they have received them, and have known surely that I came out from thee, and they have believed that thou didst send me.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - and they have received them: Primarily the apostles, the disciples.
 
 
-**[John 17:14](/bible/john/17#v14)**  *[[27:28](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1648s)]*
+**[John 17:14](/bible/john/17#v14)**  *[[27:40](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1660s)]*
 
 > <sup>[14](/bible/john/17#v14)</sup> I have given them thy word; and the world hath hated them, because they are not of the world, even as I am not of the world.
 
@@ -167,9 +167,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - and the world hath hated them: This is why they hate us. It ain't because we're doing mass shootings and murderings. It's because of the word of God has been given to you that you are hated.
 
 
-*[[28:17](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1697s)]* There's two groups of laws we read about. You read about the laws that teach us how to serve the one true God, and his laws how to serve and deal with your brother. Christ summed up all the laws in the scriptures in two categories.
+*[[28:52](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1732s)]* There's two groups of laws we read about. You read about the laws that teach us how to serve the one true God, and his laws how to serve and deal with your brother. Christ summed up all the laws in the scriptures in two categories.
 
-**[Matthew 22:36-37](/bible/matthew/22#v36)**  *[[29:17](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1757s)]*
+**[Matthew 22:36-37](/bible/matthew/22#v36)**  *[[29:20](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1760s)]*
 
 > <sup>[36](/bible/matthew/22#v36)</sup> Master, which is the great commandment in the law?
 >
@@ -178,28 +178,28 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - Thou shalt love the Lord thy God with all thy heart: Now a Christian will be quick to quote that, but you got to go to the origin of the quote that Christ is giving.
 
 
-**[Deuteronomy 6:5](/bible/deuteronomy/6#v5)**  *[[30:08](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1808s)]*
+**[Deuteronomy 6:5](/bible/deuteronomy/6#v5)**  *[[30:06](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1806s)]*
 
 > <sup>[5](/bible/deuteronomy/6#v5)</sup> And thou shalt love the Lord thy God with all thine heart, and with all thy soul, and with all thy might.
 
 - And thou shalt love the Lord thy God with all thine heart: That's what Christianity is missing. They are quick to say, I love the Lord my God with all my heart, mind and soul, but they won't commit. Keeping the commandments, that's how you show your love towards God.
 
 
-**[Matthew 22:39](/bible/matthew/22#v39)**  *[[30:58](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1858s)]*
+**[Matthew 22:39](/bible/matthew/22#v39)**  *[[31:32](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1892s)]*
 
 > <sup>[39](/bible/matthew/22#v39)</sup> And the second is like unto it, Thou shalt love thy neighbour as thyself.
 
 - And the second is like unto it, Thou shalt love thy neighbour as thyself: Christ, always remember this, Christ is quoting the Old Testament. It's why a lot of preachers, they don't like to go to the words of Christ. They go to Paul.
 
 
-**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[31:50](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1910s)]*
+**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[32:16](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1936s)]*
 
 > <sup>[18](/bible/leviticus/19#v18)</sup> Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the Lord.
 
 - but thou shalt love thy neighbour as thyself: That's what Christ was quoting. Christians ain't never gonna explain it like that. They say your neighbor's anybody. No, it's not. It's the children of your people, your race, black people. We ain't never been taught that. That's why we can't stand one another.
 
 
-**[Matthew 19:17-21](/bible/matthew/19#v17)**  *[[32:40](https://www.youtube.com/watch?v=bevqP7FrAOI&t=1960s)]*
+**[Matthew 19:17-21](/bible/matthew/19#v17)**  *[[33:33](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2013s)]*
 
 > <sup>[17](/bible/matthew/19#v17)</sup> And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.
 
@@ -218,28 +218,28 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - If thou wilt be perfect, go and sell that thou hast, and give to the poor: That involves all the other laws. Why? Because if you following the son of God, you're going to learn everything there is to learn. The young man thought he meant be homeless. That's not what he was saying.
 
 
-**[Acts 2:45](/bible/acts/2#v45)**  *[[38:59](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2339s)]*
+**[Acts 2:45](/bible/acts/2#v45)**  *[[39:16](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2356s)]*
 
 > <sup>[45](/bible/acts/2#v45)</sup> And sold their possessions and goods, and parted them to all men, as every man had need.
 
 - parted them to all men, as every man had need: That didn't mean, let's say you had four houses, they didn't sell all four and then be homeless sleeping on the street. Use your brains. Didn't Christ have a place to live?
 
 
-**[John 1:39](/bible/john/1#v39)**  *[[39:50](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2390s)]*
+**[John 1:39](/bible/john/1#v39)**  *[[40:14](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2414s)]*
 
 > <sup>[39](/bible/john/1#v39)</sup> He saith unto them, Come and see. They came and saw where he dwelt, and abode with him that day: for it was about the tenth hour.
 
 - They came and saw where he dwelt, and abode with him that day: So they stayed at Christ's house. I heard Israelites say Christ was homeless. I heard Christians say he was homeless. He was traveling, teaching, going from city to city. But he did have a house.
 
 
-**[Matthew 7:15](/bible/matthew/7#v15)**  *[[40:40](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2440s)]*
+**[Matthew 7:15](/bible/matthew/7#v15)**  *[[41:05](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2465s)]*
 
 > <sup>[15](/bible/matthew/7#v15)</sup> Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves.
 
 - but inwardly they are ravening wolves: I want you to underline or write the words ravening wolves, because that's going to explain how to identify a false prophet.
 
 
-**[Acts 20:28-29](/bible/acts/20#v28)**  *[[41:37](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2497s)]*
+**[Acts 20:28-29](/bible/acts/20#v28)**  *[[41:55](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2515s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -250,7 +250,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 - after my departing shall grievous wolves enter in among you: After I die. Grievous, same words Christ used, grievous wolves.
 
 
-**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[42:42](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2562s)]*
+**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[43:09](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2589s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "obedience", "sabb
 
 <div class="reading">
 
-Reading from *A History of the Jews: From the Babylonian Exile to the Present* by Solomon Grayzel (1968)  *[[44:26](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2666s)]*
+Reading from *A History of the Jews: From the Babylonian Exile to the Present* by Solomon Grayzel (1968)  *[[45:55](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2755s)]*
 
 > The results of Paul's teachings. It is not what happened to Paul personally that is important, but rather what happened to Paul's teachings even while he lived. Ample evidence proves that the people to whom he preached had misunderstood him.
 
@@ -282,7 +282,7 @@ Reading from *A History of the Jews: From the Babylonian Exile to the Present* b
 </div>
 
 
-**[Sirach 37:12](/bible/sirach/37#v12)**  *[[47:25](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2845s)]*
+**[Sirach 37:12](/bible/sirach/37#v12)**  *[[47:57](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2877s)]*
 
 > <sup>[12](/bible/sirach/37#v12)</sup> But be continually with a godly man, whom thou knowest to keep the commandments of the Lord, whose mind is according to thy mind, and will sorrow with thee, if thou shalt miscarry.
 
@@ -302,7 +302,7 @@ Reading from *A History of the Jews* by Solomon Grayzel, continued  *[[48:23](ht
 
 <div class="reading">
 
-Reading from *Britannica*, "Antinomianism"  *[[48:23](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2903s)]*
+Reading from *Britannica*, "Antinomianism"  *[[49:18](https://www.youtube.com/watch?v=bevqP7FrAOI&t=2958s)]*
 
 > Antinomianism (Greek anti, against; nomos, law), doctrine according to which Christians are freed by grace from the necessity of obeying the Mosaic law.
 
@@ -324,13 +324,13 @@ Strong's Greek dictionary
 </div>
 
 
-*[[51:21](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3081s)]* **In The News: Bishop G.E. Patterson, preaching: "Salvation isn't about what you got on. Salvation is about who's living inside of you."** — This snaggletooth negro right here. These Christians really annoy me. When you think about your own life and how you could have avoided the pitfalls and mistakes that you made if you had not listened to the damnable Christian church. If we had only not listened to them, we would have saved ourselves misery. He says salvation is not about what you got on. When you listen to the whole foolishness, he was saying women could dress like men, men could dress like women. He says there's no issue with how the outer man looks. He said there's women in the church that wear pants and they're good righteous women, and then there's women that wear dresses who are ready for anything, talking about sexual. So he makes mockery of Deuteronomy 22 and 5.
+*[[52:15](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3135s)]* **In The News: Bishop G.E. Patterson, preaching: "Salvation isn't about what you got on. Salvation is about who's living inside of you."** — This snaggletooth negro right here. These Christians really annoy me. When you think about your own life and how you could have avoided the pitfalls and mistakes that you made if you had not listened to the damnable Christian church. If we had only not listened to them, we would have saved ourselves misery. He says salvation is not about what you got on. When you listen to the whole foolishness, he was saying women could dress like men, men could dress like women. He says there's no issue with how the outer man looks. He said there's women in the church that wear pants and they're good righteous women, and then there's women that wear dresses who are ready for anything, talking about sexual. So he makes mockery of Deuteronomy 22 and 5.
 
 *[[53:23](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3203s)]* **In The News: Bishop G.E. Patterson, on Romans 10: "Since I'm in Christ, why keep trying to put me under the law? Why keep trying to put me on the sabbath days and put me under meats that I can eat and can't eat, put me under what I can wear and can't wear? Why keep trying to put me under the law when Christ is the end of the law for righteousness?"** — All right, I'm tired of dumb. I can't take it. This is why our lives were messed up. I remember, with me and my brother, we'd be in the church, we messed with the girls and all that, and it was so much wickedness in the Christian church because of negroes like this. They go outside the doors of the Christian church, there's drug dealing, there's murder, there's prostitution, all kinds of foolishness outside of the Christian church, and it's because of pastor like him teaching what they teaching: don't keep no law, everybody do whatever the hell they want. Because we just read in Matthew 19:16, did we not? Christ said, if you will enter into life, do what? Keep the commandments. What in the hell is this snaggletooth negro talking about? The hell is this.
 
 *[[55:22](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3322s)]* **In The News: A Fox 4 news report: "Jermaine Donnell Jakes is the stepson of Pastor T.D. Jakes. Now that stepson is accused of exposing himself to two undercover Dallas police officers."** — Now as a result of doctrines like that, from that grievous wolf, and he ain't the only one, they all teach that. This is a result of bad teaching like that. Well, all righty then. I don't know if y'all got it, because you thought he was dealing with prostitutes. Oh no, he went into a park with men and was whacking off. Then when the cops approached him in full uniform, the spirit was doing him so heavy he couldn't stop, and the cops was looking like, what the hell is this? You can't make this stuff up.
 
-**[Leviticus 18:22](/bible/leviticus/18#v22)**  *[[58:56](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3536s)]*
+**[Leviticus 18:22](/bible/leviticus/18#v22)**  *[[59:47](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3587s)]*
 
 > <sup>[22](/bible/leviticus/18#v22)</sup> Thou shalt not lie with mankind, as with womankind: it is abomination.
 
@@ -350,7 +350,7 @@ Reading from An article in *The Christian Post* on Cora Jakes Coleman  *[[59:57]
 </div>
 
 
-**[Leviticus 18:17](/bible/leviticus/18#v17)**  *[[1:05:53](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3953s)]*
+**[Leviticus 18:17](/bible/leviticus/18#v17)**  *[[1:06:39](https://www.youtube.com/watch?v=bevqP7FrAOI&t=3999s)]*
 
 > <sup>[17](/bible/leviticus/18#v17)</sup> Thou shalt not uncover the nakedness of a woman and her daughter, neither shalt thou take her son’s daughter, or her daughter’s daughter, to uncover her nakedness; for they are her near kinswomen: it is wickedness.
 
@@ -359,7 +359,7 @@ Reading from An article in *The Christian Post* on Cora Jakes Coleman  *[[59:57]
 
 <div class="reading">
 
-Reading from A pastor's Facebook post  *[[1:06:55](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4015s)]*
+Reading from A pastor's Facebook post  *[[1:08:02](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4082s)]*
 
 > But I spoke to a medium, and my daddy and granddad came forward and spoke to me
 
@@ -368,7 +368,7 @@ Reading from A pastor's Facebook post  *[[1:06:55](https://www.youtube.com/watch
 </div>
 
 
-**[Deuteronomy 18:10-11](/bible/deuteronomy/18#v10)**  *[[1:08:59](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4139s)]*
+**[Deuteronomy 18:10-11](/bible/deuteronomy/18#v10)**  *[[1:09:19](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4159s)]*
 
 > <sup>[10](/bible/deuteronomy/18#v10)</sup> There shall not be found among you any one that maketh his son or his daughter to pass through the fire, or that useth divination, or an observer of times, or an enchanter, or a witch,
 
@@ -385,7 +385,7 @@ Reading from A pastor's Facebook post  *[[1:06:55](https://www.youtube.com/watch
 
 *[[1:11:33](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4293s)]* **In The News: A news report on the murder of a pastor in Ada, Oklahoma: "The three of them had a sexual relationship."** — Y'all missed it. The three of them had a sexual relationship. This is some filth.
 
-**[Leviticus 20:10](/bible/leviticus/20#v10)**  *[[1:14:56](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4496s)]*
+**[Leviticus 20:10](/bible/leviticus/20#v10)**  *[[1:15:34](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4534s)]*
 
 > <sup>[10](/bible/leviticus/20#v10)</sup> And the man that committeth adultery with another man’s wife, even he that committeth adultery with his neighbour’s wife, the adulterer and the adulteress shall surely be put to death.
 
@@ -394,14 +394,14 @@ Reading from A pastor's Facebook post  *[[1:06:55](https://www.youtube.com/watch
 
 *[[1:15:48](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4548s)]* **In The News: A news report from San Antonio: "Thou shall not steal. Authorities say one San Antonio church worker broke that commandment and is headed to prison."** — You keep on with that, you ain't got to keep God's laws, watch what happened. The Chinese lady even knew the scripture: thou shalt not steal.
 
-**[Exodus 20:13](/bible/exodus/20#v13)**  *[[1:15:48](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4548s)]*
+**[Exodus 20:13](/bible/exodus/20#v13)**  *[[1:16:27](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4587s)]*
 
 > <sup>[13](/bible/exodus/20#v13)</sup> Thou shalt not kill.
 
 - Thou shalt not kill: So those are the laws on it.
 
 
-**[1 Corinthians 5:11](/bible/1-corinthians/5#v11)**  *[[1:17:36](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4656s)]*
+**[1 Corinthians 5:11](/bible/1-corinthians/5#v11)**  *[[1:18:02](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4682s)]*
 
 > <sup>[11](/bible/1-corinthians/5#v11)</sup> But now I have written unto you not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.
 
@@ -412,7 +412,7 @@ Reading from A pastor's Facebook post  *[[1:06:55](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4722s)]*
+Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:20:59](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4859s)]*
 
 > stealing of men, and making slaves of them
 
@@ -421,7 +421,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 </div>
 
 
-**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[1:20:42](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4842s)]*
+**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[1:21:25](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4885s)]*
 
 > <sup>[28](/bible/ephesians/4#v28)</sup> Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth.
 
@@ -430,7 +430,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - that he may have to give to him that needeth: Because when you labor, you work, you're able to assist and help those in need.
 
 
-**[Acts 15:19-20](/bible/acts/15#v19)**  *[[1:21:42](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4902s)]*
+**[Acts 15:19-20](/bible/acts/15#v19)**  *[[1:22:15](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4935s)]*
 
 > <sup>[19](/bible/acts/15#v19)</sup> Wherefore my sentence is, that we trouble not them, which from among the Gentiles are turned to God:
 
@@ -441,14 +441,14 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - that they abstain from pollutions of idols: Because Christians say they did not make people keep the commandments. Yes they did.
 
 
-**[Exodus 20:6](/bible/exodus/20#v6)**  *[[1:22:40](https://www.youtube.com/watch?v=bevqP7FrAOI&t=4960s)]*
+**[Exodus 20:6](/bible/exodus/20#v6)**  *[[1:23:41](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5021s)]*
 
 > <sup>[6](/bible/exodus/20#v6)</sup> And shewing mercy unto thousands of them that love me, and keep my commandments.
 
 - And shewing mercy unto thousands of them that love me, and keep my commandments: You want mercy? That's how you get mercy.
 
 
-**[Exodus 34:14-15](/bible/exodus/34#v14)**  *[[1:23:31](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5011s)]*
+**[Exodus 34:14-15](/bible/exodus/34#v14)**  *[[1:24:04](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5044s)]*
 
 > <sup>[14](/bible/exodus/34#v14)</sup> For thou shalt worship no other god: for the Lord, whose name is Jealous, is a jealous God:
 >
@@ -457,7 +457,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - and thou eat of his sacrifice: We're still dealing with pollutions to idols.
 
 
-**[1 Corinthians 8:10-11](/bible/1-corinthians/8#v10)**  *[[1:24:31](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5071s)]*
+**[1 Corinthians 8:10-11](/bible/1-corinthians/8#v10)**  *[[1:25:04](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5104s)]*
 
 > <sup>[10](/bible/1-corinthians/8#v10)</sup> For if any man see thee which hast knowledge sit at meat in the idol’s temple, shall not the conscience of him which is weak be emboldened to eat those things which are offered to idols;
 
@@ -470,42 +470,42 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - shall the weak brother perish: One of them may be considering of repenting, but then they see you, brother, or you, sister, come to Thanksgiving or Christmas dinner.
 
 
-**[Ezekiel 16:15](/bible/ezekiel/16#v15)**  *[[1:27:05](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5225s)]*
+**[Ezekiel 16:15](/bible/ezekiel/16#v15)**  *[[1:28:08](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5288s)]*
 
 > <sup>[15](/bible/ezekiel/16#v15)</sup> But thou didst trust in thine own beauty, and playedst the harlot because of thy renown, and pouredst out thy fornications on every one that passed by; his it was.
 
 - his it was: Now this is a metaphor for Israel, but is using it in a female context.
 
 
-**[Ezekiel 16:26](/bible/ezekiel/16#v26)**  *[[1:28:08](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5288s)]*
+**[Ezekiel 16:26](/bible/ezekiel/16#v26)**  *[[1:28:44](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5324s)]*
 
 > <sup>[26](/bible/ezekiel/16#v26)</sup> Thou hast also committed fornication with the Egyptians thy neighbours, great of flesh; and hast increased thy whoredoms, to provoke me to anger.
 
 - great of flesh: We looked that up months ago. That means big rods. Big rods, 14-inch.
 
 
-**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[1:29:04](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5344s)]*
+**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[1:29:20](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5360s)]*
 
 > <sup>[1](/bible/1-corinthians/5#v1)</sup> It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife.
 
 - and such fornication as is not so much as named among the Gentiles: So you had a brother in Corinth having sex with his father's wife, his stepmother. So where was Paul getting this understanding from? Leviticus 18 verse 8. Leviticus 18 gives you the list of fornication laws, although the word fornication is not there.
 
 
-**[Leviticus 18:8](/bible/leviticus/18#v8)**  *[[1:29:58](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5398s)]*
+**[Leviticus 18:8](/bible/leviticus/18#v8)**  *[[1:29:55](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5395s)]*
 
 > <sup>[8](/bible/leviticus/18#v8)</sup> The nakedness of thy father’s wife shalt thou not uncover: it is thy father’s nakedness.
 
 - The nakedness of thy father: This is his wife, which is your stepmother. That's where the apostle Paul got that from.
 
 
-**[Nahum 2:12](/bible/nahum/2#v12)**  *[[1:31:00](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5460s)]*
+**[Nahum 2:12](/bible/nahum/2#v12)**  *[[1:31:04](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5464s)]*
 
 > <sup>[12](/bible/nahum/2#v12)</sup> The lion did tear in pieces enough for his whelps, and strangled for his lionesses, and filled his holes with prey, and his dens with ravin.
 
 - and strangled for his lionesses: Things strangled. I'm just going to give it a literal meaning. So lions would strangle animals, strangle their food.
 
 
-**[Exodus 22:31](/bible/exodus/22#v31)**  *[[1:31:00](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5460s)]*
+**[Exodus 22:31](/bible/exodus/22#v31)**  *[[1:31:34](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5494s)]*
 
 > <sup>[31](/bible/exodus/22#v31)</sup> And ye shall be holy men unto me: neither shall ye eat any flesh that is torn of beasts in the field; ye shall cast it to the dogs.
 
@@ -526,7 +526,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - but ye shall in no wise eat of it: We cannot eat of it.
 
 
-**[Acts 15:21](/bible/acts/15#v21)**  *[[1:33:42](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5622s)]*
+**[Acts 15:21](/bible/acts/15#v21)**  *[[1:33:57](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5637s)]*
 
 > <sup>[21](/bible/acts/15#v21)</sup> For Moses of old time hath in every city them that preach him, being read in the synagogues every sabbath day.
 
@@ -535,7 +535,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - being read in the synagogues every sabbath day: So now somebody might say, well, they only mention four things, but what about the other laws? So what does that mean? The apostles were saying, if they want to learn anything else, they can go to the synagogues and learn the rest of the law, but these four things are the main things these Gentiles Israelites need to focus on.
 
 
-**[1 Corinthians 12:2](/bible/1-corinthians/12#v2)**  *[[1:35:22](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5722s)]*
+**[1 Corinthians 12:2](/bible/1-corinthians/12#v2)**  *[[1:35:35](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5735s)]*
 
 > <sup>[2](/bible/1-corinthians/12#v2)</sup> Ye know that ye were Gentiles, carried away unto these dumb idols, even as ye were led.
 
@@ -544,14 +544,14 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - carried away unto these dumb idols: So under idols you have false gods, you have days of celebrations, and foods to eat, and lives of conduct. I'll give you another example: the West Indian Day Parade in New York City. They got bacchanal, where you and your wife is not together for that one day. You go have sex with that woman over there, and she, this married woman, go have sex with this man over there. Then nine months later you got a carnival baby. It's all wickedness. It's all evil idolatry. Then the day before the West Indian parade, what's that thing they got? J'ouvert. Like the Haitians, they throw powder all on themselves and run around in their underwear. Like, what the hell is this? This is what they do, these filthy evil days of conduct.
 
 
-**[1 Samuel 15:22](/bible/1-samuel/15#v22)**  *[[1:37:59](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5879s)]*
+**[1 Samuel 15:22](/bible/1-samuel/15#v22)**  *[[1:38:03](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5883s)]*
 
 > <sup>[22](/bible/1-samuel/15#v22)</sup> And Samuel said, Hath the Lord as great delight in burnt offerings and sacrifices, as in obeying the voice of the Lord? Behold, to obey is better than sacrifice, and to hearken than the fat of rams.
 
 - Behold, to obey is better than sacrifice: Obedience to God's law is better than you sacrificing. That was the issue with the Levite priests. They thought it was more expedient to sacrifice animals than to obey.
 
 
-**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[1:38:56](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5936s)]*
+**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[1:38:48](https://www.youtube.com/watch?v=bevqP7FrAOI&t=5928s)]*
 
 > <sup>[23](/bible/matthew/5#v23)</sup> Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee;
 
@@ -562,7 +562,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - first be reconciled to thy brother, and then come and offer thy gift: He said the first thing you need to do is be reconciled with your brother. Then you can make your sacrifice. Where'd he get that from?
 
 
-**[Leviticus 6:5](/bible/leviticus/6#v5)**  *[[1:41:30](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6090s)]*
+**[Leviticus 6:5](/bible/leviticus/6#v5)**  *[[1:41:38](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6098s)]*
 
 > <sup>[5](/bible/leviticus/6#v5)</sup> Or all that about which he hath sworn falsely; he shall even restore it in the principal, and shall add the fifth part more thereto, and give it unto him to whom it appertaineth, in the day of his trespass offering.
 
@@ -571,7 +571,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - in the day of his trespass offering: That's what Matthew 5 was talking about. That's from Leviticus chapter six. You ain't gonna learn this in the Christian church.
 
 
-**[Matthew 12:5-6](/bible/matthew/12#v5)**  *[[1:42:20](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6140s)]*
+**[Matthew 12:5-6](/bible/matthew/12#v5)**  *[[1:42:50](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6170s)]*
 
 > <sup>[5](/bible/matthew/12#v5)</sup> Or have ye not read in the law, how that on the sabbath days the priests in the temple profane the sabbath, and are blameless?
 
@@ -580,23 +580,23 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 > <sup>[6](/bible/matthew/12#v6)</sup> But I say unto you, That in this place is one greater than the temple.
 
 
-**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:43:09](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6189s)]*
+**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:43:46](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6226s)]*
 
 > <sup>[23](/bible/matthew/23#v23)</sup> Woe unto you, scribes and Pharisees, hypocrites! for ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done, and not to leave the other undone.
 
 - and have omitted the weightier matters of the law: You have omitted the more important things in the law.
 
 
-*[[1:44:56](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6296s)]* **The five sets of laws** — When you read Christian commentaries, some are varied, but this is the five sets of laws that they categorize in the Bible. Now remember, so nobody gets confused, Christ summed them up in two: love the Lord your God with all your heart, mind and soul, and love your neighbor as yourself. But Christian commentaries broke it down into five groups. You got the ceremonial laws, sacrificial laws, moral laws, civil, civil deals with social, and dietary.
+*[[1:45:01](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6301s)]* **The five sets of laws** — When you read Christian commentaries, some are varied, but this is the five sets of laws that they categorize in the Bible. Now remember, so nobody gets confused, Christ summed them up in two: love the Lord your God with all your heart, mind and soul, and love your neighbor as yourself. But Christian commentaries broke it down into five groups. You got the ceremonial laws, sacrificial laws, moral laws, civil, civil deals with social, and dietary.
 
-**[Leviticus 23:4](/bible/leviticus/23#v4)**  *[[1:44:56](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6296s)]*
+**[Leviticus 23:4](/bible/leviticus/23#v4)**  *[[1:45:47](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6347s)]*
 
 > <sup>[4](/bible/leviticus/23#v4)</sup> These are the feasts of the Lord, even holy convocations, which ye shall proclaim in their seasons.
 
 - These are the feasts of the Lord: So the Lord gives a list of holidays to keep when you read Leviticus 23.
 
 
-**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[1:45:52](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6352s)]*
+**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[1:46:14](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6374s)]*
 
 > <sup>[7](/bible/1-corinthians/5#v7)</sup> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
 >
@@ -605,14 +605,14 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - Therefore let us keep the feast: What feasts? Passover. Christians read this and go, no, no, Easter, Easter.
 
 
-**[Numbers 28:9](/bible/numbers/28#v9)**  *[[1:46:46](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6406s)]*
+**[Numbers 28:9](/bible/numbers/28#v9)**  *[[1:47:40](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6460s)]*
 
 > <sup>[9](/bible/numbers/28#v9)</sup> And on the sabbath day two lambs of the first year without spot, and two tenth deals of flour for a meat offering, mingled with oil, and the drink offering thereof:
 
 - And on the sabbath day two lambs of the first year without spot: So on every sabbath day we had to offer two lambs that were one years old.
 
 
-**[Hebrews 10:4-9](/bible/hebrews/10#v4)**  *[[1:48:46](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6526s)]*
+**[Hebrews 10:4-9](/bible/hebrews/10#v4)**  *[[1:48:50](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6530s)]*
 
 > <sup>[4](/bible/hebrews/10#v4)</sup> For it is not possible that the blood of bulls and of goats should take away sins.
 
@@ -646,14 +646,14 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - I am not come to destroy, but to fulfil: Christ said, don't think that I came to destroy the laws. So the question is, what did he fulfill?
 
 
-**[Acts 3:18](/bible/acts/3#v18)**  *[[1:51:27](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6687s)]*
+**[Acts 3:18](/bible/acts/3#v18)**  *[[1:51:59](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6719s)]*
 
 > <sup>[18](/bible/acts/3#v18)</sup> But those things, which God before had shewed by the mouth of all his prophets, that Christ should suffer, he hath so fulfilled.
 
 - that Christ should suffer, he hath so fulfilled: So what did he fulfill? Him suffering. That's his sacrifice. He fulfilled that.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:52:27](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6747s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:52:46](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6766s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -668,21 +668,21 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - and covetousness, which is idolatry: You always want something that belongs to somebody else. That's what the moral law teaches us.
 
 
-**[2 Esdras 7:55](/bible/2-esdras/7#v55)**  *[[1:53:22](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6802s)]*
+**[2 Esdras 7:55](/bible/2-esdras/7#v55)**  *[[1:54:00](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6840s)]*
 
 > <sup>[55](/bible/2-esdras/7#v55)</sup> And that the faces of them which have used abstinence shall shine above the stars, whereas our faces shall be blacker than darkness?
 
 - the faces of them which have used abstinence shall shine above the stars: So what are we to abstain from? Breaking God's commandments.
 
 
-**[Romans 7:7](/bible/romans/7#v7)**  *[[1:55:23](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6923s)]*
+**[Romans 7:7](/bible/romans/7#v7)**  *[[1:55:51](https://www.youtube.com/watch?v=bevqP7FrAOI&t=6951s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
 - I had not known sin, but by the law: Meaning you've got to study and read God's law to understand where you at in this truth.
 
 
-**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[1:58:19](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7099s)]*
+**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[1:59:07](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7147s)]*
 
 > <sup>[9](/bible/1-timothy/1#v9)</sup> Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,
 
@@ -701,14 +701,14 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - According to the glorious gospel of the blessed God: So the law is according to the glorious gospel. You ain't never gonna be taught that in church. They say the law is done away with.
 
 
-**[Leviticus 11:47](/bible/leviticus/11#v47)**  *[[2:04:06](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7446s)]*
+**[Leviticus 11:47](/bible/leviticus/11#v47)**  *[[2:05:09](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7509s)]*
 
 > <sup>[47](/bible/leviticus/11#v47)</sup> To make a difference between the unclean and the clean, and between the beast that may be eaten and the beast that may not be eaten.
 
 - To make a difference between the unclean and the clean: So God made a difference in clean and unclean. That's a chapter all of us must read.
 
 
-**[Sirach 31:19-20](/bible/sirach/31#v19)**  *[[2:05:06](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7506s)]*
+**[Sirach 31:19-20](/bible/sirach/31#v19)**  *[[2:06:00](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7560s)]*
 
 > <sup>[19](/bible/sirach/31#v19)</sup> A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed.
 
@@ -719,7 +719,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - are with an unsatiable man: If you get on the airplane and you got to buy two seats, you know you're insatiable.
 
 
-**[Sirach 37:29-30](/bible/sirach/37#v29)**  *[[2:07:49](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7669s)]*
+**[Sirach 37:29-30](/bible/sirach/37#v29)**  *[[2:07:54](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7674s)]*
 
 > <sup>[29](/bible/sirach/37#v29)</sup> Be not unsatiable in any dainty thing, nor too greedy upon meats:
 
@@ -730,7 +730,7 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 > <sup>[30](/bible/sirach/37#v30)</sup> For excess of meats bringeth sickness, and surfeiting will turn into choler.
 
 
-**[1 Timothy 4:3](/bible/1-timothy/4#v3)**  *[[2:09:35](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7775s)]*
+**[1 Timothy 4:3](/bible/1-timothy/4#v3)**  *[[2:10:11](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7811s)]*
 
 > <sup>[3](/bible/1-timothy/4#v3)</sup> Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth.
 
@@ -739,21 +739,21 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - and commanding to abstain from meats: Don't eat red meat on Fridays, only during Lent you can't eat meat. That's the Catholic Church.
 
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[2:11:24](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7884s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[2:11:53](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7913s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
 - and thy law is the truth: So when Paul said, for those which believe and know the truth, is for those that believe and know the law.
 
 
-**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[2:13:15](https://www.youtube.com/watch?v=bevqP7FrAOI&t=7995s)]*
+**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[2:13:41](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8021s)]*
 
 > <sup>[26](/bible/ephesians/5#v26)</sup> That he might sanctify and cleanse it with the washing of water by the word,
 
 - with the washing of water by the word: You have to go to the word of God to be sanctified, obeying the laws of God.
 
 
-**[1 John 2:3-4](/bible/1-john/2#v3)**  *[[2:14:17](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8057s)]*
+**[1 John 2:3-4](/bible/1-john/2#v3)**  *[[2:15:18](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8118s)]*
 
 > <sup>[3](/bible/1-john/2#v3)</sup> And hereby we do know that we know him, if we keep his commandments.
 
@@ -766,21 +766,21 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - and the truth is not in him: You end it with a Christian right there. They're finished. They are finished.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:15:18](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8118s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:16:07](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8167s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 - here are they that keep the commandments of God, and the faith of Jesus: Those are the things we must do in this truth. These are the things that Christians avoid and ignore.
 
 
-**[Revelation 22:14](/bible/revelation/22#v14)**  *[[2:16:12](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8172s)]*
+**[Revelation 22:14](/bible/revelation/22#v14)**  *[[2:16:34](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8194s)]*
 
 > <sup>[14](/bible/revelation/22#v14)</sup> Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.
 
 - Blessed are they that do his commandments: Everybody, they want to get into the gates, into the city. But it says, blessed are they that do his commandments, that they may have right to the tree of life.
 
 
-**[Revelation 21:12](/bible/revelation/21#v12)**  *[[2:17:07](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8227s)]*
+**[Revelation 21:12](/bible/revelation/21#v12)**  *[[2:17:10](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8230s)]*
 
 > <sup>[12](/bible/revelation/21#v12)</sup> And had a wall great and high, and had twelve gates, and at the gates twelve angels, and names written thereon, which are the names of the twelve tribes of the children of Israel:
 
@@ -789,13 +789,13 @@ Reading from *Gill's Exposition of the Entire Bible*, on Bible Hub  *[[1:18:42](
 - which are the names of the twelve tribes of the children of Israel: Hear that? There's no gate called Pentecostal. There's no gate called Catholic. There's no gate called Apologetics. There's no gate called Baptist. There's no gate called Jehovah Witness. All of that is man-made lies. It's time we repent. So brothers, sisters, never give up, never give up, never give up. 12 tribes, 12 tribes.
 
 
-*[[2:19:16](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8356s)]* So this white girl, this Edomite, she's doing this exposé on cults, and the main cult is, guess who? Us. Now they're doing one on Joy Morgan, our sister Joy Morgan, who was murdered. It was four years ago, in 2018.
+*[[2:19:59](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8399s)]* So this white girl, this Edomite, she's doing this exposé on cults, and the main cult is, guess who? Us. Now they're doing one on Joy Morgan, our sister Joy Morgan, who was murdered. It was four years ago, in 2018.
 
-*[[2:20:15](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8415s)]* We teach the commandments in here. So if somebody goes and murders somebody, that's outside of God's laws. We don't justify that. So they tried to say our teachings made her attack her family. That's not true. What happened, she wanted to keep the high holy days.
+*[[2:21:28](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8488s)]* We teach the commandments in here. So if somebody goes and murders somebody, that's outside of God's laws. We don't justify that. So they tried to say our teachings made her attack her family. That's not true. What happened, she wanted to keep the high holy days.
 
 <div class="reading">
 
-Reading from Wikipedia, "Timothy McVeigh"  *[[2:28:44](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8924s)]*
+Reading from Wikipedia, "Timothy McVeigh"  *[[2:29:39](https://www.youtube.com/watch?v=bevqP7FrAOI&t=8979s)]*
 
 > McVeigh was raised Roman Catholic.
 
@@ -811,7 +811,7 @@ Reading from Wikipedia, "Timothy McVeigh"  *[[2:28:44](https://www.youtube.com/w
 
 ## In Closing
 
-*[[2:30:33](https://www.youtube.com/watch?v=bevqP7FrAOI&t=9033s)]* All right, so with that, we're going to say shalom, brothers. Shalom, sisters.
+*[[2:30:53](https://www.youtube.com/watch?v=bevqP7FrAOI&t=9053s)]* All right, so with that, we're going to say shalom, brothers. Shalom, sisters.
 
 ---
 

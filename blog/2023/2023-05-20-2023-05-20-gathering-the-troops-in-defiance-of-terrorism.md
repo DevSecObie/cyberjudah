@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 
 ## Introduction
 
-*[[7:39](https://www.youtube.com/watch?v=EZrimWO-2-o&t=459s)]* Shalom brothers, shalom sisters, shalom to my brothers and sisters that are online. We thank the Most High for allowing us to fellowship on the seventh day, which is the Sabbath day, and we give honor and glory and praise that he keeps us in his favor. The name of today's topic is Gathering the Troops in Defiance of Terrorism. Now you know a title like that can raise some red flags. You put the word terrorism up there, all of a sudden your phone starts ringing. You're talking about gathering troops, are they trying to build a military against us? That's not what we're talking about at all. I'm talking about getting our minds together.
+*[[7:30](https://www.youtube.com/watch?v=EZrimWO-2-o&t=450s)]* Shalom brothers, shalom sisters, shalom to my brothers and sisters that are online. We thank the Most High for allowing us to fellowship on the seventh day, which is the Sabbath day, and we give honor and glory and praise that he keeps us in his favor. The name of today's topic is Gathering the Troops in Defiance of Terrorism. Now you know a title like that can raise some red flags. You put the word terrorism up there, all of a sudden your phone starts ringing. You're talking about gathering troops, are they trying to build a military against us? That's not what we're talking about at all. I'm talking about getting our minds together.
 
 ## Scriptures Opened
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[9:22](https://www.youtube.com/watch?v=EZrimWO-2-o&t=562s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[9:55](https://www.youtube.com/watch?v=EZrimWO-2-o&t=595s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
 - and the breath came into them: The breath came into the Israelites, the 12 tribes of Israel that broke the commandments of God, and we was cast into a land where we lost our name, we lost our language, we lost our culture, we lost our God, our norms, we lost it all, and we became Negroes. The definition of a Negro is basically the shell of what you supposed to be. It's basically just a shadow of who we really are. Negro, what the hell is that? But that's what we've become, and another word for Negro is dead.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[10:13](https://www.youtube.com/watch?v=EZrimWO-2-o&t=613s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[10:47](https://www.youtube.com/watch?v=EZrimWO-2-o&t=647s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - where also our Lord was crucified: If you really want to understand what that law means when it says take not the name of the Lord thy God in vain, that's the perfect example of it, because they took the Bible and lied on it. The word of the Lord is the Bible. When you take the Bible and you teach outside of what it's really talking about, you are literally taking the word of the Lord in vain, meaning in vanity, of no substance, no real meaning.
 
 
-**[Revelation 11:11-13](/bible/revelation/11#v11)**  *[[18:51](https://www.youtube.com/watch?v=EZrimWO-2-o&t=1131s)]*
+**[Revelation 11:11-13](/bible/revelation/11#v11)**  *[[18:52](https://www.youtube.com/watch?v=EZrimWO-2-o&t=1132s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - and gave glory to the God of heaven: And we gave glory to the God of heaven for displaying that awesome power to deliver us from our enemies, like it says in Luke 1:61, that I may redeem you from the hand of those that hate us.
 
 
-**[Psalms 91:5-7](/bible/psalms/91#v5)**  *[[29:07](https://www.youtube.com/watch?v=EZrimWO-2-o&t=1747s)]*
+**[Psalms 91:5-7](/bible/psalms/91#v5)**  *[[29:35](https://www.youtube.com/watch?v=EZrimWO-2-o&t=1775s)]*
 
 > <sup>[5](/bible/psalms/91#v5)</sup> Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;
 
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - but it shall not come nigh thee: But the destruction shall not come nigh thee. Why is the destruction not gonna come near us, and we're all standing on this earth together? Hold that.
 
 
-**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[32:37](https://www.youtube.com/watch?v=EZrimWO-2-o&t=1957s)]*
+**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[32:45](https://www.youtube.com/watch?v=EZrimWO-2-o&t=1965s)]*
 
 > <sup>[12](/bible/zechariah/14#v12)</sup> And this shall be the plague wherewith the Lord will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - and their tongue shall consume away in their mouth: Why is the Lord specifying the tongue? Because this man's mouth is all over the planet. He talks to his media, he talks to his education, his TV shows, his radio.
 
 
-**[Psalms 91:1](/bible/psalms/91#v1)**  *[[37:54](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2274s)]*
+**[Psalms 91:1](/bible/psalms/91#v1)**  *[[38:03](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2283s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
     You're gonna get to the end, near where your salvation is at the doors, like it says in Matthew: when you see the trees and the fig leaves fall, know that the end is near, even at the doors. We see what's happening. How in the world you're going to fall out of this truth at this time?
 
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[40:46](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2446s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[41:15](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2475s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - and destruction of the enemies: And we also accept the destruction of our enemies. That's what we read in Psalms.
 
 
-**[Psalms 91:7-8](/bible/psalms/91#v7)**  *[[41:31](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2491s)]*
+**[Psalms 91:7-8](/bible/psalms/91#v7)**  *[[42:00](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2520s)]*
 
 > <sup>[7](/bible/psalms/91#v7)</sup> A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee.
 
@@ -165,7 +165,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - Only with thine eyes shalt thou behold and see the reward of the wicked: We have accepted the salvation of the righteous and we've also accepted the destruction of the wicked, of our enemies. That's Bible right there. People been in church all these years and never heard this.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[43:54](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2634s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[44:58](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2698s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -176,9 +176,9 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - an exceeding great army: An exceeding great army of disciplined, organized, righteous men and women. That's what the Lord is doing for us.
 
 
-*[[45:45](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2745s)]* I wanted to highlight that word troops for a reason. When people hear the word troops, they think about some malicious military that's coming to do all kinds of heinous crimes and go around terrorizing people. That's not what we talk about at all.
+*[[45:55](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2755s)]* I wanted to highlight that word troops for a reason. When people hear the word troops, they think about some malicious military that's coming to do all kinds of heinous crimes and go around terrorizing people. That's not what we talk about at all.
 
-**[Romans 12:18](/bible/romans/12#v18)**  *[[46:21](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2781s)]*
+**[Romans 12:18](/bible/romans/12#v18)**  *[[46:55](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2815s)]*
 
 > <sup>[18](/bible/romans/12#v18)</sup> If it be possible, as much as lieth in you, live peaceably with all men.
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - live peaceably with all men: And it means just that: our objective is to literally try to live peaceable with everyone. We're not a hate group.
 
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[48:06](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2886s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[48:31](https://www.youtube.com/watch?v=EZrimWO-2-o&t=2911s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - Before the decree bring forth: So the Lord is telling us that we must gather together. He's not asking. Sometimes we read that and we think that he's just suggesting. That's not a suggestion. The next verse let you know: do this before what? Before the decree bring forth. What is the decree? Destruction.
 
 
-**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[55:50](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3350s)]*
+**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[56:17](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3377s)]*
 
 > <sup>[9](/bible/2-peter/3#v9)</sup> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - but that all should come to repentance: That's the objective of what the Lord is saying in Zephaniah, gather yourselves together, O nation not desired, because he wants us all to come to repentance.
 
 
-**[2 Peter 3:10](/bible/2-peter/3#v10)**  *[[58:58](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3538s)]*
+**[2 Peter 3:10](/bible/2-peter/3#v10)**  *[[59:38](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3578s)]*
 
 > <sup>[10](/bible/2-peter/3#v10)</sup> But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.
 
@@ -228,9 +228,9 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - and the elements shall melt with fervent heat: That's that heat that we was reading about in Zechariah. And the elements, meaning the people's bodies, your enemies, everything gonna burn up with fervent heat. But only with thine eyes. So you, the ones that listened, you shall be delivered and you will see the destruction of your enemies, because you're going to be taken up. That's the difference.
 
 
-*[[1:00:59](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3659s)]* So with us understanding, like I said, that explained the title, Gathering the Troops in Defiance of Terrorism, we understand that we are a terrorized people. There's a reality that we are conscious of, but we all are not willing to act in response to this reality. We know that we have enemies that are setting plots and traps to destroy all of us.
+*[[1:01:19](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3679s)]* So with us understanding, like I said, that explained the title, Gathering the Troops in Defiance of Terrorism, we understand that we are a terrorized people. There's a reality that we are conscious of, but we all are not willing to act in response to this reality. We know that we have enemies that are setting plots and traps to destroy all of us.
 
-*[[1:01:51](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3711s)]* One of the brothers on the show last night made a point of bringing up what that Edomite said. He tried to trivialize it into something of less significance: the Israelite movement is a fractured organization. And his objective in saying that was to say we're going to get your children, we're going to destroy your offspring. Once the hard line, the elders and deacons and all that, once they die out, the children are all going to be in filth.
+*[[1:02:19](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3739s)]* One of the brothers on the show last night made a point of bringing up what that Edomite said. He tried to trivialize it into something of less significance: the Israelite movement is a fractured organization. And his objective in saying that was to say we're going to get your children, we're going to destroy your offspring. Once the hard line, the elders and deacons and all that, once they die out, the children are all going to be in filth.
 
 *[[1:04:19](https://www.youtube.com/watch?v=EZrimWO-2-o&t=3859s)]* There are terroristic actions that are conspired, made up, counsel, like the scriptures say in Psalms, they stay up all night coming up with crafty counsel to destroy us. We need to really understand that and make it the point of properly organizing and make sure that everything that we do works for our benefit.
 
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - Hope deferred maketh the heart sick: Whenever that's cut off, that's a death sentence in your spirit. Then they give you dope and alcohol on tap to drown out that voice in your mind saying something is wrong with your life, to put you to sleep. That's what church is all about. The churches is basically a sedative, a sleeping pill, just to cause you to relax in captivity, cause you not to do anything.
 
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[1:10:21](https://www.youtube.com/watch?v=EZrimWO-2-o&t=4221s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[1:11:07](https://www.youtube.com/watch?v=EZrimWO-2-o&t=4267s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
@@ -258,7 +258,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 - and thou shalt be only oppressed and crushed alway: It means just like that: we were going to be oppressed and crushed always until the Lord redeem us from the hand of our enemies and from all that hate us. That's what Deac Malachi was bringing out.
 
 
-**[Exodus 1:10](/bible/exodus/1#v10)**  *[[1:12:46](https://www.youtube.com/watch?v=EZrimWO-2-o&t=4366s)]*
+**[Exodus 1:10](/bible/exodus/1#v10)**  *[[1:13:31](https://www.youtube.com/watch?v=EZrimWO-2-o&t=4411s)]*
 
 > <sup>[10](/bible/exodus/1#v10)</sup> Come on, let us deal wisely with them; lest they multiply, and it come to pass, that, when there falleth out any war, they join also unto our enemies, and fight against us, and so get them up out of the land.
 
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "captivity"]
 
 <div class="reading">
 
-Reading from The Emancipation Proclamation and the Thirteenth Amendment (on screen)  *[[1:19:02](https://www.youtube.com/watch?v=EZrimWO-2-o&t=4742s)]*
+Reading from The Emancipation Proclamation and the Thirteenth Amendment (on screen)  *[[1:19:45](https://www.youtube.com/watch?v=EZrimWO-2-o&t=4785s)]*
 
 > January 1st, 1863: President Abraham Lincoln issued the Emancipation Proclamation.
 
@@ -318,13 +318,13 @@ Reading from The Emancipation Proclamation and the Thirteenth Amendment (on scre
 </div>
 
 
-*[[1:31:20](https://www.youtube.com/watch?v=EZrimWO-2-o&t=5480s)]* **By any means necessary** — We have the slogan by any means necessary, right? I'm still dealing with my opening statement, about how we say that we are conscious about our living conditions, but are we really ready to make effective change in proper organizing and being diligent and disciplined in our organizing efforts, to make sure that we work together as what God said to do, come together? We know that we should do it, but why is it that we don't do it? Because we're not quite ready to exercise that discipline.
+*[[1:31:59](https://www.youtube.com/watch?v=EZrimWO-2-o&t=5519s)]* **By any means necessary** — We have the slogan by any means necessary, right? I'm still dealing with my opening statement, about how we say that we are conscious about our living conditions, but are we really ready to make effective change in proper organizing and being diligent and disciplined in our organizing efforts, to make sure that we work together as what God said to do, come together? We know that we should do it, but why is it that we don't do it? Because we're not quite ready to exercise that discipline.
 
-*[[1:37:13](https://www.youtube.com/watch?v=EZrimWO-2-o&t=5833s)]* **By any means necessary** — Any means necessary, that's what I was talking about. It was necessary for me to go all the way back up and drive miles to go get my loaf of bread. It was necessary for my own sanity. If it's not necessary, then you shouldn't do it, but if it is necessary, then you must do it. If your brother's getting killed and you don't want to see them continually get killed the way they're getting killed, then it's necessary that we organize to offset this.
+*[[1:38:25](https://www.youtube.com/watch?v=EZrimWO-2-o&t=5905s)]* **By any means necessary** — Any means necessary, that's what I was talking about. It was necessary for me to go all the way back up and drive miles to go get my loaf of bread. It was necessary for my own sanity. If it's not necessary, then you shouldn't do it, but if it is necessary, then you must do it. If your brother's getting killed and you don't want to see them continually get killed the way they're getting killed, then it's necessary that we organize to offset this.
 
-*[[1:41:37](https://www.youtube.com/watch?v=EZrimWO-2-o&t=6097s)]* I'm going to read something out of a book. I don't think it's ever been read out here before, but I've been talking about this for years now, and I've been looking for this book that this brother's going to mention. Some brothers answered the call.
+*[[1:41:42](https://www.youtube.com/watch?v=EZrimWO-2-o&t=6102s)]* I'm going to read something out of a book. I don't think it's ever been read out here before, but I've been talking about this for years now, and I've been looking for this book that this brother's going to mention. Some brothers answered the call.
 
-*[[1:43:18](https://www.youtube.com/watch?v=EZrimWO-2-o&t=6198s)]* The two men that you're about to see on the screen, these are the men that were Malcolm X's bodyguards before he got murdered, and they tried to do everything they could to keep him alive, because they knew his life was in danger. So this is Earl Grant and the other one is Robert Haggins.
+*[[1:43:50](https://www.youtube.com/watch?v=EZrimWO-2-o&t=6230s)]* The two men that you're about to see on the screen, these are the men that were Malcolm X's bodyguards before he got murdered, and they tried to do everything they could to keep him alive, because they knew his life was in danger. So this is Earl Grant and the other one is Robert Haggins.
 
 *[[1:47:35](https://www.youtube.com/watch?v=EZrimWO-2-o&t=6455s)]* **In The News: One of Malcolm X's bodyguards, in the clip: "They have to know that they're not there just because the way they wear their clothes or where they part their hair. Somebody paves a way for them to get there, and that they hold some debts, and that they have a responsibility to history, through something else other than just check cashers."** — Our people got to become more elevated than just simply being check cashers every week. That's the reason why you won't hear me speak evil of the leaders before us, civil rights leaders and all that. They didn't know the Bible, and with the little that they had, they had enough serious conviction to put their lives on the line.
 
@@ -334,7 +334,7 @@ Reading from The Emancipation Proclamation and the Thirteenth Amendment (on scre
 
 *[[1:54:57](https://www.youtube.com/watch?v=EZrimWO-2-o&t=6897s)]* **In The News: The bodyguard, in the clip: "There's this book entitled The Choice. There's an article in there where he talks about a study in 1970 by the U.S. Navy: what would be the attitude of white people in this country if black folks were beginning to be systematically suppressed, like the Jews in Germany. And the study pointed out that most white people wouldn't care."** — He said for anyone to even conduct a study like that. Think about what would make you even look back at a people and say you know what, I wonder, if we started rounding up black people and just started exterminating them, let's do a survey to see how many people would even care. Something got to be seriously wrong with us for somebody to even think to do a study like that. Our reality is we're so out of touch with reality. Other people know how effed up we are, and we're just happy to be check cashers.
 
-**[Micah 4:10-11](/bible/micah/4#v10)**  *[[1:58:22](https://www.youtube.com/watch?v=EZrimWO-2-o&t=7102s)]*
+**[Micah 4:10-11](/bible/micah/4#v10)**  *[[1:59:10](https://www.youtube.com/watch?v=EZrimWO-2-o&t=7150s)]*
 
 > <sup>[10](/bible/micah/4#v10)</sup> Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the Lord shall redeem thee from the hand of thine enemies.
 
@@ -359,7 +359,7 @@ Reading from The Emancipation Proclamation and the Thirteenth Amendment (on scre
 
 <div class="reading">
 
-Reading from *The Choice: The Issue of Black Survival in America* by Samuel F. Yette  *[[2:05:46](https://www.youtube.com/watch?v=EZrimWO-2-o&t=7546s)]*
+Reading from *The Choice: The Issue of Black Survival in America* by Samuel F. Yette  *[[2:05:47](https://www.youtube.com/watch?v=EZrimWO-2-o&t=7547s)]*
 
 > The black man is obsolete in today's White America.
 
@@ -409,7 +409,7 @@ Reading from *Time* special issue, *Beyond the Year 2000: What to Expect in the 
 </div>
 
 
-**[Exodus 1:9-10](/bible/exodus/1#v9)**  *[[2:14:51](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8091s)]*
+**[Exodus 1:9-10](/bible/exodus/1#v9)**  *[[2:15:11](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8111s)]*
 
 > <sup>[9](/bible/exodus/1#v9)</sup> And he said unto his people, Behold, the people of the children of Israel are more and mightier than we:
 
@@ -424,7 +424,7 @@ Reading from *Time* special issue, *Beyond the Year 2000: What to Expect in the 
 
 <div class="reading">
 
-Reading from *Time* special issue, *Beyond the Year 2000*: "Too Many People"  *[[2:17:43](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8263s)]*
+Reading from *Time* special issue, *Beyond the Year 2000*: "Too Many People"  *[[2:17:36](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8256s)]*
 
 > If the environment is already threatened by overpopulation,
 
@@ -457,7 +457,7 @@ Reading from *Time* special issue, *Beyond the Year 2000*: "Too Many People"  *[
 
 <div class="reading">
 
-Reading from *The Choice: The Issue of Black Survival in America* by Samuel F. Yette  *[[2:24:08](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8648s)]*
+Reading from *The Choice: The Issue of Black Survival in America* by Samuel F. Yette  *[[2:25:04](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8704s)]*
 
 > who proposes that life as we know it might be destroyed by the population bomb
 
@@ -486,11 +486,11 @@ Reading from *The Choice: The Issue of Black Survival in America* by Samuel F. Y
 </div>
 
 
-*[[2:28:35](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8915s)]* I want to read the scripture to illuminate the title of the class, because the Bible says for us to come together, like we read. Troops represent departments. Troops represent groups. Troops represent battalions, where we organize the different spirits among us, because all of these different offices, all of these different entities among us, they all work together for the common collective of the whole nation that is not desired.
+*[[2:29:08](https://www.youtube.com/watch?v=EZrimWO-2-o&t=8948s)]* I want to read the scripture to illuminate the title of the class, because the Bible says for us to come together, like we read. Troops represent departments. Troops represent groups. Troops represent battalions, where we organize the different spirits among us, because all of these different offices, all of these different entities among us, they all work together for the common collective of the whole nation that is not desired.
 
 <div class="reading">
 
-Reading from The definitions of troop and cavalry (on screen)  *[[2:30:08](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9008s)]*
+Reading from The definitions of troop and cavalry (on screen)  *[[2:30:39](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9039s)]*
 
 > Soldiers, armed forces, service personnel, fighting men or women.
 
@@ -513,7 +513,7 @@ Reading from The definitions of troop and cavalry (on screen)  *[[2:30:08](https
 </div>
 
 
-**[Micah 5:1-2](/bible/micah/5#v1)**  *[[2:35:00](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9300s)]*
+**[Micah 5:1-2](/bible/micah/5#v1)**  *[[2:35:03](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9303s)]*
 
 > <sup>[1](/bible/micah/5#v1)</sup> Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek.
 
@@ -528,7 +528,7 @@ Reading from The definitions of troop and cavalry (on screen)  *[[2:30:08](https
 - whose goings forth have been from of old, from everlasting: So that's talking about when we were being persecuted, when Christ was to be born, and how the Romans have persecuted Israel to keep us from having Christ. That's Revelation the 12th chapter.
 
 
-**[Isaiah 54:8](/bible/isaiah/54#v8)**  *[[2:36:38](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9398s)]*
+**[Isaiah 54:8](/bible/isaiah/54#v8)**  *[[2:36:42](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9402s)]*
 
 > <sup>[8](/bible/isaiah/54#v8)</sup> In a little wrath I hid my face from thee for a moment; but with everlasting kindness will I have mercy on thee, saith the Lord thy Redeemer.
 
@@ -545,7 +545,7 @@ Reading from The definitions of troop and cavalry (on screen)  *[[2:30:08](https
 
 ## In Closing
 
-*[[2:38:07](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9487s)]* Brothers and sisters, I hope y'all got a lot out of that class. We didn't get fully into it, and there was more information in that book that I didn't read, but I've got to bring it all out to you. All praise to the Most High. I love you, Israel. Most High, Christ, blessing. Shalom.
+*[[2:39:17](https://www.youtube.com/watch?v=EZrimWO-2-o&t=9557s)]* Brothers and sisters, I hope y'all got a lot out of that class. We didn't get fully into it, and there was more information in that book that I didn't read, but I've got to bring it all out to you. All praise to the Most High. I love you, Israel. Most High, Christ, blessing. Shalom.
 
 ---
 

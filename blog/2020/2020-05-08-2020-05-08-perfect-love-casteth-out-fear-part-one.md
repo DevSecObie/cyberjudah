@@ -21,12 +21,12 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "persia-medes", "w
 
 ## Scriptures Opened
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:23](https://www.youtube.com/watch?v=unohjhU9Hw8&t=83s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:26](https://www.youtube.com/watch?v=unohjhU9Hw8&t=86s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[2:35](https://www.youtube.com/watch?v=unohjhU9Hw8&t=155s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[2:38](https://www.youtube.com/watch?v=unohjhU9Hw8&t=158s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -37,14 +37,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "persia-medes", "w
 
 *[[3:03](https://www.youtube.com/watch?v=unohjhU9Hw8&t=183s)]* So being very mindful of what we hear and what we see on television now. Some things have truth, some things don't. You got to learn how to take it with a grain of salt. You gotta learn when to listen and when not to listen. I pay attention to a lot of things, all right, a lot of things that many of you may have forgotten over the course of this dilemma.
 
-**[2 Maccabees 15:10](/bible/2-maccabees/15#v10)**  *[[3:37](https://www.youtube.com/watch?v=unohjhU9Hw8&t=217s)]*
+**[2 Maccabees 15:10](/bible/2-maccabees/15#v10)**  *[[3:39](https://www.youtube.com/watch?v=unohjhU9Hw8&t=219s)]*
 
 > <sup>[10](/bible/2-maccabees/15#v10)</sup> And when he had stirred up their minds, he gave them their charge, shewing them therewithal the falsehood of the heathen, and the breach of oaths.
 
 - shewing them therewithal the falsehood of the heathen, and the breach of oaths: So Judas Maccabeus showed his people, showed our people the falsehood of the heathens, the falsehood of the heathens, and the breach of oaths.
 
 
-**[Sirach 3:23-24](/bible/sirach/3#v23)**  *[[4:18](https://www.youtube.com/watch?v=unohjhU9Hw8&t=258s)]*
+**[Sirach 3:23-24](/bible/sirach/3#v23)**  *[[5:15](https://www.youtube.com/watch?v=unohjhU9Hw8&t=315s)]*
 
 > <sup>[23](/bible/sirach/3#v23)</sup> Be not curious in unnecessary matters: for more things are shewed unto thee than men understand.
 
@@ -57,16 +57,16 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "persia-medes", "w
 - and an evil suspicion hath overthrown their judgment: Evil suspicions, meaning assumptions, overthrows judgment. Start trying to be deep. About 4G and 5G networks being the cause of this virus, which is nonsensical, because there's certain parts of the world we don't even have it, they don't even have those networks, all right, and your still catching it, still catching the virus. I'm like, dude, y'all listening and not paying attention. Y'all are not paying attention at all. I've had my phone for a long time. So I don't understand where this is coming from. A lot of y'all, y'all worship this man.
 
 
-**[Sirach 5:10](/bible/sirach/5#v10)**  *[[7:26](https://www.youtube.com/watch?v=unohjhU9Hw8&t=446s)]*
+**[Sirach 5:10](/bible/sirach/5#v10)**  *[[7:33](https://www.youtube.com/watch?v=unohjhU9Hw8&t=453s)]*
 
 > <sup>[10](/bible/sirach/5#v10)</sup> Be stedfast in thy understanding; and let thy word be the same.
 
 - Be stedfast in thy understanding; and let thy word be the same: Be steadfast your understanding and let your word be the same. You should not be wavering.
 
 
-*[[7:47](https://www.youtube.com/watch?v=unohjhU9Hw8&t=467s)]* A lot of brothers and sisters, we fall victim to repetition. When you watch TV, all you're seeing is virus, virus, virus, virus. It's a spell.
+*[[8:09](https://www.youtube.com/watch?v=unohjhU9Hw8&t=489s)]* A lot of brothers and sisters, we fall victim to repetition. When you watch TV, all you're seeing is virus, virus, virus, virus. It's a spell.
 
-**[Sirach 16:23](/bible/sirach/16#v23)**  *[[8:24](https://www.youtube.com/watch?v=unohjhU9Hw8&t=504s)]*
+**[Sirach 16:23](/bible/sirach/16#v23)**  *[[8:33](https://www.youtube.com/watch?v=unohjhU9Hw8&t=513s)]*
 
 > <sup>[23](/bible/sirach/16#v23)</sup> He that wanteth understanding will think upon vain things: and a foolish man erring imagineth follies.
 
@@ -75,11 +75,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "persia-medes", "w
 - and a foolish man erring imagineth follies: Imagines foolishness. Oh, there's aliens in my soup. Oh, there's a monster under my bed.
 
 
-*[[9:21](https://www.youtube.com/watch?v=unohjhU9Hw8&t=561s)]* Now I'm gonna give you out of a timeline of things that I notice, things that I've seen.
+*[[9:18](https://www.youtube.com/watch?v=unohjhU9Hw8&t=558s)]* Now I'm gonna give you out of a timeline of things that I notice, things that I've seen.
 
 <div class="reading">
 
-Reading from *Wikipedia*, 2020 Baghdad, the first paragraph  *[[9:32](https://www.youtube.com/watch?v=unohjhU9Hw8&t=572s)]*
+Reading from *Wikipedia*, 2020 Baghdad, the first paragraph  *[[9:51](https://www.youtube.com/watch?v=unohjhU9Hw8&t=591s)]*
 
 > On January 3rd 2020, a United States drone strike near Baghdad International Airport targeted and killed Iranian major-general Qasem Soleimani of Iran's Islamic Revolutionary Guard Corps.
 
@@ -92,11 +92,11 @@ Reading from *Wikipedia*, 2020 Baghdad, the first paragraph  *[[9:32](https://ww
 </div>
 
 
-*[[11:31](https://www.youtube.com/watch?v=unohjhU9Hw8&t=691s)]* So what was going on with Trump, the president? He was facing impeachment because he was doing, allegedly doing underhanded things, and they caught up to him.
+*[[11:46](https://www.youtube.com/watch?v=unohjhU9Hw8&t=706s)]* So what was going on with Trump, the president? He was facing impeachment because he was doing, allegedly doing underhanded things, and they caught up to him.
 
 <div class="reading">
 
-Reading from *BBC News*, Trump impeachment  *[[11:37](https://www.youtube.com/watch?v=unohjhU9Hw8&t=697s)]*
+Reading from *BBC News*, Trump impeachment  *[[12:04](https://www.youtube.com/watch?v=unohjhU9Hw8&t=724s)]*
 
 > For only the third time in history an American president is on trial after being impeached. Such a trial could in theory lead to President Donald Trump being removed from office.
 
@@ -148,7 +148,7 @@ Reading from *CNN*  *[[17:55](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1075
 
 *[[22:22](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1342s)]* And Trump's like, yeah, well, he had it coming. Trump was just talking crazy. The world's better without him. We had Intel, he was an imminent threat. Reporters asked him, well, what did he do? What was the imminent threat? Oh, well, you know, he was doing things. Okay, well, what was he doing? You know, he was doing those things that he was doing. So America's like, yo, people like, yo, this is insane. So this guy went in, he did nothing. Now of course America has their own reason, man, where they do things, but for the first time America's allies is like, yo, what have you done? This is insane. Why have you done this? You put us in danger by doing that. And America is still in danger regardless for doing that.
 
-**[Deuteronomy 29:29](/bible/deuteronomy/29#v29)**  *[[23:21](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1401s)]*
+**[Deuteronomy 29:29](/bible/deuteronomy/29#v29)**  *[[23:23](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1403s)]*
 
 > <sup>[29](/bible/deuteronomy/29#v29)</sup> The secret things belong unto the Lord our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.
 
@@ -157,7 +157,7 @@ Reading from *CNN*  *[[17:55](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1075
 - The secret things belong unto the Lord our God: There's certain things the Lord knows we can't know.
 
 
-**[Isaiah 13:1-22](/bible/isaiah/13#v1)**  *[[24:17](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1457s)]*
+**[Isaiah 13:1-22](/bible/isaiah/13#v1)**  *[[24:28](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1468s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -262,13 +262,13 @@ Reading from *CNN*  *[[17:55](https://www.youtube.com/watch?v=unohjhU9Hw8&t=1075
 - and her time is near to come, and her days shall not be prolonged: She will not last forever. Babylon is doomed to destruction. America is Babylon the Great, and her days shall not be prolonged. This is a sign her time is coming to an end.
 
 
-*[[36:58](https://www.youtube.com/watch?v=unohjhU9Hw8&t=2218s)]* **The age of decadence** — I did a class long time ago called Modern Sodom and Egypt. I went into the history of empires, where every empire goes into, it is called in the age of decadence, where has its thriving points and it begins to decline. And it says most empires last 250 years. America is 244 years old. I'm not saying that, but it's reaching its decline. It's declining. After this plague thing is allegedly over, it's not gonna be the same. America's not the same, no. It will never be the same after this. Things are gonna change, and for the worse.
+*[[37:06](https://www.youtube.com/watch?v=unohjhU9Hw8&t=2226s)]* **The age of decadence** — I did a class long time ago called Modern Sodom and Egypt. I went into the history of empires, where every empire goes into, it is called in the age of decadence, where has its thriving points and it begins to decline. And it says most empires last 250 years. America is 244 years old. I'm not saying that, but it's reaching its decline. It's declining. After this plague thing is allegedly over, it's not gonna be the same. America's not the same, no. It will never be the same after this. Things are gonna change, and for the worse.
 
 *[[37:47](https://www.youtube.com/watch?v=unohjhU9Hw8&t=2267s)]* Now people are being touched. They did talk about prophecies, plagues and destruction. The Bible does say that, and people are dying, and it was a plague, and there are rumors of wars. Maybe they're not so crazy. So the Most High had that plague spread around just to give Israel an incentive. You know what, maybe I should listen. Maybe we put the drugs down. Maybe I should listen. Let me stop mocking. Because there's no hieroglyphics on the plagues. There's no hieroglyphics in the pyramid showing World War Three, America being destroyed. Where is that in the pyramid, nuclear bombs being dropped over here, us being delivered? Where's that at? Where the hell is that at? It ain't in there. You'll find it in the Bible though.
 
-*[[38:55](https://www.youtube.com/watch?v=unohjhU9Hw8&t=2335s)]* The Bible is redundant.
+*[[39:27](https://www.youtube.com/watch?v=unohjhU9Hw8&t=2367s)]* The Bible is redundant.
 
-**[Jeremiah 51:1](/bible/jeremiah/51#v1)**  *[[39:03](https://www.youtube.com/watch?v=unohjhU9Hw8&t=2343s)]*
+**[Jeremiah 51:1](/bible/jeremiah/51#v1)**  *[[39:27](https://www.youtube.com/watch?v=unohjhU9Hw8&t=2367s)]*
 
 > <sup>[1](/bible/jeremiah/51#v1)</sup> Thus saith the Lord; Behold, I will raise up against Babylon, and against them that dwell in the midst of them that rise up against me, a destroying wind;
 
@@ -385,7 +385,7 @@ Reading from An article, *World War 3 threat*  *[[41:26](https://www.youtube.com
 - but thou shalt be desolate for ever: The Bible is redundant, referring to the same place, the same destruction, regarding the whole land.
 
 
-*[[56:06](https://www.youtube.com/watch?v=unohjhU9Hw8&t=3366s)]* I understand many of us are fearful. Is the virus real? Yes. The plague is real. But it's a lot more going on behind the scenes that you're not paying attention to, or refuse to pay attention to.
+*[[56:03](https://www.youtube.com/watch?v=unohjhU9Hw8&t=3363s)]* I understand many of us are fearful. Is the virus real? Yes. The plague is real. But it's a lot more going on behind the scenes that you're not paying attention to, or refuse to pay attention to.
 
 **[Revelation 11:18](/bible/revelation/11#v18)**  *[[56:21](https://www.youtube.com/watch?v=unohjhU9Hw8&t=3381s)]*
 

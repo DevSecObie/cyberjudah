@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "false-religion", "substance-abuse"]
 
 ## Introduction
 
-*[[3:28](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=208s)]* Shalom to the nation of Israel. Shalom to my brothers. Shalom to my sisters. All praise to the most high. We were able to make it safely into Dallas. I'm teaching this class from Dallas, Texas. Let the Lord continue to keep us in his protection as we do the evangelical work of the Lord.
+*[[4:31](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=271s)]* Shalom to the nation of Israel. Shalom to my brothers. Shalom to my sisters. All praise to the most high. We were able to make it safely into Dallas. I'm teaching this class from Dallas, Texas. Let the Lord continue to keep us in his protection as we do the evangelical work of the Lord.
 
 ## Scriptures Opened
 
-*[[8:34](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=514s)]* **Change of world after change of nation** — Change of world after change of nation. Now, this title really makes reference to us as a nation. We need to change first before we can even think about changing the planet. We are the sons and daughters of the most high. And the Most High meant for the Israelites to run this planet.
+*[[9:03](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=543s)]* **Change of world after change of nation** — Change of world after change of nation. Now, this title really makes reference to us as a nation. We need to change first before we can even think about changing the planet. We are the sons and daughters of the most high. And the Most High meant for the Israelites to run this planet.
 
-**[2 Esdras 6:54-55](/bible/2-esdras/6#v54)**  *[[9:34](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=574s)]*
+**[2 Esdras 6:54-55](/bible/2-esdras/6#v54)**  *[[9:51](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=591s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "substance-abuse"]
 
 <div class="reading">
 
-Reading from The disclaimer on the screen  *[[13:09](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=789s)]*
+Reading from The disclaimer on the screen  *[[13:28](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=808s)]*
 
 > We are not a hate group.
 
@@ -47,7 +47,7 @@ Reading from The disclaimer on the screen  *[[13:09](https://www.youtube.com/wat
 </div>
 
 
-**[Genesis 14:13](/bible/genesis/14#v13)**  *[[16:22](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=982s)]*
+**[Genesis 14:13](/bible/genesis/14#v13)**  *[[16:54](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1014s)]*
 
 > <sup>[13](/bible/genesis/14#v13)</sup> And there came one that had escaped, and told Abram the Hebrew; for he dwelt in the plain of Mamre the Amorite, brother of Eshcol, and brother of Aner: and these were confederate with Abram.
 
@@ -56,7 +56,7 @@ Reading from The disclaimer on the screen  *[[13:09](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1078s)]*
+Reading from The disclaimer on the screen (continued)  *[[18:23](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1103s)]*
 
 > We are not a hate group. We are not affiliated with any other Israelite group.
 
@@ -78,13 +78,13 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 > <sup>[1](/bible/leviticus/5#v1)</sup> And if a soul sin, and hear the voice of swearing, and is a witness, whether he hath seen or known of it; if he do not utter it, then he shall bear his iniquity.
 
 
-*[[20:26](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1226s)]* **America's largest hate groups, on the screen** — They got America's largest hate groups. Proud Boys, Nation of Islam. That's number two. Proud Boys number one. Well, what about the KKK? They known for burning and murdering and dragging people in the street. We ain't did nothing like that at all. What number are they? The American Christian Dixie Knights of the Ku Klux Klan. So we're more violent than them because we teach the word of the Lord. The worst thing that can happen is when they see this same nation operate in righteousness, because it goes against their narrative.
+*[[21:00](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1260s)]* **America's largest hate groups, on the screen** — They got America's largest hate groups. Proud Boys, Nation of Islam. That's number two. Proud Boys number one. Well, what about the KKK? They known for burning and murdering and dragging people in the street. We ain't did nothing like that at all. What number are they? The American Christian Dixie Knights of the Ku Klux Klan. So we're more violent than them because we teach the word of the Lord. The worst thing that can happen is when they see this same nation operate in righteousness, because it goes against their narrative.
 
-*[[23:42](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1422s)]* **The thumbnail** — On their left side you see us. That's us as a congregation dealing with our people. As we make the righteous change among us, we can influence our people properly to change their ways. Then we can move to the other side of the thumbnail where it says change of world after a change of nation. But that's not going to happen if we are ignoring things that are detrimental to the unity. The Most High said that we must endeavor to keep the unity. That's work.
+*[[23:53](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1433s)]* **The thumbnail** — On their left side you see us. That's us as a congregation dealing with our people. As we make the righteous change among us, we can influence our people properly to change their ways. Then we can move to the other side of the thumbnail where it says change of world after a change of nation. But that's not going to happen if we are ignoring things that are detrimental to the unity. The Most High said that we must endeavor to keep the unity. That's work.
 
-*[[25:21](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1521s)]* **Image is everything** — Image is everything. Everything we do, we do it to the absolute best of our ability. Our people need to see imagery of greatness so that they can properly emulate themselves after that. Our job is to be that illumination to our people that are on the outside of IUIC. I say multiple hoes for a reason. Because ain't none of these women that's calling themselves multiple wives or wives at all. Forgive me, sisters, because I love you and I'm trying to pierce your conscience to cause you to stop that foolish behavior. You're being played. If that was the past yesterday, you stop it today.
+*[[26:15](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1575s)]* **Image is everything** — Image is everything. Everything we do, we do it to the absolute best of our ability. Our people need to see imagery of greatness so that they can properly emulate themselves after that. Our job is to be that illumination to our people that are on the outside of IUIC. I say multiple hoes for a reason. Because ain't none of these women that's calling themselves multiple wives or wives at all. Forgive me, sisters, because I love you and I'm trying to pierce your conscience to cause you to stop that foolish behavior. You're being played. If that was the past yesterday, you stop it today.
 
-**[Wisdom of Solomon 7:24-28](/bible/wisdom-of-solomon/7#v24)**  *[[29:25](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1765s)]*
+**[Wisdom of Solomon 7:24-28](/bible/wisdom-of-solomon/7#v24)**  *[[29:42](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=1782s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/7#v24)</sup> For wisdom is more moving than any motion: she passeth and goeth through all things by reason of her pureness.
 
@@ -111,7 +111,7 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - For God loveth none but him that dwelleth with wisdom: The Bible was given to the nation of Israel. That's who God loves.
 
 
-**[Exodus 4:21-22](/bible/exodus/4#v21)**  *[[36:00](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2160s)]*
+**[Exodus 4:21-22](/bible/exodus/4#v21)**  *[[36:35](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2195s)]*
 
 > <sup>[21](/bible/exodus/4#v21)</sup> And the Lord said unto Moses, When thou goest to return into Egypt, see that thou do all those wonders before Pharaoh, which I have put in thine hand: but I will harden his heart, that he shall not let the people go.
 
@@ -122,7 +122,7 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - Israel is my son, even my firstborn: If we are the first born of God, there is no other that was born of God. Only the Israelites are born of God. So when you get to the New Testament and you read words like being born again, how could the nations be born again when they were never born of the father in the first place? So the whole Bible is for us. So you can understand why there is such a concerted effort to make us forget this, because this is where our power is.
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[43:14](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2594s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[43:55](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2635s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 >
@@ -131,7 +131,7 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - He hath not dealt so with any nation: Jesus Christ in the New Testament said, "It is not meet for me as the savior of the nation of Israel to take the children's bread and the blessings and the healing power and to cast it to you dogs." That's not hate speech. That's the Bible. That's the connection that we have with the most high.
 
 
-**[Exodus 4:23](/bible/exodus/4#v23)**  *[[44:49](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2689s)]*
+**[Exodus 4:23](/bible/exodus/4#v23)**  *[[45:12](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2712s)]*
 
 > <sup>[23](/bible/exodus/4#v23)</sup> And I say unto thee, Let my son go, that he may serve me: and if thou refuse to let him go, behold, I will slay thy son, even thy firstborn.
 
@@ -140,11 +140,11 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - behold, I will slay thy son, even thy firstborn: What kind of confidence does that give to you, knowing the outcome before you even go in there? We know the future, brothers and sisters, because it's written in the Bible. All we got to do is follow the blueprint. And if we know the outcome, why would I allow you to be in sin? Why would I allow mediocrity to be among you? Put your best into it because the best is yet to come.
 
 
-*[[48:08](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2888s)]* **The elephant in the room** — This lesson is primarily geared to enlighten those who are without the congregation of the body of IUIC. But our brothers and sisters, they're not tuned in to the levels of the education that we're receiving. So it is our job to be an illuminating light to them that are on the outside. We're supposed to be beacons of light everywhere we go. But how could we properly be able to do that if we don't deal with what we loosely call the elephant in the room? It's not pervasive among us, but there are things that we see from time to time that we know we need to correct our brothers on, that we know that we need to correct our sisters on.
+*[[48:27](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=2907s)]* **The elephant in the room** — This lesson is primarily geared to enlighten those who are without the congregation of the body of IUIC. But our brothers and sisters, they're not tuned in to the levels of the education that we're receiving. So it is our job to be an illuminating light to them that are on the outside. We're supposed to be beacons of light everywhere we go. But how could we properly be able to do that if we don't deal with what we loosely call the elephant in the room? It's not pervasive among us, but there are things that we see from time to time that we know we need to correct our brothers on, that we know that we need to correct our sisters on.
 
-*[[53:06](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=3186s)]* **Alcoholism** — One of the things that Deacon Yoshua spoke about was alcoholism. I don't know if the right word is tabooed, but I'm going to talk about alcoholism, because I personally have seen how alcohol have destroyed whole families, communities, generations of people. And we justify it. You'll get people that immediately would say, "Well, it ain't against the law." There's no law that says I have to drink. There's nothing wrong with it if it's done in moderation, and moderation is different for different people. Moderation to me is zero. I don't need it.
+*[[53:00](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=3180s)]* **Alcoholism** — One of the things that Deacon Yoshua spoke about was alcoholism. I don't know if the right word is tabooed, but I'm going to talk about alcoholism, because I personally have seen how alcohol have destroyed whole families, communities, generations of people. And we justify it. You'll get people that immediately would say, "Well, it ain't against the law." There's no law that says I have to drink. There's nothing wrong with it if it's done in moderation, and moderation is different for different people. Moderation to me is zero. I don't need it.
 
-**[Deuteronomy 4:1-10](/bible/deuteronomy/4#v1)**  *[[56:43](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=3403s)]*
+**[Deuteronomy 4:1-10](/bible/deuteronomy/4#v1)**  *[[57:13](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=3433s)]*
 
 > <sup>[1](/bible/deuteronomy/4#v1)</sup> Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the Lord God of your fathers giveth you.
 
@@ -187,9 +187,9 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - and that they may teach their children: We ought to teach our children this same righteousness that the Lord has blessed us with. The Lord is commanding us to gather ourselves together after we have been through our university of education through the punishments and judgments. We learned from the Lord giving it to us in the Bible. And we also learned by getting torn up by punishment for when we did not want to obey it.
 
 
-*[[1:07:27](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=4047s)]* **We are men** — Now we ourselves must teach the rest of our people that are without the congregation, and thus teach the entire planet the way of the Lord, so that the earth itself can enjoy her Sabbaths and obtain rest. And it begins with us here first. We've seen the destruction of our nation. How do we feel about it? Are we comfortable laying in squalor? Talking to the men now. How could we call ourselves men in our communities and will allow squalor? Then you ain't no damn man. Talking about some video games and alcohol and pornography and all that BS. Where's your discipline at? Your own spirit will beat you down and say, "How in the hell could you as a man allow your nation to suffer the way it's suffering?" And you trying to drown that voice out, and then you go to alcohol, then you go to drugs, then you go to promiscuity. That be the spirit of the Lord trying to agitate you to do what God built you to do.
+*[[1:07:37](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=4057s)]* **We are men** — Now we ourselves must teach the rest of our people that are without the congregation, and thus teach the entire planet the way of the Lord, so that the earth itself can enjoy her Sabbaths and obtain rest. And it begins with us here first. We've seen the destruction of our nation. How do we feel about it? Are we comfortable laying in squalor? Talking to the men now. How could we call ourselves men in our communities and will allow squalor? Then you ain't no damn man. Talking about some video games and alcohol and pornography and all that BS. Where's your discipline at? Your own spirit will beat you down and say, "How in the hell could you as a man allow your nation to suffer the way it's suffering?" And you trying to drown that voice out, and then you go to alcohol, then you go to drugs, then you go to promiscuity. That be the spirit of the Lord trying to agitate you to do what God built you to do.
 
-**[Haggai 2:1-9](/bible/haggai/2#v1)**  *[[1:12:58](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=4378s)]*
+**[Haggai 2:1-9](/bible/haggai/2#v1)**  *[[1:14:00](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=4440s)]*
 
 > <sup>[1](/bible/haggai/2#v1)</sup> In the seventh month, in the one and twentieth day of the month, came the word of the Lord by the prophet Haggai, saying,
 >
@@ -222,7 +222,7 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - The glory of this latter house shall be greater than of the former: That's what the most high going to do for us. He going to turn us into fine gold, and you sisters going to be palaces.
 
 
-**[1 Maccabees 3:42-43](/bible/1-maccabees/3#v42)**  *[[1:23:49](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5029s)]*
+**[1 Maccabees 3:42-43](/bible/1-maccabees/3#v42)**  *[[1:24:29](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5069s)]*
 
 > <sup>[42](/bible/1-maccabees/3#v42)</sup> Now when Judas and his brethren saw that miseries were multiplied, and that the forces did encamp themselves in their borders; (for they knew how the king had given commandment to destroy the people, and utterly abolish them;)
 
@@ -235,7 +235,7 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - let us fight for our people and the sanctuary: This is what men do. How would you feel knowing that your children are destroyed, that your wives are destroyed, that your families are destroyed? That should bother a man, a real man.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:29:58](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5398s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:31:36](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5496s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -246,7 +246,7 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - Know ye not your own selves: Everybody knows their own self. You know what it is, but you're too damn weak. You're too chicken-hearted to actually check that. Then when other people bring it to you, you get mad at them.
 
 
-**[Luke 14:26](/bible/luke/14#v26)**  *[[1:33:13](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5593s)]*
+**[Luke 14:26](/bible/luke/14#v26)**  *[[1:34:06](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5646s)]*
 
 > <sup>[26](/bible/luke/14#v26)</sup> If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.
 
@@ -255,28 +255,28 @@ Reading from The disclaimer on the screen (continued)  *[[17:58](https://www.you
 - yea, and his own life also: Notice it say yea. In other words, we can go a whole another level deeper. You know exactly how wicked your mind is. You know exactly what you're struggling with. And if you ain't even ready to deal with that, the Lord say you can't be my disciple. You in the room got the door closed. Is you and Satan. Mama don't know nothing. Wife don't know nothing. And look at Satan got you around the neck.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:36:27](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5787s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:36:42](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5802s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - except ye be reprobates: You get to the point where you don't know right from wrong. People are trying to wake you up, but you are so locked into your evil you become reprobate and you can't see nothing but sin, and then you begin justifying it. All you got to do is just follow the blueprint. What do you mean you can't stop? Just stop it.
 
 
-*[[1:38:00](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5880s)]* **Video one: alcoholism and its effect on our households** — We lie to ourselves through alcohol abuse that makes us euphorically acceptable to our quote unquote friends in social settings and also to our other sober self. There is a duality within us. That's what Paul was addressing in the seventh chapter of Romans. So you have to find a way to shut out that righteous voice. You drown it in alcohol, in drugs, in sexual promiscuity. Alcohol is basically a social lubricant. When you drink this alcohol, it numbs all of those things, and all of a sudden you're confident to go in to a place where you normally wouldn't go. A woman will let her guards down to be accepted by some piece of garbage.
+*[[1:38:08](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=5888s)]* **Video one: alcoholism and its effect on our households** — We lie to ourselves through alcohol abuse that makes us euphorically acceptable to our quote unquote friends in social settings and also to our other sober self. There is a duality within us. That's what Paul was addressing in the seventh chapter of Romans. So you have to find a way to shut out that righteous voice. You drown it in alcohol, in drugs, in sexual promiscuity. Alcohol is basically a social lubricant. When you drink this alcohol, it numbs all of those things, and all of a sudden you're confident to go in to a place where you normally wouldn't go. A woman will let her guards down to be accepted by some piece of garbage.
 
-*[[1:43:06](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=6186s)]* **In The News: Video one: "We need to move away from this alcogenic culture."** — In many circles it's okay to excessively drink. We get events, Passovers and such and such, where the security team got to go and throw whole people out because they went over the limit.
+*[[1:44:02](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=6242s)]* **In The News: Video one: "We need to move away from this alcogenic culture."** — In many circles it's okay to excessively drink. We get events, Passovers and such and such, where the security team got to go and throw whole people out because they went over the limit.
 
-*[[1:45:03](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=6303s)]* **In The News: Video one: "Alcohol is a really bad drug."** — As you teach you can feel there's an advocate for alcohol in the spirit. "Well, don't you know that it's legal?" So don't defend it as if it's your buddy, like you're going to be Alcohol's lawyer. There is a culture among us as black folk that we can't go without a drink. All things are lawful, but they're not always expedient. But it is a drug and I'm going to show you that it's a drug.
+*[[1:45:02](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=6302s)]* **In The News: Video one: "Alcohol is a really bad drug."** — As you teach you can feel there's an advocate for alcohol in the spirit. "Well, don't you know that it's legal?" So don't defend it as if it's your buddy, like you're going to be Alcohol's lawyer. There is a culture among us as black folk that we can't go without a drink. All things are lawful, but they're not always expedient. But it is a drug and I'm going to show you that it's a drug.
 
 *[[1:48:21](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=6501s)]* **In The News: Video one: "It was like this miracle self where suddenly all of the unconscious anxiety and sense of difference between myself and others seemed to vanish."** — This miracle salve, that's like an ointment that helps him to be socially lubricated. That's why we do it, cuz we don't have the courage to stand up being sober. Some brothers have to drink and get tipsy so they can have the nerve to go and talk. Some sisters will allow themselves to get drunk or to get tipsy so that the man could do all kind of things with them, because if they were sober, they're going to come to their senses.
 
 *[[1:53:29](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=6809s)]* **In The News: Video one: "I'm very much unlikely to do that if I'm sober and clearheaded."** — If he was sober, he would be very unlikely to do the things that he end up finding himself guilty of doing because he or she was under the influence. Influence. The only thing that is supposed to influence us is the Bible. The pure influence. You're not going to wake up the next morning talking about, why did I do this?
 
-*[[1:57:33](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7053s)]* **In The News: Video one: "When I started, I just couldn't stop."** — You got a problem. I've had family members that had this thing so bad the doctor said if you take another drink your behind will be dead. Sometimes you got to really get on your brothers, really get on your sisters to cause them to come out of these kinds of things.
+*[[1:58:03](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7083s)]* **In The News: Video one: "When I started, I just couldn't stop."** — You got a problem. I've had family members that had this thing so bad the doctor said if you take another drink your behind will be dead. Sometimes you got to really get on your brothers, really get on your sisters to cause them to come out of these kinds of things.
 
 <div class="reading">
 
-Reading from Is alcohol a drug? (an AI overview on the screen)  *[[1:58:22](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7102s)]*
+Reading from Is alcohol a drug? (an AI overview on the screen)  *[[1:59:18](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7158s)]*
 
 > A drug is a chemical substance that produces a biological effect in a living organism.
 
@@ -289,7 +289,7 @@ Reading from Is alcohol a drug? (an AI overview on the screen)  *[[1:58:22](http
 </div>
 
 
-**[1 Corinthians 5:9-11](/bible/1-corinthians/5#v9)**  *[[2:04:20](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7460s)]*
+**[1 Corinthians 5:9-11](/bible/1-corinthians/5#v9)**  *[[2:04:54](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7494s)]*
 
 > <sup>[9](/bible/1-corinthians/5#v9)</sup> I wrote unto you in an epistle not to company with fornicators:
 >
@@ -302,11 +302,11 @@ Reading from Is alcohol a drug? (an AI overview on the screen)  *[[1:58:22](http
 - with such an one no not to eat: It says put that person out the body. If we see and we know them to be destructive, why do we allow it to continue?
 
 
-*[[2:08:11](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7691s)]* **Harlem** — You go in Harlem where I'm from. I remember in the '90s you had this Abyssinian Baptist preacher, Calvin Butts. He had a campaign not only against the negative rap lyrics, and he was also against the alcohol advertisements that was posted on damn near every other billboard in Harlem. Him and a group of people went and was painting over the ads, because he said this is destructive. My point is, our enemies was pushing that thing on our people, made it sociable for us to continually drink, and look at the damn problems that it caused our people.
+*[[2:08:55](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=7735s)]* **Harlem** — You go in Harlem where I'm from. I remember in the '90s you had this Abyssinian Baptist preacher, Calvin Butts. He had a campaign not only against the negative rap lyrics, and he was also against the alcohol advertisements that was posted on damn near every other billboard in Harlem. Him and a group of people went and was painting over the ads, because he said this is destructive. My point is, our enemies was pushing that thing on our people, made it sociable for us to continually drink, and look at the damn problems that it caused our people.
 
 <div class="reading">
 
-Reading from A search on the screen: communities with the highest density of liquor stores  *[[2:14:02](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8042s)]*
+Reading from A search on the screen: communities with the highest density of liquor stores  *[[2:14:24](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8064s)]*
 
 > Predominantly black, low-income neighborhoods tend to have substantially more liquor outlets. Certain census tracts that are both low-income and majority black have up to eight times more liquor stores.
 
@@ -319,14 +319,14 @@ Reading from A search on the screen: communities with the highest density of liq
 </div>
 
 
-**[1 Corinthians 8:9](/bible/1-corinthians/8#v9)**  *[[2:18:26](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8306s)]*
+**[1 Corinthians 8:9](/bible/1-corinthians/8#v9)**  *[[2:18:43](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8323s)]*
 
 > <sup>[9](/bible/1-corinthians/8#v9)</sup> But take heed lest by any means this liberty of yours become a stumblingblock to them that are weak.
 
 - lest by any means this liberty of yours become a stumblingblock to them that are weak: I won't drink even if I wanted to, because I don't want you to think it's okay. Somebody else might take it and say, "Oh, Bishop is drinking, so let me do it," and he doesn't know his limit. I would rather restrict myself from the whole thing rather than for your conscience to be defiled.
 
 
-**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[2:20:38](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8438s)]*
+**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[2:20:57](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8457s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 >
@@ -335,14 +335,14 @@ Reading from A search on the screen: communities with the highest density of liq
 - nor drunkards: There's something very, very sinful about being in this condition. Alcohol will bite you. It'll sneak up on you and bite you. Come on, brothers. Come on, sisters. Let's do better. Have some discipline over your actions.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:23:22](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8602s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:24:07](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8647s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
 - Beware lest any man spoil you through philosophy and vain deceit: Religion, we associated it with Christianity, with those man-made religions. But the word religion itself, from the Greek word religio, which means hold back, keep down and restrain. But the Bible itself uses the word religion a few times. Another way of understanding religion is culture. It's got nothing to do with Christianity, Baptist, Mormon, Seventh-day Adventist, Pentecostal. The religion that the Bible is talking about is about our culture.
 
 
-**[James 1:26-27](/bible/james/1#v26)**  *[[2:27:07](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8827s)]*
+**[James 1:26-27](/bible/james/1#v26)**  *[[2:27:32](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=8852s)]*
 
 > <sup>[26](/bible/james/1#v26)</sup> If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion is vain.
 
@@ -353,7 +353,7 @@ Reading from A search on the screen: communities with the highest density of liq
 - Pure religion and undefiled before God and the Father: Pure culture. How could the Bible use the word religion and say that it is undefiled? I'm talking about the law of God being our culture. It keeps us from sinning. That's how we're supposed to be. Culture is what keeps you from going over the wall. A shepherd is basically a religion to keep you from wandering off into the wolfpack.
 
 
-**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[2:30:34](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=9034s)]*
+**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[2:31:07](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=9067s)]*
 
 > <sup>[19](/bible/1-maccabees/2#v19)</sup> Then Mattathias answered and spake with a loud voice, Though all the nations that are under the king’s dominion obey him, and fall away every one from the religion of their fathers, and give consent to his commandments:
 
@@ -368,7 +368,7 @@ Reading from A search on the screen: communities with the highest density of liq
 - We will not hearken to the king's words, to go from our religion: Teach them that culture, that religion, our religion, the Bible.
 
 
-**[Romans 7:14-19](/bible/romans/7#v14)**  *[[2:33:02](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=9182s)]*
+**[Romans 7:14-19](/bible/romans/7#v14)**  *[[2:33:16](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=9196s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
@@ -397,30 +397,30 @@ Reading from A search on the screen: communities with the highest density of liq
 - For the good that I would I do not: I want to stop the alcohol because I don't know how to handle it and it's getting me in trouble every time I mess with it. That's a clear signal to stop it. Flee from sin as if fleeing from a serpent.
 
 
-*[[2:42:25](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=9745s)]* **Lead me not into temptation** — Lead me not into temptation. We are tempted every day. Until we learn how to conquer the battlefield on our brain, we are not ready to deal with nothing else. You're talking about you want to subdue the nations, but you got an alcohol problem, a weed problem, a fornicating problem. You ain't ready to rule nothing. Start with your damn head first.
+*[[2:43:16](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=9796s)]* **Lead me not into temptation** — Lead me not into temptation. We are tempted every day. Until we learn how to conquer the battlefield on our brain, we are not ready to deal with nothing else. You're talking about you want to subdue the nations, but you got an alcohol problem, a weed problem, a fornicating problem. You ain't ready to rule nothing. Start with your damn head first.
 
 *[[2:46:32](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=9992s)]* **In The News: Video two, from Soft White, a pregnant 14-year-old named Trophy: "I am currently 17 weeks pregnant." ... "I am 14."** — Our young girls seeking validation, and this society encouraging abortion. But where is the hope and cure to correct this mindset? She's 14 years old. She's typical of what goes on in our households, in the community. Most of the kids still don't have fathers in their lives, and alcohol might have a lot to do with that. That shows you how these problems compound on each other.
 
-*[[2:49:39](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10179s)]* **In The News: Video two: "You want to keep this child?" "Yes."** — There was another video. The girl that got pregnant from the guy that had no job or nothing, she said she did it because she wanted the guy to love her. Don't be so quick to dismiss that thinking. The girl didn't have a father in her life. She has no real outlook on what a husband should be. Women want to be validated by men. "Hopefully he will love me if I give him a baby." Before we can really tackle that, we got to make sure that we ourselves are sharp in every aspect of our own being.
+*[[2:49:59](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10199s)]* **In The News: Video two: "You want to keep this child?" "Yes."** — There was another video. The girl that got pregnant from the guy that had no job or nothing, she said she did it because she wanted the guy to love her. Don't be so quick to dismiss that thinking. The girl didn't have a father in her life. She has no real outlook on what a husband should be. Women want to be validated by men. "Hopefully he will love me if I give him a baby." Before we can really tackle that, we got to make sure that we ourselves are sharp in every aspect of our own being.
 
-*[[2:53:58](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10438s)]* **In The News: Video two: "You don't think maybe having an abortion might free you up to maybe stabilize yourself?"** — You notice the answer to sin is abortion. But she has no man. She has no father. How the hell you mean you got children in a neighborhood and there's no father? Where the hell are the fathers at? How the hell are these children going to grow up and there's no man to be over to make sure that this don't happen to these daughters?
+*[[2:54:15](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10455s)]* **In The News: Video two: "You don't think maybe having an abortion might free you up to maybe stabilize yourself?"** — You notice the answer to sin is abortion. But she has no man. She has no father. How the hell you mean you got children in a neighborhood and there's no father? Where the hell are the fathers at? How the hell are these children going to grow up and there's no man to be over to make sure that this don't happen to these daughters?
 
-*[[2:57:09](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10629s)]* **In The News: Video two: "But you want to do what you want to do."** — Why wasn't she encouraged to live a life that did not lead this way? We got a lot of evil to correct out here. And I'm saying we because if we as men don't do it, who the hell will? Learn how to organize and set things in order as men. Start right in the circle where you at and let that expand, where we can eventually save sisters like this.
+*[[2:57:21](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10641s)]* **In The News: Video two: "But you want to do what you want to do."** — Why wasn't she encouraged to live a life that did not lead this way? We got a lot of evil to correct out here. And I'm saying we because if we as men don't do it, who the hell will? Learn how to organize and set things in order as men. Start right in the circle where you at and let that expand, where we can eventually save sisters like this.
 
-*[[2:58:54](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10734s)]* **In The News: Video two: "Is he gonna be in the picture?" "No, my baby I'm the father."** — She's not really laughing. Often times we laugh to cover up the obvious pain of acknowledging that I don't have a father for my child. It's a coping mechanism. It almost seems like it's hopeless. But we know that we got the power of the Lord behind us. And through him, nothing is impossible. I wouldn't be involved in this if I didn't think that we were going to win.
+*[[2:59:00](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10740s)]* **In The News: Video two: "Is he gonna be in the picture?" "No, my baby I'm the father."** — She's not really laughing. Often times we laugh to cover up the obvious pain of acknowledging that I don't have a father for my child. It's a coping mechanism. It almost seems like it's hopeless. But we know that we got the power of the Lord behind us. And through him, nothing is impossible. I wouldn't be involved in this if I didn't think that we were going to win.
 
-*[[3:02:16](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10936s)]* **In The News: Video two: "I was using helium. I was using weed and I was drinking sometimes."** — She was drinking. The drinking made it sociable, made it easy for her to indulge in behavior like this, cuz it blurred the lines between what I shouldn't do and what I should do. The girl is only 14 years old, man. She's still a child. That's where we as men come in. And we cannot be weakened by our own problems that we can't put in check.
+*[[3:02:15](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=10935s)]* **In The News: Video two: "I was using helium. I was using weed and I was drinking sometimes."** — She was drinking. The drinking made it sociable, made it easy for her to indulge in behavior like this, cuz it blurred the lines between what I shouldn't do and what I should do. The girl is only 14 years old, man. She's still a child. That's where we as men come in. And we cannot be weakened by our own problems that we can't put in check.
 
-*[[3:08:25](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11305s)]* She feels that the baby will fill a void of feeling devalued and unvalidated because of no meaningful father figure in her upbringing. But our first temple is our bodies, men and women. And we have to value ourselves. Takes fathers to tell you that. It takes elders to tell you that. Takes senior mothers to tell their daughters that, senior men to tell these young brothers that. Satan is trying to destroy you.
+*[[3:09:12](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11352s)]* She feels that the baby will fill a void of feeling devalued and unvalidated because of no meaningful father figure in her upbringing. But our first temple is our bodies, men and women. And we have to value ourselves. Takes fathers to tell you that. It takes elders to tell you that. Takes senior mothers to tell their daughters that, senior men to tell these young brothers that. Satan is trying to destroy you.
 
-**[Jeremiah 18:12](/bible/jeremiah/18#v12)**  *[[3:10:02](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11402s)]*
+**[Jeremiah 18:12](/bible/jeremiah/18#v12)**  *[[3:10:46](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11446s)]*
 
 > <sup>[12](/bible/jeremiah/18#v12)</sup> And they said, There is no hope: but we will walk after our own devices, and we will every one do the imagination of his evil heart.
 
 - There is no hope: but we will walk after our own devices: This is what happens to a people that have no hope. I'm reading this in the context of the class, precept upon precept. The devices could be drugs. The devices could be alcohol. These are coping things that we use because of no hope. We look for wicked compensatory measures, drugs, alcohol, fornication, promiscuity. You're looking for a quick miracle salve to the emptiness that you have within you, and you gave your body up for that.
 
 
-**[1 Corinthians 3:16-17](/bible/1-corinthians/3#v16)**  *[[3:12:39](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11559s)]*
+**[1 Corinthians 3:16-17](/bible/1-corinthians/3#v16)**  *[[3:12:42](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11562s)]*
 
 > <sup>[16](/bible/1-corinthians/3#v16)</sup> Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?
 
@@ -433,7 +433,7 @@ Reading from A search on the screen: communities with the highest density of liq
 - for the temple of God is holy, which temple ye are: Your body is holy. What do you mean, I can't stop doing this?
 
 
-**[1 Maccabees 3:44](/bible/1-maccabees/3#v44)**  *[[3:14:26](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11666s)]*
+**[1 Maccabees 3:44](/bible/1-maccabees/3#v44)**  *[[3:14:40](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11680s)]*
 
 > <sup>[44](/bible/1-maccabees/3#v44)</sup> Then was the congregation gathered together, that they might be ready for battle, and that they might pray, and ask mercy and compassion.
 
@@ -442,11 +442,11 @@ Reading from A search on the screen: communities with the highest density of liq
 - and that they might pray, and ask mercy and compassion: Sometimes we have to pray and fast for some of these spirits that be on us. Don't ask us to fast and you ain't trying nothing. "My problem ain't this alcohol." The alcohol is a common denominator in every damn thing you did. The first and easiest thing for me to be able to do is put it down, then I can work on the rest of me. I got an addiction to porn. Get rid of the damn phone. Get a flip phone. Get a Fisher Price phone.
 
 
-*[[3:17:49](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11869s)]* **It's got to be in that order** — We must learn the importance of operating and governing ourselves as a self-sufficient nation while we are still in captivity in Babylon. It's got to be in that order. We got to get our minds right, then get our households right, then get our congregation right, then we can work on the community that's around us, cuz they need to see the change in order for them to even believe. And then the Most High will continue to expand until we are eventually ruling this whole earth in God's righteousness.
+*[[3:19:27](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11967s)]* **It's got to be in that order** — We must learn the importance of operating and governing ourselves as a self-sufficient nation while we are still in captivity in Babylon. It's got to be in that order. We got to get our minds right, then get our households right, then get our congregation right, then we can work on the community that's around us, cuz they need to see the change in order for them to even believe. And then the Most High will continue to expand until we are eventually ruling this whole earth in God's righteousness.
 
 *[[3:19:36](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=11976s)]* **In The News: Video three: pictures of the work of IUIC (the kids room, the medical team, the sewing team, grill team, kitchen, hospitality, content creators, IT, photography), shown with the sound down.** — Do y'all realize that everyone that y'all see in this video, we came out of the world? This gospel have done great works for these brothers and these sisters. The people on the outside need to see the change.
 
-**[1 Corinthians 12:4-6](/bible/1-corinthians/12#v4)**  *[[3:21:03](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12063s)]*
+**[1 Corinthians 12:4-6](/bible/1-corinthians/12#v4)**  *[[3:21:41](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12101s)]*
 
 > <sup>[4](/bible/1-corinthians/12#v4)</sup> Now there are diversities of gifts, but the same Spirit.
 
@@ -459,9 +459,9 @@ Reading from A search on the screen: communities with the highest density of liq
 - but it is the same God which worketh all in all: The same God worketh in all of us to do righteousness in nation building.
 
 
-*[[3:22:31](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12151s)]* **In The News: Video four: "Ecclesiasticus 38:1 says, 'Honor the physician for the Lord created him.' And we waking up now."** — Our objective is to fix not only ourselves but the entire earth and the world through God's instructions, which is the Bible. This is the purpose of our rehearsal.
+*[[3:23:04](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12184s)]* **In The News: Video four: "Ecclesiasticus 38:1 says, 'Honor the physician for the Lord created him.' And we waking up now."** — Our objective is to fix not only ourselves but the entire earth and the world through God's instructions, which is the Bible. This is the purpose of our rehearsal.
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[3:25:07](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12307s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[3:25:10](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12310s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -472,9 +472,9 @@ Reading from A search on the screen: communities with the highest density of liq
 - then shall the people of the Lord go down to the gates: Then it'll be ready for the most high to take charge and to lead us out of captivity. This is what we are doing in IUIC. We are following the prophecy. We live through the prophecies and guidance of our Lord God and oblige our people to follow us as we follow Christ.
 
 
-*[[3:26:41](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12401s)]* **In The News: Video five, from the Youth Violence Conflict Resolution Seminar in Charlotte, North Carolina: "Hope defer makes our hearts sick. So it makes us crazy, makes us do crazy things because we have no hope."** — I was invited as a keynote speaker. The great works that those brothers are doing in that organization is the kind of righteousness that I'm looking to see all of us do in whatever sphere we're in. That's why I say we as men have to fix this. We have to see the deficit in our lives to step in and do something, not just clap your hands.
+*[[3:26:54](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12414s)]* **In The News: Video five, from the Youth Violence Conflict Resolution Seminar in Charlotte, North Carolina: "Hope defer makes our hearts sick. So it makes us crazy, makes us do crazy things because we have no hope."** — I was invited as a keynote speaker. The great works that those brothers are doing in that organization is the kind of righteousness that I'm looking to see all of us do in whatever sphere we're in. That's why I say we as men have to fix this. We have to see the deficit in our lives to step in and do something, not just clap your hands.
 
-**[2 Peter 3:9-18](/bible/2-peter/3#v9)**  *[[3:31:22](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12682s)]*
+**[2 Peter 3:9-18](/bible/2-peter/3#v9)**  *[[3:31:34](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=12694s)]*
 
 > <sup>[9](/bible/2-peter/3#v9)</sup> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 
@@ -523,7 +523,7 @@ Reading from A search on the screen: communities with the highest density of liq
 
 ## In Closing
 
-*[[3:37:31](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=13051s)]* All praise to the most high. We say shalom. Most high in Christ bless you all. Thank you for tuning in, all brothers and sisters. Stay in the commandments. Keep the word of the Lord. All praise to the most high. Shalom.
+*[[3:38:00](https://www.youtube.com/watch?v=Qh56wzmRBrQ&t=13080s)]* All praise to the most high. We say shalom. Most high in Christ bless you all. Thank you for tuning in, all brothers and sisters. Stay in the commandments. Keep the word of the Lord. All praise to the most high. Shalom.
 
 ---
 

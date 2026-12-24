@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "satan", "wa
 
 ## Introduction
 
-*[[10:30](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=630s)]* Men of Israel, sons of God. To the honorable mothers and daughters of Sarah, we say shalom. You brothers and sisters, are you all having a blessed Sabbath? A lot of things going on around the world today. Today topic I'm going to touch on is war in heaven. War in heaven. I want to make sure everybody understand when the Bible talk about war in heaven and so forth. I want you to be able to understand what it's talking about, and you almost be able to explain it clearly.
+*[[10:39](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=639s)]* Men of Israel, sons of God. To the honorable mothers and daughters of Sarah, we say shalom. You brothers and sisters, are you all having a blessed Sabbath? A lot of things going on around the world today. Today topic I'm going to touch on is war in heaven. War in heaven. I want to make sure everybody understand when the Bible talk about war in heaven and so forth. I want you to be able to understand what it's talking about, and you almost be able to explain it clearly.
 
 ## Scriptures Opened
 
-**[1 Corinthians 2:4-5](/bible/1-corinthians/2#v4)**  *[[12:04](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=724s)]*
+**[1 Corinthians 2:4-5](/bible/1-corinthians/2#v4)**  *[[12:25](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=745s)]*
 
 > <sup>[4](/bible/1-corinthians/2#v4)</sup> And my speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power:
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "satan", "wa
 - but in the power of God: Meaning what? The power of God is this word, the spirit of Christ that is dwelling in each of us that repent.
 
 
-**[1 John 5:20](/bible/1-john/5#v20)**  *[[14:41](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=881s)]*
+**[1 John 5:20](/bible/1-john/5#v20)**  *[[15:23](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=923s)]*
 
 > <sup>[20](/bible/1-john/5#v20)</sup> And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life.
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "satan", "wa
 - that we may know him that is true, and we are in him that is true: That's talking about Christ.
 
 
-**[Wisdom of Solomon 1:4](/bible/wisdom-of-solomon/1#v4)**  *[[18:02](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1082s)]*
+**[Wisdom of Solomon 1:4](/bible/wisdom-of-solomon/1#v4)**  *[[18:26](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1106s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/1#v4)</sup> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "satan", "wa
 - nor dwell in the body that is subject unto sin: Meaning you always in the midst of some sin, some fornication that you always in the midst of, the scripture says wisdom is not going to enter into you. So you young brothers come into this truth, you all want to be used by God and be his vessel, listen: just keep his commandments, get rid of all of that malice. Don't be subjected unto sin. That's the only time the spirit of the Lord could use you.
 
 
-**[Revelation 12:1](/bible/revelation/12#v1)**  *[[19:46](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1186s)]*
+**[Revelation 12:1](/bible/revelation/12#v1)**  *[[20:05](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1205s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "satan", "wa
 - upon her head a crown of twelve stars: So them 12 stars upon her head is talking about the 12 tribes of the nation of Israel.
 
 
-**[Revelation 12:2](/bible/revelation/12#v2)**  *[[23:31](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1411s)]*
+**[Revelation 12:2](/bible/revelation/12#v2)**  *[[23:27](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1407s)]*
 
 > <sup>[2](/bible/revelation/12#v2)</sup> And she being with child cried, travailing in birth, and pained to be delivered.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "satan", "wa
 - travailing in birth, and pained to be delivered: So this is twofold. It's talking about Mary, and it's talking about us, the Israelites, being delivered up over here. Us being in pain here in our captivity and laboring to bring forth.
 
 
-**[Revelation 12:3-4](/bible/revelation/12#v3)**  *[[26:37](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1597s)]*
+**[Revelation 12:3-4](/bible/revelation/12#v3)**  *[[27:00](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=1620s)]*
 
 > <sup>[3](/bible/revelation/12#v3)</sup> And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "satan", "wa
 
 <div class="reading">
 
-Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2433s)]*
+Reading from King Herod of Judea  *[[40:54](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2454s)]*
 
 > King Herod of Judea. Herod, by name Herod the Great
 
@@ -184,7 +184,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 </div>
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[42:32](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2552s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[43:26](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2606s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -195,7 +195,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - which keep the commandments of God, and have the testimony of Jesus Christ: So the same way the dragon went to kill Christ is the same way they're going to come in these last days to kill us, to kill those that following after Christ, to make war with us.
 
 
-**[Revelation 12:5](/bible/revelation/12#v5)**  *[[43:37](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2617s)]*
+**[Revelation 12:5](/bible/revelation/12#v5)**  *[[44:18](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2658s)]*
 
 > <sup>[5](/bible/revelation/12#v5)</sup> And she brought forth a man child, who was to rule all nations with a rod of iron: and her child was caught up unto God, and to his throne.
 
@@ -226,14 +226,14 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
     So he says Christ was taken up and a cloud received him. He was taken up where? In the heavens. And the cloud that received him was what? The chariots, what some of you all might call UFOs.
 
 
-**[Revelation 12:6](/bible/revelation/12#v6)**  *[[48:33](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2913s)]*
+**[Revelation 12:6](/bible/revelation/12#v6)**  *[[48:28](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2908s)]*
 
 > <sup>[6](/bible/revelation/12#v6)</sup> And the woman fled into the wilderness, where she hath a place prepared of God, that they should feed her there a thousand two hundred and threescore days.
 
 - And the woman fled into the wilderness: So now it's jumping in history. There's a lot of time took place here. When Rome destroyed us, this is when this took place: we fled into a wilderness, where we was a place prepared of God. We was here in Babylon and these lands that we was made slaves.
 
 
-**[Revelation 12:7-9](/bible/revelation/12#v7)**  *[[49:24](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=2964s)]*
+**[Revelation 12:7-9](/bible/revelation/12#v7)**  *[[50:06](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3006s)]*
 
 > <sup>[7](/bible/revelation/12#v7)</sup> And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels,
 
@@ -248,7 +248,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - When you mention the word heaven, sometimes it's talking about where the Most High dwell at. There's another time it's talking about the sky, and there's another time when it's talking about authority or kingdom.
 
 
-**[Judges 5:20-21](/bible/judges/5#v20)**  *[[51:56](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3116s)]*
+**[Judges 5:20-21](/bible/judges/5#v20)**  *[[52:50](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3170s)]*
 
 > <sup>[20](/bible/judges/5#v20)</sup> They fought from heaven; the stars in their courses fought against Sisera.
 
@@ -263,7 +263,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - The river of Kishon swept them away: And we swept them away. We destroyed them. So in this scripture, given the analogy of us fighting the Canaanites and them fighting the other nations, and referring to that as what? As war in heaven.
 
 
-**[Matthew 24:7](/bible/matthew/24#v7)**  *[[54:47](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3287s)]*
+**[Matthew 24:7](/bible/matthew/24#v7)**  *[[54:59](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3299s)]*
 
 - Now I'm going to simplify it to make it very plain for you all to understand. When it says there was war in heaven, it's not going into war up in the sky or war where the Most High God dwell at.
 
@@ -274,7 +274,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and kingdom against kingdom: And kingdoms go fight against kingdoms. When it says there shall be war in heaven, it's talking about kingdoms fighting against kingdoms, as what you see happening right now on the earth with Russia and Ukraine.
 
 
-**[Matthew 24:21-22](/bible/matthew/24#v21)**  *[[55:41](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3341s)]*
+**[Matthew 24:21-22](/bible/matthew/24#v21)**  *[[56:11](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3371s)]*
 
 > <sup>[21](/bible/matthew/24#v21)</sup> For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be.
 
@@ -289,7 +289,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - there should no flesh be saved: And nobody gonna be left on this earth if Christ don't intervene.
 
 
-**[Daniel 12:1](/bible/daniel/12#v1)**  *[[58:33](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3513s)]*
+**[Daniel 12:1](/bible/daniel/12#v1)**  *[[58:37](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3517s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
@@ -302,7 +302,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and at that time thy people shall be delivered: And at that time the Israelites gonna be delivered.
 
 
-**[Isaiah 13:13](/bible/isaiah/13#v13)**  *[[1:02:18](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3738s)]*
+**[Isaiah 13:13](/bible/isaiah/13#v13)**  *[[1:02:22](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3742s)]*
 
 > <sup>[13](/bible/isaiah/13#v13)</sup> Therefore I will shake the heavens, and the earth shall remove out of her place, in the wrath of the Lord of hosts, and in the day of his fierce anger.
 
@@ -311,7 +311,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and the earth shall remove out of her place: This is war in heaven. This is what we just read in Revelation 12:7. And when them bombs drop on America, when them bombs drop on China, the Bible says that the earth could move out of its place.
 
 
-**[Isaiah 14:16](/bible/isaiah/14#v16)**  *[[1:04:08](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3848s)]*
+**[Isaiah 14:16](/bible/isaiah/14#v16)**  *[[1:05:34](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=3934s)]*
 
 - This is explaining that when it says shake the heavens, it's talking about kingdoms. It's talking about nations. It's talking about America, China, Russia, Europe. When it says there were war in heaven, it's talking about all these nations warring with each other.
 
@@ -322,7 +322,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - that did shake kingdoms: So when God says he shall shake the heavens, is talking about the kingdoms. Hope you all see the correlation. When God says he's going shake the heavens, it's talking about them dropping bombs on each other, on different kingdoms. Not just regular bombs. Nuclear bombs.
 
 
-**[Revelation 12:7](/bible/revelation/12#v7)**  *[[1:07:41](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4061s)]*
+**[Revelation 12:7](/bible/revelation/12#v7)**  *[[1:08:12](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4092s)]*
 
 > <sup>[7](/bible/revelation/12#v7)</sup> And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels,
 
@@ -331,7 +331,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and the dragon fought and his angels: Meaning Satan. And listen, about to switch it up a little with you all now. When Christ return, I want you all to understand there's gonna be war on different fronts. But what I want you all to understand: is not going to just be war that will be taking place amongst the nations. When it says there were war in heaven, it's also talking about on a spiritual realm also. That final world war that you see gonna be taking place: when Michael and all the angels come, they're gonna be fighting in the spirit, in the spirit realm.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:10:24](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4224s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:11:18](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4278s)]*
 
 - I want you brothers to understand there's things around us that we can't see. There is demons, spirits, unclean spirits, evil angels. Is certain things that is out there that we can't see with our physical eyes, and you got to have a spiritual eye to see it, meaning the Lord have to open your understanding to see.
 
@@ -350,7 +350,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - So when scripture says that Michael and his angel fought and Satan and his angel fought, it's talking about the armies, but it's also talking about the angels fighting demons and casting them down, the demons that is working in Esau, the demons that tell them how to come up with them nuclear weapons and all of that.
 
 
-**[Matthew 8:28-29](/bible/matthew/8#v28)**  *[[1:14:05](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4445s)]*
+**[Matthew 8:28-29](/bible/matthew/8#v28)**  *[[1:14:48](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4488s)]*
 
 > <sup>[28](/bible/matthew/8#v28)</sup> And when he was come to the other side into the country of the Gergesenes, there met him two possessed with devils, coming out of the tombs, exceeding fierce, so that no man might pass by that way.
 
@@ -367,7 +367,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - to torment us before the time: So the time is coming. They're going to be tormented, those demons. They're going to be tormented when Christ return. And these demons is working on the people of disobedience. But there is different levels of demons.
 
 
-**[Luke 4:6](/bible/luke/4#v6)**  *[[1:17:49](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4669s)]*
+**[Luke 4:6](/bible/luke/4#v6)**  *[[1:18:13](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4693s)]*
 
 > <sup>[6](/bible/luke/4#v6)</sup> And the devil said unto him, All this power will I give thee, and the glory of them: for that is delivered unto me; and to whomsoever I will I give it.
 
@@ -378,9 +378,9 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and to whomsoever I will I give it: And whomsoever Satan want to, he gonna give that power. And we all know who he gave that power to. He gave that power to Esau. Satan gave Esau his power. So what I want to show you is that Satan is ruling this earth. This earth belongs to Satan. He have a time to rule this earth, and with him he have demons. Them demons' job is to jump on you and to defile you. And as I said, there is different levels to demons. Every last one of these dudes got demons, man, and the demons is dictating them and telling them what to do in this society today. Obama, when he legalized homosexuality and all of that, is a demon was on him, man.
 
 
-*[[1:20:41](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4841s)]* We are fighting against spiritual wickedness in high places. When you read Revelation 12, when it says there were war in heaven, yes, it's talking about the war that's going to take place with the nations fighting with each other, but in the midst of the nations fighting each other, they're going to be a war taking place in a spiritual realm, where spiritual wickedness in high places is going to be being bombed and cast down.
+*[[1:20:36](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4836s)]* We are fighting against spiritual wickedness in high places. When you read Revelation 12, when it says there were war in heaven, yes, it's talking about the war that's going to take place with the nations fighting with each other, but in the midst of the nations fighting each other, they're going to be a war taking place in a spiritual realm, where spiritual wickedness in high places is going to be being bombed and cast down.
 
-**[Daniel 10:11-14](/bible/daniel/10#v11)**  *[[1:21:59](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4919s)]*
+**[Daniel 10:11-14](/bible/daniel/10#v11)**  *[[1:22:45](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=4965s)]*
 
 > <sup>[11](/bible/daniel/10#v11)</sup> And he said unto me, O Daniel, a man greatly beloved, understand the words that I speak unto thee, and stand upright: for unto thee am I now sent. And when he had spoken this word unto me, I stood trembling.
 
@@ -405,7 +405,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - Now I am come to make thee understand what shall befall thy people in the latter days: This is Christ. Meaning in this time that we are living in right now.
 
 
-**[Daniel 10:20](/bible/daniel/10#v20)**  *[[1:26:51](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5211s)]*
+**[Daniel 10:20](/bible/daniel/10#v20)**  *[[1:26:53](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5213s)]*
 
 > <sup>[20](/bible/daniel/10#v20)</sup> Then said he, Knowest thou wherefore I come unto thee? and now will I return to fight with the prince of Persia: and when I am gone forth, lo, the prince of Grecia shall come.
 
@@ -414,7 +414,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and when I am gone forth, lo, the prince of Grecia shall come: He said when I go forth and fight with the prince of Persia, the Greeks gonna come. What is this showing you? That the Most High involving these different kingdoms rising up. So this was the transition of the Persian Empire to the Greek Empire. The Most High was involved in all of that. Christ was there too.
 
 
-**[2 Esdras 13:29-32](/bible/2-esdras/13#v29)**  *[[1:28:35](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5315s)]*
+**[2 Esdras 13:29-32](/bible/2-esdras/13#v29)**  *[[1:28:44](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5324s)]*
 
 > <sup>[29](/bible/2-esdras/13#v29)</sup> Behold, the days come, when the most High will begin to deliver them that are upon the earth.
 
@@ -435,7 +435,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 > <sup>[32](/bible/2-esdras/13#v32)</sup> And the time shall be when these things shall come to pass, and the signs shall happen which I shewed thee before, and then shall my Son be declared, whom thou sawest as a man ascending.
 
 
-**[Joshua 5:13-14](/bible/joshua/5#v13)**  *[[1:30:21](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5421s)]*
+**[Joshua 5:13-14](/bible/joshua/5#v13)**  *[[1:31:17](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5477s)]*
 
 > <sup>[13](/bible/joshua/5#v13)</sup> And it came to pass, when Joshua was by Jericho, that he lifted up his eyes and looked, and, behold, there stood a man over against him with his sword drawn in his hand: and Joshua went unto him, and said unto him, Art thou for us, or for our adversaries?
 
@@ -450,7 +450,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - And Joshua fell on his face to the earth, and did worship: So when Israel went forth and we was conquering, there was war being fought in the spirit realm too. Christ was there with the angels, and they were fighting with us too. All these wars that we fight, that's why the scriptures say is not by might nor by strength but by the Most High. That's how we win. Christ was there with Joshua. Christ was there with us when we was fighting and destroying them Canaanites over the land. While we went around Jericho and destroyed that city, Christ and the angels was there with us, and they were fighting with us.
 
 
-**[2 Kings 6:17-18](/bible/2-kings/6#v17)**  *[[1:33:07](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5587s)]*
+**[2 Kings 6:17-18](/bible/2-kings/6#v17)**  *[[1:33:43](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5623s)]*
 
 > <sup>[17](/bible/2-kings/6#v17)</sup> And Elisha prayed, and said, Lord, I pray thee, open his eyes, that he may see. And the Lord opened the eyes of the young man; and he saw: and, behold, the mountain was full of horses and chariots of fire round about Elisha.
 
@@ -461,7 +461,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - Smite this people, I pray thee, with blindness: So what I'm showing you all is that the angels fight for us. He open up his eyes and show him the things that's taking place in the spiritual realm. He had angels around him ready for war. They're just waiting for the Most High to give the order, then all of them coming back with Christ and Michael, and they're ready for war. All these demons on the earth gonna be cast down, and they're gonna destroy Esau too. Christ by himself gonna destroy Esau armies. The angels gonna be taking on these spiritual wickedness, these demons that's inhabiting these leaders. That's why the demons said that to Christ, because they have a time to rule on this earth.
 
 
-**[2 Maccabees 5:1-3](/bible/2-maccabees/5#v1)**  *[[1:36:35](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5795s)]*
+**[2 Maccabees 5:1-3](/bible/2-maccabees/5#v1)**  *[[1:37:27](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5847s)]*
 
 > <sup>[1](/bible/2-maccabees/5#v1)</sup> About the same time Antiochus prepared his second voyage into Egypt:
 >
@@ -474,7 +474,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - And troops of horsemen in array, encountering and running one against another: So they was fighting against each other. That was war taking place in a spiritual realm that was going on right there. This is showing you all that there's war that take place on spiritual realms, man.
 
 
-**[Revelation 12:7](/bible/revelation/12#v7)**  *[[1:39:27](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5967s)]*
+**[Revelation 12:7](/bible/revelation/12#v7)**  *[[1:39:29](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=5969s)]*
 
 > <sup>[7](/bible/revelation/12#v7)</sup> And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels,
 
@@ -485,7 +485,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and the dragon fought and his angels: And the dragon fought, meaning is going fight. And his angel is going into his armies. His army is going to fight too. Now when it says his angel, is twofold. It's also talking about them demons that we read in Matthew 28: have thou come to torment us before what? Time. Them demons gonna be fighting too. So it's twofold. His angels is talking about his armies, and he's talking about demons.
 
 
-**[Revelation 19:19-20](/bible/revelation/19#v19)**  *[[1:41:24](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6084s)]*
+**[Revelation 19:19-20](/bible/revelation/19#v19)**  *[[1:41:54](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6114s)]*
 
 > <sup>[19](/bible/revelation/19#v19)</sup> And I saw the beast, and the kings of the earth, and their armies, gathered together to make war against him that sat on the horse, and against his army.
 
@@ -508,14 +508,14 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 
 *[[1:43:59](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6239s)]* **In The News: A video a captain sent him, on war in heaven** — So this is when it says there were war in heaven. That's Michael and the angel gonna be fighting with Satan and his angel. This will be taking place in a spiritual realm that we can't see, while is war in heaven, while America is being destroyed and these nations fighting with each other and bombing each other and so forth. You got the demons and you're gonna have the angels fighting. They're gonna be war on a physical front and a spiritual front.
 
-**[Matthew 25:41](/bible/matthew/25#v41)**  *[[1:45:51](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6351s)]*
+**[Matthew 25:41](/bible/matthew/25#v41)**  *[[1:46:38](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6398s)]*
 
 > <sup>[41](/bible/matthew/25#v41)</sup> Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:
 
 - prepared for the devil and his angels: So that eternal fire is prepared for who? For the devil and his angels. That's the same thing we just read in Revelation 19:19. When he says the devil and his angels, is talking about his armies, and he's also talking about them spiritual wickedness in high places. It's literally talking about demons.
 
 
-**[Revelation 12:7-8](/bible/revelation/12#v7)**  *[[1:47:00](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6420s)]*
+**[Revelation 12:7-8](/bible/revelation/12#v7)**  *[[1:47:44](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6464s)]*
 
 > <sup>[7](/bible/revelation/12#v7)</sup> And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels,
 
@@ -530,14 +530,14 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - neither was their place found any more in heaven: Meaning there was no place for them in rulership anymore. The word heaven here is talking about their kingdom ruling. It's not talking about them cast off from where the Most High live at. Meaning they were taken down from rulership. When Christ and the angels come back on this earth, the white man is going to be taken down from rule in this earth.
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:48:40](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6520s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:49:25](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6565s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
 - he will invade them with his troops: He going to invade them with his troops. What's the troops? The troops is the angels. The troops is Christ's army. Christ is gonna invade with his troops. He gonna invade the planet earth. You watch them, like, Independence Day. You see them ships, like them chariots, coming in, and they say, oh, that's aliens, they coming to destroy mankind. Christ is coming from space. And he's gonna make war with the so-called white men and his armies, and the damn demons that possess all of these rulers of this earth.
 
 
-**[2 Esdras 13:2-4](/bible/2-esdras/13#v2)**  *[[1:50:30](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6630s)]*
+**[2 Esdras 13:2-4](/bible/2-esdras/13#v2)**  *[[1:51:27](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6687s)]*
 
 > <sup>[2](/bible/2-esdras/13#v2)</sup> And, lo, there arose a wind from the sea, that it moved all the waves thereof.
 
@@ -558,7 +558,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
     So Christ is going to smite the earth with the rod of his mouth, meaning Christ ain't lifting up no weapons to fight. When he talk, people going drop dead. When he talk, people gonna be getting burnt up. With the breath of his lip shall he slay the wicked.
 
 
-**[2 Esdras 13:8-10](/bible/2-esdras/13#v8)**  *[[1:54:18](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6858s)]*
+**[2 Esdras 13:8-10](/bible/2-esdras/13#v8)**  *[[1:54:20](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=6860s)]*
 
 > <sup>[8](/bible/2-esdras/13#v8)</sup> And after this I beheld, and, lo, all they which were gathered together to subdue him were sore afraid, and yet durst fight.
 
@@ -573,7 +573,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - But only I saw that he sent out of his mouth as it had been a blast of fire: So he sent forth of his mouth fire, man. Now when it says this, I'm going to give you all a little imagery of what taking place. Christ is opening his mouth, and all he's speaking is the word of God, only speaking is the commandment, and he says that gonna be burning people up and destroying people. He ain't lifting up no guns, no weapons, none of that. He's just opening his mouth and he's gonna destroy them armies of the earth.
 
 
-*[[1:56:53](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7013s)]* **In The News: A Dragon Ball clip** — It gonna be worse than that, though. It gonna be worse than that.
+*[[1:57:39](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7059s)]* **In The News: A Dragon Ball clip** — It gonna be worse than that, though. It gonna be worse than that.
 
 **[Daniel 12:1](/bible/daniel/12#v1)**  *[[1:59:48](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7188s)]*
 
@@ -584,7 +584,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - and at that time thy people shall be delivered: What time? When we read in Revelation 12:7, there were war in heaven, meaning when the nations is fighting each other. At that time, we gonna be delivered.
 
 
-**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[2:01:32](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7292s)]*
+**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[2:02:22](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7342s)]*
 
 > <sup>[12](/bible/isaiah/14#v12)</sup> How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!
 
@@ -593,7 +593,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - how art thou cut down to the ground: How are you brought down to the ground? I'm showing you all this is not talking about being cast out from the sky where the Most High dwell at. It's talking about being cast down from rulership.
 
 
-**[Revelation 12:7-9](/bible/revelation/12#v7)**  *[[2:05:00](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7500s)]*
+**[Revelation 12:7-9](/bible/revelation/12#v7)**  *[[2:05:04](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7504s)]*
 
 > <sup>[7](/bible/revelation/12#v7)</sup> And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels,
 
@@ -610,7 +610,7 @@ Reading from King Herod of Judea  *[[40:33](https://www.youtube.com/watch?v=QOtY
 - which deceiveth the whole world: Because who have deceived the world today? Yes, Satan deceived the world, but he's working with somebody. He's working with the so-called white man. He's the one that deceived the world. He's the one that taught you that Jesus Christ is white. He's the one that pushed all these lies up all over the world. The so-called white man is the one that does that. He's the deceiver. He is the damn devil, the so-called white man, and that old serpent is working in him.
 
 
-*[[2:05:44](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7544s)]* The word Lucifer mean light bearer. Lucifer is America.
+*[[2:05:52](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7552s)]* The word Lucifer mean light bearer. Lucifer is America.
 
 <div class="reading">
 
@@ -627,7 +627,7 @@ Strong's Hebrew dictionary
 
 ## In Closing
 
-*[[2:07:27](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7647s)]* So with that, I hope you got some out of the class, man. All praises to the Most High. Shalom.
+*[[2:07:54](https://www.youtube.com/watch?v=QOtY1ocouzQ&t=7674s)]* So with that, I hope you got some out of the class, man. All praises to the Most High. Shalom.
 
 ---
 

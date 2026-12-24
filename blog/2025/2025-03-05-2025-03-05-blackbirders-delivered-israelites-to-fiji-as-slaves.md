@@ -28,7 +28,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "deceit", "the-law"]
 - Possess thou the west and the south: That's right, the tribe of Naphtali will possess the west and the south. What part of the earth are we talking about? The South Pacific Islands. That's right, the people that occupy the South Pacific Islands, specifically in Melanesia, are Israelites from the tribe of Naphtali.
 
 
-**[Deuteronomy 28:45-46](/bible/deuteronomy/28#v45)**  *[[1:13](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=73s)]*
+**[Deuteronomy 28:45-46](/bible/deuteronomy/28#v45)**  *[[1:38](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=98s)]*
 
 - Now how do we identify further that these people are Israelites? Because of the curses of Deuteronomy chapter 28.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "deceit", "the-law"]
 
 <div class="reading">
 
-Reading from *How Blackbirders Forced Tens of Thousands of Pacific Islanders Into Slavery After the Civil War*, Smithsonian Magazine  *[[3:01](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=181s)]*
+Reading from *How Blackbirders Forced Tens of Thousands of Pacific Islanders Into Slavery After the Civil War*, Smithsonian Magazine  *[[3:39](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=219s)]*
 
 > No Pacific Islander was safe from blackbirders
 
@@ -71,7 +71,7 @@ Reading from *How Blackbirders Forced Tens of Thousands of Pacific Islanders Int
 
 <div class="reading">
 
-Reading from *How Blackbirders Forced Tens of Thousands of Pacific Islanders Into Slavery After the Civil War*, Smithsonian Magazine  *[[4:56](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=296s)]*
+Reading from *How Blackbirders Forced Tens of Thousands of Pacific Islanders Into Slavery After the Civil War*, Smithsonian Magazine  *[[4:24](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=264s)]*
 
 > Some blackbirders disguised themselves as missionaries, going ashore with their collars reversed, books under their arms and the word of God in their tongues. Others enticed Islanders to their ships with the promise of traded goods from far-off lands.
 
@@ -110,7 +110,7 @@ Reading from *How Blackbirders Forced Tens of Thousands of Pacific Islanders Int
 
 ## In Closing
 
-*[[7:41](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=461s)]* So what our brothers and sisters have to do in the Fiji Islands is return back to God as the Israelites from the tribe of Naphtali and keep his laws, statutes and commandments in the faith of Christ. And until next time, family, we say shalom Most High and Christ bless.
+*[[7:53](https://www.youtube.com/watch?v=SjcYCu2pPN8&t=473s)]* So what our brothers and sisters have to do in the Fiji Islands is return back to God as the Israelites from the tribe of Naphtali and keep his laws, statutes and commandments in the faith of Christ. And until next time, family, we say shalom Most High and Christ bless.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "faith", "sabbath"]
 
 ## Introduction
 
-*[[11:02](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=662s)]* Most High Christ bless to you all, happy Sabbath. Captain Abiel is not here, he's traveling, so I'll be able to hold it down with you guys today. So as you see with my title, it says atheist are dangerous. I'm going to explain to you why they dangerous in a minute, because I'm going to show you that although you have some people that are Israelites, brothers just like you and I, you have people amongst us who are atheist; they don't believe in God. Someone put, why do they listen then? Good question. Why would someone listen about God and don't believe in God? Give me Ezekiel chapter 33 verse 30. Someone asked, then why do they listen then? This is your answer right here in the Bible.
+*[[11:30](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=690s)]* Most High Christ bless to you all, happy Sabbath. Captain Abiel is not here, he's traveling, so I'll be able to hold it down with you guys today. So as you see with my title, it says atheist are dangerous. I'm going to explain to you why they dangerous in a minute, because I'm going to show you that although you have some people that are Israelites, brothers just like you and I, you have people amongst us who are atheist; they don't believe in God. Someone put, why do they listen then? Good question. Why would someone listen about God and don't believe in God? Give me Ezekiel chapter 33 verse 30. Someone asked, then why do they listen then? This is your answer right here in the Bible.
 
 ## Scriptures Opened
 
-**[Ezekiel 33:30-31](/bible/ezekiel/33#v30)**  *[[12:28](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=748s)]*
+**[Ezekiel 33:30-31](/bible/ezekiel/33#v30)**  *[[14:30](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=870s)]*
 
 > <sup>[30](/bible/ezekiel/33#v30)</sup> Also, thou son of man, the children of thy people still are talking against thee by the walls and in the doors of the houses, and speak one to another, every one to his brother, saying, Come, I pray you, and hear what is the word that cometh forth from the Lord.
 
@@ -38,9 +38,9 @@ tags: ["IUIC in the ClassRoom", "anger", "faith", "sabbath"]
 - But you, the idiot that reads a book and sees the stuff written and disagrees and decides you want to do something else, you are worse than the atheist that just says I denounced the book and I don't believe nothing in it and I don't want to follow it.
 
 
-*[[23:36](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=1416s)]* The best thing for you to do if you don't want to follow the Bible is don't even go into it, don't even read it, don't even look at it, because God has certain levels of punishment and judgments, and the ones of you who have read it and denounced it, you're going to get worse damnation than the atheist that just wrote it off and said I never read the Bible, I don't want nothing to do with it, I don't care about it. There's consequences for touching the book; that's the point that I'm trying to make.
+*[[24:20](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=1460s)]* The best thing for you to do if you don't want to follow the Bible is don't even go into it, don't even read it, don't even look at it, because God has certain levels of punishment and judgments, and the ones of you who have read it and denounced it, you're going to get worse damnation than the atheist that just wrote it off and said I never read the Bible, I don't want nothing to do with it, I don't care about it. There's consequences for touching the book; that's the point that I'm trying to make.
 
-**[Luke 12:43-47](/bible/luke/12#v43)**  *[[24:38](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=1478s)]*
+**[Luke 12:43-47](/bible/luke/12#v43)**  *[[25:22](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=1522s)]*
 
 > <sup>[43](/bible/luke/12#v43)</sup> Blessed is that servant, whom his lord when he cometh shall find so doing.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "anger", "faith", "sabbath"]
 
 <div class="reading">
 
-Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=3145s)]*
+Reading from Agnostic, looked up on Google and shown on screen  *[[54:37](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=3277s)]*
 
 > A person who believes that nothing is known or can be known of the existence or nature of God or anything beyond material phenomenon. A person who claims neither faith nor disbelief in God.
 
@@ -94,7 +94,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 </div>
 
 
-**[1 Corinthians 11:1-3](/bible/1-corinthians/11#v1)**  *[[1:09:49](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4189s)]*
+**[1 Corinthians 11:1-3](/bible/1-corinthians/11#v1)**  *[[1:10:13](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4213s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
@@ -111,7 +111,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - and the head of Christ is God: That's the order, for the person who asked that question.
 
 
-**[Acts 13:42-44](/bible/acts/13#v42)**  *[[1:13:46](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4426s)]*
+**[Acts 13:42-44](/bible/acts/13#v42)**  *[[1:14:34](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4474s)]*
 
 > <sup>[42](/bible/acts/13#v42)</sup> And when the Jews were gone out of the synagogue, the Gentiles besought that these words might be preached to them the next sabbath.
 
@@ -126,7 +126,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - to hear the word of God: If you came across areas where you had to pay a toll, you had to pay a toll. It's the same thing now: we're in captivity.
 
 
-**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[1:17:22](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4642s)]*
+**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[1:17:56](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4676s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -135,7 +135,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - that the Lord thy God will set thee on high above all nations of the earth: So at one time we was above all nations of the earth. There was no such thing as white supremacy.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:18:48](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4728s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:18:50](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=4730s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -157,7 +157,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - The supremacy that exists over us is because we are not together as a people and we're not desired. So that's what this platform is to do, is to get ourself together, so that we will be desired of God and we will be strong as a nation.
 
 
-**[Romans 1:8-12](/bible/romans/1#v8)**  *[[1:28:01](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=5281s)]*
+**[Romans 1:8-12](/bible/romans/1#v8)**  *[[1:28:39](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=5319s)]*
 
 > <sup>[8](/bible/romans/1#v8)</sup> First, I thank my God through Jesus Christ for you all, that your faith is spoken of throughout the whole world.
 
@@ -203,7 +203,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - The just shall live by faith: The people who are just in God's eyes, we're going to live by faith. If I asked a lot of you right now to explain why you believe in a God, you cannot.
 
 
-**[Romans 1:18-25](/bible/romans/1#v18)**  *[[1:45:08](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=6308s)]*
+**[Romans 1:18-25](/bible/romans/1#v18)**  *[[1:45:50](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=6350s)]*
 
 > <sup>[18](/bible/romans/1#v18)</sup> For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men, who hold the truth in unrighteousness;
 
@@ -254,7 +254,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - and worshiped and served the creature more than the Creator: I care more about the creation than the Creator.
 
 
-**[Genesis 3:1-14](/bible/genesis/3#v1)**  *[[2:11:20](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=7880s)]*
+**[Genesis 3:1-14](/bible/genesis/3#v1)**  *[[2:12:22](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=7942s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -325,9 +325,9 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - cursed above all cattle: Because you don't listen to God, curses come upon you. You get brought to a low estate when you don't acknowledge that there's a God and there's instructions that you must follow and obey.
 
 
-*[[2:35:42](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=9342s)]* You cannot just do whatever you want on this Earth without consequences. So I had to take you back to the first two human beings that denounced that there was a God giving instructions, and show you what happens to them, and how low we fallen as human beings on this earth when we denounce what God says, his ordinances, laws that govern the Earth, and do what we want. He kicked them out of the garden. They introduce death into the world.
+*[[2:35:52](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=9352s)]* You cannot just do whatever you want on this Earth without consequences. So I had to take you back to the first two human beings that denounced that there was a God giving instructions, and show you what happens to them, and how low we fallen as human beings on this earth when we denounce what God says, his ordinances, laws that govern the Earth, and do what we want. He kicked them out of the garden. They introduce death into the world.
 
-**[Genesis 6:1-3](/bible/genesis/6#v1)**  *[[2:36:33](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=9393s)]*
+**[Genesis 6:1-3](/bible/genesis/6#v1)**  *[[2:37:49](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=9469s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 
@@ -342,7 +342,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - his days shall be: So God put a boundary on the age limits of people on this Earth. Nobody lives past 120.
 
 
-**[Romans 1:26-32](/bible/romans/1#v26)**  *[[2:41:32](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=9692s)]*
+**[Romans 1:26-32](/bible/romans/1#v26)**  *[[2:41:53](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=9713s)]*
 
 > <sup>[26](/bible/romans/1#v26)</sup> For this cause God gave them up unto vile affections: for even their women did change the natural use into that which is against nature:
 
@@ -383,9 +383,9 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - But have pleasure in them that do them: You have people have pleasure in the behavior that I just described to you. They don't care who they hurt.
 
 
-*[[2:57:57](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=10677s)]* Nobody just believes in God. I'm just going to go with the scriptures to show you nobody just believes in God. Let's let the Bible talk.
+*[[2:58:07](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=10687s)]* Nobody just believes in God. I'm just going to go with the scriptures to show you nobody just believes in God. Let's let the Bible talk.
 
-**[2 Esdras 9:1-8](/bible/2-esdras/9#v1)**  *[[2:59:13](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=10753s)]*
+**[2 Esdras 9:1-8](/bible/2-esdras/9#v1)**  *[[2:59:25](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=10765s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 
@@ -420,7 +420,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - for I have sanctified them for me: The reason why you believe in a God is because God sanctified you. You don't just believe.
 
 
-**[Sirach 1:1-14](/bible/sirach/1#v1)**  *[[3:13:53](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=11633s)]*
+**[Sirach 1:1-14](/bible/sirach/1#v1)**  *[[3:14:27](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=11667s)]*
 
 > <sup>[1](/bible/sirach/1#v1)</sup> All wisdom cometh from the Lord, and is with him for ever.
 
@@ -473,7 +473,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - and it was created with the faithful in the womb: He put it in you in your womb. You don't just know God; it's a gift.
 
 
-**[2 Esdras 9:9-12](/bible/2-esdras/9#v9)**  *[[3:23:54](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=12234s)]*
+**[2 Esdras 9:9-12](/bible/2-esdras/9#v9)**  *[[3:25:50](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=12350s)]*
 
 > <sup>[9](/bible/2-esdras/9#v9)</sup> Then shall they be in pitiful case, which now have abused my ways: and they that have cast them away despitefully shall dwell in torments.
 
@@ -492,7 +492,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - The same must know it after death by pain: The law is for us to keep order. That's why it says that the law is love; the commandments is love.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[3:29:56](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=12596s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[3:30:15](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=12615s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -503,7 +503,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - and I ordained thee a prophet unto the nations: Because he said I have to create these people that in the future will go and speak to the other nations. So when you hear idiot telling you, don't listen to them, go and do your other thing, what is he telling you to go and do? Is he telling you to become a prophet to the nations? Is he telling you to follow the program of the most high God? Or is he just telling you, I'm going to hell in a hand basket and I want company? None of you just know God.
 
 
-**[Sirach 50:22-24](/bible/sirach/50#v22)**  *[[3:32:51](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=12771s)]*
+**[Sirach 50:22-24](/bible/sirach/50#v22)**  *[[3:33:03](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=12783s)]*
 
 > <sup>[22](/bible/sirach/50#v22)</sup> Now therefore bless ye the God of all, which only doeth wondrous things every where, which exalteth our days from the womb, and dealeth with us according to his mercy.
 
@@ -520,9 +520,9 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - and deliver us at his time: He got an appointed time that he's going to deliver us.
 
 
-*[[3:39:20](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=13160s)]* God also created the atheist. People just don't believe in God; God created them that way, not to believe and behave the way they're behaving now. Same way he created the faithful and the believing from the womb, he created the wicked and the ungodly.
+*[[3:39:54](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=13194s)]* God also created the atheist. People just don't believe in God; God created them that way, not to believe and behave the way they're behaving now. Same way he created the faithful and the believing from the womb, he created the wicked and the ungodly.
 
-**[Sirach 33:11-17](/bible/sirach/33#v11)**  *[[3:39:20](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=13160s)]*
+**[Sirach 33:11-17](/bible/sirach/33#v11)**  *[[3:40:28](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=13228s)]*
 
 > <sup>[11](/bible/sirach/33#v11)</sup> In much knowledge the Lord hath divided them, and made their ways diverse.
 
@@ -561,14 +561,14 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 > <sup>[17](/bible/sirach/33#v17)</sup> Consider that I laboured not for myself only, but for all them that seek learning.
 
 
-**[Romans 14:10](/bible/romans/14#v10)**  *[[3:51:29](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=13889s)]*
+**[Romans 14:10](/bible/romans/14#v10)**  *[[3:52:06](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=13926s)]*
 
 > <sup>[10](/bible/romans/14#v10)</sup> But why dost thou judge thy brother? or why dost thou set at nought thy brother? for we shall all stand before the judgment seat of Christ.
 
 - thou judge thy brother: When he says why do you judge your brother, mean that you're not judging according to the word of God; you're judging him to destroy him and not to build him up. When he's asking you why do you judge your brother, it's talking about judgment in a way that is not according to the spirit of the most high God.
 
 
-**[Romans 4:17-18](/bible/romans/4#v17)**  *[[3:55:12](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=14112s)]*
+**[Romans 4:17-18](/bible/romans/4#v17)**  *[[3:55:54](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=14154s)]*
 
 > <sup>[17](/bible/romans/4#v17)</sup> (As it is written, I have made thee a father of many nations,) before him whom he believed, even God, who quickeneth the dead, and calleth those things which be not as though they were.
 
@@ -583,7 +583,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - Who against hope believed in hope: Against hope he believed in hope that he may become the father. He believed in something before it took place.
 
 
-**[James 1:12-14](/bible/james/1#v12)**  *[[3:58:44](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=14324s)]*
+**[James 1:12-14](/bible/james/1#v12)**  *[[3:58:57](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=14337s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -602,7 +602,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 - When he is drawn away of his own lust: So the way you get tempted is when you, the lust that you have inside of you. That's why the Bible says mortify therefore your members on earth, meaning whatever lust you have inside of you, get rid of it, because it's going to make you fall.
 
 
-**[Isaiah 29:9-13](/bible/isaiah/29#v9)**  *[[4:01:43](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=14503s)]*
+**[Isaiah 29:9-13](/bible/isaiah/29#v9)**  *[[4:03:21](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=14601s)]*
 
 > <sup>[9](/bible/isaiah/29#v9)</sup> Stay yourselves, and wonder; cry ye out, and cry: they are drunken, but not with wine; they stagger, but not with strong drink.
 
@@ -642,7 +642,7 @@ Reading from Agnostic, looked up on Google and shown on screen  *[[52:25](https:
 
 ## In Closing
 
-*[[3:49:09](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=13749s)]* So don't listen to a atheist, don't listen to a slanderer and a gossiper; that's all they come with every single week. Atheist are dangerous. So I'm ending it there.
+*[[4:03:21](https://www.youtube.com/watch?v=gPm7KQW3vzM&t=14601s)]* So don't listen to a atheist, don't listen to a slanderer and a gossiper; that's all they come with every single week. Atheist are dangerous. So I'm ending it there.
 
 ---
 

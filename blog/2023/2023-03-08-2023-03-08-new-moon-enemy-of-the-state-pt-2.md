@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 
 ## Scriptures Opened
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[0:54](https://www.youtube.com/watch?v=cSSN04Kgu40&t=54s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:23](https://www.youtube.com/watch?v=cSSN04Kgu40&t=83s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -30,9 +30,9 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - Surely oppression maketh a wise man mad: But the Bible says surely oppression makes a wise man mad. You must be wise to see the oppression. And once you get mad, that don't mean you go out and do something stupid. That means you sit back and you think, okay, I'm keeping the Commandments, what's my plan of action?
 
 
-*[[2:57](https://www.youtube.com/watch?v=cSSN04Kgu40&t=177s)]* All people are protesting in the street, they want to assimilate into white society, they want to be treated as equals. We don't want that. I'm gonna tell you straight, we don't want that. Well, what you want,, what you want? Deuteronomy 7:6 is what we want.
+*[[3:00](https://www.youtube.com/watch?v=cSSN04Kgu40&t=180s)]* All people are protesting in the street, they want to assimilate into white society, they want to be treated as equals. We don't want that. I'm gonna tell you straight, we don't want that. Well, what you want,, what you want? Deuteronomy 7:6 is what we want.
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[2:57](https://www.youtube.com/watch?v=cSSN04Kgu40&t=177s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[3:32](https://www.youtube.com/watch?v=cSSN04Kgu40&t=212s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - above all people that are upon the face of the earth: Now that we know that, that makes us wise. We recognize and see the oppression. We don't want to assimilate, we don't want to be equal to, we want what God says, that we are above all people. You sound like you talking about supremacy. He said we are special people above all people. You can put whatever word you want to it, it is what it is.
 
 
-**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[3:59](https://www.youtube.com/watch?v=cSSN04Kgu40&t=239s)]*
+**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[4:40](https://www.youtube.com/watch?v=cSSN04Kgu40&t=280s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
     That's comforting brothers, that's comforting sisters. Let's get some more comfort.
 
 
-**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[5:33](https://www.youtube.com/watch?v=cSSN04Kgu40&t=333s)]*
+**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[6:21](https://www.youtube.com/watch?v=cSSN04Kgu40&t=381s)]*
 
 > <sup>[9](/bible/revelation/13#v9)</sup> If any man have an ear, let him hear.
 
@@ -77,14 +77,14 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - Here is the patience and the faith of the saints: That's the patience and the faith of the saints. Now is that some comforting words right there brothers? That's some comfort to your soul right there. All we got to do is be patient, sit back and relax and let the Most High do his work. We ain't gonna play a hand.
 
 
-**[Psalms 50:21](/bible/psalms/50#v21)**  *[[7:16](https://www.youtube.com/watch?v=cSSN04Kgu40&t=436s)]*
+**[Psalms 50:21](/bible/psalms/50#v21)**  *[[7:28](https://www.youtube.com/watch?v=cSSN04Kgu40&t=448s)]*
 
 > <sup>[21](/bible/psalms/50#v21)</sup> These things hast thou done, and I kept silence; thou thoughtest that I was altogether such an one as thyself: but I will reprove thee, and set them in order before thine eyes.
 
 - These things hast thou done, and I kept silence: The Lord said all these things that you've done, I kept silent.
 
 
-**[Daniel 7:9](/bible/daniel/7#v9)**  *[[7:16](https://www.youtube.com/watch?v=cSSN04Kgu40&t=436s)]*
+**[Daniel 7:9](/bible/daniel/7#v9)**  *[[8:28](https://www.youtube.com/watch?v=cSSN04Kgu40&t=508s)]*
 
 > <sup>[9](/bible/daniel/7#v9)</sup> I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 
 *[[9:57](https://www.youtube.com/watch?v=cSSN04Kgu40&t=597s)]* That's some comfort right there. That's why we've got to celebrate. We honor the Lord and thank you for giving us this new moon. He's trying to bring us and draw us closer to him.
 
-**[Psalms 50:21](/bible/psalms/50#v21)**  *[[9:57](https://www.youtube.com/watch?v=cSSN04Kgu40&t=597s)]*
+**[Psalms 50:21](/bible/psalms/50#v21)**  *[[10:12](https://www.youtube.com/watch?v=cSSN04Kgu40&t=612s)]*
 
 > <sup>[21](/bible/psalms/50#v21)</sup> These things hast thou done, and I kept silence; thou thoughtest that I was altogether such an one as thyself: but I will reprove thee, and set them in order before thine eyes.
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - that thou shouldest set in order the things that are wanting: The things that are lacking. They're lacking understanding on God's laws. Set them in order.
 
 
-**[Colossians 2:5](/bible/colossians/2#v5)**  *[[14:25](https://www.youtube.com/watch?v=cSSN04Kgu40&t=865s)]*
+**[Colossians 2:5](/bible/colossians/2#v5)**  *[[14:57](https://www.youtube.com/watch?v=cSSN04Kgu40&t=897s)]*
 
 > <sup>[5](/bible/colossians/2#v5)</sup> For though I be absent in the flesh, yet am I with you in the spirit, joying and beholding your order, and the stedfastness of your faith in Christ.
 
@@ -144,11 +144,11 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and the stedfastness of your faith in Christ: So organize, get your mind right, discipline yourself, set up in order your family, organize the people. This is about nation building.
 
 
-*[[15:20](https://www.youtube.com/watch?v=cSSN04Kgu40&t=920s)]* Focus more on the people who inspire you than the people who annoy you. Always understand that, you're getting much further in life. Some of you focus on people that annoy you. You gotta change your circle, brothers. Everybody that sits here ain't in the spirit. Everybody that's amongst you with fringes in the border blue ain't in the spirit. I had to choose my circle wisely, because sometimes knuckleheads will draw near you, and they always say the stupid things, always get you written up. Sisters do the same thing. They always hang around a knucklehead sister that gossips and murmurs, now all their names is in the pool of murmuring. Why am I being pulled in it? Because you hang around knuckleheads. Change your circle. Focus more on the people who inspire you than the people who annoy you.
+*[[15:55](https://www.youtube.com/watch?v=cSSN04Kgu40&t=955s)]* Focus more on the people who inspire you than the people who annoy you. Always understand that, you're getting much further in life. Some of you focus on people that annoy you. You gotta change your circle, brothers. Everybody that sits here ain't in the spirit. Everybody that's amongst you with fringes in the border blue ain't in the spirit. I had to choose my circle wisely, because sometimes knuckleheads will draw near you, and they always say the stupid things, always get you written up. Sisters do the same thing. They always hang around a knucklehead sister that gossips and murmurs, now all their names is in the pool of murmuring. Why am I being pulled in it? Because you hang around knuckleheads. Change your circle. Focus more on the people who inspire you than the people who annoy you.
 
-*[[16:55](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1015s)]* Now the next thing we ought to learn to do, brothers, in this truth, we gotta learn dark sayings.
+*[[16:51](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1011s)]* Now the next thing we ought to learn to do, brothers, in this truth, we gotta learn dark sayings.
 
-**[Sirach 39:1-3](/bible/sirach/39#v1)**  *[[16:55](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1015s)]*
+**[Sirach 39:1-3](/bible/sirach/39#v1)**  *[[17:14](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1034s)]*
 
 > <sup>[1](/bible/sirach/39#v1)</sup> But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and be occupied in prophecies.
 
@@ -169,7 +169,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and be conversant in dark parables: Meaning be able to discuss dark parables. Everybody see that? Everybody understand that?
 
 
-**[Sirach 38:24-25](/bible/sirach/38#v24)**  *[[19:34](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1174s)]*
+**[Sirach 38:24-25](/bible/sirach/38#v24)**  *[[19:46](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1186s)]*
 
 > <sup>[24](/bible/sirach/38#v24)</sup> The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and whose talk is of bullocks: Meaning your job, your occupation. I remember I was sitting around one brother, we were in a car and I'm talking about scripture, he's talking about the job, the various jobs he had. And after about, I'd say about maybe 10 minutes, I picked up the pattern. He didn't know the scriptures. All he wanted to talk about was work. And I had to say, bro, stop talking to me, stop talking to me. Somebody that's all their whole talk is their job, I'm gonna make this amount of money, I'm gonna do this: you're annoying.
 
 
-**[Sirach 38:31-34](/bible/sirach/38#v31)**  *[[21:33](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1293s)]*
+**[Sirach 38:31-34](/bible/sirach/38#v31)**  *[[22:02](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1322s)]*
 
 > <sup>[31](/bible/sirach/38#v31)</sup> All these trust to their hands: and every one is wise in his work.
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and all their desire is in the work of their craft: That's where the desire is. So brothers, our job is to build God's Kingdom or Esau's Kingdom. The Esau's Kingdom will hire you to build his. You got two choices: you can help to build God's kingdom, or you can build this fourth kingdom here. This Kingdom's going to go. I hope y'all understand that.
 
 
-**[Matthew 13:10-13](/bible/matthew/13#v10)**  *[[26:46](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1606s)]*
+**[Matthew 13:10-13](/bible/matthew/13#v10)**  *[[27:29](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1649s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - Therefore speak I to them in parables: That's why I speak to them in parables, meaning dark sentences, puzzles.
 
 
-**[Matthew 13:34-35](/bible/matthew/13#v34)**  *[[29:21](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1761s)]*
+**[Matthew 13:34-35](/bible/matthew/13#v34)**  *[[29:29](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1769s)]*
 
 > <sup>[34](/bible/matthew/13#v34)</sup> All these things spake Jesus unto the multitude in parables; and without a parable spake he not unto them:
 
@@ -251,9 +251,9 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - I will utter things which have been kept secret from the foundation of the world: So he uttered things kept secret from the foundation of the world, but he spoke it in parables. But he told the disciples plainly, he explained to them plainly. Because many of you read the Bible, many of us came out of Christian church, we go, I don't understand what none of this means.
 
 
-*[[30:13](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1813s)]* **Enemies of the state** — So now that we have that understanding, what does it mean to become enemies of the state? Becoming enemies of this state. We saw that Will Smith movie. What does it mean for us today? We're going to show you that in the Bible. This ain't going to be a walk through the park, this ain't going to be tiptoe through the tulips, none of that.
+*[[30:32](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1832s)]* **Enemies of the state** — So now that we have that understanding, what does it mean to become enemies of the state? Becoming enemies of this state. We saw that Will Smith movie. What does it mean for us today? We're going to show you that in the Bible. This ain't going to be a walk through the park, this ain't going to be tiptoe through the tulips, none of that.
 
-**[Matthew 10:16](/bible/matthew/10#v16)**  *[[31:04](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1864s)]*
+**[Matthew 10:16](/bible/matthew/10#v16)**  *[[31:18](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1878s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 
@@ -270,7 +270,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - be ye therefore wise as serpents, and harmless as doves: So to be wise as a serpent, meaning we got to be wise when it comes to the word of God, be wise how to maneuver in society. Everybody understand that? But then at the same time, be at peace with all men. Don't be trying to pick fist fights.
 
 
-**[Matthew 10:17-21](/bible/matthew/10#v17)**  *[[33:17](https://www.youtube.com/watch?v=cSSN04Kgu40&t=1997s)]*
+**[Matthew 10:17-21](/bible/matthew/10#v17)**  *[[33:32](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2012s)]*
 
 > <sup>[17](/bible/matthew/10#v17)</sup> But beware of men: for they will deliver you up to the councils, and they will scourge you in their synagogues;
 
@@ -305,7 +305,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and cause them to be put to death: Another brother was going through a divorce with his wife. She said, I'm taking half of all you've got and I'm getting the kids. They go to court, she pulled out videotapes where the brother was teaching, saying the white man's the devil. Brother lost everything. She went to that court and lied. Well, she really didn't lie, but she used that against him. Just what they do. This is what Christ is saying. That was just a small thing that I can tell you, in hindsight, is going to escalate like you've never seen.
 
 
-**[Matthew 10:22-28](/bible/matthew/10#v22)**  *[[37:31](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2251s)]*
+**[Matthew 10:22-28](/bible/matthew/10#v22)**  *[[37:46](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2266s)]*
 
 > <sup>[22](/bible/matthew/10#v22)</sup> And ye shall be hated of all men for my name’s sake: but he that endureth to the end shall be saved.
 >
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 
 *[[40:53](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2453s)]* So we're still talking about enemies of the state. What makes us enemies of the state?
 
-**[Acts 5:17-20](/bible/acts/5#v17)**  *[[40:53](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2453s)]*
+**[Acts 5:17-20](/bible/acts/5#v17)**  *[[41:03](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2463s)]*
 
 > <sup>[17](/bible/acts/5#v17)</sup> Then the high priest rose up, and all they that were with him, (which is the sect of the Sadducees,) and were filled with indignation,
 
@@ -363,7 +363,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - Go, stand and speak in the temple to the people all the words of this life: Speak to the people all the words of this life.
 
 
-**[Acts 5:27-29](/bible/acts/5#v27)**  *[[41:45](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2505s)]*
+**[Acts 5:27-29](/bible/acts/5#v27)**  *[[41:54](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2514s)]*
 
 > <sup>[27](/bible/acts/5#v27)</sup> And when they had brought them, they set them before the council: and the high priest asked them,
 
@@ -382,7 +382,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - We ought to obey God rather than men: That's the end of the matter. We ought to obey God, what this Bible says, rather than man.
 
 
-**[Acts 8:1-4](/bible/acts/8#v1)**  *[[42:34](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2554s)]*
+**[Acts 8:1-4](/bible/acts/8#v1)**  *[[43:05](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2585s)]*
 
 > <sup>[1](/bible/acts/8#v1)</sup> And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles.
 
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - Therefore they that were scattered abroad went every where preaching the word: You're going to preach this word everywhere. Preach it everywhere. I'm letting you know what's going to go down. Some of y'all gonna get broken. They're going to break some of your spirits. And your fathers are going to turn against you, your brothers are going to turn against you, your children going to turn against you. Everybody ain't built for this. Everybody understand that? Some of y'all nervous right now. Like Nelson Mandela: they broke him in prison, came out and made him the president. He's a broke negro now.
 
 
-**[Acts 12:1-3](/bible/acts/12#v1)**  *[[45:43](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2743s)]*
+**[Acts 12:1-3](/bible/acts/12#v1)**  *[[45:52](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2752s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -420,7 +420,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - he proceeded further to take Peter also: He arrested Peter.
 
 
-**[Acts 12:12-15](/bible/acts/12#v12)**  *[[46:35](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2795s)]*
+**[Acts 12:12-15](/bible/acts/12#v12)**  *[[47:01](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2821s)]*
 
 > <sup>[12](/bible/acts/12#v12)</sup> And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying.
 
@@ -451,7 +451,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - where many were gathered together praying: How come nobody went there? They didn't know about that house, where the disciples were gathered together praying. They weren't plotting to make bombs. They were praying for the Most High to help them, bless them, keep them: spare thy people, O Lord. That's what they were praying. Everybody understand that? It happened then, it's going to happen again.
 
 
-**[Matthew 24:6-14](/bible/matthew/24#v6)**  *[[49:10](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2950s)]*
+**[Matthew 24:6-14](/bible/matthew/24#v6)**  *[[49:52](https://www.youtube.com/watch?v=cSSN04Kgu40&t=2992s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -502,14 +502,14 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and then shall the end come: And then shall the end come. Enemies of the state, enemies of the state.
 
 
-**[Luke 1:5](/bible/luke/1#v5)**  *[[53:53](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3233s)]*
+**[Luke 1:5](/bible/luke/1#v5)**  *[[54:51](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3291s)]*
 
 > <sup>[5](/bible/luke/1#v5)</sup> There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.
 
 - There was in the days of Herod, the king of Judea: That's all I wanted. Herod the king of Judea, Herod the king of Judea.
 
 
-*[[54:51](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3291s)]* Herod was Amalek. Herod was an Idumean.
+*[[55:01](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3301s)]* Herod was Amalek. Herod was an Idumean.
 
 <div class="reading">
 
@@ -526,11 +526,11 @@ Reading from A Bible dictionary, on Herod and Idumea  *[[57:24](https://www.yout
 </div>
 
 
-*[[58:51](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3531s)]* So Herod was the king of Judea, the king of Judah, but he was an Idumean, an Edomite. He was not the race of the Jews.
+*[[58:54](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3534s)]* So Herod was the king of Judea, the king of Judah, but he was an Idumean, an Edomite. He was not the race of the Jews.
 
 <div class="reading">
 
-Reading from The book by Charles A. Weisman (as asked for on air: "who is Edom")  *[[58:51](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3531s)]*
+Reading from The book by Charles A. Weisman (as asked for on air: "who is Edom")  *[[1:00:04](https://www.youtube.com/watch?v=cSSN04Kgu40&t=3604s)]*
 
 > One of his first acts was to execute 45 of the leaders of the old aristocracy to eliminate any rivalry for leadership.
 
@@ -563,7 +563,7 @@ Reading from The book by Charles A. Weisman (as asked for on air: "who is Edom")
 
 <div class="reading">
 
-Reading from ADL calls for improved hate crime reporting in response to new FBI data (article on screen)  *[[1:06:47](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4007s)]*
+Reading from ADL calls for improved hate crime reporting in response to new FBI data (article on screen)  *[[1:07:42](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4062s)]*
 
 > ADL calls for improved hate crime reporting in response to new FBI data.
 
@@ -574,9 +574,9 @@ Reading from ADL calls for improved hate crime reporting in response to new FBI 
 </div>
 
 
-*[[1:07:54](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4074s)]* Jonathan Greenblatt, he's president of the Anti-Defamation League. He made a special appearance on The Breakfast Club with Charlamagne to spew lies. He went on the show and Charlamagne did not dare challenge him in his lies, not at all. He brought all kind of lies about the Israelites, and Israelites have committed no crimes that have been proven, none at all. But he keeps spewing lie after lie, and now they're in court working with the FBI. Why? So that the truth of who the real Israelites are don't get out. They have to eliminate us from gathering and organizing the people.
+*[[1:08:46](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4126s)]* Jonathan Greenblatt, he's president of the Anti-Defamation League. He made a special appearance on The Breakfast Club with Charlamagne to spew lies. He went on the show and Charlamagne did not dare challenge him in his lies, not at all. He brought all kind of lies about the Israelites, and Israelites have committed no crimes that have been proven, none at all. But he keeps spewing lie after lie, and now they're in court working with the FBI. Why? So that the truth of who the real Israelites are don't get out. They have to eliminate us from gathering and organizing the people.
 
-**[Revelation 2:9-11](/bible/revelation/2#v9)**  *[[1:08:53](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4133s)]*
+**[Revelation 2:9-11](/bible/revelation/2#v9)**  *[[1:09:32](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4172s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -597,9 +597,9 @@ Reading from ADL calls for improved hate crime reporting in response to new FBI 
 > <sup>[11](/bible/revelation/2#v11)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches; He that overcometh shall not be hurt of the second death.
 
 
-*[[1:12:33](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4353s)]* So this fourth Kingdom, which is the eagle, which is Esau Edom, which is the so-called Jews, and the rest of those, this is the kingdom we live in.
+*[[1:12:59](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4379s)]* So this fourth Kingdom, which is the eagle, which is Esau Edom, which is the so-called Jews, and the rest of those, this is the kingdom we live in.
 
-**[2 Esdras 11:40-46](/bible/2-esdras/11#v40)**  *[[1:12:33](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4353s)]*
+**[2 Esdras 11:40-46](/bible/2-esdras/11#v40)**  *[[1:13:13](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4393s)]*
 
 > <sup>[40](/bible/2-esdras/11#v40)</sup> And the fourth came, and overcame all the beasts that were past, and had power over the world with great fearfulness, and over the whole compass of the earth with much wicked oppression; and so long time dwelt he upon the earth with deceit.
 
@@ -658,7 +658,7 @@ Reading from ADL calls for improved hate crime reporting in response to new FBI 
 
 ## In Closing
 
-*[[1:16:43](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4603s)]* So brothers, never give up. Never give up, 12 tribes. And with that we say shalom.
+*[[1:17:16](https://www.youtube.com/watch?v=cSSN04Kgu40&t=4636s)]* So brothers, never give up. Never give up, 12 tribes. And with that we say shalom.
 
 ---
 

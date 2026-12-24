@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 
 ## Introduction
 
-*[[12:16](https://www.youtube.com/watch?v=kpt3n4ASny0&t=736s)]* So let's get right into this Passover stuff. Today is also the new moon. All right, so we're gonna close it out tomorrow, but we didn't want everybody to come out tonight to do the new moon, because a lot of people are getting out of school, getting out of work, and a lot of people are traveling, you know, so to minimize the movement. So let's get some questions. If anybody got any questions, let's get some questions, because the topic is the Passover.
+*[[13:02](https://www.youtube.com/watch?v=kpt3n4ASny0&t=782s)]* So let's get right into this Passover stuff. Today is also the new moon. All right, so we're gonna close it out tomorrow, but we didn't want everybody to come out tonight to do the new moon, because a lot of people are getting out of school, getting out of work, and a lot of people are traveling, you know, so to minimize the movement. So let's get some questions. If anybody got any questions, let's get some questions, because the topic is the Passover.
 
 ## Scriptures Opened
 
-**[Leviticus 17:10](/bible/leviticus/17#v10)**  *[[14:44](https://www.youtube.com/watch?v=kpt3n4ASny0&t=884s)]*
+**[Leviticus 17:10](/bible/leviticus/17#v10)**  *[[15:12](https://www.youtube.com/watch?v=kpt3n4ASny0&t=912s)]*
 
 > <sup>[10](/bible/leviticus/17#v10)</sup> And whatsoever man there be of the house of Israel, or of the strangers that sojourn among you, that eateth any manner of blood; I will even set my face against that soul that eateth blood, and will cut him off from among his people.
 
 - that eateth any manner of blood: Okay, so the custom of the heathen was to eat blood. So the Lord would just warn you: when we eat our meat, we drain the blood out. You're not supposed to have any meat with blood. You're supposed to cook it.
 
 
-**[Deuteronomy 4:1-2](/bible/deuteronomy/4#v1)**  *[[18:22](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1102s)]*
+**[Deuteronomy 4:1-2](/bible/deuteronomy/4#v1)**  *[[19:17](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1157s)]*
 
 > <sup>[1](/bible/deuteronomy/4#v1)</sup> Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the Lord God of your fathers giveth you.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - neither shall ye diminish ought from it: So a lot of times people talk about how to prepare the lamb, and it says to roast it with fire. Some people are not situated, like if you're in an apartment building, you don't have a yard to go out in the back and roast it with fire. Do the best that you can to prepare it, okay, but I cannot tell you differently from what the Bible says. Don't add, don't diminish.
 
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[21:21](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1281s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[22:02](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1322s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -52,9 +52,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - there shall they rehearse the righteous acts: We are rehearsing the righteous acts of the Lord. This is a rehearsal. We may not get it perfect. This is a rehearsal. When Christ comes, we'll do everything perfect. So in certain circumstances you do the best with what you have.
 
 
-*[[24:03](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1443s)]* **Storage units** — The scriptures say to put the leaven out of your house. So we do that. We get rid of the leaven in our house. If someone is telling you go now into your storage unit and throw the stuff out, which you don't even know if when you go to the supermarket to get it if it'll be there, you're an idiot, okay? It was never in your house.
+*[[25:05](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1505s)]* **Storage units** — The scriptures say to put the leaven out of your house. So we do that. We get rid of the leaven in our house. If someone is telling you go now into your storage unit and throw the stuff out, which you don't even know if when you go to the supermarket to get it if it'll be there, you're an idiot, okay? It was never in your house.
 
-**[Leviticus 2:13](/bible/leviticus/2#v13)**  *[[30:05](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1805s)]*
+**[Leviticus 2:13](/bible/leviticus/2#v13)**  *[[31:18](https://www.youtube.com/watch?v=kpt3n4ASny0&t=1878s)]*
 
 > <sup>[13](/bible/leviticus/2#v13)</sup> And every oblation of thy meat offering shalt thou season with salt; neither shalt thou suffer the salt of the covenant of thy God to be lacking from thy meat offering: with all thine offerings thou shalt offer salt.
 
@@ -63,17 +63,17 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - with all thine offerings thou shalt offer salt: As far as any other seasoning, I don't have a scripture to tell you you can. So this is what the Bible says: you can use salt, and that is it. No sazon, no sofrito, no adobo, none of that. Just salt.
 
 
-*[[37:14](https://www.youtube.com/watch?v=kpt3n4ASny0&t=2234s)]* **Leaven for cooking** — That's why it says to eat bread without leaven, bread without leaven, bread without leaven. You can't take the cleaning supplies with a leavening agent and then pour it into your bread. That is stupidity.
+*[[37:26](https://www.youtube.com/watch?v=kpt3n4ASny0&t=2246s)]* **Leaven for cooking** — That's why it says to eat bread without leaven, bread without leaven, bread without leaven. You can't take the cleaning supplies with a leavening agent and then pour it into your bread. That is stupidity.
 
-*[[1:01:56](https://www.youtube.com/watch?v=kpt3n4ASny0&t=3716s)]* **The date** — We post our date every year. We make it clear we ain't affiliated with no other Israelite group, and we don't care what they're doing. Any person that says April 14, don't follow that group, because they're not following what the Bible says.
+*[[1:02:13](https://www.youtube.com/watch?v=kpt3n4ASny0&t=3733s)]* **The date** — We post our date every year. We make it clear we ain't affiliated with no other Israelite group, and we don't care what they're doing. Any person that says April 14, don't follow that group, because they're not following what the Bible says.
 
-*[[1:08:31](https://www.youtube.com/watch?v=kpt3n4ASny0&t=4111s)]* **The bitter herb** — The bitter herb is to remind us of the bitterness of our captivity. It is symbolic. It's supposed to be a spiritual action taking place, eating the bitter herb. That's why the Lord said to eat bitter herb. So we dress it up with salad dressing, we put some olive oil on it to make it to our taste, we're going against what the scriptures say.
+*[[1:09:05](https://www.youtube.com/watch?v=kpt3n4ASny0&t=4145s)]* **The bitter herb** — The bitter herb is to remind us of the bitterness of our captivity. It is symbolic. It's supposed to be a spiritual action taking place, eating the bitter herb. That's why the Lord said to eat bitter herb. So we dress it up with salad dressing, we put some olive oil on it to make it to our taste, we're going against what the scriptures say.
 
-*[[1:19:33](https://www.youtube.com/watch?v=kpt3n4ASny0&t=4773s)]* **What the meal means** — You should have bread for seven days because it's a reminder of your deliverance. The bitter herbs is a reminder of your captivity. The lamb is symbolic to Christ laying down his life and the curse passing over you. That's why it's called a Passover meal. So everything has a symbolic meaning to it.
+*[[1:20:15](https://www.youtube.com/watch?v=kpt3n4ASny0&t=4815s)]* **What the meal means** — You should have bread for seven days because it's a reminder of your deliverance. The bitter herbs is a reminder of your captivity. The lamb is symbolic to Christ laying down his life and the curse passing over you. That's why it's called a Passover meal. So everything has a symbolic meaning to it.
 
-*[[1:22:56](https://www.youtube.com/watch?v=kpt3n4ASny0&t=4976s)]* **In captivity** — When Israel was a community, we had control over a lot of these things, okay? We weren't going to the other nations to go and make these purchases or restock these things. They were there. So I'm telling y'all to use common sense.
+*[[1:23:50](https://www.youtube.com/watch?v=kpt3n4ASny0&t=5030s)]* **In captivity** — When Israel was a community, we had control over a lot of these things, okay? We weren't going to the other nations to go and make these purchases or restock these things. They were there. So I'm telling y'all to use common sense.
 
-**[Exodus 12:1-2](/bible/exodus/12#v1)**  *[[1:38:52](https://www.youtube.com/watch?v=kpt3n4ASny0&t=5932s)]*
+**[Exodus 12:1-2](/bible/exodus/12#v1)**  *[[1:39:07](https://www.youtube.com/watch?v=kpt3n4ASny0&t=5947s)]*
 
 > <sup>[1](/bible/exodus/12#v1)</sup> And the Lord spake unto Moses and Aaron in the land of Egypt, saying,
 >
@@ -82,9 +82,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - This month shall be unto you the beginning of months: So that month that designated the beginning of the year was the moon between March and April. That was a new moon. The moon that appeared during the time of Passover was in the month of Abib, which was in what they call springtime. It is not in the winter like the white man does in January, okay?
 
 
-*[[1:40:45](https://www.youtube.com/watch?v=kpt3n4ASny0&t=6045s)]* **Counting the days** — You're on the 19th now for the new month, correct? Now count 14 days from there, so that the people can see with their own eyeballs. April 1st is 14 days from here, and that's what the Bible says. But because the leaders of those other camps or the white man does not understand, they start from April first and then they count 14 days, and that's not what the Bible says. What begins a new month? A new moon. You count the days from when the new moon appears. That's how you get all the high holy day dates.
+*[[1:41:52](https://www.youtube.com/watch?v=kpt3n4ASny0&t=6112s)]* **Counting the days** — You're on the 19th now for the new month, correct? Now count 14 days from there, so that the people can see with their own eyeballs. April 1st is 14 days from here, and that's what the Bible says. But because the leaders of those other camps or the white man does not understand, they start from April first and then they count 14 days, and that's not what the Bible says. What begins a new month? A new moon. You count the days from when the new moon appears. That's how you get all the high holy day dates.
 
-**[Sirach 43:7-8](/bible/sirach/43#v7)**  *[[1:45:50](https://www.youtube.com/watch?v=kpt3n4ASny0&t=6350s)]*
+**[Sirach 43:7-8](/bible/sirach/43#v7)**  *[[1:46:08](https://www.youtube.com/watch?v=kpt3n4ASny0&t=6368s)]*
 
 > <sup>[7](/bible/sirach/43#v7)</sup> From the moon is the sign of feasts, a light that decreaseth in her perfection.
 
@@ -95,21 +95,21 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - The month is called after her name: The word moon and month is called after her name.
 
 
-**[Exodus 12:3](/bible/exodus/12#v3)**  *[[1:49:06](https://www.youtube.com/watch?v=kpt3n4ASny0&t=6546s)]*
+**[Exodus 12:3](/bible/exodus/12#v3)**  *[[1:49:37](https://www.youtube.com/watch?v=kpt3n4ASny0&t=6577s)]*
 
 > <sup>[3](/bible/exodus/12#v3)</sup> Speak ye unto all the congregation of Israel, saying, In the tenth day of this month they shall take to them every man a lamb, according to the house of their fathers, a lamb for an house:
 
 - In the tenth day of this month they shall take to them every man a lamb: So you're supposed to get the lamb on the tenth day of this month. Most of them had the lambs with them right there. We're under different conditions now in captivity. So that's why I keep telling y'all, according to Judges 5:11, rehearse the righteous acts. If you can't get it that day, do the best you can. But according to the Bible, the day that you should be getting the lamb is on the 28th. Monday, March 28 is 10 days from this new moon.
 
 
-**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:58:44](https://www.youtube.com/watch?v=kpt3n4ASny0&t=7124s)]*
+**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:59:24](https://www.youtube.com/watch?v=kpt3n4ASny0&t=7164s)]*
 
 > <sup>[13](/bible/ezekiel/4#v13)</sup> And the Lord said, Even thus shall the children of Israel eat their defiled bread among the Gentiles, whither I will drive them.
 
 - Even thus shall the children of Israel eat their defiled bread among the Gentiles: The Gentiles control how we get our food, and the Gentiles is not making it according to our likings. So do the best you can.
 
 
-**[Exodus 12:5-14](/bible/exodus/12#v5)**  *[[2:00:39](https://www.youtube.com/watch?v=kpt3n4ASny0&t=7239s)]*
+**[Exodus 12:5-14](/bible/exodus/12#v5)**  *[[2:01:41](https://www.youtube.com/watch?v=kpt3n4ASny0&t=7301s)]*
 
 > <sup>[5](/bible/exodus/12#v5)</sup> Your lamb shall be without blemish, a male of the first year: ye shall take it out from the sheep, or from the goats:
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - ye shall keep it a feast to the Lord throughout your generations: Every generation is supposed to do this, because you got dumb black Hebrew Israelite camps saying we don't have to do it. That's not what the word of God says.
 
 
-**[Exodus 12:15-19](/bible/exodus/12#v15)**  *[[2:09:58](https://www.youtube.com/watch?v=kpt3n4ASny0&t=7798s)]*
+**[Exodus 12:15-19](/bible/exodus/12#v15)**  *[[2:10:29](https://www.youtube.com/watch?v=kpt3n4ASny0&t=7829s)]*
 
 > <sup>[15](/bible/exodus/12#v15)</sup> Seven days shall ye eat unleavened bread; even the first day ye shall put away leaven out of your houses: for whosoever eateth leavened bread from the first day until the seventh day, that soul shall be cut off from Israel.
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - Seven days shall there be no leaven found in your houses: Put the leaven out of your house for food preparation. I'm not gonna eat Mr. Clean. I'm not gonna eat Pledge. I'm not gonna eat dishwashing liquid.
 
 
-**[Exodus 12:22-27](/bible/exodus/12#v22)**  *[[2:17:06](https://www.youtube.com/watch?v=kpt3n4ASny0&t=8226s)]*
+**[Exodus 12:22-27](/bible/exodus/12#v22)**  *[[2:18:35](https://www.youtube.com/watch?v=kpt3n4ASny0&t=8315s)]*
 
 > <sup>[22](/bible/exodus/12#v22)</sup> And ye shall take a bunch of hyssop, and dip it in the blood that is in the bason, and strike the lintel and the two side posts with the blood that is in the bason; and none of you shall go out at the door of his house until the morning.
 
@@ -196,7 +196,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - It is the sacrifice of the Lord's passover: So you're supposed to tell your kids. If you don't explain this to your kids, you don't care about them. So people are going to ask us, yo, what you doing? Why you got those fringes on? Why you got your beard? You're going to have to be able to go into the scriptures and explain. It's not Easter. It's not a bunny rabbit laying eggs. That's pagan.
 
 
-**[Exodus 12:29-36](/bible/exodus/12#v29)**  *[[2:23:40](https://www.youtube.com/watch?v=kpt3n4ASny0&t=8620s)]*
+**[Exodus 12:29-36](/bible/exodus/12#v29)**  *[[2:24:24](https://www.youtube.com/watch?v=kpt3n4ASny0&t=8664s)]*
 
 > <sup>[29](/bible/exodus/12#v29)</sup> And it came to pass, that at midnight the Lord smote all the firstborn in the land of Egypt, from the firstborn of Pharaoh that sat on his throne unto the firstborn of the captive that was in the dungeon; and all the firstborn of cattle.
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - And the Lord gave the people favour in the sight of the Egyptians: The Lord could put the spirit on your enemy to humble themselves so that they'll assist you on the way out. He humbled the spirit of the Egyptians while they were in mourning. That's the awesome mighty God we serve. Never forget that.
 
 
-**[Exodus 12:37-39](/bible/exodus/12#v37)**  *[[2:36:41](https://www.youtube.com/watch?v=kpt3n4ASny0&t=9401s)]*
+**[Exodus 12:37-39](/bible/exodus/12#v37)**  *[[2:37:13](https://www.youtube.com/watch?v=kpt3n4ASny0&t=9433s)]*
 
 > <sup>[37](/bible/exodus/12#v37)</sup> And the children of Israel journeyed from Rameses to Succoth, about six hundred thousand on foot that were men, beside children.
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - And they baked unleavened cakes of the dough which they brought forth out of Egypt: But you can bake it every day if you want also.
 
 
-**[Exodus 12:42-48](/bible/exodus/12#v42)**  *[[2:38:47](https://www.youtube.com/watch?v=kpt3n4ASny0&t=9527s)]*
+**[Exodus 12:42-48](/bible/exodus/12#v42)**  *[[2:39:25](https://www.youtube.com/watch?v=kpt3n4ASny0&t=9565s)]*
 
 > <sup>[42](/bible/exodus/12#v42)</sup> It is a night to be much observed unto the Lord for bringing them out from the land of Egypt: this is that night of the Lord to be observed of all the children of Israel in their generations.
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - for no uncircumcised person shall eat thereof: I didn't get circumcised until I came into the truth, and I had to go to a white doctor and use my health insurance and pay for it, okay. So again, this is one of those do the best that you can.
 
 
-**[Deuteronomy 16:1-9](/bible/deuteronomy/16#v1)**  *[[2:46:42](https://www.youtube.com/watch?v=kpt3n4ASny0&t=10002s)]*
+**[Deuteronomy 16:1-9](/bible/deuteronomy/16#v1)**  *[[2:47:31](https://www.youtube.com/watch?v=kpt3n4ASny0&t=10051s)]*
 
 > <sup>[1](/bible/deuteronomy/16#v1)</sup> Observe the month of Abib, and keep the passover unto the Lord thy God: for in the month of Abib the Lord thy God brought thee forth out of Egypt by night.
 
@@ -331,9 +331,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - And they finished these things by the commandment of the Lord God of Israel: They gave instructions according to the commandments.
 
 
-*[[3:14:11](https://www.youtube.com/watch?v=kpt3n4ASny0&t=11651s)]* **Red over the door** — One person said they're gonna put red tape over their door, and now I see someone saying they're gonna put a red light bulb over their door. If you're saying in your head you're going to disregard Christ's blood being spilled as a sacrifice for Israel and you still want something symbolic over your door, what you're saying is you don't care about Christ dying on the cross.
+*[[3:14:27](https://www.youtube.com/watch?v=kpt3n4ASny0&t=11667s)]* **Red over the door** — One person said they're gonna put red tape over their door, and now I see someone saying they're gonna put a red light bulb over their door. If you're saying in your head you're going to disregard Christ's blood being spilled as a sacrifice for Israel and you still want something symbolic over your door, what you're saying is you don't care about Christ dying on the cross.
 
-**[Deuteronomy 4:2](/bible/deuteronomy/4#v2)**  *[[3:14:57](https://www.youtube.com/watch?v=kpt3n4ASny0&t=11697s)]*
+**[Deuteronomy 4:2](/bible/deuteronomy/4#v2)**  *[[3:15:24](https://www.youtube.com/watch?v=kpt3n4ASny0&t=11724s)]*
 
 > <sup>[2](/bible/deuteronomy/4#v2)</sup> Ye shall not add unto the word which I command you, neither shall ye diminish ought from it, that ye may keep the commandments of the Lord your God which I command you.
 
@@ -342,7 +342,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - neither shall ye diminish ought from it: And nobody told you to diminish the death of Christ. The reason why we don't deal with the animal sacrifice in the blood is because Christ's blood was spilled. That was a whole problem in the New Testament: the Pharisees, Sadducees and scribes diminish Christ death on the cross and his blood being spilled. And that's what Paul was trying to teach. That's what Stephen was stoned for.
 
 
-**[1 Esdras 7:9-14](/bible/1-esdras/7#v9)**  *[[3:17:50](https://www.youtube.com/watch?v=kpt3n4ASny0&t=11870s)]*
+**[1 Esdras 7:9-14](/bible/1-esdras/7#v9)**  *[[3:18:47](https://www.youtube.com/watch?v=kpt3n4ASny0&t=11927s)]*
 
 > <sup>[9](/bible/1-esdras/7#v9)</sup> The priests also and the Levites stood arrayed in their vestments, according to their kindreds, in the services of the Lord God of Israel, according to the book of Moses: and the porters at every gate.
 
@@ -365,7 +365,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - making merry before the Lord: Cause you got some black Hebrew Israelite groups that say IUIC, they're too happy on the Passover, you're supposed to be sad. It says in the Bible that they made merry. They rejoiced. They rejoiced that the Lord delivered them, and that's what we do. We happy.
 
 
-**[Numbers 9:6-11](/bible/numbers/9#v6)**  *[[3:28:48](https://www.youtube.com/watch?v=kpt3n4ASny0&t=12528s)]*
+**[Numbers 9:6-11](/bible/numbers/9#v6)**  *[[3:29:28](https://www.youtube.com/watch?v=kpt3n4ASny0&t=12568s)]*
 
 > <sup>[6](/bible/numbers/9#v6)</sup> And there were certain men, who were defiled by the dead body of a man, that they could not keep the passover on that day: and they came before Moses and before Aaron on that day:
 
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - The fourteenth day of the second month at even they shall keep it: You wait for the next new moon to come, and you count 14 days from the next new moon. How hard is that? It's that simple.
 
 
-**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[3:34:32](https://www.youtube.com/watch?v=kpt3n4ASny0&t=12872s)]*
+**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[3:35:23](https://www.youtube.com/watch?v=kpt3n4ASny0&t=12923s)]*
 
 > <sup>[7](/bible/1-corinthians/5#v7)</sup> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
 
@@ -403,21 +403,21 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - but with the unleavened bread of sincerity and truth: He died so we don't deal with the blood of animals.
 
 
-**[John 19:31](/bible/john/19#v31)**  *[[3:40:48](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13248s)]*
+**[John 19:31](/bible/john/19#v31)**  *[[3:41:23](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13283s)]*
 
 > <sup>[31](/bible/john/19#v31)</sup> The Jews therefore, because it was the preparation, that the bodies should not remain upon the cross on the sabbath day, (for that sabbath day was an high day,) besought Pilate that their legs might be broken, and that they might be taken away.
 
 - for that sabbath day was an high day: The custom of the Israelites was the day that that person died, you put it in the ground that day. So they wanted the body in the earth right away. And the high day was the sabbath day.
 
 
-**[Hebrews 10:16](/bible/hebrews/10#v16)**  *[[3:43:13](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13393s)]*
+**[Hebrews 10:16](/bible/hebrews/10#v16)**  *[[3:43:43](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13423s)]*
 
 > <sup>[16](/bible/hebrews/10#v16)</sup> This is the covenant that I will make with them after those days, saith the Lord, I will put my laws into their hearts, and in their minds will I write them;
 
 - I will put my laws into their hearts, and in their minds will I write them: Your thoughts is what's gonna have God's laws. He's gonna put it inside you so that you know it.
 
 
-**[Colossians 2:10-11](/bible/colossians/2#v10)**  *[[3:44:12](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13452s)]*
+**[Colossians 2:10-11](/bible/colossians/2#v10)**  *[[3:45:30](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13530s)]*
 
 > <sup>[10](/bible/colossians/2#v10)</sup> And ye are complete in him, which is the head of all principality and power:
 
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - with the circumcision made without hands: Meaning we cut off sin from us. Your heart don't have a foreskin, but you have to cut off the sin that's in your heart, in your mind.
 
 
-**[Romans 4:13-14](/bible/romans/4#v13)**  *[[3:47:08](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13628s)]*
+**[Romans 4:13-14](/bible/romans/4#v13)**  *[[3:48:38](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13718s)]*
 
 > <sup>[13](/bible/romans/4#v13)</sup> For the promise, that he should be the heir of the world, was not to Abraham, or to his seed, through the law, but through the righteousness of faith.
 
@@ -443,7 +443,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - faith is made void: The Pharisees was teaching all we have to do is keep the laws and we could connect to the Father. You do need to keep the laws, but you have to have faith that Christ is your savior, and that's why they rejected him.
 
 
-**[Matthew 18:10](/bible/matthew/18#v10)**  *[[3:51:28](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13888s)]*
+**[Matthew 18:10](/bible/matthew/18#v10)**  *[[3:52:09](https://www.youtube.com/watch?v=kpt3n4ASny0&t=13929s)]*
 
 > <sup>[10](/bible/matthew/18#v10)</sup> Take heed that ye despise not one of these little ones; for I say unto you, That in heaven their angels do always behold the face of my Father which is in heaven.
 
@@ -452,7 +452,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - That in heaven their angels do always behold the face of my Father: So your hatred you have for somebody on earth, the angels are seeing it and reporting back to the Father. That's how we're protected.
 
 
-**[James 5:16](/bible/james/5#v16)**  *[[3:54:56](https://www.youtube.com/watch?v=kpt3n4ASny0&t=14096s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[3:55:22](https://www.youtube.com/watch?v=kpt3n4ASny0&t=14122s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -461,7 +461,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - The effectual fervent prayer of a righteous man: So it's being specific who you confess your problem to: to someone who's righteous and someone who could communicate to God on your behalf.
 
 
-**[John 9:31](/bible/john/9#v31)**  *[[3:56:03](https://www.youtube.com/watch?v=kpt3n4ASny0&t=14163s)]*
+**[John 9:31](/bible/john/9#v31)**  *[[3:56:37](https://www.youtube.com/watch?v=kpt3n4ASny0&t=14197s)]*
 
 > <sup>[31](/bible/john/9#v31)</sup> Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.
 
@@ -470,7 +470,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - him he heareth: That's who God listens to. So you can't just tell anybody to pray for you, and you don't just tell anybody your business.
 
 
-**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[4:08:09](https://www.youtube.com/watch?v=kpt3n4ASny0&t=14889s)]*
+**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[4:08:33](https://www.youtube.com/watch?v=kpt3n4ASny0&t=14913s)]*
 
 > <sup>[17](/bible/deuteronomy/33#v17)</sup> His glory is like the firstling of his bullock, and his horns are like the horns of unicorns: with them he shall push the people together to the ends of the earth: and they are the ten thousands of Ephraim, and they are the thousands of Manasseh.
 
@@ -479,16 +479,16 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - and they are the ten thousands of Ephraim: That's the northern kingdom. Ephraim is going to be the leader of the northern kingdom.
 
 
-*[[4:11:30](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15090s)]* **Not only in Jerusalem** — When the first passover was kept, it was not in Jerusalem. They did 40 passovers in the wilderness. Paul kept the passover in Greece. It was not in Jerusalem.
+*[[4:11:55](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15115s)]* **Not only in Jerusalem** — When the first passover was kept, it was not in Jerusalem. They did 40 passovers in the wilderness. Paul kept the passover in Greece. It was not in Jerusalem.
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[4:12:38](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15158s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[4:12:58](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15178s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
 - there shall they rehearse the righteous acts: So wherever you are in captivity, you rehearse the righteous acts. There's no scripture that says if you're not in Jerusalem, then you can't keep the passover.
 
 
-**[Exodus 35:3](/bible/exodus/35#v3)**  *[[4:14:32](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15272s)]*
+**[Exodus 35:3](/bible/exodus/35#v3)**  *[[4:14:52](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15292s)]*
 
 > <sup>[3](/bible/exodus/35#v3)</sup> Ye shall kindle no fire throughout your habitations upon the sabbath day.
 
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - but the blasphemy against the Holy Ghost shall not be forgiven unto men: The Holy Ghost is the law, and for you to blaspheme the Holy Ghost, you have to learn the law and then speak against doing it. So when you speak like an Israelite camp telling you don't put fringes on your clothes, you're speaking against the law, even though it says to put fringes on the border of your garments. That's blasphemy against the Holy Ghost.
 
 
-**[Zechariah 1:15-17](/bible/zechariah/1#v15)**  *[[4:21:36](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15696s)]*
+**[Zechariah 1:15-17](/bible/zechariah/1#v15)**  *[[4:22:12](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15732s)]*
 
 > <sup>[15](/bible/zechariah/1#v15)</sup> And I am very sore displeased with the heathen that are at ease: for I was but a little displeased, and they helped forward the affliction.
 
@@ -517,9 +517,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - and shall yet choose Jerusalem: And Jerusalem is going to stand again with the Israelites ruling it.
 
 
-*[[4:25:28](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15928s)]* **Who is the antichrist** — Anybody who's against what Christ stands for is the antichrist. It's no one individual. It's spiritual. Elon Musk is just a rich white man doing what rich white people do.
+*[[4:25:38](https://www.youtube.com/watch?v=kpt3n4ASny0&t=15938s)]* **Who is the antichrist** — Anybody who's against what Christ stands for is the antichrist. It's no one individual. It's spiritual. Elon Musk is just a rich white man doing what rich white people do.
 
-**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[4:27:37](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16057s)]*
+**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[4:28:27](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16107s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -534,7 +534,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - and this is that spirit of antichrist: So if you say anything that's a lie concerning Christ, you are the antichrist.
 
 
-**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[4:32:27](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16347s)]*
+**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[4:34:09](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16449s)]*
 
 > <sup>[19](/bible/matthew/6#v19)</sup> Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:
 
@@ -547,7 +547,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 - For where your treasure is, there will your heart be also: If your mind is on this earth and making money and you're negating God, eventually you're gonna pay with your life. I'm teaching you how to get everlasting life, and you're not gonna have to worry about money.
 
 
-**[2 Samuel 19:24](/bible/2-samuel/19#v24)**  *[[4:36:44](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16604s)]*
+**[2 Samuel 19:24](/bible/2-samuel/19#v24)**  *[[4:38:27](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16707s)]*
 
 > <sup>[24](/bible/2-samuel/19#v24)</sup> And Mephibosheth the son of Saul came down to meet the king, and had neither dressed his feet, nor trimmed his beard, nor washed his clothes, from the day the king departed until the day he came again in peace.
 
@@ -570,7 +570,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "passover-feasts", "sabbath"]
 
 ## In Closing
 
-*[[4:40:47](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16847s)]* Yes, all the schools in our areas are doing Passover. So that being said, Most High in Christ blessed you. Happy Sabbath and shalom.
+*[[4:41:37](https://www.youtube.com/watch?v=kpt3n4ASny0&t=16897s)]* Yes, all the schools in our areas are doing Passover. So that being said, Most High in Christ blessed you. Happy Sabbath and shalom.
 
 ---
 

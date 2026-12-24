@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "egypt", "heaven-hell", "passover-feasts", "wisd
 
 ## Scriptures Opened
 
-**[Titus 1:14](/bible/titus/1#v14)**  *[[1:14:38](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=4478s)]*
+**[Titus 1:14](/bible/titus/1#v14)**  *[[1:14:39](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=4479s)]*
 
 > <sup>[14](/bible/titus/1#v14)</sup> Not giving heed to Jewish fables, and commandments of men, that turn from the truth.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "egypt", "heaven-hell", "passover-feasts", "wisd
     Read by the teacher as a prophecy of the birth of Christ.
 
 
-**[Luke 2:6](/bible/luke/2#v6)**  *[[1:18:03](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=4683s)]*
+**[Luke 2:6](/bible/luke/2#v6)**  *[[1:18:05](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=4685s)]*
 
 > <sup>[6](/bible/luke/2#v6)</sup> And so it was, that, while they were there, the days were accomplished that she should be delivered.
 
@@ -87,7 +87,7 @@ Reading from an on-screen text on Antiochus IV Epiphanes and the 25th of Kislev 
 
 </div>
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:38:57](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=5937s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:38:41](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=5921s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -111,7 +111,7 @@ Reading from an on-screen text on Antiochus IV Epiphanes and the 25th of Kislev 
 - No prophecy is of private interpretation, so every prophet must say the same thing.
 
 
-**[1 Corinthians 2:7](/bible/1-corinthians/2#v7)**  *[[1:57:34](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=7054s)]*
+**[1 Corinthians 2:7](/bible/1-corinthians/2#v7)**  *[[1:57:12](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=7032s)]*
 
 > <sup>[7](/bible/1-corinthians/2#v7)</sup> But we speak the wisdom of God in a mystery, even the hidden wisdom, which God ordained before the world unto our glory:
 
@@ -136,7 +136,7 @@ Reading from an on-screen text on Antiochus IV Epiphanes and the 25th of Kislev 
     If ye love me, keep my commandments, and the Comforter will teach you all things.
 
 
-**[Ephesians 4:11](/bible/ephesians/4#v11)**  *[[2:08:33](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=7713s)]*
+**[Ephesians 4:11](/bible/ephesians/4#v11)**  *[[2:08:11](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=7691s)]*
 
 > <sup>[11](/bible/ephesians/4#v11)</sup> And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers;
 
@@ -186,7 +186,7 @@ Reading from a definition of *similitude*, put up on the screen  *[[2:27:25](htt
 
 </div>
 
-**[Colossians 1:15](/bible/colossians/1#v15)**  *[[2:29:17](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=8957s)]*
+**[Colossians 1:15](/bible/colossians/1#v15)**  *[[2:30:06](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=9006s)]*
 
 > <sup>[15](/bible/colossians/1#v15)</sup> Who is the image of the invisible God, the firstborn of every creature:
 
@@ -203,7 +203,7 @@ Reading from a definition of *similitude*, put up on the screen  *[[2:27:25](htt
     Surely the Lord will do nothing, but he revealeth his secret unto his servants the prophets.
 
 
-**[Genesis 1:1](/bible/genesis/1#v1)**  *[[2:37:09](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=9429s)]*
+**[Genesis 1:1](/bible/genesis/1#v1)**  *[[2:38:32](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=9512s)]*
 
 > <sup>[1](/bible/genesis/1#v1)</sup> In the beginning God created the heaven and the earth.
 
@@ -226,7 +226,7 @@ Reading from a definition of *similitude*, put up on the screen  *[[2:27:25](htt
     I am the light of the world.
 
 
-**[Genesis 1:4](/bible/genesis/1#v4)**  *[[2:55:12](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=10512s)]*
+**[Genesis 1:4](/bible/genesis/1#v4)**  *[[2:55:08](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=10508s)]*
 
 > <sup>[4](/bible/genesis/1#v4)</sup> And God saw the light, that it was good: and God divided the light from the darkness.
 
@@ -271,7 +271,7 @@ Reading from an on-screen definition of *adamant*  *[[2:58:40](https://www.youtu
 
 <div class="reading">
 
-Reading from a definition of *predestined*  *[[3:02:01](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=10921s)]*
+Reading from a definition of *predestined*  *[[3:02:03](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=10923s)]*
 
 > Of an outcome or course of events: determined in advance by divine will or fate.
 
@@ -281,7 +281,7 @@ Reading from a definition of *predestined*  *[[3:02:01](https://www.youtube.com/
 
 </div>
 
-**[2 Esdras 9:18](/bible/2-esdras/9#v18)**  *[[3:11:58](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=11518s)]*
+**[2 Esdras 9:18](/bible/2-esdras/9#v18)**  *[[3:11:36](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=11496s)]*
 
 > <sup>[18](/bible/2-esdras/9#v18)</sup> And now when I prepared the world, which was not yet made, even for them to dwell in that now live, no man spake against me.
 
@@ -306,7 +306,7 @@ Reading from a definition of *predestined*  *[[3:02:01](https://www.youtube.com/
     We have a building of God, an house not made with hands, eternal in the heavens.
 
 
-**[2 Corinthians 12:2](/bible/2-corinthians/12#v2)**  *[[3:41:45](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=13305s)]*
+**[2 Corinthians 12:2](/bible/2-corinthians/12#v2)**  *[[3:42:54](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=13374s)]*
 
 > <sup>[2](/bible/2-corinthians/12#v2)</sup> I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven.
 
@@ -333,7 +333,7 @@ Reading from a definition of *predestined*  *[[3:02:01](https://www.youtube.com/
     It is he that buildeth his stories in the heaven.
 
 
-**[Genesis 1:6](/bible/genesis/1#v6)**  *[[3:53:38](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=14018s)]*
+**[Genesis 1:6](/bible/genesis/1#v6)**  *[[3:53:44](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=14024s)]*
 
 > <sup>[6](/bible/genesis/1#v6)</sup> And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.
 
@@ -372,7 +372,7 @@ Reading from a Yahoo report on a Colombian CEO's offer to flat-earthers  *[[4:18
 
 </div>
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[4:31:41](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=16301s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[4:31:24](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=16284s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -401,7 +401,7 @@ Reading from a definition of *replenish*  *[[4:39:52](https://www.youtube.com/wa
 
 </div>
 
-**[Hebrews 4:1](/bible/hebrews/4#v1)**  *[[4:45:48](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=17148s)]*
+**[Hebrews 4:1](/bible/hebrews/4#v1)**  *[[4:46:10](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=17170s)]*
 
 > <sup>[1](/bible/hebrews/4#v1)</sup> Let us therefore fear, lest, a promise being left us of entering into his rest, any of you should seem to come short of it.
 
@@ -424,7 +424,7 @@ Reading from a definition of *replenish*  *[[4:39:52](https://www.youtube.com/wa
     The holy city coming down from God out of heaven.
 
 
-**[2 Esdras 7:6](/bible/2-esdras/7#v6)**  *[[6:01:38](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=21698s)]*
+**[2 Esdras 7:6](/bible/2-esdras/7#v6)**  *[[6:01:56](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=21716s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -449,7 +449,7 @@ Reading from a definition of *replenish*  *[[4:39:52](https://www.youtube.com/wa
     God made not death, and the generations of the world were healthful.
 
 
-**[Genesis 2:8](/bible/genesis/2#v8)**  *[[6:19:22](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=22762s)]*
+**[Genesis 2:8](/bible/genesis/2#v8)**  *[[6:19:46](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=22786s)]*
 
 > <sup>[8](/bible/genesis/2#v8)</sup> And the Lord God planted a garden eastward in Eden; and there he put the man whom he had formed.
 
@@ -499,7 +499,7 @@ Reading from a definition of *replenish*  *[[4:39:52](https://www.youtube.com/wa
     Living waters go out from Jerusalem, and the Lord shall be king over all the earth.
 
 
-**[Genesis 3:20](/bible/genesis/3#v20)**  *[[6:51:31](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=24691s)]*
+**[Genesis 3:20](/bible/genesis/3#v20)**  *[[6:52:08](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=24728s)]*
 
 > <sup>[20](/bible/genesis/3#v20)</sup> And Adam called his wife’s name Eve; because she was the mother of all living.
 
@@ -514,7 +514,7 @@ Reading from a definition of *replenish*  *[[4:39:52](https://www.youtube.com/wa
     Adam, whom thou madest lord of all thy creatures; of him come we all.
 
 
-**[Ezekiel 31:3](/bible/ezekiel/31#v3)**  *[[7:01:04](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=25264s)]*
+**[Ezekiel 31:3](/bible/ezekiel/31#v3)**  *[[7:03:20](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=25400s)]*
 
 > <sup>[3](/bible/ezekiel/31#v3)</sup> Behold, the Assyrian was a cedar in Lebanon with fair branches, and with a shadowing shroud, and of an high stature; and his top was among the thick boughs.
 
@@ -545,7 +545,7 @@ Reading from a definition of *replenish*  *[[4:39:52](https://www.youtube.com/wa
     They are all delivered unto death, to the nether parts of the earth.
 
 
-**[Psalms 82:5](/bible/psalms/82#v5)**  *[[7:34:04](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=27244s)]*
+**[Psalms 82:5](/bible/psalms/82#v5)**  *[[7:34:07](https://www.youtube.com/watch?v=SE81_Rxu5sM&t=27247s)]*
 
 > <sup>[5](/bible/psalms/82#v5)</sup> They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.
 

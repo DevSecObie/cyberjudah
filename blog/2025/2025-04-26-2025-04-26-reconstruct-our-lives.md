@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "mercy", "money", "sexual-purity"]
 
 ## Introduction
 
-*[[7:52](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=472s)]* Shalom, brothers. Shalom, sisters. Man, my voice is gone. Happy Sabbath to all you brothers. Happy Sabbath, sisters. Those of you online, happy Sabbath. We're going to go over a couple of things. We're going to talk about, as you know, the enemy is rising up. The persecution start. But don't worry. Remember, Bishop been teaching about this for years. A lot of time what I found out is we teach about things, in our mind we thinking it's not going to happen, or we hoping it don't happen. But we see it, it's going to happen. Sometime we like, you know, that's in the past, that's not going to happen again. Oh yes, it's going to happen again. History always repeat itself. Hey, let's talk about France for a little bit.
+*[[8:24](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=504s)]* Shalom, brothers. Shalom, sisters. Man, my voice is gone. Happy Sabbath to all you brothers. Happy Sabbath, sisters. Those of you online, happy Sabbath. We're going to go over a couple of things. We're going to talk about, as you know, the enemy is rising up. The persecution start. But don't worry. Remember, Bishop been teaching about this for years. A lot of time what I found out is we teach about things, in our mind we thinking it's not going to happen, or we hoping it don't happen. But we see it, it's going to happen. Sometime we like, you know, that's in the past, that's not going to happen again. Oh yes, it's going to happen again. History always repeat itself. Hey, let's talk about France for a little bit.
 
 ## Scriptures Opened
 
-*[[10:24](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=624s)]* I want to show you guys something cuz you might think this is only happen in Nigeria. No, it's not. I'm going to show how evil this empire is. The French empire is very evil. Some of these countries, they still under the French, believe it or not. Their banks reserve still in France.
+*[[10:26](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=626s)]* I want to show you guys something cuz you might think this is only happen in Nigeria. No, it's not. I'm going to show how evil this empire is. The French empire is very evil. Some of these countries, they still under the French, believe it or not. Their banks reserve still in France.
 
 <div class="reading">
 
-Reading from An article on the 1944 massacre at Thiaroye, Senegal  *[[11:33](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=693s)]*
+Reading from An article on the 1944 massacre at Thiaroye, Senegal  *[[11:58](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=718s)]*
 
 > In 1944, French colonial forces carried out a massacre of West African soldiers in Senegal at the Thiaroye military camp, where they were demanding better conditions and pay after returning from fighting in World War II.
 
@@ -38,21 +38,21 @@ Reading from An article on the 1944 massacre at Thiaroye, Senegal  *[[11:33](htt
 </div>
 
 
-*[[13:36](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=816s)]* Hey, by the way, for you stupid Haitians who want to be French. Oh, I love speaking French, you dumbass. Excuse my language. Listen, some of you Haitian, you forgot the whole history what these people did in Haiti. And guess what? They're still doing it today in Haiti. Everything you see going in Haiti today, the French government behind it. Some of you actually think you French. That's history.
+*[[14:06](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=846s)]* Hey, by the way, for you stupid Haitians who want to be French. Oh, I love speaking French, you dumbass. Excuse my language. Listen, some of you Haitian, you forgot the whole history what these people did in Haiti. And guess what? They're still doing it today in Haiti. Everything you see going in Haiti today, the French government behind it. Some of you actually think you French. That's history.
 
 *[[14:39](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=879s)]* **In The News: An Al Jazeera report from Senegal: "Shadows of the past, a massacre is brought to light. 80 years after French commanders turned their guns on their West African troops in their barracks of Thiaroye in Senegal."** — This is a message to all African nations. There should be no French troops in your land. This is the message to all African government, or you puppet government. French should not own no bank in your land, no hotels. You guys should revolt, throw all of them out. The evil that's going on in Mali, Niger, Burkina, all is done by the French government. The evil that's going in Haiti right now, by the French government.
 
-*[[16:53](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1013s)]* **In The News: The report: "At the end of the war they were brought back to their barracks in Thiaroye. When the soldiers asked for their pay, their French commanders responded with gunfire. Until 2012, the French government denied that the killing took place."** — They tried to cover it up.
+*[[17:02](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1022s)]* **In The News: The report: "At the end of the war they were brought back to their barracks in Thiaroye. When the soldiers asked for their pay, their French commanders responded with gunfire. Until 2012, the French government denied that the killing took place."** — They tried to cover it up.
 
-*[[17:45](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1065s)]* **In The News: The report: "Only in 2014 did the French president at the time admit that 70 people were killed."** — I'm telling you these people is evil. There was over 400 soldiers, but they only admit to 70. Look at, I'm telling you, the African leaders, but your coons, look at them smiling at the devil. Y'all should be ashamed of yourselves, smiling at the devil. You hugging the same devil who killing your people.
+*[[17:52](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1072s)]* **In The News: The report: "Only in 2014 did the French president at the time admit that 70 people were killed."** — I'm telling you these people is evil. There was over 400 soldiers, but they only admit to 70. Look at, I'm telling you, the African leaders, but your coons, look at them smiling at the devil. Y'all should be ashamed of yourselves, smiling at the devil. You hugging the same devil who killing your people.
 
-*[[19:35](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1175s)]* **In The News: The report: "Historians believe French commanders buried up to 400 soldiers in mass graves on the site."** — Guess what? After they murder them, they didn't even give them a proper burial. They just threw all of them in the hole. Because why? They always look at us as nothing. It's 2025. They still feel the same way about us. You think what happened with IUIC and France is a coincidence? No. They shut us down. All for teaching the Bible. That's all we're doing. Teaching the Bible.
+*[[19:32](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1172s)]* **In The News: The report: "Historians believe French commanders buried up to 400 soldiers in mass graves on the site."** — Guess what? After they murder them, they didn't even give them a proper burial. They just threw all of them in the hole. Because why? They always look at us as nothing. It's 2025. They still feel the same way about us. You think what happened with IUIC and France is a coincidence? No. They shut us down. All for teaching the Bible. That's all we're doing. Teaching the Bible.
 
-*[[22:04](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1324s)]* **In The News: The report: "West African troops fought on the front line, freeing Paris from German occupation."** — They free Paris from German occupation. He's talking about Hitler. They free France from Hitler, right?
+*[[19:32](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1172s)]* **In The News: The report: "West African troops fought on the front line, freeing Paris from German occupation."** — They free Paris from German occupation. He's talking about Hitler. They free France from Hitler, right?
 
-*[[22:04](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1324s)]* **In The News: The report: "Yet, US commanders at the time denied them the right to march into the French capital because of the color of their skin. This commemoration aims to correct France and the West's attempt to erase the Africans from history."** — After they free Paris from Hitler, from the German, now they deny them the right to march. The same place they just free. If it wasn't for them, there would be no France today. Isn't that the same thing Donald Trump tried to do here?
+*[[21:29](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1289s)]* **In The News: The report: "Yet, US commanders at the time denied them the right to march into the French capital because of the color of their skin. This commemoration aims to correct France and the West's attempt to erase the Africans from history."** — After they free Paris from Hitler, from the German, now they deny them the right to march. The same place they just free. If it wasn't for them, there would be no France today. Isn't that the same thing Donald Trump tried to do here?
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[23:03](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1383s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[23:45](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1425s)]*
 
 - You see, the problem is with our people. We forgot who this man is. We continue underestimate the evil of this white man.
 
@@ -67,11 +67,11 @@ Reading from An article on the 1944 massacre at Thiaroye, Senegal  *[[11:33](htt
 - The people against whom the Lord: The people of Edom. Esau is the father of the Edomite. Every single one of them have the same mindset. That's why God remind you. God said the people. He didn't say, "Oh, only America." He didn't say only Russia. He didn't say only France. He said the people. Who's the people? The children of Esau. So don't be surprised what happened in France.
 
 
-*[[25:56](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1556s)]* You see, the white men think years ahead. We don't think like that. Look at, for example, the Catholic Church. You know how many case of child abuse the Catholic Church have? How come they don't shut the Catholic Church down? IUIC do not have not one case of child abuse. You see the evilness? Why? Because they understand if we let this keep going, they're going to reverse everything. That's right. We're going to reverse it, brothers.
+*[[25:44](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1544s)]* You see, the white men think years ahead. We don't think like that. Look at, for example, the Catholic Church. You know how many case of child abuse the Catholic Church have? How come they don't shut the Catholic Church down? IUIC do not have not one case of child abuse. You see the evilness? Why? Because they understand if we let this keep going, they're going to reverse everything. That's right. We're going to reverse it, brothers.
 
 <div class="reading">
 
-Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1618s)]*
+Reading from On France's gold reserve  *[[28:03](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1683s)]*
 
 > France holds the world's fourth largest gold reserve with 2,436 tons stored in the Banque de France.
 
@@ -96,7 +96,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 </div>
 
 
-**[Psalms 2:1-4](/bible/psalms/2#v1)**  *[[32:43](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1963s)]*
+**[Psalms 2:1-4](/bible/psalms/2#v1)**  *[[33:02](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=1982s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 >
@@ -113,7 +113,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - He that sitteth in the heavens shall laugh: God is laughing at France. Because listen, the French government, I know you're watching. You cannot stop this truth. You think by shutting down our school you're going to stop something? You not going to stop nothing. And guess what, France, we curse you.
 
 
-**[Psalms 9:3-20](/bible/psalms/9#v3)**  *[[34:33](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2073s)]*
+**[Psalms 9:3-20](/bible/psalms/9#v3)**  *[[35:49](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2149s)]*
 
 - This is the curse we sent against France and the government and his people. All you Esau who think you're going to stop God program. You ain't going to stop nothing.
 
@@ -172,9 +172,9 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - that the nations may know themselves to be but men: That's right. That's the curse we sent against the French government.
 
 
-*[[39:14](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2354s)]* As we facing persecution from the enemy, as we get ourselves together, I don't want you guys to get comfortable. Some of us is getting comfortable. The work is not done. Satan is not sleeping. You will always under attack. I'm talking about spiritually. Cuz I heard a blood brother commit adultery last year, sleeping with a woman, commit adultery on his wife. This year again he do it again. We at war, but the only thing you got in your mind is the letter P. Brothers, this is not the time for that. You guys forgot the mission. Those of you who married, you should thank Most High God every day.
+*[[40:12](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2412s)]* As we facing persecution from the enemy, as we get ourselves together, I don't want you guys to get comfortable. Some of us is getting comfortable. The work is not done. Satan is not sleeping. You will always under attack. I'm talking about spiritually. Cuz I heard a blood brother commit adultery last year, sleeping with a woman, commit adultery on his wife. This year again he do it again. We at war, but the only thing you got in your mind is the letter P. Brothers, this is not the time for that. You guys forgot the mission. Those of you who married, you should thank Most High God every day.
 
-**[Matthew 24:7](/bible/matthew/24#v7)**  *[[41:44](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2504s)]*
+**[Matthew 24:7](/bible/matthew/24#v7)**  *[[42:51](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2571s)]*
 
 - Let me remind you brothers what Christ said in the last days, because some of you forgot. Some of you actually forgot what's about to happen.
 
@@ -196,16 +196,16 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - the love of many shall wax cold: What is the biggest spirit in America right now? The murder spirit. Young black men is killing each other like wake up in the morning eating cereal. Who do you think going to stop this? Is Esau going to stop this? They're the one who created this. Is us who's going to stop this. Now, how you going to stop this? You get caught up on adultery. You get caught up on fornication. There's a Christian church in every corner in the black community. How come they didn't stop this yet? As a matter of fact, how come it's getting worse? You forgot the mission. Damn. You forgot your purpose.
 
 
-*[[46:32](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2792s)]* **Reconstruct our lives** — Maybe it's time we start doing some reconstruction. That's why I call this the Reconstruct of our Lives. Cuz you know how you build a house. What happen if you don't do maintenance in the house? The house decay, right? Is the same thing with us, brothers. If you don't maintenance what you got, eventually it's going to decay. Is the same thing with our lives. Brothers, we are a house. We are a house of God. Remember the scripture talking about examine thyself. Some of us refuse to do it. Now, Sunday we had the land blitz and Bishop Kani say something very heavy. He said we need to start protecting our name, our reputation.
+*[[46:54](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2814s)]* **Reconstruct our lives** — Maybe it's time we start doing some reconstruction. That's why I call this the Reconstruct of our Lives. Cuz you know how you build a house. What happen if you don't do maintenance in the house? The house decay, right? Is the same thing with us, brothers. If you don't maintenance what you got, eventually it's going to decay. Is the same thing with our lives. Brothers, we are a house. We are a house of God. Remember the scripture talking about examine thyself. Some of us refuse to do it. Now, Sunday we had the land blitz and Bishop Kani say something very heavy. He said we need to start protecting our name, our reputation.
 
-**[Proverbs 22:1](/bible/proverbs/22#v1)**  *[[48:56](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2936s)]*
+**[Proverbs 22:1](/bible/proverbs/22#v1)**  *[[49:19](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=2959s)]*
 
 > <sup>[1](/bible/proverbs/22#v1)</sup> A good name is rather to be chosen than great riches, and loving favour rather than silver and gold.
 
 - A good name is rather to be chosen than great riches: So some of us, well, I'm going to say all of us, and this is go with sisters too, been in the truth for a long time. Our reputation, your name matter. When your name mention, people know who you are.
 
 
-**[Deuteronomy 1:13](/bible/deuteronomy/1#v13)**  *[[50:11](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3011s)]*
+**[Deuteronomy 1:13](/bible/deuteronomy/1#v13)**  *[[50:31](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3031s)]*
 
 - You guys forget what Moses said about your name.
 
@@ -216,27 +216,27 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - and known among your tribes: How did they know? They know you by your name, by your reputation. That's what he's talking about. It take you years to build your reputation, to build your name.
 
 
-**[Proverbs 22:1](/bible/proverbs/22#v1)**  *[[51:01](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3061s)]*
+**[Proverbs 22:1](/bible/proverbs/22#v1)**  *[[51:30](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3090s)]*
 
 > <sup>[1](/bible/proverbs/22#v1)</sup> A good name is rather to be chosen than great riches, and loving favour rather than silver and gold.
 
 - A good name is rather to be chosen than great riches: So the scripture said is better to choose a good name than riches. You know why he said that? Riches will come and go. A good name don't come and go. You can become a millionaire overnight. You cannot build a good name overnight.
 
 
-**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[52:04](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3124s)]*
+**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[52:27](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3147s)]*
 
 > <sup>[1](/bible/ecclesiastes/7#v1)</sup> A good name is better than precious ointment; and the day of death than the day of one’s birth.
 
 - A good name is better than precious ointment: It's very important to have a good name. Do whatever you have to do to protect that name, to protect that reputation.
 
 
-*[[52:04](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3124s)]* And brother, some of you, you let your wife destroy your good name. Damn. Because why? You want to hold on to a dragon. But that dragon's going to burn you eventually. You want to hold on to that scorpion. That scorpion is going to bite you eventually. Some of you, that's what you do. You pick a big butt woman over the kingdom. You married, have a wife at home and kids. You're in the midst of adultery. And you think you're going to get the kingdom. It doesn't work like that. This is spiritual warfare. But you playing game. Some of us forgot how bad it is out there. You want to see how bad it is? Play this video.
+*[[53:11](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3191s)]* And brother, some of you, you let your wife destroy your good name. Damn. Because why? You want to hold on to a dragon. But that dragon's going to burn you eventually. You want to hold on to that scorpion. That scorpion is going to bite you eventually. Some of you, that's what you do. You pick a big butt woman over the kingdom. You married, have a wife at home and kids. You're in the midst of adultery. And you think you're going to get the kingdom. It doesn't work like that. This is spiritual warfare. But you playing game. Some of us forgot how bad it is out there. You want to see how bad it is? Play this video.
 
 *[[55:10](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3310s)]* **In The News: A young woman in a video: "Had like eight abortions in total."** — This young sister right there, she's probably still in her 20s. She had eight abortion, and she have a smile in her face like there is nothing wrong with that. Who do you think is going to stop this? You are. And guess what? We are really stopping this. This is what the French government don't want us to stop. This is why they shut IUIC down.
 
-*[[56:18](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3378s)]* **In The News: The video: "I had two abortions this year."** — The black woman become the serial killer. The black woman is the new serial killer. They laughing like it's a normal thing. Guess what? Foolishness like this in the black neighborhood, who do you think finance this? Esau finance this. They put billion of dollars behind this. The reason I keep saying you is because you are the leaders. That's why we teach from boys to men. We're not looking for boys. We're looking for men. We're looking for leaders. Leaders to guide the nation.
+*[[56:50](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3410s)]* **In The News: The video: "I had two abortions this year."** — The black woman become the serial killer. The black woman is the new serial killer. They laughing like it's a normal thing. Guess what? Foolishness like this in the black neighborhood, who do you think finance this? Esau finance this. They put billion of dollars behind this. The reason I keep saying you is because you are the leaders. That's why we teach from boys to men. We're not looking for boys. We're looking for men. We're looking for leaders. Leaders to guide the nation.
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[58:47](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3527s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[59:18](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3558s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -255,7 +255,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - because thou hast rejected knowledge: Because we reject God laws.
 
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[59:43](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3583s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[1:00:37](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3637s)]*
 
 - Remember the scripture we read earlier in Matthew 24 verse 12. Some of you forgot.
 
@@ -266,7 +266,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - the love of many shall wax cold: Guess what? We hate each other. Why? Because of sin. You've been here for years. You've been raised as a soldier, as an officer. Now you went back and start doing foolishness. Guess what? You hate your own people. Guess what? Now the work stopped. Now we cannot use you no more. That's hatred. So you trade the kingdom of God for what? Two minutes. There is no amount of punani in the world that's worth the kingdom of God.
 
 
-**[John 5:14](/bible/john/5#v14)**  *[[1:03:07](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3787s)]*
+**[John 5:14](/bible/john/5#v14)**  *[[1:03:28](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3808s)]*
 
 > <sup>[14](/bible/john/5#v14)</sup> Afterward Jesus findeth him in the temple, and said unto him, Behold, thou art made whole: sin no more, lest a worse thing come unto thee.
 
@@ -280,14 +280,14 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - For I have given you an example: So did Christ only wash the disciples' feet? No. Christ did a lot for Israel. Christ left an example to us how we should treat each other. Christ love Israel so much he died for Israel. He left an example for us to follow.
 
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[1:05:36](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3936s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[1:06:09](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=3969s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
 - Where there is no vision, the people perish: A leader must have a vision. A leader must have a plan. When you here, your mindset not supposed to be in work. Your mindset supposed to be here. What can I do to help make this congregation better? Your mind not supposed to be on nothing else but the work of Most High God. That's what a leader do. But guess what? When you lay down in that coffin, you're not taking nothing with you. How you want to be remembered? By the brother that was an adulterer? Got to change our mindset, brothers.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:07:39](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4059s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:08:41](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4121s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -298,7 +298,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - for then thou shalt make thy way prosperous: I'm going to change the word prosper to survive, to win, to escape. I'm telling you, you get caught up because you remove yourself from the word. This is the war Paul is talking about in Romans chapter 7. You are your biggest enemy. You at war with yourself. Only yourself can stop you from getting the kingdom. This is spiritual warfare. Satan always going to come up with that stupid idea, put in your mind. You just have to ignore it.
 
 
-**[Leviticus 26:45-46](/bible/leviticus/26#v45)**  *[[1:12:59](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4379s)]*
+**[Leviticus 26:45-46](/bible/leviticus/26#v45)**  *[[1:13:25](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4405s)]*
 
 > <sup>[45](/bible/leviticus/26#v45)</sup> But I will for their sakes remember the covenant of their ancestors, whom I brought forth out of the land of Egypt in the sight of the heathen, that I might be their God: I am the Lord.
 
@@ -309,7 +309,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 > <sup>[46](/bible/leviticus/26#v46)</sup> These are the statutes and judgments and laws, which the Lord made between him and the children of Israel in mount Sinai by the hand of Moses.
 
 
-**[Malachi 3:6](/bible/malachi/3#v6)**  *[[1:14:07](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4447s)]*
+**[Malachi 3:6](/bible/malachi/3#v6)**  *[[1:15:15](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4515s)]*
 
 > <sup>[6](/bible/malachi/3#v6)</sup> For I am the Lord, I change not; therefore ye sons of Jacob are not consumed.
 
@@ -318,15 +318,15 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 
 *[[1:17:02](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4622s)]* **In The News: Dr. Wilson, in a video: "The primary cause here is how our people are motivated by white domination to destroy themselves."** — He said basically there's a psychology behind it. We are self-destruct. Today the white man don't have to kill you. He use you to kill you. He already programmed you to destroy yourself. When you going to deprogram yourself? It's time to deprogram. Guess what? We are the one who's going to go out there and deprogram our people. That's our job, brothers.
 
-*[[1:19:33](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4773s)]* **In The News: Dr. Wilson: "And while these things contribute to violence and contribute to criminality in the community, I do not see them as the primary causes."** — Dr. Wilson said even though we do those things, he said, I do not look at it as the primary cause.
+*[[1:20:28](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4828s)]* **In The News: Dr. Wilson: "And while these things contribute to violence and contribute to criminality in the community, I do not see them as the primary causes."** — Dr. Wilson said even though we do those things, he said, I do not look at it as the primary cause.
 
-*[[1:20:34](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4834s)]* **The root of the tree** — Now, this is a tree, right? When you look at this tree, the first thing that came in your mind is the leaves of the tree, right? None of us think about the root of the tree. The tree did not start from the leaves. What the doctor telling you is that the problem do not start from the leaves. It start from the foundation. It start from the root of the tree. A bad tree cannot produce good leaves. A lot of time we look at what happened in the black community. Yes, our people killing each other. Yes, our people hate each other. But you never ask a question. Did we wake up one day and just hate each other? It doesn't work like that. Cuz the last time I looked, the negro in the ghetto make no weapon. The negro do not produce not one bullet. But where did they get the gun? Where did they get the bullet? The only thing I see the do is turn coke into crack. Damn. Esau plant this seed in our communities. They behind everything.
+*[[1:21:34](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=4894s)]* **The root of the tree** — Now, this is a tree, right? When you look at this tree, the first thing that came in your mind is the leaves of the tree, right? None of us think about the root of the tree. The tree did not start from the leaves. What the doctor telling you is that the problem do not start from the leaves. It start from the foundation. It start from the root of the tree. A bad tree cannot produce good leaves. A lot of time we look at what happened in the black community. Yes, our people killing each other. Yes, our people hate each other. But you never ask a question. Did we wake up one day and just hate each other? It doesn't work like that. Cuz the last time I looked, the negro in the ghetto make no weapon. The negro do not produce not one bullet. But where did they get the gun? Where did they get the bullet? The only thing I see the do is turn coke into crack. Damn. Esau plant this seed in our communities. They behind everything.
 
-*[[1:25:00](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5100s)]* **In The News: Dr. Wilson: "The very fact that the ruling establishment projects those explanations should make you suspicious. Okay? Because the main function of their explanations is to deny their own role in the situation."** — They don't have no hand in the situation? Their hand is right on it. It's like a man who hide behind a curtain throwing rocks. When you cannot see who throw the rock, now you stab each other, because you don't see who throw the rocks. Your brother that sit next to you, your sister sit next to you, they don't hate you. They're not the enemy. The enemy is behind the curtain. The enemy come and say, "I'm going to fix the problem. Let me go put peace between the negroes. They're killing each other." But he's the one behind it. He set the whole thing up. Isn't that the same thing America did to all these countries? Isn't that the same thing they do to Gaddafi? To Saddam Hussein? Now they try to do the same thing in Burkina Faso, Mali, Niger. I'm looking at a young man, no shoes on, dirty clothes. You know what he got in his hand? A $4,000 weapon. He can't even afford shoes to put in his feet, but he got a $4,000 weapon in his hand. That's what they want us to believe.
+*[[1:26:24](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5184s)]* **In The News: Dr. Wilson: "The very fact that the ruling establishment projects those explanations should make you suspicious. Okay? Because the main function of their explanations is to deny their own role in the situation."** — They don't have no hand in the situation? Their hand is right on it. It's like a man who hide behind a curtain throwing rocks. When you cannot see who throw the rock, now you stab each other, because you don't see who throw the rocks. Your brother that sit next to you, your sister sit next to you, they don't hate you. They're not the enemy. The enemy is behind the curtain. The enemy come and say, "I'm going to fix the problem. Let me go put peace between the negroes. They're killing each other." But he's the one behind it. He set the whole thing up. Isn't that the same thing America did to all these countries? Isn't that the same thing they do to Gaddafi? To Saddam Hussein? Now they try to do the same thing in Burkina Faso, Mali, Niger. I'm looking at a young man, no shoes on, dirty clothes. You know what he got in his hand? A $4,000 weapon. He can't even afford shoes to put in his feet, but he got a $4,000 weapon in his hand. That's what they want us to believe.
 
-*[[1:29:44](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5384s)]* **In The News: Dr. Wilson: "You see, the so-called broken black family, the so-called crisis in the black family is not a cause, it's an effect. You see, the presence of drugs and guns are also, is not a cause, it's an effect."** — Remember earlier we was talking about the white men do not think like the black man.
+*[[1:30:13](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5413s)]* **In The News: Dr. Wilson: "You see, the so-called broken black family, the so-called crisis in the black family is not a cause, it's an effect. You see, the presence of drugs and guns are also, is not a cause, it's an effect."** — Remember earlier we was talking about the white men do not think like the black man.
 
-**[Ezekiel 28:3-4](/bible/ezekiel/28#v3)**  *[[1:30:58](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5458s)]*
+**[Ezekiel 28:3-4](/bible/ezekiel/28#v3)**  *[[1:31:01](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5461s)]*
 
 > <sup>[3](/bible/ezekiel/28#v3)</sup> Behold, thou art wiser than Daniel; there is no secret that they can hide from thee:
 
@@ -339,25 +339,25 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - With thy wisdom and with thine understanding thou hast gotten thee riches: So the thought is deep. You see what Donald Trump is doing right now? Donald Trump is trying to erase the black history. He's thinking 10, 20, 30 years, 40 years ahead. That position Donald Trump hold, there's a spirit in that position. 50 years from now, they can actually say slavery never happened. Damn. How you going to prove this happen? The white men think ahead. They want to cover the evil they do to our people.
 
 
-*[[1:34:09](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5649s)]* **In The News: Dr. Wilson: "The so-called crisis in the black family is not a cause, it's an effect."** — Why you say an effect? What is an effect? A reaction to something. In other words, the effect don't stop. How long ago that the white men put drugs in the neighborhood? The effect still today. Guess who going to stop that effect? I'm looking at you, man. No father in the household, that's an effect. Single parent household, that's an effect. AIDS, that's an effect. Those are the things that black men do not think about.
+*[[1:34:04](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5644s)]* **In The News: Dr. Wilson: "The so-called crisis in the black family is not a cause, it's an effect."** — Why you say an effect? What is an effect? A reaction to something. In other words, the effect don't stop. How long ago that the white men put drugs in the neighborhood? The effect still today. Guess who going to stop that effect? I'm looking at you, man. No father in the household, that's an effect. Single parent household, that's an effect. AIDS, that's an effect. Those are the things that black men do not think about.
 
-*[[1:36:12](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5772s)]* **In The News: Dr. Wilson: "And when you start looking at those as primary causes, you're going to almost invariably go wrong. Because all of these result from one major thing, and that is the fact that black men are still permitting white men to run this world."** — That's some heavy stuff right there. He said the problem is the black men still allow the white men to run this world. What did he mean by that? We cannot look at it physically. We got to look at the spiritual, because this is spiritual warfare. We refuse to get ourself together. We refuse to come back to the one true power. That's how we allow that. When we start become men, become husband, become father, become leaders, then we're going to stop the white man. Until then, you're only fooling yourselves. You said you repent, but you still go back to that foolish lifestyle. You cannot stop nothing until you stop sin. The first thing we need to stop is sin. That's why the black community is still the way it is today. Sin.
+*[[1:36:30](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=5790s)]* **In The News: Dr. Wilson: "And when you start looking at those as primary causes, you're going to almost invariably go wrong. Because all of these result from one major thing, and that is the fact that black men are still permitting white men to run this world."** — That's some heavy stuff right there. He said the problem is the black men still allow the white men to run this world. What did he mean by that? We cannot look at it physically. We got to look at the spiritual, because this is spiritual warfare. We refuse to get ourself together. We refuse to come back to the one true power. That's how we allow that. When we start become men, become husband, become father, become leaders, then we're going to stop the white man. Until then, you're only fooling yourselves. You said you repent, but you still go back to that foolish lifestyle. You cannot stop nothing until you stop sin. The first thing we need to stop is sin. That's why the black community is still the way it is today. Sin.
 
-**[Luke 22:31-32](/bible/luke/22#v31)**  *[[1:40:51](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6051s)]*
+**[Luke 22:31-32](/bible/luke/22#v31)**  *[[1:41:59](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6119s)]*
 
 > <sup>[31](/bible/luke/22#v31)</sup> And the Lord said, Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat:
 >
 > <sup>[32](/bible/luke/22#v32)</sup> But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.
 
 
-**[1 Timothy 4:8](/bible/1-timothy/4#v8)**  *[[1:42:54](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6174s)]*
+**[1 Timothy 4:8](/bible/1-timothy/4#v8)**  *[[1:43:36](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6216s)]*
 
 > <sup>[8](/bible/1-timothy/4#v8)</sup> For bodily exercise profiteth little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come.
 
 - For bodily exercise profiteth little: So that's do not say do not exercise. It says profit little, but we still got to keep our health intact. Cuz let me tell you something, man, the food here, I believe Esau put stuff in this food to kill us. That's how evil they are.
 
 
-**[Sirach 30:14-16](/bible/sirach/30#v14)**  *[[1:43:53](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6233s)]*
+**[Sirach 30:14-16](/bible/sirach/30#v14)**  *[[1:44:33](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6273s)]*
 
 > <sup>[14](/bible/sirach/30#v14)</sup> Better is the poor, being sound and strong of constitution, than a rich man that is afflicted in his body.
 
@@ -374,7 +374,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - There is no riches above a sound body: In other words, you cannot put price on the health of a person. There's no price tag. It's better to be healthy.
 
 
-**[Sirach 38:18-20](/bible/sirach/38#v18)**  *[[1:45:46](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6346s)]*
+**[Sirach 38:18-20](/bible/sirach/38#v18)**  *[[1:46:58](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6418s)]*
 
 > <sup>[18](/bible/sirach/38#v18)</sup> For of heaviness cometh death, and the heaviness of the heart breaketh strength.
 
@@ -387,23 +387,23 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - Take no heaviness to heart: drive it away: We move all stress out of your life. Some of you is so stressed you can't even open the Bible to read. Don't Christ say let tomorrow worry about itself? Why you worry about tomorrow? Some sisters drove their husband crazy because she worry about everything. Sister, you're in the truth now. Stop worrying. Stop stressing your husband, because you stress him so much, he can't even have no strength to do the work. As long as your husband can provide shelter, food and clothing for you and the kids, everything else, sister, is extra.
 
 
-*[[1:49:23](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6563s)]* **Ghana** — I just come from Ghana for Passover, right? You know what I noticed about Ghana compared to America? We consume a lot of things that we have no business consume. We got so many clothes in our closet. We got so many shoes, but yet we only got two feet. It's called stuff we don't need. When you look at the continent, I'm just going to use Ghana, they live a simple life. They got food. They got clothes on their back. They got a little shelter. They good. America, I hope you guys know we killing ourselves. You buy stuff you don't need just so you can look at it. That's a sickness. And by the way, I'm talking about myself too. You know, Cap, in my three weeks over there, I didn't smell not one cigarette. I didn't smell not one negro smoking weed.
+*[[1:49:33](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6573s)]* **Ghana** — I just come from Ghana for Passover, right? You know what I noticed about Ghana compared to America? We consume a lot of things that we have no business consume. We got so many clothes in our closet. We got so many shoes, but yet we only got two feet. It's called stuff we don't need. When you look at the continent, I'm just going to use Ghana, they live a simple life. They got food. They got clothes on their back. They got a little shelter. They good. America, I hope you guys know we killing ourselves. You buy stuff you don't need just so you can look at it. That's a sickness. And by the way, I'm talking about myself too. You know, Cap, in my three weeks over there, I didn't smell not one cigarette. I didn't smell not one negro smoking weed.
 
-**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[1:54:00](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6840s)]*
+**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[1:54:56](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6896s)]*
 
 > <sup>[13](/bible/proverbs/15#v13)</sup> A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.
 
 - but by sorrow of the heart the spirit is broken: By sorrow of the heart, the spirit is broken.
 
 
-**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:55:01](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6901s)]*
+**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:55:34](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6934s)]*
 
 > <sup>[10](/bible/nehemiah/8#v10)</sup> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength.
 
 - for the joy of the Lord is your strength: So the joy of the Lord is our strength. That's right.
 
 
-**[Leviticus 11:7](/bible/leviticus/11#v7)**  *[[1:56:00](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6960s)]*
+**[Leviticus 11:7](/bible/leviticus/11#v7)**  *[[1:56:39](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=6999s)]*
 
 > <sup>[7](/bible/leviticus/11#v7)</sup> And the swine, though he divide the hoof, and be clovenfooted, yet he cheweth not the cud; he is unclean to you.
 
@@ -417,7 +417,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - Whatsoever hath no fins nor scales in the waters: So I just want to touch: God give us clean food, and he show us what's clean, what's unclean.
 
 
-**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:56:54](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7014s)]*
+**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:57:25](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7045s)]*
 
 - Of course, we know in these last days, this is what God said.
 
@@ -426,7 +426,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - Even thus shall the children of Israel eat their defiled bread among the Gentiles: God said we're going to eat defiled food among the Gentiles. The food in America is defiled. All I'm saying to you, it's less defiled, because some place they have not corrupt it yet. The food is killing us. They got all type of chemical in that thing.
 
 
-**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[1:58:56](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7136s)]*
+**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[1:59:02](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7142s)]*
 
 > <sup>[8](/bible/1-peter/3#v8)</sup> Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous:
 
@@ -443,7 +443,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - but contrariwise blessing: When you wake up first in the morning, that's the first thing your children supposed to say to you. That's what you supposed to say to your husband, to your wife. Most High God bless you. But I guarantee you, you going to go work for the white men, and the minute you walk in there: Good morning, master. But you cannot forgive your own husband, your own wife.
 
 
-**[Romans 12:18-19](/bible/romans/12#v18)**  *[[2:03:35](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7415s)]*
+**[Romans 12:18-19](/bible/romans/12#v18)**  *[[2:03:37](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7417s)]*
 
 > <sup>[18](/bible/romans/12#v18)</sup> If it be possible, as much as lieth in you, live peaceably with all men.
 
@@ -454,7 +454,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 - Vengeance is mine: And that's what we pray for. We pray God bring judgment to France. We're not going to pick up guns against none of y'all. Our job is to stay in the Bible. But we going to pray for you. Destruction.
 
 
-**[Sirach 18:30-31](/bible/sirach/18#v30)**  *[[2:05:44](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7544s)]*
+**[Sirach 18:30-31](/bible/sirach/18#v30)**  *[[2:06:26](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7586s)]*
 
 - This is for you brothers. Listen really careful.
 
@@ -475,7 +475,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 
 *[[2:10:53](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7853s)]* **In The News: A video an officer played (sent by Bishop Nathanyel): "A lot of men in our society like to boldly shout, 'I would die for my family.' Okay. But would you exercise for them? Would you eat healthy for them? Would you live for them?"** — That's a heavy video right there. Holy crap. Where you got that? Hey, play that again. That's a cut. I know this video right there cut a lot of people. This is for all you fat asses. I know. I'm sorry. I got cut from this. It's all about sacrifice.
 
-**[Sirach 42:11-13](/bible/sirach/42#v11)**  *[[2:12:54](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=7974s)]*
+**[Sirach 42:11-13](/bible/sirach/42#v11)**  *[[2:14:05](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=8045s)]*
 
 > <sup>[11](/bible/sirach/42#v11)</sup> Keep a sure watch over a shameless daughter, lest she make thee a laughingstock to thine enemies, and a byword in the city, and a reproach among the people, and make thee ashamed before the multitude.
 
@@ -490,7 +490,7 @@ Reading from On France's gold reserve  *[[26:58](https://www.youtube.com/watch?v
 > <sup>[13](/bible/sirach/42#v13)</sup> For from garments cometh a moth, and from women wickedness.
 
 
-**[2 Timothy 4:3-8](/bible/2-timothy/4#v3)**  *[[2:20:50](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=8450s)]*
+**[2 Timothy 4:3-8](/bible/2-timothy/4#v3)**  *[[2:21:40](https://www.youtube.com/watch?v=gkl2CTcqTQQ&t=8500s)]*
 
 - Listen carefully, brothers.
 

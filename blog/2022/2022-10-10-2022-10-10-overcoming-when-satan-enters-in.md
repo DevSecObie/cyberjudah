@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 
 ## Introduction
 
-*[[2:37](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=157s)]* I apologize for being late, brothers and sisters. Traffic hit us, so today we're just going to get it in. All right, we're going to talk about when Satan enters in. Satan enters into us. I did a class some time ago that said basically everybody in here, everyone listening, has the potential to becoming a Judas Iscariot. Write this down: Satan shakes the foundation of our character to see if what we believe and value is really what we'll stand for. We saw in 2018 a lot of brothers and sisters did not stand for what they claimed they believed in. I'mma take you through the scriptures, beginning with our foreparents, and show you how they reacted when Satan entered the scene. Let's open up with Adam and Eve.
+*[[3:10](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=190s)]* I apologize for being late, brothers and sisters. Traffic hit us, so today we're just going to get it in. All right, we're going to talk about when Satan enters in. Satan enters into us. I did a class some time ago that said basically everybody in here, everyone listening, has the potential to becoming a Judas Iscariot. Write this down: Satan shakes the foundation of our character to see if what we believe and value is really what we'll stand for. We saw in 2018 a lot of brothers and sisters did not stand for what they claimed they believed in. I'mma take you through the scriptures, beginning with our foreparents, and show you how they reacted when Satan entered the scene. Let's open up with Adam and Eve.
 
 ## Scriptures Opened
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - So what we're looking at is how Satan came to Eve. She gave in. Satan could not go to Adam. Satan went to Eve. Eve is the one that whispered in Adam's ear, and the Most High cursed all three of them.
 
 
-**[Romans 5:14](/bible/romans/5#v14)**  *[[12:31](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=751s)]*
+**[Romans 5:14](/bible/romans/5#v14)**  *[[13:05](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=785s)]*
 
 > <sup>[14](/bible/romans/5#v14)</sup> Nevertheless death reigned from Adam to Moses, even over them that had not sinned after the similitude of Adam’s transgression, who is the figure of him that was to come.
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - who is the: Which is Christ.
 
 
-**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[13:18](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=798s)]*
+**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[13:55](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=835s)]*
 
 > <sup>[21](/bible/2-esdras/3#v21)</sup> For the first Adam bearing a wicked heart transgressed, and was overcome; and so be all they that are born of him.
 
@@ -100,14 +100,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
     The creature is man, talking about Adam. For the creature was made subject to vanity, meaning sin. The Most High made Adam like that. His plan was always to bring in Christ. His plan was always to usher in the Kingdom of Heaven, but he had to start somewhere.
 
 
-**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[14:59](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=899s)]*
+**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[15:34](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=934s)]*
 
 > <sup>[30](/bible/2-esdras/4#v30)</sup> For the grain of evil seed hath been sown in the heart of Adam from the beginning, and how much ungodliness hath it brought up unto this time? and how much shall it yet bring forth until the time of threshing come?
 
 - until the time: The time of threshing is when Christ returned. The angels are letting you know there's going to be more wickedness on this planet than we could ever imagine.
 
 
-**[1 Timothy 2:14-15](/bible/1-timothy/2#v14)**  *[[15:47](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=947s)]*
+**[1 Timothy 2:14-15](/bible/1-timothy/2#v14)**  *[[16:18](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=978s)]*
 
 > <sup>[14](/bible/1-timothy/2#v14)</sup> And Adam was not deceived, but the woman being deceived was in the transgression.
 
@@ -137,21 +137,21 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - Of the woman: That's God speaking. God is telling you, stop listening to her. Adam listen to her, and now look where we at, in captivity catching hell. I know it's the Lord's plan anyway.
 
 
-**[Job 2:5](/bible/job/2#v5)**  *[[22:29](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1349s)]*
+**[Job 2:5](/bible/job/2#v5)**  *[[22:41](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1361s)]*
 
 > <sup>[5](/bible/job/2#v5)</sup> But put forth thine hand now, and touch his bone and his flesh, and he will curse thee to thy face.
 
 - But put forth: This is Satan talking to the Most High.
 
 
-**[Job 2:9](/bible/job/2#v9)**  *[[23:14](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1394s)]*
+**[Job 2:9](/bible/job/2#v9)**  *[[23:16](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1396s)]*
 
 > <sup>[9](/bible/job/2#v9)</sup> Then said his wife unto him, Dost thou still retain thine integrity? curse God, and die.
 
 - curse God, and: Where did she get that from? We just read it. The same thing Satan said is what Job's wife said. Satan entered into her. So don't think Satan can't jump on you. Oh yeah, it's very possible. We saw a big thing of that in 2018.
 
 
-**[1 Samuel 15:23](/bible/1-samuel/15#v23)**  *[[24:00](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1440s)]*
+**[1 Samuel 15:23](/bible/1-samuel/15#v23)**  *[[24:49](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1489s)]*
 
 > <sup>[23](/bible/1-samuel/15#v23)</sup> For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry. Because thou hast rejected the word of the Lord, he hath also rejected thee from being king.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - he hath also: So Saul was rebellious.
 
 
-**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[24:49](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1489s)]*
+**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[25:36](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1536s)]*
 
 > <sup>[14](/bible/1-samuel/16#v14)</sup> But the Spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - There'll be something you just can't get with, and all of a sudden that spirit of rebellion comes on you. You are a different spirit now. You're not the same brother or the same sister we once knew. Why? The spirit of rebellion, and now Satan has entered the room.
 
 
-**[Jude 1:19](/bible/jude/1#v19)**  *[[27:11](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1631s)]*
+**[Jude 1:19](/bible/jude/1#v19)**  *[[27:22](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1642s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -180,14 +180,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - sensual, having not: Sensual means emotional. Having not the spirit: the Spirit of the Lord has left the room. Now Satan has entered in.
 
 
-**[1 Chronicles 21:1](/bible/1-chronicles/21#v1)**  *[[27:56](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1676s)]*
+**[1 Chronicles 21:1](/bible/1-chronicles/21#v1)**  *[[28:25](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1705s)]*
 
 > <sup>[1](/bible/1-chronicles/21#v1)</sup> And Satan stood up against Israel, and provoked David to number Israel.
 
 - And Satan stood: So David was the second anointed king. Remember, that was against God's law. The only ones we numbered was 20 and up that went to war. But Satan provoked David to do it.
 
 
-**[1 Chronicles 21:13-15](/bible/1-chronicles/21#v13)**  *[[29:36](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1776s)]*
+**[1 Chronicles 21:13-15](/bible/1-chronicles/21#v13)**  *[[30:07](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1807s)]*
 
 > <sup>[13](/bible/1-chronicles/21#v13)</sup> And David said unto Gad, I am in a great strait: let me fall now into the hand of the Lord; for very great are his mercies: but let me not fall into the hand of man.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - It is enough: And you know what, this also shows us that when Satan provokes you to do evil, the whole nation can suffer as a result.
 
 
-**[Psalms 51:11](/bible/psalms/51#v11)**  *[[31:47](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1907s)]*
+**[Psalms 51:11](/bible/psalms/51#v11)**  *[[31:49](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1909s)]*
 
 > <sup>[11](/bible/psalms/51#v11)</sup> Cast me not away from thy presence; and take not thy holy spirit from me.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and take not: You got to get on your knees, beg, cry and plead, cuz once that Spirit gone and Satan enters into you, you finished. That's what happened to Saul. He was finished.
 
 
-**[Wisdom of Solomon 1:5](/bible/wisdom-of-solomon/1#v5)**  *[[31:47](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1907s)]*
+**[Wisdom of Solomon 1:5](/bible/wisdom-of-solomon/1#v5)**  *[[32:29](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=1949s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/1#v5)</sup> For the holy spirit of discipline will flee deceit, and remove from thoughts that are without understanding, and will not abide when unrighteousness cometh in.
 
@@ -218,9 +218,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and remove from: Thoughts that are without understanding, you can't judge right and wrong.
 
 
-*[[33:22](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2002s)]* Let's talk about during the Persian captivity. There was Joshua the high priest. You had Zerubbabel, you had Joshua. Not only did it delay, they stopped. When you read Haggai real quick, Haggai chapter 1, verse 1 and 2, this is what happened.
+*[[33:31](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2011s)]* Let's talk about during the Persian captivity. There was Joshua the high priest. You had Zerubbabel, you had Joshua. Not only did it delay, they stopped. When you read Haggai real quick, Haggai chapter 1, verse 1 and 2, this is what happened.
 
-**[Haggai 1:2-4](/bible/haggai/1#v2)**  *[[34:19](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2059s)]*
+**[Haggai 1:2-4](/bible/haggai/1#v2)**  *[[35:37](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2137s)]*
 
 > <sup>[2](/bible/haggai/1#v2)</sup> Thus speaketh the Lord of hosts, saying, This people say, The time is not come, the time that the Lord’s house should be built.
 
@@ -233,7 +233,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - Is it time: So you busy building your own house, but God's house lies waste? What is wrong with you?
 
 
-**[Zechariah 3:1-4](/bible/zechariah/3#v1)**  *[[36:04](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2164s)]*
+**[Zechariah 3:1-4](/bible/zechariah/3#v1)**  *[[37:01](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2221s)]*
 
 > <sup>[1](/bible/zechariah/3#v1)</sup> And he shewed me Joshua the high priest standing before the angel of the Lord, and Satan standing at his right hand to resist him.
 
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - So what I'm showing you is that even Joshua the high priest had Satan standing at his right hand. So never think Satan can't get in your head. You just got to catch it before it gets worse and worse.
 
 
-**[Luke 22:31-32](/bible/luke/22#v31)**  *[[39:16](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2356s)]*
+**[Luke 22:31-32](/bible/luke/22#v31)**  *[[39:30](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2370s)]*
 
 > <sup>[31](/bible/luke/22#v31)</sup> And the Lord said, Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat:
 
@@ -265,7 +265,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - Peter was the head disciple, head apostle, but he wasn't converted yet at this time. He thought he was, but no, he wasn't.
 
 
-**[Matthew 16:22-23](/bible/matthew/16#v22)**  *[[40:59](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2459s)]*
+**[Matthew 16:22-23](/bible/matthew/16#v22)**  *[[42:14](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2534s)]*
 
 > <sup>[22](/bible/matthew/16#v22)</sup> Then Peter took him, and began to rebuke him, saying, Be it far from thee, Lord: this shall not be unto thee.
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - for thou savourest: What you're thinking is man's thoughts.
 
 
-**[John 18:10-11](/bible/john/18#v10)**  *[[43:18](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2598s)]*
+**[John 18:10-11](/bible/john/18#v10)**  *[[43:39](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2619s)]*
 
 > <sup>[10](/bible/john/18#v10)</sup> Then Simon Peter having a sword drew it, and smote the high priest’s servant, and cut off his right ear. The servant’s name was Malchus.
 >
@@ -287,9 +287,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - the cup which: Christ had to correct him again. I am destined to be a sacrifice for the nation of Israel. Peter, what don't you understand? You got the devil on you. Stop it. So sometimes it may appear that we're doing something good, but it's against the Lord.
 
 
-*[[44:52](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2692s)]* Now let's talk about one of the most famous guys that Satan entered into, Judas Iscariot. We had a lot of Judas Iscariots back in 2018. They have not stopped this gospel at all.
+*[[45:06](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2706s)]* Now let's talk about one of the most famous guys that Satan entered into, Judas Iscariot. We had a lot of Judas Iscariots back in 2018. They have not stopped this gospel at all.
 
-**[Luke 22:3-5](/bible/luke/22#v3)**  *[[45:41](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2741s)]*
+**[Luke 22:3-5](/bible/luke/22#v3)**  *[[45:50](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2750s)]*
 
 > <sup>[3](/bible/luke/22#v3)</sup> Then entered Satan into Judas surnamed Iscariot, being of the number of the twelve.
 
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - And they were: See that covetousness for money? Some of y'all got that spirit on.
 
 
-**[1 Timothy 6:9-10](/bible/1-timothy/6#v9)**  *[[47:16](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2836s)]*
+**[1 Timothy 6:9-10](/bible/1-timothy/6#v9)**  *[[47:34](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2854s)]*
 
 > <sup>[9](/bible/1-timothy/6#v9)</sup> But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition.
 
@@ -317,21 +317,21 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and pierced themselves: Now that describes Judas Iscariot, but Paul is talking about all of us have that potential.
 
 
-**[1 Timothy 6:6](/bible/1-timothy/6#v6)**  *[[49:38](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=2978s)]*
+**[1 Timothy 6:6](/bible/1-timothy/6#v6)**  *[[50:19](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3019s)]*
 
 > <sup>[6](/bible/1-timothy/6#v6)</sup> But godliness with contentment is great gain.
 
 - But godliness with: Ain't nobody saying you cannot improve your situation. Be content with where you're at, and you can improve your situation, but if you decide I'm going to lie, steal, betray, murder, you're not content.
 
 
-**[Luke 22:6](/bible/luke/22#v6)**  *[[51:22](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3082s)]*
+**[Luke 22:6](/bible/luke/22#v6)**  *[[51:36](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3096s)]*
 
 > <sup>[6](/bible/luke/22#v6)</sup> And he promised, and sought opportunity to betray him unto them in the absence of the multitude.
 
 - and sought opportunity: So when money is your god, there's nothing you won't do. You betray mothers, fathers, sisters, brothers, cuz money is your god. We see it here with Judas. Paul expounds on it in the book of Timothy. We've seen it here in IUIC.
 
 
-**[Mark 14:21](/bible/mark/14#v21)**  *[[52:08](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3128s)]*
+**[Mark 14:21](/bible/mark/14#v21)**  *[[52:27](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3147s)]*
 
 > <sup>[21](/bible/mark/14#v21)</sup> The Son of man indeed goeth, as it is written of him: but woe to that man by whom the Son of man is betrayed! good were it for that man if he had never been born.
 
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and that he: To offend one of these that believe on him means what? You are betraying them. You're putting a stumbling block of sin in their way, trying to cause them to fall. Christ said it be better if you drop dead and die. That's the Son of God. They don't read that in church.
 
 
-**[Matthew 25:31-32](/bible/matthew/25#v31)**  *[[56:48](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3408s)]*
+**[Matthew 25:31-32](/bible/matthew/25#v31)**  *[[57:21](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3441s)]*
 
 > <sup>[31](/bible/matthew/25#v31)</sup> When the Son of man shall come in his glory, and all the holy angels with him, then shall he sit upon the throne of his glory:
 >
@@ -367,28 +367,28 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - And before him: When it says all nations, let me help y'all out there. It's talking about Israelites coming out of all nations. Can I prove that?
 
 
-**[Ezekiel 34:2](/bible/ezekiel/34#v2)**  *[[57:33](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3453s)]*
+**[Ezekiel 34:2](/bible/ezekiel/34#v2)**  *[[58:22](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3502s)]*
 
 > <sup>[2](/bible/ezekiel/34#v2)</sup> Son of man, prophesy against the shepherds of Israel, prophesy, and say unto them, Thus saith the Lord God unto the shepherds; Woe be to the shepherds of Israel that do feed themselves! should not the shepherds feed the flocks?
 
 - Woe be to: So it's talking about the Israelites now, the shepherds of Israel, the leaders.
 
 
-**[Ezekiel 34:17](/bible/ezekiel/34#v17)**  *[[58:20](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3500s)]*
+**[Ezekiel 34:17](/bible/ezekiel/34#v17)**  *[[58:40](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3520s)]*
 
 > <sup>[17](/bible/ezekiel/34#v17)</sup> And as for you, O my flock, thus saith the Lord God; Behold, I judge between cattle and cattle, between the rams and the he goats.
 
 - Behold, I judge: So that's what it's talking about. That is the precept.
 
 
-**[Matthew 25:33](/bible/matthew/25#v33)**  *[[59:48](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3588s)]*
+**[Matthew 25:33](/bible/matthew/25#v33)**  *[[59:45](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3585s)]*
 
 > <sup>[33](/bible/matthew/25#v33)</sup> And he shall set the sheep on his right hand, but the goats on the left.
 
 - And he shall: So the sheep and the goats is what we just read in Ezekiel the 34th chapter, talking about the Israelites. There's sheep among us, there's goats among us.
 
 
-**[Matthew 25:37-40](/bible/matthew/25#v37)**  *[[59:48](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3588s)]*
+**[Matthew 25:37-40](/bible/matthew/25#v37)**  *[[1:00:19](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3619s)]*
 
 > <sup>[37](/bible/matthew/25#v37)</sup> Then shall the righteous answer him, saying, Lord, when saw we thee an hungred, and fed thee? or thirsty, and gave thee drink?
 
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - ye have done: When you did it to the least of these my brethren, you've done that to me.
 
 
-**[Matthew 25:45-46](/bible/matthew/25#v45)**  *[[1:01:20](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3680s)]*
+**[Matthew 25:45-46](/bible/matthew/25#v45)**  *[[1:01:53](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3713s)]*
 
 > <sup>[45](/bible/matthew/25#v45)</sup> Then shall he answer them, saying, Verily I say unto you, Inasmuch as ye did it not to one of the least of these, ye did it not to me.
 >
@@ -414,14 +414,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - but the righteous: That's why I always say, the way we deal with one another is how we deal with the Lord. So when I say an attack on the King's men is an attack on the King, that's what this is saying. You can't do evil to the little ones that believe on him and think, I didn't do that to the Lord, I did it to you. No, no, you did it to the Lord.
 
 
-**[John 16:1-2](/bible/john/16#v1)**  *[[1:02:46](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3766s)]*
+**[John 16:1-2](/bible/john/16#v1)**  *[[1:02:49](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3769s)]*
 
 > <sup>[1](/bible/john/16#v1)</sup> These things have I spoken unto you, that ye should not be offended.
 >
 > <sup>[2](/bible/john/16#v2)</sup> They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.
 
 
-**[Matthew 4:3-4](/bible/matthew/4#v3)**  *[[1:04:16](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3856s)]*
+**[Matthew 4:3-4](/bible/matthew/4#v3)**  *[[1:04:52](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3892s)]*
 
 > <sup>[3](/bible/matthew/4#v3)</sup> And when the tempter came to him, he said, If thou be the Son of God, command that these stones be made bread.
 >
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - Man shall not: So he didn't give in to Satan's temptation. He came with the scriptures. He's showing us how to war, when those lusts come on us, when those temptations come on us.
 
 
-**[Matthew 4:10-11](/bible/matthew/4#v10)**  *[[1:06:26](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3986s)]*
+**[Matthew 4:10-11](/bible/matthew/4#v10)**  *[[1:06:29](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3989s)]*
 
 > <sup>[10](/bible/matthew/4#v10)</sup> Then saith Jesus unto him, Get thee hence, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve.
 >
@@ -439,7 +439,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - Then the devil: So the devil left, and another scripture says Satan left for a season. Don't think that was the only time Christ was tempted. Satan leaves and returns. You might overcome today, but he may come back next week and revisit you.
 
 
-**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:06:26](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=3986s)]*
+**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:07:13](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4033s)]*
 
 > <sup>[15](/bible/hebrews/4#v15)</sup> For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.
 
@@ -448,9 +448,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - yet without sin: He was tempted in every way you can imagine. Every way.
 
 
-*[[1:08:04](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4084s)]* Satan enters in through our lust. Satan enters in through our temptations, our thoughts, the demons we struggle with. Christ tells you how many demons the average person has on them.
+*[[1:08:34](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4114s)]* Satan enters in through our lust. Satan enters in through our temptations, our thoughts, the demons we struggle with. Christ tells you how many demons the average person has on them.
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:09:10](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4150s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:09:29](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4169s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -469,7 +469,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - All these evil: 13 demons we struggle with. That's average. Average, typical man, woman got 13 demons to battle with. Some are stronger than others.
 
 
-**[Romans 1:25-26](/bible/romans/1#v25)**  *[[1:11:13](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4273s)]*
+**[Romans 1:25-26](/bible/romans/1#v25)**  *[[1:11:19](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4279s)]*
 
 > <sup>[25](/bible/romans/1#v25)</sup> Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.
 
@@ -480,7 +480,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - for even their: So women change the natural use of being with a man, having a baby, into that which is against nature. About lesbians.
 
 
-**[Romans 1:29-32](/bible/romans/1#v29)**  *[[1:12:43](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4363s)]*
+**[Romans 1:29-32](/bible/romans/1#v29)**  *[[1:12:54](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4374s)]*
 
 > <sup>[29](/bible/romans/1#v29)</sup> Being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, murder, debate, deceit, malignity; whisperers,
 
@@ -495,7 +495,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - not only do: 23 demons. If you're battling the homosexual lifestyle, you got 23 to battle with. That sodomite spirit deals with more demonic activity.
 
 
-**[James 1:13-15](/bible/james/1#v13)**  *[[1:14:30](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4470s)]*
+**[James 1:13-15](/bible/james/1#v13)**  *[[1:15:12](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4512s)]*
 
 > <sup>[13](/bible/james/1#v13)</sup> Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:
 
@@ -510,7 +510,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - Then when lust: That's why the scripture says, for the wages of sin is death. You can work for righteousness, for the kingdom, or you can work for death, cuz once that lust conceives, you give in, now that lust comes sin, and that sin leads to death. That's what happens, and it's happened time and time again.
 
 
-**[Job 24:15](/bible/job/24#v15)**  *[[1:23:01](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=4981s)]*
+**[Job 24:15](/bible/job/24#v15)**  *[[1:23:45](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5025s)]*
 
 > <sup>[15](/bible/job/24#v15)</sup> The eye also of the adulterer waiteth for the twilight, saying, No eye shall see me: and disguiseth his face.
 
@@ -519,7 +519,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and disguiseth his: Hey, you put on your hat, you put on your shades. Adultery, fornication is planned. It takes a lot of work, a lot of effort. It just don't happen with the snap of a finger.
 
 
-**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:25:21](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5121s)]*
+**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:26:13](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5173s)]*
 
 > <sup>[12](/bible/1-corinthians/10#v12)</sup> Wherefore let him that thinketh he standeth take heed lest he fall.
 
@@ -534,7 +534,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - but will with: So the way to escape, that's why we say study, pray, apply. The Lord always makes a way for you to escape. Always. That's why we're all here together.
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:30:48](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5448s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:30:51](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5451s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -545,7 +545,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and the wandering: The wandering of sexual sins doth undermine the simple.
 
 
-**[Wisdom of Solomon 9:15](/bible/wisdom-of-solomon/9#v15)**  *[[1:32:26](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5546s)]*
+**[Wisdom of Solomon 9:15](/bible/wisdom-of-solomon/9#v15)**  *[[1:32:51](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5571s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/9#v15)</sup> For the corruptible body presseth down the soul, and the earthy tabernacle weigheth down the mind that museth upon many things.
 
@@ -554,7 +554,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and the earthy: This earthly tabernacle weighs down the mind. This flesh that we're in, it weighs us down. It helps cause us to sin. It puts us in a sin state. That's why the Lord said he's going to change our stony heart to flesh. He has to change us.
 
 
-**[Romans 7:19-20](/bible/romans/7#v19)**  *[[1:34:08](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5648s)]*
+**[Romans 7:19-20](/bible/romans/7#v19)**  *[[1:34:30](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5670s)]*
 
 > <sup>[19](/bible/romans/7#v19)</sup> For the good that I would I do not: but the evil which I would not, that I do.
 
@@ -567,14 +567,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - it is no: It's the demons within me. I got Satan on me. 13 demons the average person, some of you got 23.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:34:52](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5692s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:35:30](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5730s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
 - your adversary the: Satan's always looking to see who he may devour.
 
 
-**[Jude 1:19](/bible/jude/1#v19)**  *[[1:35:49](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5749s)]*
+**[Jude 1:19](/bible/jude/1#v19)**  *[[1:36:13](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5773s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -583,7 +583,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - sensual, having not: So that's you, brother, or you, sister, that got that emotional spirit, and you, I'mma separate from them, I'mma do my own, I'mma be by myself. Satan going get you. He's going to enter in through one of those 13 doors in your head.
 
 
-**[Jude 1:12](/bible/jude/1#v12)**  *[[1:38:10](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5890s)]*
+**[Jude 1:12](/bible/jude/1#v12)**  *[[1:39:01](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=5941s)]*
 
 > <sup>[12](/bible/jude/1#v12)</sup> These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;
 
@@ -602,9 +602,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 
 *[[1:42:03](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=6123s)]* **In The News: The video of a sister's RV on fire at the Feast of Tabernacles** — So this is the sister's RV that's on fire. She had ton of clothes to sell to the people. She registered for Jersey, for the Tri-State. She figured she could get paid in Alabama.
 
-*[[2:04:15](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7455s)]* These brothers from other camps, they have spirits on, they have demons on them. Now you want to bring them in here with us? We're teaching the commandments so that you can purge the demon, but some demons can't be purged. If you have an unbelieving spirit, you need white man therapy. We're going to have to have you stay home, watch online.
+*[[2:04:59](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7499s)]* These brothers from other camps, they have spirits on, they have demons on them. Now you want to bring them in here with us? We're teaching the commandments so that you can purge the demon, but some demons can't be purged. If you have an unbelieving spirit, you need white man therapy. We're going to have to have you stay home, watch online.
 
-**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[2:08:59](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7739s)]*
+**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[2:09:49](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7789s)]*
 
 > <sup>[28](/bible/ephesians/4#v28)</sup> Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth.
 
@@ -615,16 +615,16 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - that he may: Because there may be brothers and sisters that come behind you that need, and you'll be able now to assist them, to help them. That's our job.
 
 
-*[[2:09:54](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7794s)]* Now, how to overcome. Well, the first thing to overcome these 13 or 23 demons that we have is, let's go back to First Corinthians 10:12.
+*[[2:10:18](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7818s)]* Now, how to overcome. Well, the first thing to overcome these 13 or 23 demons that we have is, let's go back to First Corinthians 10:12.
 
-**[1 Corinthians 10:12](/bible/1-corinthians/10#v12)**  *[[2:09:54](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7794s)]*
+**[1 Corinthians 10:12](/bible/1-corinthians/10#v12)**  *[[2:10:35](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7835s)]*
 
 > <sup>[12](/bible/1-corinthians/10#v12)</sup> Wherefore let him that thinketh he standeth take heed lest he fall.
 
 - take heed lest: Take heed unto yourselves, cuz you be saying, I'm good, I keep the commandments, I'm all right in the name of the Lord. Take heed lest he fall, cuz Satan can enter in any way, the place you least expected.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:10:40](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7840s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:11:54](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7914s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -635,7 +635,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - prove your own: What does that mean? Prove yourself that you believe this truth by keeping the commandments.
 
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[2:12:15](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7935s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[2:12:51](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=7971s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
@@ -646,35 +646,35 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - We got these demons on us. We got to fight our way through it. If you always looking for the easy way out, you will never grow into your true character, who you truly are in your spirit.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:17:36](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8256s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:18:08](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8288s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - Examine yourselves, whether: So you brothers and sisters, you got to sit down and take stock of yourself. Which ones am I dealing with? Write it down. Get scriptures that associate with those particular struggles, and meditate and pray and fast.
 
 
-**[Mark 9:29](/bible/mark/9#v29)**  *[[2:18:20](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8300s)]*
+**[Mark 9:29](/bible/mark/9#v29)**  *[[2:18:55](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8335s)]*
 
 > <sup>[29](/bible/mark/9#v29)</sup> And he said unto them, This kind can come forth by nothing, but by prayer and fasting.
 
 - This kind can: So Christ says some demons can only come out by prayer and fasting. Some are stronger than others. So that's why we, how many times we fast now? Twice a month. Is this voluntary? You ain't got to do it if you don't want to do it. It's to help you though.
 
 
-**[Psalms 55:17](/bible/psalms/55#v17)**  *[[2:22:40](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8560s)]*
+**[Psalms 55:17](/bible/psalms/55#v17)**  *[[2:23:09](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8589s)]*
 
 > <sup>[17](/bible/psalms/55#v17)</sup> Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.
 
 - Evening, and morning: So that right there, evening, morning, and at noon.
 
 
-**[Matthew 6:7](/bible/matthew/6#v7)**  *[[2:25:46](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8746s)]*
+**[Matthew 6:7](/bible/matthew/6#v7)**  *[[2:26:04](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8764s)]*
 
 > <sup>[7](/bible/matthew/6#v7)</sup> But when ye pray, use not vain repetitions, as the heathen do: for they think that they shall be heard for their much speaking.
 
 - use not vain: I remember at old school we used to pray vain repetition. We used to have the Four Corners prayer. It was the same prayer. We did that every Sabbath. That's vain repetition, like the Lord wouldn't hear.
 
 
-**[Matthew 6:9-13](/bible/matthew/6#v9)**  *[[2:26:30](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8790s)]*
+**[Matthew 6:9-13](/bible/matthew/6#v9)**  *[[2:26:58](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8818s)]*
 
 > <sup>[9](/bible/matthew/6#v9)</sup> After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.
 
@@ -697,14 +697,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - And lead us: Why? Because Satan's going to come through one of those doors, those 13 or 23 doors.
 
 
-**[Matthew 6:18](/bible/matthew/6#v18)**  *[[2:28:05](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8885s)]*
+**[Matthew 6:18](/bible/matthew/6#v18)**  *[[2:28:13](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8893s)]*
 
 > <sup>[18](/bible/matthew/6#v18)</sup> That thou appear not unto men to fast, but unto thy Father which is in secret: and thy Father, which seeth in secret, shall reward thee openly.
 
 - and thy Father: So Christ instructed us on prayer and fasting, which goes right back to what we read earlier in Mark 9:29.
 
 
-**[Isaiah 26:3](/bible/isaiah/26#v3)**  *[[2:28:55](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8935s)]*
+**[Isaiah 26:3](/bible/isaiah/26#v3)**  *[[2:29:04](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=8944s)]*
 
 > <sup>[3](/bible/isaiah/26#v3)</sup> Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.
 
@@ -713,16 +713,16 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - So our mind, and that takes time. Our mind goes everywhere. But to stay focused takes practice and patience. That's why Christ said about Peter, when you're converted, strengthen your brethren. It takes time. It takes years.
 
 
-**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[2:30:32](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9032s)]*
+**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[2:31:11](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9071s)]*
 
 > <sup>[7](/bible/2-timothy/1#v7)</sup> For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.
 
 - and of a: God didn't make us crazy. Like I said, the Bible helps those with faith. If you have very little faith or no faith, the words of the Bible ain't going to help you, because you don't believe.
 
 
-*[[2:35:10](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9310s)]* If you need white man's therapy, go get it. We'll pray with you, we'll fast with you, but sometimes you brothers, you don't really believe, and we wasting our time with you. So if you decide to disobey, you'll be overcome by satanic sin.
+*[[2:35:34](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9334s)]* If you need white man's therapy, go get it. We'll pray with you, we'll fast with you, but sometimes you brothers, you don't really believe, and we wasting our time with you. So if you decide to disobey, you'll be overcome by satanic sin.
 
-**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[2:35:56](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9356s)]*
+**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[2:36:28](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9388s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -743,7 +743,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and taketh with: Now remember, you already had 13. Now that one leaves, comes back and says, you know what, Christ ain't in here, let me get seven more and come back. That's what happens.
 
 
-**[2 Esdras 16:76-78](/bible/2-esdras/16#v76)**  *[[2:39:34](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9574s)]*
+**[2 Esdras 16:76-78](/bible/2-esdras/16#v76)**  *[[2:39:44](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9584s)]*
 
 > <sup>[76](/bible/2-esdras/16#v76)</sup> And the guide of them who keep my commandments and precepts, saith the Lord God: let not your sins weigh you down, and let not your iniquities lift up themselves.
 
@@ -769,7 +769,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - whereunto also they: Some people were appointed to stumble in the scriptures, to never understand.
 
 
-**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[2:41:41](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9701s)]*
+**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[2:42:19](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9739s)]*
 
 > <sup>[20](/bible/2-peter/2#v20)</sup> For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
 
@@ -782,14 +782,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - to turn from: You turned from the holy commandment. Don't play with Satan. He's an age-old demon.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:43:49](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9829s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:44:40](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9880s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 - here are they: Now the final analysis of all that we went over today, how to overcome, by keeping the commandments. These the keys to overcoming.
 
 
-**[Revelation 22:14](/bible/revelation/22#v14)**  *[[2:44:38](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9878s)]*
+**[Revelation 22:14](/bible/revelation/22#v14)**  *[[2:44:56](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9896s)]*
 
 > <sup>[14](/bible/revelation/22#v14)</sup> Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.
 
@@ -798,7 +798,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - that they may: I want rights to the tree of life, and I want to enter New Jerusalem.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[2:45:24](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9924s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[2:46:05](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=9965s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -809,7 +809,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - that ye may: You know how you prove that this Bible is true? When people watch you, they're gonna say, yo, he changed. He just changed his whole life.
 
 
-**[2 Esdras 14:34](/bible/2-esdras/14#v34)**  *[[2:47:52](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10072s)]*
+**[2 Esdras 14:34](/bible/2-esdras/14#v34)**  *[[2:48:11](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10091s)]*
 
 > <sup>[34](/bible/2-esdras/14#v34)</sup> Therefore if so be that ye will subdue your own understanding, and reform your hearts, ye shall be kept alive, and after death ye shall obtain mercy.
 
@@ -820,14 +820,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - ye shall be: That means you're gonna get eternal life.
 
 
-**[Ephesians 4:23](/bible/ephesians/4#v23)**  *[[2:48:45](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10125s)]*
+**[Ephesians 4:23](/bible/ephesians/4#v23)**  *[[2:48:56](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10136s)]*
 
 > <sup>[23](/bible/ephesians/4#v23)</sup> And be renewed in the spirit of your mind;
 
 - And be renewed: It takes time. It takes years. It takes study, prayer and application.
 
 
-**[1 John 5:4-5](/bible/1-john/5#v4)**  *[[2:48:45](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10125s)]*
+**[1 John 5:4-5](/bible/1-john/5#v4)**  *[[2:49:20](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10160s)]*
 
 > <sup>[4](/bible/1-john/5#v4)</sup> For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.
 
@@ -838,21 +838,21 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - but he that: That's the only way you can overcome, brother. Whatever you struggling with, you must believe that Christ is the Son of God.
 
 
-**[Revelation 2:7](/bible/revelation/2#v7)**  *[[2:49:32](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10172s)]*
+**[Revelation 2:7](/bible/revelation/2#v7)**  *[[2:50:12](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10212s)]*
 
 > <sup>[7](/bible/revelation/2#v7)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the tree of life, which is in the midst of the paradise of God.
 
 - To him that: There's a benefit to overcoming. There's a benefit to transforming the way you think.
 
 
-**[Revelation 2:11](/bible/revelation/2#v11)**  *[[2:50:15](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10215s)]*
+**[Revelation 2:11](/bible/revelation/2#v11)**  *[[2:50:12](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10212s)]*
 
 > <sup>[11](/bible/revelation/2#v11)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches; He that overcometh shall not be hurt of the second death.
 
 - what the Spirit: The churches are the churches of the Israelites, the assemblies of Israel.
 
 
-**[Revelation 2:17](/bible/revelation/2#v17)**  *[[2:50:54](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10254s)]*
+**[Revelation 2:17](/bible/revelation/2#v17)**  *[[2:50:40](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10240s)]*
 
 > <sup>[17](/bible/revelation/2#v17)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the hidden manna, and will give him a white stone, and in the stone a new name written, which no man knoweth saving he that receiveth it.
 
@@ -868,21 +868,21 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and have not: So the works of the Lord is his commandments, his laws, his covenants.
 
 
-**[Revelation 2:26](/bible/revelation/2#v26)**  *[[2:52:28](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10348s)]*
+**[Revelation 2:26](/bible/revelation/2#v26)**  *[[2:52:07](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10327s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
 - And he that: Unto the end, meaning until you die or the Lord return, whichever one come first.
 
 
-**[Revelation 3:5](/bible/revelation/3#v5)**  *[[2:53:12](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10392s)]*
+**[Revelation 3:5](/bible/revelation/3#v5)**  *[[2:53:19](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10399s)]*
 
 > <sup>[5](/bible/revelation/3#v5)</sup> He that overcometh, the same shall be clothed in white raiment; and I will not blot out his name out of the book of life, but I will confess his name before my Father, and before his angels.
 
 - He that overcometh: We must overcome the demons we have within.
 
 
-**[Revelation 3:12](/bible/revelation/3#v12)**  *[[2:53:12](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10392s)]*
+**[Revelation 3:12](/bible/revelation/3#v12)**  *[[2:53:42](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10422s)]*
 
 > <sup>[12](/bible/revelation/3#v12)</sup> Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.
 
@@ -891,28 +891,28 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 - and he shall: You ain't going to go out into captivity no more.
 
 
-**[Revelation 3:21](/bible/revelation/3#v21)**  *[[2:53:57](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10437s)]*
+**[Revelation 3:21](/bible/revelation/3#v21)**  *[[2:54:27](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10467s)]*
 
 > <sup>[21](/bible/revelation/3#v21)</sup> To him that overcometh will I grant to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne.
 
 - To him that: That's some heavy stuff right there. Remember, the mother asked Christ, can one son sit on your right hand and one sit on your left? He said, that's not for me to give. That's the Father. He gives that.
 
 
-**[1 Maccabees 2:61](/bible/1-maccabees/2#v61)**  *[[2:54:41](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10481s)]*
+**[1 Maccabees 2:61](/bible/1-maccabees/2#v61)**  *[[2:55:08](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10508s)]*
 
 > <sup>[61](/bible/1-maccabees/2#v61)</sup> And thus consider ye throughout all ages, that none that put their trust in him shall be overcome.
 
 - none that put: You brothers and sisters must believe that there's nobody in ages whoever put their trust in the Lord and was overcome.
 
 
-**[2 Esdras 6:28](/bible/2-esdras/6#v28)**  *[[2:55:33](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10533s)]*
+**[2 Esdras 6:28](/bible/2-esdras/6#v28)**  *[[2:55:37](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10537s)]*
 
 > <sup>[28](/bible/2-esdras/6#v28)</sup> As for faith, it shall flourish, corruption shall be overcome, and the truth, which hath been so long without fruit, shall be declared.
 
 - corruption shall be: Corruption is destined to be overcome.
 
 
-**[Deuteronomy 23:13](/bible/deuteronomy/23#v13)**  *[[2:58:17](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10697s)]*
+**[Deuteronomy 23:13](/bible/deuteronomy/23#v13)**  *[[2:55:37](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10537s)]*
 
 > <sup>[13](/bible/deuteronomy/23#v13)</sup> And thou shalt have a paddle upon thy weapon; and it shall be, when thou wilt ease thyself abroad, thou shalt dig therewith, and shalt turn back and cover that which cometh from thee:
 
@@ -921,7 +921,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "endurance", "prayer", "satan", "sex
 
 ## In Closing
 
-*[[2:55:33](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10533s)]* All right, brothers, so with that, who's the king? All praises. With that we say shalom.
+*[[2:55:54](https://www.youtube.com/watch?v=Aiok9-6FrT0&t=10554s)]* All right, brothers, so with that, who's the king? All praises. With that we say shalom.
 
 ---
 

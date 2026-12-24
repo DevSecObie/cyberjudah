@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 
 ## Introduction
 
-*[[23:16](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=1396s)]* Shalom. How you all doing? Most High Christ bless Israel. How you all doing? Hope everybody doing fine. I hope everybody's having a blessed week thus far. I hope you all are enduring this truth. Never give up, okay? Never give in, brothers. Never give up. The topic I'm gonna go over today is what is a strong black woman. What is a strong black woman: I'm gonna touch on that today. Now, how I want to start off the class, I want to touch on forgiveness.
+*[[24:12](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=1452s)]* Shalom. How you all doing? Most High Christ bless Israel. How you all doing? Hope everybody doing fine. I hope everybody's having a blessed week thus far. I hope you all are enduring this truth. Never give up, okay? Never give in, brothers. Never give up. The topic I'm gonna go over today is what is a strong black woman. What is a strong black woman: I'm gonna touch on that today. Now, how I want to start off the class, I want to touch on forgiveness.
 
 ## Scriptures Opened
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[24:33](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=1473s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[25:34](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=1534s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 >
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - but thou shalt love thy neighbour as thyself: So when it says thou shall love thy neighbor as thyself, first and foremost your neighbor is who? Is the children of your people. Your neighbor also refer to your spouse. That's who your neighbor is. Your neighbor is first in your house, is that with your spouse.
 
 
-**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[30:15](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=1815s)]*
+**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[30:41](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=1841s)]*
 
 > <sup>[8](/bible/1-peter/3#v8)</sup> Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous:
 
@@ -49,9 +49,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - You are here and you are just taking up people time, space and energy. And when things go bad, you know what they do? They blame leadership. "They didn't help me enough." Oh listen man, we give you all the scriptures and it's up to you all to fix your problems. Who the shoes fit, let them wear it.
 
 
-*[[33:50](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2030s)]* There's two sides to being a strong black woman. None of the sisters put their hand up. They say this negro trying to trap me up. "You ain't gonna get me today. Hey Deac, trying to trap me up." There is a scriptural strong black woman, there is a woman in the scriptures, and there is a worldly or Americanized strong black woman. When I say let me see the hands of all of the strong black women, I do not mean the worldly strong black woman. I mean the spiritual, the godly strong black woman.
+*[[33:58](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2038s)]* There's two sides to being a strong black woman. None of the sisters put their hand up. They say this negro trying to trap me up. "You ain't gonna get me today. Hey Deac, trying to trap me up." There is a scriptural strong black woman, there is a woman in the scriptures, and there is a worldly or Americanized strong black woman. When I say let me see the hands of all of the strong black women, I do not mean the worldly strong black woman. I mean the spiritual, the godly strong black woman.
 
-**[Psalms 82:4-5](/bible/psalms/82#v4)**  *[[34:44](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2084s)]*
+**[Psalms 82:4-5](/bible/psalms/82#v4)**  *[[35:35](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2135s)]*
 
 > <sup>[4](/bible/psalms/82#v4)</sup> Deliver the poor and needy: rid them out of the hand of the wicked.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - all the foundations of the earth are out of course: Everything is going in the wrong direction that is supposed to be going, the foundation, how God set things up. Who have did this evil on the earth? The fourth beast, which is the so-called Caucasian race. They have changed up everything that God has set up. When we read Daniel, it says that they shall change times and laws. They have changed God laws. They have changed up the foundations of this earth.
 
 
-**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[39:17](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2357s)]*
+**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[39:32](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2372s)]*
 
 > <sup>[2](/bible/isaiah/60#v2)</sup> For, behold, the darkness shall cover the earth, and gross darkness the people: but the Lord shall arise upon thee, and his glory shall be seen upon thee.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - and gross darkness the people: Gross darkness meaning more darkness have covered the people. The people is the children of Israel. More darkness is upon our people. We are the ones that's calling our females and hoes. We are the only people live like that. We are the only people make music to degrade each other and to degrade ourselves. And the reason why is because society have programmed them to think that way.
 
 
-**[Isaiah 29:14-16](/bible/isaiah/29#v14)**  *[[42:44](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2564s)]*
+**[Isaiah 29:14-16](/bible/isaiah/29#v14)**  *[[42:56](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2576s)]*
 
 > <sup>[14](/bible/isaiah/29#v14)</sup> Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - shall be esteemed as the potter's clay: God saying I'm going to fix it, all that evil, all that things you turn upside down on the earth. You have woman ruling men, you have homosexuals, lesbianism. You change everything on earth. You put yourself up as God and savior on the earth. Meaning I'm going to turn it back the way how it's supposed to be. So when we're reading the verse above, when he said he's going to do that marvelous thing on the earth, it's talking about him changing back our minds. You sisters, stop being rebellious, stop being stubborn, stop being argumentative, stop being independent or having that spirit where I don't need a man.
 
 
-*[[49:18](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=2958s)]* Those same sisters that get offended every time we say certain things, because it's that feminist spirit, and you fighting that independent spirit, but you don't want the man to tell you what to do, fighting against the word of God. If any of you all fall into this category, just fix it. All you sisters was brainwashed to think that you don't need a man, you could do it on your own. The white man taught you that, him and his woman. He sent the she devil in to deceive you in the 60s and 70s. But you black woman, don't be following the she devil.
+*[[50:02](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3002s)]* Those same sisters that get offended every time we say certain things, because it's that feminist spirit, and you fighting that independent spirit, but you don't want the man to tell you what to do, fighting against the word of God. If any of you all fall into this category, just fix it. All you sisters was brainwashed to think that you don't need a man, you could do it on your own. The white man taught you that, him and his woman. He sent the she devil in to deceive you in the 60s and 70s. But you black woman, don't be following the she devil.
 
 **[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[51:00](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3060s)]*
 
@@ -109,13 +109,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - A woman shall compass a man: Woman is compassing men. What is this going into? This is going into feminism. This is going into woman empowerment.
 
 
-*[[53:40](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3220s)]* **In The News: The opening of Xena the Warrior Princess: "A land in turmoil cried out for a hero. She was Xena, a mighty princess"** — That ain't real, okay sisters. None of that stuff is real. There's no woman flipping in the air, swinging swords, killing people. None of that is real, sisters. This is woman empowerment. I bet a lot of you sisters said I want to be Xena, the warrior princess. That's not real. You all are built different from us. Our muscles is different. You all are feminine.
+*[[52:35](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3155s)]* **In The News: The opening of Xena the Warrior Princess: "A land in turmoil cried out for a hero. She was Xena, a mighty princess"** — That ain't real, okay sisters. None of that stuff is real. There's no woman flipping in the air, swinging swords, killing people. None of that is real, sisters. This is woman empowerment. I bet a lot of you sisters said I want to be Xena, the warrior princess. That's not real. You all are built different from us. Our muscles is different. You all are feminine.
 
-*[[58:14](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3494s)]* Men and women is not equal. They are not equal in strength. When we went to war, did we take our woman with us? We never took our woman to war. We protect our woman. That's what we do.
+*[[59:30](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3570s)]* Men and women is not equal. They are not equal in strength. When we went to war, did we take our woman with us? We never took our woman to war. We protect our woman. That's what we do.
 
 *[[1:01:10](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3670s)]* **In The News: A street video of a woman following a man and fighting him** — You see the dude walking away. She keeps following him. She thinks she a man. She thinks she could fight him. You see he can hurt her. You see, restraining himself. Brothers, never put your hand on a woman, man. So my point is this: in society a lot of young girls and a lot of you sisters, you all think that you're all equal to men from the shows you all watch, and they make you want to fight men. A lot of you all know you all used to be fighting your husband like that.
 
-**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:04:14](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3854s)]*
+**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:05:00](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=3900s)]*
 
 > <sup>[22](/bible/jeremiah/31#v22)</sup> How long wilt thou go about, O thou backsliding daughter? for the Lord hath created a new thing in the earth, A woman shall compass a man.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - And as I said, when I say rule, I do not mean abuse her. It's talking about guiding you and instructing you in righteousness, your husband guiding and leading you, telling you what to do and so forth, teaching you stuff. It's not talking about him abusing you and beating you.
 
 
-**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[1:06:45](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4005s)]*
+**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[1:07:23](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4043s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -139,9 +139,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - They have taken crafty counsel against thy people: God people is us, the Israelites. The crafty counsel is, as I'm dealing in the term of strong black woman, they have lied to our sisters and tell them that they don't need a man, that they are strong black woman. That's a crafty counsel that was set up to destroy the black household, to destroy the Israelite families, to destroy our families, to destroy us as a people. And some of you sisters fall right into that crafty counsel, and some of you all even bring that crafty counsel to the truth.
 
 
-*[[1:09:25](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4165s)]* Some people say, oh, the Willie Lynch letter was made up. But my point is, did the things that Willie Lynch write about, did they do it? Yes, they did it. So whether it was made up or not, there is a cause of them doing this in slavery to us. The white man, he understand the role you play. That's why he always targets you. Who he came for in the garden? Did he came for Adam? Satan didn't come for Adam. Satan came to the woman. So even till today the so-called white man, he understand to destroy the Israelite with crafty counsel, I gotta go through the woman.
+*[[1:10:15](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4215s)]* Some people say, oh, the Willie Lynch letter was made up. But my point is, did the things that Willie Lynch write about, did they do it? Yes, they did it. So whether it was made up or not, there is a cause of them doing this in slavery to us. The white man, he understand the role you play. That's why he always targets you. Who he came for in the garden? Did he came for Adam? Satan didn't come for Adam. Satan came to the woman. So even till today the so-called white man, he understand to destroy the Israelite with crafty counsel, I gotta go through the woman.
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:11:20](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4280s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:11:43](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4303s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - so your minds should be corrupted from the simplicity that is in Christ: So we shouldn't be corrupted by the simplicity that's in Christ.
 
 
-**[1 Timothy 2:14](/bible/1-timothy/2#v14)**  *[[1:12:23](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4343s)]*
+**[1 Timothy 2:14](/bible/1-timothy/2#v14)**  *[[1:12:58](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4378s)]*
 
 > <sup>[14](/bible/1-timothy/2#v14)</sup> And Adam was not deceived, but the woman being deceived was in the transgression.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 
 <div class="reading">
 
-Reading from The Willie Lynch letter, "The Breaking Process of the African Woman"  *[[1:13:36](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4416s)]*
+Reading from The Willie Lynch letter, "The Breaking Process of the African Woman"  *[[1:14:18](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4458s)]*
 
 > Take the female and run a series of tests on her to see if she will submit to your desire willingly.
 
@@ -200,9 +200,9 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 </div>
 
 
-*[[1:22:08](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4928s)]* That was one of the song used to brainwash you, by Beyoncé. Even though Beyoncé sing these songs, you think she could rule like that with Jay-Z? Oh hell no. Jay-Z got her behind in check. This is what they used to destroy the black woman. This is the kind of music that our people listen to and brainwash them. Brothers, any woman you hear talking like that, run away from them. Brothers, do we supposed to control a woman? Let's see what God says.
+*[[1:22:57](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=4977s)]* That was one of the song used to brainwash you, by Beyoncé. Even though Beyoncé sing these songs, you think she could rule like that with Jay-Z? Oh hell no. Jay-Z got her behind in check. This is what they used to destroy the black woman. This is the kind of music that our people listen to and brainwash them. Brothers, any woman you hear talking like that, run away from them. Brothers, do we supposed to control a woman? Let's see what God says.
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:25:05](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=5105s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:25:46](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=5146s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -215,7 +215,7 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 
 <div class="reading">
 
-Reading from The Willie Lynch letter, "The Breaking Process of the African Woman"  *[[1:28:37](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=5317s)]*
+Reading from The Willie Lynch letter, "The Breaking Process of the African Woman"  *[[1:30:51](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=5451s)]*
 
 > We reversed nature by burning and pulling one civilized apart and bull whipping the other to the point of death, all in her presence.
 
@@ -262,7 +262,7 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 
 *[[1:42:56](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6176s)]* **In The News: A man in the report: "A good black man is a man that will love you like he loves his daughter."** — These women, they don't understand what a good black man is, because some brothers went to prison. Things is set up against the so-called black man in this society. It's from school to prison pipeline, the music that they play, the drugs. Everything is set up. We are the only people that's making music about killing and murdering each other.
 
-**[Proverbs 7:11](/bible/proverbs/7#v11)**  *[[1:48:36](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6516s)]*
+**[Proverbs 7:11](/bible/proverbs/7#v11)**  *[[1:48:40](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6520s)]*
 
 > <sup>[11](/bible/proverbs/7#v11)</sup> (She is loud and stubborn; her feet abide not in her house:
 
@@ -273,7 +273,7 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 - her feet abide not in her house: They always in the club. They always somewhere, but they never home taking care of their kids. They're not a housewife. They're not home.
 
 
-**[Sirach 25:22-23](/bible/sirach/25#v22)**  *[[1:49:36](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6576s)]*
+**[Sirach 25:22-23](/bible/sirach/25#v22)**  *[[1:50:39](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6639s)]*
 
 > <sup>[22](/bible/sirach/25#v22)</sup> A woman, if she maintain her husband, is full of anger, impudence, and much reproach.
 
@@ -284,7 +284,7 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 - a woman that will not comfort her husband in distress: Those independent women, they're not gonna comfort you when things go bad, you lose your job or you fall on hard times. Those women is not gonna comfort you. Those of y'all that watch the movie Pursuit of Happyness, you all know what I'm talking about. She left him. He fall on hard times and she left him, and he became successful down the line.
 
 
-**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[1:51:37](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6697s)]*
+**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[1:52:33](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6753s)]*
 
 > <sup>[44](/bible/ezekiel/16#v44)</sup> Behold, every one that useth proverbs shall use this proverb against thee, saying, As is the mother, so is her daughter.
 
@@ -295,7 +295,7 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 - that lotheth her husband and her children: She hate her kids and she hate her husband also. Why she hate her husband? Because she do not watch at him as a protector. She's in a frozen dependent state, dependent on herself. "I don't need you. I'm making my own money." So that's how she fall into that state.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:53:30](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6810s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:53:36](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6816s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -306,24 +306,24 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 
 *[[1:56:20](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=6980s)]* **In The News: A video on why women don't submit: "Do you display wise leadership?"** — They say I'm not submitting to you if you're not showing that you wise. That's not what the Bible say. You laying down with that man, you're telling me good enough for you to give him the coochie, but you don't respect him enough to listen to him and submit to him? You see the kind of message these dumb black women be pushing, these independent women.
 
-*[[1:59:15](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7155s)]* The independent woman is usually a selfish woman. An independent woman could never make a good wife. She could never be a good wife. Why? Because she is selfish. She care about herself, her career, her job. It's not about her husband. It's not about her kids. Always remember that, brothers. You see any woman with that independent spirit, leave her alone. "Oh, you bringing woman back 50 years." Why? Because you sister want to cook and clean and do the role of a woman and be feminine? Come on, man.
+*[[1:59:34](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7174s)]* The independent woman is usually a selfish woman. An independent woman could never make a good wife. She could never be a good wife. Why? Because she is selfish. She care about herself, her career, her job. It's not about her husband. It's not about her kids. Always remember that, brothers. You see any woman with that independent spirit, leave her alone. "Oh, you bringing woman back 50 years." Why? Because you sister want to cook and clean and do the role of a woman and be feminine? Come on, man.
 
 *[[2:01:11](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7271s)]* **In The News: A woman in a video: "Don't worry about a husband, don't worry about settling down. When you step into that dream car and you purchase that dream house, everything will be okay."** — So she said don't worry about getting a man or none of that. Once you step in that dream car and you step into that dream house, that's you good to go. That's all you should care about. The hell with a man. You don't need no man.
 
-*[[2:04:25](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7465s)]* **In The News: The same woman: "When I get on my knees and I pray to the god that loves me so much and is so faithful, none of that noise matters."** — So who god is? Her god is the white man that she prayed to. That's these independent woman. "I'm independent." But guess what, when corona hit, you laid up in your house by yourself, and the and the sheets is cold, and you're like damn, I wish if I had a man to just hold me. It's just a dead life.
+*[[2:04:28](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7468s)]* **In The News: The same woman: "When I get on my knees and I pray to the god that loves me so much and is so faithful, none of that noise matters."** — So who god is? Her god is the white man that she prayed to. That's these independent woman. "I'm independent." But guess what, when corona hit, you laid up in your house by yourself, and the and the sheets is cold, and you're like damn, I wish if I had a man to just hold me. It's just a dead life.
 
 *[[2:05:55](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7555s)]* **In The News: The same woman: "Being strong-minded is something that you want to be."** — Her being stubborn and not want to listen, that's her being strong-minded, meaning she don't want to listen to nobody. It's her way or no way. That's what the world considered a strong black woman. "I don't have no kids. Nobody could tell me what to do. I got a nice car, got my house. To hell with you. I don't need no black man. I'm a strong black woman." But is she really strong or is she broken? She is in that frozen broken state, and she thinking she's strong, but she weak.
 
 *[[2:08:40](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7720s)]* **In The News: The same woman, on what she will tell God: "They don't understand the assignment."** — She gonna tell God the black man you put on this earth, they don't understand the assignment. No, woman, you don't understand the assignment.
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:09:39](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7779s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:09:50](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7790s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
 - and thy desire shall be to thy husband: Your assignment is having a desire to be with a man. Your desire should be unto your husband, getting married, have kids. That should be your desire, how to please a man. But you want to please yourself. That's why I tell you these independent woman is selfish. They just care about a career and money and having a good time. They could care less about their kids and their husband.
 
 
-*[[2:10:38](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7838s)]* The qualities of a strong black woman. This is the good qualities of a strong black woman, a real strong black woman.
+*[[2:11:08](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7868s)]* The qualities of a strong black woman. This is the good qualities of a strong black woman, a real strong black woman.
 
 **[Sirach 26:14](/bible/sirach/26#v14)**  *[[2:11:33](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7893s)]*
 
@@ -332,14 +332,14 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 - A silent and loving woman is a gift of the Lord: So the Bible says that's a gift from God. Sister, if you are silent and you are loving, you a gift from God. Understand that that's a quality that you don't find much. The Bible says a strong black woman is the woman that is silent and she's loving to her husband. That's the qualities of a good or strong black woman.
 
 
-**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[2:12:34](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7954s)]*
+**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[2:12:52](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=7972s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 
 - Likewise, ye wives, be in subjection to your own husbands: So a strong black woman is gonna be in subjection to her husband. She's not gonna be listening to another man like Eve and go and learn something from another man. A strong black woman is going to listen to her husband. Them is the qualities of a strong black woman.
 
 
-**[1 Timothy 5:14-15](/bible/1-timothy/5#v14)**  *[[2:13:32](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8012s)]*
+**[1 Timothy 5:14-15](/bible/1-timothy/5#v14)**  *[[2:13:36](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8016s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 
@@ -356,7 +356,7 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 - For some are already turned aside after Satan: So some sisters already turn aside to Satan at that time. They were not being good wives. They wasn't raising their kids right.
 
 
-**[Titus 2:3-5](/bible/titus/2#v3)**  *[[2:16:14](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8174s)]*
+**[Titus 2:3-5](/bible/titus/2#v3)**  *[[2:17:10](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8230s)]*
 
 > <sup>[3](/bible/titus/2#v3)</sup> The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;
 
@@ -373,16 +373,16 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 - keepers at home: This is what a strong black woman, she gonna be keepers at home, meaning she could cook, she could clean, even though she got a regular job. It doesn't mean it take away from you being a keeper at home. You still got to fulfill your duties as a wife at home. You got a nine to five, then you come home and you cooking, and after you cook you still give him some. That's a strong black woman right here. Ain't no complaining, "My head hurting me. I'm so tired." Give him something with a smile on your face. That's a strong black woman.
 
 
-*[[2:22:12](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8532s)]* A strong black woman gonna guide a house, gonna have kids, gonna raise them kids, raise them kids right. A strong black woman will respect and honor her husband. That's a strong black woman.
+*[[2:22:14](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8534s)]* A strong black woman gonna guide a house, gonna have kids, gonna raise them kids, raise them kids right. A strong black woman will respect and honor her husband. That's a strong black woman.
 
-**[2 Maccabees 7:4](/bible/2-maccabees/7#v4)**  *[[2:22:12](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8532s)]*
+**[2 Maccabees 7:4](/bible/2-maccabees/7#v4)**  *[[2:22:56](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8576s)]*
 
 > <sup>[4](/bible/2-maccabees/7#v4)</sup> Which forthwith being heated, he commanded to cut out the tongue of him that spake first, and to cut off the utmost parts of his body, the rest of his brethren and his mother looking on.
 
 - he commanded to cut out the tongue of him that spake first: This woman had seven sons and they was being killed by the Greeks.
 
 
-**[2 Maccabees 7:24-29](/bible/2-maccabees/7#v24)**  *[[2:23:04](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8584s)]*
+**[2 Maccabees 7:24-29](/bible/2-maccabees/7#v24)**  *[[2:23:28](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8608s)]*
 
 > <sup>[24](/bible/2-maccabees/7#v24)</sup> Now Antiochus, thinking himself despised, and suspecting it to be a reproachful speech, whilst the youngest was yet alive, did not only exhort him by words, but also assured him with oaths, that he would make him both a rich and a happy man, if he would turn from the laws of his fathers; and that also he would take him for his friend, and trust him with affairs.
 
@@ -413,9 +413,9 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 - that I may receive thee again: So this woman understands. She knew the scriptures. That's a strong black woman. A strong black woman is a woman that gonna stand up for her people. A strong black woman is a woman that gonna love her husband. A strong black woman is a woman that is gonna respect her husband.
 
 
-*[[2:29:20](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8960s)]* A strong black woman is a woman who keep her house together. When you read Proverbs 31, it give you the example of a strong black woman, a virtuous woman. A strong black woman is a woman that gonna keep her house together despite the obstacles. A strong black woman is a woman that's gonna support her husband, don't matter what. Our sisters in the 60s were strong black women that stood with their husband. Not these little girls today running around talking about hot girls summer, talking about I'm independent, I don't need no man. The sisters of the past that kept their houses together, they were strong black women.
+*[[2:29:08](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=8948s)]* A strong black woman is a woman who keep her house together. When you read Proverbs 31, it give you the example of a strong black woman, a virtuous woman. A strong black woman is a woman that gonna keep her house together despite the obstacles. A strong black woman is a woman that's gonna support her husband, don't matter what. Our sisters in the 60s were strong black women that stood with their husband. Not these little girls today running around talking about hot girls summer, talking about I'm independent, I don't need no man. The sisters of the past that kept their houses together, they were strong black women.
 
-**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:35:32](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=9332s)]*
+**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:36:15](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=9375s)]*
 
 > <sup>[15](/bible/1-timothy/2#v15)</sup> Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.
 
@@ -430,15 +430,15 @@ Reading from The Willie Lynch letter, "The Breaking Process of the African Woman
 
 *[[2:40:55](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=9655s)]* **In The News: A woman in a video, asked what she does for a living: "I love my husband."** — She said I love my husband. That's my job, to love my husband.
 
-*[[2:40:55](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=9655s)]* What make you a strong black woman is you loving your husband, you guiding the house, you enduring in this truth, not you leaving your husband and giving up. That make you weak. You're going through problems, "I want to divorce": that make you weak. Go through them problems and fix it with your husband, man. Keep your household together. Keep the family strong.
+*[[2:40:59](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=9659s)]* What make you a strong black woman is you loving your husband, you guiding the house, you enduring in this truth, not you leaving your husband and giving up. That make you weak. You're going through problems, "I want to divorce": that make you weak. Go through them problems and fix it with your husband, man. Keep your household together. Keep the family strong.
 
-*[[2:48:18](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=10098s)]* **In The News: Another comment: "She prays you find yourself and become confident and in yourself rather than needing to be submissive."** — So you see all these independent women attacking her. Brothers, a woman like that is a gift from God. You sisters that repented and is thinking that way, you are a gift from God. In order for you, sister, to be married to a revolutionary man, you got to be strong. Because some of us go and die, some of us going to jail teaching this world, and you got to be strong.
+*[[2:48:40](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=10120s)]* **In The News: Another comment: "She prays you find yourself and become confident and in yourself rather than needing to be submissive."** — So you see all these independent women attacking her. Brothers, a woman like that is a gift from God. You sisters that repented and is thinking that way, you are a gift from God. In order for you, sister, to be married to a revolutionary man, you got to be strong. Because some of us go and die, some of us going to jail teaching this world, and you got to be strong.
 
 *[[2:53:52](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=10432s)]* **In The News: The same woman, on her husband stepping out: "If he does step out, that's a reflection upon myself, because I am most likely not putting out or I've given up on my looks."** — That last answer was stupid, but the part that I did like, what she said: if your husband step out on you, you got to think about yourself. You all remember what the scripture said in Corinthians, it says defraud ye not one another. You sisters that defraud your husband, you say I'm mad at him, so you ain't getting none tonight, you ain't getting none this week, you ain't getting none this month. Then Satan came for him.
 
 ## In Closing
 
-*[[2:55:44](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=10544s)]* Shalom, brothers and sisters. So sisters, are you a strong black woman? Would you support your husband? Are you in submission to your husband? Do you abuse your husband? No. Do you withhold sex from your husband? No. So with that, brothers and sisters, I say shalom. Brothers and sisters online, you all stay in the spirit. We got a class coming up next. Y'all stay tuned. Shalom.
+*[[2:56:09](https://www.youtube.com/watch?v=KKVdSlxNmUs&t=10569s)]* Shalom, brothers and sisters. So sisters, are you a strong black woman? Would you support your husband? Are you in submission to your husband? Do you abuse your husband? No. Do you withhold sex from your husband? No. So with that, brothers and sisters, I say shalom. Brothers and sisters online, you all stay in the spirit. We got a class coming up next. Y'all stay tuned. Shalom.
 
 ---
 

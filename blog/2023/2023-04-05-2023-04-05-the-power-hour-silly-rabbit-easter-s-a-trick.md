@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 
 ## Scriptures Opened
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[15:48](https://www.youtube.com/watch?v=u7iigNNZq0s&t=948s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[16:13](https://www.youtube.com/watch?v=u7iigNNZq0s&t=973s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -31,14 +31,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 - After the tradition of men, not after Christ: if it isn't in Leviticus 23, it's a tradition of men. We did keep Easter in the Bible, but it was idolatry. Christ never colored eggs.
 
 
-**[Matthew 15:3](/bible/matthew/15#v3)**  *[[18:35](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1115s)]*
+**[Matthew 15:3](/bible/matthew/15#v3)**  *[[19:15](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1155s)]*
 
 > <sup>[3](/bible/matthew/15#v3)</sup> But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition?
 
 - Why do ye transgress the commandment of God by your tradition? "It's just what we've always done." They start it with the youth, putting money in plastic eggs and saying it's for the kids, the same play on emotions as Christmas, birthdays and Halloween candy, so we depart from our maker.
 
 
-**[Romans 13:11](/bible/romans/13#v11)**  *[[22:17](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1337s)]*
+**[Romans 13:11](/bible/romans/13#v11)**  *[[22:50](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1370s)]*
 
 > <sup>[11](/bible/romans/13#v11)</sup> And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 - Some don't go to church on Easter but show up at Granny's for the Easter ham: we traded the Passover lamb for the Easter ham. The Latinos' Semana Santa, Holy Week, doesn't commemorate the Passover either; the Feast of Unleavened Bread is seven days.
 
 
-**[Exodus 12:26](/bible/exodus/12#v26)**  *[[27:09](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1629s)]*
+**[Exodus 12:26](/bible/exodus/12#v26)**  *[[28:04](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1684s)]*
 
 > <sup>[26](/bible/exodus/12#v26)</sup> And it shall come to pass, when your children shall say unto you, What mean ye by this service?
 
@@ -60,9 +60,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
     That ye shall say, It is the sacrifice of the Lord’s passover, who passed over the houses of the children of Israel in Egypt, when he smote the Egyptians, and delivered our houses. And the people bowed the head and worshipped.
 
 
-*[[28:28](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1708s)]* **In The News: "Easter tradition: beasts burnt in rare Mexican ritual": every Easter in Santa Rosa, near Mexico City, families like the 140-strong Espinosa clan spend months building fire-spewing demon figures (shimos), parade them, and burn them to kill the evil of the past year** — They look just like Moloch, and it was started by a woman and passed to the children.
+*[[28:58](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1738s)]* **In The News: "Easter tradition: beasts burnt in rare Mexican ritual": every Easter in Santa Rosa, near Mexico City, families like the 140-strong Espinosa clan spend months building fire-spewing demon figures (shimos), parade them, and burn them to kill the evil of the past year** — They look just like Moloch, and it was started by a woman and passed to the children.
 
-**[Amos 5:26](/bible/amos/5#v26)**  *[[29:26](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1766s)]*
+**[Amos 5:26](/bible/amos/5#v26)**  *[[30:45](https://www.youtube.com/watch?v=u7iigNNZq0s&t=1845s)]*
 
 > <sup>[26](/bible/amos/5#v26)</sup> But ye have borne the tabernacle of your Moloch and Chiun your images, the star of your god, which ye made to yourselves.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
     Therefore will I cause you to go into captivity beyond Damascus, saith the Lord, whose name is The God of hosts.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[33:21](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2001s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[34:05](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2045s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -86,23 +86,23 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 - Burning it to get rid of evil makes no sense; if you want to get rid of evil, just keep the commandments. These sweet grandmothers' children are the cartel, MS-13 and traffickers.
 
 
-**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[34:26](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2066s)]*
+**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[35:37](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2137s)]*
 
 > <sup>[8](/bible/2-esdras/5#v8)</sup> There shall be a confusion also in many places, and the fire shall be oft sent out again, and the wild beasts shall change their places, and menstruous women shall bring forth monsters:
 
 - There shall be a confusion in many places, and the fire shall be oft sent out again: menstruous women shall bring forth monsters, not just children but understandings of idolatry that raise them to be monsters.
 
 
-**[Leviticus 18:21](/bible/leviticus/18#v21)**  *[[37:22](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2242s)]*
+**[Leviticus 18:21](/bible/leviticus/18#v21)**  *[[38:29](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2309s)]*
 
 > <sup>[21](/bible/leviticus/18#v21)</sup> And thou shalt not let any of thy seed pass through the fire to Molech, neither shalt thou profane the name of thy God: I am the Lord.
 
 - The so-called Mexicans, the tribe of Issachar, were essentially sacrificing to Moloch and leading their children astray. Thou shalt not let any of thy seed pass through the fire to Molech, neither shalt thou profane the name of thy God: they do it all in the name of Jesus Christ while sacrificing to other gods.
 
 
-*[[38:53](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2333s)]* **In The News: Article "The ancient pagan origins of Easter": Easter follows the first full moon after the March equinox; it was "never a pagan festival" but has pagan roots; Unger's Bible Dictionary says the word is Saxon, from the goddess of spring; Dr. Tony Nugent traces the story to the Sumerian legend of Tammuz and Inanna-Ishtar's descent to the underworld** — They argue over which demon created it.
+*[[39:22](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2362s)]* **In The News: Article "The ancient pagan origins of Easter": Easter follows the first full moon after the March equinox; it was "never a pagan festival" but has pagan roots; Unger's Bible Dictionary says the word is Saxon, from the goddess of spring; Dr. Tony Nugent traces the story to the Sumerian legend of Tammuz and Inanna-Ishtar's descent to the underworld** — They argue over which demon created it.
 
-**[Luke 22:1](/bible/luke/22#v1)**  *[[39:43](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2383s)]*
+**[Luke 22:1](/bible/luke/22#v1)**  *[[40:15](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2415s)]*
 
 > <sup>[1](/bible/luke/22#v1)</sup> Now the feast of unleavened bread drew nigh, which is called the Passover.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
     And he sent Peter and John, saying, Go and prepare us the passover, that we may eat.
 
 
-**[Titus 3:3](/bible/titus/3#v3)**  *[[45:45](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2745s)]*
+**[Titus 3:3](/bible/titus/3#v3)**  *[[46:40](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2800s)]*
 
 > <sup>[3](/bible/titus/3#v3)</sup> For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.
 
@@ -130,14 +130,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 - We ourselves also were sometimes foolish: I painted eggs too. Every holiday reminded me how poor I was next to everybody's new Easter suit, so it was easy to let it go.
 
 
-**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[49:24](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2964s)]*
+**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[49:27](https://www.youtube.com/watch?v=u7iigNNZq0s&t=2967s)]*
 
 > <sup>[11](/bible/1-corinthians/13#v11)</sup> When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things.
 
 - Our God is a God of truth: tell your children the Easter Bunny is a lie and break the cycle. When I was a child I spake as a child, but when I became a man I put away childish things: it's 2023, and we're embarrassing ourselves as a nation.
 
 
-**[Exodus 34:11](/bible/exodus/34#v11)**  *[[53:27](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3207s)]*
+**[Exodus 34:11](/bible/exodus/34#v11)**  *[[53:41](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3221s)]*
 
 > <sup>[11](/bible/exodus/34#v11)</sup> Observe thou that which I command thee this day: behold, I drive out before thee the Amorite, and the Canaanite, and the Hittite, and the Perizzite, and the Hivite, and the Jebusite.
 
@@ -180,13 +180,13 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
     The first of the firstfruits of thy land thou shalt bring unto the house of the Lord thy God. Thou shalt not seethe a kid in his mother’s milk.
 
 
-*[[54:30](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3270s)]* **In The News: The Zondervan Pictorial Encyclopedia of the Bible on Asherah: the KJV usually renders it grove; a goddess of the sea, consort of El and mother of gods including Baal; Josiah brought the Asherah out of the temple and burned it** — When it says cut down their groves, it means cut down their idols; Asherah and Ishtar are the same thing.
+*[[54:49](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3289s)]* **In The News: The Zondervan Pictorial Encyclopedia of the Bible on Asherah: the KJV usually renders it grove; a goddess of the sea, consort of El and mother of gods including Baal; Josiah brought the Asherah out of the temple and burned it** — When it says cut down their groves, it means cut down their idols; Asherah and Ishtar are the same thing.
 
-*[[59:54](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3594s)]* **In The News: An image of Semiramis, mother and wife of Nimrod: called Ishtar (pronounced Easter), Astarte, Ashtaroth, Isis, Mary in the Catholic church, Guadalupe, Diana of Ephesus and the queen of heaven** — The same deity is Wonder Woman, who our little girls aspire to be.
+*[[1:00:04](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3604s)]* **In The News: An image of Semiramis, mother and wife of Nimrod: called Ishtar (pronounced Easter), Astarte, Ashtaroth, Isis, Mary in the Catholic church, Guadalupe, Diana of Ephesus and the queen of heaven** — The same deity is Wonder Woman, who our little girls aspire to be.
 
-*[[1:03:33](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3813s)]* **In The News: Commentaries on "thou shalt not seethe a kid in his mother's milk": a pagan harvest custom of boiling a kid in its mother's milk and sprinkling the broth on fields as a charm; others read it with Leviticus 22:28 and Deuteronomy 22:6 as against cruelty** — It was idolatry we learned from the other nations.
+*[[1:02:01](https://www.youtube.com/watch?v=u7iigNNZq0s&t=3721s)]* **In The News: Commentaries on "thou shalt not seethe a kid in his mother's milk": a pagan harvest custom of boiling a kid in its mother's milk and sprinkling the broth on fields as a charm; others read it with Leviticus 22:28 and Deuteronomy 22:6 as against cruelty** — It was idolatry we learned from the other nations.
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[1:08:52](https://www.youtube.com/watch?v=u7iigNNZq0s&t=4132s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[1:09:35](https://www.youtube.com/watch?v=u7iigNNZq0s&t=4175s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
@@ -203,9 +203,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 
 *[[1:20:34](https://www.youtube.com/watch?v=u7iigNNZq0s&t=4834s)]* **In The News: Bible dictionary entries for grove and Asherah: a Canaanite mother goddess, consort of El, and the wooden cult pole that represented her, worshiped with Baal; 400 prophets of Asherah ate at Jezebel's table** — Everything with these gods centers on sex and fertility. Asherah is Easter; we're digging up the roots.
 
-*[[1:26:57](https://www.youtube.com/watch?v=u7iigNNZq0s&t=5217s)]* **In The News: Who's Who in the Bible on Asherah and Ashtaroth: the leading goddess of the Canaanites, the female principle of the fertility cult, the 400 prophets of Asherah under Jezebel, and Astarte plaques showing her naked** — It all goes back to feminism and weak men in the Christian church.
+*[[1:27:04](https://www.youtube.com/watch?v=u7iigNNZq0s&t=5224s)]* **In The News: Who's Who in the Bible on Asherah and Ashtaroth: the leading goddess of the Canaanites, the female principle of the fertility cult, the 400 prophets of Asherah under Jezebel, and Astarte plaques showing her naked** — It all goes back to feminism and weak men in the Christian church.
 
-**[Jeremiah 44:15](/bible/jeremiah/44#v15)**  *[[1:34:06](https://www.youtube.com/watch?v=u7iigNNZq0s&t=5646s)]*
+**[Jeremiah 44:15](/bible/jeremiah/44#v15)**  *[[1:34:28](https://www.youtube.com/watch?v=u7iigNNZq0s&t=5668s)]*
 
 > <sup>[15](/bible/jeremiah/44#v15)</sup> Then all the men which knew that their wives had burned incense unto other gods, and all the women that stood by, a great multitude, even all the people that dwelt in the land of Egypt, in Pathros, answered Jeremiah, saying,
 
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
     But we will certainly do whatsoever thing goeth forth out of our own mouth, to burn incense unto the queen of heaven, and to pour out drink offerings unto her, as we have done, we, and our fathers, our kings, and our princes, in the cities of Judah, and in the streets of Jerusalem: for then had we plenty of victuals, and were well, and saw no evil.
 
 
-**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[1:35:32](https://www.youtube.com/watch?v=u7iigNNZq0s&t=5732s)]*
+**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[1:36:07](https://www.youtube.com/watch?v=u7iigNNZq0s&t=5767s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -259,21 +259,21 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
     Set up altars, and groves, and chapels of idols, and sacrifice swine’s flesh, and unclean beasts:
 
 
-**[2 Maccabees 7:1](/bible/2-maccabees/7#v1)**  *[[1:40:00](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6000s)]*
+**[2 Maccabees 7:1](/bible/2-maccabees/7#v1)**  *[[1:41:00](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6060s)]*
 
 > <sup>[1](/bible/2-maccabees/7#v1)</sup> It came to pass also, that seven brethren with their mother were taken, and compelled by the king against the law to taste swine’s flesh, and were tormented with scourges and whips.
 
 - Compelled by the king against the law to taste swine's flesh, and tormented with scourges and whips: today our people do it willingly and even pay the pastor to celebrate it. That's a form of witchcraft, like paying to self-destruct, spending the rent on an Easter suit.
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:42:48](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6168s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:43:40](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6220s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
 - They claim to be Christian and believe the Bible, but bring the Passover scriptures and that part doesn't matter. This people draw near me with their mouth, but have removed their heart far from me; their fear toward me is taught by the precept of men.
 
 
-**[1 Corinthians 10:21](/bible/1-corinthians/10#v21)**  *[[1:44:24](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6264s)]*
+**[1 Corinthians 10:21](/bible/1-corinthians/10#v21)**  *[[1:44:58](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6298s)]*
 
 > <sup>[21](/bible/1-corinthians/10#v21)</sup> Ye cannot drink the cup of the Lord, and the cup of devils: ye cannot be partakers of the Lord’s table, and of the table of devils.
 
@@ -282,9 +282,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 - You won't be blessed while you keep these ungodly customs, like a sister in fornication who wants the pastor and the Bible at her wedding. The idolatry is all around us; we wear it and buy it.
 
 
-*[[1:46:35](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6395s)]* **In The News: "The origins of the Starbucks goddess logo": the crowned siren resembles Astarte, a Bronze Age goddess of fertility, sexuality and war, also known as a snake goddess** — The Medal of Honor carries Minerva, goddess of war: the same deity under a different name.
+*[[1:46:32](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6392s)]* **In The News: "The origins of the Starbucks goddess logo": the crowned siren resembles Astarte, a Bronze Age goddess of fertility, sexuality and war, also known as a snake goddess** — The Medal of Honor carries Minerva, goddess of war: the same deity under a different name.
 
-*[[1:49:36](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6576s)]* **In The News: The Encyclopedia of Jewish Religion on Passover: the first of the three pilgrim festivals, commemorating the Exodus from Egypt, also called the Festival of Freedom** — Christ said prepare the Passover; he never mentioned eggs or bunnies.
+*[[1:50:20](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6620s)]* **In The News: The Encyclopedia of Jewish Religion on Passover: the first of the three pilgrim festivals, commemorating the Exodus from Egypt, also called the Festival of Freedom** — Christ said prepare the Passover; he never mentioned eggs or bunnies.
 
 **[Luke 1:68](/bible/luke/1#v68)**  *[[1:52:14](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6734s)]*
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
     That we should be saved from our enemies, and from the hand of all that hate us;
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:55:41](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6941s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:56:18](https://www.youtube.com/watch?v=u7iigNNZq0s&t=6978s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -318,7 +318,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 - Thou shalt tread upon their high places: we're going to take the kingdom, but first we must bethink ourselves and keep the commandments of God and the faith of Jesus Christ, a package deal. Stop embracing slave names; God calls us Israel.
 
 
-**[Romans 1:16](/bible/romans/1#v16)**  *[[1:58:08](https://www.youtube.com/watch?v=u7iigNNZq0s&t=7088s)]*
+**[Romans 1:16](/bible/romans/1#v16)**  *[[1:59:05](https://www.youtube.com/watch?v=u7iigNNZq0s&t=7145s)]*
 
 > <sup>[16](/bible/romans/1#v16)</sup> For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "passover-feasts",
 
 ## In Closing
 
-*[[2:02:37](https://www.youtube.com/watch?v=u7iigNNZq0s&t=7357s)]* Tricks are for kids: don't be a silly rabbit in 2023. Easter is of Satan; learn about the Feast of Unleavened Bread, the Passover. Tomorrow is the New Moon, the real New Year; if you celebrated it January 1st, you were bamboozled. Find your local school at israelunite.org.
+*[[2:02:56](https://www.youtube.com/watch?v=u7iigNNZq0s&t=7376s)]* Tricks are for kids: don't be a silly rabbit in 2023. Easter is of Satan; learn about the Feast of Unleavened Bread, the Passover. Tomorrow is the New Moon, the real New Year; if you celebrated it January 1st, you were bamboozled. Find your local school at israelunite.org.
 
 ---
 

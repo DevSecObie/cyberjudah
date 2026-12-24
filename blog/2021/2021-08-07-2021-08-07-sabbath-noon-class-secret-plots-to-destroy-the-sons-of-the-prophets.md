@@ -17,27 +17,27 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 
 ## Introduction
 
-*[[12:56](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=776s)]* Shalom, brothers and sisters. Happy Sabbath. Hope you all doing fine, hope you are doing good out there. All you all are in the spirit, in the spirit of Christ. When we say stay in the spirit, we mean stay in the spirit of Christ. A lot of you brothers and sisters is put in a lot of situations where you got to make decision. Whatever decision you make, what I could tell you is just trust in the Lord. Right now things is looking, Esau is putting things in place, and it's forcing a lot of people to put medicine in their body and they're not sick. He gonna be doing a bunch of evil stuff to try to destroy our people, but just put your trust in the Most High. Pray, fast and put your trust in the Most High, because he's in charge of everything.
+*[[13:55](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=835s)]* Shalom, brothers and sisters. Happy Sabbath. Hope you all doing fine, hope you are doing good out there. All you all are in the spirit, in the spirit of Christ. When we say stay in the spirit, we mean stay in the spirit of Christ. A lot of you brothers and sisters is put in a lot of situations where you got to make decision. Whatever decision you make, what I could tell you is just trust in the Lord. Right now things is looking, Esau is putting things in place, and it's forcing a lot of people to put medicine in their body and they're not sick. He gonna be doing a bunch of evil stuff to try to destroy our people, but just put your trust in the Most High. Pray, fast and put your trust in the Most High, because he's in charge of everything.
 
 ## Scriptures Opened
 
-*[[17:53](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1073s)]* **The lesson** — So listen, the topic I'm going to touch on today, I'm going to go into the secret plots to destroy the sons of the prophets. There is a lot of plots that is set up in society against us. There's a lot of conspiracy, there's a lot of secret plots, there's a lot of things that is being done to our people secretly that we don't know about. But God knows, and the people that doing it knows. Because the sons of the prophets, guess what, they are back on the earth. The prophet is back and the sons of the prophets is back. You brothers inside here, you going on the street, you teaching Christ, guess what you are? If you learn this Bible and you teach in Christ, guess what you are? You are a prophet. You are teaching Christ, you are prophesying.
+*[[18:21](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1101s)]* **The lesson** — So listen, the topic I'm going to touch on today, I'm going to go into the secret plots to destroy the sons of the prophets. There is a lot of plots that is set up in society against us. There's a lot of conspiracy, there's a lot of secret plots, there's a lot of things that is being done to our people secretly that we don't know about. But God knows, and the people that doing it knows. Because the sons of the prophets, guess what, they are back on the earth. The prophet is back and the sons of the prophets is back. You brothers inside here, you going on the street, you teaching Christ, guess what you are? If you learn this Bible and you teach in Christ, guess what you are? You are a prophet. You are teaching Christ, you are prophesying.
 
-**[Revelation 19:10](/bible/revelation/19#v10)**  *[[19:42](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1182s)]*
+**[Revelation 19:10](/bible/revelation/19#v10)**  *[[20:30](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1230s)]*
 
 > <sup>[10](/bible/revelation/19#v10)</sup> And I fell at his feet to worship him. And he said unto me, See thou do it not: I am thy fellowservant, and of thy brethren that have the testimony of Jesus: worship God: for the testimony of Jesus is the spirit of prophecy.
 
 - for the testimony of Jesus is the spirit of prophecy: So the testimony of Christ is the spirit of prophecy. That's why I tell you brothers, you're bringing all the testimonies of Christ, you're all there on the street teaching Christ, guess what, you all are prophets. And your kids that is growing up in this truth, your kids that's being brought up and you teaching them these commandments, they are the sons of the prophets.
 
 
-**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[20:52](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1252s)]*
+**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[21:53](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1313s)]*
 
 > <sup>[21](/bible/obadiah/1#v21)</sup> And saviours shall come up on mount Zion to judge the mount of Esau; and the kingdom shall be the Lord’s.
 
 - And saviours shall come up on mount Zion: It says saviors. Saviors meaning what? Meaning plural, meaning is not one person alone, it's multiple person. The first and foremost savior is who? The first and foremost savior is Jesus the Christ. And behind him is the other saviors, which is the 144,000.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[21:56](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1316s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[22:41](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1361s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
     To judge the mount of Esau. So judgments. Who is them saviors? Them saviors is 144,000.
 
 
-**[Revelation 7:2-4](/bible/revelation/7#v2)**  *[[23:58](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1438s)]*
+**[Revelation 7:2-4](/bible/revelation/7#v2)**  *[[25:09](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1509s)]*
 
 > <sup>[2](/bible/revelation/7#v2)</sup> And I saw another angel ascending from the east, having the seal of the living God: and he cried with a loud voice to the four angels, to whom it was given to hurt the earth and the sea,
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel: So these is the saviors, a hundred and forty four thousand from all the tribes of the children of Israel.
 
 
-**[2 Esdras 1:37](/bible/2-esdras/1#v37)**  *[[30:33](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1833s)]*
+**[2 Esdras 1:37](/bible/2-esdras/1#v37)**  *[[30:56](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1856s)]*
 
 > <sup>[37](/bible/2-esdras/1#v37)</sup> I take to witness the grace of the people to come, whose little ones rejoice in gladness: and though they have not seen me with bodily eyes, yet in spirit they believe the thing that I say.
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - yet in spirit they believe the thing that I say: What we're reading about here, the people to come, that's us. Those are you brothers and sisters that wake up and you're learning that you Israel, you learning that Christ look like you, you learning that Jesus Christ came to save us and deliver us from the land of our captivity. You learn these things, guess what, it's talking about you. And amongst the people here is also the saviors, and Esau understand this. That's why I tell you all there are secret plots to destroy the sons of the prophets.
 
 
-**[Acts 2:17](/bible/acts/2#v17)**  *[[32:10](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1930s)]*
+**[Acts 2:17](/bible/acts/2#v17)**  *[[33:03](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=1983s)]*
 
 > <sup>[17](/bible/acts/2#v17)</sup> And it shall come to pass in the last days, saith God, I will pour out of my Spirit upon all flesh: and your sons and your daughters shall prophesy, and your young men shall see visions, and your old men shall dream dreams:
 
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - and your old men shall dream dreams: So this is what taking place. Esau understand this is going to take place. That's why I tell you Esau have plans.
 
 
-**[John 14:23-26](/bible/john/14#v23)**  *[[34:46](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=2086s)]*
+**[John 14:23-26](/bible/john/14#v23)**  *[[36:05](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=2165s)]*
 
 > <sup>[23](/bible/john/14#v23)</sup> Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - he shall teach you all things, and bring all things to your remembrance: Meaning the Comforter, which is the spirit of Christ, is going to bring to remembrance all things that Christ said to us. This is literally happening today. A lot of you all think is the first time you're all hearing this. It's not the first time you are hearing this. The Comforter, which is the spirit of Christ, is bringing to your remembrance everything that was said to you in the past. It's not the first time you're learning that you Israel.
 
 
-**[2 Kings 2:15](/bible/2-kings/2#v15)**  *[[37:48](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=2268s)]*
+**[2 Kings 2:15](/bible/2-kings/2#v15)**  *[[38:45](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=2325s)]*
 
 > <sup>[15](/bible/2-kings/2#v15)</sup> And when the sons of the prophets which were to view at Jericho saw him, they said, The spirit of Elijah doth rest on Elisha. And they came to meet him, and bowed themselves to the ground before him.
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - So I went through all of that to show you all, listen, the prophets had sons, and most of the time the sons, they turn out to be prophets themselves. Sometimes the sons go off. And what's happening is that Esau have set traps, they have put a lot of things in place to stop the saviors from rising.
 
 
-**[Exodus 1:7-22](/bible/exodus/1#v7)**  *[[41:39](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=2499s)]*
+**[Exodus 1:7-22](/bible/exodus/1#v7)**  *[[41:58](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=2518s)]*
 
 > <sup>[7](/bible/exodus/1#v7)</sup> And the children of Israel were fruitful, and increased abundantly, and multiplied, and waxed exceeding mighty; and the land was filled with them.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - And Pharaoh charged all his people: Throw that baby in the river and kill that baby. I tell you all, there was always a plot ever since back in ancient Egypt to destroy the saviors, to destroy the sons of God that's going to rise up. That's what the pharaoh was fearful of.
 
 
-**[Exodus 2:2-6](/bible/exodus/2#v2)**  *[[55:00](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3300s)]*
+**[Exodus 2:2-6](/bible/exodus/2#v2)**  *[[55:57](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3357s)]*
 
 > <sup>[2](/bible/exodus/2#v2)</sup> And the woman conceived, and bare a son: and when she saw him that he was a goodly child, she hid him three months.
 
@@ -205,9 +205,9 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - For all of you sisters that don't kill your babies, all praises to the Most High for that. Once you are a savior, or you are of the elect, he gonna protect you.
 
 
-*[[59:26](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3566s)]* Remember when they said let us deal wisely with them? The deal wisely was them putting us in slavery, them enslaving us. But also what else was they doing? They were killing our kids, they were murdering our kids. Why they was murdering our kids? Because they want to stop us from rising up against them.
+*[[1:00:02](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3602s)]* Remember when they said let us deal wisely with them? The deal wisely was them putting us in slavery, them enslaving us. But also what else was they doing? They were killing our kids, they were murdering our kids. Why they was murdering our kids? Because they want to stop us from rising up against them.
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:00:25](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3625s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:00:50](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3650s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -218,7 +218,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - The same way today they fear overpopulation of the earth, too much blacks, white people gonna become the minority. And they try to put smoke screens to say that we are the minorities. We are not the minorities, we are the majorities. They know that we are more and mightier than them. How did ancient Egypt know that? Because they did a census back then too. They numbered the people too. They said, damn, these Israelites is much more than us.
 
 
-**[Matthew 2:1-7](/bible/matthew/2#v1)**  *[[1:04:48](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3888s)]*
+**[Matthew 2:1-7](/bible/matthew/2#v1)**  *[[1:05:19](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=3919s)]*
 
 > <sup>[1](/bible/matthew/2#v1)</sup> Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,
 >
@@ -247,9 +247,9 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - enquired of them diligently what time the star appeared: As I tell you all, this star is not talking about a star out in space. If you paying attention to the news, the Pentagon have released footage, and the Pentagon finally admits that there is unidentified flying objects in the sky that they don't know what the hell it is. So we know what it is. We've been teaching it for years. They know what we've been teaching. And a lot of you are clueless. But what they are doing, they are preparing you all to fight against Christ. That's why they set up the Space Force and all of that. It's to fight against Christ.
 
 
-*[[1:12:30](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4350s)]* **In The News: A news report: "UFO in the form of a bright light is seen descending over the Dome of the Rock in Jerusalem."** — That's the star that they were following. They were following a light in the sky that was literally moving. They were following a bright light in the sky. They were following a chariot. The chariot is the transportations of the angels. That's why they call it a star, because it look like a star. It's bright and it's a light. When you read the scripture, they say Elijah went up in a chariot of fire. Why? Because it was like a bright fire in the sky. That's how the chariots is.
+*[[1:13:39](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4419s)]* **In The News: A news report: "UFO in the form of a bright light is seen descending over the Dome of the Rock in Jerusalem."** — That's the star that they were following. They were following a light in the sky that was literally moving. They were following a bright light in the sky. They were following a chariot. The chariot is the transportations of the angels. That's why they call it a star, because it look like a star. It's bright and it's a light. When you read the scripture, they say Elijah went up in a chariot of fire. Why? Because it was like a bright fire in the sky. That's how the chariots is.
 
-**[Zechariah 5:1-4](/bible/zechariah/5#v1)**  *[[1:14:02](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4442s)]*
+**[Zechariah 5:1-4](/bible/zechariah/5#v1)**  *[[1:14:36](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4476s)]*
 
 > <sup>[1](/bible/zechariah/5#v1)</sup> Then I turned, and lifted up mine eyes, and looked, and behold a flying roll.
 
@@ -268,7 +268,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - and it shall enter into the house of the thief: So that's why you see it all over America. Listen, you stole this land, you swear, you told lies, you stole this land. It's a curse for the so-called white man, to let him know that his destruction is coming soon. That's why he see these things, and that's why, when they see, they are afraid.
 
 
-**[Matthew 2:8-9](/bible/matthew/2#v8)**  *[[1:18:17](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4697s)]*
+**[Matthew 2:8-9](/bible/matthew/2#v8)**  *[[1:18:32](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4712s)]*
 
 > <sup>[8](/bible/matthew/2#v8)</sup> And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found him, bring me word again, that I may come and worship him also.
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - went before them, till it came and stood over where the young child was: So the star was before them, meaning the chariot. It was flying and they was following it. So a regular star can't do that. It's talking about the Lord chariot. And it says wise men, so these men was righteous men too.
 
 
-**[Matthew 2:16](/bible/matthew/2#v16)**  *[[1:20:02](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4802s)]*
+**[Matthew 2:16](/bible/matthew/2#v16)**  *[[1:20:50](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=4850s)]*
 
 > <sup>[16](/bible/matthew/2#v16)</sup> Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.
 
@@ -288,11 +288,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "egypt", "health", "sabbath"]
 - So we saw that Herod did the same thing that the Egyptians did. Herod was Jewish. He was a white Edomite convert. He converted to being a Jew, and he was set up king of Judea by the Romans. So as I tell you all, the same thing they're doing back then, guess what, they're doing it today. They're doing it in Planned Parenthood, they're doing it in the abortion clinics, in the day after pill. But I'm going to take it to another level, to show you all another way they deal with it secretly, trying to destroy our people, trying to stop the young brothers from being born, or if they're born, they're born with some type of defect.
 
 
-*[[1:24:49](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=5089s)]* **The eugenics tree** — Eugenics is going into good genes. Eugenics that was implemented by this Edomite is also a way that Esau use to be superior to our people, or to destroy our people. I think they say they dismantle the eugenics program, but a lot of things that came from the eugenics program was Planned Parenthood, and a lot of other things that they're still secretly using and implementing in the black community. The two things I'm going to deal with today is medicine and surgery.
+*[[1:25:04](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=5104s)]* **The eugenics tree** — Eugenics is going into good genes. Eugenics that was implemented by this Edomite is also a way that Esau use to be superior to our people, or to destroy our people. I think they say they dismantle the eugenics program, but a lot of things that came from the eugenics program was Planned Parenthood, and a lot of other things that they're still secretly using and implementing in the black community. The two things I'm going to deal with today is medicine and surgery.
 
 <div class="reading">
 
-Reading from Classical c-section  *[[1:27:15](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=5235s)]*
+Reading from Classical c-section  *[[1:28:38](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=5318s)]*
 
 > When might a classical cesarean section be used? Since the poorly developed lower uterine segment provides inadequate space for the manipulations required for the fetal delivery, especially in cases prior to 30 weeks of gestation with non-reassuring fetal status or inevitable pre-term labor, are candidates for the classical cesarean section.
 
@@ -318,21 +318,21 @@ Reading from Hysterectomy  *[[1:32:02](https://www.youtube.com/watch?v=WAReCm4Ey
 </div>
 
 
-**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:42:39](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6159s)]*
+**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:43:04](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6184s)]*
 
 > <sup>[13](/bible/ezekiel/4#v13)</sup> And the Lord said, Even thus shall the children of Israel eat their defiled bread among the Gentiles, whither I will drive them.
 
 - Even thus shall the children of Israel eat their defiled bread: So the Bible says all the food that we eat, even the damn vegetables is defiled. The food, believe it or not, sisters, is created and designed to get you sick, and not just get you sick, is designed to attack your reproductive system, where you having babies. That's where Esau is aiming for. He said it's not there no more. First and foremost, you pray and you fast, because fasting also and praying, that's first and foremost going to help heal that thing.
 
 
-**[Sirach 37:30](/bible/sirach/37#v30)**  *[[1:46:51](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6411s)]*
+**[Sirach 37:30](/bible/sirach/37#v30)**  *[[1:47:09](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6429s)]*
 
 > <sup>[30](/bible/sirach/37#v30)</sup> For excess of meats bringeth sickness, and surfeiting will turn into choler.
 
 - For excess of meats bringeth sickness: So when you eat too much meat, especially these meat that they put all these growth hormones in it, it gonna get you sick. It's nothing wrong in eating meat, but when you eat too much of it, it's gonna get you sick, especially if you're already dealing with an underlying sickness already.
 
 
-**[Sirach 31:19-20](/bible/sirach/31#v19)**  *[[1:47:47](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6467s)]*
+**[Sirach 31:19-20](/bible/sirach/31#v19)**  *[[1:47:49](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6469s)]*
 
 > <sup>[19](/bible/sirach/31#v19)</sup> A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed.
 
@@ -345,7 +345,7 @@ Reading from Hysterectomy  *[[1:32:02](https://www.youtube.com/watch?v=WAReCm4Ey
 
 <div class="reading">
 
-Reading from Most common symptoms  *[[1:49:39](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6579s)]*
+Reading from Most common symptoms  *[[1:50:16](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6616s)]*
 
 > Heavy menstrual bleeding, painful periods, frequent urination, feeling like you can't fully empty your bladder, constipation, pain during sex, lower back pain, pelvic pressure or feeling full, enlargement of the lower abdomen.
 
@@ -354,22 +354,22 @@ Reading from Most common symptoms  *[[1:49:39](https://www.youtube.com/watch?v=W
 </div>
 
 
-*[[1:52:30](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6750s)]* No, faith without works is dead. You have no works to show that you believe. The Lord said watch what you eat. So you believe what the Lord say, you're going to implement them things. The Lord give you scriptures about herbs. Implement them into your diet.
+*[[1:53:29](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6809s)]* No, faith without works is dead. You have no works to show that you believe. The Lord said watch what you eat. So you believe what the Lord say, you're going to implement them things. The Lord give you scriptures about herbs. Implement them into your diet.
 
 *[[1:54:23](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6863s)]* **In The News: A doctor in the video: "We know that they're far more common in African-American women than in Caucasian women."** — You all hear that? It's far more common. Why is it far more common in black women? Why is it our sisters is the ones having tumors growing in their uterus and in the ovaries? And they start by destroying the sisters' reproductive system.
 
-**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:55:11](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6911s)]*
+**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:55:34](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=6934s)]*
 
 > <sup>[13](/bible/ezekiel/4#v13)</sup> And the Lord said, Even thus shall the children of Israel eat their defiled bread among the Gentiles, whither I will drive them.
 
 - eat their defiled bread among the Gentiles: So the food we eat today is S-H-I-T. It get us sick. The bad food, guess what communities the bad food go in? It go into the black community. It goes in our community. So it's not by coincidence. Now you got a sister 25, 27, 28 years old, 32 years old, and she can't have kids. Doctor want to remove her uterus. When we read in Exodus, when it says let us deal wisely with them, I'm showing you all what they are doing. It's not by coincidence. It's by council, secret plots. So start killing their babies, stop them from multiplying.
 
 
-*[[1:57:59](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=7079s)]* **In The News: The doctor: "Some people think that it's diet related."** — Yes, it is the food you eat. If it's real advanced and it's real bad and you got to go and get it cut out, cut it out. You got to change your diet. And then you're talking about I believe in the Lord? No, sister, you don't believe in nothing. I'm teaching you all things I didn't know when I was young. I had to go through these things the hard way. Hopefully my situation could save you all.
+*[[1:58:01](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=7081s)]* **In The News: The doctor: "Some people think that it's diet related."** — Yes, it is the food you eat. If it's real advanced and it's real bad and you got to go and get it cut out, cut it out. You got to change your diet. And then you're talking about I believe in the Lord? No, sister, you don't believe in nothing. I'm teaching you all things I didn't know when I was young. I had to go through these things the hard way. Hopefully my situation could save you all.
 
 <div class="reading">
 
-Reading from Lead in drinking water (EPA)  *[[2:00:19](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=7219s)]*
+Reading from Lead in drinking water (EPA)  *[[2:01:07](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=7267s)]*
 
 > Basic information about lead in drinking water. EPA and the Centers for Disease Control and Prevention, CDC, agree that there is no known safe level of lead in a child's blood.
 
@@ -384,13 +384,13 @@ Reading from Lead in drinking water (EPA)  *[[2:00:19](https://www.youtube.com/w
 </div>
 
 
-*[[2:11:14](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=7874s)]* You all remember what happened in Flint, Michigan. The water was poisoned for years. You got generation of kids that gonna be brought up and they're gonna be slow. And the thing about it, you can't even sue the city to help with these kids. That's why I'm telling you, they are targeting the sons of the prophets.
+*[[2:11:55](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=7915s)]* You all remember what happened in Flint, Michigan. The water was poisoned for years. You got generation of kids that gonna be brought up and they're gonna be slow. And the thing about it, you can't even sue the city to help with these kids. That's why I'm telling you, they are targeting the sons of the prophets.
 
-*[[2:12:50](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=7970s)]* **In The News: A news report: "680 children live in 340 units scheduled for demolition due to lead contamination."** — So this is low income housing. All them units that was set up, all of them had lead poisoning inside. That lead poison, it's not going to just affect them kids, but them kids' kids. Because who is living in these low-income housing? Black people, the Israelites. His job is for us to stay dumb and stupid.
+*[[2:14:09](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8049s)]* **In The News: A news report: "680 children live in 340 units scheduled for demolition due to lead contamination."** — So this is low income housing. All them units that was set up, all of them had lead poisoning inside. That lead poison, it's not going to just affect them kids, but them kids' kids. Because who is living in these low-income housing? Black people, the Israelites. His job is for us to stay dumb and stupid.
 
-*[[2:18:25](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8305s)]* **In The News: A news report: "Lead poisoning is actually a cause of crime."** — As I tell you, when you get the lead poisoning, it do make you slow. But our people is also evil as hell too. Sometimes these OGs in these gangs, they get these young teenagers that slow, and they say, yo, take this gun, go over there, do this, do that. Now this young teen is just spending the rest of his life in jail, because he's slow.
+*[[2:19:38](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8378s)]* **In The News: A news report: "Lead poisoning is actually a cause of crime."** — As I tell you, when you get the lead poisoning, it do make you slow. But our people is also evil as hell too. Sometimes these OGs in these gangs, they get these young teenagers that slow, and they say, yo, take this gun, go over there, do this, do that. Now this young teen is just spending the rest of his life in jail, because he's slow.
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[2:22:07](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8527s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[2:22:37](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8557s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -399,11 +399,11 @@ Reading from Lead in drinking water (EPA)  *[[2:00:19](https://www.youtube.com/w
 - and they are hid in prison houses: The prison houses, first and foremost, is the land of our captivity, but it's also going into the literal prison system that is set up for us. So they poison the water, it mess up our health, it make us slow.
 
 
-*[[2:23:46](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8626s)]* **In The News: The news report: "The areas with the most lead in the water are also our poorest."** — That's talking about our people. You might have one Esau that was living in Flint, Michigan, but it was geared and aimed to destroy our people.
+*[[2:24:39](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8679s)]* **In The News: The news report: "The areas with the most lead in the water are also our poorest."** — That's talking about our people. You might have one Esau that was living in Flint, Michigan, but it was geared and aimed to destroy our people.
 
 <div class="reading">
 
-Reading from Article on J. Edgar Hoover: the black messiah  *[[2:25:24](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8724s)]*
+Reading from Article on J. Edgar Hoover: the black messiah  *[[2:25:47](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=8747s)]*
 
 > Prevent the rise of a messiah who could unify and electrify the militant black nationalist movement. Malcolm X might have been such a messiah; he is the martyr of the movement today.
 
@@ -412,7 +412,7 @@ Reading from Article on J. Edgar Hoover: the black messiah  *[[2:25:24](https://
 </div>
 
 
-**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[2:32:22](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9142s)]*
+**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[2:32:44](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9164s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/10#v5)</sup> Moreover, the nations in their wicked conspiracy being confounded, she found out the righteous, and preserved him blameless unto God, and kept him strong against his tender compassion toward his son.
 
@@ -421,7 +421,7 @@ Reading from Article on J. Edgar Hoover: the black messiah  *[[2:25:24](https://
 - she found out the righteous, and preserved him blameless unto God: So the righteous gonna be preserved and brought blameless unto God.
 
 
-**[Psalms 64:2-5](/bible/psalms/64#v2)**  *[[2:35:16](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9316s)]*
+**[Psalms 64:2-5](/bible/psalms/64#v2)**  *[[2:35:43](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9343s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -440,14 +440,14 @@ Reading from Article on J. Edgar Hoover: the black messiah  *[[2:25:24](https://
 - they say, Who shall see them: Who see what they doing? God knows. And God is going to bring judgment on all you evil bastards for what you are doing on this earth. You all ain't going to stop the sons of God, the saviors, from rising. We going to still rise.
 
 
-**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[2:40:30](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9630s)]*
+**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[2:41:03](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9663s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
 - their rejoicing was as to devour the poor secretly: So that's their rejoicing. Their rejoicing is to destroy us secretly. But the Lord is going to deliver us from all that evil that they got set up and they're trying to put against us.
 
 
-**[Job 5:12](/bible/job/5#v12)**  *[[2:41:39](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9699s)]*
+**[Job 5:12](/bible/job/5#v12)**  *[[2:41:54](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9714s)]*
 
 > <sup>[12](/bible/job/5#v12)</sup> He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.
 
@@ -458,7 +458,7 @@ Reading from Article on J. Edgar Hoover: the black messiah  *[[2:25:24](https://
 
 ## In Closing
 
-*[[2:43:40](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9820s)]* With that I say shalom, Israel. Especially you sisters suffering with tumors growing in your uterus and on your reproductive organs: you could be healed, but he gonna say discipline, self-discipline.
+*[[2:44:20](https://www.youtube.com/watch?v=WAReCm4Ey-s&t=9860s)]* With that I say shalom, Israel. Especially you sisters suffering with tumors growing in your uterus and on your reproductive organs: you could be healed, but he gonna say discipline, self-discipline.
 
 ---
 

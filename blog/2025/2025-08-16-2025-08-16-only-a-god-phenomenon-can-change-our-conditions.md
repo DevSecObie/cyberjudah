@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 
 ## Introduction
 
-*[[7:46](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=466s)]* How you sisters doing this Sabbath day? Brothers, how are y'all doing? Brothers and sisters online, we say shalom to you. I was caught off guard with Bishop Yawasap's class today. So, I'm going to reread what Captain Gedaliah read today. First Peter 4, and start at 14. I need all you men and women to listen good. Some of you in here may be crazy. Some of you online may be crazy, but we're going to put this message out for everybody listening.
+*[[8:14](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=494s)]* How you sisters doing this Sabbath day? Brothers, how are y'all doing? Brothers and sisters online, we say shalom to you. I was caught off guard with Bishop Yawasap's class today. So, I'm going to reread what Captain Gedaliah read today. First Peter 4, and start at 14. I need all you men and women to listen good. Some of you in here may be crazy. Some of you online may be crazy, but we're going to put this message out for everybody listening.
 
 ## Scriptures Opened
 
-**[1 Peter 4:14-16](/bible/1-peter/4#v14)**  *[[8:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=513s)]*
+**[1 Peter 4:14-16](/bible/1-peter/4#v14)**  *[[8:59](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=539s)]*
 
 > <sup>[14](/bible/1-peter/4#v14)</sup> If ye be reproached for the name of Christ, happy are ye; for the spirit of glory and of God resteth upon you: on their part he is evil spoken of, but on your part he is glorified.
 
@@ -42,16 +42,16 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - on this behalf: We glorify God on this behalf. So we don't glory of any brother or sister. I want everybody out there to understand we don't support that. We don't teach that. We don't agree with that.
 
 
-*[[12:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=753s)]* **Only a God phenomenon can change our condition** — Only a God phenomenon can change our condition. Now, you might ask yourself, what in the hell does that mean? A God phenomenon? I'm going to show you. Let's start with who are the people of God?
+*[[12:37](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=757s)]* **Only a God phenomenon can change our condition** — Only a God phenomenon can change our condition. Now, you might ask yourself, what in the hell does that mean? A God phenomenon? I'm going to show you. Let's start with who are the people of God?
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[13:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=807s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[13:38](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=818s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
 - in our image: Notice it says us. That God there is plural. Guess who's doing the speaking? Christ.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[13:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=807s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[14:18](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=858s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -70,14 +70,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - a living soul: People often say, "Well, everybody comes from Adam, so everybody's made in the image of God." That's a lie.
 
 
-**[Genesis 5:3](/bible/genesis/5#v3)**  *[[15:16](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=916s)]*
+**[Genesis 5:3](/bible/genesis/5#v3)**  *[[16:24](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=984s)]*
 
 > <sup>[3](/bible/genesis/5#v3)</sup> And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth:
 
 - after his image: Before Seth came, you had Cain and Abel. So, why doesn't it say Cain was made after Adam's own likeness, after Adam's image? It says Seth. From God's image, you got Adam. Then you got Seth. Why does it skip Cain? Cain was not in the image of God, brothers.
 
 
-**[2 Esdras 6:54-59](/bible/2-esdras/6#v54)**  *[[17:06](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1026s)]*
+**[2 Esdras 6:54-59](/bible/2-esdras/6#v54)**  *[[17:50](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1070s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - shall this endure?: You're thinking that's racist. This is why we don't accept the Apocrypha. It ain't canon because it condemns the nations. But guess what? Isaiah says the same thing.
 
 
-**[Isaiah 40:1-2](/bible/isaiah/40#v1)**  *[[20:30](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1230s)]*
+**[Isaiah 40:1-2](/bible/isaiah/40#v1)**  *[[20:39](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1239s)]*
 
 > <sup>[1](/bible/isaiah/40#v1)</sup> Comfort ye, comfort ye my people, saith your God.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - all her sins: We received double for all our sins.
 
 
-**[Isaiah 40:9](/bible/isaiah/40#v9)**  *[[21:16](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1276s)]*
+**[Isaiah 40:9](/bible/isaiah/40#v9)**  *[[21:31](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1291s)]*
 
 > <sup>[9](/bible/isaiah/40#v9)</sup> O Zion, that bringest good tidings, get thee up into the high mountain; O Jerusalem, that bringest good tidings, lift up thy voice with strength; lift it up, be not afraid; say unto the cities of Judah, Behold your God!
 
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - the cities of Judah: Because Judah was being raised up first, like it says in Zechariah 12 and 7 and 8.
 
 
-**[Isaiah 40:15-17](/bible/isaiah/40#v15)**  *[[21:59](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1319s)]*
+**[Isaiah 40:15-17](/bible/isaiah/40#v15)**  *[[22:20](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1340s)]*
 
 > <sup>[15](/bible/isaiah/40#v15)</sup> Behold, the nations are as a drop of a bucket, and are counted as the small dust of the balance: behold, he taketh up the isles as a very little thing.
 
@@ -145,14 +145,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - and vanity: Vanity means a waste of time. Don't get mad with me. You can get mad with God.
 
 
-**[Luke 3:38](/bible/luke/3#v38)**  *[[23:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1413s)]*
+**[Luke 3:38](/bible/luke/3#v38)**  *[[24:05](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1445s)]*
 
 > <sup>[38](/bible/luke/3#v38)</sup> Which was the son of Enos, which was the son of Seth, which was the son of Adam, which was the son of God.
 
 - son of God: So, Adam was the son of God. Everybody's not made in the image of God.
 
 
-**[Genesis 4:3-8](/bible/genesis/4#v3)**  *[[24:19](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1459s)]*
+**[Genesis 4:3-8](/bible/genesis/4#v3)**  *[[25:05](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1505s)]*
 
 > <sup>[3](/bible/genesis/4#v3)</sup> And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the Lord.
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - and slew him: So Cain's desire was unto Satan. He obeyed Satan.
 
 
-**[1 John 3:10-12](/bible/1-john/3#v10)**  *[[26:47](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1607s)]*
+**[1 John 3:10-12](/bible/1-john/3#v10)**  *[[27:38](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1658s)]*
 
 > <sup>[10](/bible/1-john/3#v10)</sup> In this the children of God are manifest, and the children of the devil: whosoever doeth not righteousness is not of God, neither he that loveth not his brother.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - his brother's righteous: All that was before the flood. Cain was of the wicked. His whole lineage was the wicked ones. What about after the flood?
 
 
-**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[28:41](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1721s)]*
+**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[29:36](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1776s)]*
 
 > <sup>[3](/bible/malachi/1#v3)</sup> And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - indignation for ever: The people. That's man, woman, boy, girl. When y'all read it on the street, you got to stress that. You got to highlight that because Christians like to say, "No, no, it was just Esau."
 
 
-**[2 Thessalonians 2:4](/bible/2-thessalonians/2#v4)**  *[[31:09](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1869s)]*
+**[2 Thessalonians 2:4](/bible/2-thessalonians/2#v4)**  *[[31:39](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=1899s)]*
 
 > <sup>[4](/bible/2-thessalonians/2#v4)</sup> Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - he is God: He's the only one that does that worldwide.
 
 
-**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[33:36](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2016s)]*
+**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[33:51](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2031s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - and lying wonders: People go, "Surely God is in the white man. I don't see you black men going to the moon. I don't see you making submarines. Surely the white man is God." We've heard this before on the street.
 
 
-**[1 John 3:10](/bible/1-john/3#v10)**  *[[38:08](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2288s)]*
+**[1 John 3:10](/bible/1-john/3#v10)**  *[[38:29](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2309s)]*
 
 > <sup>[10](/bible/1-john/3#v10)</sup> In this the children of God are manifest, and the children of the devil: whosoever doeth not righteousness is not of God, neither he that loveth not his brother.
 
@@ -262,7 +262,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
     A quick precept on the street. So everybody's not the chosen people of God.
 
 
-**[Romans 9:6-8](/bible/romans/9#v6)**  *[[39:06](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2346s)]*
+**[Romans 9:6-8](/bible/romans/9#v6)**  *[[39:34](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2374s)]*
 
 > <sup>[6](/bible/romans/9#v6)</sup> Not as though the word of God hath taken none effect. For they are not all Israel, which are of Israel:
 
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - of the promise: So when people say everybody's the children of God, just go right there. It's a damn lie. It's a European Christian lie. God created everybody. That is true. But everybody is not his heir. Everybody's not his chosen. Everybody's not his firstborn.
 
 
-**[John 1:11-12](/bible/john/1#v11)**  *[[41:28](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2488s)]*
+**[John 1:11-12](/bible/john/1#v11)**  *[[41:45](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2505s)]*
 
 > <sup>[11](/bible/john/1#v11)</sup> He came unto his own, and his own received him not.
 
@@ -298,63 +298,63 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - as received him: This is what Christians try, to throw everybody in there. We going to prove it.
 
 
-**[John 6:15](/bible/john/6#v15)**  *[[42:22](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2542s)]*
+**[John 6:15](/bible/john/6#v15)**  *[[43:11](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2591s)]*
 
 > <sup>[15](/bible/john/6#v15)</sup> When Jesus therefore perceived that they would come and take him by force, to make him a king, he departed again into a mountain himself alone.
 
 - him a king: So, they obviously didn't reject Christ. These Jews didn't reject Christ. They wanted to make Christ king.
 
 
-**[John 8:31](/bible/john/8#v31)**  *[[43:17](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2597s)]*
+**[John 8:31](/bible/john/8#v31)**  *[[43:50](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2630s)]*
 
 > <sup>[31](/bible/john/8#v31)</sup> Then said Jesus to those Jews which believed on him, If ye continue in my word, then are ye my disciples indeed;
 
 - believed on him: What? I thought all the Jews rejected him.
 
 
-**[John 11:45](/bible/john/11#v45)**  *[[43:17](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2597s)]*
+**[John 11:45](/bible/john/11#v45)**  *[[44:16](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2656s)]*
 
 > <sup>[45](/bible/john/11#v45)</sup> Then many of the Jews which came to Mary, and had seen the things which Jesus did, believed on him.
 
 - believed on him: Y'all see that right there? The Jews believed on him.
 
 
-**[John 12:11](/bible/john/12#v11)**  *[[44:15](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2655s)]*
+**[John 12:11](/bible/john/12#v11)**  *[[44:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2673s)]*
 
 > <sup>[11](/bible/john/12#v11)</sup> Because that by reason of him many of the Jews went away, and believed on Jesus.
 
 - believed on Jesus: Christianity is a garbage religion. They just twist things and lie, lie, lie.
 
 
-**[John 12:42](/bible/john/12#v42)**  *[[44:15](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2655s)]*
+**[John 12:42](/bible/john/12#v42)**  *[[44:59](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2699s)]*
 
 > <sup>[42](/bible/john/12#v42)</sup> Nevertheless among the chief rulers also many believed on him; but because of the Pharisees they did not confess him, lest they should be put out of the synagogue:
 
 - believed on him: So that's a damnable lie from hell when they say the Jews rejected Christ.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[45:12](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2712s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[45:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2727s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - all his commandments: When people ask you what is your religion, God only gave us the commandments. That is the religion. The word religion comes from the Greek word religio, which means to hold back, keep down, and restrain. God's commandments holds us back, keeps us down, and restrains us from adultery, from stealing, from lying. That's what true religion does.
 
 
-*[[46:59](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2819s)]* **Religion in the Bible** — Don't get hemmed up on the street saying the word religion ain't in the Bible. A Christian will embarrass you. And a religion that all of them verses is talking about is God's commandments.
+*[[47:24](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2844s)]* **Religion in the Bible** — Don't get hemmed up on the street saying the word religion ain't in the Bible. A Christian will embarrass you. And a religion that all of them verses is talking about is God's commandments.
 
-**[1 Maccabees 2:19](/bible/1-maccabees/2#v19)**  *[[47:53](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2873s)]*
+**[1 Maccabees 2:19](/bible/1-maccabees/2#v19)**  *[[48:17](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2897s)]*
 
 > <sup>[19](/bible/1-maccabees/2#v19)</sup> Then Mattathias answered and spake with a loud voice, Though all the nations that are under the king’s dominion obey him, and fall away every one from the religion of their fathers, and give consent to his commandments:
 
 
-**[2 Maccabees 14:38](/bible/2-maccabees/14#v38)**  *[[47:53](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2873s)]*
+**[2 Maccabees 14:38](/bible/2-maccabees/14#v38)**  *[[48:39](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2919s)]*
 
 > <sup>[38](/bible/2-maccabees/14#v38)</sup> For in the former times, when they mingled not themselves with the Gentiles, he had been accused of Judaism, and did boldly jeopard his body and life with all vehemency for the religion of the Jews.
 
 - of the Jews: So the Jews did have a religion. It's God's commandments.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[49:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2973s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[49:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2983s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -365,7 +365,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - shall buy you: No man shall redeem us from that curse of slavery.
 
 
-**[Amos 7:17](/bible/amos/7#v17)**  *[[49:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=2973s)]*
+**[Amos 7:17](/bible/amos/7#v17)**  *[[50:26](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3026s)]*
 
 > <sup>[17](/bible/amos/7#v17)</sup> Therefore thus saith the Lord; Thy wife shall be an harlot in the city, and thy sons and thy daughters shall fall by the sword, and thy land shall be divided by line; and thou shalt die in a polluted land: and Israel shall surely go into captivity forth of his land.
 
@@ -374,7 +374,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - a polluted land: That polluted land that we were taken to is the United States of America and other places.
 
 
-**[Isaiah 5:7-8](/bible/isaiah/5#v7)**  *[[51:10](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3070s)]*
+**[Isaiah 5:7-8](/bible/isaiah/5#v7)**  *[[51:40](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3100s)]*
 
 > <sup>[7](/bible/isaiah/5#v7)</sup> For the vineyard of the Lord of hosts is the house of Israel, and the men of Judah his pleasant plant: and he looked for judgment, but behold oppression; for righteousness, but behold a cry.
 
@@ -385,7 +385,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - of the earth: Esau sets themselves alone in the midst of the earth. They don't want to be around black people, Latinos.
 
 
-**[Micah 4:10](/bible/micah/4#v10)**  *[[52:09](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3129s)]*
+**[Micah 4:10](/bible/micah/4#v10)**  *[[52:50](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3170s)]*
 
 > <sup>[10](/bible/micah/4#v10)</sup> Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the Lord shall redeem thee from the hand of thine enemies.
 
@@ -398,7 +398,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - shall redeem thee: That's how you know that that's this Babylon.
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[53:46](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3226s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[54:20](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3260s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -409,7 +409,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - a sore destruction: Destruction is coming, brothers and sisters.
 
 
-**[Deuteronomy 28:25](/bible/deuteronomy/28#v25)**  *[[54:32](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3272s)]*
+**[Deuteronomy 28:25](/bible/deuteronomy/28#v25)**  *[[56:04](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3364s)]*
 
 > <sup>[25](/bible/deuteronomy/28#v25)</sup> The Lord shall cause thee to be smitten before thine enemies: thou shalt go out one way against them, and flee seven ways before them: and shalt be removed into all the kingdoms of the earth.
 
@@ -418,7 +418,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 - of the earth: Slavery. Meaning we will go to war with our enemies and lose the battle.
 
 
-**[1 Kings 8:44-46](/bible/1-kings/8#v44)**  *[[56:17](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3377s)]*
+**[1 Kings 8:44-46](/bible/1-kings/8#v44)**  *[[57:03](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3423s)]*
 
 > <sup>[44](/bible/1-kings/8#v44)</sup> If thy people go out to battle against their enemy, whithersoever thou shalt send them, and shall pray unto the Lord toward the city which thou hast chosen, and toward the house that I have built for thy name:
 
@@ -437,7 +437,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "money", "satan", "the-america
 
 <div class="reading">
 
-Reading from *The Image of the Black in Western Art*, by David Bindman and Henry Louis Gates · read by Captain Uri  *[[57:52](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3472s)]*
+Reading from *The Image of the Black in Western Art*, by David Bindman and Henry Louis Gates · read by Captain Uri  *[[58:21](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3501s)]*
 
 > The image of the black in western art.
 
@@ -448,7 +448,7 @@ Reading from *The Image of the Black in Western Art*, by David Bindman and Henry
 
 *[[59:31](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3571s)]* **In The News: A man in the video, at Magdeburg Cathedral, on St. Maurice: "He was born in Egypt ... He was a Roman soldier. And when his commander said to him, 'You need to slay that Christian village,' he refused."** — And just in case anybody's, "Oh, he was born in Egypt, so he's not an Israelite." Oh, yes, he is. These are our people that ruled Europe. We conquered the white men. We pushed them out of Europe into the Caucasus Mountains. That's what we did.
 
-**[2 Maccabees 1:1](/bible/2-maccabees/1#v1)**  *[[1:00:28](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3628s)]*
+**[2 Maccabees 1:1](/bible/2-maccabees/1#v1)**  *[[1:01:09](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3669s)]*
 
 > <sup>[1](/bible/2-maccabees/1#v1)</sup> The brethren, the Jews that be at Jerusalem and in the land of Judea, wish unto the brethren, the Jews that are throughout Egypt, health and peace:
 
@@ -457,7 +457,7 @@ Reading from *The Image of the Black in Western Art*, by David Bindman and Henry
 
 <div class="reading">
 
-Reading from *Art Treasures of Russia* (on screen) · read by Captain Uri  *[[1:05:32](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=3932s)]*
+Reading from *Art Treasures of Russia* (on screen) · read by Captain Uri  *[[1:07:21](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=4041s)]*
 
 > Christ-armed horsemen advancing in triple rank toward the heavenly city symbolize the Russian people, God's chosen ones, the new Israel.
 
@@ -472,7 +472,7 @@ Reading from *Art Treasures of Russia* (on screen) · read by Captain Uri  *[[1:
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave* · read by Captain Uri  *[[1:15:28](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=4528s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave* · read by Captain Uri  *[[1:15:52](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=4552s)]*
 
 > Completely break the female horse until she becomes very gentle, whereas you or anybody can ride her in comfort.
 
@@ -481,7 +481,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave* · read by Capt
 </div>
 
 
-**[Joel 3:3](/bible/joel/3#v3)**  *[[1:16:21](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=4581s)]*
+**[Joel 3:3](/bible/joel/3#v3)**  *[[1:16:37](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=4597s)]*
 
 > <sup>[3](/bible/joel/3#v3)</sup> And they have cast lots for my people; and have given a boy for an harlot, and sold a girl for wine, that they might drink.
 
@@ -490,7 +490,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave* · read by Capt
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · read by Captain Uri  *[[1:16:21](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=4581s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · read by Captain Uri  *[[1:18:03](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=4683s)]*
 
 > Tie each leg to a different horse in opposite directions, set him on fire and beat both horses to pull him apart in front of the remaining
 
@@ -511,7 +511,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · 
 </div>
 
 
-**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:25:02](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=5102s)]*
+**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:25:47](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=5147s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 
@@ -520,7 +520,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · 
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · read by Captain Uri  *[[1:25:55](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=5155s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · read by Captain Uri  *[[1:26:59](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=5219s)]*
 
 > For fear of the young male's life, she will psychologically train him to be mentally weak and dependent, but physically strong.
 
@@ -537,7 +537,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · 
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · read by Captain Uri  *[[1:30:50](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=5450s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · read by Captain Uri  *[[1:32:02](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=5522s)]*
 
 > We have created an orbiting cycle that turns in its own axis forever, unless a phenomenon occurs and reshifts the positions of the female savages.
 
@@ -550,7 +550,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · 
 
 *[[1:39:55](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=5995s)]* **In The News: A narrator in the video: "After Britain abolished the slave trade in 1807 and slavery itself in 1833, slave owners were compensated for their loss of property."** — See that, how they praise Britain, but they paid all the slave owners millions upon millions of dollars. You can't make this up. So, the same judgment for a murderer, a rapist, and a kidnapper, all three in one, is the same judgment for Britain.
 
-**[Zechariah 1:14-15](/bible/zechariah/1#v14)**  *[[1:40:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6043s)]*
+**[Zechariah 1:14-15](/bible/zechariah/1#v14)**  *[[1:41:11](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6071s)]*
 
 > <sup>[14](/bible/zechariah/1#v14)</sup> So the angel that communed with me said unto me, Cry thou, saying, Thus saith the Lord of hosts; I am jealous for Jerusalem and for Zion with a great jealousy.
 >
@@ -565,7 +565,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave* (continued) · 
 
 <div class="reading">
 
-Reading from The Ku Klux Klan (on screen) · read by Captain Uri  *[[1:41:38](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6098s)]*
+Reading from The Ku Klux Klan (on screen) · read by Captain Uri  *[[1:41:58](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6118s)]*
 
 > The first Ku Klux Klan was founded on December 24th, 1865,
 
@@ -576,7 +576,7 @@ Reading from The Ku Klux Klan (on screen) · read by Captain Uri  *[[1:41:38](ht
 
 <div class="reading">
 
-Reading from A list of initiatives after slavery (on screen) · read by Captain Uri  *[[1:43:24](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6204s)]*
+Reading from A list of initiatives after slavery (on screen) · read by Captain Uri  *[[1:45:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6327s)]*
 
 > Number four, convict leasing. This system exploited black prisoners, often arrested for minor offenses, forcing them to work under brutal conditions for private enterprises.
 
@@ -589,7 +589,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 </div>
 
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:51:44](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6704s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:52:50](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6770s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -598,7 +598,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - none pursueth you: That sums us up right there.
 
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:56:31](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=6991s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:56:52](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7012s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 >
@@ -611,7 +611,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - of the children: The heart of the children is us, our minds, to our fathers.
 
 
-**[2 Esdras 1:38-40](/bible/2-esdras/1#v38)**  *[[1:57:23](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7043s)]*
+**[2 Esdras 1:38-40](/bible/2-esdras/1#v38)**  *[[1:57:56](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7076s)]*
 
 > <sup>[38](/bible/2-esdras/1#v38)</sup> And now, brother, behold what glory; and see the people that cometh from the east:
 >
@@ -620,7 +620,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 > <sup>[40](/bible/2-esdras/1#v40)</sup> Nahum, and Abacuc, Sophonias, Aggeus, Zachary, and Malachy, which is called also an angel of the Lord.
 
 
-**[2 Esdras 2:17-18](/bible/2-esdras/2#v17)**  *[[1:58:11](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7091s)]*
+**[2 Esdras 2:17-18](/bible/2-esdras/2#v17)**  *[[1:58:32](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7112s)]*
 
 > <sup>[17](/bible/2-esdras/2#v17)</sup> Fear not, thou mother of the children: for I have chosen thee, saith the Lord.
 >
@@ -629,7 +629,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - with divers fruits: Those 12 trees are the twelve apostles.
 
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:59:02](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7142s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:59:24](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7164s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
@@ -640,7 +640,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - sufficient for him: Judah be the ones that would create things like that you see on the screen.
 
 
-**[Micah 5:3](/bible/micah/5#v3)**  *[[1:59:53](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7193s)]*
+**[Micah 5:3](/bible/micah/5#v3)**  *[[2:00:06](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7206s)]*
 
 > <sup>[3](/bible/micah/5#v3)</sup> Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel.
 
@@ -649,21 +649,21 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - brethren shall return: We are living these prophecies today, brothers and sisters.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[1:59:53](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7193s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[2:00:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7243s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
 - to your remembrance: Like what? That we are the 12 tribes of Israel. This is the phenomenon Willie Lynch was afraid of.
 
 
-**[Romans 13:11](/bible/romans/13#v11)**  *[[2:00:49](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7249s)]*
+**[Romans 13:11](/bible/romans/13#v11)**  *[[2:01:23](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7283s)]*
 
 > <sup>[11](/bible/romans/13#v11)</sup> And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.
 
 - out of sleep: We've been sleep too long. Sleeping as African-Americans and Puerto Ricans and Jamaicans. Now it's time to wake up.
 
 
-**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:01:39](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7299s)]*
+**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:01:59](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7319s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -674,7 +674,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 > <sup>[11](/bible/hosea/1#v11)</sup> Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
 
-**[Isaiah 10:20-22](/bible/isaiah/10#v20)**  *[[2:02:29](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7349s)]*
+**[Isaiah 10:20-22](/bible/isaiah/10#v20)**  *[[2:02:11](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7331s)]*
 
 > <sup>[20](/bible/isaiah/10#v20)</sup> And it shall come to pass in that day, that the remnant of Israel, and such as are escaped of the house of Jacob, shall no more again stay upon him that smote them; but shall stay upon the Lord, the Holy One of Israel, in truth.
 
@@ -691,7 +691,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - them shall return: Only a remnant shall return. That's Romans 9. They're not all Israel which are of Israel.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[2:04:17](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7457s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[2:05:11](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7511s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -702,9 +702,9 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - fell upon them: The nations are afraid. You don't find it suspicious that a guy stands up in court, he just murdered a bunch of people, "I stand with Israel United in Christ"?
 
 
-*[[2:05:56](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7556s)]* **Economics is not the key to salvation** — You know what some of them say? "Economics, my brother. Economics is the key to salvation." Write this down. Economics is not the key to salvation.
+*[[2:06:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7587s)]* **Economics is not the key to salvation** — You know what some of them say? "Economics, my brother. Economics is the key to salvation." Write this down. Economics is not the key to salvation.
 
-**[Isaiah 52:3](/bible/isaiah/52#v3)**  *[[2:05:56](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7556s)]*
+**[Isaiah 52:3](/bible/isaiah/52#v3)**  *[[2:06:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7593s)]*
 
 > <sup>[3](/bible/isaiah/52#v3)</sup> For thus saith the Lord, Ye have sold yourselves for nought; and ye shall be redeemed without money.
 
@@ -713,7 +713,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - redeemed without money: I thought our redemption is through money. The Bible says we shall be redeemed without money.
 
 
-**[Isaiah 55:1-2](/bible/isaiah/55#v1)**  *[[2:06:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7603s)]*
+**[Isaiah 55:1-2](/bible/isaiah/55#v1)**  *[[2:07:42](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7662s)]*
 
 > <sup>[1](/bible/isaiah/55#v1)</sup> Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price.
 
@@ -734,7 +734,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - delight itself in fatness: Let your soul get fat in the spirit realm, in the word of God. Not your body.
 
 
-**[Sirach 51:23-25](/bible/sirach/51#v23)**  *[[2:08:57](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7737s)]*
+**[Sirach 51:23-25](/bible/sirach/51#v23)**  *[[2:09:33](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7773s)]*
 
 > <sup>[23](/bible/sirach/51#v23)</sup> Draw near unto me, ye unlearned, and dwell in the house of learning.
 
@@ -749,7 +749,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - yourselves without money: Buy this truth, this understanding, without money.
 
 
-**[1 Peter 1:18](/bible/1-peter/1#v18)**  *[[2:09:46](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7786s)]*
+**[1 Peter 1:18](/bible/1-peter/1#v18)**  *[[2:10:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7843s)]*
 
 > <sup>[18](/bible/1-peter/1#v18)</sup> Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold, from your vain conversation received by tradition from your fathers;
 
@@ -758,30 +758,30 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - from your vain conversation: Your vain conversation is "economics is the key. We need to create a new Black Wall Street." Every Black Wall Street we created was destroyed by a white man. What do you think going to happen? Another dynamite dropped down and boom, everybody dead again.
 
 
-**[Jeremiah 6:13](/bible/jeremiah/6#v13)**  *[[2:11:38](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7898s)]*
+**[Jeremiah 6:13](/bible/jeremiah/6#v13)**  *[[2:12:19](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7939s)]*
 
 > <sup>[13](/bible/jeremiah/6#v13)</sup> For from the least of them even unto the greatest of them every one is given to covetousness; and from the prophet even unto the priest every one dealeth falsely.
 
 - every one dealeth falsely: We get around these men with these bright non-biblical ideas and then they always take all our money.
 
 
-**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[2:12:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7947s)]*
+**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[2:13:00](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=7980s)]*
 
 > <sup>[10](/bible/1-timothy/6#v10)</sup> For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.
 
 
-*[[2:17:45](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8265s)]* So, with all that being said, economics is not the key. Our people look for economics. We think money is the way. It's not. We must return to what the Bible says.
+*[[2:17:50](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8270s)]* So, with all that being said, economics is not the key. Our people look for economics. We think money is the way. It's not. We must return to what the Bible says.
 
 *[[2:21:46](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8506s)]* **In The News: A man in the video: "They try to tell our white brothers and sisters that they can't be saved, which is just a total lie ... So, it's all about money."** — I checked this guy's video. He ain't got one video against the white man saying that they're the chosen. But he got a problem with us saying that we're the chosen, and we can prove it in the Bible.
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[2:25:07](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8707s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[2:25:36](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8736s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
 - against the evildoers?: Now you got to know who these evildoers are. Is it Pooky and Ray Ray? It's more than just Pooky and Ray Ray. Talking about a whole society of people.
 
 
-**[Isaiah 14:20](/bible/isaiah/14#v20)**  *[[2:25:57](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8757s)]*
+**[Isaiah 14:20](/bible/isaiah/14#v20)**  *[[2:26:16](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8776s)]*
 
 > <sup>[20](/bible/isaiah/14#v20)</sup> Thou shalt not be joined with them in burial, because thou hast destroyed thy land, and slain thy people: the seed of evildoers shall never be renowned.
 
@@ -790,19 +790,19 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - never be renowned: They are the seed of evildoers. Seed mean genealogy, generations of evildoers. That's them.
 
 
-**[Jeremiah 51:6](/bible/jeremiah/51#v6)**  *[[2:26:53](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8813s)]*
+**[Jeremiah 51:6](/bible/jeremiah/51#v6)**  *[[2:27:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8847s)]*
 
 > <sup>[6](/bible/jeremiah/51#v6)</sup> Flee out of the midst of Babylon, and deliver every man his soul: be not cut off in her iniquity; for this is the time of the Lord’s vengeance; he will render unto her a recompence.
 
 - man his soul: When the Bible talks about flee, it's twofold. The first one is that spiritual understanding. Flee mentally and spiritually from this place.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:27:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8863s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:27:51](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8871s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[2:27:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8863s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[2:28:19](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8899s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -813,7 +813,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - the daughter of Babylon: The daughter of Babylon is Esau, Edom.
 
 
-**[Psalms 137:7-9](/bible/psalms/137#v7)**  *[[2:28:44](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8924s)]*
+**[Psalms 137:7-9](/bible/psalms/137#v7)**  *[[2:29:06](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8946s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 >
@@ -824,14 +824,14 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 > <sup>[9](/bible/psalms/137#v9)</sup> Happy shall he be, that taketh and dasheth thy little ones against the stones.
 
 
-**[Luke 21:21](/bible/luke/21#v21)**  *[[2:29:42](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8982s)]*
+**[Luke 21:21](/bible/luke/21#v21)**  *[[2:30:03](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9003s)]*
 
 > <sup>[21](/bible/luke/21#v21)</sup> Then let them which are in Judea flee to the mountains; and let them which are in the midst of it depart out; and let not them that are in the countries enter thereinto.
 
 - flee to the mountains: I said the first understanding is spiritual, right? The second understanding is not. Christ was saying, when you see Rome come against you, flee to the mountains.
 
 
-**[Matthew 10:23](/bible/matthew/10#v23)**  *[[2:29:42](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=8982s)]*
+**[Matthew 10:23](/bible/matthew/10#v23)**  *[[2:30:30](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9030s)]*
 
 > <sup>[23](/bible/matthew/10#v23)</sup> But when they persecute you in this city, flee ye into another: for verily I say unto you, Ye shall not have gone over the cities of Israel, till the Son of man be come.
 
@@ -840,7 +840,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - man be come: We won't reach all 12 tribes scattered worldwide by the time Christ returns.
 
 
-**[Psalms 137:5-6](/bible/psalms/137#v5)**  *[[2:30:38](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9038s)]*
+**[Psalms 137:5-6](/bible/psalms/137#v5)**  *[[2:31:29](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9089s)]*
 
 > <sup>[5](/bible/psalms/137#v5)</sup> If I forget thee, O Jerusalem, let my right hand forget her cunning.
 
@@ -859,7 +859,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 > <sup>[6](/bible/psalms/137#v6)</sup> If I do not remember thee, let my tongue cleave to the roof of my mouth; if I prefer not Jerusalem above my chief joy.
 
 
-**[Ezekiel 3:26](/bible/ezekiel/3#v26)**  *[[2:34:03](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9243s)]*
+**[Ezekiel 3:26](/bible/ezekiel/3#v26)**  *[[2:34:14](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9254s)]*
 
 > <sup>[26](/bible/ezekiel/3#v26)</sup> And I will make thy tongue cleave to the roof of thy mouth, that thou shalt be dumb, and shalt not be to them a reprover: for they are a rebellious house.
 
@@ -868,7 +868,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - a rebellious house: Our people are rebellious.
 
 
-**[Hebrews 11:14-15](/bible/hebrews/11#v14)**  *[[2:34:53](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9293s)]*
+**[Hebrews 11:14-15](/bible/hebrews/11#v14)**  *[[2:35:27](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9327s)]*
 
 > <sup>[14](/bible/hebrews/11#v14)</sup> For they that say such things declare plainly that they seek a country.
 
@@ -879,7 +879,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - to have returned: But here we are in a polluted land. Here we are in the United States of America. Here we are in Haiti, Jamaica, Trinidad, Panama, Brazil.
 
 
-**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[2:35:39](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9339s)]*
+**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[2:36:30](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9390s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 
@@ -892,7 +892,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - in the earth: Not Haiti, not Kenya, not Congo, not Puerto Rico. It must be Jerusalem. Why? Because that's our motherland.
 
 
-**[Psalms 19:2-4](/bible/psalms/19#v2)**  *[[2:37:19](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9439s)]*
+**[Psalms 19:2-4](/bible/psalms/19#v2)**  *[[2:38:08](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9488s)]*
 
 > <sup>[2](/bible/psalms/19#v2)</sup> Day unto day uttereth speech, and night unto night sheweth knowledge.
 
@@ -907,7 +907,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - all the earth: Guess whose line that is in this day and age? Israel United in Christ. Other camps are teaching you can rape women. God's making sure that's not going throughout the earth.
 
 
-**[Romans 10:13-15](/bible/romans/10#v13)**  *[[2:39:43](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9583s)]*
+**[Romans 10:13-15](/bible/romans/10#v13)**  *[[2:39:49](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9589s)]*
 
 > <sup>[13](/bible/romans/10#v13)</sup> For whosoever shall call upon the name of the Lord shall be saved.
 
@@ -930,9 +930,9 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - they be sent?: We tell you men, get your passports, so that we can send you here and send you there to do the work of God. We can't send a dummy across the world. That's why it's important for the booster club to assist us.
 
 
-*[[2:42:32](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9752s)]* Remember ye the law of Moses, my servant. That's what Elijah was doing. Reminding us who our forefathers were.
+*[[2:43:02](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9782s)]* Remember ye the law of Moses, my servant. That's what Elijah was doing. Reminding us who our forefathers were.
 
-**[Isaiah 44:1-3](/bible/isaiah/44#v1)**  *[[2:42:32](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9752s)]*
+**[Isaiah 44:1-3](/bible/isaiah/44#v1)**  *[[2:43:22](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9802s)]*
 
 > <sup>[1](/bible/isaiah/44#v1)</sup> Yet now hear, O Jacob my servant; and Israel, whom I have chosen:
 >
@@ -943,7 +943,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - thine offspring: Our children.
 
 
-**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[2:44:17](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9857s)]*
+**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[2:44:36](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9876s)]*
 
 > <sup>[23](/bible/proverbs/1#v23)</sup> Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.
 
@@ -952,7 +952,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - spirit unto you: That's the only way you get the Holy Spirit.
 
 
-**[John 14:15-16](/bible/john/14#v15)**  *[[2:44:17](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9857s)]*
+**[John 14:15-16](/bible/john/14#v15)**  *[[2:44:58](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9898s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 >
@@ -961,7 +961,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - you another Comforter: That's the Holy Spirit. Keep my commandments. That's what he's saying to each and every one of us.
 
 
-**[Psalms 1:1-5](/bible/psalms/1#v1)**  *[[2:45:06](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9906s)]*
+**[Psalms 1:1-5](/bible/psalms/1#v1)**  *[[2:45:29](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=9929s)]*
 
 > <sup>[1](/bible/psalms/1#v1)</sup> Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.
 
@@ -990,7 +990,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - in the judgment: You might see these groups today, but you won't see them in the kingdom.
 
 
-**[Ezekiel 47:1-5](/bible/ezekiel/47#v1)**  *[[2:48:06](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=10086s)]*
+**[Ezekiel 47:1-5](/bible/ezekiel/47#v1)**  *[[2:48:48](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=10128s)]*
 
 > <sup>[1](/bible/ezekiel/47#v1)</sup> Afterward he brought me again unto the door of the house; and, behold, waters issued out from under the threshold of the house eastward: for the forefront of the house stood toward the east, and the waters came down from under from the right side of the house, at the south side of the altar.
 
@@ -1011,7 +1011,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 - not pass over: We ain't get to this point yet, but we coming to this, brothers. The word of God is going to cover this earth.
 
 
-**[Revelation 22:1-3](/bible/revelation/22#v1)**  *[[2:51:41](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=10301s)]*
+**[Revelation 22:1-3](/bible/revelation/22#v1)**  *[[2:52:10](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=10330s)]*
 
 > <sup>[1](/bible/revelation/22#v1)</sup> And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.
 
@@ -1030,7 +1030,7 @@ Reading from A list of initiatives after slavery (on screen) · read by Captain 
 
 ## In Closing
 
-*[[2:53:08](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=10388s)]* And with that, we say shalom. All praise. All praise to the Lord.
+*[[2:53:46](https://www.youtube.com/watch?v=mNXWLP9k-WI&t=10426s)]* And with that, we say shalom. All praise. All praise to the Lord.
 
 ---
 

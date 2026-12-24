@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 
 ## Introduction
 
-*[[19:24](https://www.youtube.com/watch?v=khE8u9Idn7o&t=1164s)]* All praises to the Most High. Good to be back in New York, although I was here a couple of weeks ago, but it's always good to come back to the floor that began it all, to the base, to the foundation. I particularly make the point of always trying to pay attention to milestones in our move. It's always important to have those illuminating landmarks or milestones so that you can monitor your progress. I recognize there's a lot of new faces here, which is a good thing actually, because that means that the Most High is drawing in his flock. Every day that passes by is another day shorter to us getting to the kingdom. So my class today is going to be entitled The End and Salvation. I always like to try to draw parallels. In other words, I don't want the scripture to just be words on paper. The idea is to take the words and to morph them into the work that we're doing. When you read the scripture you're not only just reading it, you're reading it and you're seeing the progress, you're extracting the progress out of the words that you see, and that's what gives life unto this work.
+*[[20:26](https://www.youtube.com/watch?v=khE8u9Idn7o&t=1226s)]* All praises to the Most High. Good to be back in New York, although I was here a couple of weeks ago, but it's always good to come back to the floor that began it all, to the base, to the foundation. I particularly make the point of always trying to pay attention to milestones in our move. It's always important to have those illuminating landmarks or milestones so that you can monitor your progress. I recognize there's a lot of new faces here, which is a good thing actually, because that means that the Most High is drawing in his flock. Every day that passes by is another day shorter to us getting to the kingdom. So my class today is going to be entitled The End and Salvation. I always like to try to draw parallels. In other words, I don't want the scripture to just be words on paper. The idea is to take the words and to morph them into the work that we're doing. When you read the scripture you're not only just reading it, you're reading it and you're seeing the progress, you're extracting the progress out of the words that you see, and that's what gives life unto this work.
 
 ## Scriptures Opened
 
-**[Revelation 3:20](/bible/revelation/3#v20)**  *[[23:47](https://www.youtube.com/watch?v=khE8u9Idn7o&t=1427s)]*
+**[Revelation 3:20](/bible/revelation/3#v20)**  *[[24:08](https://www.youtube.com/watch?v=khE8u9Idn7o&t=1448s)]*
 
 > <sup>[20](/bible/revelation/3#v20)</sup> Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.
 
 - Behold, I stand at the door: Who's the I? What door is Christ standing at? It's good to know what this door is talking about.
 
 
-**[Matthew 12:43-44](/bible/matthew/12#v43)**  *[[25:00](https://www.youtube.com/watch?v=khE8u9Idn7o&t=1500s)]*
+**[Matthew 12:43-44](/bible/matthew/12#v43)**  *[[25:23](https://www.youtube.com/watch?v=khE8u9Idn7o&t=1523s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - and when he is come, he findeth it empty, swept, and garnished: So here's the point of why I was talking about Revelation 3. The reason why it's empty, because you've lost a joy, you've lost the tenacity, you've lost the endurance. It became humdrum, boring, no more excitement. And once that happens Satan opens up that door. He knocks and he gets in. He brings furniture, he brings cable TV, he brings Facebook, he brings Instagram, and you're done.
 
 
-**[Revelation 3:20-21](/bible/revelation/3#v20)**  *[[34:16](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2056s)]*
+**[Revelation 3:20-21](/bible/revelation/3#v20)**  *[[35:02](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2102s)]*
 
 > <sup>[20](/bible/revelation/3#v20)</sup> Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.
 
@@ -66,12 +66,12 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - even as I also overcame: Even as I, Christ, also overcame temptation. So whenever we are in a situation where we are tempted and we see the demon on each other, don't just let it sit there. Deal with your brother, deal with your sister. And it is about a number thing, because we need that number to get sealed up so we can get the hell out of here.
 
 
-**[John 14:15](/bible/john/14#v15)**  *[[42:27](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2547s)]*
+**[John 14:15](/bible/john/14#v15)**  *[[43:19](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2599s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
 
-**[John 14:21-23](/bible/john/14#v21)**  *[[43:19](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2599s)]*
+**[John 14:21-23](/bible/john/14#v21)**  *[[43:27](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2607s)]*
 
 > <sup>[21](/bible/john/14#v21)</sup> He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him.
 >
@@ -80,9 +80,9 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 > <sup>[23](/bible/john/14#v23)</sup> Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him.
 
 
-*[[44:05](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2645s)]* You may be thinking that, well, what does this have to do with the title? Well, the end part, it has everything to do with that, because as your awakening continues to occur, the end is being brought in. With every ounce of wake up that comes to the nation of Israel, the clock is running out on the wicked. The wicked has to be revealed, and we will not get our salvation until that actually happens. But the question is, who's going to reveal them? So as long as we stay sleep he will not be revealed, and if he is not revealed we will stay in Babylon till time runs out. So who's going to reveal him? You.
+*[[45:00](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2700s)]* You may be thinking that, well, what does this have to do with the title? Well, the end part, it has everything to do with that, because as your awakening continues to occur, the end is being brought in. With every ounce of wake up that comes to the nation of Israel, the clock is running out on the wicked. The wicked has to be revealed, and we will not get our salvation until that actually happens. But the question is, who's going to reveal them? So as long as we stay sleep he will not be revealed, and if he is not revealed we will stay in Babylon till time runs out. So who's going to reveal him? You.
 
-**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[47:49](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2869s)]*
+**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[48:23](https://www.youtube.com/watch?v=khE8u9Idn7o&t=2903s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -109,11 +109,11 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - till we have sealed the servants of our God in their foreheads: So the objective was not to permanently stop them from hurting the earth. He says only stop them now until these Israelites are sealed up. Once they're sealed up, let it loose.
 
 
-*[[52:41](https://www.youtube.com/watch?v=khE8u9Idn7o&t=3161s)]* **A Change of Worlds** — Now, a change of worlds. I'm gonna tell you where that term comes from. Some of us was actually back in the old school. I'm talking about the actual building. That's where the name One West came from, because it was an actual address. It was an address on a building, One West 125th Street. That's the school that I came through, that's the school that Bishop came through. The school was dissolved in 1995. This is my personal book that I kept all those years. This book was called A Change of Worlds. I purchased this book before I walked into the school. So why am I showing this? Because this is the point of us progressing. That seed, it began, and we began to expand throughout the years. Although the school fell apart, brothers came from there and started again to keep this mission going up to where we are now.
+*[[53:37](https://www.youtube.com/watch?v=khE8u9Idn7o&t=3217s)]* **A Change of Worlds** — Now, a change of worlds. I'm gonna tell you where that term comes from. Some of us was actually back in the old school. I'm talking about the actual building. That's where the name One West came from, because it was an actual address. It was an address on a building, One West 125th Street. That's the school that I came through, that's the school that Bishop came through. The school was dissolved in 1995. This is my personal book that I kept all those years. This book was called A Change of Worlds. I purchased this book before I walked into the school. So why am I showing this? Because this is the point of us progressing. That seed, it began, and we began to expand throughout the years. Although the school fell apart, brothers came from there and started again to keep this mission going up to where we are now.
 
 *[[58:54](https://www.youtube.com/watch?v=khE8u9Idn7o&t=3534s)]* Before I came to the school, this was in 1991. I was working in an electronics store, and this woman came in, and she said, guess who's going to rule the world next? You know what my dumb behind said? China. She looked at me, she said, no, the black man. And she got me thinking. How in the world we gonna rule anything? But that was enough to get the spark plug going, and it's amazing how the Lord taps you once, like it says in Job.
 
-**[Job 33:13-16](/bible/job/33#v13)**  *[[59:45](https://www.youtube.com/watch?v=khE8u9Idn7o&t=3585s)]*
+**[Job 33:13-16](/bible/job/33#v13)**  *[[1:00:41](https://www.youtube.com/watch?v=khE8u9Idn7o&t=3641s)]*
 
 > <sup>[13](/bible/job/33#v13)</sup> Why dost thou strive against him? for he giveth not account of any of his matters.
 
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - Then he openeth the ears of men, and sealeth their instruction: He sealeth up their instructions to make his prophecies come to pass. I didn't perceive that the Lord was calling me, just like the Lord is calling you. Y'all remember exactly when you went from negro to godhood.
 
 
-**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[1:04:25](https://www.youtube.com/watch?v=khE8u9Idn7o&t=3865s)]*
+**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[1:04:44](https://www.youtube.com/watch?v=khE8u9Idn7o&t=3884s)]*
 
 > <sup>[7](/bible/2-esdras/6#v7)</sup> Then answered I and said, What shall be the parting asunder of the times? or when shall be the end of the first, and the beginning of it that followeth?
 
@@ -163,14 +163,14 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
     When the wicked bears rule the people mourn, but when the righteous are in rulership the people rejoice. So the nation's going to either follow Esau or they're going to follow us. So that's what it means to be between the two of us.
 
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[1:11:28](https://www.youtube.com/watch?v=khE8u9Idn7o&t=4288s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[1:11:57](https://www.youtube.com/watch?v=khE8u9Idn7o&t=4317s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - Gather yourselves together, yea, gather together, O nation not desired: When I say organization I want to make it clear that I am not talking about organization in a carnal sense. The Bible itself is talking about organization. Do all of the people in the nation, do they all cook? Because if they all cook, who's building houses? So when you talk about a nation coming together, this is where you organize systems of unity. That's how we were able to come from Bishop's basement to 1088 to Paulding to now we're here.
 
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:17:02](https://www.youtube.com/watch?v=khE8u9Idn7o&t=4622s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:17:48](https://www.youtube.com/watch?v=khE8u9Idn7o&t=4668s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
@@ -191,9 +191,9 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - a man and a wife that agree together: The New York City subway system, transit bus system, your stores open up at this time, they closed at this time. All of these different departments and systems have to work in a certain level of synchronicity to make sure that the people get to work on time.
 
 
-*[[1:21:57](https://www.youtube.com/watch?v=khE8u9Idn7o&t=4917s)]* If we did not organize, could we be on the street teaching? How is he going to be revealed if we're not even organized? Here we got brothers that didn't grow up together, but when they came together they were organized to the point where they knew how to set up a camp. That's organization.
+*[[1:22:15](https://www.youtube.com/watch?v=khE8u9Idn7o&t=4935s)]* If we did not organize, could we be on the street teaching? How is he going to be revealed if we're not even organized? Here we got brothers that didn't grow up together, but when they came together they were organized to the point where they knew how to set up a camp. That's organization.
 
-**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[1:24:26](https://www.youtube.com/watch?v=khE8u9Idn7o&t=5066s)]*
+**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[1:25:31](https://www.youtube.com/watch?v=khE8u9Idn7o&t=5131s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 >
@@ -202,9 +202,9 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
 
-*[[1:27:00](https://www.youtube.com/watch?v=khE8u9Idn7o&t=5220s)]* **Organized systems** — So basically it's us, as to the reason why the end is not here yet. We got to be able to deal with each other, to make sure that none of us fall off. As leaders it is our job to assess what the nation needs. We are to examine, look at the causes and look at the situations, and then organize systems to deal with that. We have a wellness check system. We have elderly people in our congregation, we have people that live alone, and if they live alone, who would check on them? All of this represents the end of our captivity and the beginning of our salvation. We are an organized nation of Israel, and that order and that organization is what helps us get to where we're trying to go.
+*[[1:27:27](https://www.youtube.com/watch?v=khE8u9Idn7o&t=5247s)]* **Organized systems** — So basically it's us, as to the reason why the end is not here yet. We got to be able to deal with each other, to make sure that none of us fall off. As leaders it is our job to assess what the nation needs. We are to examine, look at the causes and look at the situations, and then organize systems to deal with that. We have a wellness check system. We have elderly people in our congregation, we have people that live alone, and if they live alone, who would check on them? All of this represents the end of our captivity and the beginning of our salvation. We are an organized nation of Israel, and that order and that organization is what helps us get to where we're trying to go.
 
-**[Ezekiel 11:16-20](/bible/ezekiel/11#v16)**  *[[1:34:19](https://www.youtube.com/watch?v=khE8u9Idn7o&t=5659s)]*
+**[Ezekiel 11:16-20](/bible/ezekiel/11#v16)**  *[[1:35:07](https://www.youtube.com/watch?v=khE8u9Idn7o&t=5707s)]*
 
 > <sup>[16](/bible/ezekiel/11#v16)</sup> Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.
 
@@ -239,14 +239,14 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - That they may walk in my statutes, and keep mine ordinances, and do them: We will understand organization. We will learn how to love each other, the unity of brethren, the love of neighbors.
 
 
-**[Malachi 4:1](/bible/malachi/4#v1)**  *[[1:40:20](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6020s)]*
+**[Malachi 4:1](/bible/malachi/4#v1)**  *[[1:41:39](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6099s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
 - For, behold, the day cometh, that shall burn as an oven: Now, this is the plan of God. He said, I want you to understand that there's going to come a day when it shall feel like you're inside an oven. Can you imagine a prophet trying to imagine what he's writing?
 
 
-**[2 Peter 1:20-21](/bible/2-peter/1#v20)**  *[[1:41:52](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6112s)]*
+**[2 Peter 1:20-21](/bible/2-peter/1#v20)**  *[[1:42:25](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6145s)]*
 
 > <sup>[20](/bible/2-peter/1#v20)</sup> Knowing this first, that no prophecy of the scripture is of any private interpretation.
 
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - but holy men of God spake as they were moved by the Holy Ghost: Try to imagine what was moved in Malachi's mind to write this. Try to imagine him trying to materialize nuclear fallout. He said, well, how can I describe this? I know, an oven at full blast with all kind of wood in there, just rolling, the oven turn red. They did not have any kind of weaponry back then that will even come close to this.
 
 
-**[Malachi 4:1-3](/bible/malachi/4#v1)**  *[[1:43:47](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6227s)]*
+**[Malachi 4:1-3](/bible/malachi/4#v1)**  *[[1:44:27](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6267s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
@@ -280,12 +280,12 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - And ye shall tread down the wicked: So once we get our minds right, the power comes. Can't put power in the hands of a fool. When we decided to not walk with God, with following what he said, he says, okay, you can't walk with me, so I gotta take your power away and let you go up under your enemies.
 
 
-**[Matthew 11:12](/bible/matthew/11#v12)**  *[[1:52:16](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6736s)]*
+**[Matthew 11:12](/bible/matthew/11#v12)**  *[[1:53:03](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6783s)]*
 
 > <sup>[12](/bible/matthew/11#v12)</sup> And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.
 
 
-**[Malachi 4:3-6](/bible/malachi/4#v3)**  *[[1:54:43](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6883s)]*
+**[Malachi 4:3-6](/bible/malachi/4#v3)**  *[[1:55:41](https://www.youtube.com/watch?v=khE8u9Idn7o&t=6941s)]*
 
 > <sup>[3](/bible/malachi/4#v3)</sup> And ye shall tread down the wicked; for they shall be ashes under the soles of your feet in the day that I shall do this, saith the Lord of hosts.
 
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - lest I come and smite the earth with a curse: I have to do this before I bring the destruction.
 
 
-**[Luke 16:10-12](/bible/luke/16#v10)**  *[[2:04:37](https://www.youtube.com/watch?v=khE8u9Idn7o&t=7477s)]*
+**[Luke 16:10-12](/bible/luke/16#v10)**  *[[2:05:33](https://www.youtube.com/watch?v=khE8u9Idn7o&t=7533s)]*
 
 > <sup>[10](/bible/luke/16#v10)</sup> He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.
 
@@ -337,7 +337,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - And if ye have not been faithful in that which is another man's: That's crystal clear. God ain't never gonna get us out of here if we don't learn how to deal properly with each other now.
 
 
-**[Revelation 12:9-12](/bible/revelation/12#v9)**  *[[2:09:47](https://www.youtube.com/watch?v=khE8u9Idn7o&t=7787s)]*
+**[Revelation 12:9-12](/bible/revelation/12#v9)**  *[[2:10:39](https://www.youtube.com/watch?v=khE8u9Idn7o&t=7839s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -362,7 +362,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - because he knoweth that he hath but a short time: Because he's watching you wake up. Every last one of you that wake up is another brick being stacked in our favor and another brick being taken away from him. You can't get no more opposite than Esau and Jacob. He calls himself white and he calls you black. Two extreme opposites.
 
 
-**[Isaiah 47:1-13](/bible/isaiah/47#v1)**  *[[2:15:56](https://www.youtube.com/watch?v=khE8u9Idn7o&t=8156s)]*
+**[Isaiah 47:1-13](/bible/isaiah/47#v1)**  *[[2:15:49](https://www.youtube.com/watch?v=khE8u9Idn7o&t=8149s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -417,7 +417,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - Let now the astrologers, the stargazers, the monthly prognosticators, stand up, and save thee: So these things are going to come upon this man. Why? Because we're waking up, and the Most High is getting ready to bring them down.
 
 
-**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[2:22:48](https://www.youtube.com/watch?v=khE8u9Idn7o&t=8568s)]*
+**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[2:23:25](https://www.youtube.com/watch?v=khE8u9Idn7o&t=8605s)]*
 
 > <sup>[7](/bible/2-thessalonians/2#v7)</sup> For the mystery of iniquity doth already work: only he who now letteth will let, until he be taken out of the way.
 
@@ -442,21 +442,21 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
     Until we have sealed the servants of our God in their forehead, meaning in their mind. So when the destruction comes, that's what we're talking about here, the brightness of his coming. That's when he gonna tell those four angels, tear it up, let the bombs fly. Because the word of God would have went out and did its job. Now it's time to liquidate everything.
 
 
-**[Isaiah 13:1](/bible/isaiah/13#v1)**  *[[2:29:57](https://www.youtube.com/watch?v=khE8u9Idn7o&t=8997s)]*
+**[Isaiah 13:1](/bible/isaiah/13#v1)**  *[[2:30:14](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9014s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
 - The burden of Babylon, which Isaiah the son of Amoz did see: This Babylon is not talking about the Babylon that he was in.
 
 
-**[Isaiah 13:19](/bible/isaiah/13#v19)**  *[[2:29:57](https://www.youtube.com/watch?v=khE8u9Idn7o&t=8997s)]*
+**[Isaiah 13:19](/bible/isaiah/13#v19)**  *[[2:30:33](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9033s)]*
 
 > <sup>[19](/bible/isaiah/13#v19)</sup> And Babylon, the glory of kingdoms, the beauty of the Chaldees’ excellency, shall be as when God overthrew Sodom and Gomorrah.
 
 - shall be as when God overthrew Sodom and Gomorrah: How did God overthrow Sodom and Gomorrah? With fire. Ancient Babylon didn't go down like that at all. It was taken over by the Medes.
 
 
-**[Isaiah 13:2-3](/bible/isaiah/13#v2)**  *[[2:30:50](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9050s)]*
+**[Isaiah 13:2-3](/bible/isaiah/13#v2)**  *[[2:31:07](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9067s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
@@ -471,7 +471,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - I have also called my mighty ones: The mighty ones are the angels that have to activate once the words of God go out.
 
 
-**[Amos 3:6-7](/bible/amos/3#v6)**  *[[2:32:10](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9130s)]*
+**[Amos 3:6-7](/bible/amos/3#v6)**  *[[2:32:57](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9177s)]*
 
 > <sup>[6](/bible/amos/3#v6)</sup> Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the Lord hath not done it?
 
@@ -484,7 +484,7 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 - Surely the Lord God will do nothing: In other words, he's not going to move ahead of his prophecies. The Most High wants his prophecies to come out here first, then he gonna have the angels to back it up.
 
 
-**[Isaiah 13:4](/bible/isaiah/13#v4)**  *[[2:34:35](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9275s)]*
+**[Isaiah 13:4](/bible/isaiah/13#v4)**  *[[2:35:27](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9327s)]*
 
 > <sup>[4](/bible/isaiah/13#v4)</sup> The noise of a multitude in the mountains, like as of a great people; a tumultuous noise of the kingdoms of nations gathered together: the Lord of hosts mustereth the host of the battle.
 
@@ -497,13 +497,13 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 
 *[[2:36:21](https://www.youtube.com/watch?v=khE8u9Idn7o&t=9381s)]* **In The News: Nikki Haley, former U.S. ambassador to the United Nations, on President Biden and Afghanistan** — There's been an effort for about 20 years to try to withdraw the troops out of Afghanistan. You had the Afghan soldiers who were being trained by the U.S. for 20 years. There was a pipeline that they wanted to run, and they wanted to work with the Taliban because the Taliban had so much power over there. But not all of them got in bed. You have the hardliners among the Taliban that did not want to have much to do with it. They always talk about, can you bring the troops home, but they know that that's a delicate situation. The advisers told them not to do it. The hell with it, wham, pull them all out, and chaos broke out, and she's complaining about it.
 
-*[[2:48:56](https://www.youtube.com/watch?v=khE8u9Idn7o&t=10136s)]* **In The News: A New York Times article: "How many guns did the US lose track of in Iraq and Afghanistan? Hundreds of thousands."** — So now you have instant terrorists. If these people want to start pushing an agenda, all they got to do is to start attacking the citizens, and America is going to have to get right back in there to quell what they started.
+*[[2:49:08](https://www.youtube.com/watch?v=khE8u9Idn7o&t=10148s)]* **In The News: A New York Times article: "How many guns did the US lose track of in Iraq and Afghanistan? Hundreds of thousands."** — So now you have instant terrorists. If these people want to start pushing an agenda, all they got to do is to start attacking the citizens, and America is going to have to get right back in there to quell what they started.
 
-*[[2:55:00](https://www.youtube.com/watch?v=khE8u9Idn7o&t=10500s)]* **In The News: President Obama: "At the same time we will shift the emphasis of our mission to training and increasing the size of Afghan security forces."** — So you hear what he's saying. If you stick your hand in something slimy, you just can't pull it out clean. So all of them recognize how messy this situation is.
+*[[2:54:53](https://www.youtube.com/watch?v=khE8u9Idn7o&t=10493s)]* **In The News: President Obama: "At the same time we will shift the emphasis of our mission to training and increasing the size of Afghan security forces."** — So you hear what he's saying. If you stick your hand in something slimy, you just can't pull it out clean. So all of them recognize how messy this situation is.
 
-*[[3:03:21](https://www.youtube.com/watch?v=khE8u9Idn7o&t=11001s)]* **In The News: President Trump: "The consequences of a rapid exit are both predictable and unacceptable."** — Did y'all hear what he said? So again it's letting you know how delicate that situation is.
+*[[3:03:52](https://www.youtube.com/watch?v=khE8u9Idn7o&t=11032s)]* **In The News: President Trump: "The consequences of a rapid exit are both predictable and unacceptable."** — Did y'all hear what he said? So again it's letting you know how delicate that situation is.
 
-**[Jeremiah 51:14-15](/bible/jeremiah/51#v14)**  *[[3:10:18](https://www.youtube.com/watch?v=khE8u9Idn7o&t=11418s)]*
+**[Jeremiah 51:14-15](/bible/jeremiah/51#v14)**  *[[3:10:59](https://www.youtube.com/watch?v=khE8u9Idn7o&t=11459s)]*
 
 > <sup>[14](/bible/jeremiah/51#v14)</sup> The Lord of hosts hath sworn by himself, saying, Surely I will fill thee with men, as with caterpillers; and they shall lift up a shout against thee.
 >
@@ -514,11 +514,11 @@ tags: ["IUIC in the ClassRoom", "angels", "salvation", "unity"]
 
 *[[3:19:58](https://www.youtube.com/watch?v=khE8u9Idn7o&t=11998s)]* **In The News: A New York Post article: "Bin Laden warned in 2010 letter that Biden would lead US into crisis."** — So the Lord moved the spirit of bin Laden to prophesy. So the scriptures say for us to rejoice when we see the decline of our enemies.
 
-*[[3:25:19](https://www.youtube.com/watch?v=khE8u9Idn7o&t=12319s)]* **In The News: A pride video: "We'll convert your children. Happens bit by bit, quietly and subtly, and you will barely notice it."** — That's what they don't want. The issue that the radicals are having is that they know that that will segue into what we just saw. They will segue into their streets. That's exactly what happened in America, quietly and subtly, like that dude just said.
+*[[3:26:43](https://www.youtube.com/watch?v=khE8u9Idn7o&t=12403s)]* **In The News: A pride video: "We'll convert your children. Happens bit by bit, quietly and subtly, and you will barely notice it."** — That's what they don't want. The issue that the radicals are having is that they know that that will segue into what we just saw. They will segue into their streets. That's exactly what happened in America, quietly and subtly, like that dude just said.
 
 ## In Closing
 
-*[[3:35:29](https://www.youtube.com/watch?v=khE8u9Idn7o&t=12929s)]* My main focus was what I was teaching in the beginning of it. In spite of what the Lord is doing to set it all up for us to be delivered, let us make sure that we get ourselves together. Hope that y'all understood the point of me bringing this out, for us to mainly understand organization, meaning within ourselves, brothers and sisters, unity. That's what it's about. That's what the law requires us to do. He'll take care of the nations, but when we do what we're supposed to do, he's going to pave the road for us to get out of here.
+*[[3:35:57](https://www.youtube.com/watch?v=khE8u9Idn7o&t=12957s)]* My main focus was what I was teaching in the beginning of it. In spite of what the Lord is doing to set it all up for us to be delivered, let us make sure that we get ourselves together. Hope that y'all understood the point of me bringing this out, for us to mainly understand organization, meaning within ourselves, brothers and sisters, unity. That's what it's about. That's what the law requires us to do. He'll take care of the nations, but when we do what we're supposed to do, he's going to pave the road for us to get out of here.
 
 ---
 

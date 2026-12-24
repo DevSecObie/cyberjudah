@@ -17,25 +17,25 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 
 ## Introduction
 
-*[[4:02](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=242s)]* Shalom, shalom, shalom, Israel. We here, let's take advantage of it while we're sitting in this present; let's take advantage of it. Preserve your soul, because a lot of us, we want to give our soul for anything, but the Lord said we must preserve our soul. How do we preserve that? Knowing that our soul needs instruction, a soul need understanding, the soul need wisdom, the soul need knowledge.
+*[[5:05](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=305s)]* Shalom, shalom, shalom, Israel. We here, let's take advantage of it while we're sitting in this present; let's take advantage of it. Preserve your soul, because a lot of us, we want to give our soul for anything, but the Lord said we must preserve our soul. How do we preserve that? Knowing that our soul needs instruction, a soul need understanding, the soul need wisdom, the soul need knowledge.
 
 ## Scriptures Opened
 
-**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[5:19](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=319s)]*
+**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[5:47](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=347s)]*
 
 > <sup>[1](/bible/proverbs/12#v1)</sup> Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish.
 
 - Whoso loveth instruction loveth knowledge: Why say whosoever love instruction love knowledge? The animal doesn't need what we need today, but we as men and women, we need that knowledge of God to move on. We need the knowledge of God to get it inside us, to cleanse us, to get our mind right.
 
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[6:17](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=377s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[7:20](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=440s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
 - Therefore if any man be in Christ, he is a new creature: Because a lot of us don't accept that we are the new creature in Christ. When you accept you the new creature in Christ, you want to find out what is the creature need, what is your soul need, and your soul need that the instruction, your soul need that knowledge.
 
 
-**[Psalms 94:17](/bible/psalms/94#v17)**  *[[7:19](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=439s)]*
+**[Psalms 94:17](/bible/psalms/94#v17)**  *[[8:05](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=485s)]*
 
 > <sup>[17](/bible/psalms/94#v17)</sup> Unless the Lord had been my help, my soul had almost dwelt in silence.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - This why we must respect these men, these leaders. Unless that God sent them, guess what, our soul would be in silence, man. God is showing you love; to these leaders he reach out to you, but a lot of you ain't going to believe these leaders. That's what a lot of you are going to burn in the fire to come.
 
 
-**[Malachi 4:1-4](/bible/malachi/4#v1)**  *[[10:37](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=637s)]*
+**[Malachi 4:1-4](/bible/malachi/4#v1)**  *[[10:44](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=644s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - Remember ye the law of Moses my servant: Before he destroyed with fire, he wants you to remember. Why he want us to remember the laws of Moses? In the laws of Moses, many things the Lord wants us to understand.
 
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[15:21](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=921s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[16:17](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=977s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - If they speak not according to this word, it is because there is no light in them: You see that: there is no light in them, there is no truth in them.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[16:12](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=972s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[16:57](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1017s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - That all these curses shall come upon thee, and overtake thee: That's what Moses want us to understand: you can choose not to do it, Israel, but remember, you're going to be destroyed. That's what Moses is telling you: you're going to be destroyed. These curses going to destroy you. That's what Moses want us to understand, but we're so stupid to see it until today.
 
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[20:26](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1226s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[20:35](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1235s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - How to love your neighbor gonna become new to you, because you didn't know how to do that in the world. All things gonna become new: God's law is gonna become new, your neighbor's gonna become new, family gonna become new, you're gonna have new family. Everything's gonna become new, but y'all refuse to become the new creature, because you'll love the world so much. The world you love going to be destroyed for sin, but as for you, you better build yourself up, build your soul up.
 
 
-**[1 Kings 8:48-49](/bible/1-kings/8#v48)**  *[[23:00](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1380s)]*
+**[1 Kings 8:48-49](/bible/1-kings/8#v48)**  *[[23:22](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1402s)]*
 
 > <sup>[48](/bible/1-kings/8#v48)</sup> And so return unto thee with all their heart, and with all their soul, in the land of their enemies, which led them away captive, and pray unto thee toward their land, which thou gavest unto their fathers, the city which thou hast chosen, and the house which I have built for thy name:
 
@@ -111,21 +111,21 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - Then hear thou their prayer and their supplication in heaven: So all that time you've been praying all your life, God did not heard that. Because he said: in their return. When you return to the Lord.
 
 
-**[Proverbs 28:9](/bible/proverbs/28#v9)**  *[[25:43](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1543s)]*
+**[Proverbs 28:9](/bible/proverbs/28#v9)**  *[[26:31](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1591s)]*
 
 > <sup>[9](/bible/proverbs/28#v9)</sup> He that turneth away his ear from hearing the law, even his prayer shall be abomination.
 
 - He that turneth away his ear from hearing the law, even his prayer shall be abomination: Which one of you are here who know the law before you become a new creature? Put your hands up, I would like to see you. That's why, being a new creature, you learn these things now.
 
 
-**[Proverbs 28:7](/bible/proverbs/28#v7)**  *[[27:47](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1667s)]*
+**[Proverbs 28:7](/bible/proverbs/28#v7)**  *[[28:22](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1702s)]*
 
 > <sup>[7](/bible/proverbs/28#v7)</sup> Whoso keepeth the law is a wise son: but he that is a companion of riotous men shameth his father.
 
 - Whoso keepeth the law is a wise son: If you keep the laws of God, you wise. You know what make you wise? Because you're keeping the commandment of God. That's what make you a wise son.
 
 
-**[Proverbs 28:4](/bible/proverbs/28#v4)**  *[[28:44](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1724s)]*
+**[Proverbs 28:4](/bible/proverbs/28#v4)**  *[[29:00](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1740s)]*
 
 > <sup>[4](/bible/proverbs/28#v4)</sup> They that forsake the law praise the wicked: but such as keep the law contend with them.
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - But such as keep the law contend with them: We're trying to show them: yo, do this, do that, this is the way of life.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[30:23](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1823s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[30:56](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=1856s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - Not the God of the Bible, though, by the way. The God of the Bible tell you that the day you left his laws, he want to destroy you. That's the God of the Bible; that's the God I'm going to believe. But the day of hell fire, I hope you say the same thing: it's all about love.
 
 
-**[Malachi 4:3-6](/bible/malachi/4#v3)**  *[[38:22](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2302s)]*
+**[Malachi 4:3-6](/bible/malachi/4#v3)**  *[[38:25](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2305s)]*
 
 > <sup>[3](/bible/malachi/4#v3)</sup> And ye shall tread down the wicked; for they shall be ashes under the soles of your feet in the day that I shall do this, saith the Lord of hosts.
 
@@ -168,7 +168,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 > <sup>[6](/bible/malachi/4#v6)</sup> And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse.
 
 
-**[Acts 28:23](/bible/acts/28#v23)**  *[[42:55](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2575s)]*
+**[Acts 28:23](/bible/acts/28#v23)**  *[[44:41](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2681s)]*
 
 > <sup>[23](/bible/acts/28#v23)</sup> And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.
 
@@ -177,14 +177,14 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - Both out of the law of Moses, and out of the prophets: Out of the Quran? Out of the law of Moses. Out of the Book of the Dead? Out of the law of Moses. So now we understand where Paul get his doctrine from. That's why we just read Isaiah 8 and 20: if they don't speak according to this law and the testimony, there's no truth in them. So now we understand the doctrine of Paul, that was according to the laws of Moses and the prophets. So he showed them Christ in the law. All that prophet prophesied of Christ, what would happen to him, how are you gonna suffer from the priest, the high priest and the rest of the Uncle Tom Negros. They put him to death. But I want you to understand: nothing changed under the sun.
 
 
-**[Malachi 4:6](/bible/malachi/4#v6)**  *[[46:15](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2775s)]*
+**[Malachi 4:6](/bible/malachi/4#v6)**  *[[46:58](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2818s)]*
 
 > <sup>[6](/bible/malachi/4#v6)</sup> And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse.
 
 - And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers: Did we know Abraham, Isaac and Jacob? Did we know we come from their stock? Did you know that? None of us know that, but now we're learning that.
 
 
-**[Deuteronomy 10:12](/bible/deuteronomy/10#v12)**  *[[47:12](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2832s)]*
+**[Deuteronomy 10:12](/bible/deuteronomy/10#v12)**  *[[48:30](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=2910s)]*
 
 > <sup>[12](/bible/deuteronomy/10#v12)</sup> And now, Israel, what doth the Lord thy God require of thee, but to fear the Lord thy God, to walk in all his ways, and to love him, and to serve the Lord thy God with all thy heart and with all thy soul,
 
@@ -199,14 +199,14 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - You say the Sunday is the day I'm gonna celebrate God. Are you so stupid you cannot realize these are gods that God didn't want us to serve: the sun god. Why do you think God said he give you a sabbath day? The sabbath day is a holy day. But God said you must fear him. God said you must walk in his all these ways. Then that's how you show him you love him.
 
 
-**[1 John 2:4](/bible/1-john/2#v4)**  *[[53:31](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=3211s)]*
+**[1 John 2:4](/bible/1-john/2#v4)**  *[[55:34](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=3334s)]*
 
 > <sup>[4](/bible/1-john/2#v4)</sup> He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him.
 
 - He that saith, I know him, and keepeth not his commandments, is a liar: We heard that every day; they say I have a personal relationship with God. That's what Satan said. But that will not tell you which god they have the personal relationship with. It's Satan you got a personal relationship with, not the God of the Bible, the God of Abraham, the God of Isaac or the God of Jacob. They ain't keeping no sabbath, they ain't keeping no Passover. If you know God, you're gonna know about Leviticus 23. If you know God, you're gonna know about Leviticus 11, what to eat, what not to eat, you dummy.
 
 
-**[Deuteronomy 10:15](/bible/deuteronomy/10#v15)**  *[[1:01:24](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=3684s)]*
+**[Deuteronomy 10:15](/bible/deuteronomy/10#v15)**  *[[1:02:08](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=3728s)]*
 
 > <sup>[15](/bible/deuteronomy/10#v15)</sup> Only the Lord had a delight in thy fathers to love them, and he chose their seed after them, even you above all people, as it is this day.
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - Even you above all people, as it is this day: God has loved you above all people. God never loved them, but now we're living in a society: God love everybody. You can be a Chinese, God love you. Japanese, God love you. You're gonna find out, the God-love-you doctrine is of the damn devil. God only love you, Israel.
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[1:05:10](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=3910s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[1:05:32](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=3932s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - He hath not dealt so with any nation: If they tell you that, now you gonna believe these devils? God said you have not done so to any nation.
 
 
-**[John 1:1-3](/bible/john/1#v1)**  *[[1:06:03](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=3963s)]*
+**[John 1:1-3](/bible/john/1#v1)**  *[[1:06:56](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4016s)]*
 
 > <sup>[1](/bible/john/1#v1)</sup> In the beginning was the Word, and the Word was with God, and the Word was God.
 
@@ -239,7 +239,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 > <sup>[3](/bible/john/1#v3)</sup> All things were made by him; and without him was not any thing made that was made.
 
 
-**[John 1:14](/bible/john/1#v14)**  *[[1:07:09](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4029s)]*
+**[John 1:14](/bible/john/1#v14)**  *[[1:07:04](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4024s)]*
 
 > <sup>[14](/bible/john/1#v14)</sup> And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - And dwelt among us: The Israelites, because Christ was an Israelite. The king of king coming from the tribe of Judah. That whole nation gonna be surprised, man, when they see the black king. I cannot wait to see the white man face: he gonna turn pink. These damn dogs be rule over us today. But we're going to get back our steam back; we're going to get our self-esteem back.
 
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[1:09:01](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4141s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[1:09:42](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4182s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -259,7 +259,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - All they that keep it shall come to life: When you keep the law, you're going to have life in you. There's a life in the word of God. Don't let the white man deceive you: there's life in it.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[1:10:02](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4202s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[1:10:34](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4234s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -268,7 +268,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - And they are life: There's life in the word of God.
 
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[1:11:01](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4261s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[1:11:13](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4273s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -277,7 +277,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - But such as leave it shall die: The state of mind we was in, we were dead. You don't want to go back to your sin, because guess what, sin leads you to a state of death. That means that there's nothing good in you. So when you see your mom, your auntie, your cousin, your uncle, they are dead; there's no life in them. Why are we preparing our soul for salvation? Guess what, they're just eating chicken right now.
 
 
-**[Ephesians 2:1-2](/bible/ephesians/2#v1)**  *[[1:13:24](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4404s)]*
+**[Ephesians 2:1-2](/bible/ephesians/2#v1)**  *[[1:13:53](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4433s)]*
 
 > <sup>[1](/bible/ephesians/2#v1)</sup> And you hath he quickened, who were dead in trespasses and sins;
 
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 
 *[[1:21:38](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=4898s)]* **In The News: Pictures on the screen of black women in blonde wigs** — We confused, man. Look at that black woman, what that become. The most precious people in the planet earth, the black woman, precious in the eyes of God: look what she become. That's the work of sin, brothers. That's the work of sin.
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[1:24:31](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5071s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[1:25:14](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5114s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -301,9 +301,9 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - But such as leave it shall die: When you leave it, you're gonna die. Without God's law you are dead: dead of knowledge, dead of everything, of who you are. Because of your sin you lost everything. Come on, sis, it's time for us to repent out of that low self-esteem mindset. It's a low self-esteem mindset, man, because we disobey God's commandments. That's what happened to us, man, as a people: we disobey God's commandment, so now we become low.
 
 
-*[[1:26:18](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5178s)]* This is the thing we must build. The class is about preserving your soul. Always remember, is a lot to learn, is a lot to study, because we got so much layer of doctrine inside our mind. We got to remove these things from our mind, man. Believe it or not, we fighting against ourselves, all that doctrines since we was young.
+*[[1:26:58](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5218s)]* This is the thing we must build. The class is about preserving your soul. Always remember, is a lot to learn, is a lot to study, because we got so much layer of doctrine inside our mind. We got to remove these things from our mind, man. Believe it or not, we fighting against ourselves, all that doctrines since we was young.
 
-**[2 Esdras 8:8-12](/bible/2-esdras/8#v8)**  *[[1:27:05](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5225s)]*
+**[2 Esdras 8:8-12](/bible/2-esdras/8#v8)**  *[[1:27:54](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5274s)]*
 
 > <sup>[8](/bible/2-esdras/8#v8)</sup> For when the body is fashioned now in the mother’s womb, and thou givest it members, thy creature is preserved in fire and water, and nine months doth thy workmanship endure thy creature which is created in her.
 
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - Thou broughtest it up with thy righteousness: That's like when you have dumb people saying their kids is too young to teach. At that age of the baby, that baby observe a lot of stuff, because the information coming from everywhere: from what he see, from what he heard. You just put a little baby in front of the TV, you thinking that it's not observing anything: you just stupid. He's programmed the whole thing. He's open to program; this information coming in.
 
 
-**[Deuteronomy 6:6-9](/bible/deuteronomy/6#v6)**  *[[1:33:08](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5588s)]*
+**[Deuteronomy 6:6-9](/bible/deuteronomy/6#v6)**  *[[1:33:21](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=5601s)]*
 
 > <sup>[6](/bible/deuteronomy/6#v6)</sup> And these words, which I command thee this day, shall be in thine heart:
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - And on thy gates: Why do you think the Lord is telling you that? Because it's easy for you to forget. You have to write this thing down. Something wrong with you, because you so are addicted to the American dream. Their dream is the nightmare. Their dream gonna destroy many souls.
 
 
-**[2 Esdras 8:12-14](/bible/2-esdras/8#v12)**  *[[1:43:13](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=6193s)]*
+**[2 Esdras 8:12-14](/bible/2-esdras/8#v12)**  *[[1:43:38](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=6218s)]*
 
 > <sup>[12](/bible/2-esdras/8#v12)</sup> Thou broughtest it up with thy righteousness, and nurturedst it in thy law, and reformedst it with thy judgment.
 
@@ -372,7 +372,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - If therefore thou shalt destroy him which with so great labour was fashioned: As easy you create it, is easy you destroy it, if they ain't right. Among us right now, I guarantee you, next year you might be not here. You don't want to be like the brother; you don't want to be like the sister, because guess what: lust and covetous will grab you back in the world, put you back in the world quick and speedily.
 
 
-**[Mark 4:15-17](/bible/mark/4#v15)**  *[[1:47:33](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=6453s)]*
+**[Mark 4:15-17](/bible/mark/4#v15)**  *[[1:47:54](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=6474s)]*
 
 > <sup>[15](/bible/mark/4#v15)</sup> And these are they by the way side, where the word is sown; but when they have heard, Satan cometh immediately, and taketh away the word that was sown in their hearts.
 
@@ -389,14 +389,14 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - And so endure but for a time: That sister that is sitting next to you, she might endure for the time. This thing here is a full time.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:51:44](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=6704s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:52:19](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=6739s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
 - This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night: When you read that verse, is telling you this is a full-time job. It's not a part-time job you open it when you please. You want to build a strong foundation, you got to study the thing. You have to study it. Let them be your partner, just study together: let's go over five chapters, let's go the full chapter together. This thing is a full-time, brother; it's not a part-time job.
 
 
-**[Mark 4:17-19](/bible/mark/4#v17)**  *[[1:58:04](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=7084s)]*
+**[Mark 4:17-19](/bible/mark/4#v17)**  *[[1:58:31](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=7111s)]*
 
 > <sup>[17](/bible/mark/4#v17)</sup> And have no root in themselves, and so endure but for a time: afterward, when affliction or persecution ariseth for the word’s sake, immediately they are offended.
 
@@ -417,7 +417,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - And it becometh unfruitful: The brother, the sister become unfruitful when the word being choked. He don't open the Bible no more; the Bible now is the fairy tale. You're still hanging with your wicked family; what you think going to happen to you? One thing I learned coming to this truth: guess what, you got to meditate in these words, man. You got to read the book.
 
 
-**[2 Esdras 8:12-14](/bible/2-esdras/8#v12)**  *[[2:14:18](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8058s)]*
+**[2 Esdras 8:12-14](/bible/2-esdras/8#v12)**  *[[2:14:45](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8085s)]*
 
 > <sup>[12](/bible/2-esdras/8#v12)</sup> Thou broughtest it up with thy righteousness, and nurturedst it in thy law, and reformedst it with thy judgment.
 >
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - The Lord we just read in Deuteronomy 28 and 15: when you decide not to do it, he gonna destroy you. These curses destroy us, bro. Look where we are: in America, working 9 to 5. But at one time we have our own kingdom going, man. What happened to you, son of God? Look where you at: in America. Son of God is in America serving hard bondage. Hardly know who you are, hardly know your identity. That's what sin does. Now we trying to build you back up, but some of you are very deceiving; you're coming with the same mentality. You are a new creature: build upon that. The laws of God is the foundation.
 
 
-**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[2:17:51](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8271s)]*
+**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[2:18:54](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8334s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 
@@ -441,7 +441,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - But if thou wilt enter into life, keep the commandments: If you want life, family, Christ said to do what? Then if you're not studying, how could you keep that commandment when you don't do no study? That's why they say: if you love me, do what? Keeping his commandments, that's when you show him you love him. Every class you see that we do in IUIC is to train in your mind. That's what we all want, brothers; that's why you're up in here: for life. You have to know it's your soul. You got to get this thing in you, man: study.
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[2:21:27](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8487s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[2:22:14](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8534s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -450,7 +450,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - Rightly dividing the word of truth: That's what we have to do: rightly divide. When you study, you rightly divide the word of truth. That's why the study is important.
 
 
-**[2 Esdras 7:20-21](/bible/2-esdras/7#v20)**  *[[2:22:21](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8541s)]*
+**[2 Esdras 7:20-21](/bible/2-esdras/7#v20)**  *[[2:22:57](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8577s)]*
 
 > <sup>[20](/bible/2-esdras/7#v20)</sup> For there be many that perish in this life, because they despise the law of God that is set before them.
 
@@ -469,7 +469,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 - And what they should observe to avoid punishment: The laws was given to you to do what? To observe. What punishment? From who? From God. You don't want no punishment, you're going to keep the law. You see how easy it is.
 
 
-**[Romans 13:1-3](/bible/romans/13#v1)**  *[[2:26:40](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8800s)]*
+**[Romans 13:1-3](/bible/romans/13#v1)**  *[[2:27:08](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=8828s)]*
 
 > <sup>[1](/bible/romans/13#v1)</sup> Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.
 
@@ -498,7 +498,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "the-word"]
 
 ## In Closing
 
-*[[2:32:19](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=9139s)]* All right, I'm hoping you'll get this class, man. I'm hoping you'll get this thing inside. That's how you become a new creature: by uploading God's laws. If you're a new creature, your job is to upload the law. You cannot say I'm a new creature, you don't study. You cannot say I'm gonna preserve my soul, you don't do nothing. Just like, yo, I'm gonna preserve this meat, but I'm gonna leave it outside: make no damn sense. You have to put it a place to preserve it, right, which is the refrigerator. But you wanna preserve your soul, you don't study; you wanna become the new creature, but you don't upload anything. Come on, brother.
+*[[2:33:04](https://www.youtube.com/watch?v=YHwqUUCrAT4&t=9184s)]* All right, I'm hoping you'll get this class, man. I'm hoping you'll get this thing inside. That's how you become a new creature: by uploading God's laws. If you're a new creature, your job is to upload the law. You cannot say I'm a new creature, you don't study. You cannot say I'm gonna preserve my soul, you don't do nothing. Just like, yo, I'm gonna preserve this meat, but I'm gonna leave it outside: make no damn sense. You have to put it a place to preserve it, right, which is the refrigerator. But you wanna preserve your soul, you don't study; you wanna become the new creature, but you don't upload anything. Come on, brother.
 
 ---
 

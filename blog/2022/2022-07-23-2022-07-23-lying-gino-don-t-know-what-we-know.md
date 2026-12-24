@@ -17,21 +17,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 
 ## Introduction
 
-*[[12:37](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=757s)]* We got to go right in with Gino. I don't want to waste a lot of time, I want to go right in on him. So the title is Lying Gino Don't Know What We Know. All right, and I want to show you what started all this stuff, for those of you who don't know what's going on and why we keep mentioning him. This is what started the whole thing.
+*[[13:13](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=793s)]* We got to go right in with Gino. I don't want to waste a lot of time, I want to go right in on him. So the title is Lying Gino Don't Know What We Know. All right, and I want to show you what started all this stuff, for those of you who don't know what's going on and why we keep mentioning him. This is what started the whole thing.
 
 ## Scriptures Opened
 
 *[[13:24](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=804s)]* **In The News: Gino Jennings, to his congregation: "His name is something Israel."** — You see how you're gonna try and be disrespectful, like he don't know who the bishop is. That's the first sign of a person that's afraid, when you know their name and you're trying to berate them or to belittle them. Everybody in Israel know who the bishop is, so that's the first sign of cowardice.
 
-*[[14:16](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=856s)]* **In The News: Gino Jennings: "I'm going to lay in the Bible and I already know what he's going to do before he do it."** — You know how many of these idiots come on Clubhouse talking like him, saying I already know what scripture you're going to pull before you pull it, and they look like fools every single night. The stuff that we know we don't say openly all the time. You can watch all the video you want, all the footage you want, you're not gonna find out how great fighters we are until you step into the ring.
+*[[14:34](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=874s)]* **In The News: Gino Jennings: "I'm going to lay in the Bible and I already know what he's going to do before he do it."** — You know how many of these idiots come on Clubhouse talking like him, saying I already know what scripture you're going to pull before you pull it, and they look like fools every single night. The stuff that we know we don't say openly all the time. You can watch all the video you want, all the footage you want, you're not gonna find out how great fighters we are until you step into the ring.
 
-*[[16:03](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=963s)]* **In The News: Gino Jennings: "To the ignorant they're going to think he's doing something."** — For you to step in the ring with the bishop will be spiritual suicide, because you can't get past us little men. Keep doing what you're doing to survive. When all else fails, BS your congregation like you do, because if we question you on every point and everything you are teaching from the Bible you will look like a complete fool.
+*[[16:36](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=996s)]* **In The News: Gino Jennings: "To the ignorant they're going to think he's doing something."** — For you to step in the ring with the bishop will be spiritual suicide, because you can't get past us little men. Keep doing what you're doing to survive. When all else fails, BS your congregation like you do, because if we question you on every point and everything you are teaching from the Bible you will look like a complete fool.
 
-*[[17:01](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1021s)]* **In The News: Gino Jennings: "I know what biblical submission hold to put you in to make you tap out."** — Listen to what he says afterwards, when we take him up on his offer to pin us down and to make us tap out. Running his mouth and can't back up nothing he said. Then when we step to you, like a coward you got nothing to say now.
+*[[17:36](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1056s)]* **In The News: Gino Jennings: "I know what biblical submission hold to put you in to make you tap out."** — Listen to what he says afterwards, when we take him up on his offer to pin us down and to make us tap out. Running his mouth and can't back up nothing he said. Then when we step to you, like a coward you got nothing to say now.
 
-*[[18:03](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1083s)]* **In The News: Gino Jennings: "They didn't surround T.D. Jakes."** — We didn't surround T.D. Jakes because he wasn't running his mouth like you. We don't care about Benny Hinn, he's not Israel. He got Esau all in and out of his audience. He cannot successfully keep teaching what he's teaching from the Bible when his audience is Esau. So he has to be very careful how he speaks.
+*[[18:55](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1135s)]* **In The News: Gino Jennings: "They didn't surround T.D. Jakes."** — We didn't surround T.D. Jakes because he wasn't running his mouth like you. We don't care about Benny Hinn, he's not Israel. He got Esau all in and out of his audience. He cannot successfully keep teaching what he's teaching from the Bible when his audience is Esau. So he has to be very careful how he speaks.
 
-**[John 11:47-48](/bible/john/11#v47)**  *[[21:06](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1266s)]*
+**[John 11:47-48](/bible/john/11#v47)**  *[[22:03](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1323s)]*
 
 > <sup>[47](/bible/john/11#v47)</sup> Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - all men will believe on him: That's what Gino said. Gino said we came to take his members. Your members cannot survive in what we teach, because your members have been conditioned to lie. You got your members based on feel good religion; you didn't get your members based on the truth. The Bible says many are called, few are chosen. We got the chosen few amongst us. You don't have the chosen few; you are the wide gate.
 
 
-**[Matthew 7:13-16](/bible/matthew/7#v13)**  *[[25:35](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1535s)]*
+**[Matthew 7:13-16](/bible/matthew/7#v13)**  *[[26:13](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=1573s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 
@@ -81,9 +81,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - Ye shall know them by their fruits: Their doings, their actions. You know them by the people they're around; they're not keeping no laws. You know them by how they're dressed; they're not keeping no laws.
 
 
-*[[35:46](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2146s)]* **In The News: Gino Jennings: "They say he don't preach God is black. I most certainly do not. I preached God is a spirit."** — When Europeans took the Bible in their hand and in the 14th century made Christ white, why you didn't have a problem with that? Now we coming out telling you that he's black according to the scripture, now you got a problem with it. Look at how they came into white supremacy: they use these images to oppress us, to ridicule us, to tell us that we're nothing, to reduce us to nothing. Now you pastor, you over a congregation, and you don't challenge that, but you're mad that we're telling you that Christ is black and God is black.
+*[[36:02](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2162s)]* **In The News: Gino Jennings: "They say he don't preach God is black. I most certainly do not. I preached God is a spirit."** — When Europeans took the Bible in their hand and in the 14th century made Christ white, why you didn't have a problem with that? Now we coming out telling you that he's black according to the scripture, now you got a problem with it. Look at how they came into white supremacy: they use these images to oppress us, to ridicule us, to tell us that we're nothing, to reduce us to nothing. Now you pastor, you over a congregation, and you don't challenge that, but you're mad that we're telling you that Christ is black and God is black.
 
-**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[40:21](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2421s)]*
+**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[41:02](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2462s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[42:05](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2525s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[42:39](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2559s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -107,9 +107,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - but do lie: They told lies. There was a campaign in the 14th century, the Renaissance, of new rulers of the earth spreading lies about the black. You cannot find this in the Bible. This artwork is circulated throughout the earth. They enslaved us, and then took the Bible away from us and stopped us from reading and writing for hundreds of years. Now we come up out of those chains and out of the mental captivity that they put us in, and we're reading through the Bible and seeing Solomon say I am black but comely, you daughters of Jerusalem. Now Gino got a problem, but he didn't have a problem with this, that you can't find in the Bible. So you lie. You have to continuously lie, the same way when Christ's ministry started and it couldn't stop him, so they got people to lie on him.
 
 
-*[[44:55](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2695s)]* **In The News: Gino Jennings: "God was not concerned with trying to make any race superior to another."** — Let's see if that's true. Let's see if that's biblical.
+*[[45:34](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2734s)]* **In The News: Gino Jennings: "God was not concerned with trying to make any race superior to another."** — Let's see if that's true. Let's see if that's biblical.
 
-**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[46:00](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2760s)]*
+**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[46:19](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2779s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - the Lord thy God will set thee on high above all nations of the earth: Let's see who's a liar. He said God was not concerned with that. God told the Israelites, you keep my commandments, I will put you on high above all nations of the earth. This wasn't hard to find. This is light work. God always wanted the Israelites to be superior, a superior race to everybody else.
 
 
-**[Deuteronomy 7:1-6](/bible/deuteronomy/7#v1)**  *[[48:03](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2883s)]*
+**[Deuteronomy 7:1-6](/bible/deuteronomy/7#v1)**  *[[48:35](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=2915s)]*
 
 > <sup>[1](/bible/deuteronomy/7#v1)</sup> When the Lord thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou;
 
@@ -167,14 +167,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 
 *[[1:01:04](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=3664s)]* **In The News: Gino Jennings, on another show, asked the color of Christ: "He came from a region of people of color. When I say black, well, he was dark, light brown, I don't know."** — See how he's trying to be, because you know that black people come in all shades. I don't know if he was light-skinned, I don't know if he was dark-skinned: he cannot say the truth because he will offend his white audience, and it will lead to more questions. The scripture say his skin was so dark it looked like he was burning a furnace. That's what the scriptures say. Now it's I don't know whether he's dark or light.
 
-**[Leviticus 19:32](/bible/leviticus/19#v32)**  *[[1:03:46](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=3826s)]*
+**[Leviticus 19:32](/bible/leviticus/19#v32)**  *[[1:05:13](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=3913s)]*
 
 > <sup>[32](/bible/leviticus/19#v32)</sup> Thou shalt rise up before the hoary head, and honour the face of the old man, and fear thy God: I am the Lord.
 
 - Thou shalt rise up before the hoary head: Because you march around bragging about your cheap dirty filthy ungodly black skin, this is why it said that his head was white. Because he said head; he didn't say face. H-O-A-R-Y, because that's a word a lot of black people ain't familiar with. H-O-A-R-Y means grayish white. Being aged is a sign of wisdom. That's why in the English, the British court, they will put on white wigs on their head to symbolize judgment. Why do you think white people will put white hair on top of their head? Because it symbolized justice, because they knew that justice, ultimate justice, came from God.
 
 
-**[Proverbs 16:31](/bible/proverbs/16#v31)**  *[[1:06:17](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=3977s)]*
+**[Proverbs 16:31](/bible/proverbs/16#v31)**  *[[1:08:07](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4087s)]*
 
 > <sup>[31](/bible/proverbs/16#v31)</sup> The hoary head is a crown of glory, if it be found in the way of righteousness.
 
@@ -183,9 +183,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - if it be found in the way of righteousness: Meaning the laws of God. That's why the courtroom, the liars who stole our Bible and stole our works and enslaved us, they copied the same thing to depict how Christ was in judgment and God was in judgment. I'll keep telling y'all that black people, white people is not the problem.
 
 
-*[[1:09:49](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4189s)]* **In The News: Gino Jennings: "He didn't die for one people."** — If he's so powerful and his church is so big, he didn't even have to address us. Why you got to address us now? The purple is a problem, Gino, and you can't solve them.
+*[[1:09:48](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4188s)]* **In The News: Gino Jennings: "He didn't die for one people."** — If he's so powerful and his church is so big, he didn't even have to address us. Why you got to address us now? The purple is a problem, Gino, and you can't solve them.
 
-**[Matthew 1:20-21](/bible/matthew/1#v20)**  *[[1:09:49](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4189s)]*
+**[Matthew 1:20-21](/bible/matthew/1#v20)**  *[[1:10:55](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4255s)]*
 
 > <sup>[20](/bible/matthew/1#v20)</sup> But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - for he shall save his people from their sins: So how did this guy say that he didn't come for one people? The Israelites. All you got to read is the New Testament; it makes it clear they were waiting for a savior. It was in the entire Old Testament: it was spoken about, a man was going to come and save the 12 tribes of Israel.
 
 
-**[Luke 1:68-71](/bible/luke/1#v68)**  *[[1:12:02](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4322s)]*
+**[Luke 1:68-71](/bible/luke/1#v68)**  *[[1:12:20](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4340s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -223,7 +223,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - and from the hand of all that hate us: Everybody don't hate the way we get the hate. We get the hate worse than any other race on the face of the planet. People hate us. Gino, how dare you come and lie to the people like that, like color don't matter, because your pocket's getting fatter.
 
 
-**[Revelation 16:12-15](/bible/revelation/16#v12)**  *[[1:19:34](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4774s)]*
+**[Revelation 16:12-15](/bible/revelation/16#v12)**  *[[1:19:54](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=4794s)]*
 
 > <sup>[12](/bible/revelation/16#v12)</sup> And the sixth angel poured out his vial upon the great river Euphrates; and the water thereof was dried up, that the way of the kings of the east might be prepared.
 
@@ -266,11 +266,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - and they see his shame: And that's what he's doing to y'all. Y'all gonna be in shame when the Most High sends his son to the earth.
 
 
-*[[1:29:24](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=5364s)]* **In The News: Gino Jennings: "Two or three hundred came out the outside of the campus and surround the whole campus."** — Because you said you would come. You got scriptures to pin us down and put us in the fire. So in classic New York fashion we pulled up, and what you did, like a coward? Don't let them in there, they're trying to take my congregation.
+*[[1:30:09](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=5409s)]* **In The News: Gino Jennings: "Two or three hundred came out the outside of the campus and surround the whole campus."** — Because you said you would come. You got scriptures to pin us down and put us in the fire. So in classic New York fashion we pulled up, and what you did, like a coward? Don't let them in there, they're trying to take my congregation.
 
 *[[1:31:48](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=5508s)]* **In The News: Gino Jennings, on his church building: "No, Elohim gave it to us."** — God didn't give you no church there, with the congregation you have, with the audience with ball head people, with women in there dressed unlawful, out of order. Don't play yourself, Gino. I bet you not one person in that congregation got fringes on; they're not even fellowshipping on the right day. I see women in there, but they had not covered. You saying that Elohim did this? That's wide as a gate that lead up to destruction.
 
-**[1 Corinthians 11:4-5](/bible/1-corinthians/11#v4)**  *[[1:33:57](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=5637s)]*
+**[1 Corinthians 11:4-5](/bible/1-corinthians/11#v4)**  *[[1:34:09](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=5649s)]*
 
 > <sup>[4](/bible/1-corinthians/11#v4)</sup> Every man praying or prophesying, having his head covered, dishonoureth his head.
 
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - But every woman that prayeth or prophesieth with her head uncovered dishonoureth her head: So it's a dishonor, when the word of God is coming out, for a woman not to have her head covered. That's not of Elohim, Gino. That's easy, this is light work. This is when the church was set up. Paul said this: men, uncover your head; sisters, cover your head.
 
 
-**[John 8:42-45](/bible/john/8#v42)**  *[[1:34:44](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=5684s)]*
+**[John 8:42-45](/bible/john/8#v42)**  *[[1:35:57](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=5757s)]*
 
 > <sup>[42](/bible/john/8#v42)</sup> Jesus said unto them, If God were your Father, ye would love me: for I proceeded forth and came from God; neither came I of myself, but he sent me.
 
@@ -310,7 +310,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 > <sup>[45](/bible/john/8#v45)</sup> And because I tell you the truth, ye believe me not.
 
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:40:29](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6029s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:41:22](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6082s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - and thy law is the truth: You ain't teaching the laws of God.
 
 
-**[Proverbs 10:16-18](/bible/proverbs/10#v16)**  *[[1:41:36](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6096s)]*
+**[Proverbs 10:16-18](/bible/proverbs/10#v16)**  *[[1:42:48](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6168s)]*
 
 > <sup>[16](/bible/proverbs/10#v16)</sup> The labour of the righteous tendeth to life: the fruit of the wicked to sin.
 
@@ -340,11 +340,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - and he that uttereth a slander, is a fool: You utter the slander against us, and you are a fool.
 
 
-*[[1:49:53](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6593s)]* **In The News: Gino Jennings: "You can see him on social media with folks that videotaped them beating up women."** — If I'm calling him a liar, all he got to do is just show it where we did the thing that he said we did. I want to see the social media where we beat up women. He's a liar, and he said things that could cause bodily harm to us. You lied before your whole congregation.
+*[[1:50:36](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6636s)]* **In The News: Gino Jennings: "You can see him on social media with folks that videotaped them beating up women."** — If I'm calling him a liar, all he got to do is just show it where we did the thing that he said we did. I want to see the social media where we beat up women. He's a liar, and he said things that could cause bodily harm to us. You lied before your whole congregation.
 
-*[[1:50:57](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6657s)]* **In The News: Gino Jennings: "Let me say it to the purple gang: I'm from the hood."** — You wasn't acting like that when we pulled up. Now you from the hood. Real hood people step to men when they talk sideways. If you're not scared, pick a date and pick a time, or we could come back, and we'll just send a couple of people, we'll send a number that makes you feel comfortable, and all you got to do is answer the questions.
+*[[1:51:16](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6676s)]* **In The News: Gino Jennings: "Let me say it to the purple gang: I'm from the hood."** — You wasn't acting like that when we pulled up. Now you from the hood. Real hood people step to men when they talk sideways. If you're not scared, pick a date and pick a time, or we could come back, and we'll just send a couple of people, we'll send a number that makes you feel comfortable, and all you got to do is answer the questions.
 
-**[Luke 4:17-22](/bible/luke/4#v17)**  *[[1:55:53](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=6953s)]*
+**[Luke 4:17-22](/bible/luke/4#v17)**  *[[1:57:30](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7050s)]*
 
 > <sup>[17](/bible/luke/4#v17)</sup> And there was delivered unto him the book of the prophet Esaias. And when he had opened the book, he found the place where it was written,
 
@@ -377,14 +377,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - Is not this Joseph’s son?: They reduced him to nothing. They didn't see him as the son of God. This is for you people that say he was immaculately conceived: nowhere do they refer to Christ as immaculately conceived. They said this is Joseph's son.
 
 
-**[Luke 4:24](/bible/luke/4#v24)**  *[[2:03:06](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7386s)]*
+**[Luke 4:24](/bible/luke/4#v24)**  *[[2:03:17](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7397s)]*
 
 > <sup>[24](/bible/luke/4#v24)</sup> And he said, Verily I say unto you, No prophet is accepted in his own country.
 
 - No prophet is accepted in his own country: Meaning our people attack us when we come with the word of God. That's what it means. The people in position of power of the church, those are the ones that attack the prophets.
 
 
-**[Luke 4:28-29](/bible/luke/4#v28)**  *[[2:04:56](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7496s)]*
+**[Luke 4:28-29](/bible/luke/4#v28)**  *[[2:05:57](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7557s)]*
 
 > <sup>[28](/bible/luke/4#v28)</sup> And all they in the synagogue, when they heard these things, were filled with wrath,
 
@@ -395,9 +395,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - And rose up, and thrust him out of the city: They were trying to throw Christ off of a hill and kill him because he told the truth in the church. So our people don't want to hear the truth about this Bible, and that's how Gino Jennings capitalized on the ignorance of the people and the evil of the people. Gino Jennings didn't have the power to grab us and snatch us up, so he said I'm gonna slander them with my broadcast. They didn't go back and forth for him in the scriptures to prove that he was wrong. They let their anger proceed first, and it's the same thing you're seeing now.
 
 
-*[[2:07:44](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7664s)]* **In The News: Gino Jennings: "Do not waste your time arguing with them, because they will fight you physically. They are violent."** — I want him to show the video where we fight people. That's all I want to see. You made the claims, and that's all we're asking to see,. I'm not like you. I didn't come here to slander. If you could show a video or we came to fight people, I'll retract my statement.
+*[[2:09:12](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7752s)]* **In The News: Gino Jennings: "Do not waste your time arguing with them, because they will fight you physically. They are violent."** — I want him to show the video where we fight people. That's all I want to see. You made the claims, and that's all we're asking to see,. I'm not like you. I didn't come here to slander. If you could show a video or we came to fight people, I'll retract my statement.
 
-**[Acts 19:8-9](/bible/acts/19#v8)**  *[[2:11:38](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7898s)]*
+**[Acts 19:8-9](/bible/acts/19#v8)**  *[[2:12:36](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=7956s)]*
 
 > <sup>[8](/bible/acts/19#v8)</sup> And he went into the synagogue, and spake boldly for the space of three months, disputing and persuading the things concerning the kingdom of God.
 
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - disputing daily in the school of one Tyrannus: That's why we moved to the next church, into the next church, when they didn't want to hear.
 
 
-**[Proverbs 29:12](/bible/proverbs/29#v12)**  *[[2:16:12](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8172s)]*
+**[Proverbs 29:12](/bible/proverbs/29#v12)**  *[[2:18:06](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8286s)]*
 
 > <sup>[12](/bible/proverbs/29#v12)</sup> If a ruler hearken to lies, all his servants are wicked.
 
@@ -423,7 +423,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - all his servants are wicked: Everybody in this congregation is wicked. If I was in the church and the bishop is saying that about another organization, I'm gonna look it up. How could you clap for lies?
 
 
-**[Psalms 101:7-8](/bible/psalms/101#v7)**  *[[2:21:36](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8496s)]*
+**[Psalms 101:7-8](/bible/psalms/101#v7)**  *[[2:22:06](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8526s)]*
 
 > <sup>[7](/bible/psalms/101#v7)</sup> He that worketh deceit shall not dwell within my house: he that telleth lies shall not tarry in my sight.
 
@@ -438,7 +438,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - I will early destroy all the wicked of the land: Because the wickedness starts with liars.
 
 
-**[Sirach 3:19-22](/bible/sirach/3#v19)**  *[[2:23:17](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8597s)]*
+**[Sirach 3:19-22](/bible/sirach/3#v19)**  *[[2:23:44](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8624s)]*
 
 > <sup>[19](/bible/sirach/3#v19)</sup> Many are in high place, and of renown: but mysteries are revealed unto the meek.
 
@@ -461,7 +461,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - for it is not needful for thee to see with thine eyes the things that are in secret: There's some stuff that are in secret that's above your pay grade. The understanding of who the 12 tribes are is a secret. The understanding of Christ being black and God being black is a secret. Who made it a secret? The white supremacist rulers on this earth. They hid the artwork, they twisted the Bible. So God revealed a secret unto us, not to you.
 
 
-**[Matthew 11:25-29](/bible/matthew/11#v25)**  *[[2:27:49](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8869s)]*
+**[Matthew 11:25-29](/bible/matthew/11#v25)**  *[[2:28:21](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=8901s)]*
 
 > <sup>[25](/bible/matthew/11#v25)</sup> At that time Jesus answered and said, I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes.
 
@@ -488,7 +488,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - Take my yoke upon you, and learn of me: Learn of Christ the right way. Christ was a black man, so dark it looked like he was burning a furnace, that died for the 12 tribes of Israel, and he's coming back for vengeance. Gino ain't teaching that. He's teaching that Christ died, it don't matter what color he is, and he's for all people, and that's not what the Bible says. If he could prove us wrong, we'll change our song.
 
 
-**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[2:34:08](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=9248s)]*
+**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[2:34:44](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=9284s)]*
 
 > <sup>[28](/bible/deuteronomy/22#v28)</sup> If a man find a damsel that is a virgin, which is not betrothed, and lay hold on her, and lie with her, and they be found;
 
@@ -513,7 +513,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 - he may not put her away all his days: If his decision was to rape her, why would he want to put her away? That makes no sense.
 
 
-**[Deuteronomy 22:25-26](/bible/deuteronomy/22#v25)**  *[[2:43:02](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=9782s)]*
+**[Deuteronomy 22:25-26](/bible/deuteronomy/22#v25)**  *[[2:43:15](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=9795s)]*
 
 > <sup>[25](/bible/deuteronomy/22#v25)</sup> But if a man find a betrothed damsel in the field, and the man force her, and lie with her: then the man only that lay with her shall die:
 
@@ -524,7 +524,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 > <sup>[26](/bible/deuteronomy/22#v26)</sup> But unto the damsel thou shalt do nothing; there is in the damsel no sin worthy of death: for as when a man riseth against his neighbour, and slayeth him, even so is this matter:
 
 
-**[Romans 3:9-10](/bible/romans/3#v9)**  *[[2:52:46](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=10366s)]*
+**[Romans 3:9-10](/bible/romans/3#v9)**  *[[2:52:43](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=10363s)]*
 
 > <sup>[9](/bible/romans/3#v9)</sup> What then? are we better than they? No, in no wise: for we have before proved both Jews and Gentiles, that they are all under sin;
 
@@ -562,7 +562,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "the-body"]
 
 ## In Closing
 
-*[[3:44:13](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=13453s)]* If that brother Gino will repent sincere, y'all got nothing against him. Just don't lie on us. I don't want no beef with nobody, but if they want the beef I will bag it up and hand it to them. I would love to squash the beef. So it's past 4:30 here. Answered a lot of questions for y'all. Thanks again for coming out and supporting me and listening to me. I love you all. Most High in Christ bless to you in shalom.
+*[[3:44:14](https://www.youtube.com/watch?v=sWM3Pw1Nobo&t=13454s)]* If that brother Gino will repent sincere, y'all got nothing against him. Just don't lie on us. I don't want no beef with nobody, but if they want the beef I will bag it up and hand it to them. I would love to squash the beef. So it's past 4:30 here. Answered a lot of questions for y'all. Thanks again for coming out and supporting me and listening to me. I love you all. Most High in Christ bless to you in shalom.
 
 ---
 

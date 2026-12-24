@@ -22,9 +22,9 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
 
 ## Scriptures Opened
 
-*[[13:28](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=808s)]* **In The News: The Guardian: the Doomsday Clock panel set to reveal the risk of global catastrophe, 75 years after the Bulletin of the Atomic Scientists was founded by Einstein and Manhattan Project scientists; stuck at 100 seconds to midnight** — They study this Bible and pay scholars for it. It's not human civilization going extinct; it's their race, after they serve their servitude.
+*[[13:37](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=817s)]* **In The News: The Guardian: the Doomsday Clock panel set to reveal the risk of global catastrophe, 75 years after the Bulletin of the Atomic Scientists was founded by Einstein and Manhattan Project scientists; stuck at 100 seconds to midnight** — They study this Bible and pay scholars for it. It's not human civilization going extinct; it's their race, after they serve their servitude.
 
-**[Job 33:15](/bible/job/33#v15)**  *[[23:57](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=1437s)]*
+**[Job 33:15](/bible/job/33#v15)**  *[[24:34](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=1474s)]*
 
 > <sup>[15](/bible/job/33#v15)</sup> In a dream, in a vision of the night, when deep sleep falleth upon men, in slumberings upon the bed;
 
@@ -37,28 +37,28 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     Then he openeth the ears of men, and sealeth their instruction,
 
 
-**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[29:00](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=1740s)]*
+**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[29:07](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=1747s)]*
 
 > <sup>[16](/bible/isaiah/54#v16)</sup> Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy.
 
 - I have created the smith that bloweth the coals in the fire and bringeth forth an instrument for his work, and I have created the waster to destroy. The smith is figurative for the scientists, Einstein, Oppenheimer and those on the Manhattan Project, who were outraged when it was used on Japan. A sword doesn't waste a body; he called it the waster: the nuke.
 
 
-**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[31:22](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=1882s)]*
+**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[31:29](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=1889s)]*
 
 > <sup>[12](/bible/zechariah/14#v12)</sup> And this shall be the plague wherewith the Lord will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
 
 - The plague wherewith the Lord will smite all the people that fought against Jerusalem: their flesh shall consume away while they stand upon their feet, their eyes in their holes and their tongue in their mouth. No disease does that; you're bedridden. The scene from Terminator 2 where the nuke drops by the playground shows exactly this: Hollywood, the mouth of the dragon, knows.
 
 
-**[Wisdom of Solomon 16:17](/bible/wisdom-of-solomon/16#v17)**  *[[42:45](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=2565s)]*
+**[Wisdom of Solomon 16:17](/bible/wisdom-of-solomon/16#v17)**  *[[43:23](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=2603s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/16#v17)</sup> For, which is most to be wondered at, the fire had more force in the water, that quencheth all things: for the world fighteth for the righteous.
 
 - The clock later added climate change. The world fighteth for the righteous: climate change is the earth acting up because of what Esau is doing in it.
 
 
-**[Romans 8:19](/bible/romans/8#v19)**  *[[43:38](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=2618s)]*
+**[Romans 8:19](/bible/romans/8#v19)**  *[[44:05](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=2645s)]*
 
 > <sup>[19](/bible/romans/8#v19)</sup> For the earnest expectation of the creature waiteth for the manifestation of the sons of God.
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     For we know that the whole creation groaneth and travaileth in pain together until now.
 
 
-**[2 Esdras 14:1](/bible/2-esdras/14#v1)**  *[[52:00](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3120s)]*
+**[2 Esdras 14:1](/bible/2-esdras/14#v1)**  *[[52:13](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3133s)]*
 
 > <sup>[1](/bible/2-esdras/14#v1)</sup> And it came to pass upon the third day, I sat under an oak, and, behold, there came a voice out of a bush over against me, and said, Esdras, Esdras.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     For the world hath lost his youth, and the times begin to wax old.
 
 
-**[Psalms 90:8](/bible/psalms/90#v8)**  *[[58:07](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3487s)]*
+**[Psalms 90:8](/bible/psalms/90#v8)**  *[[58:42](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3522s)]*
 
 > <sup>[8](/bible/psalms/90#v8)</sup> Thou hast set our iniquities before thee, our secret sins in the light of thy countenance.
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     So teach us to number our days, that we may apply our hearts unto wisdom.
 
 
-**[2 Esdras 14:11](/bible/2-esdras/14#v11)**  *[[1:01:16](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3676s)]*
+**[2 Esdras 14:11](/bible/2-esdras/14#v11)**  *[[1:01:18](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3678s)]*
 
 > <sup>[11](/bible/2-esdras/14#v11)</sup> For the world is divided into twelve parts, and the ten parts of it are gone already, and half of a tenth part:
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     And there remaineth that which is after the half of the tenth part.
 
 
-**[2 Esdras 11:40](/bible/2-esdras/11#v40)**  *[[1:03:32](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3812s)]*
+**[2 Esdras 11:40](/bible/2-esdras/11#v40)**  *[[1:04:04](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=3844s)]*
 
 > <sup>[40](/bible/2-esdras/11#v40)</sup> And the fourth came, and overcame all the beasts that were past, and had power over the world with great fearfulness, and over the whole compass of the earth with much wicked oppression; and so long time dwelt he upon the earth with deceit.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     That all the earth may be refreshed, and may return, being delivered from thy violence, and that she may hope for the judgment and mercy of him that made her.
 
 
-**[2 Esdras 6:53](/bible/2-esdras/6#v53)**  *[[1:08:21](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4101s)]*
+**[2 Esdras 6:53](/bible/2-esdras/6#v53)**  *[[1:08:52](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4132s)]*
 
 > <sup>[53](/bible/2-esdras/6#v53)</sup> Upon the sixth day thou gavest commandment unto the earth, that before thee it should bring forth beasts, cattle, and creeping things:
 
@@ -200,14 +200,14 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     If the world now be made for our sakes, why do we not possess an inheritance with the world? how long shall this endure?
 
 
-**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[1:14:45](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4485s)]*
+**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[1:15:32](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4532s)]*
 
 > <sup>[9](/bible/2-esdras/6#v9)</sup> For Esau is the end of the world, and Jacob is the beginning of it that followeth.
 
 - There's no such thing as a dumb question if it's sincere. Esau is the end of the world and Jacob the beginning of it that followeth: cleansed by fire, then refreshed and given to us.
 
 
-**[Psalms 91:5](/bible/psalms/91#v5)**  *[[1:16:00](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4560s)]*
+**[Psalms 91:5](/bible/psalms/91#v5)**  *[[1:16:10](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4570s)]*
 
 > <sup>[5](/bible/psalms/91#v5)</sup> Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;
 
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee.
 
 
-**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[1:18:13](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4693s)]*
+**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[1:18:17](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=4697s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     For yet greater evils than those which thou hast seen happen shall be done hereafter.
 
 
-**[Sirach 39:1](/bible/sirach/39#v1)**  *[[1:23:48](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5028s)]*
+**[Sirach 39:1](/bible/sirach/39#v1)**  *[[1:24:25](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5065s)]*
 
 > <sup>[1](/bible/sirach/39#v1)</sup> But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and be occupied in prophecies.
 
@@ -266,14 +266,14 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     He shall serve among great men, and appear before princes: he will travel through strange countries; for he hath tried the good and the evil among men.
 
 
-**[Hosea 12:10](/bible/hosea/12#v10)**  *[[1:27:17](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5237s)]*
+**[Hosea 12:10](/bible/hosea/12#v10)**  *[[1:27:59](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5279s)]*
 
 > <sup>[10](/bible/hosea/12#v10)</sup> I have also spoken by the prophets, and I have multiplied visions, and used similitudes, by the ministry of the prophets.
 
 - I have multiplied visions and used similitudes by the ministry of the prophets.
 
 
-**[Sirach 39:5](/bible/sirach/39#v5)**  *[[1:28:18](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5298s)]*
+**[Sirach 39:5](/bible/sirach/39#v5)**  *[[1:28:46](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5326s)]*
 
 > <sup>[5](/bible/sirach/39#v5)</sup> He will give his heart to resort early to the Lord that made him, and will pray before the most High, and will open his mouth in prayer, and make supplication for his sins.
 
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     Many shall commend his understanding; and so long as the world endureth, it shall not be blotted out; his memorial shall not depart away, and his name shall live from generation to generation.
 
 
-**[Matthew 13:10](/bible/matthew/13#v10)**  *[[1:34:24](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5664s)]*
+**[Matthew 13:10](/bible/matthew/13#v10)**  *[[1:34:35](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5675s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     And he said, Unto you it is given to know the mysteries of the kingdom of God: but to others in parables; that seeing they might not see, and hearing they might not understand.
 
 
-**[Luke 10:23](/bible/luke/10#v23)**  *[[1:36:31](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5791s)]*
+**[Luke 10:23](/bible/luke/10#v23)**  *[[1:37:23](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5843s)]*
 
 > <sup>[23](/bible/luke/10#v23)</sup> And he turned him unto his disciples, and said privately, Blessed are the eyes which see the things that ye see:
 
@@ -332,7 +332,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
     For I tell you, that many prophets and kings have desired to see those things which ye see, and have not seen them; and to hear those things which ye hear, and have not heard them.
 
 
-**[Sirach 3:23](/bible/sirach/3#v23)**  *[[1:38:36](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5916s)]*
+**[Sirach 3:23](/bible/sirach/3#v23)**  *[[1:39:33](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=5973s)]*
 
 > <sup>[23](/bible/sirach/3#v23)</sup> Be not curious in unnecessary matters: for more things are shewed unto thee than men understand.
 
@@ -347,7 +347,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
 
 *[[1:42:32](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=6152s)]* **In The News: The Bulletin's timeline of the clock, from seven minutes to midnight in 1947 through the H-bomb, the Cuban missile crisis, the end of the Cold War and North Korea, to two minutes** — Every move revolves around nukes: they understand the end comes through nuclear destruction.
 
-**[1 Thessalonians 5:1](/bible/1-thessalonians/5#v1)**  *[[1:58:11](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=7091s)]*
+**[1 Thessalonians 5:1](/bible/1-thessalonians/5#v1)**  *[[1:58:39](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=7119s)]*
 
 > <sup>[1](/bible/1-thessalonians/5#v1)</sup> But of the times and the seasons, brethren, ye have no need that I write unto you.
 
@@ -402,7 +402,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "salvation", "wisdom", "youth"]
 
 ## In Closing
 
-*[[2:06:50](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=7610s)]* We apologize for the late start. Pray without ceasing, and repent, for the kingdom of heaven is at hand.
+*[[2:07:07](https://www.youtube.com/watch?v=CfC9D-v8QdQ&t=7627s)]* We apologize for the late start. Pray without ceasing, and repent, for the kingdom of heaven is at hand.
 
 ---
 

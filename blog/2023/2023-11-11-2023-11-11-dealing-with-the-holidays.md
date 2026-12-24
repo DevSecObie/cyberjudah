@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
 
 ## Scriptures Opened
 
-**[Matthew 10:7-8](/bible/matthew/10#v7)**  *[[20:16](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=1216s)]*
+**[Matthew 10:7-8](/bible/matthew/10#v7)**  *[[20:52](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=1252s)]*
 
 > <sup>[7](/bible/matthew/10#v7)</sup> And as ye go, preach, saying, The kingdom of heaven is at hand.
 
@@ -32,9 +32,9 @@ tags: ["IUIC in the ClassRoom", "faith"]
 - freely ye have received, freely give: That's the way I feel. If you take money for this stuff, it changes the whole dynamic, especially to debate someone. It makes no sense.
 
 
-*[[21:25](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=1285s)]* When I first came in, I didn't know how to answer people. I was disrespected, rejected and neglected. So I'm taking my experience of when I was getting that foot in my behind so that y'all don't get no foot in your behind. Once y'all listen to us in the room, engage your people. You'll know how to respond. What good is it if I'm the only person that could respond? That's stupid.
+*[[22:58](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=1378s)]* When I first came in, I didn't know how to answer people. I was disrespected, rejected and neglected. So I'm taking my experience of when I was getting that foot in my behind so that y'all don't get no foot in your behind. Once y'all listen to us in the room, engage your people. You'll know how to respond. What good is it if I'm the only person that could respond? That's stupid.
 
-**[Isaiah 44:3-5](/bible/isaiah/44#v3)**  *[[38:18](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2298s)]*
+**[Isaiah 44:3-5](/bible/isaiah/44#v3)**  *[[38:38](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2318s)]*
 
 > <sup>[3](/bible/isaiah/44#v3)</sup> For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour my spirit upon thy seed, and my blessing upon thine offspring:
 
@@ -57,9 +57,9 @@ tags: ["IUIC in the ClassRoom", "faith"]
 - and surname himself by the name of Israel: So that's why you see us change our name. It goes with our spirit.
 
 
-*[[43:55](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2635s)]* Yesterday I saw Christmas decorations on this block. Usually you decorate after Thanksgiving. The had his house decorated by the time Halloween finish.
+*[[43:58](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2638s)]* Yesterday I saw Christmas decorations on this block. Usually you decorate after Thanksgiving. The had his house decorated by the time Halloween finish.
 
-**[Matthew 7:6](/bible/matthew/7#v6)**  *[[44:45](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2685s)]*
+**[Matthew 7:6](/bible/matthew/7#v6)**  *[[45:14](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2714s)]*
 
 > <sup>[6](/bible/matthew/7#v6)</sup> Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them under their feet, and turn again and rend you.
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
 - and turn again and rend you: And then attack you. So when you see that someone don't hear the word of God, stop forcing it on them. That's a law. That's what the Messiah says. So don't get mad when you're trying to show people things and they don't want to hear it after you've assessed their spirit.
 
 
-**[Romans 8:26-33](/bible/romans/8#v26)**  *[[46:53](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2813s)]*
+**[Romans 8:26-33](/bible/romans/8#v26)**  *[[47:01](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=2821s)]*
 
 > <sup>[26](/bible/romans/8#v26)</sup> Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.
 
@@ -129,9 +129,9 @@ tags: ["IUIC in the ClassRoom", "faith"]
 
 *[[1:06:39](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=3999s)]* **In The News: Stills from the movie Greenland, shown on screen** — The movie is the exact same thing with our life. This world is going to burn, and you have a coveted position with the most high God to escape the destruction and have everlasting life, and you're going to look me in my face and tell me I'm losing faith. The Earth was about to be destroyed and they wanted to preserve only the people who could help rebuild the Earth. Some of you are going to get the call. We just read it: you're predestinated to get a call from God in the future. God exclusively predestinated you to be delivered from destruction, and your black ass want to stay here and die a dumb Christian or a Methodist or a Baptist. This is real life. This is really going to happen. So if you're telling me now that you're losing faith, all you're saying is my allegiance is to the devil and I want to die when this Earth gets destroyed.
 
-*[[1:11:32](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=4292s)]* Because he knew about rebuilding, the government saw him as an essential asset to rebuild the Earth after the destruction. I'm going to show you a scripture that God says the same thing.
+*[[1:11:48](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=4308s)]* Because he knew about rebuilding, the government saw him as an essential asset to rebuild the Earth after the destruction. I'm going to show you a scripture that God says the same thing.
 
-**[Revelation 3:12](/bible/revelation/3#v12)**  *[[1:12:26](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=4346s)]*
+**[Revelation 3:12](/bible/revelation/3#v12)**  *[[1:12:41](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=4361s)]*
 
 > <sup>[12](/bible/revelation/3#v12)</sup> Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.
 
@@ -148,11 +148,11 @@ tags: ["IUIC in the ClassRoom", "faith"]
 - which is new Jerusalem: In the movie they wanted to rebuild the Earth, so that's why they had picked that man.
 
 
-*[[1:17:29](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=4649s)]* My job, they already started the decorations. I'm going to do just what I do every single year. I'm going to say yes, yes, yes up until the day before, and I'm going to magically get sick. You don't say no, because they're gonna hold on to that no for weeks. Do not say no. Don't say whether you're coming or you're not coming, especially when you have a history of not coming. Meanwhile I already planned to miss it from months ago., you just didn't know.
+*[[1:17:37](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=4657s)]* My job, they already started the decorations. I'm going to do just what I do every single year. I'm going to say yes, yes, yes up until the day before, and I'm going to magically get sick. You don't say no, because they're gonna hold on to that no for weeks. Do not say no. Don't say whether you're coming or you're not coming, especially when you have a history of not coming. Meanwhile I already planned to miss it from months ago., you just didn't know.
 
 <div class="reading">
 
-Reading from Indianapolis news report on a car driven into a building  *[[1:33:49](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=5629s)]*
+Reading from Indianapolis news report on a car driven into a building  *[[1:33:55](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=5635s)]*
 
 > Indy police arrest terrorists for purposely driving her car into what she thought was a Jewish school.
 
@@ -177,7 +177,7 @@ Reading from Indianapolis news report on a car driven into a building  *[[1:33:4
 
 *[[1:49:46](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=6586s)]* **In The News: A report on flooding in Mecca: "Saudi Arabia, the home of Islam's holiest sites, has been hit by extreme weather conditions causing floods, hail and chaos in several regions of the country."** — That's God. That is the hand of God. Look at that rain, and it's destroying exactly the places that they used to enslave us.
 
-**[Job 36:26-33](/bible/job/36#v26)**  *[[1:55:27](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=6927s)]*
+**[Job 36:26-33](/bible/job/36#v26)**  *[[1:56:08](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=6968s)]*
 
 > <sup>[26](/bible/job/36#v26)</sup> Behold, God is great, and we know him not, neither can the number of his years be searched out.
 
@@ -212,7 +212,7 @@ Reading from Indianapolis news report on a car driven into a building  *[[1:33:4
 
 *[[2:04:36](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=7476s)]* **In The News: Video of a mosque blown up** — Before, you supposed to be safe in the church and in the hospitals. Now they're blowing up hospitals and targeting places of worship. If they're blowing these people up, and these Arabs got money, some of them are billionaires, they control oil, who do you think they're going to attack next? Because the bishop keeps telling you according to the scriptures that they're going to start targeting people. So I'm just preparing y'all for what's going on. So understand, it's slowly a campaign to make it look like everybody's against him and everybody hates them, and then they use the media to now say we need to destroy these places where they worship.
 
-**[Amos 8:11-12](/bible/amos/8#v11)**  *[[2:07:25](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=7645s)]*
+**[Amos 8:11-12](/bible/amos/8#v11)**  *[[2:08:10](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=7690s)]*
 
 > <sup>[11](/bible/amos/8#v11)</sup> Behold, the days come, saith the Lord God, that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the Lord:
 
@@ -223,7 +223,7 @@ Reading from Indianapolis news report on a car driven into a building  *[[1:33:4
 - they shall run to and fro to seek the word of the Lord, and shall not find it: So it's a strong possibility that they may shut us down on clubhouse. They may shut us down on YouTube. They may shut our schools down. If they already have the green light to blow up places of worship, don't think that they don't have plans to stop anybody else who they deem as a threat. Y'all keep taking this for a joke.
 
 
-**[Psalms 64:6-10](/bible/psalms/64#v6)**  *[[2:09:29](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=7769s)]*
+**[Psalms 64:6-10](/bible/psalms/64#v6)**  *[[2:09:56](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=7796s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -248,7 +248,7 @@ Reading from Indianapolis news report on a car driven into a building  *[[1:33:4
 - The righteous shall be glad in the Lord, and shall trust in him: You can't say you're righteous if you type in on screen, I'm losing faith. The people who are going to be glad are the ones that's living righteously in faith in the Lord. When you say stuff like I'm losing faith, what you're saying is, I don't trust God no more, and I want to see what Satan has to offer.
 
 
-**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[2:12:40](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=7960s)]*
+**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[2:12:55](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=7975s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 
@@ -275,7 +275,7 @@ Reading from Indianapolis news report on a car driven into a building  *[[1:33:4
 - neither also is it in them to do good: They have no power, but some of you believe in this spiritual power of the ritual of bringing the Christmas tree into your house and putting the empty boxes under there, and a fat white guy with a costume, and why nobody stops and says, why are we doing this? That tree was cut out the forest as God said, and y'all going to bring it into your house as God said, because everybody else is doing it.
 
 
-**[2 Corinthians 6:14-18](/bible/2-corinthians/6#v14)**  *[[2:23:24](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=8604s)]*
+**[2 Corinthians 6:14-18](/bible/2-corinthians/6#v14)**  *[[2:23:40](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=8620s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
@@ -314,7 +314,7 @@ Reading from Indianapolis news report on a car driven into a building  *[[1:33:4
 
 <div class="reading">
 
-Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10269s)]*
+Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:27](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10287s)]*
 
 > In 1971 he was convicted of felony assault, torture and false imprisonment of women.
 
@@ -327,9 +327,9 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 </div>
 
 
-*[[2:53:23](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10403s)]* When they spoke in tongues, it was to communicate the gospel in different languages. It's not that foolish that you see in church that they call glossolalia. That's made up. The stuff that you see on TV and in the black church is not biblical. It's foolishness. Tongues just mean other languages, and the Lord put the spirit on the men to communicate.
+*[[2:53:33](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10413s)]* When they spoke in tongues, it was to communicate the gospel in different languages. It's not that foolish that you see in church that they call glossolalia. That's made up. The stuff that you see on TV and in the black church is not biblical. It's foolishness. Tongues just mean other languages, and the Lord put the spirit on the men to communicate.
 
-**[Acts 2:1-8](/bible/acts/2#v1)**  *[[2:54:47](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10487s)]*
+**[Acts 2:1-8](/bible/acts/2#v1)**  *[[2:55:04](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10504s)]*
 
 > <sup>[1](/bible/acts/2#v1)</sup> And when the day of Pentecost was fully come, they were all with one accord in one place.
 
@@ -366,7 +366,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - And how hear we every man in our own tongue, wherein we were born: So they were speaking to them in the language of where they were born. So what is this stupid thing that dumb black people do in a Christian church, where they start speaking gibberish and saying that they filled with tongues? That's not biblical. That's satanic.
 
 
-**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[2:59:42](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10782s)]*
+**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[3:00:27](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10827s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -377,7 +377,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - that the Lord thy God will set thee on high above all nations of the earth: So God wanted his chosen people to rule the planet Earth. That was the purpose of him making a covenant with them: you follow my instructions, I'll make you the rulers of the earth. Yes, black people used to rule this Earth until they became wicked, and when they became wicked, God told them this would happen.
 
 
-**[Deuteronomy 28:15-17](/bible/deuteronomy/28#v15)**  *[[3:01:26](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10886s)]*
+**[Deuteronomy 28:15-17](/bible/deuteronomy/28#v15)**  *[[3:01:32](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10892s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -394,7 +394,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - Cursed shall be thy basket and thy store: We don't own no Amazon, no Walmarts. We don't own no car companies. We don't have no banks.
 
 
-**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[3:02:47](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10967s)]*
+**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[3:03:02](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=10982s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 
@@ -421,7 +421,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - Thy sons and thy daughters shall be given unto another people: Tell me when white people's sons and daughters was taken from them and auctioned off on auction blocks. That happened to our people. They took our sons and daughters at birth and auction them off. They don't have no historical account of this happening to them anywhere in his history.
 
 
-**[Deuteronomy 28:44-51](/bible/deuteronomy/28#v44)**  *[[3:08:30](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=11310s)]*
+**[Deuteronomy 28:44-51](/bible/deuteronomy/28#v44)**  *[[3:08:38](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=11318s)]*
 
 > <sup>[44](/bible/deuteronomy/28#v44)</sup> He shall lend to thee, and thou shalt not lend to him: he shall be the head, and thou shalt be the tail.
 
@@ -476,7 +476,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - which also shall not leave thee either corn, wine, or oil: They went to all the places where we dwelt and stripped us of our resources, and that's how they became rich. And then after they took all of our resources, they use us for free labor for hundreds of years, while they raped us, beat us and brutally mistreat us.
 
 
-**[Deuteronomy 28:64-68](/bible/deuteronomy/28#v64)**  *[[3:15:43](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=11743s)]*
+**[Deuteronomy 28:64-68](/bible/deuteronomy/28#v64)**  *[[3:15:52](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=11752s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -515,7 +515,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - Thou shalt see it no more again: You will never see your homeland again. The Bible is very specific.
 
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[3:21:04](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=12064s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[3:21:27](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=12087s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
@@ -526,7 +526,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - Here is the patience and the faith of the saints: You got to have patience, and you got to have faith that God is going to make good on his promise.
 
 
-**[Exodus 35:2](/bible/exodus/35#v2)**  *[[3:22:40](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=12160s)]*
+**[Exodus 35:2](/bible/exodus/35#v2)**  *[[3:23:04](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=12184s)]*
 
 > <sup>[2](/bible/exodus/35#v2)</sup> Six days shall work be done, but on the seventh day there shall be to you an holy day, a sabbath of rest to the Lord: whosoever doeth work therein shall be put to death.
 
@@ -537,7 +537,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - whosoever doeth work therein shall be put to death: God was very serious.
 
 
-**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[3:37:39](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13059s)]*
+**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[3:38:14](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13094s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
@@ -550,9 +550,9 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - that I may assemble the kingdoms, to pour upon them mine indignation: God is going to judge them through his indignation. You got talking about pick up guns and fight the people who God blessed with the sword. If y'all don't read your Bible, be quiet. God says to wait for him. The same way he destroyed the Egyptians, the Babylonian, the Assyrians, the Persians, the Medes, he's going to destroy this kingdom now. The Bible saying God is going to destroy the kingdoms of the earth.
 
 
-*[[3:41:39](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13299s)]* You will never see me chase down no celebrity. I am the celebrity. The bishop is the celebrity. We the celebrities. We're not chasing nobody. We not begging nobody to go on their platform. The Lord says that although we look like a mustard seed, we're going to spread throughout the whole earth. We don't chase nobody. We don't need to be on nobody podcast. We are the walking podcast. We God celebrities.
+*[[3:41:45](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13305s)]* You will never see me chase down no celebrity. I am the celebrity. The bishop is the celebrity. We the celebrities. We're not chasing nobody. We not begging nobody to go on their platform. The Lord says that although we look like a mustard seed, we're going to spread throughout the whole earth. We don't chase nobody. We don't need to be on nobody podcast. We are the walking podcast. We God celebrities.
 
-**[Matthew 10:11-15](/bible/matthew/10#v11)**  *[[3:43:29](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13409s)]*
+**[Matthew 10:11-15](/bible/matthew/10#v11)**  *[[3:43:34](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13414s)]*
 
 > <sup>[11](/bible/matthew/10#v11)</sup> And into whatsoever city or town ye shall enter, enquire who in it is worthy; and there abide till ye go thence.
 
@@ -577,7 +577,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 - It shall be more tolerable for the land of Sodom and Gomorrha in the day of judgment, than for that city: The people who reject what I have to say, they're going to get worse than what Sodom and Gomorrah got.
 
 
-**[John 9:31](/bible/john/9#v31)**  *[[3:47:02](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13622s)]*
+**[John 9:31](/bible/john/9#v31)**  *[[3:47:08](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13628s)]*
 
 > <sup>[31](/bible/john/9#v31)</sup> Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.
 
@@ -602,7 +602,7 @@ Reading from Search results on the arrest of the creator of Kwanzaa  *[[2:51:09]
 
 ## In Closing
 
-*[[3:50:19](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13819s)]* I thank you guys for being patient, for sticking around, for listening to my rant. Thank you for your support on clubhouse. That's why I do it, because I see that y'all there. I see y'all coming. I see y'all listening. And as long as y'all there, I'm in there, and I'm going keep doing what I do to the best of my ability. We do this for you. I'm not asking y'all for nothing, just for y'all to be in attendance and to repent. Most high in Christ bless, and shalom.
+*[[3:50:23](https://www.youtube.com/watch?v=_Zm_KKRlbqM&t=13823s)]* I thank you guys for being patient, for sticking around, for listening to my rant. Thank you for your support on clubhouse. That's why I do it, because I see that y'all there. I see y'all coming. I see y'all listening. And as long as y'all there, I'm in there, and I'm going keep doing what I do to the best of my ability. We do this for you. I'm not asking y'all for nothing, just for y'all to be in attendance and to repent. Most high in Christ bless, and shalom.
 
 ---
 

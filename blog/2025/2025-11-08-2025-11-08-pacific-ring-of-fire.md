@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "false-religion", "sabbath"]
 
 ## Introduction
 
-*[[54:03](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=3243s)]* All praises, all praises. Hey, Cap, when's the last time I was here? Grand opening, right? It's been about almost just under 30 days. Myself, Deacon Isaac, Deacon Malachi, Captain Hananiah, Captain Joel, Captain Yudaya, Captain Yadin, Officer Luke, and Officer Jidiah. We went back to the Pacific region. We had a great, great time, an eventful time. That's what we're gonna go over today. So today's class is Pacific Ring of Fire. That's today's title class.
+*[[54:47](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=3287s)]* All praises, all praises. Hey, Cap, when's the last time I was here? Grand opening, right? It's been about almost just under 30 days. Myself, Deacon Isaac, Deacon Malachi, Captain Hananiah, Captain Joel, Captain Yudaya, Captain Yadin, Officer Luke, and Officer Jidiah. We went back to the Pacific region. We had a great, great time, an eventful time. That's what we're gonna go over today. So today's class is Pacific Ring of Fire. That's today's title class.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from *The New Nation* by John Morris, in five volumes, volume two, London, 1880 · read by Officer Eliyahu  *[[1:00:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=3617s)]*
+Reading from *The New Nation* by John Morris, in five volumes, volume two, London, 1880 · read by Officer Eliyahu  *[[1:02:23](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=3743s)]*
 
 
 
@@ -46,7 +46,7 @@ Reading from *The New Nation* by John Morris, in five volumes, volume two, Londo
 
 <div class="reading">
 
-Reading from *Viti: An Account of a Government Mission to the Vitian or Fijian Islands in the Years 1860-61* by Berthold Seemann, PhD, published 1862 · read by Officer Eliyahu  *[[1:05:02](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=3902s)]*
+Reading from *Viti: An Account of a Government Mission to the Vitian or Fijian Islands in the Years 1860-61* by Berthold Seemann, PhD, published 1862 · read by Officer Eliyahu  *[[1:05:28](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=3928s)]*
 
 > Some believe Polynesians were part of the Israelite tribe of Naphtali or Dan, and according to Abraham Fornander, they were included in the Israelite tribe of Benjamin.
 
@@ -65,7 +65,7 @@ Reading from *Viti: An Account of a Government Mission to the Vitian or Fijian I
 
 <div class="reading">
 
-Reading from *Viti*, the remaining pages · read by Officer Eliyahu  *[[1:08:11](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4091s)]*
+Reading from *Viti*, the remaining pages · read by Officer Eliyahu  *[[1:09:19](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4159s)]*
 
 > According to John Campbell's map of Dampier's discoveries, there was thought to exist a race of Jews in New Guinea, suspected to be a remnant of the 10 tribes of Israel. This idea resurfaced in 1904, when Mr. Oliver Bainbridge reported to the Cape Times that he had discovered a race of strange people in central New Guinea. He referred to them as black Jews.
 >
@@ -82,7 +82,7 @@ Reading from *Viti*, the remaining pages · read by Officer Eliyahu  *[[1:08:11]
 
 <div class="reading">
 
-Reading from *The Solomon Islands and Their Natives* by H. B. Guppy, M.B., F.G.S., published 1887 · read by Officer Eliyahu  *[[1:11:30](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4290s)]*
+Reading from *The Solomon Islands and Their Natives* by H. B. Guppy, M.B., F.G.S., published 1887 · read by Officer Eliyahu  *[[1:12:28](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4348s)]*
 
 > It is, however, probable, as we learn from Abbé Rochon, that some rumor of an island abounding in wealth and inhabited by Jews, which was reported to have been lately seen by the English 700 leagues west of Peru had led to the fitting out of this expedition.
 >
@@ -95,7 +95,7 @@ Reading from *The Solomon Islands and Their Natives* by H. B. Guppy, M.B., F.G.S
 
 <div class="reading">
 
-Reading from *Wipe O'Valley* by Jeffrey L. Gross · read by Officer Eliyahu  *[[1:13:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4402s)]*
+Reading from *Wipe O'Valley* by Jeffrey L. Gross · read by Officer Eliyahu  *[[1:13:58](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4438s)]*
 
 > Early missionaries concluded Polynesians were Semitic in origin, that they were dispersed Israelites who had wandered the earth until reaching the islands of the Pacific Ocean and were remnants of the 10 lost tribes of Israel.
 
@@ -106,7 +106,7 @@ Reading from *Wipe O'Valley* by Jeffrey L. Gross · read by Officer Eliyahu  *[[
 
 <div class="reading">
 
-Reading from *Quest for Origins* by K. R. Howe, p. 125 · read by Officer Eliyahu  *[[1:13:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4402s)]*
+Reading from *Quest for Origins* by K. R. Howe, p. 125 · read by Officer Eliyahu  *[[1:14:34](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4474s)]*
 
 > Joseph Smith's Book of Mormon had Polynesian descending from one of the lost tribes of Israel that wandered off to the Americas.
 >
@@ -127,11 +127,11 @@ Reading from *Quest for Origins* by K. R. Howe, p. 125 · read by Officer Eliyah
 
 *[[1:17:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4637s)]* **Blackbirding** — So that's enough with the books. I just wanted to lay the foundation to show that Esau knows who the people of Polynesia, the people of Melanesia are. So there's a term, they don't call it slavery out there. They call it Blackbirding. Blackbirding is just slavery by another name.
 
-*[[1:19:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4757s)]* **In The News: The Instagram clip from Papua New Guinea, with Deacon Isaac: "We just finished a TV breakfast show, TV One ... And we was able to present the word of God, going into what we teach, Christ being black, the Israelites being black."** — So we had two teams. After the first team was in Papua New Guinea, we were going to the next island. That's when we separated. Deacon Isaac took Captain Yedaya to the island of Malaita, and the rest of us went to an island called Bougainville, which we had never been before.
+*[[1:17:41](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4661s)]* **In The News: The Instagram clip from Papua New Guinea, with Deacon Isaac: "We just finished a TV breakfast show, TV One ... And we was able to present the word of God, going into what we teach, Christ being black, the Israelites being black."** — So we had two teams. After the first team was in Papua New Guinea, we were going to the next island. That's when we separated. Deacon Isaac took Captain Yedaya to the island of Malaita, and the rest of us went to an island called Bougainville, which we had never been before.
 
 <div class="reading">
 
-Reading from The Bougainville PDF · read by Officer Eliyahu  *[[1:22:06](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4926s)]*
+Reading from The Bougainville PDF · read by Officer Eliyahu  *[[1:22:24](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4944s)]*
 
 > European Contact. First European encounters included explorers Louis-Antoine de Bougainville, French, visited in the late 1768 century. Louis-Antoine de Bougainville arrived and named the main island after himself.
 
@@ -140,7 +140,7 @@ Reading from The Bougainville PDF · read by Officer Eliyahu  *[[1:22:06](https:
 </div>
 
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[1:23:05](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4985s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[1:23:09](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4989s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
@@ -153,7 +153,7 @@ Reading from The Bougainville PDF · read by Officer Eliyahu  *[[1:22:06](https:
 
 <div class="reading">
 
-Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:23:05](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=4985s)]*
+Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:23:52](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5032s)]*
 
 > Blackbirding on the Bougainville Islands, as with other Pacific islands, began in the 1840s, although the practice escalated in the 1860s and continued in some areas until the 1930s. This process of kidnapped or coerced labor was driven by the demand for cheap workers on plantation in Queensland, Fiji, and other colonies. The trauma of blackbirding is part of the historical memory in Bougainville.
 >
@@ -175,11 +175,11 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:2
 - he shall put a yoke of iron upon thy neck: Yeah, this is them in slavery, yokes of iron on their neck. That's them in yokes of iron, Deuteronomy 28, 48. That's them on the ships. That's them in the fields, picking sugar cane fields. That's one of their families there. Esau sitting right there. So these are some old photos of what actually took place.
 
 
-*[[1:29:16](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5356s)]* **In The News: The video on the bad roads in Bougainville: "When I say horrible, think of the worst street you can think of, like in Brooklyn ... this is worse."** — So that's some of my adventures.
+*[[1:29:14](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5354s)]* **In The News: The video on the bad roads in Bougainville: "When I say horrible, think of the worst street you can think of, like in Brooklyn ... this is worse."** — So that's some of my adventures.
 
 <div class="reading">
 
-Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:30:06](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5406s)]*
+Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:30:26](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5426s)]*
 
 > Panguna mine discontent over disproportionate benefits from the Panguna copper gold mine opened 1972 to 1989. Environmental damage and inequity of revenue fueled resentment. Panguna mine brought in a revenue of nearly US $2 billion.
 >
@@ -200,11 +200,11 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 </div>
 
 
-*[[1:36:49](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5809s)]* **The name doctrine** — See, you thought it was only in America they had big mouth black women. No, no, no, no. This sister right here. Look at the gaggle of geese behind her. She would not let us leave because she had a doctrine she wanted to push. Guess what it was? You gotta say Yahweh. She said, just knowing the name, that's how you get the kingdom. God don't care about no commandments. God don't care about no law. Brothers, repeat after me, never listen. How does it go? Don't listen to black women. This big mouth black woman, she would not shut the hell up.
+*[[1:36:52](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5812s)]* **The name doctrine** — See, you thought it was only in America they had big mouth black women. No, no, no, no. This sister right here. Look at the gaggle of geese behind her. She would not let us leave because she had a doctrine she wanted to push. Guess what it was? You gotta say Yahweh. She said, just knowing the name, that's how you get the kingdom. God don't care about no commandments. God don't care about no law. Brothers, repeat after me, never listen. How does it go? Don't listen to black women. This big mouth black woman, she would not shut the hell up.
 
-*[[1:39:29](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=5969s)]* **The new moon Sabbath** — So the doctrine is the Sabbath is based on the new moon. So we're going to deal with that right now. These stupid doctrines, I said, where are you guys getting the same stupid doctrine from?
+*[[1:40:08](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6008s)]* **The new moon Sabbath** — So the doctrine is the Sabbath is based on the new moon. So we're going to deal with that right now. These stupid doctrines, I said, where are you guys getting the same stupid doctrine from?
 
-**[Leviticus 23:1-5](/bible/leviticus/23#v1)**  *[[1:40:45](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6045s)]*
+**[Leviticus 23:1-5](/bible/leviticus/23#v1)**  *[[1:40:50](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6050s)]*
 
 > <sup>[1](/bible/leviticus/23#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -223,23 +223,23 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - In the fourteenth day of the first month at even is the Lord's passover: So notice, in the 14th day of the first month at even. So what day is this talking about? The 14th day of the evening is what day? 15th day.
 
 
-**[Luke 22:1](/bible/luke/22#v1)**  *[[1:41:39](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6099s)]*
+**[Luke 22:1](/bible/luke/22#v1)**  *[[1:42:41](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6161s)]*
 
 > <sup>[1](/bible/luke/22#v1)</sup> Now the feast of unleavened bread drew nigh, which is called the Passover.
 
 - Now the feast of unleavened bread drew nigh, which is called the Passover: I want you all to see it's the same day. It's not one comes first, then the next day it's another holiday, that's not what it's saying.
 
 
-**[Leviticus 23:5](/bible/leviticus/23#v5)**  *[[1:42:46](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6166s)]*
+**[Leviticus 23:5](/bible/leviticus/23#v5)**  *[[1:43:01](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6181s)]*
 
 > <sup>[5](/bible/leviticus/23#v5)</sup> In the fourteenth day of the first month at even is the Lord’s passover.
 
 - In the fourteenth day of the first month at even: What you wanna highlight or underline is at even. Remember it says the evening and the morning were the first day, the evening and the morning were the second day, so forth and so on. So when it says in the 14th day of the first month at even, let you know it's the next day. What day would it be brothers? 15.
 
 
-*[[1:43:30](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6210s)]* So let's go back to the calendar. So I made it easy for everybody. Day one, I got the moon. See the big circle there? That's the moon. So that's first day. Now, this is the assumption that the Sabbath is based on the new moon. Let's examine. So you got one, two, three, four, five, six, Sabbath day, right? That's the seventh. Then from the eighth you got one, two, three, four, five, six, seven. That would be the 14th. Then you got the fifteenth through twenty-one. Twenty-one would be a Sabbath. Twenty-eighth would be what? The Sabbath. That's the assumption. Now remember what day did Christ get crucified on? Passover, right? What day was it, the fifteenth, right? Just keep that in mind. Christ died on Passover, which was the 15th. So remember, the 14th would have been what? It would have been a Sabbath.
+*[[1:43:41](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6221s)]* So let's go back to the calendar. So I made it easy for everybody. Day one, I got the moon. See the big circle there? That's the moon. So that's first day. Now, this is the assumption that the Sabbath is based on the new moon. Let's examine. So you got one, two, three, four, five, six, Sabbath day, right? That's the seventh. Then from the eighth you got one, two, three, four, five, six, seven. That would be the 14th. Then you got the fifteenth through twenty-one. Twenty-one would be a Sabbath. Twenty-eighth would be what? The Sabbath. That's the assumption. Now remember what day did Christ get crucified on? Passover, right? What day was it, the fifteenth, right? Just keep that in mind. Christ died on Passover, which was the 15th. So remember, the 14th would have been what? It would have been a Sabbath.
 
-**[Luke 23:50-56](/bible/luke/23#v50)**  *[[1:45:20](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6320s)]*
+**[Luke 23:50-56](/bible/luke/23#v50)**  *[[1:45:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6322s)]*
 
 > <sup>[50](/bible/luke/23#v50)</sup> And, behold, there was a man named Joseph, a counsellor; and he was a good man, and a just:
 >
@@ -260,7 +260,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - and rested the sabbath day according to the commandment: Do y'all see that? So the Sabbath was coming when Christ was crucified. The Sabbath was coming. It wasn't there yet. So it makes no sense. Because on the 15th, that would have been Passover. It said the Sabbath drew on. It was coming. Sabbath was coming in, but according to them, it would have already just passed on the 14th.
 
 
-**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[1:52:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6737s)]*
+**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[1:52:43](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6763s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
@@ -269,14 +269,14 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 > <sup>[2](/bible/genesis/49#v2)</sup> Gather yourselves together, and hear, ye sons of Jacob; and hearken unto Israel your father.
 
 
-**[Genesis 49:21](/bible/genesis/49#v21)**  *[[1:53:06](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6786s)]*
+**[Genesis 49:21](/bible/genesis/49#v21)**  *[[1:53:43](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6823s)]*
 
 > <sup>[21](/bible/genesis/49#v21)</sup> Naphtali is a hind let loose: he giveth goodly words.
 
 - Naphtali is a hind let loose: They were let loose from captivity under Cyrus in 529 BC, write that down, 529 BC.
 
 
-**[Ezra 1:1-4](/bible/ezra/1#v1)**  *[[1:54:15](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6855s)]*
+**[Ezra 1:1-4](/bible/ezra/1#v1)**  *[[1:54:25](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6865s)]*
 
 > <sup>[1](/bible/ezra/1#v1)</sup> Now in the first year of Cyrus king of Persia, that the word of the Lord by the mouth of Jeremiah might be fulfilled, the Lord stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,
 >
@@ -289,7 +289,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - And whosoever remaineth in any place where he sojourneth: Stop. I'm gonna give an example. Hold that, we're coming right back here.
 
 
-**[Acts 2:5-11](/bible/acts/2#v5)**  *[[1:55:07](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6907s)]*
+**[Acts 2:5-11](/bible/acts/2#v5)**  *[[1:55:42](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=6942s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 >
@@ -322,7 +322,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 > <sup>[11](/bible/acts/2#v11)</sup> Cretes and Arabians, we do hear them speak in our tongues the wonderful works of God.
 
 
-**[Ezra 1:4](/bible/ezra/1#v4)**  *[[1:57:09](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7029s)]*
+**[Ezra 1:4](/bible/ezra/1#v4)**  *[[1:57:50](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7070s)]*
 
 - So I'm showing you how some of them remain behind in those lands. That's why in Acts 2, they came from those same captivities that you read about in the Old Testament.
 
@@ -333,7 +333,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - let the men of his place help him with silver: Then you help those that go back to Jerusalem with silver.
 
 
-**[2 Esdras 13:40-47](/bible/2-esdras/13#v40)**  *[[1:57:59](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7079s)]*
+**[2 Esdras 13:40-47](/bible/2-esdras/13#v40)**  *[[1:59:02](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7142s)]*
 
 - You had some that said, no, we're not going to stay behind here, but we're also not going back to Jerusalem.
 
@@ -370,7 +370,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 > <sup>[47](/bible/2-esdras/13#v47)</sup> The Highest shall stay the springs of the stream again, that they may go through: therefore sawest thou the multitude with peace.
 
 
-**[Genesis 49:21](/bible/genesis/49#v21)**  *[[2:05:34](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7534s)]*
+**[Genesis 49:21](/bible/genesis/49#v21)**  *[[2:06:04](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7564s)]*
 
 > <sup>[21](/bible/genesis/49#v21)</sup> Naphtali is a hind let loose: he giveth goodly words.
 
@@ -379,7 +379,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - he giveth goodly words: In Chile and Argentina, you got Buenos Aires. The word Pacific, when you look it up, means peaceable or goodly. Peaceable or goodly.
 
 
-**[Deuteronomy 33:1-5](/bible/deuteronomy/33#v1)**  *[[2:06:34](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7594s)]*
+**[Deuteronomy 33:1-5](/bible/deuteronomy/33#v1)**  *[[2:06:51](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7611s)]*
 
 > <sup>[1](/bible/deuteronomy/33#v1)</sup> And this is the blessing, wherewith Moses the man of God blessed the children of Israel before his death.
 >
@@ -394,7 +394,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - And he was king in Jeshurun: We always skip over that. Moses was not anointed as king. By his seat, his position, he was king.
 
 
-**[Deuteronomy 33:23](/bible/deuteronomy/33#v23)**  *[[2:07:33](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7653s)]*
+**[Deuteronomy 33:23](/bible/deuteronomy/33#v23)**  *[[2:07:54](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7674s)]*
 
 > <sup>[23](/bible/deuteronomy/33#v23)</sup> And of Naphtali he said, O Naphtali, satisfied with favour, and full with the blessing of the Lord: possess thou the west and the south.
 
@@ -403,21 +403,21 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - possess thou the west and the south: So the West and the South, you have Argentina and Chile. That's also the west and the south, is the southern western Pacific oceans. That's where the Melanesian islands are, the southwestern islands. And there's thousands of islands, there are thousands.
 
 
-**[Matthew 10:23](/bible/matthew/10#v23)**  *[[2:08:24](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7704s)]*
+**[Matthew 10:23](/bible/matthew/10#v23)**  *[[2:09:21](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7761s)]*
 
 > <sup>[23](/bible/matthew/10#v23)</sup> But when they persecute you in this city, flee ye into another: for verily I say unto you, Ye shall not have gone over the cities of Israel, till the Son of man be come.
 
 - ye shall not have gone over the cities of Israel, till the Son of man be come: So he's saying, we're not going to reach all 12 tribes by the time Christ returns. Remember, we numbered the sands of the sea. When we were in Papua New Guinea, Fiji, Malaita, Bougainville, there's thousands of islands, and sometimes some of the islands have millions of people on them. You gotta take a boat to each of them islands and teach, it will take time. You have to live your life out there to reach all them people.
 
 
-**[Deuteronomy 33:23](/bible/deuteronomy/33#v23)**  *[[2:10:13](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7813s)]*
+**[Deuteronomy 33:23](/bible/deuteronomy/33#v23)**  *[[2:10:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7822s)]*
 
 > <sup>[23](/bible/deuteronomy/33#v23)</sup> And of Naphtali he said, O Naphtali, satisfied with favour, and full with the blessing of the Lord: possess thou the west and the south.
 
 - possess thou the west and the south: So the Pacific Ocean, the Melanesian Islands, are southern and western Pacific regions.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[2:10:13](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7813s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[2:10:42](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7842s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -428,7 +428,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - and thou shalt tread upon their high places: See that? We're going to tread upon their high places, meaning their governments. All their governments shall be trampled down by Christ and the Israelites.
 
 
-**[Matthew 4:15](/bible/matthew/4#v15)**  *[[2:12:44](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7964s)]*
+**[Matthew 4:15](/bible/matthew/4#v15)**  *[[2:12:53](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7973s)]*
 
 - So what happened? We read the prophecy that Jacob gave, we read the prophecy Moses gave, what happened?
 
@@ -437,7 +437,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - Galilee of the Gentiles: So that small group of Zebulun and Naphtali that did return, they were called what, brothers? Gentiles. They were called Gentiles.
 
 
-**[Isaiah 11:10-13](/bible/isaiah/11#v10)**  *[[2:12:44](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=7964s)]*
+**[Isaiah 11:10-13](/bible/isaiah/11#v10)**  *[[2:13:43](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8023s)]*
 
 - Here's another map, a map book. Nobody knows where the 12 tribes of Israel? Shut up. Shut your lips.
 
@@ -476,7 +476,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - Ephraim shall not envy Judah, and Judah shall not vex Ephraim: So that's northern kingdom shall not envy or hate southern kingdom, and southern kingdom shall not vex Ephraim. The only way that could happen is that commandments must be taught and applied. Taught and applied. Study, pray, apply. The Lord ain't taking a bunch of evil, rebellious, Southern or Northern Kingdom people with them. The laws must be applied.
 
 
-**[Isaiah 24:15](/bible/isaiah/24#v15)**  *[[2:17:08](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8228s)]*
+**[Isaiah 24:15](/bible/isaiah/24#v15)**  *[[2:17:38](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8258s)]*
 
 > <sup>[15](/bible/isaiah/24#v15)</sup> Wherefore glorify ye the Lord in the fires, even the name of the Lord God of Israel in the isles of the sea.
 
@@ -485,14 +485,14 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 
 *[[2:18:23](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8303s)]* **The Pacific Ring of Fire** — So in Papua New Guinea, you see those triangles of volcanoes. The one on fire at the bottom right, they have an active one. Bougainville, you have dormant volcanoes there. It's called the Pacific Ring of Fire because they have volcanoes in this region and earthquakes. Fiji has volcanoes, Malaita has volcanoes, Bougainville has volcanoes, Papua New Guinea has volcanoes. And I only put these four, because these are the only four places that we have visited thus far. This is why it would behoove all you men, get your stuff together, get your passports, and get your minds in order, because it's a lot of work that six people cannot do all by themselves.
 
-**[Isaiah 24:15](/bible/isaiah/24#v15)**  *[[2:19:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8362s)]*
+**[Isaiah 24:15](/bible/isaiah/24#v15)**  *[[2:19:46](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8386s)]*
 
 > <sup>[15](/bible/isaiah/24#v15)</sup> Wherefore glorify ye the Lord in the fires, even the name of the Lord God of Israel in the isles of the sea.
 
 - even the name of the Lord God of Israel in the isles of the sea: Y'all see that? In the isles of the sea. The same thing Isaiah 11 was talking about.
 
 
-**[Isaiah 41:1](/bible/isaiah/41#v1)**  *[[2:19:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8362s)]*
+**[Isaiah 41:1](/bible/isaiah/41#v1)**  *[[2:20:09](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8409s)]*
 
 > <sup>[1](/bible/isaiah/41#v1)</sup> Keep silence before me, O islands; and let the people renew their strength: let them come near; then let them speak: let us come near together to judgment.
 
@@ -509,7 +509,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - let them come near; then let them speak: Let them come near. Come to the Lord in prayer. So once you renew your strength, you're repenting, and you're studying, then you come near in prayer. Then it says, then let them speak, meaning let them teach.
 
 
-**[Isaiah 42:4](/bible/isaiah/42#v4)**  *[[2:20:23](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8423s)]*
+**[Isaiah 42:4](/bible/isaiah/42#v4)**  *[[2:21:26](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8486s)]*
 
 > <sup>[4](/bible/isaiah/42#v4)</sup> He shall not fail nor be discouraged, till he have set judgment in the earth: and the isles shall wait for his law.
 
@@ -518,14 +518,14 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - and the isles shall wait for his law: And the islands shall wait for God's law. That's what they're waiting for, brothers. They want to hear what do they need to do to be saved. You've got to do God's laws in Christ. In the island of Malaita, they said they've been waiting for a long time. They've been hearing stories passed down from grandparents to grandkids that people will come and prove that they're Israelites in the Bible. And that came to fruition.
 
 
-**[Isaiah 42:10](/bible/isaiah/42#v10)**  *[[2:22:06](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8526s)]*
+**[Isaiah 42:10](/bible/isaiah/42#v10)**  *[[2:22:36](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8556s)]*
 
 > <sup>[10](/bible/isaiah/42#v10)</sup> Sing unto the Lord a new song, and his praise from the end of the earth, ye that go down to the sea, and all that is therein; the isles, and the inhabitants thereof.
 
 - Sing unto the Lord a new song: Why is it new? Because our people have not been practicing God's songs at all. We've been singing Esau songs for centuries. So it's called a new song because we've never heard it before. It sounds strange to us.
 
 
-**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[2:22:51](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8571s)]*
+**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[2:23:43](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8623s)]*
 
 - It just popped in my mind as we read that, Deuteronomy 33 about Joseph with Ephraim and Manasseh. This goes with 2nd Esdras 13, verse 40 that we read earlier. So put that in your notes.
 
@@ -538,11 +538,11 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 - and they are the ten thousands of Ephraim, and they are the thousands of Manasseh: That's right, right there. That's some good stuff.
 
 
-*[[2:24:41](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8681s)]* And they have this thing called a sulu, which is a skirt. And we thought that was their culture, but Captain Hananiah looked it up and it said, introduced during the 19th century by European missionaries. And they made them think that was their culture. See all the young boys that got that on? The girls got on regular skirts, the young boys got on what's called a sulu.
+*[[2:25:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8717s)]* And they have this thing called a sulu, which is a skirt. And we thought that was their culture, but Captain Hananiah looked it up and it said, introduced during the 19th century by European missionaries. And they made them think that was their culture. See all the young boys that got that on? The girls got on regular skirts, the young boys got on what's called a sulu.
 
 *[[2:28:27](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=8907s)]* **In The News: Deac Malachi, in the Fiji Times interview: "We believe your guys come from the tribe of Naphtali and we got the scriptures to put it in the Bible."** — So that was the group photo she took for the newspaper.
 
-**[Psalms 44:11-15](/bible/psalms/44#v11)**  *[[2:31:12](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9072s)]*
+**[Psalms 44:11-15](/bible/psalms/44#v11)**  *[[2:31:50](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9110s)]*
 
 > <sup>[11](/bible/psalms/44#v11)</sup> Thou hast given us like sheep appointed for meat; and hast scattered us among the heathen.
 >
@@ -565,7 +565,7 @@ Reading from The Bougainville PDF (continued) · read by Officer Eliyahu  *[[1:3
 
 <div class="reading">
 
-Reading from Article: the human zoo documentary on Palm Island · read by Officer Eliyahu  *[[2:32:16](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9136s)]*
+Reading from Article: the human zoo documentary on Palm Island · read by Officer Eliyahu  *[[2:33:27](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9207s)]*
 
 > Up to 20 Aboriginal people were taken from Northern Australia in the 19th and 20th centuries to be exhibited alongside animals in what was called the human zoo.
 
@@ -576,7 +576,7 @@ Reading from Article: the human zoo documentary on Palm Island · read by Office
 
 <div class="reading">
 
-Reading from Article: the heartbreaking human zoos · read by Officer Eliyahu  *[[2:33:18](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9198s)]*
+Reading from Article: the heartbreaking human zoos · read by Officer Eliyahu  *[[2:34:05](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9245s)]*
 
 > The heartbreaking human zoos, the dark chapter in human history. The last human zoos closed only 60 years ago.
 
@@ -591,7 +591,7 @@ Reading from Article: the heartbreaking human zoos · read by Officer Eliyahu  *
 
 *[[2:36:09](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9369s)]* **In The News: The Instagram clip from Malaita: "The Most High got the victory, the whole church came out. Deacon Isaac was in the spirit of God, taught for about four hours straight."** — So this was the island of Malaita that Deacon Isaac took a team to, Captain Yudaya and Officer Luke. All praise, all praise.
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[2:37:19](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9439s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[2:38:12](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9492s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
@@ -602,7 +602,7 @@ Reading from Article: the heartbreaking human zoos · read by Officer Eliyahu  *
 - Surely your turning of things upside down shall be esteemed as the potter's clay: So just like a potter, when he makes a pottery, he has clay. He's able to reshape that clay to any image he wants. God said, that's how it is in the earth. I'm going to undo all that Esau did, all the lies that they put out. I'm going to fix it correct.
 
 
-**[Acts 17:5-7](/bible/acts/17#v5)**  *[[2:39:08](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9548s)]*
+**[Acts 17:5-7](/bible/acts/17#v5)**  *[[2:39:29](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9569s)]*
 
 > <sup>[5](/bible/acts/17#v5)</sup> But the Jews which believed not, moved with envy, took unto them certain lewd fellows of the baser sort, and gathered a company, and set all the city on an uproar, and assaulted the house of Jason, and sought to bring them out to the people.
 >
@@ -613,11 +613,11 @@ Reading from Article: the heartbreaking human zoos · read by Officer Eliyahu  *
 > <sup>[7](/bible/acts/17#v7)</sup> Whom Jason hath received: and these all do contrary to the decrees of Cesar, saying that there is another king, one Jesus.
 
 
-*[[2:41:41](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9701s)]* So the guy between me and Deacon Malachi is a politician. And he is related to the president of the island. First thing he said, 85% of the black men on the island are unemployed. So he said, what can we do? I said, well, who's fixing your roads? He says, China. I said, how are you paying them? He said, we're going to give them some of the gold on the island. I said, how about you stop that and give it to that 85% of black men? All you really need from China is the machinery. But in terms of the actual labor, have your own people do it. You don't need China for that.
+*[[2:42:11](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9731s)]* So the guy between me and Deacon Malachi is a politician. And he is related to the president of the island. First thing he said, 85% of the black men on the island are unemployed. So he said, what can we do? I said, well, who's fixing your roads? He says, China. I said, how are you paying them? He said, we're going to give them some of the gold on the island. I said, how about you stop that and give it to that 85% of black men? All you really need from China is the machinery. But in terms of the actual labor, have your own people do it. You don't need China for that.
 
 <div class="reading">
 
-Reading from The message sent to Captain Joel after the church leaders' meeting in Bougainville  *[[2:44:18](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9858s)]*
+Reading from The message sent to Captain Joel after the church leaders' meeting in Bougainville  *[[2:45:08](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=9908s)]*
 
 > Unfortunately, the church leaders could not accept the IUIC here in Bougainville. And the message you shared brought disorder, confusion, conflict to their belief, but also said, the IUIC is welcome to Bougainville any time, for you are doing your God-given assignment and purpose.
 
@@ -626,7 +626,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 </div>
 
 
-**[Isaiah 29:16-17](/bible/isaiah/29#v16)**  *[[2:48:25](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10105s)]*
+**[Isaiah 29:16-17](/bible/isaiah/29#v16)**  *[[2:49:07](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10147s)]*
 
 > <sup>[16](/bible/isaiah/29#v16)</sup> Surely your turning of things upside down shall be esteemed as the potter’s clay: for shall the work say of him that made it, He made me not? or shall the thing framed say of him that framed it, He had no understanding?
 
@@ -641,14 +641,14 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - and the fruitful field shall be esteemed as a forest: It's going to be like a forest. Because remember, when you read Deuteronomy, the map, where our land belongs, Lebanon's there.
 
 
-**[Deuteronomy 11:24](/bible/deuteronomy/11#v24)**  *[[2:50:00](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10200s)]*
+**[Deuteronomy 11:24](/bible/deuteronomy/11#v24)**  *[[2:49:07](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10147s)]*
 
 > <sup>[24](/bible/deuteronomy/11#v24)</sup> Every place whereon the soles of your feet shall tread shall be yours: from the wilderness and Lebanon, from the river, the river Euphrates, even unto the uttermost sea shall your coast be.
 
 - Every place whereon the soles of your feet shall tread shall be yours: from the wilderness and Lebanon: That's what I wanted. Lebanon is ours. It was promised to us from that time way back then.
 
 
-**[Isaiah 29:17-24](/bible/isaiah/29#v17)**  *[[2:50:00](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10200s)]*
+**[Isaiah 29:17-24](/bible/isaiah/29#v17)**  *[[2:49:31](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10171s)]*
 
 > <sup>[17](/bible/isaiah/29#v17)</sup> Is it not yet a very little while, and Lebanon shall be turned into a fruitful field, and the fruitful field shall be esteemed as a forest?
 
@@ -693,7 +693,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - They also that erred in spirit shall come to understanding, and they that murmured shall learn doctrine: Let me know that there's a remnant of our people destined to repent. They might be murmuring right now, but some of them is going to repent. Some of them will change. They also that erred in spirit, you're in a wrong doctrine, you're following the wrong things, shall come to understanding. And they that murmured shall learn doctrine, God's doctrine.
 
 
-**[Exodus 7:4](/bible/exodus/7#v4)**  *[[2:53:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10402s)]*
+**[Exodus 7:4](/bible/exodus/7#v4)**  *[[2:54:29](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10469s)]*
 
 - In Exodus 7 and 4, the Most High called us his armies. We are his army, a spiritual army right now. You know you gotta watch the words. Esau be like, oh, see what he said, see what he said.
 
@@ -702,7 +702,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - that I may lay my hand upon Egypt, and bring forth mine armies: See what the Lord is calling the 12 tribes? His armies. He's calling the 12 tribes of Israel his armies. This is war.
 
 
-**[Acts 26:11](/bible/acts/26#v11)**  *[[2:55:06](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10506s)]*
+**[Acts 26:11](/bible/acts/26#v11)**  *[[2:55:27](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10527s)]*
 
 - I wanna show y'all something real quick, when Paul was persecuting the Israelites, which goes back to what Deacon Abbayael said, when he said, I never heard of Bougainville. We never heard of Madagascar. We never heard of these places.
 
@@ -711,7 +711,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - I persecuted them even unto strange cities: See that part right there, even to strange cities. Meaning the gospel had gone far to strange cities, Paul called them. What strange places that we got to hunt them down. So as it was in the past, so shall it be in these last days.
 
 
-**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[2:55:55](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10555s)]*
+**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[2:56:02](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10562s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
@@ -722,7 +722,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - No man that warreth entangleth himself with the affairs of this life: We can't get caught up in voting and all that stuff. Our job is to teach. Even when people invite us, somebody's son got killed, let's fact check and verify, make sure that was not Pookie the drug dealer that killed half the block. If it was an accidental shooting, okay, we're gonna go. We'll stand with you. We gonna teach though. If they say, no, y'all can't teach, then we ain't going. What we there for? Just to make you look good? That's not happening.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[2:56:42](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10602s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[2:57:20](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10640s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -731,21 +731,21 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - an exceeding great army: Isn't that what God's called us in Exodus 7 and 4? It's the same thing. We must become an exceeding great army. On this side it's a spiritual army. Our job is to teach and preach. That is our job.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:57:38](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10658s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:58:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10697s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
 - And their dead bodies shall lie in the street of the great city: The great city is Babylon the Great.
 
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[2:58:31](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10711s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[2:58:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10697s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
 - shall remain in the congregation of the dead: Christianity. That's Christianity. That's Islam. The congregation of the dead. That's where we're all at.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:58:31](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10711s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:58:17](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10697s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -754,7 +754,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - which spiritually is called Sodom and Egypt: We know this ain't real Sodom. We know this ain't real Egypt. It said which spiritually is called. So you want to make sure the audience hears the word spiritually. This is not real Egypt, but it is a spiritual Sodom. It is a spiritual Egypt. Just like in Sodom and Gomorrah, you have same-sex marriages. Likewise here in America.
 
 
-**[Revelation 11:8-10](/bible/revelation/11#v8)**  *[[3:01:57](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10917s)]*
+**[Revelation 11:8-10](/bible/revelation/11#v8)**  *[[3:01:44](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=10904s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -777,7 +777,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - because these two prophets tormented them that dwelt on the earth: And that's what we tend to forget too. These two prophets, the two kingdoms, the kingdom of Judah, the kingdom of Ephraim, Israel, we ruled the nations and it was all pissed off. It was mad. When you read in the book of Kings, you read about one king, remember he got all the Edomites and pushed them all off cliffs?
 
 
-**[2 Chronicles 25:11-12](/bible/2-chronicles/25#v11)**  *[[3:05:27](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11127s)]*
+**[2 Chronicles 25:11-12](/bible/2-chronicles/25#v11)**  *[[3:05:50](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11150s)]*
 
 > <sup>[11](/bible/2-chronicles/25#v11)</sup> And Amaziah strengthened himself, and led forth his people, and went to the valley of salt, and smote of the children of Seir ten thousand.
 
@@ -788,7 +788,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - and cast them down from the top of the rock, that they all were broken in pieces: Y'all see that thing right there? That's some good stuff.
 
 
-**[Revelation 11:10-11](/bible/revelation/11#v10)**  *[[3:06:30](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11190s)]*
+**[Revelation 11:10-11](/bible/revelation/11#v10)**  *[[3:06:37](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11197s)]*
 
 - I know this makes people mad, but it's Bible history.
 
@@ -805,7 +805,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - and great fear fell upon them which saw them: What is the fear talking about?
 
 
-**[2 Corinthians 10:2-6](/bible/2-corinthians/10#v2)**  *[[3:09:03](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11343s)]*
+**[2 Corinthians 10:2-6](/bible/2-corinthians/10#v2)**  *[[3:09:33](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11373s)]*
 
 - Cause I did say that this is a spiritual army and I've got to stress that because there are crazy brothers among us who will take any word we say: Bishop said we are army, we go out and hurt folks. Nobody said that. Don't go out and hurt nobody, or you will go to jail. And we're not going to bail you out.
 
@@ -834,7 +834,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - when your obedience is fulfilled: When we're walking in the spirit of Christ, then we can go out and teach our brothers and sisters.
 
 
-**[Isaiah 19:16](/bible/isaiah/19#v16)**  *[[3:13:55](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11635s)]*
+**[Isaiah 19:16](/bible/isaiah/19#v16)**  *[[3:14:45](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11685s)]*
 
 - So the question was, what's the great fear? Isaiah 19, verse 16 is going to explain the fear. Write it down.
 
@@ -843,7 +843,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - because of the shaking of the hand of the Lord of hosts, which he shaketh over it: So when the Lord of hosts is shaking his hand, guess who's really shaking a hand? Us. The prophets are shaking a hand, like it says in Isaiah 13, 1 and 2.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[3:14:52](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11692s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[3:15:15](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11715s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -854,7 +854,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - that they may go into the gates of the nobles: That's fear.
 
 
-**[Isaiah 19:16-20](/bible/isaiah/19#v16)**  *[[3:15:47](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11747s)]*
+**[Isaiah 19:16-20](/bible/isaiah/19#v16)**  *[[3:15:43](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11743s)]*
 
 > <sup>[16](/bible/isaiah/19#v16)</sup> In that day shall Egypt be like unto women: and it shall be afraid and fear because of the shaking of the hand of the Lord of hosts, which he shaketh over it.
 >
@@ -887,7 +887,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - and he shall send them a saviour: That's Christ. There's time in between that.
 
 
-**[Revelation 17:6](/bible/revelation/17#v6)**  *[[3:18:04](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11884s)]*
+**[Revelation 17:6](/bible/revelation/17#v6)**  *[[3:18:30](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11910s)]*
 
 > <sup>[6](/bible/revelation/17#v6)</sup> And I saw the woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus: and when I saw her, I wondered with great admiration.
 
@@ -896,16 +896,16 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - and when I saw her, I wondered with great admiration: Meaning he was shocked with bewilderment. What the hell is this?
 
 
-**[Revelation 18:24](/bible/revelation/18#v24)**  *[[3:18:54](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11934s)]*
+**[Revelation 18:24](/bible/revelation/18#v24)**  *[[3:19:03](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11943s)]*
 
 > <sup>[24](/bible/revelation/18#v24)</sup> And in her was found the blood of prophets, and of saints, and of all that were slain upon the earth.
 
 - And in her was found the blood of prophets, and of saints: Now see that, that hasn't happened yet, but it's going to happen. They're going to get pissed off with the shaking of the hand, us prophesying what's going to come to pass, and they're going to get mad. They're going to be afraid and kill a lot of brothers.
 
 
-*[[3:18:54](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11934s)]* **France** — So now, the other day, Deacon Malachiyah went over what happened with our France congregation. I spoke to the French congregation the day before yesterday, to encourage them, to exhort them, to never give up, never give in, keep pushing. France, what they did was twisted our teachings to say that we're trying to overthrow the French government. That's a lie. Nowhere have we ever said to overthrow the French government or any government. And they said that we incite violence against others. Meaning if you're Muslim or Christian, we're inciting violence. That's not true. Most of us came out of Christianity and Islam. Our mothers and fathers, sisters and brothers, some of them are still in Christianity and Islam. Why would we incite violence? That's stupid. But all they got is lies. That's all they got.
+*[[3:19:36](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=11976s)]* **France** — So now, the other day, Deacon Malachiyah went over what happened with our France congregation. I spoke to the French congregation the day before yesterday, to encourage them, to exhort them, to never give up, never give in, keep pushing. France, what they did was twisted our teachings to say that we're trying to overthrow the French government. That's a lie. Nowhere have we ever said to overthrow the French government or any government. And they said that we incite violence against others. Meaning if you're Muslim or Christian, we're inciting violence. That's not true. Most of us came out of Christianity and Islam. Our mothers and fathers, sisters and brothers, some of them are still in Christianity and Islam. Why would we incite violence? That's stupid. But all they got is lies. That's all they got.
 
-**[John 18:20-23](/bible/john/18#v20)**  *[[3:20:40](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12040s)]*
+**[John 18:20-23](/bible/john/18#v20)**  *[[3:20:46](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12046s)]*
 
 - The same thing they did to Christ, they're going to do to us.
 
@@ -926,7 +926,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - If I have spoken evil, bear witness of the evil: but if well, why smitest thou me?: Right, Christ said, if I spoke evil, then you bear witness. You bring witnesses that I spoke evil, but if I've spoken well, why do you hit me? So all they had against Christ was lies. Lies, that's all they had.
 
 
-**[John 18:36](/bible/john/18#v36)**  *[[3:21:26](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12086s)]*
+**[John 18:36](/bible/john/18#v36)**  *[[3:22:04](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12124s)]*
 
 > <sup>[36](/bible/john/18#v36)</sup> Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence.
 
@@ -937,7 +937,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - but now is my kingdom not from hence: So now Christ's kingdom is not part of this world. So we would be very foolish to try and fight France, to try to overthrow France. Just stupid. We're gonna fight America, take over our state in America? That's stupid. You're still gonna be under that same system. Christ said, this is not our world. So no, we're not fighting for it.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[3:23:04](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12184s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[3:23:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12202s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -957,7 +957,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - even so there is no swiftness of the first: Even so, there's no rush of the first. So what is that saying? God's judgments are slow and steady on a steady rotation. They go around and around and around. The only one that can break this is Christ when he returns. So everything we read about in Babylon, you read about what happened in Persian Media, you read about things, calamities that happened during the Maccabees, all that's reoccurring.
 
 
-**[Acts 8:1](/bible/acts/8#v1)**  *[[3:24:58](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12298s)]*
+**[Acts 8:1](/bible/acts/8#v1)**  *[[3:25:16](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12316s)]*
 
 > <sup>[1](/bible/acts/8#v1)</sup> And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles.
 
@@ -968,7 +968,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - and they were all scattered abroad throughout the regions of Judaea and Samaria, except the apostles: That's why we always say, relish the times we have together. Because based on Bible prophecy, there's going to come a time when this will end. There will be no more classes. YouTube will be shut down for us. Some brothers see this as a club, as a hangout. This is not a club. This is a place of learning. And once you learn, go out and teach and preach. Your notebooks, your Bible should be filled with precepts. That way you won't need the bishops and the deacons no more on that day. When they come down on us, the spirit will take over on that day.
 
 
-**[Matthew 24:9-12](/bible/matthew/24#v9)**  *[[3:26:43](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12403s)]*
+**[Matthew 24:9-12](/bible/matthew/24#v9)**  *[[3:27:10](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12430s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
@@ -989,7 +989,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - the love of many shall wax cold: Yeah, that's Christianity right there. They were trying to make this a Christian nation again. It was never a Christian nation. Those Christians, let me tell you, they had Christian values. Sunday morning after service, when they had those picnics, guess what they was doing to us? Hanging us up, stabbing us, blood pouring out. They were doing religious rituals on us. Hangings, the burnings and all that, religious ritual. That's Christianity to them. Black people in the Christian church, they try to ignore that fact. They turn a deaf ear to it.
 
 
-**[Zechariah 7:11-12](/bible/zechariah/7#v11)**  *[[3:30:48](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12648s)]*
+**[Zechariah 7:11-12](/bible/zechariah/7#v11)**  *[[3:31:41](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12701s)]*
 
 > <sup>[11](/bible/zechariah/7#v11)</sup> But they refused to hearken, and pulled away the shoulder, and stopped their ears, that they should not hear.
 
@@ -1002,7 +1002,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 - therefore came a great wrath from the Lord of hosts: That's what's gonna happen.
 
 
-**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[3:32:24](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12744s)]*
+**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[3:33:06](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12786s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -1011,7 +1011,7 @@ Reading from The message sent to Captain Joel after the church leaders' meeting 
 
 <div class="reading">
 
-Reading from Dictionary definition: idle  *[[3:33:18](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12798s)]*
+Reading from Dictionary definition: idle  *[[3:33:42](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12822s)]*
 
 > Idle: of a person, avoiding work, lazy.
 >
@@ -1035,7 +1035,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 </div>
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[3:36:23](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=12983s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[3:36:42](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13002s)]*
 
 - You brothers with an idle, I-D-L-E spirit, you gonna fall in one of these little groups here. That's how in Matthew 24, Christ said, they shall betray one another. This what he talking about.
 
@@ -1058,7 +1058,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - and commanding to abstain from meats: That's Lent, L-E-N-T. So now it pinpoints the Roman Catholic Church, but remember, under the umbrella of the Roman Catholic Church are all the Protestant religions that stem from the Roman Catholic Church. They all follow white Jesus, December 25th, Sunday worship, Mother's Day, Father's Day, all of them got it.
 
 
-**[2 Esdras 7:13-18](/bible/2-esdras/7#v13)**  *[[3:38:03](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13083s)]*
+**[2 Esdras 7:13-18](/bible/2-esdras/7#v13)**  *[[3:38:26](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13106s)]*
 
 > <sup>[13](/bible/2-esdras/7#v13)</sup> For the entrances of the elder world were wide and sure, and brought immortal fruit.
 
@@ -1081,7 +1081,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - for they that have done wickedly have suffered the strait things: The wicked among us shall also suffer strait things.
 
 
-**[2 Esdras 16:68-69](/bible/2-esdras/16#v68)**  *[[3:40:46](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13246s)]*
+**[2 Esdras 16:68-69](/bible/2-esdras/16#v68)**  *[[3:40:53](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13253s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -1094,7 +1094,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - and trodden under foot: You're gonna get put to death. White man gonna make sure you get put to damn death after he finished using a stupid black behind. Y'all saw the movie, Planet of the Apes? Some brothers in IUIC gonna have that word donkey spray painted on their head, on their back. And then when they finish with you, they gonna kill you. That's what Christ said. I'm not being mean. Christ said that in Matthew.
 
 
-**[Matthew 18:6](/bible/matthew/18#v6)**  *[[3:42:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13342s)]*
+**[Matthew 18:6](/bible/matthew/18#v6)**  *[[3:43:06](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13386s)]*
 
 > <sup>[6](/bible/matthew/18#v6)</sup> But whoso shall offend one of these little ones which believe in me, it were better for him that a millstone were hanged about his neck, and that he were drowned in the depth of the sea.
 
@@ -1103,7 +1103,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - it were better for him that a millstone were hanged about his neck, and that he were drowned in the depth of the sea: It's better that you kill yourself, for you traitors out there, all you maniacal betrayers of God. Christ said, the Son of God, the God that created you said, go kill yourself. That's in the Bible, as we just read. Go tie something in your neck and throw yourself in the ocean.
 
 
-**[2 Timothy 3:12-17](/bible/2-timothy/3#v12)**  *[[3:43:22](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13402s)]*
+**[2 Timothy 3:12-17](/bible/2-timothy/3#v12)**  *[[3:44:18](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13458s)]*
 
 - Now, all of betrayers, they thinking now. You better think long and hard because you know who you are, and God does too.
 
@@ -1130,7 +1130,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - That the man of God may be perfect: We all want to be perfect.
 
 
-**[2 Timothy 4:1-8](/bible/2-timothy/4#v1)**  *[[3:46:02](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13562s)]*
+**[2 Timothy 4:1-8](/bible/2-timothy/4#v1)**  *[[3:46:45](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13605s)]*
 
 > <sup>[1](/bible/2-timothy/4#v1)</sup> I charge thee therefore before God, and the Lord Jesus Christ, who shall judge the quick and the dead at his appearing and his kingdom;
 
@@ -1175,7 +1175,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - and not to me only, but unto all them also that love his appearing: Paul said not to me only. Here's a precept with that one.
 
 
-**[2 Esdras 2:38](/bible/2-esdras/2#v38)**  *[[3:50:08](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13808s)]*
+**[2 Esdras 2:38](/bible/2-esdras/2#v38)**  *[[3:50:19](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13819s)]*
 
 - So remember Paul said he's gonna get a crown, and this is where it starts right here.
 
@@ -1184,14 +1184,14 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - behold the number of those that be sealed in the feast of the Lord: Hold that.
 
 
-**[Revelation 7:4](/bible/revelation/7#v4)**  *[[3:50:08](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13808s)]*
+**[Revelation 7:4](/bible/revelation/7#v4)**  *[[3:50:19](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13819s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
 - an hundred and forty and four thousand of all the tribes of the children of Israel: This is what verse 38 is talking about. Those are the leaders.
 
 
-**[2 Esdras 2:38-42](/bible/2-esdras/2#v38)**  *[[3:50:08](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13808s)]*
+**[2 Esdras 2:38-42](/bible/2-esdras/2#v38)**  *[[3:50:19](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13819s)]*
 
 > <sup>[38](/bible/2-esdras/2#v38)</sup> Arise up and stand, behold the number of those that be sealed in the feast of the Lord;
 >
@@ -1208,14 +1208,14 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 - I Esdras saw upon the mount Sion a great people, whom I could not number: That's Revelation 7 verse 9.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[3:51:53](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13913s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[3:50:19](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13819s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
 - a great multitude, which no man could number: Now we know who that great people is. It said I Esdras saw upon the Mount Sion a great people. That's the Israelites. These are the other men, the other sons and daughters of Israel, whereas the 144 is just the leaders.
 
 
-**[2 Esdras 2:42-48](/bible/2-esdras/2#v42)**  *[[3:51:53](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13913s)]*
+**[2 Esdras 2:42-48](/bible/2-esdras/2#v42)**  *[[3:51:44](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=13904s)]*
 
 > <sup>[42](/bible/2-esdras/2#v42)</sup> I Esdras saw upon the mount Sion a great people, whom I could not number, and they all praised the Lord with songs.
 >
@@ -1249,7 +1249,7 @@ Reading from Dictionary definition: idol  *[[3:35:29](https://www.youtube.com/wa
 
 ## In Closing
 
-*[[3:54:36](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=14076s)]* Then began I greatly to commend them that stood so stiffly for the name of the Lord. They stood so stiffly, we didn't give a damn what the other nations said. So, brothers, twelve tribes, twelve tribes, twelve tribes, and with that, we say, shalom.
+*[[3:55:01](https://www.youtube.com/watch?v=Zwn10uxNtVU&t=14101s)]* Then began I greatly to commend them that stood so stiffly for the name of the Lord. They stood so stiffly, we didn't give a damn what the other nations said. So, brothers, twelve tribes, twelve tribes, twelve tribes, and with that, we say, shalom.
 
 ---
 

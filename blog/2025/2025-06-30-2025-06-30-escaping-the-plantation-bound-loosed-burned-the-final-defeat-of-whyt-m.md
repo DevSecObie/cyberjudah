@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 ## Introduction
 
-*[[3:53](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=233s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Josiah with Officer Noah and other officers while Captain G is away, on bound, loosed and burned: the final defeat of the white man and the nations. The righteous rant answers Philip Anthony Mitchell and the pastors who say the northern tribes disappeared and that Ezekiel 38 is today's news. The people in the land since 1948 don't fit the prophecies: the true Israelites come back from the slave ships, reign with Christ a thousand years, and only then does Satan gather Gog and Magog, the two wings kept to the end of the eagle, to be destroyed with fire and brimstone.
+*[[4:24](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=264s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Josiah with Officer Noah and other officers while Captain G is away, on bound, loosed and burned: the final defeat of the white man and the nations. The righteous rant answers Philip Anthony Mitchell and the pastors who say the northern tribes disappeared and that Ezekiel 38 is today's news. The people in the land since 1948 don't fit the prophecies: the true Israelites come back from the slave ships, reign with Christ a thousand years, and only then does Satan gather Gog and Magog, the two wings kept to the end of the eagle, to be destroyed with fire and brimstone.
 
 ## Scriptures Opened
 
-**[Psalms 71:2](/bible/psalms/71#v2)**  *[[5:33](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=333s)]*
+**[Psalms 71:2](/bible/psalms/71#v2)**  *[[5:38](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=338s)]*
 
 > <sup>[2](/bible/psalms/71#v2)</sup> Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 *[[6:16](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=376s)]* **In The News: Philip Anthony Mitchell (Pam) preaching on the northern kingdom of Israel and the southern kingdom of Judah, saying the north was sacked by the Assyrians and wiped off the map** — That's not true: they went into captivity. These Christians know the Bible's history but omit it when it comes to salvation; they're hypocrites.
 
-**[Ephesians 2:11](/bible/ephesians/2#v11)**  *[[7:08](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=428s)]*
+**[Ephesians 2:11](/bible/ephesians/2#v11)**  *[[7:45](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=465s)]*
 
 > <sup>[11](/bible/ephesians/2#v11)</sup> Wherefore remember, that ye being in time past Gentiles in the flesh, who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands;
 
@@ -52,21 +52,21 @@ tags: ["IUIC in the ClassRoom", "war"]
     Having abolished in his flesh the enmity, even the law of commandments contained in ordinances; for to make in himself of twain one new man, so making peace;
 
 
-**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[14:19](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=859s)]*
+**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[15:40](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=940s)]*
 
 > <sup>[14](/bible/lamentations/2#v14)</sup> Thy prophets have seen vain and foolish things for thee: and they have not discovered thine iniquity, to turn away thy captivity; but have seen for thee false burdens and causes of banishment.
 
 - Pam reads Isaiah 43, I have called thee by name, thou art mine, and tells his congregation y'all are crazy because you don't know who you are, but won't tell them they're the children of Israel. Thy prophets have seen vain and foolish things and have not discovered thine iniquity: they don't tell the people that breaking the commandments is why we're in these conditions. If we identify the problem, we have the solution. The false burdens are white supremacist Christianity.
 
 
-**[Ecclesiastes 4:16](/bible/ecclesiastes/4#v16)**  *[[18:55](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=1135s)]*
+**[Ecclesiastes 4:16](/bible/ecclesiastes/4#v16)**  *[[20:13](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=1213s)]*
 
 > <sup>[16](/bible/ecclesiastes/4#v16)</sup> There is no end of all the people, even of all that have been before them: they also that come after shall not rejoice in him. Surely this also is vanity and vexation of spirit.
 
 - An officer: when we sent the pastors letters to sit down and go over the scriptures cordially and they talked junk, then we pulled up. Anytime you twist this book, the Israelites will come and correct you. Another officer: the pastor said the northern kingdom was wiped off the map, but there is no end of all the people. Paul said I'm of the tribe of Benjamin, and the New Testament names Asher, Naphtali and Zebulun. It's a convenient doctrine to say the white man is the Jew and the other tribes are gone.
 
 
-**[Jeremiah 33:24](/bible/jeremiah/33#v24)**  *[[21:06](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=1266s)]*
+**[Jeremiah 33:24](/bible/jeremiah/33#v24)**  *[[21:19](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=1279s)]*
 
 > <sup>[24](/bible/jeremiah/33#v24)</sup> Considerest thou not what this people have spoken, saying, The two families which the Lord hath chosen, he hath even cast them off? thus they have despised my people, that they should be no more a nation before them.
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     Behold, the days come, saith the Lord, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah.
 
 
-**[Revelation 1:14](/bible/revelation/1#v14)**  *[[25:04](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=1504s)]*
+**[Revelation 1:14](/bible/revelation/1#v14)**  *[[25:30](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=1530s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     His body also was like the beryl, and his face as the appearance of lightning, and his eyes as lamps of fire, and his arms and his feet like in colour to polished brass, and the voice of his words like the voice of a multitude.
 
 
-**[Micah 4:1](/bible/micah/4#v1)**  *[[33:26](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=2006s)]*
+**[Micah 4:1](/bible/micah/4#v1)**  *[[34:01](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=2041s)]*
 
 > <sup>[1](/bible/micah/4#v1)</sup> But in the last days it shall come to pass, that the mountain of the house of the Lord shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 *[[41:18](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=2478s)]* **In The News: An Arab speaker on Jerusalem: when you see the Jews being brought back, we're talking about the Israelite Jews, not the European Jews, brought back to the Holy Land from Yemen** — The nations know who the true Israelites are. Urban apologists, stop fighting against us: the Israelites went into slavery on ships, and that's our history.
 
-**[Baruch 2:30](/bible/baruch/2#v30)**  *[[42:52](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=2572s)]*
+**[Baruch 2:30](/bible/baruch/2#v30)**  *[[43:12](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=2592s)]*
 
 > <sup>[30](/bible/baruch/2#v30)</sup> For I knew that they would not hear me, because it is a stiffnecked people: but in the land of their captivities they shall remember themselves.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     And I will bring them again into the land which I promised with an oath unto their fathers, Abraham, Isaac, and Jacob, and they shall be lords of it: and I will increase them, and they shall not be diminished.
 
 
-**[Matthew 7:13](/bible/matthew/7#v13)**  *[[47:33](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=2853s)]*
+**[Matthew 7:13](/bible/matthew/7#v13)**  *[[48:17](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=2897s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     Because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it.
 
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[52:40](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3160s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[53:15](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3195s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -162,21 +162,21 @@ tags: ["IUIC in the ClassRoom", "war"]
     But ye, O mountains of Israel, ye shall shoot forth your branches, and yield your fruit to my people of Israel; for they are at hand to come.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[56:59](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3419s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[57:18](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3438s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
 - An officer: no history shows Caucasian people led away captive into all nations. Jerusalem trodden down of the Gentiles means someone else is walking on the land until their time is fulfilled.
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[58:31](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3511s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[58:46](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3526s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
 - An officer: the robbers of thy people, identity theft, shall exalt themselves to establish the vision. Ain't no way people standing at the wall doing this all day are God's people. TBN and John Hagee push pray for Israel to establish what they did in 1948, but they shall fall.
 
 
-**[Ezekiel 7:21](/bible/ezekiel/7#v21)**  *[[59:57](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3597s)]*
+**[Ezekiel 7:21](/bible/ezekiel/7#v21)**  *[[1:00:27](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3627s)]*
 
 > <sup>[21](/bible/ezekiel/7#v21)</sup> And I will give it into the hands of the strangers for a prey, and to the wicked of the earth for a spoil; and they shall pollute it.
 
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     Wherefore I will bring the worst of the heathen, and they shall possess their houses: I will also make the pomp of the strong to cease; and their holy places shall be defiled.
 
 
-**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[1:02:05](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3725s)]*
+**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[1:02:15](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3735s)]*
 
 > <sup>[6](/bible/zechariah/9#v6)</sup> And a bastard shall dwell in Ashdod, and I will cut off the pride of the Philistines.
 
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     That I will break the Assyrian in my land, and upon my mountains tread him under foot: then shall his yoke depart from off them, and his burden depart from off their shoulders.
 
 
-**[Ezekiel 36:17](/bible/ezekiel/36#v17)**  *[[1:04:34](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3874s)]*
+**[Ezekiel 36:17](/bible/ezekiel/36#v17)**  *[[1:04:56](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=3896s)]*
 
 > <sup>[17](/bible/ezekiel/36#v17)</sup> Son of man, when the house of Israel dwelt in their own land, they defiled it by their own way and by their doings: their way was before me as the uncleanness of a removed woman.
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     And when they entered unto the heathen, whither they went, they profaned my holy name, when they said to them, These are the people of the Lord, and are gone forth out of his land.
 
 
-**[Ezekiel 36:34](/bible/ezekiel/36#v34)**  *[[1:08:18](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=4098s)]*
+**[Ezekiel 36:34](/bible/ezekiel/36#v34)**  *[[1:08:53](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=4133s)]*
 
 > <sup>[34](/bible/ezekiel/36#v34)</sup> And the desolate land shall be tilled, whereas it lay desolate in the sight of all that passed by.
 
@@ -232,14 +232,14 @@ tags: ["IUIC in the ClassRoom", "war"]
     And as they that bare the ark were come unto Jordan, and the feet of the priests that bare the ark were dipped in the brim of the water, (for Jordan overfloweth all his banks all the time of harvest,)
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:11:28](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=4288s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:12:19](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=4339s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
 - An officer: Christ knows our tribulation and poverty, while those in the land own the diamond district and the skyscrapers. We are rich because the promises to Abraham, Isaac and Jacob belong to the Israelites. Those claiming to be the Jews since 1948 are the synagogue of Satan.
 
 
-**[Ezekiel 37:11](/bible/ezekiel/37#v11)**  *[[1:16:45](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=4605s)]*
+**[Ezekiel 37:11](/bible/ezekiel/37#v11)**  *[[1:17:22](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=4642s)]*
 
 > <sup>[11](/bible/ezekiel/37#v11)</sup> Then he said unto me, Son of man, these bones are the whole house of Israel: behold, they say, Our bones are dried, and our hope is lost: we are cut off for our parts.
 
@@ -256,7 +256,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     And I will make them one nation in the land upon the mountains of Israel; and one king shall be king to them all: and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all:
 
 
-**[1 John 3:10](/bible/1-john/3#v10)**  *[[1:25:58](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5158s)]*
+**[1 John 3:10](/bible/1-john/3#v10)**  *[[1:26:30](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5190s)]*
 
 > <sup>[10](/bible/1-john/3#v10)</sup> In this the children of God are manifest, and the children of the devil: whosoever doeth not righteousness is not of God, neither he that loveth not his brother.
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 
-**[2 Esdras 12:1](/bible/2-esdras/12#v1)**  *[[1:28:14](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5294s)]*
+**[2 Esdras 12:1](/bible/2-esdras/12#v1)**  *[[1:28:32](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5312s)]*
 
 > <sup>[1](/bible/2-esdras/12#v1)</sup> And it came to pass, whiles the lion spake these words unto the eagle, I saw,
 
@@ -290,7 +290,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     This is the anointed, which the Highest hath kept for them and for their wickedness unto the end: he shall reprove them, and shall upbraid them with their cruelty.
 
 
-**[Ezekiel 37:24](/bible/ezekiel/37#v24)**  *[[1:32:20](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5540s)]*
+**[Ezekiel 37:24](/bible/ezekiel/37#v24)**  *[[1:33:04](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5584s)]*
 
 > <sup>[24](/bible/ezekiel/37#v24)</sup> And David my servant shall be king over them; and they all shall have one shepherd: they shall also walk in my judgments, and observe my statutes, and do them.
 
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     And they shall dwell in the land that I have given unto Jacob my servant, wherein your fathers have dwelt; and they shall dwell therein, even they, and their children, and their children’s children for ever: and my servant David shall be their prince for ever.
 
 
-**[Ezekiel 38:1](/bible/ezekiel/38#v1)**  *[[1:33:58](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5638s)]*
+**[Ezekiel 38:1](/bible/ezekiel/38#v1)**  *[[1:34:39](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5679s)]*
 
 > <sup>[1](/bible/ezekiel/38#v1)</sup> And the word of the Lord came unto me, saying,
 
@@ -324,14 +324,14 @@ tags: ["IUIC in the ClassRoom", "war"]
     The king’s heart is in the hand of the Lord, as the rivers of water: he turneth it whithersoever he will.
 
 
-**[Ezekiel 38:8](/bible/ezekiel/38#v8)**  *[[1:38:29](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5909s)]*
+**[Ezekiel 38:8](/bible/ezekiel/38#v8)**  *[[1:38:42](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=5922s)]*
 
 > <sup>[8](/bible/ezekiel/38#v8)</sup> After many days thou shalt be visited: in the latter years thou shalt come into the land that is brought back from the sword, and is gathered out of many people, against the mountains of Israel, which have been always waste: but it is brought forth out of the nations, and they shall dwell safely all of them.
 
 - After many days, the thousand years, the land is brought back from the sword: captivity, slave ships, loss of identity. They shall dwell safely all of them. Today Israel needs the Iron Dome, David's Sling and the Arrow system for short, medium and long-range missiles, so this isn't talking about them.
 
 
-**[Revelation 20:4](/bible/revelation/20#v4)**  *[[1:41:39](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=6099s)]*
+**[Revelation 20:4](/bible/revelation/20#v4)**  *[[1:42:13](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=6133s)]*
 
 > <sup>[4](/bible/revelation/20#v4)</sup> And I saw thrones, and they sat upon them, and judgment was given unto them: and I saw the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received his mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years.
 
@@ -373,7 +373,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     Thus saith the Lord God; This is Jerusalem: I have set it in the midst of the nations and countries that are round about her.
 
 
-**[Ezekiel 38:18](/bible/ezekiel/38#v18)**  *[[1:50:23](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=6623s)]*
+**[Ezekiel 38:18](/bible/ezekiel/38#v18)**  *[[1:51:01](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=6661s)]*
 
 > <sup>[18](/bible/ezekiel/38#v18)</sup> And it shall come to pass at the same time when Gog shall come against the land of Israel, saith the Lord God, that my fury shall come up in my face.
 
@@ -394,7 +394,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     And they went up on the breadth of the earth, and compassed the camp of the saints about, and the beloved city: and fire came down from God out of heaven, and devoured them.
 
 
-**[Ezekiel 39:1](/bible/ezekiel/39#v1)**  *[[1:55:15](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=6915s)]*
+**[Ezekiel 39:1](/bible/ezekiel/39#v1)**  *[[1:55:24](https://www.youtube.com/watch?v=_SOqkX5UMlE&t=6924s)]*
 
 > <sup>[1](/bible/ezekiel/39#v1)</sup> Therefore, thou son of man, prophesy against Gog, and say, Thus saith the Lord God; Behold, I am against thee, O Gog, the chief prince of Meshech and Tubal:
 

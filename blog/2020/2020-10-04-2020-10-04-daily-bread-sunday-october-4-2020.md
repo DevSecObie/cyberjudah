@@ -22,14 +22,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 
 ## Scriptures Opened
 
-**[2 Maccabees 6:12](/bible/2-maccabees/6#v12)**  *[[13:50](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=830s)]*
+**[2 Maccabees 6:12](/bible/2-maccabees/6#v12)**  *[[14:47](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=887s)]*
 
 > <sup>[12](/bible/2-maccabees/6#v12)</sup> Now I beseech those that read this book, that they be not discouraged for these calamities, but that they judge those punishments not to be for destruction, but for a chastening of our nation.
 
 - The scripture of the week: the trials and captivity we're going through are for the chastening of our nation, not for destruction.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[14:47](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=887s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[16:40](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1000s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - Every time our people see the prophets on the streets, if they would just stop and meditate, and then change, because application is key. Meditate day and night and it will make your way prosperous.
 
 
-**[Deuteronomy 4:5-9](/bible/deuteronomy/4#v5)**  *[[19:22](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1162s)]*
+**[Deuteronomy 4:5-9](/bible/deuteronomy/4#v5)**  *[[20:02](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1202s)]*
 
 > <sup>[5](/bible/deuteronomy/4#v5)</sup> Behold, I have taught you statutes and judgments, even as the Lord my God commanded me, that ye should do so in the land whither ye go to possess it.
 >
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - Take heed to thyself is examining yourself, meditating. Teach them thy sons and thy sons' sons: you're giving your family a heritage. Twerking is not your heritage, blond and orange hair is not your heritage, prison is not your heritage.
 
 
-**[Exodus 31:12-13](/bible/exodus/31#v12)**  *[[24:34](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1474s)]*
+**[Exodus 31:12-13](/bible/exodus/31#v12)**  *[[24:58](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1498s)]*
 
 > <sup>[12](/bible/exodus/31#v12)</sup> And the Lord spake unto Moses, saying,
 >
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - The laws make us wise before the nations; here is another way he gave us a covenant. He never told the other nations to keep the sabbath, not at this time. This covenant is for Israel.
 
 
-**[Exodus 31:16-17](/bible/exodus/31#v16)**  *[[25:20](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1520s)]*
+**[Exodus 31:16-17](/bible/exodus/31#v16)**  *[[25:55](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1555s)]*
 
 > <sup>[16](/bible/exodus/31#v16)</sup> Wherefore the children of Israel shall keep the sabbath, to observe the sabbath throughout their generations, for a perpetual covenant.
 >
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - Yesterday we kept that covenant that's never ending or changing, the sabbath day.
 
 
-**[Deuteronomy 32:8-10](/bible/deuteronomy/32#v8)**  *[[27:51](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1671s)]*
+**[Deuteronomy 32:8-10](/bible/deuteronomy/32#v8)**  *[[28:32](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1712s)]*
 
 > <sup>[8](/bible/deuteronomy/32#v8)</sup> When the most High divided to the nations their inheritance, when he separated the sons of Adam, he set the bounds of the people according to the number of the children of Israel.
 >
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - He instructed Israel, the 12 tribes, and it's passed down from generation to generation; now we train our sons to keep God's commandments. It doesn't matter what generation you're in, the laws work.
 
 
-**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[31:42](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1902s)]*
+**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[31:56](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=1916s)]*
 
 > <sup>[1](/bible/proverbs/7#v1)</sup> My son, keep my words, and lay up my commandments with thee.
 >
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - The laws are the only thing that binds us to God. How can you say you love him if you aren't keeping his laws?
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[34:06](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2046s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[34:54](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2094s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 >
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - While the other nations celebrate birthdays and pagan holidays, the traditions of men, our people get caught up in it. Those are not our laws. The dietary, moral, civil and ceremonial laws are ours, and when we ask people about Passover, First Fruits and Tabernacles, they don't know this covenant. That shows how far we've fallen.
 
 
-**[2 Samuel 7:23-24](/bible/2-samuel/7#v23)**  *[[36:27](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2187s)]*
+**[2 Samuel 7:23-24](/bible/2-samuel/7#v23)**  *[[36:51](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2211s)]*
 
 > <sup>[23](/bible/2-samuel/7#v23)</sup> And what one nation in the earth is like thy people, even like Israel, whom God went to redeem for a people to himself, and to make him a name, and to do for you great things and terrible, for thy land, before thy people, which thou redeemedst to thee from Egypt, from the nations and their gods?
 >
@@ -129,14 +129,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - Thou hast confirmed thy people Israel for ever: God's not going to lie to himself. He uses the similitude of marriage because the wife becomes your possession, so we can't go out and fornicate with another religion, belief or holiday.
 
 
-**[Exodus 9:1](/bible/exodus/9#v1)**  *[[37:23](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2243s)]*
+**[Exodus 9:1](/bible/exodus/9#v1)**  *[[37:48](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2268s)]*
 
 > <sup>[1](/bible/exodus/9#v1)</sup> Then the Lord said unto Moses, Go in unto Pharaoh, and tell him, Thus saith the Lord God of the Hebrews, Let my people go, that they may serve me.
 
 - He told Pharaoh to let us go so we may serve him.
 
 
-**[2 Esdras 5:24-27](/bible/2-esdras/5#v24)**  *[[40:06](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2406s)]*
+**[2 Esdras 5:24-27](/bible/2-esdras/5#v24)**  *[[40:59](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2459s)]*
 
 > <sup>[24](/bible/2-esdras/5#v24)</sup> And of all lands of the whole world thou hast chosen thee one pit: and of all the flowers thereof one lily:
 >
@@ -151,14 +151,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - One vine, one lily, one dove, one people: your heavenly father is particular. Then somebody says God loves everybody. That doesn't add up; that's the curse of Christianity.
 
 
-**[Sirach 17:1](/bible/sirach/17#v1)**  *[[41:53](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2513s)]*
+**[Sirach 17:1](/bible/sirach/17#v1)**  *[[42:47](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2567s)]*
 
 > <sup>[1](/bible/sirach/17#v1)</sup> The Lord created man of the earth, and turned him into it again.
 
 - He created man of the earth, the first man Adam, and gave him his laws and statutes.
 
 
-**[Sirach 17:11-14](/bible/sirach/17#v11)**  *[[42:42](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2562s)]*
+**[Sirach 17:11-14](/bible/sirach/17#v11)**  *[[43:05](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2585s)]*
 
 > <sup>[11](/bible/sirach/17#v11)</sup> Beside this he gave them knowledge, and the law of life for an heritage.
 >
@@ -175,7 +175,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - He gave every man commandment concerning his neighbor: how you treat your brother, Leviticus 19:17.
 
 
-**[Sirach 28:7-8](/bible/sirach/28#v7)**  *[[44:29](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2669s)]*
+**[Sirach 28:7-8](/bible/sirach/28#v7)**  *[[45:27](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2727s)]*
 
 > <sup>[7](/bible/sirach/28#v7)</sup> Remember the commandments, and bear no malice to thy neighbour: remember the covenant of the Highest, and wink at ignorance.
 >
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - If I'm not treating my brother and sister right, I'm in the midst of sin and breaking the covenant. If I don't control my anger and frustrations, I'm breaking the covenant of God.
 
 
-**[Sirach 45:1-5](/bible/sirach/45#v1)**  *[[46:03](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2763s)]*
+**[Sirach 45:1-5](/bible/sirach/45#v1)**  *[[46:46](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2806s)]*
 
 > <sup>[1](/bible/sirach/45#v1)</sup> And he brought out of him a merciful man, which found favour in the sight of all flesh, even Moses, beloved of God and men, whose memorial is blessed.
 >
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - The law of life and knowledge: this is our lifeline, so that we can have eternal life. That he might teach Jacob his covenants: it has nothing to do with the other nations.
 
 
-**[2 Esdras 14:28-30](/bible/2-esdras/14#v28)**  *[[47:53](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2873s)]*
+**[2 Esdras 14:28-30](/bible/2-esdras/14#v28)**  *[[49:10](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=2950s)]*
 
 > <sup>[28](/bible/2-esdras/14#v28)</sup> Hear these words, O Israel.
 >
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - We're giving the law to our people today, but some don't want to hearken. Those of you keeping it are some of the few.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[50:18](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3018s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[50:45](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3045s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -227,14 +227,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - The law of thy God means it's yours. Being ignorant of God's laws is a generational curse: because you forgot me, I'll forget your kids. That's why we're living in Deuteronomy 28:68 in the land of our captivities, instead of the nations fearing us as they feared our forefathers.
 
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[51:54](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3114s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[52:19](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3139s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
 - Wander out of the way of understanding and you remain in the congregation of the dead, physically dead too, because you've left the protection of the Most High, the lifeline.
 
 
-**[Amos 3:1-2](/bible/amos/3#v1)**  *[[54:29](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3269s)]*
+**[Amos 3:1-2](/bible/amos/3#v1)**  *[[54:33](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3273s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 >
@@ -243,7 +243,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - He gave us his laws, statutes and commandments and the penalty for breaking them, and everybody agreed, said amen (Psalms 147:19-20, Deuteronomy 27). So we're living through these curses today.
 
 
-**[Zechariah 1:2-4](/bible/zechariah/1#v2)**  *[[55:29](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3329s)]*
+**[Zechariah 1:2-4](/bible/zechariah/1#v2)**  *[[55:44](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3344s)]*
 
 > <sup>[2](/bible/zechariah/1#v2)</sup> The Lord hath been sore displeased with your fathers.
 >
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - They think they're rejecting the man in purple or a man with his own religion, but they're rejecting the covenant and the commandments of God.
 
 
-**[Ezekiel 33:30-31](/bible/ezekiel/33#v30)**  *[[58:42](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3522s)]*
+**[Ezekiel 33:30-31](/bible/ezekiel/33#v30)**  *[[59:31](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3571s)]*
 
 > <sup>[30](/bible/ezekiel/33#v30)</sup> Also, thou son of man, the children of thy people still are talking against thee by the walls and in the doors of the houses, and speak one to another, every one to his brother, saying, Come, I pray you, and hear what is the word that cometh forth from the Lord.
 >
@@ -271,7 +271,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - Written thousands of years ago and still relevant today. People listen all day long, we give out a hundred flyers, take their numbers, and never hear from them: lip service.
 
 
-**[2 Esdras 2:1](/bible/2-esdras/2#v1)**  *[[1:01:50](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3710s)]*
+**[2 Esdras 2:1](/bible/2-esdras/2#v1)**  *[[1:02:36](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3756s)]*
 
 > <sup>[1](/bible/2-esdras/2#v1)</sup> Thus saith the Lord, I brought this people out of bondage, and I gave them my commandments by my servants the prophets; whom they would not hear, but despised my counsels.
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - They would not hear the prophets and despised his counsel. Same thing today: I don't have to be with the camp, I'm leaving. You have to humble yourself, endure and keep God's commandments.
 
 
-**[Jeremiah 7:28](/bible/jeremiah/7#v28)**  *[[1:02:42](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3762s)]*
+**[Jeremiah 7:28](/bible/jeremiah/7#v28)**  *[[1:03:41](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3821s)]*
 
 > <sup>[28](/bible/jeremiah/7#v28)</sup> But thou shalt say unto them, This is a nation that obeyeth not the voice of the Lord their God, nor receiveth correction: truth is perished, and is cut off from their mouth.
 
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - That goes for people in the body too. The leadership is set up to help you purge out what will keep you from the kingdom; it's nothing personal. When a person can't take correction and leaves the truth, truth is cut off from their mouth and the understanding goes away.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:06:30](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=3990s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:07:32](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4052s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -302,14 +302,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - When you're in the back of the police car, or in the office waiting on test results, then: oh God. Your heavenly father has to give you that correction to let you know he's real.
 
 
-**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[1:10:26](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4226s)]*
+**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[1:10:43](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4243s)]*
 
 > <sup>[14](/bible/2-chronicles/7#v14)</sup> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
 
 - Humble down and seek his face, because he turned his face from us, and turn from your wicked ways. Your wicked ways are against his covenant. Then he will forgive our sin and heal our land.
 
 
-**[Jeremiah 3:12-13](/bible/jeremiah/3#v12)**  *[[1:11:38](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4298s)]*
+**[Jeremiah 3:12-13](/bible/jeremiah/3#v12)**  *[[1:11:42](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4302s)]*
 
 > <sup>[12](/bible/jeremiah/3#v12)</sup> Go and proclaim these words toward the north, and say, Return, thou backsliding Israel, saith the Lord; and I will not cause mine anger to fall upon you: for I am merciful, saith the Lord, and I will not keep anger for ever.
 >
@@ -322,7 +322,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - You don't want your partner to scream at you or cheat on you, but God is in a covenant with you and you're doing all that to him.
 
 
-**[Psalms 50:5-7](/bible/psalms/50#v5)**  *[[1:13:12](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4392s)]*
+**[Psalms 50:5-7](/bible/psalms/50#v5)**  *[[1:13:58](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4438s)]*
 
 > <sup>[5](/bible/psalms/50#v5)</sup> Gather my saints together unto me; those that have made a covenant with me by sacrifice.
 >
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - Young gang bangers make a blood covenant, blood in and blood out, not knowing their forefathers made a blood covenant with God. You can't say I used to be an Israelite; when you break that covenant there's destruction for you.
 
 
-**[Baruch 3:9](/bible/baruch/3#v9)**  *[[1:16:33](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4593s)]*
+**[Baruch 3:9](/bible/baruch/3#v9)**  *[[1:17:03](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4623s)]*
 
 > <sup>[9](/bible/baruch/3#v9)</sup> Hear, Israel, the commandments of life: give ear to understand wisdom.
 
@@ -344,14 +344,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - If we kept the commandments of life, that wisdom would be before all the nations. When we go out as groups they notice something different about us.
 
 
-**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[1:18:04](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4684s)]*
+**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[1:18:29](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4709s)]*
 
 > <sup>[31](/bible/2-samuel/22#v31)</sup> As for God, his way is perfect; the word of the Lord is tried: he is a buckler to all them that trust in him.
 
 - His way is perfect, and his word is tried when you trust him.
 
 
-**[Sirach 2:9-11](/bible/sirach/2#v9)**  *[[1:19:05](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4745s)]*
+**[Sirach 2:9-11](/bible/sirach/2#v9)**  *[[1:19:31](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4771s)]*
 
 > <sup>[9](/bible/sirach/2#v9)</sup> Ye that fear the Lord, hope for good, and for everlasting joy and mercy.
 >
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - The Christian church took away the fear of the Lord from us, and we have to get it back. You could be an eternal king and choose to throw it all away.
 
 
-**[Genesis 6:8-9](/bible/genesis/6#v8)**  *[[1:21:39](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4899s)]*
+**[Genesis 6:8-9](/bible/genesis/6#v8)**  *[[1:22:17](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4937s)]*
 
 > <sup>[8](/bible/genesis/6#v8)</sup> But Noah found grace in the eyes of the Lord.
 >
@@ -375,14 +375,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - Has anybody ever tried him and been forsaken? Noah walked with God because he obeyed God.
 
 
-**[Genesis 6:22](/bible/genesis/6#v22)**  *[[1:21:39](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4899s)]*
+**[Genesis 6:22](/bible/genesis/6#v22)**  *[[1:22:36](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=4956s)]*
 
 > <sup>[22](/bible/genesis/6#v22)</sup> Thus did Noah; according to all that God commanded him, so did he.
 
 - They thought Noah was crazy, an old fool, but he trusted in the Lord. People will think the same about you, that you're in a cult, that you lost your mind. Trust in the Lord; who is my mother? these that keep the commandments.
 
 
-**[Sirach 44:17-23](/bible/sirach/44#v17)**  *[[1:23:25](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5005s)]*
+**[Sirach 44:17-23](/bible/sirach/44#v17)**  *[[1:23:46](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5026s)]*
 
 > <sup>[17](/bible/sirach/44#v17)</sup> Noah was found perfect and righteous; in the time of wrath he was taken in exchange for the world; therefore was he left as a remnant unto the earth, when the flood came.
 >
@@ -407,7 +407,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - The covenant went from Abraham to Isaac to Jacob, and was divided among the 12 tribes. He gave Jacob the inheritance, not all nations. So to the Jews: where are the rest of your tribes?
 
 
-**[1 Chronicles 16:11-17](/bible/1-chronicles/16#v11)**  *[[1:28:00](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5280s)]*
+**[1 Chronicles 16:11-17](/bible/1-chronicles/16#v11)**  *[[1:28:41](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5321s)]*
 
 - Here's what we can do to get back to him: seek the Lord and remember his judgments, O seed of Israel his servant.
 
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 > <sup>[17](/bible/1-chronicles/16#v17)</sup> And hath confirmed the same to Jacob for a law, and to Israel for an everlasting covenant,
 
 
-**[Psalms 105:4-10](/bible/psalms/105#v4)**  *[[1:30:44](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5444s)]*
+**[Psalms 105:4-10](/bible/psalms/105#v4)**  *[[1:31:19](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5479s)]*
 
 > <sup>[4](/bible/psalms/105#v4)</sup> Seek the Lord, and his strength: seek his face evermore.
 >
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - The Bible is repetitive: our forefathers always read what was already written. He remembered his covenant for ever, because he changes not. Man might change his mind; God won't change his mind on that covenant.
 
 
-**[Jeremiah 31:31-34](/bible/jeremiah/31#v31)**  *[[1:31:43](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5503s)]*
+**[Jeremiah 31:31-34](/bible/jeremiah/31#v31)**  *[[1:32:46](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5566s)]*
 
 > <sup>[31](/bible/jeremiah/31#v31)</sup> Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel, and with the house of Judah:
 >
@@ -466,7 +466,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - If our whole nation repents, by the time your kids grow up nobody will have to ask another young man do you know the Lord. It's the rebuilding of a righteous nation.
 
 
-**[Hebrews 8:10-11](/bible/hebrews/8#v10)**  *[[1:35:04](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5704s)]*
+**[Hebrews 8:10-11](/bible/hebrews/8#v10)**  *[[1:35:48](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5748s)]*
 
 > <sup>[10](/bible/hebrews/8#v10)</sup> For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people:
 >
@@ -475,14 +475,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - He said heart in Jeremiah and mind here: the heart is the mind. Paul is quoting the prophets.
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[1:35:59](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5759s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[1:36:40](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5800s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
 - We shouldn't be ashamed wearing our fringes or saying what our true nationality is.
 
 
-**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[1:36:56](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5816s)]*
+**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[1:38:19](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5899s)]*
 
 > <sup>[11](/bible/ecclesiastes/8#v11)</sup> Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.
 
@@ -491,7 +491,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 - That's why the brother couldn't understand why these things happen to us: we are a nation of people.
 
 
-**[Baruch 2:27-29](/bible/baruch/2#v27)**  *[[1:38:42](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5922s)]*
+**[Baruch 2:27-29](/bible/baruch/2#v27)**  *[[1:39:09](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5949s)]*
 
 > <sup>[27](/bible/baruch/2#v27)</sup> O Lord our God, thou hast dealt with us after all thy goodness, and according to all that great mercy of thine,
 >
@@ -511,7 +511,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "obedience", "sabbath", "the-law",
 > <sup>[20](/bible/sirach/39#v20)</sup> He seeth from everlasting to everlasting; and there is nothing wonderful before him.
 
 
-**[Baruch 2:30-35](/bible/baruch/2#v30)**  *[[1:40:12](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=6012s)]*
+**[Baruch 2:30-35](/bible/baruch/2#v30)**  *[[1:39:53](https://www.youtube.com/watch?v=elg6Vk2VV3M&t=5993s)]*
 
 - In the land of our captivities we would remember ourselves: that's the connection; we're remembering the covenant and coming back to our heritage, not ashamed, sweating on the streets.
 

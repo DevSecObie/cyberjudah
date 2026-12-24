@@ -18,13 +18,13 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "persecution", "prophecy", "women"]
 
 ## Introduction
 
-*[[1:38](https://www.youtube.com/watch?v=cszHptLORl0&t=98s)]* The first part of this Writings on the Wall Radio broadcast from IUIC Tallahassee, "your place for end times news", filled in by Captain Mattathias and his officers, among them Officer David and Officer Elijah. They open with a video of a white woman attacking one of our sisters at a mall, which they call the white power complex, read from a booklet on Jim Crow, and then show the fire tornado in Northern California as the Most High beginning to visit the earth.
+*[[1:51](https://www.youtube.com/watch?v=cszHptLORl0&t=111s)]* The first part of this Writings on the Wall Radio broadcast from IUIC Tallahassee, "your place for end times news", filled in by Captain Mattathias and his officers, among them Officer David and Officer Elijah. They open with a video of a white woman attacking one of our sisters at a mall, which they call the white power complex, read from a booklet on Jim Crow, and then show the fire tornado in Northern California as the Most High beginning to visit the earth.
 
 ## Scriptures Opened
 
 *[[3:17](https://www.youtube.com/watch?v=cszHptLORl0&t=197s)]* **In The News: Video of a white woman ("Karen" or "Becky") attacking one of our sisters at an upscale mall, then claiming the sister tried to hit her** — The white power complex: the same thing that happened to us during slavery and Jim Crow. They're still rolling in it.
 
-**[Revelation 13:7](/bible/revelation/13#v7)**  *[[4:08](https://www.youtube.com/watch?v=cszHptLORl0&t=248s)]*
+**[Revelation 13:7](/bible/revelation/13#v7)**  *[[6:15](https://www.youtube.com/watch?v=cszHptLORl0&t=375s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -35,7 +35,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "persecution", "prophecy", "women"]
 
 <div class="reading">
 
-Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphia  *[[6:49](https://www.youtube.com/watch?v=cszHptLORl0&t=409s)]*
+Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphia  *[[7:22](https://www.youtube.com/watch?v=cszHptLORl0&t=442s)]*
 
 > Jim Crow: a racial caste system that relegated blacks to second-class citizenship.
 
@@ -52,7 +52,7 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 </div>
 
 
-**[Psalms 58:3](/bible/psalms/58#v3)**  *[[8:29](https://www.youtube.com/watch?v=cszHptLORl0&t=509s)]*
+**[Psalms 58:3](/bible/psalms/58#v3)**  *[[9:08](https://www.youtube.com/watch?v=cszHptLORl0&t=548s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
@@ -63,7 +63,7 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 - During the time of Jim Crow a lot of the lynching had to do with the white woman: when she was living promiscuously she would blame it on a black man and say he raped me, and another … got lynched. Over 80 percent of the lynchings had to do with the white woman.
 
 
-**[2 Corinthians 2:15-16](/bible/2-corinthians/2#v15)**  *[[10:51](https://www.youtube.com/watch?v=cszHptLORl0&t=651s)]*
+**[2 Corinthians 2:15-16](/bible/2-corinthians/2#v15)**  *[[11:32](https://www.youtube.com/watch?v=cszHptLORl0&t=692s)]*
 
 > <sup>[15](/bible/2-corinthians/2#v15)</sup> For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish:
 >
@@ -76,14 +76,14 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 - To the one we are the savour of death unto death: that's Karen, Becky, Billy Bob and Jasper. When they see us walk with dignity, not studying about them anymore, and teaching the so-called blacks and Hispanics, that irritates them. That's disrupting the white power complex.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[13:07](https://www.youtube.com/watch?v=cszHptLORl0&t=787s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[13:31](https://www.youtube.com/watch?v=cszHptLORl0&t=811s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
 - The devil has great wrath because he knows he has but a short time. That's why you see Karen bugging out like that: they can't help that black people get to shop in the same malls and go to the same restaurants. That is their spirit.
 
 
-**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[13:50](https://www.youtube.com/watch?v=cszHptLORl0&t=830s)]*
+**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[14:04](https://www.youtube.com/watch?v=cszHptLORl0&t=844s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 >
@@ -98,7 +98,7 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 - The accuser of our brethren is cast down. That's exactly what she did: she lashed out at our sister and in a split second tried to flip it and accuse the sister. That's going to come to an end.
 
 
-**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[15:16](https://www.youtube.com/watch?v=cszHptLORl0&t=916s)]*
+**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[15:56](https://www.youtube.com/watch?v=cszHptLORl0&t=956s)]*
 
 > <sup>[9](/bible/2-esdras/6#v9)</sup> For Esau is the end of the world, and Jacob is the beginning of it that followeth.
 
@@ -109,7 +109,7 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 - You'd think Israel would rejoice knowing they are the chosen people, but when we teach in the streets they get offended that the so-called white man is not a part of this heritage. If Becky can't get to the kingdom, I don't want it: that shows how destroyed our people's mindset is today.
 
 
-**[Luke 21:8-11](/bible/luke/21#v8)**  *[[17:27](https://www.youtube.com/watch?v=cszHptLORl0&t=1047s)]*
+**[Luke 21:8-11](/bible/luke/21#v8)**  *[[18:09](https://www.youtube.com/watch?v=cszHptLORl0&t=1089s)]*
 
 > <sup>[8](/bible/luke/21#v8)</sup> And he said, Take heed that ye be not deceived: for many shall come in my name, saying, I am Christ; and the time draweth near: go ye not therefore after them.
 >
@@ -124,14 +124,14 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 
 *[[18:16](https://www.youtube.com/watch?v=cszHptLORl0&t=1096s)]* **In The News: Video of a wildfire in Northern California that became a fire tornado** — That's not common and it's not normal. The Most High is setting the stage: a little preview of the return of Messiah.
 
-**[2 Esdras 6:18](/bible/2-esdras/6#v18)**  *[[19:00](https://www.youtube.com/watch?v=cszHptLORl0&t=1140s)]*
+**[2 Esdras 6:18](/bible/2-esdras/6#v18)**  *[[20:43](https://www.youtube.com/watch?v=cszHptLORl0&t=1243s)]*
 
 > <sup>[18](/bible/2-esdras/6#v18)</sup> And it said, Behold, the days come, that I will begin to draw nigh, and to visit them that dwell upon the earth,
 
 - A fire tornado is not the typical wildfire: we are starting to see stranger things in these last days. The Most High is beginning to draw nigh and visit those who dwell on the earth.
 
 
-**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[20:47](https://www.youtube.com/watch?v=cszHptLORl0&t=1247s)]*
+**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[21:17](https://www.youtube.com/watch?v=cszHptLORl0&t=1277s)]*
 
 > <sup>[10](/bible/2-esdras/13#v10)</sup> But only I saw that he sent out of his mouth as it had been a blast of fire, and out of his lips a flaming breath, and out of his tongue he cast out sparks and tempests.
 
@@ -140,35 +140,35 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 - Tempests are those storms, tornadoes and hurricanes. The fire tornado is just a little inkling of what is to come.
 
 
-**[Isaiah 30:27](/bible/isaiah/30#v27)**  *[[21:43](https://www.youtube.com/watch?v=cszHptLORl0&t=1303s)]*
+**[Isaiah 30:27](/bible/isaiah/30#v27)**  *[[22:11](https://www.youtube.com/watch?v=cszHptLORl0&t=1331s)]*
 
 > <sup>[27](/bible/isaiah/30#v27)</sup> Behold, the name of the Lord cometh from far, burning with his anger, and the burden thereof is heavy: his lips are full of indignation, and his tongue as a devouring fire:
 
 - His tongue as a devouring fire.
 
 
-**[Isaiah 30:30](/bible/isaiah/30#v30)**  *[[21:43](https://www.youtube.com/watch?v=cszHptLORl0&t=1303s)]*
+**[Isaiah 30:30](/bible/isaiah/30#v30)**  *[[22:24](https://www.youtube.com/watch?v=cszHptLORl0&t=1344s)]*
 
 > <sup>[30](/bible/isaiah/30#v30)</sup> And the Lord shall cause his glorious voice to be heard, and shall shew the lighting down of his arm, with the indignation of his anger, and with the flame of a devouring fire, with scattering, and tempest, and hailstones.
 
 - The flame of a devouring fire, with scattering and tempest: the Most High God, as 2 Esdras says, is beginning to visit the earth.
 
 
-**[2 Esdras 16:37](/bible/2-esdras/16#v37)**  *[[22:37](https://www.youtube.com/watch?v=cszHptLORl0&t=1357s)]*
+**[2 Esdras 16:37](/bible/2-esdras/16#v37)**  *[[23:21](https://www.youtube.com/watch?v=cszHptLORl0&t=1401s)]*
 
 > <sup>[37](/bible/2-esdras/16#v37)</sup> Behold, the plagues draw nigh, and are not slack.
 
 - The plagues draw nigh and are not slack. Think about what the Most High did in the land of Egypt: he plagued the whole land.
 
 
-**[2 Esdras 15:49](/bible/2-esdras/15#v49)**  *[[23:34](https://www.youtube.com/watch?v=cszHptLORl0&t=1414s)]*
+**[2 Esdras 15:49](/bible/2-esdras/15#v49)**  *[[23:43](https://www.youtube.com/watch?v=cszHptLORl0&t=1423s)]*
 
 > <sup>[49](/bible/2-esdras/15#v49)</sup> I will send plagues upon thee; widowhood, poverty, famine, sword, and pestilence, to waste thy houses with destruction and death.
 
 - We see the Most High God beginning to plague the earth.
 
 
-**[Luke 13:3](/bible/luke/13#v3)**  *[[23:34](https://www.youtube.com/watch?v=cszHptLORl0&t=1414s)]*
+**[Luke 13:3](/bible/luke/13#v3)**  *[[24:20](https://www.youtube.com/watch?v=cszHptLORl0&t=1460s)]*
 
 > <sup>[3](/bible/luke/13#v3)</sup> I tell you, Nay: but, except ye repent, ye shall all likewise perish.
 
@@ -177,7 +177,7 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 - So-called black man, Hispanic man and Native American: unless you repent you will be put to death, and it's coming by fire, by tornadoes with fire. It's all written in the Bible, so you see your destruction before it happens, and you'll have no excuse in that day.
 
 
-**[Psalms 119:120](/bible/psalms/119#v120)**  *[[24:18](https://www.youtube.com/watch?v=cszHptLORl0&t=1458s)]*
+**[Psalms 119:120](/bible/psalms/119#v120)**  *[[25:19](https://www.youtube.com/watch?v=cszHptLORl0&t=1519s)]*
 
 > <sup>[120](/bible/psalms/119#v120)</sup> My flesh trembleth for fear of thee; and I am afraid of thy judgments.
 
@@ -186,7 +186,7 @@ Reading from A booklet on Jim Crow from the Lest We Forget museum in Philadelphi
 - David's flesh trembled for fear of God because he was afraid of God's judgment; he knew God is a God of terror. Our brothers and sisters still go on selling drugs, killing each other, jumping from woman to woman, not knowing there's a consequence for all those actions.
 
 
-**[Jeremiah 51:16](/bible/jeremiah/51#v16)**  *[[26:02](https://www.youtube.com/watch?v=cszHptLORl0&t=1562s)]*
+**[Jeremiah 51:16](/bible/jeremiah/51#v16)**  *[[26:28](https://www.youtube.com/watch?v=cszHptLORl0&t=1588s)]*
 
 > <sup>[16](/bible/jeremiah/51#v16)</sup> When he uttereth his voice, there is a multitude of waters in the heavens; and he causeth the vapours to ascend from the ends of the earth: he maketh lightnings with rain, and bringeth forth the wind out of his treasures.
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "sabbath", "wisdom"]
 
 ## Scriptures Opened
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[11:39](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=699s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[11:57](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=717s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "sabbath", "wisdom"]
 - it shall destroy you, even with a sore destruction: If you let it, it will destroy you with a sore destruction. But where are you gonna depart? There's nowhere in the earth that you could go where evil's not spread. Meaning we have to live separately. We have to depart mentally, spiritually, to avoid that pollution that's there.
 
 
-**[1 Corinthians 15:33-34](/bible/1-corinthians/15#v33)**  *[[13:39](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=819s)]*
+**[1 Corinthians 15:33-34](/bible/1-corinthians/15#v33)**  *[[13:53](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=833s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "sabbath", "wisdom"]
 
 <div class="reading">
 
-Reading from Social engineering (political science), from the wiki  *[[21:01](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1261s)]*
+Reading from Social engineering (political science), from the wiki  *[[22:40](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1360s)]*
 
 > Social engineering is a top-down effort to influence particular attitudes and social behaviors on a large scale,
 
@@ -68,7 +68,7 @@ Reading from Social engineering (political science), from the wiki  *[[21:01](ht
 </div>
 
 
-**[Ephesians 6:10-11](/bible/ephesians/6#v10)**  *[[26:39](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1599s)]*
+**[Ephesians 6:10-11](/bible/ephesians/6#v10)**  *[[26:56](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1616s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 
@@ -92,7 +92,7 @@ Reading from Wiles, from dictionary.com  *[[28:34](https://www.youtube.com/watch
 </div>
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[30:59](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1859s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[31:05](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1865s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -101,7 +101,7 @@ Reading from Wiles, from dictionary.com  *[[28:34](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from Social engineering, from the wiki, read again  *[[31:21](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1881s)]*
+Reading from Social engineering, from the wiki, read again  *[[31:30](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=1890s)]*
 
 > Social engineering is a top-down effort to influence particular attitudes and social behaviors on a large scale,
 
@@ -126,7 +126,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 </div>
 
 
-**[1 Maccabees 1:42-43](/bible/1-maccabees/1#v42)**  *[[34:50](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2090s)]*
+**[1 Maccabees 1:42-43](/bible/1-maccabees/1#v42)**  *[[35:49](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2149s)]*
 
 > <sup>[42](/bible/1-maccabees/1#v42)</sup> And every one should leave his laws: so all the heathen agreed according to the commandment of the king.
 
@@ -137,7 +137,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - Yea, many also of the Israelites consented to his religion: You see how they call that religion? He was dealing with politics. So politics is religion. The target population was the Israelites. It is the Israelites to this day. When it says they consented, it means that they didn't even put up a fight.
 
 
-**[1 Maccabees 1:49-50](/bible/1-maccabees/1#v49)**  *[[39:50](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2390s)]*
+**[1 Maccabees 1:49-50](/bible/1-maccabees/1#v49)**  *[[39:52](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2392s)]*
 
 > <sup>[49](/bible/1-maccabees/1#v49)</sup> To the end they might forget the law, and change all the ordinances.
 
@@ -148,7 +148,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - he should die: Now those that didn't consent, it was upon pain of death. Nowadays they've nuanced this thing so well with social engineering, media, academia, that they don't have to kill us physically outright anymore. Now they've imprisoned our mind.
 
 
-**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[41:21](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2481s)]*
+**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[41:51](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2511s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -169,9 +169,9 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - And whoso would not conform themselves to the manners of the Gentiles: And notice what it says: to the manner of the Gentiles. This was the beginning of us completely forgetting who we were. This was the beginning of us being called Gentiles, when you jump to the New Testament.
 
 
-*[[48:29](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2909s)]* At the end of the day it's the simplicity in Christ that gets you salvation. And again, this is part of having a simple mind. Your adamant harder than flint doesn't lie in breakdowns of Revelation, doesn't lie in breakdowns of Ezekiel and Daniel. There's a time when those things are necessary for you to know. It wasn't until you were keeping these commandments for a dispensation of time that it really started to resonate with you. And that's why we talk about parakeet. What does a parrot do? He says hello. Does he really know what that means? That's the strong meat. That's why Hebrews tell you, you have need that you must be taught again the first principles of the oracles of God, because that's the foundation for everything.
+*[[48:58](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=2938s)]* At the end of the day it's the simplicity in Christ that gets you salvation. And again, this is part of having a simple mind. Your adamant harder than flint doesn't lie in breakdowns of Revelation, doesn't lie in breakdowns of Ezekiel and Daniel. There's a time when those things are necessary for you to know. It wasn't until you were keeping these commandments for a dispensation of time that it really started to resonate with you. And that's why we talk about parakeet. What does a parrot do? He says hello. Does he really know what that means? That's the strong meat. That's why Hebrews tell you, you have need that you must be taught again the first principles of the oracles of God, because that's the foundation for everything.
 
-**[Judith 5:20-21](/bible/judith/5#v20)**  *[[51:33](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3093s)]*
+**[Judith 5:20-21](/bible/judith/5#v20)**  *[[51:35](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3095s)]*
 
 > <sup>[20](/bible/judith/5#v20)</sup> Now therefore, my lord and governor, if there be any error in this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them.
 
@@ -186,7 +186,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - and we become a reproach before all the world: So they knew this and they understood this, so they came up with this methods, which now are more nuanced. And I'm saying Christianity for a reason. They say, you know what, let's use this thing against them.
 
 
-**[Psalms 64:3](/bible/psalms/64#v3)**  *[[55:11](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3311s)]*
+**[Psalms 64:3](/bible/psalms/64#v3)**  *[[55:27](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3327s)]*
 
 > <sup>[3](/bible/psalms/64#v3)</sup> Who whet their tongue like a sword, and bend their bows to shoot their arrows, even bitter words:
 
@@ -195,14 +195,14 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - Who whet their tongue like a sword: Why are they bitter? Because it's not of God, it's not of the Bible. When you read in Ezekiel 3, it says he ate the roll and it was sweet in his mouth like honey. But the bitter words is when they've twisted this Bible and they've made it mean something else. But when you get this true understanding, when you're awake to the knowledge of God, that's sweet in your mouth. If you're sincere, your next question is, what does God require of me?
 
 
-**[Psalms 64:4](/bible/psalms/64#v4)**  *[[57:32](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3452s)]*
+**[Psalms 64:4](/bible/psalms/64#v4)**  *[[57:51](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3471s)]*
 
 > <sup>[4](/bible/psalms/64#v4)</sup> That they may shoot in secret at the perfect: suddenly do they shoot at him, and fear not.
 
 - That they may shoot in secret at the perfect: They do it subtly. At the perfect: now ultimately the perfection is Christ.
 
 
-**[Psalms 18:30](/bible/psalms/18#v30)**  *[[58:18](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3498s)]*
+**[Psalms 18:30](/bible/psalms/18#v30)**  *[[58:36](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3516s)]*
 
 > <sup>[30](/bible/psalms/18#v30)</sup> As for God, his way is perfect: the word of the Lord is tried: he is a buckler to all those that trust in him.
 
@@ -211,7 +211,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - he is a buckler to all those that trust in him: Buckler's a shield.
 
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[59:25](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3565s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[59:30](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3570s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -220,14 +220,14 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - making wise the simple: It'll make you wise.
 
 
-**[Ephesians 4:13](/bible/ephesians/4#v13)**  *[[1:00:21](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3621s)]*
+**[Ephesians 4:13](/bible/ephesians/4#v13)**  *[[1:00:30](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3630s)]*
 
 > <sup>[13](/bible/ephesians/4#v13)</sup> Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ:
 
 - unto a perfect man, unto the measure of the stature of the fulness of Christ: Christ is that perfect man. That's our ideal.
 
 
-**[Psalms 64:4-5](/bible/psalms/64#v4)**  *[[1:00:57](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3657s)]*
+**[Psalms 64:4-5](/bible/psalms/64#v4)**  *[[1:01:15](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3675s)]*
 
 - So Christ is perfect. So they attack the law, which is our heritage.
 
@@ -242,7 +242,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - This is what I'm talking about, how it just creeped up on us. It went from same-sex marriage to I can be a he or she, to what's my pronoun, I'm them. To non-binary. And it happened fast. That thing accelerated zero to a hundred real quick.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:04:08](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3848s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:04:28](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3868s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -253,7 +253,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 - even a man and his heritage: They said, let's attack the laws, which is our heritage. Because you could profess you're an Israelite all day, but if you don't do what Israelites do, then what are you? It's Halloween.
 
 
-**[Psalms 64:6](/bible/psalms/64#v6)**  *[[1:06:11](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3971s)]*
+**[Psalms 64:6](/bible/psalms/64#v6)**  *[[1:06:27](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=3987s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -264,7 +264,7 @@ Reading from Social engineering, from the wiki, read again  *[[31:21](https://ww
 
 <div class="reading">
 
-Reading from Social constructionism, from the wiki  *[[1:08:01](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4081s)]*
+Reading from Social constructionism, from the wiki  *[[1:08:33](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4113s)]*
 
 > Social constructionism is a theory in sociology, social ontology, and communication theory
 
@@ -279,7 +279,7 @@ Reading from Social constructionism, from the wiki  *[[1:08:01](https://www.yout
 
 <div class="reading">
 
-Reading from What is a social construct? (a second definition shown on screen)  *[[1:10:44](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4244s)]*
+Reading from What is a social construct? (a second definition shown on screen)  *[[1:11:07](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4267s)]*
 
 > A social construct is a concept that exists not in objective reality,
 >
@@ -294,9 +294,9 @@ Reading from What is a social construct? (a second definition shown on screen)  
 </div>
 
 
-*[[1:13:16](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4396s)]* See how you got to strengthen your mind? We ain't nothing without these scriptures. I'm telling you that you are not strong enough without these laws. Knowledge is simply an awareness of the information; wisdom is the application of it.
+*[[1:13:27](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4407s)]* See how you got to strengthen your mind? We ain't nothing without these scriptures. I'm telling you that you are not strong enough without these laws. Knowledge is simply an awareness of the information; wisdom is the application of it.
 
-**[Romans 1:25](/bible/romans/1#v25)**  *[[1:14:21](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4461s)]*
+**[Romans 1:25](/bible/romans/1#v25)**  *[[1:14:26](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4466s)]*
 
 > <sup>[25](/bible/romans/1#v25)</sup> Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.
 
@@ -307,7 +307,7 @@ Reading from What is a social construct? (a second definition shown on screen)  
 
 <div class="reading">
 
-Reading from Social constructs: money, and the tree (the same page, read on)  *[[1:15:03](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4503s)]*
+Reading from Social constructs: money, and the tree (the same page, read on)  *[[1:15:05](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4505s)]*
 
 > Money also would not exist without human interaction.
 
@@ -320,7 +320,7 @@ Reading from Social constructs: money, and the tree (the same page, read on)  *[
 </div>
 
 
-**[Genesis 1:11-12](/bible/genesis/1#v11)**  *[[1:18:22](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4702s)]*
+**[Genesis 1:11-12](/bible/genesis/1#v11)**  *[[1:18:37](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4717s)]*
 
 > <sup>[11](/bible/genesis/1#v11)</sup> And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so.
 
@@ -331,7 +331,7 @@ Reading from Social constructs: money, and the tree (the same page, read on)  *[
 - and the tree yielding fruit, whose seed was in itself: So it's tree. So they try to tell you social constructs as that, but it isn't.
 
 
-**[Ecclesiastes 7:29](/bible/ecclesiastes/7#v29)**  *[[1:19:40](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4780s)]*
+**[Ecclesiastes 7:29](/bible/ecclesiastes/7#v29)**  *[[1:19:57](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=4797s)]*
 
 - This is social construct in the Bible.
 
@@ -357,7 +357,7 @@ Reading from Social constructs: money, and the tree (the same page, read on)  *[
     And it's interesting that you bring that out in Romans 1, because the rest of that chapter is talking about homosexuality. And homosexuality falls under feminism. It's a child of feminism, and feminism is a child of Christianity. Because what does the Christian religion teach you? Come as you are, all are welcome.
 
 
-**[Genesis 11:6](/bible/genesis/11#v6)**  *[[1:24:53](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5093s)]*
+**[Genesis 11:6](/bible/genesis/11#v6)**  *[[1:25:52](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5152s)]*
 
 - It's in the spirit of men to do that stuff, just make stuff up.
 
@@ -368,7 +368,7 @@ Reading from Social constructs: money, and the tree (the same page, read on)  *[
 - And listen, here's another social construct: that you could kill your unborn baby.
 
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:27:17](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5237s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:27:24](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5244s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -377,7 +377,7 @@ Reading from Social constructs: money, and the tree (the same page, read on)  *[
 - Do you know the lengths the Christian church has to go through to try to disprove that we're the Israelites? Occam's razor: the short version of that is basically, usually the simplest answer is the answer, not something convoluted. It's not that difficult with the scriptures. It just makes sense. So Christianity is a social construct.
 
 
-**[Psalms 56:4](/bible/psalms/56#v4)**  *[[1:29:46](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5386s)]*
+**[Psalms 56:4](/bible/psalms/56#v4)**  *[[1:30:06](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5406s)]*
 
 > <sup>[4](/bible/psalms/56#v4)</sup> In God I will praise his word, in God I have put my trust; I will not fear what flesh can do unto me.
 
@@ -386,7 +386,7 @@ Reading from Social constructs: money, and the tree (the same page, read on)  *[
 
 <div class="reading">
 
-Reading from Wrest, from dictionary.com  *[[1:30:22](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5422s)]*
+Reading from Wrest, from dictionary.com  *[[1:30:51](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5451s)]*
 
 > to twist or turn; pull, jerk, or force by a violent twist
 >
@@ -397,7 +397,7 @@ Reading from Wrest, from dictionary.com  *[[1:30:22](https://www.youtube.com/wat
 </div>
 
 
-**[Psalms 56:5](/bible/psalms/56#v5)**  *[[1:31:29](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5489s)]*
+**[Psalms 56:5](/bible/psalms/56#v5)**  *[[1:31:37](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5497s)]*
 
 > <sup>[5](/bible/psalms/56#v5)</sup> Every day they wrest my words: all their thoughts are against me for evil.
 
@@ -408,7 +408,7 @@ Reading from Wrest, from dictionary.com  *[[1:30:22](https://www.youtube.com/wat
 - Then you have feminism. Hey, if we condition the woman to be over the man, we're gonna be able to overcome them.
 
 
-**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:32:49](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5569s)]*
+**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:33:02](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5582s)]*
 
 > <sup>[22](/bible/jeremiah/31#v22)</sup> How long wilt thou go about, O thou backsliding daughter? for the Lord hath created a new thing in the earth, A woman shall compass a man.
 
@@ -419,7 +419,7 @@ Reading from Wrest, from dictionary.com  *[[1:30:22](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from Patriarchy, from the wiki  *[[1:33:59](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5639s)]*
+Reading from Patriarchy, from the wiki  *[[1:34:44](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5684s)]*
 
 > Patriarchy is a social system in which men dominate over others,
 
@@ -436,21 +436,21 @@ Reading from Patriarchy, from the wiki  *[[1:33:59](https://www.youtube.com/watc
 </div>
 
 
-**[Exodus 15:3](/bible/exodus/15#v3)**  *[[1:38:20](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5900s)]*
+**[Exodus 15:3](/bible/exodus/15#v3)**  *[[1:38:33](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5913s)]*
 
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
 - The Lord is a man of war: You got to emphasize man. The Lord is a man. So the patriarchy starts with God. They said, damn, God is a man, so guess what, let's try to empower the woman. Anti-patriarchy means anti-God.
 
 
-**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[1:39:46](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5986s)]*
+**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[1:39:58](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=5998s)]*
 
 > <sup>[31](/bible/ezekiel/34#v31)</sup> And ye my flock, the flock of my pasture, are men, and I am your God, saith the Lord God.
 
 - the flock of my pasture, are men, and I am your God: The flock of his pasture are men, and I am your God.
 
 
-**[Numbers 27:16](/bible/numbers/27#v16)**  *[[1:40:13](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6013s)]*
+**[Numbers 27:16](/bible/numbers/27#v16)**  *[[1:40:29](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6029s)]*
 
 > <sup>[16](/bible/numbers/27#v16)</sup> Let the Lord, the God of the spirits of all flesh, set a man over the congregation,
 
@@ -459,7 +459,7 @@ Reading from Patriarchy, from the wiki  *[[1:33:59](https://www.youtube.com/watc
 - The only reason sisters get offended when that stuff comes out is because your minds are not strengthened. It's not about dominance in the negative way that they say it. It's the divine order that God set up.
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[1:41:37](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6097s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[1:41:48](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6108s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -468,19 +468,19 @@ Reading from Patriarchy, from the wiki  *[[1:33:59](https://www.youtube.com/watc
 - and the head of Christ is God: So there's the order. So it's very much an agenda against the Israelites. Why? Because of what you read in Judith 5.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:42:59](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6179s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:43:18](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6198s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
 
-**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[1:44:01](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6241s)]*
+**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[1:44:14](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6254s)]*
 
 > <sup>[17](/bible/ezekiel/13#v17)</sup> Likewise, thou son of man, set thy face against the daughters of thy people, which prophesy out of their own heart; and prophesy thou against them,
 
 - and prophesy thou against them: It says we got to prophesy against these backsliding daughters. A lot of times sisters get mad against this, but it's not personal. Esau is using y'all. So we just trying to strengthen your mind when we bring these things out. You're in a simple state of mind if you let those type of things offend you.
 
 
-**[2 Timothy 3:2-4](/bible/2-timothy/3#v2)**  *[[1:45:26](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6326s)]*
+**[2 Timothy 3:2-4](/bible/2-timothy/3#v2)**  *[[1:45:45](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6345s)]*
 
 > <sup>[2](/bible/2-timothy/3#v2)</sup> For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,
 
@@ -497,17 +497,17 @@ Reading from Patriarchy, from the wiki  *[[1:33:59](https://www.youtube.com/watc
 - lovers of pleasures more than lovers of God: So then what really drives, why all this behavior is so effective, is that sin is pleasurable. One of the ways they influence us is they put things in front of us that they know is desirable to us. You got to love God more than that.
 
 
-*[[1:48:25](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6505s)]* **Pictures shown** — Let me show you a result of social constructionism. The physical reality is that she was a pretty sister, over here on the left. Her physical reality was that she was beautiful, but enough people got into her head, they agreed that that wasn't beautiful, and it caused her to do this to herself. Look at what her shirt say: F the baby, let it die. But that's okay, because enough people agree with it, so it becomes the truth.
+*[[1:48:23](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6503s)]* **Pictures shown** — Let me show you a result of social constructionism. The physical reality is that she was a pretty sister, over here on the left. Her physical reality was that she was beautiful, but enough people got into her head, they agreed that that wasn't beautiful, and it caused her to do this to herself. Look at what her shirt say: F the baby, let it die. But that's okay, because enough people agree with it, so it becomes the truth.
 
 *[[1:50:10](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6610s)]* **In The News: A man in a video shown from Facebook: "I identify as Korean. I used to live in Korea."** — You're going to see the transracial thing come out.
 
-*[[1:51:51](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6711s)]* **In The News: The same man: "I was not happy the way I was, so I went to Korea and had the most incredible experience."** — Stop. Simple minds.
+*[[1:51:45](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6705s)]* **In The News: The same man: "I was not happy the way I was, so I went to Korea and had the most incredible experience."** — Stop. Simple minds.
 
 *[[1:53:32](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6812s)]* **In The News: The woman speaking with him: "Transracial does not exist."** — There's not enough of a consensus yet for that to be a true social construct. Obviously there is a social construct, because you have impostors imitating us. Enough people believe it, so it becomes the reality, that they're the Jews, that they're the Israelites the Bible speaks of, and not the blacks and Hispanics.
 
-*[[1:54:51](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6891s)]* **In The News: The woman: "So you identify as queer, right? Non-binary. Okay, I'll recognize that."** — So even within themselves it just doesn't make sense. That's walking confusion.
+*[[1:54:47](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6887s)]* **In The News: The woman: "So you identify as queer, right? Non-binary. Okay, I'll recognize that."** — So even within themselves it just doesn't make sense. That's walking confusion.
 
-**[Genesis 1:27](/bible/genesis/1#v27)**  *[[1:55:41](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6941s)]*
+**[Genesis 1:27](/bible/genesis/1#v27)**  *[[1:56:19](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=6979s)]*
 
 - Let me show you binary, because God is binary.
 
@@ -516,7 +516,7 @@ Reading from Patriarchy, from the wiki  *[[1:33:59](https://www.youtube.com/watc
 - male and female created he them: Binary. That's what they mean when they say non-binary, that there's more than just male and female. God made male and female. It's more than just they want to feed us pork. All they have to do is simply get enough people to agree with it, and it becomes the norm.
 
 
-**[Genesis 7:9](/bible/genesis/7#v9)**  *[[1:57:11](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7031s)]*
+**[Genesis 7:9](/bible/genesis/7#v9)**  *[[1:57:25](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7045s)]*
 
 > <sup>[9](/bible/genesis/7#v9)</sup> There went in two and two unto Noah into the ark, the male and the female, as God had commanded Noah.
 
@@ -525,7 +525,7 @@ Reading from Patriarchy, from the wiki  *[[1:33:59](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from Normalization  *[[1:58:19](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7099s)]*
+Reading from Normalization  *[[1:58:33](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7113s)]*
 
 > Normalization refers to social processes through which ideas and actions come to be seen as normal and become taken for granted or natural in everyday life.
 
@@ -536,7 +536,7 @@ Reading from Normalization  *[[1:58:19](https://www.youtube.com/watch?v=QEFHmo5f
 
 <div class="reading">
 
-Reading from An article on the Lightyear movie  *[[1:59:06](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7146s)]*
+Reading from An article on the Lightyear movie  *[[1:59:31](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7171s)]*
 
 > Some Disney fans won't be able to watch the most anticipated Pixar movie Lightyear 2022 in some theaters due to a same-sex kissing scene occurring in the film.
 
@@ -551,7 +551,7 @@ Reading from An article on the Lightyear movie  *[[1:59:06](https://www.youtube.
 
 <div class="reading">
 
-Reading from Normalization, read again  *[[2:01:04](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7264s)]*
+Reading from Normalization, read again  *[[2:01:14](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7274s)]*
 
 > Normalization refers to social processes through which ideas and actions come to be seen as normal and become taken for granted or natural in everyday life.
 
@@ -566,7 +566,7 @@ Reading from Normalization, read again  *[[2:01:04](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from "I literally lost organs": Why detransition teens regret changing genders, from the New York Post  *[[2:04:06](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7446s)]*
+Reading from "I literally lost organs": Why detransition teens regret changing genders, from the New York Post  *[[2:04:34](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7474s)]*
 
 > When Chloe was 12 years old, she decided she was transgender. At 13, she came out to her parents. That same year she was put on puberty blockers and prescribed testosterone.
 
@@ -583,7 +583,7 @@ Reading from "I literally lost organs": Why detransition teens regret changing g
 </div>
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[2:10:23](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7823s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[2:10:34](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7834s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -592,7 +592,7 @@ Reading from "I literally lost organs": Why detransition teens regret changing g
 
 <div class="reading">
 
-Reading from Concupiscence and carnality, from the dictionary  *[[2:11:05](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7865s)]*
+Reading from Concupiscence and carnality, from the dictionary  *[[2:11:14](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7874s)]*
 
 > sexual desire or lust
 >
@@ -603,14 +603,14 @@ Reading from Concupiscence and carnality, from the dictionary  *[[2:11:05](https
 </div>
 
 
-**[Matthew 24:24](/bible/matthew/24#v24)**  *[[2:12:23](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7943s)]*
+**[Matthew 24:24](/bible/matthew/24#v24)**  *[[2:12:36](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7956s)]*
 
 > <sup>[24](/bible/matthew/24#v24)</sup> For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.
 
 - if it were possible, they shall deceive the very elect: Meaning that it's so strong what they're pushing out, meaning that many people are susceptible. So we must build and strengthen our minds.
 
 
-**[Titus 1:15-16](/bible/titus/1#v15)**  *[[2:13:12](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=7992s)]*
+**[Titus 1:15-16](/bible/titus/1#v15)**  *[[2:13:25](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8005s)]*
 
 > <sup>[15](/bible/titus/1#v15)</sup> Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.
 
@@ -621,7 +621,7 @@ Reading from Concupiscence and carnality, from the dictionary  *[[2:11:05](https
 - and unto every good work reprobate: They're in a reprobate state of mind.
 
 
-**[1 Corinthians 2:11-14](/bible/1-corinthians/2#v11)**  *[[2:14:10](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8050s)]*
+**[1 Corinthians 2:11-14](/bible/1-corinthians/2#v11)**  *[[2:14:17](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8057s)]*
 
 > <sup>[11](/bible/1-corinthians/2#v11)</sup> For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God.
 
@@ -656,7 +656,7 @@ Reading from Concupiscence and carnality, from the dictionary  *[[2:11:05](https
 - for they are foolishness unto him, neither can he know them: He's caught up in this matrix and this web of lies, starting with Christianity.
 
 
-**[Wisdom of Solomon 8:17](/bible/wisdom-of-solomon/8#v17)**  *[[2:16:50](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8210s)]*
+**[Wisdom of Solomon 8:17](/bible/wisdom-of-solomon/8#v17)**  *[[2:17:03](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8223s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/8#v17)</sup> Now when I considered these things in myself, and pondered them in my heart, how that to be allied unto wisdom is immortality;
 
@@ -665,7 +665,7 @@ Reading from Concupiscence and carnality, from the dictionary  *[[2:11:05](https
 
 <div class="reading">
 
-Reading from Wisdom and knowledge, from the dictionary  *[[2:17:20](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8240s)]*
+Reading from Wisdom and knowledge, from the dictionary  *[[2:17:26](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8246s)]*
 
 > Wisdom: the quality or state of being wise; knowledge of what is true or right
 >
@@ -680,14 +680,14 @@ Reading from Wisdom and knowledge, from the dictionary  *[[2:17:20](https://www.
 </div>
 
 
-**[Wisdom of Solomon 8:18](/bible/wisdom-of-solomon/8#v18)**  *[[2:18:40](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8320s)]*
+**[Wisdom of Solomon 8:18](/bible/wisdom-of-solomon/8#v18)**  *[[2:18:56](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8336s)]*
 
 > <sup>[18](/bible/wisdom-of-solomon/8#v18)</sup> And great pleasure it is to have her friendship; and in the works of her hands are infinite riches; and in the exercise of conference with her, prudence; and in talking with her, a good report; I went about seeking how to take her to me.
 
 - I went about seeking how to take her to me: The wisdom of this world is going to get you destruction.
 
 
-**[Proverbs 4:2-7](/bible/proverbs/4#v2)**  *[[2:19:29](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8369s)]*
+**[Proverbs 4:2-7](/bible/proverbs/4#v2)**  *[[2:19:50](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8390s)]*
 
 > <sup>[2](/bible/proverbs/4#v2)</sup> For I give you good doctrine, forsake ye not my law.
 
@@ -712,7 +712,7 @@ Reading from Wisdom and knowledge, from the dictionary  *[[2:17:20](https://www.
 - Wisdom is the principal thing: Principal thing means the first thing. It's the foundation to everything.
 
 
-**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[2:22:42](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8562s)]*
+**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[2:22:55](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8575s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/7#v24)</sup> For wisdom is more moving than any motion: she passeth and goeth through all things by reason of her pureness.
 
@@ -723,7 +723,7 @@ Reading from Wisdom and knowledge, from the dictionary  *[[2:17:20](https://www.
 - therefore can no defiled thing fall into her: It's pure. You'll have the understanding and you're built up in it.
 
 
-**[Ezekiel 3:3](/bible/ezekiel/3#v3)**  *[[2:24:10](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8650s)]*
+**[Ezekiel 3:3](/bible/ezekiel/3#v3)**  *[[2:24:21](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8661s)]*
 
 > <sup>[3](/bible/ezekiel/3#v3)</sup> And he said unto me, Son of man, cause thy belly to eat, and fill thy bowels with this roll that I give thee. Then did I eat it; and it was in my mouth as honey for sweetness.
 
@@ -732,7 +732,7 @@ Reading from Wisdom and knowledge, from the dictionary  *[[2:17:20](https://www.
 - and it was in my mouth as honey for sweetness: Not the bitter words that they shoot at us like we read in Psalm 64, but the Bible and God's words.
 
 
-**[Ezekiel 3:9](/bible/ezekiel/3#v9)**  *[[2:24:52](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8692s)]*
+**[Ezekiel 3:9](/bible/ezekiel/3#v9)**  *[[2:25:00](https://www.youtube.com/watch?v=QEFHmo5f7dA&t=8700s)]*
 
 > <sup>[9](/bible/ezekiel/3#v9)</sup> As an adamant harder than flint have I made thy forehead: fear them not, neither be dismayed at their looks, though they be a rebellious house.
 

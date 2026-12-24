@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 
 ## Scriptures Opened
 
-**[Exodus 16:1-4](/bible/exodus/16#v1)**  *[[10:02](https://www.youtube.com/watch?v=iytGeR00Low&t=602s)]*
+**[Exodus 16:1-4](/bible/exodus/16#v1)**  *[[10:24](https://www.youtube.com/watch?v=iytGeR00Low&t=624s)]*
 
 > <sup>[1](/bible/exodus/16#v1)</sup> And they took their journey from Elim, and all the congregation of the children of Israel came unto the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt.
 
@@ -46,9 +46,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - that I may prove them, whether they will walk in my law, or no: So now I'm going to test them. While the Most High is afflicting us, he wants to see, are we going to be obedient to his laws or no? So the Most High set up these conditions, and a lot of you don't understand this. The Most High is going to take us up from the lands of our captivity and he's going to bring us into the wilderness again.
 
 
-*[[17:22](https://www.youtube.com/watch?v=iytGeR00Low&t=1042s)]* There's no such word as rapture in the Bible, but you will be taken up into the presence of the angels of God, into the chariots, and you're going to be dropped someplace else.
+*[[17:25](https://www.youtube.com/watch?v=iytGeR00Low&t=1045s)]* There's no such word as rapture in the Bible, but you will be taken up into the presence of the angels of God, into the chariots, and you're going to be dropped someplace else.
 
-**[Ezekiel 20:33-39](/bible/ezekiel/20#v33)**  *[[18:20](https://www.youtube.com/watch?v=iytGeR00Low&t=1100s)]*
+**[Ezekiel 20:33-39](/bible/ezekiel/20#v33)**  *[[18:22](https://www.youtube.com/watch?v=iytGeR00Low&t=1102s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - but pollute ye my holy name no more with your gifts, and with your idols: You will not have license to do that anymore.
 
 
-**[Exodus 16:22-29](/bible/exodus/16#v22)**  *[[45:47](https://www.youtube.com/watch?v=iytGeR00Low&t=2747s)]*
+**[Exodus 16:22-29](/bible/exodus/16#v22)**  *[[46:22](https://www.youtube.com/watch?v=iytGeR00Low&t=2782s)]*
 
 > <sup>[22](/bible/exodus/16#v22)</sup> And it came to pass, that on the sixth day they gathered twice as much bread, two omers for one man: and all the rulers of the congregation came and told Moses.
 
@@ -132,16 +132,16 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - let no man go out of his place on the seventh day: Because they were so rebellious and evil, he told them stay home. I don't want you leaving. There was no stores in the wilderness. They wasn't going shopping. They wasn't going to go meet their grandmother. The reason why they were confined to their houses, because they were wicked and they were using leaving their house to go get food. Because a lot of you say, well, I'm not coming to the school on the Sabbath.
 
 
-**[Exodus 16:35](/bible/exodus/16#v35)**  *[[54:47](https://www.youtube.com/watch?v=iytGeR00Low&t=3287s)]*
+**[Exodus 16:35](/bible/exodus/16#v35)**  *[[55:05](https://www.youtube.com/watch?v=iytGeR00Low&t=3305s)]*
 
 > <sup>[35](/bible/exodus/16#v35)</sup> And the children of Israel did eat manna forty years, until they came to a land inhabited; they did eat manna, until they came unto the borders of the land of Canaan.
 
 - until they came to a land inhabited: So they were homeless until they came to a land inhabited, and the reason why the Most High kept them inside that wilderness is because they were rebellious.
 
 
-*[[56:39](https://www.youtube.com/watch?v=iytGeR00Low&t=3399s)]* If you're homeless and you believe in the Lord, the Most High is going to make it so that you'll be able to keep the laws. These people were homeless and the Lord made a way. He don't have to make stuff fall from the sky right now. There's other ways he can make it happen to you.
+*[[56:56](https://www.youtube.com/watch?v=iytGeR00Low&t=3416s)]* If you're homeless and you believe in the Lord, the Most High is going to make it so that you'll be able to keep the laws. These people were homeless and the Lord made a way. He don't have to make stuff fall from the sky right now. There's other ways he can make it happen to you.
 
-**[Exodus 17:2-4](/bible/exodus/17#v2)**  *[[57:24](https://www.youtube.com/watch?v=iytGeR00Low&t=3444s)]*
+**[Exodus 17:2-4](/bible/exodus/17#v2)**  *[[58:02](https://www.youtube.com/watch?v=iytGeR00Low&t=3482s)]*
 
 > <sup>[2](/bible/exodus/17#v2)</sup> Wherefore the people did chide with Moses, and said, Give us water that we may drink. And Moses said unto them, Why chide ye with me? wherefore do ye tempt the Lord?
 
@@ -158,14 +158,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - they be almost ready to stone me: So Moses said, these people are ready to kill me because I'm trying to institute the Sabbath.
 
 
-**[Exodus 17:7](/bible/exodus/17#v7)**  *[[1:03:49](https://www.youtube.com/watch?v=iytGeR00Low&t=3829s)]*
+**[Exodus 17:7](/bible/exodus/17#v7)**  *[[1:04:24](https://www.youtube.com/watch?v=iytGeR00Low&t=3864s)]*
 
 > <sup>[7](/bible/exodus/17#v7)</sup> And he called the name of the place Massah, and Meribah, because of the chiding of the children of Israel, and because they tempted the Lord, saying, Is the Lord among us, or not?
 
 - because they tempted the Lord, saying, Is the Lord among us, or not: The Most High set up conditions where we don't have everything right now. Life is hard for us because God designed it that way, and it is to prove you. It is to show the rest of the people what type of person you are, what type of ungrateful individual you are. I've learned through my humbling that I'm just happy for every day I wake up.
 
 
-**[Exodus 35:1-3](/bible/exodus/35#v1)**  *[[1:06:34](https://www.youtube.com/watch?v=iytGeR00Low&t=3994s)]*
+**[Exodus 35:1-3](/bible/exodus/35#v1)**  *[[1:07:18](https://www.youtube.com/watch?v=iytGeR00Low&t=4038s)]*
 
 > <sup>[1](/bible/exodus/35#v1)</sup> And Moses gathered all the congregation of the children of Israel together, and said unto them, These are the words which the Lord hath commanded, that ye should do them.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - Then you're gonna come with, so what if I use a microwave? What if I find crafty ways to keep the food hot? That's between you and the Lord.
 
 
-**[Exodus 35:5](/bible/exodus/35#v5)**  *[[1:21:11](https://www.youtube.com/watch?v=iytGeR00Low&t=4871s)]*
+**[Exodus 35:5](/bible/exodus/35#v5)**  *[[1:20:43](https://www.youtube.com/watch?v=iytGeR00Low&t=4843s)]*
 
 > <sup>[5](/bible/exodus/35#v5)</sup> Take ye from among you an offering unto the Lord: whosoever is of a willing heart, let him bring it, an offering of the Lord; gold, and silver, and brass,
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - gold, and silver, and brass: What did they ask for? Gold and silver and brass, because that was their currency then.
 
 
-**[Exodus 35:21](/bible/exodus/35#v21)**  *[[1:24:43](https://www.youtube.com/watch?v=iytGeR00Low&t=5083s)]*
+**[Exodus 35:21](/bible/exodus/35#v21)**  *[[1:25:24](https://www.youtube.com/watch?v=iytGeR00Low&t=5124s)]*
 
 > <sup>[21](/bible/exodus/35#v21)</sup> And they came, every one whose heart stirred him up, and every one whom his spirit made willing, and they brought the Lord’s offering to the work of the tabernacle of the congregation, and for all his service, and for the holy garments.
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - It was very important that as he's instructed him on the Sabbath, he's also giving them instructions: this is only going to work for the people who are wise-hearted and have a willing heart and are paying attention, and they know the importance of getting this right with the Most High.
 
 
-**[Numbers 15:32-39](/bible/numbers/15#v32)**  *[[1:30:13](https://www.youtube.com/watch?v=iytGeR00Low&t=5413s)]*
+**[Numbers 15:32-39](/bible/numbers/15#v32)**  *[[1:31:15](https://www.youtube.com/watch?v=iytGeR00Low&t=5475s)]*
 
 > <sup>[32](/bible/numbers/15#v32)</sup> And while the children of Israel were in the wilderness, they found a man that gathered sticks upon the sabbath day.
 
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - and that ye seek not after your own heart: That's the purpose of it. It spiritually keeps you focused on the Most High. That man was put to death because he took the Sabbath lightly.
 
 
-**[Matthew 12:1-8](/bible/matthew/12#v1)**  *[[1:43:32](https://www.youtube.com/watch?v=iytGeR00Low&t=6212s)]*
+**[Matthew 12:1-8](/bible/matthew/12#v1)**  *[[1:43:35](https://www.youtube.com/watch?v=iytGeR00Low&t=6215s)]*
 
 > <sup>[1](/bible/matthew/12#v1)</sup> At that time Jesus went on the sabbath day through the corn; and his disciples were an hungred, and began to pluck the ears of corn, and to eat.
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - For the Son of man is Lord even of the sabbath day: Meaning what I represent supersedes everything else. I come in the volume of the book and it's written of me. I'm doing the Father's work.
 
 
-**[Matthew 12:10-15](/bible/matthew/12#v10)**  *[[1:50:55](https://www.youtube.com/watch?v=iytGeR00Low&t=6655s)]*
+**[Matthew 12:10-15](/bible/matthew/12#v10)**  *[[1:51:17](https://www.youtube.com/watch?v=iytGeR00Low&t=6677s)]*
 
 > <sup>[10](/bible/matthew/12#v10)</sup> And, behold, there was a man which had his hand withered. And they asked him, saying, Is it lawful to heal on the sabbath days? that they might accuse him.
 
@@ -307,7 +307,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - and he healed them all: All I care about is what the Most High thinks and how I could connect with the people to show them I got love for them.
 
 
-**[John 9:14-16](/bible/john/9#v14)**  *[[2:08:26](https://www.youtube.com/watch?v=iytGeR00Low&t=7706s)]*
+**[John 9:14-16](/bible/john/9#v14)**  *[[2:08:36](https://www.youtube.com/watch?v=iytGeR00Low&t=7716s)]*
 
 > <sup>[14](/bible/john/9#v14)</sup> And it was the sabbath day when Jesus made the clay, and opened his eyes.
 
@@ -324,7 +324,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - And there was a division among them: People are not looking at the works of the men of God. They're looking at public opinion.
 
 
-**[John 9:22](/bible/john/9#v22)**  *[[2:16:52](https://www.youtube.com/watch?v=iytGeR00Low&t=8212s)]*
+**[John 9:22](/bible/john/9#v22)**  *[[2:16:50](https://www.youtube.com/watch?v=iytGeR00Low&t=8210s)]*
 
 > <sup>[22](/bible/john/9#v22)</sup> These words spake his parents, because they feared the Jews: for the Jews had agreed already, that if any man did confess that he was Christ, he should be put out of the synagogue.
 
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - he should be put out of the synagogue: Cut them off.
 
 
-**[John 9:28-29](/bible/john/9#v28)**  *[[2:22:56](https://www.youtube.com/watch?v=iytGeR00Low&t=8576s)]*
+**[John 9:28-29](/bible/john/9#v28)**  *[[2:23:41](https://www.youtube.com/watch?v=iytGeR00Low&t=8621s)]*
 
 > <sup>[28](/bible/john/9#v28)</sup> Then they reviled him, and said, Thou art his disciple; but we are Moses’ disciples.
 
@@ -346,16 +346,16 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - as for this fellow, we know not from whence he is: We don't believe that God is dealing with him, even though he's the Son of God. You have Israelite deniers.
 
 
-**[John 9:34](/bible/john/9#v34)**  *[[2:26:25](https://www.youtube.com/watch?v=iytGeR00Low&t=8785s)]*
+**[John 9:34](/bible/john/9#v34)**  *[[2:27:01](https://www.youtube.com/watch?v=iytGeR00Low&t=8821s)]*
 
 > <sup>[34](/bible/john/9#v34)</sup> They answered and said unto him, Thou wast altogether born in sins, and dost thou teach us? And they cast him out.
 
 - Thou wast altogether born in sins, and dost thou teach us: They say, yo, you wicked, are you trying to teach us now? Get out.
 
 
-*[[2:28:06](https://www.youtube.com/watch?v=iytGeR00Low&t=8886s)]* Remember, there was argument. We already showed Christ was not in his house when these things happen. He was moving about. So we already proved that Christ and his disciples were not in their house on the Sabbath day.
+*[[2:28:28](https://www.youtube.com/watch?v=iytGeR00Low&t=8908s)]* Remember, there was argument. We already showed Christ was not in his house when these things happen. He was moving about. So we already proved that Christ and his disciples were not in their house on the Sabbath day.
 
-**[Acts 13:26-28](/bible/acts/13#v26)**  *[[2:28:53](https://www.youtube.com/watch?v=iytGeR00Low&t=8933s)]*
+**[Acts 13:26-28](/bible/acts/13#v26)**  *[[2:29:04](https://www.youtube.com/watch?v=iytGeR00Low&t=8944s)]*
 
 > <sup>[26](/bible/acts/13#v26)</sup> Men and brethren, children of the stock of Abraham, and whosoever among you feareth God, to you is the word of this salvation sent.
 
@@ -370,14 +370,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - yet desired they Pilate that he should be slain: Pilate was the Roman ruler that they could use to try and take down Christ.
 
 
-**[Acts 13:42](/bible/acts/13#v42)**  *[[2:39:51](https://www.youtube.com/watch?v=iytGeR00Low&t=9591s)]*
+**[Acts 13:42](/bible/acts/13#v42)**  *[[2:40:25](https://www.youtube.com/watch?v=iytGeR00Low&t=9625s)]*
 
 > <sup>[42](/bible/acts/13#v42)</sup> And when the Jews were gone out of the synagogue, the Gentiles besought that these words might be preached to them the next sabbath.
 
 - the Gentiles besought that these words might be preached to them the next sabbath: Why? Because the Jews were the leaders of the church. They were evil. But the lost Israelites were in a Gentile state of mind.
 
 
-**[Acts 13:44-45](/bible/acts/13#v44)**  *[[2:42:23](https://www.youtube.com/watch?v=iytGeR00Low&t=9743s)]*
+**[Acts 13:44-45](/bible/acts/13#v44)**  *[[2:43:14](https://www.youtube.com/watch?v=iytGeR00Low&t=9794s)]*
 
 > <sup>[44](/bible/acts/13#v44)</sup> And the next sabbath day came almost the whole city together to hear the word of God.
 
@@ -388,34 +388,34 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - they were filled with envy: So that's why they'll sit down and look for stuff and they'll make things up, because they're filled with envy, and they don't care about you.
 
 
-*[[2:45:32](https://www.youtube.com/watch?v=iytGeR00Low&t=9932s)]* Then you got people who say, why y'all travel on the Sabbath? What about if you have to pay a toll, or you have to get on the train, because you got to spend money to travel to get there? Let's see what the Bible says. This is when Cyrus gave the Israelites liberty to go back and rebuild the temple and gather the people together. So during the Persian time the Lord put the spirit on the Persian king Cyrus to free the Israelites so that they could go back and build the temple.
+*[[2:45:56](https://www.youtube.com/watch?v=iytGeR00Low&t=9956s)]* Then you got people who say, why y'all travel on the Sabbath? What about if you have to pay a toll, or you have to get on the train, because you got to spend money to travel to get there? Let's see what the Bible says. This is when Cyrus gave the Israelites liberty to go back and rebuild the temple and gather the people together. So during the Persian time the Lord put the spirit on the Persian king Cyrus to free the Israelites so that they could go back and build the temple.
 
-**[Ezra 4:13](/bible/ezra/4#v13)**  *[[2:46:33](https://www.youtube.com/watch?v=iytGeR00Low&t=9993s)]*
+**[Ezra 4:13](/bible/ezra/4#v13)**  *[[2:46:58](https://www.youtube.com/watch?v=iytGeR00Low&t=10018s)]*
 
 > <sup>[13](/bible/ezra/4#v13)</sup> Be it known now unto the king, that, if this city be builded, and the walls set up again, then will they not pay toll, tribute, and custom, and so thou shalt endamage the revenue of the kings.
 
 - then will they not pay toll: Tolls are not new on these bridges and tunnels. Every nation that had us in captivity, you had to pay a toll.
 
 
-*[[2:51:52](https://www.youtube.com/watch?v=iytGeR00Low&t=10312s)]* So when you hear people now saying, well, I'm not leaving my house because then I have to pay a toll, I have to cross a bridge, I have to pay for the train, it's because you don't care about building your people up.
+*[[2:51:57](https://www.youtube.com/watch?v=iytGeR00Low&t=10317s)]* So when you hear people now saying, well, I'm not leaving my house because then I have to pay a toll, I have to cross a bridge, I have to pay for the train, it's because you don't care about building your people up.
 
-**[Ezra 7:24](/bible/ezra/7#v24)**  *[[2:53:44](https://www.youtube.com/watch?v=iytGeR00Low&t=10424s)]*
+**[Ezra 7:24](/bible/ezra/7#v24)**  *[[2:53:52](https://www.youtube.com/watch?v=iytGeR00Low&t=10432s)]*
 
 > <sup>[24](/bible/ezra/7#v24)</sup> Also we certify you, that touching any of the priests and Levites, singers, porters, Nethinims, or ministers of this house of God, it shall not be lawful to impose toll, tribute, or custom, upon them.
 
 - it shall not be lawful to impose toll, tribute, or custom, upon them: Don't make them pay tolls when they move, and you let them move freely. Why? Because God put it on their heart.
 
 
-**[Leviticus 23:32](/bible/leviticus/23#v32)**  *[[2:54:52](https://www.youtube.com/watch?v=iytGeR00Low&t=10492s)]*
+**[Leviticus 23:32](/bible/leviticus/23#v32)**  *[[2:55:56](https://www.youtube.com/watch?v=iytGeR00Low&t=10556s)]*
 
 > <sup>[32](/bible/leviticus/23#v32)</sup> It shall be unto you a sabbath of rest, and ye shall afflict your souls: in the ninth day of the month at even, from even unto even, shall ye celebrate your sabbath.
 
 - shall ye celebrate your sabbath: So sabbath is a celebration. And the day of atonement, how you afflict your soul is to fast.
 
 
-*[[2:58:15](https://www.youtube.com/watch?v=iytGeR00Low&t=10695s)]* A lot of you say, what if there's a wedding on the Sabbath day, or what if there's a graduation, or my family is having an event and I want to go?
+*[[2:58:12](https://www.youtube.com/watch?v=iytGeR00Low&t=10692s)]* A lot of you say, what if there's a wedding on the Sabbath day, or what if there's a graduation, or my family is having an event and I want to go?
 
-**[2 Timothy 2:1-5](/bible/2-timothy/2#v1)**  *[[2:59:15](https://www.youtube.com/watch?v=iytGeR00Low&t=10755s)]*
+**[2 Timothy 2:1-5](/bible/2-timothy/2#v1)**  *[[2:59:41](https://www.youtube.com/watch?v=iytGeR00Low&t=10781s)]*
 
 > <sup>[1](/bible/2-timothy/2#v1)</sup> Thou therefore, my son, be strong in the grace that is in Christ Jesus.
 
@@ -444,7 +444,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - except he strive lawfully: Unless I do it according to what is written in the Bible.
 
 
-**[Philippians 2:1-5](/bible/philippians/2#v1)**  *[[3:06:06](https://www.youtube.com/watch?v=iytGeR00Low&t=11166s)]*
+**[Philippians 2:1-5](/bible/philippians/2#v1)**  *[[3:06:13](https://www.youtube.com/watch?v=iytGeR00Low&t=11173s)]*
 
 > <sup>[1](/bible/philippians/2#v1)</sup> If there be therefore any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any bowels and mercies,
 
@@ -469,7 +469,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - which was also in Christ Jesus: Because Christ was compassionate. He had mercy on that man that couldn't see.
 
 
-**[Philippians 2:12-14](/bible/philippians/2#v12)**  *[[3:13:58](https://www.youtube.com/watch?v=iytGeR00Low&t=11638s)]*
+**[Philippians 2:12-14](/bible/philippians/2#v12)**  *[[3:14:21](https://www.youtube.com/watch?v=iytGeR00Low&t=11661s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
@@ -490,7 +490,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - Do all things without murmurings and disputings: Do it without arguing and complaining. Can I get a thermos and put the tea in there? Can I put it in the sun?
 
 
-**[Isaiah 58:13-14](/bible/isaiah/58#v13)**  *[[3:19:05](https://www.youtube.com/watch?v=iytGeR00Low&t=11945s)]*
+**[Isaiah 58:13-14](/bible/isaiah/58#v13)**  *[[3:20:45](https://www.youtube.com/watch?v=iytGeR00Low&t=12045s)]*
 
 > <sup>[13](/bible/isaiah/58#v13)</sup> If thou turn away thy foot from the sabbath, from doing thy pleasure on my holy day; and call the sabbath a delight, the holy of the Lord, honourable; and shalt honour him, not doing thine own ways, nor finding thine own pleasure, nor speaking thine own words:
 
@@ -509,7 +509,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - and feed thee with the heritage of Jacob: He's gonna give us back our heritage. He's going to raise us up to another level.
 
 
-**[Nehemiah 13:19-22](/bible/nehemiah/13#v19)**  *[[3:28:43](https://www.youtube.com/watch?v=iytGeR00Low&t=12523s)]*
+**[Nehemiah 13:19-22](/bible/nehemiah/13#v19)**  *[[3:29:24](https://www.youtube.com/watch?v=iytGeR00Low&t=12564s)]*
 
 > <sup>[19](/bible/nehemiah/13#v19)</sup> And it came to pass, that when the gates of Jerusalem began to be dark before the sabbath, I commanded that the gates should be shut, and charged that they should not be opened till after the sabbath: and some of my servants set I at the gates, that there should no burden be brought in on the sabbath day.
 
@@ -534,7 +534,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - spare me according to the greatness of thy mercy: So he just was like, look, have mercy on me. I'm trying my best to keep the Sabbath the best way. That's where we're in now.
 
 
-**[Leviticus 10:8-9](/bible/leviticus/10#v8)**  *[[3:43:52](https://www.youtube.com/watch?v=iytGeR00Low&t=13432s)]*
+**[Leviticus 10:8-9](/bible/leviticus/10#v8)**  *[[3:44:27](https://www.youtube.com/watch?v=iytGeR00Low&t=13467s)]*
 
 > <sup>[8](/bible/leviticus/10#v8)</sup> And the Lord spake unto Aaron, saying,
 >
@@ -543,7 +543,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - Do not drink wine nor strong drink: So I'm not making this up. This is from the word of God. Because they were representatives of God for the people. That's why they call liquor spirits. It alters your spirit. So if I want the spirit of God on me, I'm not going to have no other influence on me. Some of you like to smoke weed. You're stupid as hell. You're smoking because it make you high. It puts spirits on you.
 
 
-**[Romans 14:5-6](/bible/romans/14#v5)**  *[[3:45:46](https://www.youtube.com/watch?v=iytGeR00Low&t=13546s)]*
+**[Romans 14:5-6](/bible/romans/14#v5)**  *[[3:46:19](https://www.youtube.com/watch?v=iytGeR00Low&t=13579s)]*
 
 > <sup>[5](/bible/romans/14#v5)</sup> One man esteemeth one day above another: another esteemeth every day alike. Let every man be fully persuaded in his own mind.
 
@@ -556,16 +556,16 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 - He that eateth, eateth to the Lord: That's what they were talking about. When you read in the chapter, some were meat eaters, some were vegetarians.
 
 
-*[[3:50:34](https://www.youtube.com/watch?v=iytGeR00Low&t=13834s)]* We don't have that power. You receive the Holy Ghost now by hearing. The Holy Ghost is the ability to keep God's laws. Your ghost is your spirit. Holy means true: the true spirit, the spirit that connects you to the Father. Our spirits are corrupt.
+*[[3:50:40](https://www.youtube.com/watch?v=iytGeR00Low&t=13840s)]* We don't have that power. You receive the Holy Ghost now by hearing. The Holy Ghost is the ability to keep God's laws. Your ghost is your spirit. Holy means true: the true spirit, the spirit that connects you to the Father. Our spirits are corrupt.
 
-**[John 15:3](/bible/john/15#v3)**  *[[3:50:34](https://www.youtube.com/watch?v=iytGeR00Low&t=13834s)]*
+**[John 15:3](/bible/john/15#v3)**  *[[3:51:24](https://www.youtube.com/watch?v=iytGeR00Low&t=13884s)]*
 
 > <sup>[3](/bible/john/15#v3)</sup> Now ye are clean through the word which I have spoken unto you.
 
 - Now ye are clean through the word which I have spoken unto you: How we get clean. Jesus Christ explaining you receive the Holy Ghost now through the gospel being preached.
 
 
-**[2 Thessalonians 1:6-7](/bible/2-thessalonians/1#v6)**  *[[3:52:35](https://www.youtube.com/watch?v=iytGeR00Low&t=13955s)]*
+**[2 Thessalonians 1:6-7](/bible/2-thessalonians/1#v6)**  *[[3:53:37](https://www.youtube.com/watch?v=iytGeR00Low&t=14017s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 
@@ -611,7 +611,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "sabbath", "wisdom"]
 
 ## In Closing
 
-*[[4:06:30](https://www.youtube.com/watch?v=iytGeR00Low&t=14790s)]* So I gave you all a lot to think on. I gotta go. This next is the last Friday, so the voluntary fast is coming up the 28th at sundown, so y'all should be prepared for the voluntary fast. When y'all see me again next week, we will be on the fast. That's the last Friday of the month. So get in the habit of that, because the day of atonement is coming up. Love you guys. Thanks for the support, thanks for the diligence, thanks for the patience.
+*[[4:07:13](https://www.youtube.com/watch?v=iytGeR00Low&t=14833s)]* So I gave you all a lot to think on. I gotta go. This next is the last Friday, so the voluntary fast is coming up the 28th at sundown, so y'all should be prepared for the voluntary fast. When y'all see me again next week, we will be on the fast. That's the last Friday of the month. So get in the habit of that, because the day of atonement is coming up. Love you guys. Thanks for the support, thanks for the diligence, thanks for the patience.
 
 ---
 

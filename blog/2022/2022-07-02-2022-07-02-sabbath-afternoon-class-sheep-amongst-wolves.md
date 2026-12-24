@@ -42,7 +42,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 </div>
 
 
-**[1 Timothy 6:9](/bible/1-timothy/6#v9)**  *[[23:02](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=1382s)]*
+**[1 Timothy 6:9](/bible/1-timothy/6#v9)**  *[[23:13](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=1393s)]*
 
 > <sup>[9](/bible/1-timothy/6#v9)</sup> But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition.
 
@@ -57,7 +57,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - And the thing about it with R Kelly is that okay, 20 years ago you paid off whoever and you got away with it. But guess what? He keep continuing doing the same thing. He ain't said, you know what? Let me stop doing this. Let me stop having sex with little girls. You know, he ain't said that. He continued doing the same thing. Some of you all might say, you know what? That's R Kelly. He dealing with that lust and so forth. You all see he got 30 years for that. Okay, but some of you brothers and sisters got that same spirit on you all.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[27:12](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=1632s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[27:25](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=1645s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -82,9 +82,9 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - So brothers control your members. Let R Kelly be a example for you all. Okay, you all don't want to end up in that situation.
 
 
-*[[42:04](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2524s)]* **Abortion** — I want to go into abortion. You know, all week that all over the news. You got these sisters crying. I can't kill babies no more. They take away my rights to commit murder. You know, you got sisters going crazy, the black woman going crazy. A lot of them running out buying them the morning after pill and plan B and all of that. I'm like, "Yo, our people is evil as hell." This world is wicked as hell. Abortion, when a woman have abortion, brothers, she's committing what? Murder. She's committing murder. They say life begin when the baby 3 months old or when the baby 4 months old. They're trying to justify when it's okay to kill our seeds. Cuz I got to call it like that. It's our seed. These women just carrying our kids. These women is carrying our kids and they are murdering our kids, our seed. A lot of time these sisters be like, "My kid." But they are not your kids. They are my kids. They came from my genealogy. They came from my lineage. Yeah, we share DNA and genes. Some kids they might look like you a little and look like me a little. But it's my seed. They come through my lineage.
+*[[42:01](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2521s)]* **Abortion** — I want to go into abortion. You know, all week that all over the news. You got these sisters crying. I can't kill babies no more. They take away my rights to commit murder. You know, you got sisters going crazy, the black woman going crazy. A lot of them running out buying them the morning after pill and plan B and all of that. I'm like, "Yo, our people is evil as hell." This world is wicked as hell. Abortion, when a woman have abortion, brothers, she's committing what? Murder. She's committing murder. They say life begin when the baby 3 months old or when the baby 4 months old. They're trying to justify when it's okay to kill our seeds. Cuz I got to call it like that. It's our seed. These women just carrying our kids. These women is carrying our kids and they are murdering our kids, our seed. A lot of time these sisters be like, "My kid." But they are not your kids. They are my kids. They came from my genealogy. They came from my lineage. Yeah, we share DNA and genes. Some kids they might look like you a little and look like me a little. But it's my seed. They come through my lineage.
 
-**[Leviticus 12:1-2](/bible/leviticus/12#v1)**  *[[44:18](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2658s)]*
+**[Leviticus 12:1-2](/bible/leviticus/12#v1)**  *[[44:55](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2695s)]*
 
 > <sup>[1](/bible/leviticus/12#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -93,7 +93,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - If a woman have conceived seed: Now, this also shows when life start with the baby. This show you when life start in the womb. If a woman conceived seed. Where is seed coming from? Conceived meaning she get pregnant. You put your seed in her and she conceive.
 
 
-**[Leviticus 15:16](/bible/leviticus/15#v16)**  *[[45:36](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2736s)]*
+**[Leviticus 15:16](/bible/leviticus/15#v16)**  *[[45:42](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2742s)]*
 
 > <sup>[16](/bible/leviticus/15#v16)</sup> And if any man’s seed of copulation go out from him, then he shall wash all his flesh in water, and be unclean until the even.
 
@@ -102,11 +102,11 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - So, we read if a woman conceive, what? Seed. He letting you know where life begin. Life begin when what? When your seed fertilize the egg. That's where life begins. Once your seed go inside there and fertilize that egg, that's it. That's life. And that's your seed. That ain't her seed. Why these women want to kill our kids without our permission? They should have our permission. It should be both parents consent.
 
 
-*[[48:12](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2892s)]* **Roe v. Wade** — Now, what I want to show you all, a lot of our people was like, "Yes." You know, that's against abortion. Roe v. Wade got overturned. So, they're saying, "Yes. Black woman ain't going to be killing babies no more." Now, let me explain something to you all. Roe v. Wade, that was the Supreme Court and them put out that ruling saying that woman have the liberty and rights to choose whether they want to abort, kill babies or not. We got to say for what it is, whether they want to commit murder or not. So, in 1973, the Supreme Court, they pass a law saying that it's okay the woman have rights over their body whether they going kill our babies. Because it's our kids they killing. So, that's what the Roe versus Wade is about.
+*[[48:14](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=2894s)]* **Roe v. Wade** — Now, what I want to show you all, a lot of our people was like, "Yes." You know, that's against abortion. Roe v. Wade got overturned. So, they're saying, "Yes. Black woman ain't going to be killing babies no more." Now, let me explain something to you all. Roe v. Wade, that was the Supreme Court and them put out that ruling saying that woman have the liberty and rights to choose whether they want to abort, kill babies or not. We got to say for what it is, whether they want to commit murder or not. So, in 1973, the Supreme Court, they pass a law saying that it's okay the woman have rights over their body whether they going kill our babies. Because it's our kids they killing. So, that's what the Roe versus Wade is about.
 
 *[[50:00](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3000s)]* **In The News: A Trump rally, Mary Miller on stage: "President Trump, on behalf of all the MAGA patriots in America, I want to thank you for the historic victory for white life in the Supreme Court yesterday."** — I hope you all pay attention. Them overturning Roe versus Wade is not about saving black babies. You understand? It's not about saving black babies, it's about saving white babies. Because the Roe versus Wade was originally set up to destroy black babies. That's what it was originally set up for. But now you got a bunch of white, a bunch of they killing their babies, too. So, it's about saving white babies. A lot of you was like, "Yes, they overturned it," but it's not about you. Because a lot of these things that they set up to destroy us, what they start to see is that it start backfiring on them. Like for instance, they brought crack in the black community to destroy us. And it did a damage on us, but it also branched off into the suburbs and white community. They brought HIV AIDS into the black community. And guess what? It backfired on them and it start affecting the white community also. You know how Esau tried to say that he's the majority on the earth? Esau is not the majority. Esau is the minority. Do not let they fool you. And they know that, that's why they passed this bill right here. That bill is all to promote white babies. To save white baby lives. White lives matter.
 
-*[[55:04](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3304s)]* Now, the Roe versus Wade case, right? I'm going to show you all how that thing was a setup. The chick that was originally involved in that case. The lawsuit, took it to the Supreme Court in order to be able to kill babies. I'm going to show you all how the system used this woman to push abortion and mainly on the black community. That's what I'm going to show you all.
+*[[54:50](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3290s)]* Now, the Roe versus Wade case, right? I'm going to show you all how that thing was a setup. The chick that was originally involved in that case. The lawsuit, took it to the Supreme Court in order to be able to kill babies. I'm going to show you all how the system used this woman to push abortion and mainly on the black community. That's what I'm going to show you all.
 
 *[[55:28](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3328s)]* **In The News: A news report on Jane Roe: "She said she had been gang-raped, gotten pregnant, was desperate to get an abortion."** — So, you heard what she said. She said she was gang-raped. And that's why she wanted to have an abortion. When it comes to abortion, a lot of people try to make the argument, what if the woman was raped? When you look at statistics, right? 10 women going for abortion, 10 black women. The reason they going is not because they were raped. All 10 of them, it because they was being promiscuous, having sex with different dudes and stuff like that, and the condom broke, or they just having raw sex. If 100 people go for abortion, probably one of them out of 100 might be raped. But everybody else is because of the hot girl summer. So, what they do? They go out there and they have sex with this man and that man, and when they get pregnant, they go kill the baby. They go commit murder. You want to have sex, but you don't understand that sex equal what? Sex equal babies. Sex is an act that was, the Lord created for a man and a wife to have pleasure in bringing forth kids. You cannot have sex and don't expect babies to come behind it.
 
@@ -114,19 +114,19 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 
 *[[59:32](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3572s)]* **In The News: The report on Norma McCorvey: "Now, she adds that to the list of sins she took with her into the baptismal pool."** — You see what these hoes does, man? When she say she was gang-raped in Georgia, she wasn't gang-raped. She got a train run on her. That's what she did. In the 1960s and '70s, whatever that was. It was the hippie era. For us, it wasn't no hippie era. For us, we was being lynched. We was being oppressed. We was fighting to use the same toilet that the white man used. We was fighting not to sit in the back of the bus. We was fighting to be able to drink at the same water fountain that the white man drink out of. But the white woman and the white man, they was getting high and having orgies and having swing parties. Free love. She had a hot girl summer in Atlanta and she got pregnant. And the Supreme Court use her as a way to fight for the rights for women to have the right to choose whether they going to kill a baby. They use her. She was the poster child. When they get old, that's when these hoes always want to turn to Jesus, man.
 
-*[[1:03:26](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3806s)]* **In The News: Norma McCorvey: "I've cheated people out of money. I've sold drugs. I was an abusive alcoholic from, you know, many, many years."** — So, she was an alcoholic. She sold drugs. She used drugs. I tell you all, this was the time of the hippie era, man. That's the poster child that they use.
+*[[1:03:33](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3813s)]* **In The News: Norma McCorvey: "I've cheated people out of money. I've sold drugs. I was an abusive alcoholic from, you know, many, many years."** — So, she was an alcoholic. She sold drugs. She used drugs. I tell you all, this was the time of the hippie era, man. That's the poster child that they use.
 
-*[[1:03:57](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3837s)]* **In The News: Norma McCorvey: "I think the far greater sin that I did was to be the plaintiff in Roe versus Wade."** — So, she was the plaintiff. So, she said that's the greatest sin that she always did. But, guess what? She was used to set that up to destroy the so-called black community.
+*[[1:04:03](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3843s)]* **In The News: Norma McCorvey: "I think the far greater sin that I did was to be the plaintiff in Roe versus Wade."** — So, she was the plaintiff. So, she said that's the greatest sin that she always did. But, guess what? She was used to set that up to destroy the so-called black community.
 
-*[[1:04:14](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3854s)]* In the '60s and the '70s, we was fighting for equal rights and so forth, right? Now, the white woman, they was having orgies and having sex fests. Was the hippie era, okay? What they did, they started the feminine movement. They used to be out there marching with us. They was ready to die for their man. You know, you all read about Assata Shakur. She was a revolutionary. Our woman in the 60s and 70s, they were one with us. They were revolutionary with us. But when did that change? When our women stop supporting us and start fighting us down? And then wanted to kill our babies. And then saying I could do it all by myself. It started with the feminist movement. That's where it started with. I'm independent. Independent from who?
+*[[1:04:54](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3894s)]* In the '60s and the '70s, we was fighting for equal rights and so forth, right? Now, the white woman, they was having orgies and having sex fests. Was the hippie era, okay? What they did, they started the feminine movement. They used to be out there marching with us. They was ready to die for their man. You know, you all read about Assata Shakur. She was a revolutionary. Our woman in the 60s and 70s, they were one with us. They were revolutionary with us. But when did that change? When our women stop supporting us and start fighting us down? And then wanted to kill our babies. And then saying I could do it all by myself. It started with the feminist movement. That's where it started with. I'm independent. Independent from who?
 
-*[[1:05:59](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3959s)]* The woman is being oppressed. The woman need equal rights. Our women wasn't oppressed. They were oppressed by the so-called white man the same way how we was oppressed. We wasn't oppressed in there. The black man and the black woman was both in the struggle together. The Puerto Rican man and the Puerto Rican woman was in the struggle together, but guess what? The white woman came in. Here comes Satan. Satan came up in the black woman's ears. I said, "You need to be independent. You don't need no man. You got rights just like your man. Equal rights. Your body. If you want to kill his kids, you could kill it because it's your body. Even though it's his kids, it's your body. You don't got to listen to no man." That's the things that the feminist movement brought. And that's how the black family start getting destroyed. Through feminists. These independent women. These women that I don't want to be submissive to no man. No man could tell me what to do. Without the black man around and the black man in the house, guess what start happening? Sisters start killing the babies. They no more looking for a husband.
+*[[1:06:11](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=3971s)]* The woman is being oppressed. The woman need equal rights. Our women wasn't oppressed. They were oppressed by the so-called white man the same way how we was oppressed. We wasn't oppressed in there. The black man and the black woman was both in the struggle together. The Puerto Rican man and the Puerto Rican woman was in the struggle together, but guess what? The white woman came in. Here comes Satan. Satan came up in the black woman's ears. I said, "You need to be independent. You don't need no man. You got rights just like your man. Equal rights. Your body. If you want to kill his kids, you could kill it because it's your body. Even though it's his kids, it's your body. You don't got to listen to no man." That's the things that the feminist movement brought. And that's how the black family start getting destroyed. Through feminists. These independent women. These women that I don't want to be submissive to no man. No man could tell me what to do. Without the black man around and the black man in the house, guess what start happening? Sisters start killing the babies. They no more looking for a husband.
 
-*[[1:10:15](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4215s)]* And hey, even sisters, let me tell you all something. Before this truth, some of you all commit murder. Because it's a normal society. All you got to do is repent of that. Some of you all done killed two, three, four, five babies already. Commit murder. Some of you all is mass murderers. Just repent to that. And don't do it again, man. But one thing I could tell you all is those of you all that did that, those of you all are young and you killed babies, all right? As you get older, when you try to get pregnant, you are not going to get pregnant. Some of you all is not going to have kids. The reason why is because sometime that procedure damage you where you can't have kids. Now you get married and you can't have kids. Now you crying. Sister, don't kill.
+*[[1:10:11](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4211s)]* And hey, even sisters, let me tell you all something. Before this truth, some of you all commit murder. Because it's a normal society. All you got to do is repent of that. Some of you all done killed two, three, four, five babies already. Commit murder. Some of you all is mass murderers. Just repent to that. And don't do it again, man. But one thing I could tell you all is those of you all that did that, those of you all are young and you killed babies, all right? As you get older, when you try to get pregnant, you are not going to get pregnant. Some of you all is not going to have kids. The reason why is because sometime that procedure damage you where you can't have kids. Now you get married and you can't have kids. Now you crying. Sister, don't kill.
 
-*[[1:11:50](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4310s)]* **On screen** — You sisters used to hold us down. You all used to hold us down back in the days, man. That's Kathleen Cleaver on the left. Look at her holding a man. She like, "Yeah, baby, I rather die with you." Look at the two afros together, man. And guess what? All of them got on skirts. And none of them wearing damn weave. What we tell you sisters is that, hey man, just love yourself. You got to love yourself. When you see sisters putting in European hair, trying to look like the white woman, is because they hate themselves. Love yourselves, man.
+*[[1:11:52](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4312s)]* **On screen** — You sisters used to hold us down. You all used to hold us down back in the days, man. That's Kathleen Cleaver on the left. Look at her holding a man. She like, "Yeah, baby, I rather die with you." Look at the two afros together, man. And guess what? All of them got on skirts. And none of them wearing damn weave. What we tell you sisters is that, hey man, just love yourself. You got to love yourself. When you see sisters putting in European hair, trying to look like the white woman, is because they hate themselves. Love yourselves, man.
 
-**[Sirach 26:9](/bible/sirach/26#v9)**  *[[1:15:50](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4550s)]*
+**[Sirach 26:9](/bible/sirach/26#v9)**  *[[1:16:04](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4564s)]*
 
 > <sup>[9](/bible/sirach/26#v9)</sup> The whoredom of a woman may be known in her haughty looks and eyelids.
 
@@ -144,7 +144,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - devour the poor secretly: Before I go into the topic, yo, you all listen. Habakkuk 3:14. Remember what it says there. It says that they wanted to do what? Destroy the poor secretly. That goes into the abortion clinics that they got set up in the black community.
 
 
-**[Exodus 1:15-17](/bible/exodus/1#v15)**  *[[1:21:11](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4871s)]*
+**[Exodus 1:15-17](/bible/exodus/1#v15)**  *[[1:21:23](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=4883s)]*
 
 > <sup>[15](/bible/exodus/1#v15)</sup> And the king of Egypt spake to the Hebrew midwives, of which the name of the one was Shiphrah, and the name of the other Puah:
 >
@@ -159,7 +159,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - But the midwives feared God: So, a lot of you sisters, you go out there and you commit abortion, you kill babies. You don't fear God. Okay? You don't have no fear for God, man.
 
 
-**[Matthew 10:16](/bible/matthew/10#v16)**  *[[1:23:35](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5015s)]*
+**[Matthew 10:16](/bible/matthew/10#v16)**  *[[1:24:09](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5049s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 
@@ -170,14 +170,14 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - and harmless as doves: So, I'm going to go into that today. Christ said he sent us as sheep amongst wolves. He want us to be wise as a serpent and harmless as a dove.
 
 
-**[Romans 10:13](/bible/romans/10#v13)**  *[[1:24:53](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5093s)]*
+**[Romans 10:13](/bible/romans/10#v13)**  *[[1:25:05](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5105s)]*
 
 > <sup>[13](/bible/romans/10#v13)</sup> For whosoever shall call upon the name of the Lord shall be saved.
 
 - For whosoever shall call upon the name of the Lord shall be saved: So, when it say whosoever call upon the name of the Lord, who is it talking about? What scripture prove that? Because a Christian going to read that and they going to say, "See, brother, it say whosoever. Whosoever could be Chinese. You could be a Elamite. Whoever."
 
 
-**[Acts 2:21-22](/bible/acts/2#v21)**  *[[1:25:39](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5139s)]*
+**[Acts 2:21-22](/bible/acts/2#v21)**  *[[1:25:41](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5141s)]*
 
 > <sup>[21](/bible/acts/2#v21)</sup> And it shall come to pass, that whosoever shall call on the name of the Lord shall be saved.
 >
@@ -186,9 +186,9 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - Ye men of Israel: So, who is the whosoever? The men of Israel. You speaking to a group of people and you say whosoever, is that group of people you speaking to. Okay, it's not talking about all nations. So, it says whosoever, meaning whosoever of the children of Israel that call upon the name of the Lord going to be saved.
 
 
-*[[1:26:20](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5180s)]* And what is it that we going to be saved from? Our enemies and what else? And the destruction that's coming here.
+*[[1:26:24](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5184s)]* And what is it that we going to be saved from? Our enemies and what else? And the destruction that's coming here.
 
-**[Luke 1:71](/bible/luke/1#v71)**  *[[1:26:44](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5204s)]*
+**[Luke 1:71](/bible/luke/1#v71)**  *[[1:26:50](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5210s)]*
 
 > <sup>[71](/bible/luke/1#v71)</sup> That we should be saved from our enemies, and from the hand of all that hate us;
 
@@ -197,7 +197,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - and from the hand of all that hate us: So when you say I'm saved, and you living in the land of your enemies, you are not saved. You know all these Christians dip theirself in water and they say they saved? You are not saved if you's living in the land of your enemy and being oppressed by your enemy.
 
 
-*[[1:28:07](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5287s)]* This explain being saved. When a Christian talk about they are saved, they don't know what the hell they talking about. But I want you brothers and sisters to understand, when you talk about being saved is you are being delivered from your enemies. And being delivered from the destruction that's coming on this earth. That's what being saved is talking about.
+*[[1:28:10](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5290s)]* This explain being saved. When a Christian talk about they are saved, they don't know what the hell they talking about. But I want you brothers and sisters to understand, when you talk about being saved is you are being delivered from your enemies. And being delivered from the destruction that's coming on this earth. That's what being saved is talking about.
 
 **[Daniel 12:1](/bible/daniel/12#v1)**  *[[1:28:40](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5320s)]*
 
@@ -210,7 +210,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - every one that shall be found written in the book: So everyone of Daniel people that is written in the book going be delivered. So be delivered from what? That time of trouble. That time of trouble is World War III.
 
 
-**[Romans 10:13-15](/bible/romans/10#v13)**  *[[1:29:37](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5377s)]*
+**[Romans 10:13-15](/bible/romans/10#v13)**  *[[1:29:29](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5369s)]*
 
 > <sup>[13](/bible/romans/10#v13)</sup> For whosoever shall call upon the name of the Lord shall be saved.
 >
@@ -234,7 +234,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - Behold, I send you forth as sheep in the midst of wolves: So, this explain who was sent. It says, "How can they teach unless they were sent?" You got to be sent by the Lord in order to be a teacher, in order to teach this gospel. So, Christ sent the 12 as sheep in the midst of wolves. The same way how he sent the 12 as sheep in the midst of wolves, it the same way how we are sent today in the last days in the midst of wolves. So, we are the one that was sent. The 12 was the ones that was sent. And from the 12 it branched down to the disciples, the followers of Christ. We are the one that was sent to teach his gospel.
 
 
-**[Acts 8:30-33](/bible/acts/8#v30)**  *[[1:32:05](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5525s)]*
+**[Acts 8:30-33](/bible/acts/8#v30)**  *[[1:33:25](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5605s)]*
 
 > <sup>[30](/bible/acts/8#v30)</sup> And Philip ran thither to him, and heard him read the prophet Esaias, and said, Understandest thou what thou readest?
 >
@@ -253,7 +253,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - In his humiliation his judgment was taken away: So, it's letting you know the characteristics of a sheep. One of the characteristics of a sheep is what? Humility. That's one of the characteristics of a sheep. So, when Christ said, "Listen, I send you a sheep in the midst of wolves," Christ is giving us the characteristics that we must have as going out there and teaching this gospel and so forth.
 
 
-**[Isaiah 53:7](/bible/isaiah/53#v7)**  *[[1:37:04](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5824s)]*
+**[Isaiah 53:7](/bible/isaiah/53#v7)**  *[[1:37:17](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5837s)]*
 
 > <sup>[7](/bible/isaiah/53#v7)</sup> He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth.
 
@@ -262,7 +262,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - as a sheep before her shearers is dumb: So, this was the prophecy that they was reading. Christ was referred to as a sheep in the context here, was showing you his quality the same way how a sheep was when he was about to be crucified. You know when a sheep is about to be killed, the sheep they don't know what's about, they just quiet. So he says that's the characteristics that Christ had. So when the Bible says that the Lord send us as sheep amongst wolves, I just want you to keep your mind on the sheep. Why Christ say he send us as sheep amongst wolves? He's letting us know what's going to happen to us, because when sheep go amongst wolves, what happened?
 
 
-**[Psalms 44:22](/bible/psalms/44#v22)**  *[[1:38:45](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5925s)]*
+**[Psalms 44:22](/bible/psalms/44#v22)**  *[[1:38:58](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=5938s)]*
 
 > <sup>[22](/bible/psalms/44#v22)</sup> Yea, for thy sake are we killed all the day long; we are counted as sheep for the slaughter.
 
@@ -271,7 +271,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - we are counted as sheep for the slaughter: What Christ is letting us know in Matthew, he's letting us know what's going to happen to us. That's why he referred to us as sheep. He letting us know some of us going die. That's why he referring to us as sheep.
 
 
-**[Romans 8:35-39](/bible/romans/8#v35)**  *[[1:40:06](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6006s)]*
+**[Romans 8:35-39](/bible/romans/8#v35)**  *[[1:40:17](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6017s)]*
 
 > <sup>[35](/bible/romans/8#v35)</sup> Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?
 
@@ -296,7 +296,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - shall be able to separate us from the love of God: That's the spirit all of you brothers got to have, man. You can't let no creature, nothing separate you from the love of God. As I said, I see people leave up out of here because they get offended for stupid stuff. Nothing should separate you from the love of God.
 
 
-**[James 3:17](/bible/james/3#v17)**  *[[1:44:17](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6257s)]*
+**[James 3:17](/bible/james/3#v17)**  *[[1:44:31](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6271s)]*
 
 > <sup>[17](/bible/james/3#v17)</sup> But the wisdom that is from above is first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy.
 
@@ -309,7 +309,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - and easy to be intreated: The wisdom of God is easy to be entreated. The wisdom of God is gentle. What does it sound like here? It sound like a sheep. What does the word entreated mean? Like if I say that brother is entreatable, meaning what? You are approachable. So, people could approach you and they could talk to you. It says the wisdom of God, it is entreatable. For it to be entreatable, you got to be like a lamb. Meaning somebody could come to you and talk to you about the scriptures and you able to teach them and so forth.
 
 
-**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:46:37](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6397s)]*
+**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:46:52](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6412s)]*
 
 > <sup>[1](/bible/isaiah/58#v1)</sup> Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins.
 
@@ -320,7 +320,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 - Now, when a demon come and you got to cut him up, cut him up, that's different. But even in cutting up a demon, you could cut a demon up and teach the people while you cutting up a demon. That's a special skill that certain brothers have. You brothers that's on the street teaching, you got to learn this. You brothers that dealing with these lying Christian pastors, you got to learn this. A lot of time you all turned up on these Christian pastors, when they come and asking questions or they want to sit down and talk, you got to be entreatable.
 
 
-*[[1:50:43](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6643s)]* So, this is the spirit that I see a lot of brothers be rolling in when it come to dealing with our people, right?
+*[[1:50:57](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6657s)]* So, this is the spirit that I see a lot of brothers be rolling in when it come to dealing with our people, right?
 
 **[Luke 9:51-56](/bible/luke/9#v51)**  *[[1:51:28](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6688s)]*
 
@@ -353,7 +353,7 @@ Reading from Article: R. Kelly sentenced to 30 years on sexual abuse charges  *[
 
 *[[1:53:38](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6818s)]* Okay, don't get me wrong, I'm not telling you all to be weak. When you read the scriptures, it says that the weapons of our warfare are not carnal, but mighty through God in pulling down strongholds. The Bible talk about casting down, tearing down. But guess what it also talk about in Jeremiah 1 and 5. A lot of you men have not learned to do this as yet.
 
-**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[1:54:02](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6842s)]*
+**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[1:54:20](https://www.youtube.com/watch?v=LHOQTTMlqF0&t=6860s)]*
 
 > <sup>[10](/bible/jeremiah/1#v10)</sup> See, I have this day set thee over the nations and over the kingdoms, to root out, and to pull down, and to destroy, and to throw down, to build, and to plant.
 

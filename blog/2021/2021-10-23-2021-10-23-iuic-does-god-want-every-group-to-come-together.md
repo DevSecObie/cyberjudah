@@ -21,17 +21,17 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## Scriptures Opened
 
-*[[12:49](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=769s)]* **In The News: The New York Times: New York City mandates the vaccine for all city workers, with no testing option** — First I want to show the people that I prophesied this. I told y'all New York is a testing ground for a lot of this stuff here. Remember before, it was all you can get the test. Now is, we ain't giving you no tests. Take it or lose your job. Every single city employee. I tell you, little by little they're gonna start changing things, because Esau is the devil that the bible speaks of.
+*[[13:51](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=831s)]* **In The News: The New York Times: New York City mandates the vaccine for all city workers, with no testing option** — First I want to show the people that I prophesied this. I told y'all New York is a testing ground for a lot of this stuff here. Remember before, it was all you can get the test. Now is, we ain't giving you no tests. Take it or lose your job. Every single city employee. I tell you, little by little they're gonna start changing things, because Esau is the devil that the bible speaks of.
 
 *[[18:26](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=1106s)]* **In The News: The news from Montego Bay, Jamaica: the police raid a pastor's church and find two dead bodies at the religious site** — This man is a Christian. This man is a pastor. This man have his own church. This is why we say we can't stand you Christians. In Jamaica they're doing human sacrifice. The cops had to raid the church, and these people attacked the cops. This is going on in Jamaica because y'all don't condemn these Christian beliefs. That's a stronghold on us.
 
 *[[26:10](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=1570s)]* **In The News: NBC News on the US missionary group whose 17 missionaries were kidnapped in Haiti: one of its workers had confessed to sexually abusing boys while working for the organization in Haiti** — Y'all know that in Haiti 17 people are being held captives, and there's a gang in Haiti that wants a million dollars for each one of the captives. You don't understand that some things that happen is God's hand bringing judgment. There's pedophiles going into foreign countries under the guise of trying to help the people, just like you had human cult sacrifices inside Jamaica under the guise of God for years. So this is constant behavior, to go into foreign countries under the guise of Christianity, to save them with God, but to stick them with something else. Why did they let them back in Haiti? Apparently those people there know something that America was not telling them. That's why they targeted them.
 
-*[[36:20](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2180s)]* So as my title was, does God want all groups to come together. The reason why I put groups and not Israelites, because a lot of y'all keep coming up to me, but that's a Christian mindset, with this Rodney King, can't we all just get along spirit. No, we cannot all just get along, because God says two-thirds of my people shall be cut off and die, and I will bring the third part to the fire.
+*[[36:26](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2186s)]* So as my title was, does God want all groups to come together. The reason why I put groups and not Israelites, because a lot of y'all keep coming up to me, but that's a Christian mindset, with this Rodney King, can't we all just get along spirit. No, we cannot all just get along, because God says two-thirds of my people shall be cut off and die, and I will bring the third part to the fire.
 
-*[[38:57](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2337s)]* Did Christ come together with everybody? No he did not. He did not. That's a Christian spirit, that's white Christianity, because once our Christians say for all of us to come together, they can hide their evil.
+*[[39:24](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2364s)]* Did Christ come together with everybody? No he did not. He did not. That's a Christian spirit, that's white Christianity, because once our Christians say for all of us to come together, they can hide their evil.
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[39:50](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2390s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[40:05](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2405s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
@@ -40,9 +40,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - but few are chosen: But few of you will be chosen, and a lot of you don't understand that.
 
 
-*[[41:12](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2472s)]* Let me just explain these basics to you, because a lot of you think that just because you were called to the party, you got an invitation, you're gonna come in. The security at the door to this party is the tightest security on the face of the planet, because the security is for God. This ain't the security that you can slip him a few extra 20s and he'll let you through the back door. This is real security for God.
+*[[41:40](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2500s)]* Let me just explain these basics to you, because a lot of you think that just because you were called to the party, you got an invitation, you're gonna come in. The security at the door to this party is the tightest security on the face of the planet, because the security is for God. This ain't the security that you can slip him a few extra 20s and he'll let you through the back door. This is real security for God.
 
-**[Luke 13:22-27](/bible/luke/13#v22)**  *[[41:12](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2472s)]*
+**[Luke 13:22-27](/bible/luke/13#v22)**  *[[42:14](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=2534s)]*
 
 > <sup>[22](/bible/luke/13#v22)</sup> And he went through the cities and villages, teaching, and journeying toward Jerusalem.
 
@@ -87,11 +87,11 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - all ye workers of iniquity: And the key thing they're gonna do is keep you in sin. Keep you in sin.
 
 
-*[[50:42](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=3042s)]* So the question is again, does God want all groups, everybody, to come together. The foolishness that came out of Brandon T Jackson's mouth, we're gonna make it a teachable moment. We're going to learn from this, so a lot of you don't fall into that foolishness.
+*[[51:17](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=3077s)]* So the question is again, does God want all groups, everybody, to come together. The foolishness that came out of Brandon T Jackson's mouth, we're gonna make it a teachable moment. We're going to learn from this, so a lot of you don't fall into that foolishness.
 
-*[[53:23](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=3203s)]* Let's stick with our friend Brandon T, because what happened with him was the same thing that happens to a lot of people that come out the world. They come into this and they don't know where to start. So what he wants to do is pick something that fits his celebrity status, that could keep him relevant. That's not how it works when you come here. Let's look at the teachings of Christ. This parable just came to me; this wasn't in my notes, but it just came to me, as far as taking the lowest seat.
+*[[54:11](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=3251s)]* Let's stick with our friend Brandon T, because what happened with him was the same thing that happens to a lot of people that come out the world. They come into this and they don't know where to start. So what he wants to do is pick something that fits his celebrity status, that could keep him relevant. That's not how it works when you come here. Let's look at the teachings of Christ. This parable just came to me; this wasn't in my notes, but it just came to me, as far as taking the lowest seat.
 
-**[Matthew 23:10-12](/bible/matthew/23#v10)**  *[[54:21](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=3261s)]*
+**[Matthew 23:10-12](/bible/matthew/23#v10)**  *[[56:24](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=3384s)]*
 
 > <sup>[10](/bible/matthew/23#v10)</sup> Neither be ye called masters: for one is your Master, even Christ.
 
@@ -112,9 +112,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and he that shall humble himself shall be exalted: The person that humbles himself, then you'll be exalted, because people will see that you came humble to them. IUIC started with humble beginnings in the living room of the Bishop's house, which is a handful of people, in humility.
 
 
-*[[1:13:14](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=4394s)]* He's saying that we should have called him. Bro, if you would have called us, we would have saved you a whole lot of heartache. We would have saved you a whole lot of heartache and embarrassment. You should have done your research.
+*[[1:14:07](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=4447s)]* He's saying that we should have called him. Bro, if you would have called us, we would have saved you a whole lot of heartache. We would have saved you a whole lot of heartache and embarrassment. You should have done your research.
 
-**[2 Maccabees 4:13-15](/bible/2-maccabees/4#v13)**  *[[1:14:22](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=4462s)]*
+**[2 Maccabees 4:13-15](/bible/2-maccabees/4#v13)**  *[[1:15:05](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=4505s)]*
 
 > <sup>[13](/bible/2-maccabees/4#v13)</sup> Now such was the height of Greek fashions, and increase of heathenish manners, through the exceeding profaneness of Jason, that ungodly wretch, and no high priest;
 
@@ -149,9 +149,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - but liking the glory of the Grecians best of all: You want the glory of what Esau has. So when you came into this Israelite thing, you look for somebody that can make you money, that can make you famous. That's why you came out with a clothing line. That's why you came out with an entertainment company. How about learning the bible first? If you were to learn the bible first, nobody will be talking about you now. That's what you like best of all. That's what's going on in your mind, and it's being revealed.
 
 
-*[[1:32:16](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=5536s)]* Every time you open your mouth you show that you don't care nothing about these people. You care nothing about the nation of Israel. That's why you came out with a brand called Kingdom Over Everything. The kingdom of God is the 12 tribes of Israel ruling. You're clueless to what it takes to set up the kingdom of God.
+*[[1:32:17](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=5537s)]* Every time you open your mouth you show that you don't care nothing about these people. You care nothing about the nation of Israel. That's why you came out with a brand called Kingdom Over Everything. The kingdom of God is the 12 tribes of Israel ruling. You're clueless to what it takes to set up the kingdom of God.
 
-**[Acts 14:19-22](/bible/acts/14#v19)**  *[[1:33:23](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=5603s)]*
+**[Acts 14:19-22](/bible/acts/14#v19)**  *[[1:33:30](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=5610s)]*
 
 > <sup>[19](/bible/acts/14#v19)</sup> And there came thither certain Jews from Antioch and Iconium, who persuaded the people, and, having stoned Paul, drew him out of the city, supposing he had been dead.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 *[[1:42:54](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6174s)]* You notice when he talk, he don't pull no scriptures. He just runs his mouth, and he's in his emotion, and he's in his feelings.
 
-**[Exodus 23:7](/bible/exodus/23#v7)**  *[[1:42:54](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6174s)]*
+**[Exodus 23:7](/bible/exodus/23#v7)**  *[[1:43:32](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6212s)]*
 
 > <sup>[7](/bible/exodus/23#v7)</sup> Keep thee far from a false matter; and the innocent and righteous slay thou not: for I will not justify the wicked.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - for I will not justify the wicked: God is not going to justify you. He's not going to magnify your lying mic.
 
 
-**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:44:45](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6285s)]*
+**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:45:49](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6349s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and good evil: You saying the good that we're doing in the community is evil. Something is wrong with you, bro. Something is wrong with you. And I'm hoping that you just made a mistake and you could catch yourself, but it's looking real bad.
 
 
-**[Sirach 9:4](/bible/sirach/9#v4)**  *[[1:48:54](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6534s)]*
+**[Sirach 9:4](/bible/sirach/9#v4)**  *[[1:49:35](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6575s)]*
 
 > <sup>[4](/bible/sirach/9#v4)</sup> Use not much the company of a woman that is a singer, lest thou be taken with her attempts.
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - lest thou be taken with her attempts: That's why the bible warns, keep not much the company of a woman that is a singer.
 
 
-**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[1:54:42](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6882s)]*
+**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[1:54:56](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=6896s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and shall destroy with the brightness of his coming: The kingdom is Christ coming and delivering the Israelites. The brightness is the truth coming out, proper understanding coming out.
 
 
-**[Isaiah 5:20-25](/bible/isaiah/5#v20)**  *[[1:58:40](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=7120s)]*
+**[Isaiah 5:20-25](/bible/isaiah/5#v20)**  *[[1:58:50](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=7130s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 
@@ -269,9 +269,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Therefore is the anger of the Lord kindled against his people: God is angry against you. Against his people. Why? If we let that Brandon sleepy Joe Jackson speak, it will bring anger on us as a nation. If we replace our voice with his mic, anger will come on the nation.
 
 
-*[[2:12:19](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=7939s)]* **Acquiescence** — That's why there'll be no coming together. We don't come together with hypocrites. It's called acquiescence. Y'all gonna learn a word today. It says, the reluctant acceptance of something without protest. Their silence is their approval of what's taking place, and all we got to do is just sit back and wait till the Lord allows things to manifest. When it was lies against us, they was vocal. Everybody got something to say.
+*[[2:12:55](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=7975s)]* **Acquiescence** — That's why there'll be no coming together. We don't come together with hypocrites. It's called acquiescence. Y'all gonna learn a word today. It says, the reluctant acceptance of something without protest. Their silence is their approval of what's taking place, and all we got to do is just sit back and wait till the Lord allows things to manifest. When it was lies against us, they was vocal. Everybody got something to say.
 
-**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[2:16:59](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8219s)]*
+**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[2:17:37](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8257s)]*
 
 > <sup>[21](/bible/proverbs/11#v21)</sup> Though hand join in hand, the wicked shall not be unpunished: but the seed of the righteous shall be delivered.
 
@@ -282,7 +282,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - but the seed of the righteous shall be delivered: The seed of the men that's keeping the commandments. They'll be delivered. So as long as y'all keeping the commandments, don't worry about these people that join hands with the wicked.
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[2:19:03](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8343s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[2:19:29](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8369s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -293,9 +293,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - rightly dividing the word of truth: You don't know how to rightly divide the word of truth. You have no idea how to divide the word of truth.
 
 
-*[[2:20:43](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8443s)]* And this is for all of you online: don't step into something you don't understand. Don't just follow people blindly. Don't be a man pleaser. The people who you tune into, they should have earned your time. They should have earned your attention. They should have been doing things to change your life for the good of God.
+*[[2:21:22](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8482s)]* And this is for all of you online: don't step into something you don't understand. Don't just follow people blindly. Don't be a man pleaser. The people who you tune into, they should have earned your time. They should have earned your attention. They should have been doing things to change your life for the good of God.
 
-**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[2:21:36](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8496s)]*
+**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[2:21:54](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=8514s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -320,7 +320,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - from generation to generation: You're gonna go down in history with this.
 
 
-**[John 16:1-3](/bible/john/16#v1)**  *[[2:31:17](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9077s)]*
+**[John 16:1-3](/bible/john/16#v1)**  *[[2:31:23](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9083s)]*
 
 > <sup>[1](/bible/john/16#v1)</sup> These things have I spoken unto you, that ye should not be offended.
 
@@ -339,9 +339,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - nor me: And you don't know Christ. Same thing with Brandon sleepy Jackson: you came into this, you did not learn about God, and you did not learn about Christ.
 
 
-*[[2:33:43](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9223s)]* We ain't listening to none of you clowns. We're not coming together with nobody. We're going to cordially respect the other Israelite camps, even those of you that hate us, even though you have shown that you hate us. You align yourself with evil, and you're quiet when evil comes out.
+*[[2:34:17](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9257s)]* We ain't listening to none of you clowns. We're not coming together with nobody. We're going to cordially respect the other Israelite camps, even those of you that hate us, even though you have shown that you hate us. You align yourself with evil, and you're quiet when evil comes out.
 
-**[2 Timothy 2:16-18](/bible/2-timothy/2#v16)**  *[[2:34:50](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9290s)]*
+**[2 Timothy 2:16-18](/bible/2-timothy/2#v16)**  *[[2:34:51](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9291s)]*
 
 > <sup>[16](/bible/2-timothy/2#v16)</sup> But shun profane and vain babblings: for they will increase unto more ungodliness.
 
@@ -370,7 +370,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and overthrow the faith of some: That's for you people, let's all just come together, I listen to everybody. That's what Satan wants. Your faith will be overthrown, because you in that same spirit there, where you entertain everything, and you think everybody's good because they got a bible in their hand. Only an idiot would think that way.
 
 
-**[Sirach 33:7-13](/bible/sirach/33#v7)**  *[[2:39:48](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9588s)]*
+**[Sirach 33:7-13](/bible/sirach/33#v7)**  *[[2:40:07](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=9607s)]*
 
 > <sup>[7](/bible/sirach/33#v7)</sup> Why doth one day excel another, when as all the light of every day in the year is of the sun?
 
@@ -425,7 +425,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - to render to them as liketh him best: This is scary to me. When this class goes off, I'm going to get on my knees and I'm going to thank the Lord, and I'm going to beg him, like King David said. This is scary, to know that you could be born and before you come here, it's just like Esau and Jacob. Esau was cursed in the womb. And you think that that only happens to Esau? Happens to people in the Israelite community. That's scary for you to be born and realize that you're on the losing side. You're a nobody.
 
 
-**[Psalms 51:11](/bible/psalms/51#v11)**  *[[2:59:46](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=10786s)]*
+**[Psalms 51:11](/bible/psalms/51#v11)**  *[[3:00:04](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=10804s)]*
 
 > <sup>[11](/bible/psalms/51#v11)</sup> Cast me not away from thy presence; and take not thy holy spirit from me.
 
@@ -434,9 +434,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and take not thy holy spirit from me: Don't take your spirit away from me. Please don't take this spirit off me. That's why you see some coming the truth, they say, yeah, I was with them, and now you're a nobody and you're a loser, because God took his holy spirit off of you.
 
 
-*[[3:00:39](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=10839s)]* After what we just read, you should be waking up and begging God, please don't take me out this truth, don't let me be a loser before the whole world. That should be your number one prayer: don't take the spirit off me, don't pull me out this truth and put me around losers.
+*[[3:01:25](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=10885s)]* After what we just read, you should be waking up and begging God, please don't take me out this truth, don't let me be a loser before the whole world. That should be your number one prayer: don't take the spirit off me, don't pull me out this truth and put me around losers.
 
-**[2 Corinthians 6:14-15](/bible/2-corinthians/6#v14)**  *[[3:08:58](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=11338s)]*
+**[2 Corinthians 6:14-15](/bible/2-corinthians/6#v14)**  *[[3:09:37](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=11377s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
@@ -451,7 +451,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And what concord hath Christ with Belial: Me and you have no agreement. So I'm not moving in your circle. I'm not coming together with people whose spirit is as children of Belial.
 
 
-**[Acts 13:43-44](/bible/acts/13#v43)**  *[[3:45:11](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=13511s)]*
+**[Acts 13:43-44](/bible/acts/13#v43)**  *[[3:45:58](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=13558s)]*
 
 > <sup>[43](/bible/acts/13#v43)</sup> Now when the congregation was broken up, many of the Jews and religious proselytes followed Paul and Barnabas: who, speaking to them, persuaded them to continue in the grace of God.
 
@@ -466,7 +466,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And the next sabbath day came almost the whole city together to hear the word of God: So you don't never read in the bible that the Israelites were staying home because of the conditions of the heathen. They did whatever they had to do to hear the word of God. They have no internet back then. People got on boats to come and see Christ, and to move on the boats you had to pay a toll. It was not free. It said the entire city: men, women and children. That's not what the Sabbath was about. If your ox falls in a ditch on the Sabbath, are you gonna leave it there to die?
 
 
-**[Romans 9:15-16](/bible/romans/9#v15)**  *[[3:58:56](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=14336s)]*
+**[Romans 9:15-16](/bible/romans/9#v15)**  *[[3:58:59](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=14339s)]*
 
 > <sup>[15](/bible/romans/9#v15)</sup> For he saith to Moses, I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion.
 
@@ -494,7 +494,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## In Closing
 
-*[[4:01:41](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=14501s)]* So I took a lot of questions. I got to let y'all go. Most High in Christ bless, and shalom.
+*[[4:02:00](https://www.youtube.com/watch?v=gRjLcZfWNOY&t=14520s)]* So I took a lot of questions. I got to let y'all go. Most High in Christ bless, and shalom.
 
 ---
 

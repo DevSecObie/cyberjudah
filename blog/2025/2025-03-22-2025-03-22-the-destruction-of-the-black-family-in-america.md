@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "media", "
 
 ## Introduction
 
-*[[7:03](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=423s)]* Shalom, brothers. Shalom, sisters online. Happy Sabbath to all of you. The destruction of the black family in America. So, a couple of months ago, I come up with that idea with the title of this class. A couple of months back, Bishop Yawasap, if I'm not mistaken, I think he had a three part or four parts of the absent of the black father in the house. So since next week we are about to celebrate Passover, I said, you know what, let's talk about the black family. So, we're going to talk about how America destroyed the black family, what they use, and how we in IUIC, what we doing to rebuild the black family one at a time. We already know when we expected some of our people going to turn against us, which is already start. You watching YouTube, a lot of our people standing against us. The enemy is mad. All praise to Most High. Now the prophet is rising up to waking up the people. And they do not like that. They want to challenge everything we said. We are not the real Jews. Listen, I'm going to repeat that again. We don't have to prove to you we are the real Jews. You have to prove to us we're not. We know we are. And the only way you can prove we're not, you have to get rid of the Bible. We know who we are. And guess what? We ain't going to apologize to nobody.
+*[[7:07](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=427s)]* Shalom, brothers. Shalom, sisters online. Happy Sabbath to all of you. The destruction of the black family in America. So, a couple of months ago, I come up with that idea with the title of this class. A couple of months back, Bishop Yawasap, if I'm not mistaken, I think he had a three part or four parts of the absent of the black father in the house. So since next week we are about to celebrate Passover, I said, you know what, let's talk about the black family. So, we're going to talk about how America destroyed the black family, what they use, and how we in IUIC, what we doing to rebuild the black family one at a time. We already know when we expected some of our people going to turn against us, which is already start. You watching YouTube, a lot of our people standing against us. The enemy is mad. All praise to Most High. Now the prophet is rising up to waking up the people. And they do not like that. They want to challenge everything we said. We are not the real Jews. Listen, I'm going to repeat that again. We don't have to prove to you we are the real Jews. You have to prove to us we're not. We know we are. And the only way you can prove we're not, you have to get rid of the Bible. We know who we are. And guess what? We ain't going to apologize to nobody.
 
 ## Scriptures Opened
 
-**[Amos 3:1-2](/bible/amos/3#v1)**  *[[9:57](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=597s)]*
+**[Amos 3:1-2](/bible/amos/3#v1)**  *[[10:06](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=606s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 
@@ -36,14 +36,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "media", "
 - therefore I will punish you for all your iniquities: Because of that, he's going to punish us for our sin. Because we the only one God give his laws to. According to Romans chapter 3, we are the only one God give his laws to. We are under the punishment of God. Because we break his laws. Guess what? I know the enemy is watching now. You got Negroes online who saying slavery never happened. It's a myth. They just make that up. That's how bad it is. That's how bad it get. It's going to get worse.
 
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[13:17](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=797s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[14:26](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=866s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
 - I will make him an help meet for him: So, you know what God did? God put Adam to sleep. He take a rib. He created the woman and he brought the woman to Adam. That's how marriage start. That was the first marriage, right?
 
 
-**[Genesis 2:21-24](/bible/genesis/2#v21)**  *[[14:32](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=872s)]*
+**[Genesis 2:21-24](/bible/genesis/2#v21)**  *[[14:26](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=866s)]*
 
 > <sup>[21](/bible/genesis/2#v21)</sup> And the Lord God caused a deep sleep to fall upon Adam, and he slept: and he took one of his ribs, and closed up the flesh instead thereof;
 >
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "media", "
 - and they shall be one flesh: They become one flesh. Their first marriage.
 
 
-**[Genesis 4:1-2](/bible/genesis/4#v1)**  *[[16:16](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=976s)]*
+**[Genesis 4:1-2](/bible/genesis/4#v1)**  *[[16:22](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=982s)]*
 
 > <sup>[1](/bible/genesis/4#v1)</sup> And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the Lord.
 
@@ -75,21 +75,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "media", "
 - And she again bare his brother Abel: So they got married. They bear children. Two men cannot bear no children. I don't give a damn what America said. I don't care what the black woman said. I don't care what the devil white man said. Two men cannot have children. You talking about families. Understand something, brothers. There can never be a nation without families. Because some of you have the mindset you're going to walk into the kingdom without the black woman. That's not going to happen. We going to live together. Whether you like it or not, you either going to do what the Bible said or you can die here. That's the only choice you got.
 
 
-*[[17:58](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1078s)]* **In The News: The first video: "For 30 years, America's interstates were deliberately designed to destroy black neighborhoods."** — And let me tell you something. This is still happen today. Oh, we going to talk about your boy Donald Trump. Listen, Donald Trump is one of the most racist president. Don't sleep on this devil. He's a demon.
+*[[18:37](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1117s)]* **In The News: The first video: "For 30 years, America's interstates were deliberately designed to destroy black neighborhoods."** — And let me tell you something. This is still happen today. Oh, we going to talk about your boy Donald Trump. Listen, Donald Trump is one of the most racist president. Don't sleep on this devil. He's a demon.
 
-*[[19:07](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1147s)]* **In The News: The video: "Federal planners called highways the best tool for clearing slums and black neighborhoods. In Detroit alone, 87% of demolished homes for I-75 belong to black families. In Birmingham, I-59/20 was intentionally built as a concrete wall to separate black neighborhoods from downtown."** — Keep underestimate the white man. Because you don't understand regeneration. That's why you think this man can change. No. Oh, you think he was the devil back then, now he come back, oh, now he's good. You crazy. Their spirit don't change. That's what you don't get. The white men don't change. The white man will never change. It's us who don't know that. Now they got this thing on YouTube, Facebook. It's like a campaign with black woman telling the other black woman, hey, come on the other side. Do not marry the black man. Come marry the white man. Hey sister, let me tell you something. Don't come in think we're going to take care of you white little kids. That's not going to happen. Take your kids. Go over there.
+*[[19:23](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1163s)]* **In The News: The video: "Federal planners called highways the best tool for clearing slums and black neighborhoods. In Detroit alone, 87% of demolished homes for I-75 belong to black families. In Birmingham, I-59/20 was intentionally built as a concrete wall to separate black neighborhoods from downtown."** — Keep underestimate the white man. Because you don't understand regeneration. That's why you think this man can change. No. Oh, you think he was the devil back then, now he come back, oh, now he's good. You crazy. Their spirit don't change. That's what you don't get. The white men don't change. The white man will never change. It's us who don't know that. Now they got this thing on YouTube, Facebook. It's like a campaign with black woman telling the other black woman, hey, come on the other side. Do not marry the black man. Come marry the white man. Hey sister, let me tell you something. Don't come in think we're going to take care of you white little kids. That's not going to happen. Take your kids. Go over there.
 
-*[[21:50](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1310s)]* **In The News: The video: "Nashville's officials routed I-40 through the heart of the largest black community, destroying hundreds of homes despite 14 alternative routes."** — You see that they have other places where they can build it. They said, "Nope, we're going to destroy the black community. That's what we're going to do."
+*[[21:57](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1317s)]* **In The News: The video: "Nashville's officials routed I-40 through the heart of the largest black community, destroying hundreds of homes despite 14 alternative routes."** — You see that they have other places where they can build it. They said, "Nope, we're going to destroy the black community. That's what we're going to do."
 
 *[[22:00](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1320s)]* **In The News: The video: "In St. Paul, I-94 demolished 700 black-owned homes in Rondo, destroying Minnesota's largest black community."** — So, you think all this is a coincidence? No, is intentional.
 
-*[[22:51](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1371s)]* **In The News: The video: "The wealth stolen through highway construction is estimated at over 1 trillion in today's dollars."** — That's the man you think can change.
+*[[23:07](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1387s)]* **In The News: The video: "The wealth stolen through highway construction is estimated at over 1 trillion in today's dollars."** — That's the man you think can change.
 
 *[[26:29](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1589s)]* **In The News: The second video, on how America destroyed the black family: "There has never been a time in American history where America was facing a crisis and black people were among the first to benefit."** — I want you guys to hear what he just said. This man cannot change.
 
 *[[27:30](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1650s)]* **In The News: The video: "Those uncivilized mutts offered money to the family if the father would leave them and stay away."** — They offer money to the family if the father will stay away. You cut the head, the body will fall. The family start with the man. The family start with the man. The man is the head. There's a reason why God created Adam first, not Eve. The family start with the black man.
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[28:36](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1716s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[29:08](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1748s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "marriage-family", "media", "
 
 <div class="reading">
 
-Reading from An article about the crime rate  *[[32:32](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1952s)]*
+Reading from An article about the crime rate  *[[33:19](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=1999s)]*
 
 > Black men are incarcerated at significantly higher rates than white men with black men being in prison at roughly 5.5 times the rate of white men. This disparity highlights systemic issues within the criminal justice system with factors like the school-to-prison pipeline and unequal policing contributing to these high rates. Disparities in incarceration rates: significant racial disparity. Black Americans are incarcerated in state prisons at nearly five times the rate of white Americans. One in five black men born in 2001 is likely to be in prison at some point in their lifetime. Black men are in prison at 5.5 times the rate of white men. Black people make up nearly 40% of the incarcerated population but only approximately 13% of the general population of the US.
 
@@ -109,11 +109,11 @@ Reading from An article about the crime rate  *[[32:32](https://www.youtube.com/
 </div>
 
 
-*[[36:44](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=2204s)]* One of the main thing Donald Trump won when he was running for president, what did he say? I'm going to stop every war. Guess who give him the okay to kill him again? Donald Trump. Children, woman, murder, everybody. Shh. Don't say nothing. They white. They can kill whoever they want. I'm telling you, stop playing with this man. This man is not going to change. He will never change.
+*[[36:46](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=2206s)]* One of the main thing Donald Trump won when he was running for president, what did he say? I'm going to stop every war. Guess who give him the okay to kill him again? Donald Trump. Children, woman, murder, everybody. Shh. Don't say nothing. They white. They can kill whoever they want. I'm telling you, stop playing with this man. This man is not going to change. He will never change.
 
-*[[37:43](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=2263s)]* Number one, write this down. Breakdown of the black family: mass incarceration of black fathers. The war on drugs, the so-called war on drugs, and tough sentencing laws have removed fathers from the homes.
+*[[37:41](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=2261s)]* Number one, write this down. Breakdown of the black family: mass incarceration of black fathers. The war on drugs, the so-called war on drugs, and tough sentencing laws have removed fathers from the homes.
 
-**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[37:43](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=2263s)]*
+**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[38:33](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=2313s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
@@ -160,17 +160,17 @@ Reading from An article about the crime rate  *[[32:32](https://www.youtube.com/
 - as a wild bull in a net: Most High God compare our children to a wild bull in a net. Destructive. Our people got something called snitches get stitches. That's the most stupid thing I ever heard. This little negro is destroying the black family one at a time. That's how evil we are as a people. So, how many of you want to stand in front of him? Hell no. That's what God compare children to. You see how he bust the tire? That's our sons and daughters. God is telling you is the same thing with our son in the street. When you see them coming, run. We no longer running from the white men, brothers and sisters. Now we running from our own. Be honest. Those are the thing that we don't want to talk about in the black family, in the black community. You want to protect your little son, your little daughters from the negro there.
 
 
-*[[54:10](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3250s)]* Number two, welfare policies and father absence.
+*[[54:25](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3265s)]* Number two, welfare policies and father absence.
 
 *[[55:36](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3336s)]* **In The News: A sister in a short video: "78% of black husbands were in their homes married to the mother of their children when they started the social engineering of the welfare state."** — I don't want you guys to skip that. 78% of our black father was in the household. When the welfare system introduced, 78% of us was married with our families, working. The men was in the household.
 
-*[[56:37](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3397s)]* **In The News: The sister: "Fast forward 50 years. 78% of black children are being raised in single-headed households. This is destruction personified."** — Some of you think it's a coincidence. Some of you, you continue to estimate this man. God created this man. And God said his spirit is not right in him. The black man said, "I'm going to get me a blondie. I'm going to get me a Barbie doll. I can change her." May the force be with you, black man. The black woman said, "If I give him a couple of babies, I can change him." May the force be with you, black woman. But the God we serve knowing that this man cannot change.
+*[[55:55](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3355s)]* **In The News: The sister: "Fast forward 50 years. 78% of black children are being raised in single-headed households. This is destruction personified."** — Some of you think it's a coincidence. Some of you, you continue to estimate this man. God created this man. And God said his spirit is not right in him. The black man said, "I'm going to get me a blondie. I'm going to get me a Barbie doll. I can change her." May the force be with you, black man. The black woman said, "If I give him a couple of babies, I can change him." May the force be with you, black woman. But the God we serve knowing that this man cannot change.
 
-*[[57:46](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3466s)]* **In The News: The sister, played again: "78% of black children are being raised in single-headed households."** — It was planned, brothers. It was planned. 50 years later, 78% now of children, there's no father in the household. Do you guys understand the white men declare war on the black family? 2025, Donald Trump still doing it.
+*[[58:30](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3510s)]* **In The News: The sister, played again: "78% of black children are being raised in single-headed households."** — It was planned, brothers. It was planned. 50 years later, 78% now of children, there's no father in the household. Do you guys understand the white men declare war on the black family? 2025, Donald Trump still doing it.
 
-*[[58:57](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3537s)]* We at number two, right? The welfare policy and father's absence. Government policies discourage two parent household, making it harder for families to stay together. Food stamps start 1964. Section 8 start in 1974. Now America was built on our blood and sweat. That's how America built.
+*[[1:00:04](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3604s)]* We at number two, right? The welfare policy and father's absence. Government policies discourage two parent household, making it harder for families to stay together. Food stamps start 1964. Section 8 start in 1974. Now America was built on our blood and sweat. That's how America built.
 
-**[Habakkuk 2:12](/bible/habakkuk/2#v12)**  *[[1:00:13](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3613s)]*
+**[Habakkuk 2:12](/bible/habakkuk/2#v12)**  *[[1:01:00](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=3660s)]*
 
 > <sup>[12](/bible/habakkuk/2#v12)</sup> Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!
 
@@ -181,7 +181,7 @@ Reading from An article about the crime rate  *[[32:32](https://www.youtube.com/
 - and stablisheth a city by iniquity: Establish America by sin, by killing, by murdering, by raping. America got a very, very dark history. Nobody want to talk about it. It was a long time ago, brother. Don't talk about it. The last time I look, America still talking about September 11. But when it come to us, don't talk about that. It was a long time ago, my brother. You got to forgive, brother.
 
 
-**[Isaiah 10:1-2](/bible/isaiah/10#v1)**  *[[1:07:01](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4021s)]*
+**[Isaiah 10:1-2](/bible/isaiah/10#v1)**  *[[1:07:04](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4024s)]*
 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
@@ -198,33 +198,33 @@ Reading from An article about the crime rate  *[[32:32](https://www.youtube.com/
 - that widows may be their prey, and that they may rob the fatherless: Who cause all these children to be fatherless? He's a white man. Then Donald Trump just said section 8 was not created for you to be in section 8 welfare forever. It was created to put you back on your foot two years. That's the biggest lie. It was created, Donald Trump, to destroy the black family. It was created, Donald Trump, to make our children fatherless. He was created for us to turn against each other. Is that what we seen today? The so-called war of the sexes. Donald Trump, you have succeeded. America, you have succeeded. I got really bad news for you though. There is a God in Israel. God sent his prophets to turn back everything you put in place. One day our children's not going to be no fatherless no more. You destroy it. We the Israelite, we're going to rebuild it back. God is rebuild it back.
 
 
-*[[1:12:51](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4371s)]* Number three, economic struggle. Limited jobs opportunity force many black men into survival mode rather than being fully present for the black family.
+*[[1:13:33](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4413s)]* Number three, economic struggle. Limited jobs opportunity force many black men into survival mode rather than being fully present for the black family.
 
 *[[1:13:56](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4436s)]* **In The News: A sister in the next video: "You don't see a lot of black women sitting in the audience either engaged or married even though we are the most enrolled."** — She's talking about how the black woman is the most educated. Even though you guys are the most enrolled in college, but you're not the most enrolled when it come to marriage. That's what she's saying.
 
-*[[1:14:59](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4499s)]* **In The News: The sister: "One in four of us are married."** — One in four. Keep that in mind. That's big.
+*[[1:15:05](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4505s)]* **In The News: The sister: "One in four of us are married."** — One in four. Keep that in mind. That's big.
 
-*[[1:16:22](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4582s)]* I'm about to attack marriage again. You cannot build a black family without marriage. I'm going to show you how low we fall. It's worse than you thought. You know why you don't think it's worse? Because you don't get out there. It's worse. It's actually worse.
+*[[1:16:51](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4611s)]* I'm about to attack marriage again. You cannot build a black family without marriage. I'm going to show you how low we fall. It's worse than you thought. You know why you don't think it's worse? Because you don't get out there. It's worse. It's actually worse.
 
-*[[1:18:09](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4689s)]* **In The News: A sister citing the National Institute of Health: "Marriage was common among black families in the early 20th century."** — She said slavery did not destroy families. Because even in slavery, we were still getting married. We were still having children. That's what she's saying. She's going to compare to you back then with today.
+*[[1:18:22](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4702s)]* **In The News: A sister citing the National Institute of Health: "Marriage was common among black families in the early 20th century."** — She said slavery did not destroy families. Because even in slavery, we were still getting married. We were still having children. That's what she's saying. She's going to compare to you back then with today.
 
-*[[1:22:25](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4945s)]* **In The News: A man on the five biggest challenges black people have for the next 100 years: "The number one challenge is the existential crisis of the black family."** — He said our number one challenge we're going to have for the next 100 years. Oh hell no. I can't even take five more years of this crap. In other words, he's saying that's going to be our biggest challenge. Not for us Israelite. We cannot have that in the midst of us. It's about families. Marriage, bear children, build families. Young blood, understand, everything the white men did to us, we're going to reverse it. You cannot reverse it if you not ready to be an example. You cannot talk about black family, marriage, while you beating on your wife. It doesn't work like that. A leader do not hit woman. A leader do not beat on his wife. That's not a real leader. A leader have to be able to control his emotion. A leader have to have discipline. You say what you got to say, walk away. In IUIC we building men. We're not building boys. Men don't let a woman play their emotion. Little boys let that happen.
+*[[1:22:16](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=4936s)]* **In The News: A man on the five biggest challenges black people have for the next 100 years: "The number one challenge is the existential crisis of the black family."** — He said our number one challenge we're going to have for the next 100 years. Oh hell no. I can't even take five more years of this crap. In other words, he's saying that's going to be our biggest challenge. Not for us Israelite. We cannot have that in the midst of us. It's about families. Marriage, bear children, build families. Young blood, understand, everything the white men did to us, we're going to reverse it. You cannot reverse it if you not ready to be an example. You cannot talk about black family, marriage, while you beating on your wife. It doesn't work like that. A leader do not hit woman. A leader do not beat on his wife. That's not a real leader. A leader have to be able to control his emotion. A leader have to have discipline. You say what you got to say, walk away. In IUIC we building men. We're not building boys. Men don't let a woman play their emotion. Little boys let that happen.
 
-*[[1:26:25](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5185s)]* **In The News: The man: "Marriage in our culture is down to 34%. When we were growing up, it was 85%."** — And guess what? It's only going to get worse. It's not getting better. You know what that's saying? The white men have succeeded. The devil have succeeded destroying the black family. That's what that mean.
+*[[1:26:48](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5208s)]* **In The News: The man: "Marriage in our culture is down to 34%. When we were growing up, it was 85%."** — And guess what? It's only going to get worse. It's not getting better. You know what that's saying? The white men have succeeded. The devil have succeeded destroying the black family. That's what that mean.
 
-*[[1:27:35](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5255s)]* **In The News: The man: "71% of our sisters are not married. 29% will never get married. 63% of our brothers are not married. 30% of them will never get married."** — That's some big numbers, man. That's crazy.
+*[[1:27:41](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5261s)]* **In The News: The man: "71% of our sisters are not married. 29% will never get married. 63% of our brothers are not married. 30% of them will never get married."** — That's some big numbers, man. That's crazy.
 
-*[[1:28:30](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5310s)]* **In The News: The man: "There is no culture in the history of humankind that has risen to maximize their full human potential without family at the center of their culture."** — This is for your leaders. This is for your men. He's telling you there is no culture. In other words, I'm going to put it plain. You cannot build a nation without putting the black family in the center first. That's what he's saying. It's impossible. So if we, the prophets, as men of God, as leaders, when we build the nation, it start by we building the black family. That's how it start.
+*[[1:28:20](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5300s)]* **In The News: The man: "There is no culture in the history of humankind that has risen to maximize their full human potential without family at the center of their culture."** — This is for your leaders. This is for your men. He's telling you there is no culture. In other words, I'm going to put it plain. You cannot build a nation without putting the black family in the center first. That's what he's saying. It's impossible. So if we, the prophets, as men of God, as leaders, when we build the nation, it start by we building the black family. That's how it start.
 
-*[[1:29:30](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5370s)]* **In The News: The man: "This phenomenon of the existential crisis of our family only exists among African-American black people."** — Only exists in the Israelite. That's what he's saying. Brothers, we have a big fight. You have no idea the type of fight we got ahead of us. This is spiritual warfare. I always said we are at war for the soul of our people. This is war. And guess what, brothers? We going to win the war.
+*[[1:29:54](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5394s)]* **In The News: The man: "This phenomenon of the existential crisis of our family only exists among African-American black people."** — Only exists in the Israelite. That's what he's saying. Brothers, we have a big fight. You have no idea the type of fight we got ahead of us. This is spiritual warfare. I always said we are at war for the soul of our people. This is war. And guess what, brothers? We going to win the war.
 
-*[[1:31:34](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5494s)]* **In The News: The man: "What's the marriage rate in the East Indian culture? 94%. Two are working."** — You notice what he said? Two are working. See the other nation, they understand the fight. They understand the war. It's us who don't understand. We look at Donald Trump. But guess what? The white conservative woman understand, if I ever want power, I have to put the white men in power. We don't understand that. The East India understand that. That's why they have 94% marriage between them. You know what that's saying? They not married to that nations.
+*[[1:31:30](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5490s)]* **In The News: The man: "What's the marriage rate in the East Indian culture? 94%. Two are working."** — You notice what he said? Two are working. See the other nation, they understand the fight. They understand the war. It's us who don't understand. We look at Donald Trump. But guess what? The white conservative woman understand, if I ever want power, I have to put the white men in power. We don't understand that. The East India understand that. That's why they have 94% marriage between them. You know what that's saying? They not married to that nations.
 
-*[[1:33:42](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5622s)]* **In The News: The man: "Our marriage rate will be in the low teens in the next 20 years."** — You know what that's saying? You're going to see marriage only between the Israelite. I'm talking about the repented Israelite. Again, what I just shown you, the white men succeeded. America succeeded in destroying the black family. Now it's up to us, brothers, to change it. And guess what? We will change it one at a time.
+*[[1:34:15](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5655s)]* **In The News: The man: "Our marriage rate will be in the low teens in the next 20 years."** — You know what that's saying? You're going to see marriage only between the Israelite. I'm talking about the repented Israelite. Again, what I just shown you, the white men succeeded. America succeeded in destroying the black family. Now it's up to us, brothers, to change it. And guess what? We will change it one at a time.
 
 <div class="reading">
 
-Reading from An article: Most educated woman in America  *[[1:36:03](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5763s)]*
+Reading from An article: Most educated woman in America  *[[1:36:07](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5767s)]*
 
 > Black woman are the most educated demographic group in the United States, earning degrees at a higher rate than other women and men, including white women. Higher education attainment: Black women are earning degrees at a higher rate than other groups, including white women and black men. Black women earn a significant portion of bachelor's degrees, master degrees, and doctoral degrees, surpassing the representation in the overall population. Black women earn 64.1% of bachelor degrees.
 
@@ -244,7 +244,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 
 *[[1:38:01](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5881s)]* Let's talk about economy empowerment and entrepreneurship, like owning businesses, creating financial independent, creating generational wealth.
 
-**[Genesis 47:3](/bible/genesis/47#v3)**  *[[1:39:07](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5947s)]*
+**[Genesis 47:3](/bible/genesis/47#v3)**  *[[1:39:42](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=5982s)]*
 
 > <sup>[3](/bible/genesis/47#v3)</sup> And Pharaoh said unto his brethren, What is your occupation? And they said unto Pharaoh, Thy servants are shepherds, both we, and also our fathers.
 
@@ -253,30 +253,30 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - Thy servants are shepherds: Anybody know what is a shepherd? That's a shepherd. So our forefathers were shepherd. And they got their own businesses. There is nothing wrong with having your own business.
 
 
-**[Colossians 4:14](/bible/colossians/4#v14)**  *[[1:40:12](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6012s)]*
+**[Colossians 4:14](/bible/colossians/4#v14)**  *[[1:41:06](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6066s)]*
 
 > <sup>[14](/bible/colossians/4#v14)</sup> Luke, the beloved physician, and Demas, greet you.
 
 - Luke, the beloved physician: So Luke was a physician. Luke had a job.
 
 
-**[Acts 18:3](/bible/acts/18#v3)**  *[[1:41:28](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6088s)]*
+**[Acts 18:3](/bible/acts/18#v3)**  *[[1:41:35](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6095s)]*
 
 > <sup>[3](/bible/acts/18#v3)</sup> And because he was of the same craft, he abode with them, and wrought: for by their occupation they were tentmakers.
 
 - for by their occupation they were tentmakers: Occupation mean work. A job. They were tent makers. What does that say? Paul have a job. You cannot take care of a family without a job. You cannot say I want to get married, you don't have a job, you still at your mother basement. What the hell do you think going to happen when you and that woman marry, have sex? Children coming. What you going to do? Those are things that we prepare your brothers. I'm talking to your men. We big here in IUIC about our brother. Work, work, work. Don't be lazy. Work. Take care of your wife. Take care of your children. Work very important.
 
 
-**[Genesis 26:14](/bible/genesis/26#v14)**  *[[1:42:27](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6147s)]*
+**[Genesis 26:14](/bible/genesis/26#v14)**  *[[1:43:28](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6208s)]*
 
 > <sup>[14](/bible/genesis/26#v14)</sup> For he had possession of flocks, and possession of herds, and great store of servants: and the Philistines envied him.
 
 - and the Philistines envied him: So they envy our forefather Abraham because he was rich. He have a lot of substance. He got his own business.
 
 
-*[[1:43:44](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6224s)]* Let's talk about career development, access to job training. It don't happen overnight. He didn't destroy us overnight. It take time, right?
+*[[1:44:06](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6246s)]* Let's talk about career development, access to job training. It don't happen overnight. He didn't destroy us overnight. It take time, right?
 
-**[Ecclesiastes 9:10](/bible/ecclesiastes/9#v10)**  *[[1:44:55](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6295s)]*
+**[Ecclesiastes 9:10](/bible/ecclesiastes/9#v10)**  *[[1:45:48](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6348s)]*
 
 > <sup>[10](/bible/ecclesiastes/9#v10)</sup> Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.
 
@@ -285,7 +285,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - for there is no work, nor device, nor knowledge, nor wisdom, in the grave: In other words, brothers, whatever it is, whatever job you have, other than doing God work or work outside, guess what? Do it with all you might.
 
 
-**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[1:46:07](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6367s)]*
+**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[1:47:04](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6424s)]*
 
 > <sup>[28](/bible/ephesians/4#v28)</sup> Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth.
 
@@ -296,7 +296,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - that he may have to give to him that needeth: There's always going to be a brother or a sister in need, who need help. In other word, how you going to help him if you don't work? Remember Psalm 37:2. Any of you remember what that say? I've been young, than I'm old, I never see the righteous forsaken for bread. God is always going to send somebody to help the righteous. God is not going to let you go hungry. That's what he's saying. It's a man who got substance. A man that's work, have a job, that he can help.
 
 
-**[2 Thessalonians 3:10-11](/bible/2-thessalonians/3#v10)**  *[[1:49:15](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6555s)]*
+**[2 Thessalonians 3:10-11](/bible/2-thessalonians/3#v10)**  *[[1:50:02](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6602s)]*
 
 > <sup>[10](/bible/2-thessalonians/3#v10)</sup> For even when we were with you, this we commanded you, that if any would not work, neither should he eat.
 
@@ -309,9 +309,9 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - working not at all, but are busybodies: Busy bodies gossiping in everybody business. Some of you sisters, you could get a job, help your husband. You're supposed to fill his mind with the word of God. You let your kids go to public school and you put them in front of TV. What's the difference? The same damn thing.
 
 
-*[[1:53:44](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6824s)]* Fatherhood and mentorship. Black men must be present in the lives of young boys, offering guidance and discipline. Those are the young prophets of IUIC. All of our school got program called young prophets to help these young men. This is Officer Matias teaching the young man diesel mechanic. This is Officer JZ. He's also a mechanic, teaching the young mechanic. We have circle where we teach the young men scriptures. This is Officer Malachi also teaching the young men. Officer Timothy teaching the young men. Those are the things that we teach, to prepare the young men to take over the nation, because they are the future leaders. Brothers, what I just show on the screen, those are not easy. But as men, we must do it. If we don't do it, who will? They already destroy our families. Keep in mind, this nation spend billion of dollars to make sure we don't find out the truth, to make sure these black families never rebuild back. That's where you come in. They didn't count. There is a God. We are the sons of the living God. You are the daughters of the living God. The spirit of Most High God is back on the earth. Now we waking up and guess what? They mad. Our job is to rebuild it back, brothers.
+*[[1:54:04](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=6844s)]* Fatherhood and mentorship. Black men must be present in the lives of young boys, offering guidance and discipline. Those are the young prophets of IUIC. All of our school got program called young prophets to help these young men. This is Officer Matias teaching the young man diesel mechanic. This is Officer JZ. He's also a mechanic, teaching the young mechanic. We have circle where we teach the young men scriptures. This is Officer Malachi also teaching the young men. Officer Timothy teaching the young men. Those are the things that we teach, to prepare the young men to take over the nation, because they are the future leaders. Brothers, what I just show on the screen, those are not easy. But as men, we must do it. If we don't do it, who will? They already destroy our families. Keep in mind, this nation spend billion of dollars to make sure we don't find out the truth, to make sure these black families never rebuild back. That's where you come in. They didn't count. There is a God. We are the sons of the living God. You are the daughters of the living God. The spirit of Most High God is back on the earth. Now we waking up and guess what? They mad. Our job is to rebuild it back, brothers.
 
-**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[1:57:17](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7037s)]*
+**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[1:57:51](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7071s)]*
 
 > <sup>[11](/bible/1-corinthians/13#v11)</sup> When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things.
 
@@ -320,7 +320,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - but when I became a man, I put away childish things: Guess what, brothers? It's time to put away kids thing, childish things. Now you're a man. Now take responsibility of your household. Run your household. You the head of the household. Not your wife, not your children. Whatever you say in that house, that's what go. And some of you sisters, stop override your husband decision in the household. Most High God will judge you for that. That is why those kids is getting out of control, because when the men said, listen, this what we're going to do, you wait until you leave the house, you override it. You are not the man in the house. He's the man of the house. Whatever he said, that's what go. As long he's not abusing these kids, he's not abusing you. Eventually that kid is not going to respect the father. If you don't want him to correct that kid, why the hell you marry him in the first place then? And brothers, if she don't want you to correct her kids, do not marry her. If she's going to override when you put a decision in the house, do not marry her. You're not ready for marriage. There's a reason God say he's the head of the household. There must be some type of respect in that household. There must be some type of fear. Their kids have to fear somebody. That young man's going to grow up disrespecting. That young sister's going to grow up, go out there, get freaking pregnant. Stop doing that.
 
 
-**[Sirach 42:9](/bible/sirach/42#v9)**  *[[2:00:45](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7245s)]*
+**[Sirach 42:9](/bible/sirach/42#v9)**  *[[2:01:44](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7304s)]*
 
 > <sup>[9](/bible/sirach/42#v9)</sup> The father waketh for the daughter, when no man knoweth; and the care for her taketh away sleep: when she is young, lest she pass away the flower of her age; and being married, lest she should be hated:
 
@@ -329,7 +329,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - and the care for her taketh away sleep: Guess what? That father lose sleep, make sure that daughter stay a virgin. You guys understand that's his job. If I said, "Listen, do not let my daughter go outside," and you wait until I leave the house and you're going to go, "Oh, what's wrong with outside? Why can't she go outside?" Who the hell are you? I don't want my daughter to do no damn sleepover.
 
 
-**[Sirach 32:7-9](/bible/sirach/32#v7)**  *[[2:02:42](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7362s)]*
+**[Sirach 32:7-9](/bible/sirach/32#v7)**  *[[2:03:15](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7395s)]*
 
 > <sup>[7](/bible/sirach/32#v7)</sup> Speak, young man, if there be need of thee: and yet scarcely when thou art twice asked.
 
@@ -350,7 +350,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - and when ancient men are in place, use not many words: You hear what the Bible say? Use not many words.
 
 
-**[Titus 2:2-6](/bible/titus/2#v2)**  *[[2:06:44](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7604s)]*
+**[Titus 2:2-6](/bible/titus/2#v2)**  *[[2:06:53](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=7613s)]*
 
 > <sup>[2](/bible/titus/2#v2)</sup> That the aged men be sober, grave, temperate, sound in faith, in charity, in patience.
 
@@ -385,14 +385,14 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - Young men likewise exhort to be sober minded: Same thing with the young woman. That's why he say likewise. Not to get drunk. You brothers, especially you older brothers, you got to be an example to the young men. Some of you still smoking weed. How you going to tell the young men do not smoke? You think you can build a nation like that? That ain't going to work. That person got to go.
 
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[2:15:05](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8105s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[2:16:04](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8164s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
 - in our watching we have watched for a nation that could not save us: We watch for America to save us. A lot of us waiting for America to give us the green light. You think America is going to help you rebuild the black family after they destroy them? Hell no. That's not going to happen. Some of you every four years voting because you want America to help you build a black family. Because guess what? They the one to destroy, and they're still putting policies today in 2025 to continue destroy the black family. No, brothers. It's up to us to rebuild it. And we're going to do it with you or without you.
 
 
-**[Jeremiah 7:23](/bible/jeremiah/7#v23)**  *[[2:17:09](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8229s)]*
+**[Jeremiah 7:23](/bible/jeremiah/7#v23)**  *[[2:17:36](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8256s)]*
 
 > <sup>[23](/bible/jeremiah/7#v23)</sup> But this thing commanded I them, saying, Obey my voice, and I will be your God, and ye shall be my people: and walk ye in all the ways that I have commanded you, that it may be well unto you.
 
@@ -420,7 +420,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 - before the day of the Lord’s anger come upon you: The destruction of America. That's the Lord anger. God is going to bring judgment for what they did to his people. God said, before I did that, I want you guys to get yourself together. It's time, brothers.
 
 
-**[Zechariah 12:8-10](/bible/zechariah/12#v8)**  *[[2:22:05](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8525s)]*
+**[Zechariah 12:8-10](/bible/zechariah/12#v8)**  *[[2:22:47](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8567s)]*
 
 > <sup>[8](/bible/zechariah/12#v8)</sup> In that day shall the Lord defend the inhabitants of Jerusalem; and he that is feeble among them at that day shall be as David; and the house of David shall be as God, as the angel of the Lord before them.
 
@@ -445,7 +445,7 @@ Reading from An article: Most educated woman in America  *[[1:36:03](https://www
 
 ## In Closing
 
-*[[2:24:40](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8680s)]* Brothers and sisters, with that we say shalom. Happy Sabbath.
+*[[2:25:16](https://www.youtube.com/watch?v=oR6wQz1Rwpk&t=8716s)]* Brothers and sisters, with that we say shalom. Happy Sabbath.
 
 ---
 

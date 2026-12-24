@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 
 ## Introduction
 
-*[[12:34](https://www.youtube.com/watch?v=LGqsSz__IZM&t=754s)]* Shalom, shalom, shalom. Happy Sabbath, Israel. Happy Sabbath. Hey, you all, I hope you all had a great Passover. I know I did. Those of you brothers and sisters that made it out there in Orlando, those of you all that stayed back, I hope you all had a blessed Passover, and I hope you all did a lot of reflection when it come to your spirit, because the Passover is about getting rid of what? Leaven, right? That grudge, malice, all of that you got inside of your heart: that's the Passover. I hope you will examine your spirit.
+*[[13:15](https://www.youtube.com/watch?v=LGqsSz__IZM&t=795s)]* Shalom, shalom, shalom. Happy Sabbath, Israel. Happy Sabbath. Hey, you all, I hope you all had a great Passover. I know I did. Those of you brothers and sisters that made it out there in Orlando, those of you all that stayed back, I hope you all had a blessed Passover, and I hope you all did a lot of reflection when it come to your spirit, because the Passover is about getting rid of what? Leaven, right? That grudge, malice, all of that you got inside of your heart: that's the Passover. I hope you will examine your spirit.
 
 ## Scriptures Opened
 
-*[[15:52](https://www.youtube.com/watch?v=LGqsSz__IZM&t=952s)]* Now let me tell you all: the music that these people do, it does influence you. That's why you got to be mindful of the music that you listen to. His whole life he'd been fighting, in and out of prison. Even though I idolize, because I did, when I was young I idolized DMX, which was wrong. When you look at things, everybody's crying, everybody is going crazy. But you brothers and sisters, what you ought to understand:
+*[[17:14](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1034s)]* Now let me tell you all: the music that these people do, it does influence you. That's why you got to be mindful of the music that you listen to. His whole life he'd been fighting, in and out of prison. Even though I idolize, because I did, when I was young I idolized DMX, which was wrong. When you look at things, everybody's crying, everybody is going crazy. But you brothers and sisters, what you ought to understand:
 
-**[Ecclesiastes 9:11](/bible/ecclesiastes/9#v11)**  *[[19:07](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1147s)]*
+**[Ecclesiastes 9:11](/bible/ecclesiastes/9#v11)**  *[[19:42](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1182s)]*
 
 > <sup>[11](/bible/ecclesiastes/9#v11)</sup> I returned, and saw under the sun, that the race is not to the swift, nor the battle to the strong, neither yet bread to the wise, nor yet riches to men of understanding, nor yet favour to men of skill; but time and chance happeneth to them all.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - but time and chance happeneth to them all: But the scripture says time and chance happening to them all, meaning if you rich, you poor, you strong, whatever, time and chance, it happened to them all. So DMX was given time and chance to repent. A couple weeks before he died, they told him he was Israel.
 
 
-**[1 Timothy 6:9](/bible/1-timothy/6#v9)**  *[[21:51](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1311s)]*
+**[1 Timothy 6:9](/bible/1-timothy/6#v9)**  *[[22:19](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1339s)]*
 
 > <sup>[9](/bible/1-timothy/6#v9)</sup> But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition.
 
@@ -45,9 +45,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - and into many foolish and hurtful lusts: Foolish and hurtful lust: that's addictions, that's prostitution, that's all of that. When you are rich, you're going to fall into these things.
 
 
-*[[28:56](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1736s)]* **Evolving: Change and Growth** — So let me go into the topic now. The topic I'm touching on today is evolve: evolving, change and growth. You must be evolving every year. You must be growing, you must be changing. So evolving, or to change, or to grow, it's all going into being born again. That's what it mean: being born again. In this truth you must be born again. In this truth you must be growing in the spirit. In this truth you must be changed. There must be growth in you.
+*[[29:39](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1779s)]* **Evolving: Change and Growth** — So let me go into the topic now. The topic I'm touching on today is evolve: evolving, change and growth. You must be evolving every year. You must be growing, you must be changing. So evolving, or to change, or to grow, it's all going into being born again. That's what it mean: being born again. In this truth you must be born again. In this truth you must be growing in the spirit. In this truth you must be changed. There must be growth in you.
 
-**[John 3:3-6](/bible/john/3#v3)**  *[[32:02](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1922s)]*
+**[John 3:3-6](/bible/john/3#v3)**  *[[32:29](https://www.youtube.com/watch?v=LGqsSz__IZM&t=1949s)]*
 
 > <sup>[3](/bible/john/3#v3)</sup> Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 > <sup>[6](/bible/john/3#v6)</sup> That which is born of the flesh is flesh; and that which is born of the Spirit is spirit.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[35:28](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2128s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[35:39](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2139s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - by the renewing of your mind: That mean that your mind must be renewed. To be born again, it's going into your mind, changing your mind. Renewed in your mind, meaning basically everything that you have learned, you gotta realize that all of that is garbage. You gotta become like a baby, a child again, and everything you got to be taught all over. You got to come to the level of understanding that everything that was taught to me in slavery is a lie. That's why you got to be reborn in your mind; that's why you need to be taught again.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[37:21](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2241s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[37:57](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2277s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -82,21 +82,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - Your enemies are found liars unto you today because your enemies in slavery, the people that put yokes of iron upon your neck, they taught you that Jesus Christ looked like them. They taught you you ain't got to keep God laws no more. They taught you you are Afro-American, they taught you you are African, they taught you that you are Dominican, they taught you you are Jamaican. They took your nationality from you. You learning that you are an Israelite, you're learning that Jesus Christ is a man with dark skin, you're learning that Jesus Christ came to deliver you of this land of your captivity.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[39:55](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2395s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[40:09](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2409s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
 - So to be born again is to be renewed in your mind, meaning you must change the way you think. That's what it means to be born again.
 
 
-**[John 3:3](/bible/john/3#v3)**  *[[41:38](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2498s)]*
+**[John 3:3](/bible/john/3#v3)**  *[[42:09](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2529s)]*
 
 > <sup>[3](/bible/john/3#v3)</sup> Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.
 
 - he cannot see the kingdom of God: So the kingdom of God, what is the kingdom of God? A lot of time we read these things and I jump over it, thinking that everybody should understand what the kingdom of God is. When we read the prayer, thy kingdom come, thy will be done on earth as it is in heaven: the kingdom of God is the 12 tribes of Israel ruling this earth under Christ. That's what the kingdom of God is.
 
 
-**[Daniel 7:18](/bible/daniel/7#v18)**  *[[44:19](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2659s)]*
+**[Daniel 7:18](/bible/daniel/7#v18)**  *[[45:09](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2709s)]*
 
 > <sup>[18](/bible/daniel/7#v18)</sup> But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
 
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - shall take the kingdom, and possess the kingdom for ever: We're going to take the kingdom. What's the kingdom? The planet earth. For what? Forever.
 
 
-**[Daniel 7:27](/bible/daniel/7#v27)**  *[[45:20](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2720s)]*
+**[Daniel 7:27](/bible/daniel/7#v27)**  *[[45:33](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2733s)]*
 
 > <sup>[27](/bible/daniel/7#v27)</sup> And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the most High, whose kingdom is an everlasting kingdom, and all dominions shall serve and obey him.
 
@@ -116,14 +116,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - and all dominions shall serve and obey him: And all dominions go and serve and obey who? Him. The him there is Christ. So that's what the kingdom of heaven is.
 
 
-**[Acts 1:6](/bible/acts/1#v6)**  *[[47:16](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2836s)]*
+**[Acts 1:6](/bible/acts/1#v6)**  *[[47:58](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2878s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
 - Lord, wilt thou at this time restore again the kingdom to Israel: Because they might say, you got to read the New Testament. Let's see what the apostles and them say, man, if they say anything different. Restore again the kingdom to who? To Israel. The apostles and them, they wasn't confused of what the kingdom of heaven is. They understood was rulership of the planet earth.
 
 
-**[1 Chronicles 28:5](/bible/1-chronicles/28#v5)**  *[[48:49](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2929s)]*
+**[1 Chronicles 28:5](/bible/1-chronicles/28#v5)**  *[[49:08](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2948s)]*
 
 > <sup>[5](/bible/1-chronicles/28#v5)</sup> And of all my sons, (for the Lord hath given me many sons,) he hath chosen Solomon my son to sit upon the throne of the kingdom of the Lord over Israel.
 
@@ -132,7 +132,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - over Israel: He was ruling over Israel. At that time, when King Solomon kingdom was set up, that was the kingdom of heaven that was set up, where people from all over the world used to come to learn wisdom from Solomon. All nations had to pay tribute to King Solomon. At this time Israel was serving nobody. It's talking about rulership of this earth, back in the days of King Solomon.
 
 
-**[John 3:3-5](/bible/john/3#v3)**  *[[49:46](https://www.youtube.com/watch?v=LGqsSz__IZM&t=2986s)]*
+**[John 3:3-5](/bible/john/3#v3)**  *[[50:44](https://www.youtube.com/watch?v=LGqsSz__IZM&t=3044s)]*
 
 > <sup>[3](/bible/john/3#v3)</sup> Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 > <sup>[5](/bible/john/3#v5)</sup> Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.
 
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[53:07](https://www.youtube.com/watch?v=LGqsSz__IZM&t=3187s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[53:44](https://www.youtube.com/watch?v=LGqsSz__IZM&t=3224s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -165,9 +165,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - but whoremongers and adulterers God will judge: Meaning you go out there and you step out a marriage and you having sex with prostitutes, God is gonna judge you, man. Guess what: you got HIV, you got syphilis, you got all type of diseases out there, and there's some uncurable diseases too. Any one of you brothers, you'll go there and you deal with a prostitute, even though you might be hiding it from us, the Lord is going to judge you, man.
 
 
-*[[1:02:32](https://www.youtube.com/watch?v=LGqsSz__IZM&t=3752s)]* **In The News: A news report on the movement to decriminalize prostitution in New York** — You dudes that go to the massage parlor and tell Mrs. Ching you want a happy ending: now as I tell you all, brothers, listen, man, you all do these things, you're not getting the kingdom of heaven, man. You go there, you have sex with prostitutes and stuff like that; you sisters, you go there and you sell your body and prostitute yourself: you're not getting the kingdom of heaven. So basically New York, they are decriminalizing prostitutions. So don't be surprised, you're going to see prostitutes walking all over the place.
+*[[1:03:11](https://www.youtube.com/watch?v=LGqsSz__IZM&t=3791s)]* **In The News: A news report on the movement to decriminalize prostitution in New York** — You dudes that go to the massage parlor and tell Mrs. Ching you want a happy ending: now as I tell you all, brothers, listen, man, you all do these things, you're not getting the kingdom of heaven, man. You go there, you have sex with prostitutes and stuff like that; you sisters, you go there and you sell your body and prostitute yourself: you're not getting the kingdom of heaven. So basically New York, they are decriminalizing prostitutions. So don't be surprised, you're going to see prostitutes walking all over the place.
 
-**[Acts 3:19](/bible/acts/3#v19)**  *[[1:07:31](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4051s)]*
+**[Acts 3:19](/bible/acts/3#v19)**  *[[1:08:19](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4099s)]*
 
 > <sup>[19](/bible/acts/3#v19)</sup> Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;
 
@@ -176,14 +176,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - when the times of refreshing shall come: This is the time of refreshing, man. We're being refreshed right now. Ultimately he's talking about when Christ's return and we get the kingdom of heaven, but this time, the time of refreshing has begun right now. So this is the time that you brothers and sisters gotta get your mind right. You gotta change.
 
 
-**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[1:10:50](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4250s)]*
+**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[1:10:54](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4254s)]*
 
 > <sup>[26](/bible/ephesians/5#v26)</sup> That he might sanctify and cleanse it with the washing of water by the word,
 
 - with the washing of water by the word: By the what? By the word. So the word is that water that wash you and make you clean. So when the scripture says you got to be born of the water, it's talking about you being born by the word of God, the word of God changing you. You learn these words in this Bible, you are applying it to your life and it changing you. That's what it means: you got to be born by the water. The water is synonymous to the word.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[1:12:44](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4364s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[1:13:22](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4402s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - the words that I speak unto you, they are spirit, and they are life: The words that Christ speak unto us, they are spirit, and they give you life. It make you alive. When you start keeping the words that Christ speak unto you: that's why the scripture said, keep my commandments and live, because these words, it give you life. Before you learn these commandments and learn that you are Israelites, you were dead.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:14:45](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4485s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:14:58](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4498s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -201,7 +201,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - which spiritually is called Sodom and Egypt: Because that great city is talking about America. It says Sodom because all type of wicked sexual lust they doing here in Babylon, in America. And what else? Because we was bought here as slaves here in America too.
 
 
-**[1 Peter 3:21](/bible/1-peter/3#v21)**  *[[1:16:33](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4593s)]*
+**[1 Peter 3:21](/bible/1-peter/3#v21)**  *[[1:17:25](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4645s)]*
 
 > <sup>[21](/bible/1-peter/3#v21)</sup> The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ:
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - but the answer of a good conscience toward God: But you got to have a good conscience towards God. My question for you all is: do you all right now got a good conscience towards God? So being born again, or being baptized, is you having a good conscience towards God: okay, I used to do this, I'm stopped doing it; I got to work on this, I got to fix this, I got to fix that. That's you having a good conscience. So baptism does save us, but not dipping in water, but you keeping the commandments in the faith of Christ.
 
 
-**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[1:18:22](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4702s)]*
+**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[1:19:43](https://www.youtube.com/watch?v=LGqsSz__IZM&t=4783s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -229,14 +229,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - that ye may grow thereby: The same way how a baby need its mother milk in order to grow, in the same way we all need the milk of this Bible, which is the laws, the statutes, the commandments. In order to grow in this truth, we got to be applying this to our lives.
 
 
-**[Wisdom of Solomon 1:4](/bible/wisdom-of-solomon/1#v4)**  *[[1:25:45](https://www.youtube.com/watch?v=LGqsSz__IZM&t=5145s)]*
+**[Wisdom of Solomon 1:4](/bible/wisdom-of-solomon/1#v4)**  *[[1:27:45](https://www.youtube.com/watch?v=LGqsSz__IZM&t=5265s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/1#v4)</sup> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.
 
 - For into a malicious soul wisdom shall not enter: So if you got a hatred, evil spirit on you, understand this: you're not gonna grow when it comes to wisdom. Why? Because you have not let go all of the things that First Peter say you gotta let go: guile and hypocrisy and envy. You still got all of these things in you. So what happened? You like a little, your spirit is like the spirit of a: you can't grow. In this truth you got to keep evolving and growing and growing and growing. You could never stop growing in this truth.
 
 
-*[[1:29:09](https://www.youtube.com/watch?v=LGqsSz__IZM&t=5349s)]* **Another level of growth** — So when you come into the truth, you learn the commandments and you start applying the commandments to your life, and you start changing. There's another level of growth that ain't just coming by you applying the commandments, but it come by you go into affliction and you applying those commandments in affliction. There is some growth and change that take place in you when you are being persecuted, when people got your name up in their mouth. That's another level of evolving. After you done overcome all them little stuff you dealing with, in order for you to even evolve to another level, the Lord is going to try you. You got to go through persecution; you're going to be attacked; bad things is going to happen. And God is allowing it to happen to take you to that another level.
+*[[1:30:35](https://www.youtube.com/watch?v=LGqsSz__IZM&t=5435s)]* **Another level of growth** — So when you come into the truth, you learn the commandments and you start applying the commandments to your life, and you start changing. There's another level of growth that ain't just coming by you applying the commandments, but it come by you go into affliction and you applying those commandments in affliction. There is some growth and change that take place in you when you are being persecuted, when people got your name up in their mouth. That's another level of evolving. After you done overcome all them little stuff you dealing with, in order for you to even evolve to another level, the Lord is going to try you. You got to go through persecution; you're going to be attacked; bad things is going to happen. And God is allowing it to happen to take you to that another level.
 
 **[Hebrews 12:1-13](/bible/hebrews/12#v1)**  *[[1:33:13](https://www.youtube.com/watch?v=LGqsSz__IZM&t=5593s)]*
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - lest that which is lame be turned out of the way: Because when you sad and stuff like that, that sorrow could end up destroying you, and you end up going back into the world. That's why the scripture says, do not become like that. When the Lord is putting you through your affliction, do not become sorrowful and your hand hanging.
 
 
-**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[2:03:49](https://www.youtube.com/watch?v=LGqsSz__IZM&t=7429s)]*
+**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[2:04:19](https://www.youtube.com/watch?v=LGqsSz__IZM&t=7459s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - For gold is tried in the fire, and acceptable men in the furnace of adversity: If you are acceptable, guess what, you're going to go to the furnace of adversity, and when you come out of that adversity, you're going to become pure, you're gonna become stronger. If you are follower of Christ, you're gonna go to adversity, man. And when you go to these things, it makes you stronger. It purge you, make you pure.
 
 
-**[Romans 5:3-5](/bible/romans/5#v3)**  *[[2:12:19](https://www.youtube.com/watch?v=LGqsSz__IZM&t=7939s)]*
+**[Romans 5:3-5](/bible/romans/5#v3)**  *[[2:13:21](https://www.youtube.com/watch?v=LGqsSz__IZM&t=8001s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - And hope maketh not ashamed: And with that hope you ain't gonna be ashamed no more.
 
 
-**[2 Timothy 2:20](/bible/2-timothy/2#v20)**  *[[2:16:20](https://www.youtube.com/watch?v=LGqsSz__IZM&t=8180s)]*
+**[2 Timothy 2:20](/bible/2-timothy/2#v20)**  *[[2:17:00](https://www.youtube.com/watch?v=LGqsSz__IZM&t=8220s)]*
 
 > <sup>[20](/bible/2-timothy/2#v20)</sup> But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour.
 
@@ -370,7 +370,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - and some to honour, and some to dishonour: So there are some vessels in Israel to honor, and some vessels to dishonor. Right here in Israel, even in IUIC, there are some brothers and sisters to honor and some brothers and sisters to dishonor. God created them to be honor, and God created others to be dishonored. The honor is the ones that are going to do: hear what the Bible say, are they going to do it. The ones to dishonor is the ones that murmur and gossip and backbite and committing fornication and adultery. You all know who you all are. But guess what: you could change. You don't change, guess what, the Lord is going to remove you out of the way.
 
 
-**[Romans 9:21-23](/bible/romans/9#v21)**  *[[2:21:57](https://www.youtube.com/watch?v=LGqsSz__IZM&t=8517s)]*
+**[Romans 9:21-23](/bible/romans/9#v21)**  *[[2:22:40](https://www.youtube.com/watch?v=LGqsSz__IZM&t=8560s)]*
 
 > <sup>[21](/bible/romans/9#v21)</sup> Hath not the potter power over the clay, of the same lump to make one vessel unto honour, and another unto dishonour?
 
@@ -389,7 +389,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - on the vessels of mercy: The vessels of mercy is Israel. That's the vessels of mercy.
 
 
-**[Romans 9:20](/bible/romans/9#v20)**  *[[2:23:32](https://www.youtube.com/watch?v=LGqsSz__IZM&t=8612s)]*
+**[Romans 9:20](/bible/romans/9#v20)**  *[[2:23:58](https://www.youtube.com/watch?v=LGqsSz__IZM&t=8638s)]*
 
 > <sup>[20](/bible/romans/9#v20)</sup> Nay but, O man, who art thou that repliest against God? Shall the thing formed say to him that formed it, Why hast thou made me thus?
 
@@ -398,7 +398,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - Why hast thou made me thus: God created Esau to be wicked. The same way he have vessels in Israel: you got some brothers that is created just to be evil. Judas was created to be Judas. He couldn't help it; that's how he was created. You're going to have brothers that's amongst us that are going to rise up amongst us and they're going to turn into Satan, man. But as I tell you, don't be mad at them. They are doing their job; God appointed them to do their job.
 
 
-**[John 16:2](/bible/john/16#v2)**  *[[2:30:36](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9036s)]*
+**[John 16:2](/bible/john/16#v2)**  *[[2:30:55](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9055s)]*
 
 > <sup>[2](/bible/john/16#v2)</sup> They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.
 
@@ -407,7 +407,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - whosoever killeth you will think that he doeth God service: And people was committing murder and think that they doing God's service. It's the same thing today: you're gonna have people that literally believe in their mind that they are doing God's service, that God is with them, and they gonna attack you, and they're gonna think they are justified by God.
 
 
-**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[2:35:12](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9312s)]*
+**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[2:35:13](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9313s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -420,7 +420,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - And for this cause God shall send them strong delusion: Do you all ever wonder why, how much time you tried to show your mother or your brother or your sister or your wife that Christ is black and we are the Israelites, they just can't see it? The reason why is because God sent them a strong delusion. They want to follow after the cult called Christianity, because in the cult Christianity you could do what the hell you want to do, man, and be what you want to be: a homosexual, whatever you want to do. In the Christian church you don't have to be born again.
 
 
-**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[2:37:38](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9458s)]*
+**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[2:38:54](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9534s)]*
 
 > <sup>[14](/bible/1-samuel/16#v14)</sup> But the Spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him.
 
@@ -429,7 +429,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - and an evil spirit from the Lord troubled him: The evil spirit from who? From the Lord. Could come on you, man, the same way how evil spirit came down on Saul because of the jealousy he had towards King David. If you don't get your spirit right, you carrying envy and hatred inside your heart, the Lord could put that evil spirit on you. When you read the scripture, Saul was just attacking David for no reason. You see David playing the harp, and he just said, I can't stand this right here. He pulled up to pick up a javelin; David had to run for his life, man. And David was a mighty man; he could have killed him easy. David like, yo, the king is bugging today, man.
 
 
-**[2 Samuel 16:5-10](/bible/2-samuel/16#v5)**  *[[2:41:43](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9703s)]*
+**[2 Samuel 16:5-10](/bible/2-samuel/16#v5)**  *[[2:42:33](https://www.youtube.com/watch?v=LGqsSz__IZM&t=9753s)]*
 
 > <sup>[5](/bible/2-samuel/16#v5)</sup> And when king David came to Bahurim, behold, thence came out a man of the family of the house of Saul, whose name was Shimei, the son of Gera: he came forth, and cursed still as he came.
 
@@ -456,7 +456,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - so let him curse, because the Lord hath said unto him, Curse David: So what is it David see here spiritually? David saw that the Lord put that evil spirit on that dude to curse me. David say, is the Lord doing this? The Lord put the spirit on this person to speak evil of me, to come at me this way. The people that is cursing and attacking you, the reason why they are doing that is an evil spirit from the Lord, the spirit of Satan.
 
 
-**[Ephesians 6:16](/bible/ephesians/6#v16)**  *[[2:48:53](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10133s)]*
+**[Ephesians 6:16](/bible/ephesians/6#v16)**  *[[2:49:10](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10150s)]*
 
 > <sup>[16](/bible/ephesians/6#v16)</sup> Above all, taking the shield of faith, wherewith ye shall be able to quench all the fiery darts of the wicked.
 
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - wherewith ye shall be able to quench all the fiery darts of the wicked: The fiery darts of the wicked is the different attacks that's going to come at you. If you have faith, you're going to be able to withstand these attacks. Satan is gonna attack you; many different things he gonna be throwing at you, man. But it's up to you to overcome these things by your belief, by you being patient.
 
 
-**[Genesis 50:20](/bible/genesis/50#v20)**  *[[2:50:31](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10231s)]*
+**[Genesis 50:20](/bible/genesis/50#v20)**  *[[2:51:10](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10270s)]*
 
 > <sup>[20](/bible/genesis/50#v20)</sup> But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.
 
@@ -474,7 +474,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 - but God meant it unto good: Because in them attacking you, it make you better and make you stronger. It make you more on point. They doing their job; they was created to do a job. Christ says, if they hate you, they hate me first. So it's going to come. If you come to serve the Lord, prepare your soul.
 
 
-**[Psalms 124:1-3](/bible/psalms/124#v1)**  *[[2:52:28](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10348s)]*
+**[Psalms 124:1-3](/bible/psalms/124#v1)**  *[[2:52:35](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10355s)]*
 
 > <sup>[1](/bible/psalms/124#v1)</sup> If it had not been the Lord who was on our side, now may Israel say;
 >
@@ -493,7 +493,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "sabbath", "salvation"
 
 ## In Closing
 
-*[[2:53:28](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10408s)]* I had some more stuff I wanted to bring out, but I ain't gonna be able to finish the class. I'm going to leave it there. But my point is this: if the Lord wasn't on our side, our enemies will destroy us. We got people rising up all over, plotting, scheming, and in their mind they are to destroy this truth, to stop this word from going forth. But the Lord is with us, and the only way the Lord is with us is once we stay spiritual. We can't get carnal, brothers. We can't let that old man rise up and try to take over and try to deal with things in a carnal way.
+*[[2:53:54](https://www.youtube.com/watch?v=LGqsSz__IZM&t=10434s)]* I had some more stuff I wanted to bring out, but I ain't gonna be able to finish the class. I'm going to leave it there. But my point is this: if the Lord wasn't on our side, our enemies will destroy us. We got people rising up all over, plotting, scheming, and in their mind they are to destroy this truth, to stop this word from going forth. But the Lord is with us, and the only way the Lord is with us is once we stay spiritual. We can't get carnal, brothers. We can't let that old man rise up and try to take over and try to deal with things in a carnal way.
 
 ---
 

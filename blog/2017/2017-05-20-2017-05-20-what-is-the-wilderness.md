@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 
 ## Introduction
 
-*[[0:58](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=58s)]* Today we're going to talk about the wilderness, a topic that churches really don't speak too much about or even know about. Paul in 1 Corinthians 10 says the things that occurred in the wilderness were written for an example for us upon whom the ends of the world are come, and Ezekiel 20 reveals that when the Lord gathers the scattered Israelites out of the countries, he is going to take us back to the wilderness and plead with us face to face.
+*[[3:15](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=195s)]* Today we're going to talk about the wilderness, a topic that churches really don't speak too much about or even know about. Paul in 1 Corinthians 10 says the things that occurred in the wilderness were written for an example for us upon whom the ends of the world are come, and Ezekiel 20 reveals that when the Lord gathers the scattered Israelites out of the countries, he is going to take us back to the wilderness and plead with us face to face.
 
 ## Scriptures Opened
 
-**[Zephaniah 3:8-9](/bible/zephaniah/3#v8)**  *[[5:47](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=347s)]*
+**[Zephaniah 3:8-9](/bible/zephaniah/3#v8)**  *[[6:32](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=392s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 >
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - **Host:** Even if we are fighting over the name, we should fight over the righteousness which is written in the book.
 
 
-**[1 Corinthians 10:1-4](/bible/1-corinthians/10#v1)**  *[[11:39](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=699s)]*
+**[1 Corinthians 10:1-4](/bible/1-corinthians/10#v1)**  *[[12:55](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=775s)]*
 
 > <sup>[1](/bible/1-corinthians/10#v1)</sup> Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;
 >
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - People glorify water baptism, but did Moses dip anybody in the water? You don't read about Moses dipping millions of Israelites one by one in the water. He baptized them with the word of God in their spirit; he taught them. That's the baptism Moses did.
 
 
-**[Acts 7:30-32](/bible/acts/7#v30)**  *[[14:34](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=874s)]*
+**[Acts 7:30-32](/bible/acts/7#v30)**  *[[15:12](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=912s)]*
 
 > <sup>[30](/bible/acts/7#v30)</sup> And when forty years were expired, there appeared to him in the wilderness of mount Sina an angel of the Lord in a flame of fire in a bush.
 >
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - When we go back to 1 Corinthians 10:4, they drank of that spiritual rock that followed them, and that rock was Christ. Christ has been the one dealing with us all this time.
 
 
-**[Isaiah 28:11](/bible/isaiah/28#v11)**  *[[16:57](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1017s)]*
+**[Isaiah 28:11](/bible/isaiah/28#v11)**  *[[18:03](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1083s)]*
 
 > <sup>[11](/bible/isaiah/28#v11)</sup> For with stammering lips and another tongue will he speak to this people.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - Why can't our people here in America get it? I don't know if they're using drugs over here; I don't know what's wrong with them.
 
 
-**[1 Corinthians 10:5-8](/bible/1-corinthians/10#v5)**  *[[19:01](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1141s)]*
+**[1 Corinthians 10:5-8](/bible/1-corinthians/10#v5)**  *[[19:32](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1172s)]*
 
 > <sup>[5](/bible/1-corinthians/10#v5)</sup> But with many of them God was not well pleased: for they were overthrown in the wilderness.
 >
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - Many people don't understand what fornication is.
 
 
-**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[20:55](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1255s)]*
+**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[22:05](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1325s)]*
 
 > <sup>[1](/bible/1-corinthians/5#v1)</sup> It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - Those types of sins are recorded in Leviticus chapter 18, all the incestuous sexual errors that our people fell into.
 
 
-**[1 Corinthians 6:15-18](/bible/1-corinthians/6#v15)**  *[[21:56](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1316s)]*
+**[1 Corinthians 6:15-18](/bible/1-corinthians/6#v15)**  *[[22:58](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1378s)]*
 
 > <sup>[15](/bible/1-corinthians/6#v15)</sup> Know ye not that your bodies are the members of Christ? shall I then take the members of Christ, and make them the members of an harlot? God forbid.
 >
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - There's many other forms of fornication. To sum it up, it is sexual immorality: homosexuality falls under that, bestiality falls under that, having sex with your children or a child falls under that as well. Leviticus 18 is a very good in-depth chapter that deals with all the forms of fornication, all the sexual sins.
 
 
-**[1 Corinthians 10:8-9](/bible/1-corinthians/10#v8)**  *[[25:09](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1509s)]*
+**[1 Corinthians 10:8-9](/bible/1-corinthians/10#v8)**  *[[25:20](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1520s)]*
 
 > <sup>[8](/bible/1-corinthians/10#v8)</sup> Neither let us commit fornication, as some of them committed, and fell in one day three and twenty thousand.
 >
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - That is the same thing Christ quoted in John chapter 3: even as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up.
 
 
-**[John 3:14-16](/bible/john/3#v14)**  *[[26:05](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1565s)]*
+**[John 3:14-16](/bible/john/3#v14)**  *[[26:42](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1602s)]*
 
 > <sup>[14](/bible/john/3#v14)</sup> And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up:
 >
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
     Where the actual occurrence is: Moses made a serpent of brass, and whosoever of the Israelites looked upon it was healed.
 
 
-**[1 Corinthians 10:9-11](/bible/1-corinthians/10#v9)**  *[[28:37](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1717s)]*
+**[1 Corinthians 10:9-11](/bible/1-corinthians/10#v9)**  *[[28:54](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1734s)]*
 
 > <sup>[9](/bible/1-corinthians/10#v9)</sup> Neither let us tempt Christ, as some of them also tempted, and were destroyed of serpents.
 >
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - They were written for our admonition: the word admonition means correction, for our correction. Upon whom the ends of the world are come: from that time until now we have come to the point of the ends of the world.
 
 
-**[Ezekiel 20:33-34](/bible/ezekiel/20#v33)**  *[[31:17](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1877s)]*
+**[Ezekiel 20:33-34](/bible/ezekiel/20#v33)**  *[[32:33](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=1953s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 >
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - These wars will escalate and escalate; it's not going to stop. Wars and rumours of wars will escalate until World War Three, and then will Messiah return. The Rapture is going to be for the Israelites, and 1948 was a scam, when the League of Nations set the white man in Israel as the Israelis, as the Jewish people. That is not what the scriptures prophesy for us.
 
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[36:21](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2181s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[37:32](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2252s)]*
 
 - This is the same thing Christ said; here's the precept.
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 > <sup>[31](/bible/matthew/24#v31)</sup> And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.
 
 
-**[Ezekiel 20:34-35](/bible/ezekiel/20#v34)**  *[[38:33](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2313s)]*
+**[Ezekiel 20:34-35](/bible/ezekiel/20#v34)**  *[[39:42](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2382s)]*
 
 > <sup>[34](/bible/ezekiel/20#v34)</sup> And I will bring you out from the people, and will gather you out of the countries wherein ye are scattered, with a mighty hand, and with a stretched out arm, and with fury poured out.
 >
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - Notice it says I will plead with you face to face.
 
 
-**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[39:34](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2374s)]*
+**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[41:04](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2464s)]*
 
 > <sup>[12](/bible/1-corinthians/13#v12)</sup> For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 - You need both Testaments to get a better understanding of what is to come. This is what our people do not understand, because they've been following white man lies.
 
 
-**[Ezekiel 20:35-38](/bible/ezekiel/20#v35)**  *[[43:42](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2622s)]*
+**[Ezekiel 20:35-38](/bible/ezekiel/20#v35)**  *[[44:21](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=2661s)]*
 
 > <sup>[35](/bible/ezekiel/20#v35)</sup> And I will bring you into the wilderness of the people, and there will I plead with you face to face.
 >
@@ -301,7 +301,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sexual-purity"]
 
 <div class="reading">
 
-Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume two, page 454  *[[51:19](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=3079s)]*
+Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume two, page 454  *[[52:11](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=3131s)]*
 
 > Migrations into sub-Saharan Africa. In latest centuries Jews are believed to have settled in Western Africa during the height of the Songhai, Mali, Ghana and Kanem-Bornu empires. According to accounts from explorers of the region, several powerful Jewish families of the Songhai empire were of Jewish origin until Askia Muhammad came to power and in 1492 decreed that all Jews either convert to Islam or leave the region.
 
@@ -322,7 +322,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume t
 </div>
 
 
-**[Titus 2:11-12](/bible/titus/2#v11)**  *[[56:56](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=3416s)]*
+**[Titus 2:11-12](/bible/titus/2#v11)**  *[[57:56](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=3476s)]*
 
 > <sup>[11](/bible/titus/2#v11)</sup> For the grace of God that bringeth salvation hath appeared to all men,
 >
@@ -344,7 +344,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume t
 
 ## In Closing
 
-*[[1:01:23](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=3683s)]* Remember the nation of Israel is big; we are scattered in all these nations. So brothers and sisters, help us spread the gospel in your language. Our people in South Africa must hear it; in fact the entire world got to hear it, because we're scattered practically everywhere. Help us get this truth out, so that our people who suffer from oppression, colonialization and slavery can hear the gospel and be prepared for the second coming of Messiah.
+*[[1:02:06](https://www.youtube.com/watch?v=2KpqOAuQTFY&t=3726s)]* Remember the nation of Israel is big; we are scattered in all these nations. So brothers and sisters, help us spread the gospel in your language. Our people in South Africa must hear it; in fact the entire world got to hear it, because we're scattered practically everywhere. Help us get this truth out, so that our people who suffer from oppression, colonialization and slavery can hear the gospel and be prepared for the second coming of Messiah.
 
 ## Announcements & References
 

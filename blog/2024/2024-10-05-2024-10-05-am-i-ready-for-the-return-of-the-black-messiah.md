@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "leadership", "prayer", "purp
 
 ## Introduction
 
-*[[8:24](https://www.youtube.com/watch?v=ICx_seyxFUw&t=504s)]* Brothers and sisters, shalom. Brothers and sisters online, brothers and sisters who are here, shalom. Happy Sabbath. Happy Feast of Tabernacle as we celebrating Feast of Tabernacle. Again, happy feast. So the name of this class is Am I'm Ready for the Return of the Black Messiah. I don't know how many of you know, when you look at the news, there's a lot of thing that's been going on in the news. I just happened to prepare this last night. Last night we was talking about the war that's going on right now with Gaza, Lebanon.
+*[[8:51](https://www.youtube.com/watch?v=ICx_seyxFUw&t=531s)]* Brothers and sisters, shalom. Brothers and sisters online, brothers and sisters who are here, shalom. Happy Sabbath. Happy Feast of Tabernacle as we celebrating Feast of Tabernacle. Again, happy feast. So the name of this class is Am I'm Ready for the Return of the Black Messiah. I don't know how many of you know, when you look at the news, there's a lot of thing that's been going on in the news. I just happened to prepare this last night. Last night we was talking about the war that's going on right now with Gaza, Lebanon.
 
 ## Scriptures Opened
 
-*[[10:31](https://www.youtube.com/watch?v=ICx_seyxFUw&t=631s)]* So as we watching this event going on, Gaza, what's going in Lebanon, people's dying. We see this week Iran shoot 140 something missile, 190 missile in Israel. Those are the war that the Bible talking about.
+*[[10:20](https://www.youtube.com/watch?v=ICx_seyxFUw&t=620s)]* So as we watching this event going on, Gaza, what's going in Lebanon, people's dying. We see this week Iran shoot 140 something missile, 190 missile in Israel. Those are the war that the Bible talking about.
 
-**[Matthew 24:7](/bible/matthew/24#v7)**  *[[10:31](https://www.youtube.com/watch?v=ICx_seyxFUw&t=631s)]*
+**[Matthew 24:7](/bible/matthew/24#v7)**  *[[11:12](https://www.youtube.com/watch?v=ICx_seyxFUw&t=672s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
@@ -34,11 +34,11 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "leadership", "prayer", "purp
 - and kingdom against kingdom: Now why should you be happy about this? Keep in mind, in the middle of this our deliverance is coming. I don't know about you, but me, I'm not praying for peace. I'm praying for more chaos, because in the middle of this chaos our salvation will come.
 
 
-*[[12:34](https://www.youtube.com/watch?v=ICx_seyxFUw&t=754s)]* While this thing is happen, what am I'm doing? What are you doing to prepare ourselves? Because while this thing is happening, we need to prepare ourself. Listen, every one of us know what we fighting against. Every one of us know what we got inside we fighting. Some of us is weed, some of us is pornography, some of us is the big butt woman, some of us is homosexuality, lesbianism, some of us is stealing, covetousness. There's a lot of stuff going on right now, man. Brothers is not getting themself ready. I'm specifically talking to brothers because you are the leaders.
+*[[13:25](https://www.youtube.com/watch?v=ICx_seyxFUw&t=805s)]* While this thing is happen, what am I'm doing? What are you doing to prepare ourselves? Because while this thing is happening, we need to prepare ourself. Listen, every one of us know what we fighting against. Every one of us know what we got inside we fighting. Some of us is weed, some of us is pornography, some of us is the big butt woman, some of us is homosexuality, lesbianism, some of us is stealing, covetousness. There's a lot of stuff going on right now, man. Brothers is not getting themself ready. I'm specifically talking to brothers because you are the leaders.
 
-*[[14:39](https://www.youtube.com/watch?v=ICx_seyxFUw&t=879s)]* I don't have a lot of scriptures. I just want to show you guys some key point to get yourself ready. As leaders we need to prepare ourself for what's coming. Again, it's only going to get worse and worse and worse.
+*[[14:44](https://www.youtube.com/watch?v=ICx_seyxFUw&t=884s)]* I don't have a lot of scriptures. I just want to show you guys some key point to get yourself ready. As leaders we need to prepare ourself for what's coming. Again, it's only going to get worse and worse and worse.
 
-**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[14:39](https://www.youtube.com/watch?v=ICx_seyxFUw&t=879s)]*
+**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[15:18](https://www.youtube.com/watch?v=ICx_seyxFUw&t=918s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -63,14 +63,14 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "leadership", "prayer", "purp
 - that the Lord hath truly sent him: I've been looking at this different group of Israelite. I'm watching some of them start denying the writing of Paul. Some of them now they're debating, talking about we are not into the New Covenant. Listen, I'm going to make this real clear to you.
 
 
-**[Matthew 7:29](/bible/matthew/7#v29)**  *[[20:52](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1252s)]*
+**[Matthew 7:29](/bible/matthew/7#v29)**  *[[21:40](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1300s)]*
 
 > <sup>[29](/bible/matthew/7#v29)</sup> For he taught them as one having authority, and not as the scribes.
 
 - For he taught them as one having authority, and not as the scribes: The scripture say Christ taught with authority. That's why we're not going to debate none of y'all. We're not going to join none of you. You can call us separatist, you can call us whatever the hell you want to call us. We ain't going to join no other camp. We're not going to debate none of y'all.
 
 
-**[Matthew 21:21-23](/bible/matthew/21#v21)**  *[[22:02](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1322s)]*
+**[Matthew 21:21-23](/bible/matthew/21#v21)**  *[[22:37](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1357s)]*
 
 > <sup>[21](/bible/matthew/21#v21)</sup> Jesus answered and said unto them, Verily I say unto you, If ye have faith, and doubt not, ye shall not only do this which is done to the fig tree, but also if ye shall say unto this mountain, Be thou removed, and be thou cast into the sea; it shall be done.
 >
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "leadership", "prayer", "purp
 - who gave thee this authority: Just like the new moon. IUIC said the full moon is the new moon. Guess what? That's what it is, because some of you don't know the scriptures. Why would we debate you? We only debate our equals, and none of you is our equals. Get mad.
 
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[24:39](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1479s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[25:53](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1553s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
@@ -94,13 +94,13 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "leadership", "prayer", "purp
 - the people perish: If Bishop Nathanyel didn't have a vision, there would not be an IUIC right now. When Most High God used Bishop Nathanyel to start this camp, Bishop Nathanyel had a vision. You got to have a vision. You have to have some type of vision, where you want to take this.
 
 
-*[[26:46](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1606s)]* Brothers always ask that: Deac, what did you see? What did you see I need to work at? Listen, every single one of us have something you need to work out. When you look at Romans chapter 7, Paul describe a warfare. The warfare is what? The spiritual man against the physical man. And guess what? That warfare is never going to end until Christ. You either die in this truth or Christ come back. That's when that warfare stopped. There's always something we have to work on. There's always room for improvement. When a brother come to me, you ask me that, this is my answer to the brother: every one of you know what you're fighting with. It might be pornography, he might be stealing, whatever it is, you know what you're fighting with.
+*[[27:30](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1650s)]* Brothers always ask that: Deac, what did you see? What did you see I need to work at? Listen, every single one of us have something you need to work out. When you look at Romans chapter 7, Paul describe a warfare. The warfare is what? The spiritual man against the physical man. And guess what? That warfare is never going to end until Christ. You either die in this truth or Christ come back. That's when that warfare stopped. There's always something we have to work on. There's always room for improvement. When a brother come to me, you ask me that, this is my answer to the brother: every one of you know what you're fighting with. It might be pornography, he might be stealing, whatever it is, you know what you're fighting with.
 
-*[[27:56](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1676s)]* You got war going on, people's dying. What is the Negro doing? Oh, you know, they find a thousand baby oil at Puffy house. Who cares? What is wrong with you? Who cares? You see, this is the thing with the enemy. The enemy know black people love gossiping. They put that destruction in front of you to destruct you. Why? They doing evil in the background, and you've been pay no mind what's going on.
+*[[28:53](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1733s)]* You got war going on, people's dying. What is the Negro doing? Oh, you know, they find a thousand baby oil at Puffy house. Who cares? What is wrong with you? Who cares? You see, this is the thing with the enemy. The enemy know black people love gossiping. They put that destruction in front of you to destruct you. Why? They doing evil in the background, and you've been pay no mind what's going on.
 
-*[[29:03](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1743s)]* What is the biggest thing in America today? The election, right? They got the so-called black woman running against the white man, and you see all the Negroes on TV talking about go vote, go vote, you got to vote for the black woman. Listen, we ain't voting for nobody. We're not doing that, cuz you know why? Our deliverance is not coming from none of them. I hate to say it, man, brother and sisters, forgive me, but to say black people is stupid, I'm sorry, but we are. We are some of the most stupid people, man. I know some of you going to hate me for saying this. We are stupid. The same people who's pushing to go vote for Kamala Harris, those are the same Negroes who was pushing to vote for Obama. And what does Obama do? Obama introduce you to homosexuality. Obama said, black people, you got to accept LGBTQ, whatever the hell it is. That's the only he did for black people. Those same Negroes today, they say go vote for Kamala Harris. But this same Kamala Harris tell you plainly, I'm not doing nothing for black people. That's what she said plainly. I'm telling you, we are stupid. We're not following what the Bible saying. We're not following the right leaders. You got leaders like Bishop Nathanyel, he's right in front of you. You say no, I don't want that, I'm going to follow the lies. Get yourself together, black man. Get yourself together, black woman, because I'm telling you, is going to get worse and worse and worse.
+*[[29:46](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1786s)]* What is the biggest thing in America today? The election, right? They got the so-called black woman running against the white man, and you see all the Negroes on TV talking about go vote, go vote, you got to vote for the black woman. Listen, we ain't voting for nobody. We're not doing that, cuz you know why? Our deliverance is not coming from none of them. I hate to say it, man, brother and sisters, forgive me, but to say black people is stupid, I'm sorry, but we are. We are some of the most stupid people, man. I know some of you going to hate me for saying this. We are stupid. The same people who's pushing to go vote for Kamala Harris, those are the same Negroes who was pushing to vote for Obama. And what does Obama do? Obama introduce you to homosexuality. Obama said, black people, you got to accept LGBTQ, whatever the hell it is. That's the only he did for black people. Those same Negroes today, they say go vote for Kamala Harris. But this same Kamala Harris tell you plainly, I'm not doing nothing for black people. That's what she said plainly. I'm telling you, we are stupid. We're not following what the Bible saying. We're not following the right leaders. You got leaders like Bishop Nathanyel, he's right in front of you. You say no, I don't want that, I'm going to follow the lies. Get yourself together, black man. Get yourself together, black woman, because I'm telling you, is going to get worse and worse and worse.
 
-**[Exodus 3:1-11](/bible/exodus/3#v1)**  *[[32:10](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1930s)]*
+**[Exodus 3:1-11](/bible/exodus/3#v1)**  *[[33:07](https://www.youtube.com/watch?v=ICx_seyxFUw&t=1987s)]*
 
 > <sup>[1](/bible/exodus/3#v1)</sup> Now Moses kept the flock of Jethro his father in law, the priest of Midian: and he led the flock to the backside of the desert, and came to the mountain of God, even to Horeb.
 >
@@ -159,13 +159,13 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "leadership", "prayer", "purp
 - Who am I: You see, you have to let go that low self-esteem. You have to let that go. It's time. Brothers, you was called to be leaders. It's time you let that low self-esteem go. Your sisters who fighting that, it's time to let that go.
 
 
-*[[46:11](https://www.youtube.com/watch?v=ICx_seyxFUw&t=2771s)]* I was watching a video a couple of days ago. It's supposed to be some type of debate. You can tell the sister been broken. Our people is a broken people. That's what we reading about. Our people broken. Some of us broke more than other. As I'm watching the video, you can tell the sister been through a lot. Something happened to her when she was a kid, probably by a man, and it broke something in her. Later on she got married. She's thinking by getting married that's going to fix it. It actually get worse. She end up leaving her husband. Now she become a lesbo. Some of us broke so bad only the Bible can bring us back. There is no program. There's no books. I don't care how much money you pay to go to therapy, that cannot help you. The only thing that can help you is the Bible.
+*[[46:38](https://www.youtube.com/watch?v=ICx_seyxFUw&t=2798s)]* I was watching a video a couple of days ago. It's supposed to be some type of debate. You can tell the sister been broken. Our people is a broken people. That's what we reading about. Our people broken. Some of us broke more than other. As I'm watching the video, you can tell the sister been through a lot. Something happened to her when she was a kid, probably by a man, and it broke something in her. Later on she got married. She's thinking by getting married that's going to fix it. It actually get worse. She end up leaving her husband. Now she become a lesbo. Some of us broke so bad only the Bible can bring us back. There is no program. There's no books. I don't care how much money you pay to go to therapy, that cannot help you. The only thing that can help you is the Bible.
 
 *[[48:27](https://www.youtube.com/watch?v=ICx_seyxFUw&t=2907s)]* A lot of sister come to IUIC. When they come under truth, it's hard for them to accept that that men that's stand in front of them right now don't want nothing from them. They just want to look out for them. Very hard, very tough. This is why you see a lot of sisters looking for a husband, and leadership say, hey, I think this brother might be a good brother for you, and she don't want to accept that. It's hard for her to accept it, because in her mind is like, why would you look out for me?
 
-*[[50:02](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3002s)]* I'm not trying to talk bad about it, because we are a broken people. That's why I say earlier, we were working on something. All of us trying to get it right. That's what this class is about: try to get it right before the black Messiah show up. Every single one of us, whether online or here, we all try to get it right before Christ show up. All of us, we got something that we got to get right.
+*[[50:06](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3006s)]* I'm not trying to talk bad about it, because we are a broken people. That's why I say earlier, we were working on something. All of us trying to get it right. That's what this class is about: try to get it right before the black Messiah show up. Every single one of us, whether online or here, we all try to get it right before Christ show up. All of us, we got something that we got to get right.
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[50:02](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3002s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[51:09](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3069s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -178,14 +178,14 @@ tags: ["IUIC in the ClassRoom", "christ", "egypt", "leadership", "prayer", "purp
 
 *[[54:07](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3247s)]* Some of you think whatever you fight with, you're the only one who ever fight it. Whatever you fight, you thinking I'm the only one. You know why you think you're the only one? Because you're secretive. You ain't talk to nobody. But if you talk to somebody, the person be like, oh, you know, I'm fighting the same thing. I cannot pay my light bill, I'm thinking he's hard, but there's another brother who cannot pay his rent. Who got the hardest problem? He got the hardest problem than me. You understand? So whatever you fight, never, never ever give up.
 
-**[Exodus 4:1](/bible/exodus/4#v1)**  *[[55:00](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3300s)]*
+**[Exodus 4:1](/bible/exodus/4#v1)**  *[[55:51](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3351s)]*
 
 > <sup>[1](/bible/exodus/4#v1)</sup> And Moses answered and said, But, behold, they will not believe me, nor hearken unto my voice: for they will say, The Lord hath not appeared unto thee.
 
 - But, behold, they will not believe me, nor hearken unto my voice: So Moses making excuse, like all of us do. We always got some type of excuse. Brother, why you not doing this? What I'm showing you, brother, you are no different than Moses. Moses was making excuse. He was called for a high calling, but at that time Moses didn't see the high calling. He was making an excuse.
 
 
-**[Exodus 4:10-11](/bible/exodus/4#v10)**  *[[55:59](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3359s)]*
+**[Exodus 4:10-11](/bible/exodus/4#v10)**  *[[56:28](https://www.youtube.com/watch?v=ICx_seyxFUw&t=3388s)]*
 
 > <sup>[10](/bible/exodus/4#v10)</sup> And Moses said unto the Lord, O my Lord, I am not eloquent, neither heretofore, nor since thou hast spoken unto thy servant: but I am slow of speech, and of a slow tongue.
 

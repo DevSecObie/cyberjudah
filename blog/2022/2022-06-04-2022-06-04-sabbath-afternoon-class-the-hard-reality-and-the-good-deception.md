@@ -17,37 +17,37 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "the-body", "u
 
 ## Introduction
 
-*[[3:09](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=189s)]* All praise to the Most High. All right, so here we are, we are together on the Sabbath day. This is not about us trying to harp so much on the Hebrew and all that other stuff. A lot of Hebrew Israelites are going to get put to damn death if they don't learn how to deal with their brothers properly. So I'm not a Hebrew teacher, I'm a Bible teacher, y'all. And the Bible was given to us in all languages, so the Most High did it that way for you to learn these scriptures and for you to repent in the languages where you were scattered. Today's topic is hard reality and the good deception. I said, what kind of title is that? How in the world could deception be good? Because deception is never good, but for some of us, we rather delve in deception rather than deal with hard reality. That's the reason why I titled it that way. So this is hard reality and the quote-unquote good deception.
+*[[3:44](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=224s)]* All praise to the Most High. All right, so here we are, we are together on the Sabbath day. This is not about us trying to harp so much on the Hebrew and all that other stuff. A lot of Hebrew Israelites are going to get put to damn death if they don't learn how to deal with their brothers properly. So I'm not a Hebrew teacher, I'm a Bible teacher, y'all. And the Bible was given to us in all languages, so the Most High did it that way for you to learn these scriptures and for you to repent in the languages where you were scattered. Today's topic is hard reality and the good deception. I said, what kind of title is that? How in the world could deception be good? Because deception is never good, but for some of us, we rather delve in deception rather than deal with hard reality. That's the reason why I titled it that way. So this is hard reality and the quote-unquote good deception.
 
 ## Scriptures Opened
 
-*[[5:21](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=321s)]* We were talking about endeavoring. I had mentioned briefly within Deacon Labachaa's class about endeavoring in unity, and this is really important for us to do and learn how to do. When we do the salute, we stand and we salute each other and we all do it in unison. This is about building a level of discipline where we learn how to move as one, where we learn how to think as one, operate as one and to be as one. So there is a method to our madness, as someone might say.
+*[[5:30](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=330s)]* We were talking about endeavoring. I had mentioned briefly within Deacon Labachaa's class about endeavoring in unity, and this is really important for us to do and learn how to do. When we do the salute, we stand and we salute each other and we all do it in unison. This is about building a level of discipline where we learn how to move as one, where we learn how to think as one, operate as one and to be as one. So there is a method to our madness, as someone might say.
 
-*[[6:16](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=376s)]* In this class I'm going to illustrate both sides of this title. I want to talk about the hard reality and I want to also talk about what some of us have relaxed to, good deception. We call that deception good, but it's not really good to be deceived. It's never good. But we sometimes welcome deception because we don't want to deal with hard reality. But reality is always going to be your best friend and deception will always be your enemy. That's the reason why a lie is so dangerous. People can die because of lies. People have died because they were deceived. All kinds of evils happen when the reality of the situation is not given to you. You're told that the wolf is really your friend, and you're deceived because you watch TV where you see the wolves and the sheep playing together. Then the wolf came in and ate everything up because you did not pay attention to the reality of what that wolf really was.
+*[[6:41](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=401s)]* In this class I'm going to illustrate both sides of this title. I want to talk about the hard reality and I want to also talk about what some of us have relaxed to, good deception. We call that deception good, but it's not really good to be deceived. It's never good. But we sometimes welcome deception because we don't want to deal with hard reality. But reality is always going to be your best friend and deception will always be your enemy. That's the reason why a lie is so dangerous. People can die because of lies. People have died because they were deceived. All kinds of evils happen when the reality of the situation is not given to you. You're told that the wolf is really your friend, and you're deceived because you watch TV where you see the wolves and the sheep playing together. Then the wolf came in and ate everything up because you did not pay attention to the reality of what that wolf really was.
 
-*[[8:46](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=526s)]* When I was writing this I was conferring with Captain Zephaniah, and when I gave him the title for today's class, his point was, he said, well, it almost sounds like an oxymoron, because how in the world could you have reality and deception and you put it together in one thing. Deception is never good and reality is what it is. Reality is the truth. But most of the time we are comfortable with lies, and we even got to the point where we call them little white lies, to make it sound like it's not so harmful. Innocent lies. No, ain't no such thing as innocent white lies. Lies are dangerous. We might not like hard reality, but it will always do us best once we understand what the reality is teaching us. It teaches us how to respond.
+*[[8:32](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=512s)]* When I was writing this I was conferring with Captain Zephaniah, and when I gave him the title for today's class, his point was, he said, well, it almost sounds like an oxymoron, because how in the world could you have reality and deception and you put it together in one thing. Deception is never good and reality is what it is. Reality is the truth. But most of the time we are comfortable with lies, and we even got to the point where we call them little white lies, to make it sound like it's not so harmful. Innocent lies. No, ain't no such thing as innocent white lies. Lies are dangerous. We might not like hard reality, but it will always do us best once we understand what the reality is teaching us. It teaches us how to respond.
 
-*[[10:25](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=625s)]* There is a relationship between them, and it is because of human nature. We prefer, many of us, we prefer to tell me lies, tell me sweet little lies. We will simply take the path of least resistance. We don't want to work hard to get where we should go, so we rather take the easy road out. But taking the easy road out is what will destroy us. There's always a value in struggle. Never forget the importance of struggle.
+*[[10:20](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=620s)]* There is a relationship between them, and it is because of human nature. We prefer, many of us, we prefer to tell me lies, tell me sweet little lies. We will simply take the path of least resistance. We don't want to work hard to get where we should go, so we rather take the easy road out. But taking the easy road out is what will destroy us. There's always a value in struggle. Never forget the importance of struggle.
 
-*[[12:01](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=721s)]* **Struggle is what gives life meaning** — When we have to fight for something, there's labor that's put into it, there's effort that's put into it, there's honorability that's put into it. So in your struggle, these are good things, because it teaches you how to respect it once you get it. If someone just gives you millions of dollars and you didn't have to work for it, you'll squander it on booze and women and wine and all the rest of it. Struggle is what gives life meaning. And when you quit struggling, whatever you was fighting against to overcome, it will beat you. It will end up beating you because you stop fighting. Your own negative thinking will come up and become your predominant thinking, and you will no longer continue to struggle, and you will accept mediocrity, you would accept squalor, you would accept bumhood, you will accept nothing, and then you will end up in the streets with your hands out begging, because you did not understand the importance of struggle.
+*[[12:45](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=765s)]* **Struggle is what gives life meaning** — When we have to fight for something, there's labor that's put into it, there's effort that's put into it, there's honorability that's put into it. So in your struggle, these are good things, because it teaches you how to respect it once you get it. If someone just gives you millions of dollars and you didn't have to work for it, you'll squander it on booze and women and wine and all the rest of it. Struggle is what gives life meaning. And when you quit struggling, whatever you was fighting against to overcome, it will beat you. It will end up beating you because you stop fighting. Your own negative thinking will come up and become your predominant thinking, and you will no longer continue to struggle, and you will accept mediocrity, you would accept squalor, you would accept bumhood, you will accept nothing, and then you will end up in the streets with your hands out begging, because you did not understand the importance of struggle.
 
-*[[15:14](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=914s)]* **In The News: A movie clip on the deadliest weapon in the world** — The deadliest weapon in this world to us as Israelite men and Israelite women is the Bible. The reason why it's deadly is because it kills sin. It changes us, it unites us, it builds that unity among us. I'm just using this as a carnal illustration of what the Bible is to us.
+*[[15:11](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=911s)]* **In The News: A movie clip on the deadliest weapon in the world** — The deadliest weapon in this world to us as Israelite men and Israelite women is the Bible. The reason why it's deadly is because it kills sin. It changes us, it unites us, it builds that unity among us. I'm just using this as a carnal illustration of what the Bible is to us.
 
-*[[16:30](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=990s)]* **In The News: The movie: "It is your killer instinct which must be harnessed."** — It is your readiness to revenge all disobedience. That's your killer instinct. When we see evil among ourselves, we have to be ready to stop it. You have to have a readiness to want to see for your brothers and sisters what you want to see for yourselves. Our job is to stop all sin from permeating our congregation, because this is the unity we are endeavoring to keep. To endeavor to keep the unity means we have to work at every nuance of sin and get rid of it, because I would want you to do that for me.
+*[[16:46](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1006s)]* **In The News: The movie: "It is your killer instinct which must be harnessed."** — It is your readiness to revenge all disobedience. That's your killer instinct. When we see evil among ourselves, we have to be ready to stop it. You have to have a readiness to want to see for your brothers and sisters what you want to see for yourselves. Our job is to stop all sin from permeating our congregation, because this is the unity we are endeavoring to keep. To endeavor to keep the unity means we have to work at every nuance of sin and get rid of it, because I would want you to do that for me.
 
-*[[18:23](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1103s)]* **In The News: The movie: "if you expect to survive in combat."** — If you expect to survive in this truth, you must have your finger ready to revenge all evil, all sin, all disobedience, because a little bit of leavening will destroy the entire congregation, and you have to be vigilant all the time, watching out for every little thing. The minute you lay down and turn over to go to sleep, the enemy is waiting. Good is set against evil. That's a duality that's going to continue all throughout. So the minute you stop pushing for good, evil is gonna step in and begin to take the congregation to hell.
+*[[18:37](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1117s)]* **In The News: The movie: "if you expect to survive in combat."** — If you expect to survive in this truth, you must have your finger ready to revenge all evil, all sin, all disobedience, because a little bit of leavening will destroy the entire congregation, and you have to be vigilant all the time, watching out for every little thing. The minute you lay down and turn over to go to sleep, the enemy is waiting. Good is set against evil. That's a duality that's going to continue all throughout. So the minute you stop pushing for good, evil is gonna step in and begin to take the congregation to hell.
 
 *[[19:26](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1166s)]* **In The News: The movie, on the rifle being only a tool** — Your Bible is only a tool if it sits on your dashboard, if it sits in your drawer, in your bag, and it's not being used, it's not being read. That's the point. The man is saying rifle; this is our rifle, the Bible. But we have to check ourselves first before we can check our brothers.
 
 *[[21:20](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1280s)]* **In The News: The movie, on a readiness that is not clean and strong** — Meaning that you have to always be on watch. Think about a soldier. Those men go out the war, they're out there in the middle of a battlefield, all kind of stark distractions, all types of booby traps. You want to pick up a teddy bear that's laced with a booby trap bomb because you felt sentimental about your daughter playing with her teddy bear? And you pick it up and boom, you're gone, because your mind was not on the war.
 
-*[[22:11](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1331s)]* **In The News: The movie, on hesitating at the moment of truth** — When your trial comes up, when the temptation is at your door, what you gonna do? You're gonna be like, you're trying to find the Bible. You will hesitate at the moment of truth, because if you knew that war was right there at your doorstep, you would have your thing ready, right on the money, have it in a readiness to deal with it immediately. What am I talking about? Sin. What am I talking about? Temptations. What am I talking about? Lusts. I'm not talking about weapons per se. I'm talking about the spiritual war that we deal with.
+*[[22:22](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1342s)]* **In The News: The movie, on hesitating at the moment of truth** — When your trial comes up, when the temptation is at your door, what you gonna do? You're gonna be like, you're trying to find the Bible. You will hesitate at the moment of truth, because if you knew that war was right there at your doorstep, you would have your thing ready, right on the money, have it in a readiness to deal with it immediately. What am I talking about? Sin. What am I talking about? Temptations. What am I talking about? Lusts. I'm not talking about weapons per se. I'm talking about the spiritual war that we deal with.
 
 *[[23:11](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1391s)]* **In The News: The movie, on becoming dead men** — When I said that, I don't necessarily mean dying physically. Your spirit will be destroyed. Those men and women that was here in 2018, they came in with different lusts. They left, some of them lust for power, some lust for money, sex, whatever it is, and because they did not check those things, when that temptation hit him at the door, they were not ready for Satan, and Satan took them out. Spiritual Skid Row is no joke. That's where you'll be at, because you did not apply what you said you was learning.
 
-*[[24:08](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1448s)]* The weapon I'm speaking of here is the word of God. What I showed you there was about us always being ready, always being ready.
+*[[25:08](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1508s)]* The weapon I'm speaking of here is the word of God. What I showed you there was about us always being ready, always being ready.
 
-**[2 Corinthians 10:3](/bible/2-corinthians/10#v3)**  *[[25:10](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1510s)]*
+**[2 Corinthians 10:3](/bible/2-corinthians/10#v3)**  *[[26:02](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1562s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "the-body", "u
 - we do not war after the flesh: We do not do as a people in the flesh do. How do people in the flesh solve their problems? They go solve them through sin. This is how some people solve their problems.
 
 
-**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[26:07](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1567s)]*
+**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[26:54](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1614s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "the-body", "u
 - As newborn babes, desire the sincere milk of the word: The sincere milk of the word is the weapon. This is the weapon here. We're supposed to desire how to use this and to harness this. It is your killer instinct which must be harnessed if you expect to survive in spiritual combat.
 
 
-**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[33:15](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=1995s)]*
+**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[33:39](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=2019s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "the-body", "u
 
 <div class="reading">
 
-Reading from On-screen graphic  *[[40:19](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=2419s)]*
+Reading from On-screen graphic  *[[41:26](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=2486s)]*
 
 > Hard times create strong men.
 >
@@ -113,17 +113,17 @@ Reading from On-screen graphic  *[[40:19](https://www.youtube.com/watch?v=FuNzh4
 </div>
 
 
-*[[43:54](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=2634s)]* **1088 Nostrand Avenue** — I give you an example of hard times: 1088 Nostrand Avenue, New York, Brooklyn. We were there for a little while, and it was very few of us, very small school, and the landlord got funky with us. We was paying, I think, like 700 to 800 a month, because it's a small spot. He jacked it up twice of that, like 13 or 1400, just like that. He basically saw dollar signs walking in, and he sent the notice. So Bishop said, we ain't doing this. You're not going to extort us like that. And we were being threatened by not having a building. That night we had to sit and counsel, because here we have a growing congregation. The congregation is looking at us as their spiritual fathers, as their leaders. What you gonna do? Here's what we're gonna do. This is where struggle is absolutely loved.
+*[[43:35](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=2615s)]* **1088 Nostrand Avenue** — I give you an example of hard times: 1088 Nostrand Avenue, New York, Brooklyn. We were there for a little while, and it was very few of us, very small school, and the landlord got funky with us. We was paying, I think, like 700 to 800 a month, because it's a small spot. He jacked it up twice of that, like 13 or 1400, just like that. He basically saw dollar signs walking in, and he sent the notice. So Bishop said, we ain't doing this. You're not going to extort us like that. And we were being threatened by not having a building. That night we had to sit and counsel, because here we have a growing congregation. The congregation is looking at us as their spiritual fathers, as their leaders. What you gonna do? Here's what we're gonna do. This is where struggle is absolutely loved.
 
 *[[49:07](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=2947s)]* The Lord will bring things to you when you ain't no damn punk, when you're ready to stand up and do what you're supposed to do in his truth. So I'm working, and I watched the white man at my job build a 47 story building right in my face from scratch. And I said, hell, what is it that the white man got that we ain't got? Why is it that we can't organize our resources together and make stuff happen? And I said, ain't no angels came down from heaven and did this. This is men. How's it that we could sit and call ourselves men and watch other men do things, but yet we gonna ask for the badge of manhood, but we can't get it done? I was furious.
 
-*[[53:09](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3189s)]* That hard times gave us the momentum to never slow down after that. So when we talked about getting the building, this building here, it wasn't that hard to do, because we already knew. We learned from our hard reality, so we had the backbone to do it.
+*[[55:18](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3318s)]* That hard times gave us the momentum to never slow down after that. So when we talked about getting the building, this building here, it wasn't that hard to do, because we already knew. We learned from our hard reality, so we had the backbone to do it.
 
-*[[55:37](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3337s)]* It does not stop. The reason why it doesn't stop, because we are still at war. The enemy is still waiting to take us out. So that's the reason why this hard reality has its benefits, not what you call good deception. Good deception will send you into garbage. Imagine if we employed deception. We would still be looking around Brooklyn trying to find a place to go. So the hard reality is us understanding that there is a war, although it's not declared. I already know that war is imminent right outside the door. Any time you lay that Bible down a little bit, they're coming in for you. You lay those commandments down a little bit, they're coming for you. Hard reality, love it. Forget about this good old sweet little lies in your deception. That's gonna get you killed, brothers and sisters.
+*[[55:57](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3357s)]* It does not stop. The reason why it doesn't stop, because we are still at war. The enemy is still waiting to take us out. So that's the reason why this hard reality has its benefits, not what you call good deception. Good deception will send you into garbage. Imagine if we employed deception. We would still be looking around Brooklyn trying to find a place to go. So the hard reality is us understanding that there is a war, although it's not declared. I already know that war is imminent right outside the door. Any time you lay that Bible down a little bit, they're coming in for you. You lay those commandments down a little bit, they're coming for you. Hard reality, love it. Forget about this good old sweet little lies in your deception. That's gonna get you killed, brothers and sisters.
 
-*[[58:04](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3484s)]* **Good times create weak men** — Hard times, meaning that the men, like what the Bible says, surely oppression maketh a wise man mad. When you are oppressed, you're looking to get out of captivity. So that's going to cause you to lay aside BS, because you know you have to focus on that weapon, the Bible, that's going to get you out of these troubles. Once we do that, now we got building here, building there, got a few buildings. I don't need for us to get relaxed. We get relaxed, we get comfortable, and when you get comfortable, the strong men that created the good times, now the good times brought in weak men, because the weak men have not harnessed the hard times that brought us to the good times. So it will create weak men if they don't understand the struggle, if they don't understand the fight and the reality that we had to go through to get this and to keep on pushing. Never act like the war is over. It's not over until the kingdom is here. The kingdom ain't here yet. I still got my hand on my weapon, the Bible. They'll look for the weakest link and come after you, try to destroy the whole thing. The enemy is always out there. I don't trust none of them, none of them that left here.
+*[[57:55](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3475s)]* **Good times create weak men** — Hard times, meaning that the men, like what the Bible says, surely oppression maketh a wise man mad. When you are oppressed, you're looking to get out of captivity. So that's going to cause you to lay aside BS, because you know you have to focus on that weapon, the Bible, that's going to get you out of these troubles. Once we do that, now we got building here, building there, got a few buildings. I don't need for us to get relaxed. We get relaxed, we get comfortable, and when you get comfortable, the strong men that created the good times, now the good times brought in weak men, because the weak men have not harnessed the hard times that brought us to the good times. So it will create weak men if they don't understand the struggle, if they don't understand the fight and the reality that we had to go through to get this and to keep on pushing. Never act like the war is over. It's not over until the kingdom is here. The kingdom ain't here yet. I still got my hand on my weapon, the Bible. They'll look for the weakest link and come after you, try to destroy the whole thing. The enemy is always out there. I don't trust none of them, none of them that left here.
 
-**[2 Corinthians 10:6](/bible/2-corinthians/10#v6)**  *[[1:02:44](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3764s)]*
+**[2 Corinthians 10:6](/bible/2-corinthians/10#v6)**  *[[1:04:54](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=3894s)]*
 
 > <sup>[6](/bible/2-corinthians/10#v6)</sup> And having in a readiness to revenge all disobedience, when your obedience is fulfilled.
 
@@ -134,7 +134,7 @@ Reading from On-screen graphic  *[[40:19](https://www.youtube.com/watch?v=FuNzh4
 - And having in a readiness to revenge all disobedience: Our readiness will be compromised by the deception of good times. We'll get to a point where we're thinking that we can lay down a little bit, because we got our building, we got our place, we got the different businesses that help keep all this thing going, and we feel like we can relax. No, don't relax your readiness. Your readiness that you're supposed to have will start to become weaker, because you've been deceived by the good times that the strong men built, and now you're enjoying the fruits of what the strong men did. And your enemy is always aware, always watching for an opportunity to take you out, because you hesitated at the moment of truth. You hesitated in your discipline to be vigilant in reality.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:07:50](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4070s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:08:09](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4089s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -145,7 +145,7 @@ Reading from On-screen graphic  *[[40:19](https://www.youtube.com/watch?v=FuNzh4
 
 <div class="reading">
 
-Reading from Definition of vigilant  *[[1:09:40](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4180s)]*
+Reading from Definition of vigilant  *[[1:09:48](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4188s)]*
 
 > Vigilant: keeping careful watch for possible danger or difficulties.
 
@@ -156,7 +156,7 @@ Reading from Definition of vigilant  *[[1:09:40](https://www.youtube.com/watch?v
 </div>
 
 
-**[1 Peter 5:8-9](/bible/1-peter/5#v8)**  *[[1:10:38](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4238s)]*
+**[1 Peter 5:8-9](/bible/1-peter/5#v8)**  *[[1:11:04](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4264s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -171,7 +171,7 @@ Reading from Definition of vigilant  *[[1:09:40](https://www.youtube.com/watch?v
 - knowing that the same afflictions are accomplished in your brethren that are in the world: Our brethren are fighting in this gospel, and every temptation we have is also common to all men.
 
 
-**[1 Corinthians 10:13-14](/bible/1-corinthians/10#v13)**  *[[1:15:06](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4506s)]*
+**[1 Corinthians 10:13-14](/bible/1-corinthians/10#v13)**  *[[1:15:23](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4523s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -186,7 +186,7 @@ Reading from Definition of vigilant  *[[1:09:40](https://www.youtube.com/watch?v
 - Wherefore, my dearly beloved, flee from idolatry: Because of me being able to give you these commandments, listen to what the Lord warns us with. Idolatry is what keeps us in sin. Idolatry is what keeps us separated, keeps us divided. It relaxes our vigilance, our discipline, our diligence.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:18:07](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4687s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:18:18](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4698s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -197,7 +197,7 @@ Reading from Definition of vigilant  *[[1:09:40](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4791s)]*
+Reading from Definition of idolatry  *[[1:20:01](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4801s)]*
 
 > Idolatry: the worship of idols; extreme admiration, love, or reverence for something or someone.
 
@@ -210,14 +210,14 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 </div>
 
 
-**[Colossians 3:6](/bible/colossians/3#v6)**  *[[1:22:37](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=4957s)]*
+**[Colossians 3:6](/bible/colossians/3#v6)**  *[[1:23:23](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5003s)]*
 
 > <sup>[6](/bible/colossians/3#v6)</sup> For which things’ sake the wrath of God cometh on the children of disobedience:
 
 - For which things’ sake the wrath of God cometh on the children of disobedience: Damn. So whenever we begin to get slothful and we don't apply diligence and discipline to mortify these members of evil concupiscence and inordinate affection, and how we deal with each other, when we don't mortify that and we allow those spirits to creep in here, all of this hard work will become garbage. I don't want to see anything that could jeopardize the mission of where we are going, because we're not there yet.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:24:24](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5064s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:25:10](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5110s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -235,7 +235,7 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 - For fear is nothing else but a betraying of the succours which reason offereth: Fear is a betraying comfort. So this is a level of, we get a certain comfort from these evils. We get a certain comfort, and it's a betraying comfort, because it makes you think that you're going to be all right while you're dealing in evil. Because you said judgment is not right at the door, so I'm going to deal with fornication, I'm going to deal with evil speakings, I'm going to deal with it, because the betraying comfort, the betraying of the truth that this comfort gave you, made you think that Christ is not around the corner, and you think you have time to commit this evil.
 
 
-**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[1:29:00](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5340s)]*
+**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[1:28:54](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5334s)]*
 
 > <sup>[11](/bible/ecclesiastes/8#v11)</sup> Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.
 
@@ -244,7 +244,7 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 - therefore the heart of the sons of men is fully set in them to do evil: It is fully set in them because the judgment is not right at the door. So what they will do, this betraying comfort will cause them to enjoy the sin. They're not even thinking about the judgment. They will enjoy the sin. They will enjoy being asleep at the wheel. They will enjoy dealing in deception. They will enjoy dealing with hypocrisies and evil speakings, like a lot of these people still doing to this day. Why? Because they don't feel that there's a judgment. And it is a betraying comfort, because they're comfortable to do evil.
 
 
-**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[1:30:43](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5443s)]*
+**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[1:30:57](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5457s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -267,14 +267,14 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 - but had pleasure in unrighteousness: Because they did not think that the enemy was right there at the door. They thought the enemy was way cross sea somewhere, and they thought they had nothing to worry about. The men that's supposed to be looking out for everything, they put the weapon down, the Bible, just like an actual security force, a police force. They put down their weapons because they busy partying and playing, and the next thing you know, boom, they get hit by a tsunami of evil. Gotta always be ready.
 
 
-**[Wisdom of Solomon 17:12](/bible/wisdom-of-solomon/17#v12)**  *[[1:35:05](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5705s)]*
+**[Wisdom of Solomon 17:12](/bible/wisdom-of-solomon/17#v12)**  *[[1:35:46](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5746s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/17#v12)</sup> For fear is nothing else but a betraying of the succours which reason offereth.
 
 - For fear is nothing else but a betraying of the succours which reason offereth: So these other things besides fear is also a betraying of the comforts, because we believe that we can still do these things and not suffer a judgment. That reason offering, the reason as offered, is your unwillingness to adhere to scripture. In other words, you give occasion. You give evil an opening. Reason offered: you allowed it to come inside and sup with you, and it ended up feeding you fornication, end up feeding you evil concupiscence, lying, cheating, all the rest of it. And you've indulged into that thing because you did not think a judgment was coming immediately.
 
 
-**[Colossians 3:7-10](/bible/colossians/3#v7)**  *[[1:36:02](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5762s)]*
+**[Colossians 3:7-10](/bible/colossians/3#v7)**  *[[1:36:44](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=5804s)]*
 
 > <sup>[7](/bible/colossians/3#v7)</sup> In the which ye also walked some time, when ye lived in them.
 >
@@ -295,7 +295,7 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 - which is renewed in knowledge: Which is renewed in God's knowledge. How you going to be renewed if you ain't in here?
 
 
-**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[1:41:58](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6118s)]*
+**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[1:42:19](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6139s)]*
 
 > <sup>[14](/bible/hebrews/5#v14)</sup> But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil.
 
@@ -308,7 +308,7 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 - have their senses exercised to discern both good and evil: That is a beautiful scripture. By reason of use having their senses exercised. That's what we're doing. We are exercising the commandments when we come together. You cannot do that at home by yourself. In order for you to be able to properly discern good from evil, you have to be here. You have no way to sharpen your understanding. You have no way to get the experience of what it means to practice the commandments. You only practice that when you're in your community, when you're in your congregation, when you're with your family.
 
 
-**[Colossians 3:10](/bible/colossians/3#v10)**  *[[1:48:00](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6480s)]*
+**[Colossians 3:10](/bible/colossians/3#v10)**  *[[1:48:47](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6527s)]*
 
 > <sup>[10](/bible/colossians/3#v10)</sup> And have put on the new man, which is renewed in knowledge after the image of him that created him:
 
@@ -319,7 +319,7 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 - after the image of him that created him: God created us to be a nation, not as individuals. God created us to be able to deal with each other. He said, for behold, the kingdom of God is within you. He wasn't just talking about one individual. It's within all of us, where we learn how to operate collectively in unity.
 
 
-**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[1:53:08](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6788s)]*
+**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[1:53:23](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6803s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
@@ -332,7 +332,7 @@ Reading from Definition of idolatry  *[[1:19:51](https://www.youtube.com/watch?v
 
 ## In Closing
 
-*[[1:54:51](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6891s)]* I'm gonna stop there. All praise to the Most High. Shalom, happy Sabbath to my brothers and sisters. I wanted to say shalom to my brothers and sisters that was online. Didn't get to say that in the beginning, so I appreciate y'all also being on this broadcast. Part two would be next week.
+*[[1:55:10](https://www.youtube.com/watch?v=FuNzh4wKPDE&t=6910s)]* I'm gonna stop there. All praise to the Most High. Shalom, happy Sabbath to my brothers and sisters. I wanted to say shalom to my brothers and sisters that was online. Didn't get to say that in the beginning, so I appreciate y'all also being on this broadcast. Part two would be next week.
 
 ---
 

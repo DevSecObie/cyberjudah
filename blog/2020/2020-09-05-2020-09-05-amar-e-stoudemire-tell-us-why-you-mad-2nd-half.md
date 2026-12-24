@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 
 ## Scriptures Opened
 
-**[Matthew 19:22-24](/bible/matthew/19#v22)**  *[[1:25](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=85s)]*
+**[Matthew 19:22-24](/bible/matthew/19#v22)**  *[[1:45](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=105s)]*
 
 > <sup>[22](/bible/matthew/19#v22)</sup> But when the young man heard that saying, he went away sorrowful: for he had great possessions.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - Than for a rich man to enter into the kingdom of God: So that's why I tell y'all don't get excited when a lot of them start posting stuff and saying stuff. Get excited when they start to help, when they're doing things to change our lives, and it's not about money. It's using your position to help the people that's trying to bring our people together. That's it. It don't have to be money, but you could at least take your influence and your power.
 
 
-**[John 15:8-14](/bible/john/15#v8)**  *[[5:11](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=311s)]*
+**[John 15:8-14](/bible/john/15#v8)**  *[[5:40](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=340s)]*
 
 > <sup>[8](/bible/john/15#v8)</sup> Herein is my Father glorified, that ye bear much fruit; so shall ye be my disciples.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - Ye are my friends, if ye do whatsoever I command you: You want to be a friend of the Messiah, you want to be a friend of God? What it says: ye are my friends if ye do whatsoever I command you. You don't do what you want to do, you don't do what feels good to you. You do what you're commanded of the Lord. But you're not concerned with being friends with him. You're not concerned with being friends with us. You want to align yourself with people who don't even care about you, and you know they don't care about you because they don't care about your people. Because if they did care it would show.
 
 
-**[1 Corinthians 7:31](/bible/1-corinthians/7#v31)**  *[[15:45](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=945s)]*
+**[1 Corinthians 7:31](/bible/1-corinthians/7#v31)**  *[[17:09](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=1029s)]*
 
 > <sup>[31](/bible/1-corinthians/7#v31)</sup> And they that use this world, as not abusing it: for the fashion of this world passeth away.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - For the fashion of this world passeth away: The way the fashion, the way this world is structured and what you deem right in the eyes of man is gonna pass away. You're making fun of us. The fashion that you see right now, the way things are structured, the government, the politics, the people, their food habits, their clothing, it's gonna pass away. How do we know?
 
 
-**[Zephaniah 1:8](/bible/zephaniah/1#v8)**  *[[17:51](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=1071s)]*
+**[Zephaniah 1:8](/bible/zephaniah/1#v8)**  *[[18:19](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=1099s)]*
 
 > <sup>[8](/bible/zephaniah/1#v8)</sup> And it shall come to pass in the day of the Lord’s sacrifice, that I will punish the princes, and the king’s children, and all such as are clothed with strange apparel.
 
@@ -93,9 +93,9 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - And all such as are clothed with strange apparel: Strange apparel is what the Europeans did when they brought us over here. It brought us over here butt naked and they put us in what they deemed was the fashion of this world.
 
 
-*[[18:59](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=1139s)]* **The fashion of this world** — This is the way they dressed us. This is what they considered the fashion of this world should be. This is decent black folk right here according to their fashion. This is how we have to look to be decent in their eyes. This is what they did to the Gadites: they took them from their tribal dress and put them just like this, because Amar'e says that we were strange and this is the right way to make international connections. This is strange to Amar'e, to have fringes and a border blue going through it. This is strange, the fashion of our ancestors, the reason why we wear garments. You see, he says no one's gonna take us serious, and here's the thing: we don't care who takes us serious or not, because we know that this place is gonna be destroyed, and the things that you hold serious you're gonna pay for. That's why the Bible speaks of a judgment day.
+*[[19:04](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=1144s)]* **The fashion of this world** — This is the way they dressed us. This is what they considered the fashion of this world should be. This is decent black folk right here according to their fashion. This is how we have to look to be decent in their eyes. This is what they did to the Gadites: they took them from their tribal dress and put them just like this, because Amar'e says that we were strange and this is the right way to make international connections. This is strange to Amar'e, to have fringes and a border blue going through it. This is strange, the fashion of our ancestors, the reason why we wear garments. You see, he says no one's gonna take us serious, and here's the thing: we don't care who takes us serious or not, because we know that this place is gonna be destroyed, and the things that you hold serious you're gonna pay for. That's why the Bible speaks of a judgment day.
 
-**[Revelation 18:1-8](/bible/revelation/18#v1)**  *[[21:48](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=1308s)]*
+**[Revelation 18:1-8](/bible/revelation/18#v1)**  *[[22:43](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=1363s)]*
 
 > <sup>[1](/bible/revelation/18#v1)</sup> And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory.
 >
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 
 *[[41:35](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=2495s)]* **Fringes** — I want to show you what we got our idea of fringes from, because this is not how the Europeans wear no fringes. We have books of our forefathers wearing fringes, and they went around the whole entire garment, with a border blue through it, not frazzled strings at the end of your shirt.
 
-**[Isaiah 28:1-6](/bible/isaiah/28#v1)**  *[[41:35](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=2495s)]*
+**[Isaiah 28:1-6](/bible/isaiah/28#v1)**  *[[43:54](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=2634s)]*
 
 > <sup>[1](/bible/isaiah/28#v1)</sup> Woe to the crown of pride, to the drunkards of Ephraim, whose glorious beauty is a fading flower, which are on the head of the fat valleys of them that are overcome with wine!
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - And for a spirit of judgment to him that sitteth in judgment: That's the spirit we're in right now. We want judgment now, to him, which is the Most High, that's sitted in judgment. We're tired of this oppression.
 
 
-**[Isaiah 28:7-17](/bible/isaiah/28#v7)**  *[[53:40](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=3220s)]*
+**[Isaiah 28:7-17](/bible/isaiah/28#v7)**  *[[54:36](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=3276s)]*
 
 > <sup>[7](/bible/isaiah/28#v7)</sup> But they also have erred through wine, and through strong drink are out of the way; the priest and the prophet have erred through strong drink, they are swallowed up of wine, they are out of the way through strong drink; they err in vision, they stumble in judgment.
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 > <sup>[17](/bible/isaiah/28#v17)</sup> Judgment also will I lay to the line, and righteousness to the plummet: and the hail shall sweep away the refuge of lies, and the waters shall overflow the hiding place.
 
 
-**[Isaiah 28:18-24](/bible/isaiah/28#v18)**  *[[1:23:42](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=5022s)]*
+**[Isaiah 28:18-24](/bible/isaiah/28#v18)**  *[[1:24:47](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=5087s)]*
 
 > <sup>[18](/bible/isaiah/28#v18)</sup> And your covenant with death shall be disannulled, and your agreement with hell shall not stand; when the overflowing scourge shall pass through, then ye shall be trodden down by it.
 >
@@ -265,7 +265,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 > <sup>[24](/bible/isaiah/28#v24)</sup> Doth the plowman plow all day to sow? doth he open and break the clods of his ground?
 
 
-**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[1:28:51](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=5331s)]*
+**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[1:30:02](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=5402s)]*
 
 > <sup>[21](/bible/proverbs/11#v21)</sup> Though hand join in hand, the wicked shall not be unpunished: but the seed of the righteous shall be delivered.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - But the seed of the righteous shall be delivered: And that's why we try to teach our people to be righteous, so that the Most High will deliver us.
 
 
-**[Isaiah 31:1-9](/bible/isaiah/31#v1)**  *[[1:32:00](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=5520s)]*
+**[Isaiah 31:1-9](/bible/isaiah/31#v1)**  *[[1:32:56](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=5576s)]*
 
 > <sup>[1](/bible/isaiah/31#v1)</sup> Woe to them that go down to Egypt for help; and stay on horses, and trust in chariots, because they are many; and in horsemen, because they are very strong; but they look not unto the Holy One of Israel, neither seek the Lord!
 
@@ -323,7 +323,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - Whose fire is in Zion, and his furnace in Jerusalem: Because he got nuclear war and destruction and fire coming. That was the end of the chapter, so we're gonna leave it there.
 
 
-**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[1:43:02](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=6182s)]*
+**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[1:44:56](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=6296s)]*
 
 > <sup>[27](/bible/leviticus/19#v27)</sup> Ye shall not round the corners of your heads, neither shalt thou mar the corners of thy beard.
 
@@ -332,7 +332,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - The corners of thy beard: Your beard covers your whole face like this, but then you make a thin line right here and bring it down: you've marred your beard. To shave it off, or you alter the shape of it, you've destroyed your beard, you've disfigured it. So when the Bible says you shall not mar the corners, meaning you're altering it from the shape that it's supposed to be. It didn't say you can't trim your beard. It didn't say you can't cut it down. So stop letting black Hebrew Israelites tell you you can't groom your beard. You could groom it, you can keep it short and neat and low, but when you disfigure it, when you change the shape, when you make a real thin hair, paint out the mustache real thin hair, some of y'all think that's cool, you've disfigured your beard. It's to alter the God-given shape of your beard.
 
 
-**[John 9:31](/bible/john/9#v31)**  *[[1:52:26](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=6746s)]*
+**[John 9:31](/bible/john/9#v31)**  *[[1:52:57](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=6777s)]*
 
 > <sup>[31](/bible/john/9#v31)</sup> Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.
 
@@ -341,7 +341,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - But if any man be a worshipper of God, and doeth his will, him he heareth: So for your prayer to be effective you must stop a life of sin.
 
 
-**[1 Corinthians 7:12-17](/bible/1-corinthians/7#v12)**  *[[2:13:23](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=8003s)]*
+**[1 Corinthians 7:12-17](/bible/1-corinthians/7#v12)**  *[[2:14:02](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=8042s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 
@@ -370,9 +370,9 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 > <sup>[17](/bible/1-corinthians/7#v17)</sup> But as God hath distributed to every man, as the Lord hath called every one, so let him walk. And so ordain I in all churches.
 
 
-*[[2:22:52](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=8572s)]* **Noah's three sons** — When the flood happened and Noah, his three sons and their three wives got on the boat, all nations on the earth came from them. What color was they? What color was they? Because all nations on the earth came from them. So how we got Chinese people, how we got Japanese people? If everybody on the earth should look like those people that got on that boat, they repopulated the whole earth, how we got Hawaiians, how we got Samoans? Tell me how they change.
+*[[2:23:36](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=8616s)]* **Noah's three sons** — When the flood happened and Noah, his three sons and their three wives got on the boat, all nations on the earth came from them. What color was they? What color was they? Because all nations on the earth came from them. So how we got Chinese people, how we got Japanese people? If everybody on the earth should look like those people that got on that boat, they repopulated the whole earth, how we got Hawaiians, how we got Samoans? Tell me how they change.
 
-**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[2:33:17](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=9197s)]*
+**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[2:34:18](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=9258s)]*
 
 > <sup>[20](/bible/1-timothy/6#v20)</sup> O Timothy, keep that which is committed to thy trust, avoiding profane and vain babblings, and oppositions of science falsely so called:
 
@@ -383,21 +383,21 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 - And oppositions of science falsely so called: So the Bible says it, not me. I don't want to hear nothing about no science. The Bible says if it is opposition to what the scriptures say, avoid it, and if you're still following it after the Bible says that, then you dumb.
 
 
-**[Deuteronomy 4:2](/bible/deuteronomy/4#v2)**  *[[2:53:08](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=10388s)]*
+**[Deuteronomy 4:2](/bible/deuteronomy/4#v2)**  *[[2:53:54](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=10434s)]*
 
 > <sup>[2](/bible/deuteronomy/4#v2)</sup> Ye shall not add unto the word which I command you, neither shall ye diminish ought from it, that ye may keep the commandments of the Lord your God which I command you.
 
 - Ye shall not add unto the word which I command you: That's some uptight Christians that made up things in their head. A lot of you like to make things up, and the Bible says what? Ye shall not add unto the word. Don't add things because of what you think in your head and your hang-ups.
 
 
-**[Galatians 3:29](/bible/galatians/3#v29)**  *[[3:06:00](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=11160s)]*
+**[Galatians 3:29](/bible/galatians/3#v29)**  *[[3:06:24](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=11184s)]*
 
 > <sup>[29](/bible/galatians/3#v29)</sup> And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise.
 
 - And if ye be Christ's, then are ye Abraham's seed: If. Because if you reject Christ you are rejected as an Israelite in the eyes of God. Christ is the example that we're supposed to model ourselves after.
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[3:06:00](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=11160s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[3:06:44](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=11204s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
@@ -421,7 +421,7 @@ tags: ["IUIC in the ClassRoom", "justice", "substance-abuse"]
 
 ## In Closing
 
-*[[3:09:11](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=11351s)]* I got good news and bad news. The bad news is it's 4:30, I got to go. The good news is I'll see you next week. Most High in Christ bless. Shalom. Happy Sabbath.
+*[[3:09:27](https://www.youtube.com/watch?v=TqKX9VkAT_c&t=11367s)]* I got good news and bad news. The bad news is it's 4:30, I got to go. The good news is I'll see you next week. Most High in Christ bless. Shalom. Happy Sabbath.
 
 ---
 

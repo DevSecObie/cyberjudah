@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 
 ## Scriptures Opened
 
-**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[2:13](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=133s)]*
+**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[2:17](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=137s)]*
 
 > <sup>[7](/bible/hebrews/13#v7)</sup> Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of their conversation.
 
@@ -30,21 +30,21 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - whose faith follow, considering the end of their conversation: Obey those that have rule over you. Oh, somebody listen to me. This mind of this free will, everybody have free will: that's a fallacy, that's not real. Nobody has free will. The only power that has free will is God. Everybody's under the authority of somebody or some entity. So that mind of doing your own thing and having your own thought, it's not conducive to building a body, and it's not going to work in your favor.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[3:48](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=228s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[3:53](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=233s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
 - for that is unprofitable for you: It is unprofitable for you if you cannot submit yourself to them, watch for your souls. People have a problem letting go, submitting yourself. And I understand if you don't want to submit yourself, but you don't belong here. This is a place where you come and submit and listen to counsel. Now if you don't want to listen to it, go back out the world and do how you've been doing it. But you can't come in here seeking to find God and then you can't submit. Does that make sense? I don't think that's too hard to understand. And mind you, it's not submitting to just anybody or anyone: built upon the apostles and the prophets, with Christ being the chief cornerstone.
 
 
-**[1 Thessalonians 5:27](/bible/1-thessalonians/5#v27)**  *[[4:54](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=294s)]*
+**[1 Thessalonians 5:27](/bible/1-thessalonians/5#v27)**  *[[5:19](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=319s)]*
 
 > <sup>[27](/bible/1-thessalonians/5#v27)</sup> I charge you by the Lord that this epistle be read unto all the holy brethren.
 
 - I charge you by the Lord that this epistle be read unto all the holy brethren: So this letter he wanted to be read to all the brothers.
 
 
-**[1 Thessalonians 5:12-13](/bible/1-thessalonians/5#v12)**  *[[5:36](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=336s)]*
+**[1 Thessalonians 5:12-13](/bible/1-thessalonians/5#v12)**  *[[5:42](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=342s)]*
 
 > <sup>[12](/bible/1-thessalonians/5#v12)</sup> And we beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you;
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - And to esteem them very highly in love for their work's sake: Sometime you're gonna do it that way, you're gonna do it your way, and in some cases there's nothing wrong with that either. But a person is unadvisable, they're going to find out the hard way. We're not here to control your lives. But we are here to warn you and admonish you and tell you we see certain things that you may not see. Don't parents see things that kids don't see? I'm gonna say this: do what I'm saying to do. I don't wanna explain it. Just trust me, just listen to me.
 
 
-**[1 Timothy 5:17](/bible/1-timothy/5#v17)**  *[[11:19](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=679s)]*
+**[1 Timothy 5:17](/bible/1-timothy/5#v17)**  *[[11:27](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=687s)]*
 
 > <sup>[17](/bible/1-timothy/5#v17)</sup> Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine.
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - especially they who labour in the word and doctrine: This is the why: because they labor in the word and doctrine, and built upon the apostles and the prophets, with Christ being the chief cornerstone. So the double honors is what? Is the double honors saying double honors, or is the double honors living it? That's all semantics. And I understand they're doing out of respect, I get it. But I only know that respect is real is when I'm talking to you and I'm telling you, hey bro, and you go, okay, yeah, I understand. Okay, yeah, and I don't understand, but I'm gonna do it anyway. Whoa, wow, you really do respect me. Opposed to: you don't want to see me happy, big baby.
 
 
-**[Job 6:25-26](/bible/job/6#v25)**  *[[13:14](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=794s)]*
+**[Job 6:25-26](/bible/job/6#v25)**  *[[13:21](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=801s)]*
 
 > <sup>[25](/bible/job/6#v25)</sup> How forcible are right words! but what doth your arguing reprove?
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - Do ye imagine to reprove words, and the speeches of one that is desperate: You know some people are desperate in their own mind. You know when somebody's desperate: you say this, they say something else; you say this, they say something else. That's when you go back and forth. Every time you say something, they have an answer back. You get to a point like, okay, the insanity, it has to be me. I'm still sitting here talking to you. At first I thought you was crazy, but 45 minutes, an hour 45 minutes, two hours later, I'm still talking to you. I realize that I'm crazier than you.
 
 
-**[Job 6:24](/bible/job/6#v24)**  *[[14:49](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=889s)]*
+**[Job 6:24](/bible/job/6#v24)**  *[[14:53](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=893s)]*
 
 > <sup>[24](/bible/job/6#v24)</sup> Teach me, and I will hold my tongue: and cause me to understand wherein I have erred.
 
@@ -90,25 +90,25 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - Teach me, and I will hold my tongue: So that's a skill that has to be learned, how to be able to hold your tongue. Stop talking, especially young men. Here's some advice for some of you unadvisable: it's hard, almost impossible, to get caught up if you don't say anything. If you just keep quiet, boy, you save yourself a whole lot of grief. And I know in your mind sometimes you think you got something to say. There's always wisdom found in silence. Let your words be few. Don't have much to say, because a person that talked too much, he'll eventually be despised.
 
 
-*[[17:10](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1030s)]* **Speak when spoken to** — Let me tell you something, being a young man: when you get into the presence of senior leadership, speak when spoken to. Let your words be few. Do not get comfortable in speech, because you have a certain level of years of living, and it's a very good chance that you're going to say something dumb. It's like a five-year-old: they say sometimes dumb stuff, they don't know no better. So we had a brother who finally got in the presence of Bishop: oh God, I'm so wise, and I just don't understand this wisdom that I have flown through my cerebellum, how do you deal with this? That was your shot. You're around him, you just better sitting there quiet. Let him ask you, you got any questions? You start to tell me how wise you are? Oh boy. Sometimes just gotta watch him crash and burn. Now what's your chances you think he want to hear you again?
+*[[17:39](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1059s)]* **Speak when spoken to** — Let me tell you something, being a young man: when you get into the presence of senior leadership, speak when spoken to. Let your words be few. Do not get comfortable in speech, because you have a certain level of years of living, and it's a very good chance that you're going to say something dumb. It's like a five-year-old: they say sometimes dumb stuff, they don't know no better. So we had a brother who finally got in the presence of Bishop: oh God, I'm so wise, and I just don't understand this wisdom that I have flown through my cerebellum, how do you deal with this? That was your shot. You're around him, you just better sitting there quiet. Let him ask you, you got any questions? You start to tell me how wise you are? Oh boy. Sometimes just gotta watch him crash and burn. Now what's your chances you think he want to hear you again?
 
-**[Sirach 20:8](/bible/sirach/20#v8)**  *[[18:56](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1136s)]*
+**[Sirach 20:8](/bible/sirach/20#v8)**  *[[19:06](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1146s)]*
 
 > <sup>[8](/bible/sirach/20#v8)</sup> He that useth many words shall be abhorred; and he that taketh to himself authority therein shall be hated.
 
 - He that useth many words shall be abhorred: He that talk too much, eventually you're going to be abhorred. If you're talking so much, guess what, using many words, I can guarantee one thing you're not doing: you ain't listening. You too busy talking, and talking so much you are not listening.
 
 
-*[[19:30](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1170s)]* **Out the office** — There was a time early on for me, I thought I saw something in the scriptures, and I went into leadership's office and I said, yeah, I see some precepts that I want to share with y'all. All right, so, you know, we could smoke weed. Oh, they kicked me out that office: shut up, get up out of here. But I thought I had a precept. Oh, I thought I had it lined up, I thought I was making sense. 24, 25 years ago. Now I look back, I could laugh and say, you should have shut your black lips up. He laughed at me: so get up out of here. But in my mind I thought I was being deep, I thought I knew what I was saying. Shut up, damn it. Wish I could take that back. And I was a grown man, I wasn't a little boy.
+*[[19:33](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1173s)]* **Out the office** — There was a time early on for me, I thought I saw something in the scriptures, and I went into leadership's office and I said, yeah, I see some precepts that I want to share with y'all. All right, so, you know, we could smoke weed. Oh, they kicked me out that office: shut up, get up out of here. But I thought I had a precept. Oh, I thought I had it lined up, I thought I was making sense. 24, 25 years ago. Now I look back, I could laugh and say, you should have shut your black lips up. He laughed at me: so get up out of here. But in my mind I thought I was being deep, I thought I knew what I was saying. Shut up, damn it. Wish I could take that back. And I was a grown man, I wasn't a little boy.
 
-**[Proverbs 10:19](/bible/proverbs/10#v19)**  *[[21:13](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1273s)]*
+**[Proverbs 10:19](/bible/proverbs/10#v19)**  *[[21:20](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1280s)]*
 
 > <sup>[19](/bible/proverbs/10#v19)</sup> In the multitude of words there wanteth not sin: but he that refraineth his lips is wise.
 
 - but he that refraineth his lips is wise: But he that can keep quiet is wise. Because if you talk too much, there will be error in your speech. You can't get around what the scripture says: there will be error in your speech if you talk too much. He that can refrain his lips shall be wise.
 
 
-**[Ecclesiastes 5:1-2](/bible/ecclesiastes/5#v1)**  *[[22:06](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1326s)]*
+**[Ecclesiastes 5:1-2](/bible/ecclesiastes/5#v1)**  *[[22:17](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1337s)]*
 
 > <sup>[1](/bible/ecclesiastes/5#v1)</sup> Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil.
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 
 *[[25:39](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1539s)]* **Experience in the congregation** — That's why I'm heavily on that little Zion dancing stuff. Anybody pay attention? It's little girls, whatever, but you see how the spirits are changing now. Am I the only one who seen it? I've seen that 20 years ago. No, no, no, we ain't doing that here. Those who've been around, we saw what happened. So because of experience now we know: no, you're not doing that here. It's not going to turn into one of those parties here. That's life experiences. Let that stuff creep up in here, go unchecked, people be leaving the feast days to go fornicating.
 
-**[Sirach 34:9-10](/bible/sirach/34#v9)**  *[[27:03](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1623s)]*
+**[Sirach 34:9-10](/bible/sirach/34#v9)**  *[[27:12](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1632s)]*
 
 > <sup>[9](/bible/sirach/34#v9)</sup> A man that hath travelled knoweth many things; and he that hath much experience will declare wisdom.
 
@@ -138,9 +138,9 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - He that hath no experience knoweth little: Yeah, if you have no experience you know very little. You haven't been nowhere. When I say travel, I don't mean travel travel travel. You have very little experience. There's things that you're going to miss. There's small little subtleties that you'll pick up.
 
 
-*[[28:10](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1690s)]* **Experience sees** — I'll be watching a room. Is that a bulletproof vest? Everybody seemed to be clueless. They said, no, I think it's fashion. I'm like, oh God, these guys have no experience. Lo and behold, it was a bulletproof vest on. Walking with a big bright fuchsia bulletproof vest on, nobody sees it. How do I identify it? I've been around long enough. I pay attention to other things in the room. I pay attention to people's hands and their pockets, that's what I look at.
+*[[28:16](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1696s)]* **Experience sees** — I'll be watching a room. Is that a bulletproof vest? Everybody seemed to be clueless. They said, no, I think it's fashion. I'm like, oh God, these guys have no experience. Lo and behold, it was a bulletproof vest on. Walking with a big bright fuchsia bulletproof vest on, nobody sees it. How do I identify it? I've been around long enough. I pay attention to other things in the room. I pay attention to people's hands and their pockets, that's what I look at.
 
-**[Sirach 34:10-13](/bible/sirach/34#v10)**  *[[29:42](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1782s)]*
+**[Sirach 34:10-13](/bible/sirach/34#v10)**  *[[29:48](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=1788s)]*
 
 > <sup>[10](/bible/sirach/34#v10)</sup> He that hath no experience knoweth little: but he that hath travelled is full of prudence.
 
@@ -159,14 +159,14 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - for their hope is in him that saveth them: Because their hope is in God that saveth them, and they're going to listen to that counsel. So what would behoove you to do? Get next to a man that have traveled, so what he knows he can show you. Those that fear God, I'm like, you know what, I understand that man has understanding. Let me glean from him. Let me don't despise counsel. Or you could do it your way, and we see how it works out for you.
 
 
-**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[35:41](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2141s)]*
+**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[35:51](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2151s)]*
 
 > <sup>[6](/bible/1-timothy/3#v6)</sup> Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
 
 - Not a novice, lest being lifted up with pride he fall into the condemnation of the devil: Right, because he don't fear. Not a novice that's lifted up with pride: he think he know. That novice, his pride has blinded him. His pride has taken over. Her pride is taking over, and she knows better. He knows. They don't want to hear, not from a man or woman who has experience.
 
 
-**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[36:21](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2181s)]*
+**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[36:36](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2196s)]*
 
 > <sup>[15](/bible/proverbs/12#v15)</sup> The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise.
 
@@ -175,14 +175,14 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - but he that hearkeneth unto counsel is wise: He's a novice. He knoweth nothing. Listen. But your mind has convinced you that you know, and you understand, and you're gonna show everybody that you right. Well, go ahead.
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[37:56](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2276s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[38:09](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2289s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
 - and despise government: And we read about these self-willed people before, earlier in Ephesians. They despise structure, order. They despise the men that set up over them. We'll go to a job and we'll listen; we come here and we can't see yourself listen to one of our own. You know why? The people don't like structure. They despise government, they despise order. They don't want to be told. Obey them that have rule over you. Why should I have to obey you? Because you're here, and being built upon the foundation of prophets and apostles, Christ being the chief cornerstone. That's why. I've said it many times before: we'll start class, hey yo sisters, wear these garments. Why? Why we got to do that? Oh gosh, that's what we're going to make the conversation about. They don't want to be told.
 
 
-**[Sirach 6:32-37](/bible/sirach/6#v32)**  *[[40:10](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2410s)]*
+**[Sirach 6:32-37](/bible/sirach/6#v32)**  *[[40:14](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2414s)]*
 
 > <sup>[32](/bible/sirach/6#v32)</sup> My son, if thou wilt, thou shalt be taught: and if thou wilt apply thy mind, thou shalt be prudent.
 
@@ -201,14 +201,14 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 > <sup>[37](/bible/sirach/6#v37)</sup> Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire.
 
 
-**[James 1:19](/bible/james/1#v19)**  *[[42:31](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2551s)]*
+**[James 1:19](/bible/james/1#v19)**  *[[42:38](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2558s)]*
 
 > <sup>[19](/bible/james/1#v19)</sup> Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:
 
 - let every man be swift to hear, slow to speak, slow to wrath: Point I want out there is: you gotta be swift to hear, but slow to speak.
 
 
-**[Sirach 5:11](/bible/sirach/5#v11)**  *[[43:09](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2589s)]*
+**[Sirach 5:11](/bible/sirach/5#v11)**  *[[43:13](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2593s)]*
 
 > <sup>[11](/bible/sirach/5#v11)</sup> Be swift to hear; and let thy life be sincere; and with patience give answer.
 
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - and with patience give answer: I know the urge in your mouth is going to keep running to justify yourself. Just hold it back. Hold. It's going to feel uncomfortable, because we're going to look at you and you're going to look at us. And what's so heavy about that is: when you cut Satan's head off by just saying yes or no, you give him no space for other sins to come in. You try to justify your sin, whatever it is, whatever the situation is. You immediately cut that off. So now the scriptures really start to play out, now the good works really start to play out. Yes or no, boom, that's it. And whatever the chips fall after that, it is what it is. But cut Satan off at the neck. Now I know there's an urge to want to speak, but I'm telling you, don't do it. Just stand there. It's gonna be uncomfortable.
 
 
-**[Sirach 6:33-35](/bible/sirach/6#v33)**  *[[45:59](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2759s)]*
+**[Sirach 6:33-35](/bible/sirach/6#v33)**  *[[46:05](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2765s)]*
 
 > <sup>[33](/bible/sirach/6#v33)</sup> If thou love to hear, thou shalt receive understanding: and if thou bow thine ear, thou shalt be wise,
 
@@ -232,16 +232,16 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 > <sup>[35](/bible/sirach/6#v35)</sup> Be willing to hear every godly discourse; and let not the parables of understanding escape thee.
 
 
-*[[46:43](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2803s)]* **Standing among the elders** — My younger years in the truth, my job was to clean up after the feast days. So we was always the last to ever eat, because so many people had to clean up. So we used to always get a place, a few of us, and we always sit right at the edge of the podium, and they'd be talking amongst themselves, and we would hear their conversations, because you can't miss it right there. Back then we knew better: we didn't get involved, we never butted into conversation. After a while you're there so much, you kind of turn around and you're standing there, now you're listening, and then they'll say something to you and you answer back, and before you know it you had a full-blown conversation with them. They didn't know my name for the first couple years. But then while you're sitting there, you're learning, you're listening to conversation, you're gleaning, you're growing. So anytime you see brothers who don't want to come around, I'm like, whoa, damn.
+*[[46:45](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2805s)]* **Standing among the elders** — My younger years in the truth, my job was to clean up after the feast days. So we was always the last to ever eat, because so many people had to clean up. So we used to always get a place, a few of us, and we always sit right at the edge of the podium, and they'd be talking amongst themselves, and we would hear their conversations, because you can't miss it right there. Back then we knew better: we didn't get involved, we never butted into conversation. After a while you're there so much, you kind of turn around and you're standing there, now you're listening, and then they'll say something to you and you answer back, and before you know it you had a full-blown conversation with them. They didn't know my name for the first couple years. But then while you're sitting there, you're learning, you're listening to conversation, you're gleaning, you're growing. So anytime you see brothers who don't want to come around, I'm like, whoa, damn.
 
-**[Sirach 7:14](/bible/sirach/7#v14)**  *[[49:01](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2941s)]*
+**[Sirach 7:14](/bible/sirach/7#v14)**  *[[49:06](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2946s)]*
 
 > <sup>[14](/bible/sirach/7#v14)</sup> Use not many words in a multitude of elders, and make not much babbling when thou prayest.
 
 - Use not many words in a multitude of elders: So when it says back here in verse 6:34, stand in the multitude of elders: stand there, but keep quiet. Don't use many words while you're amongst them. Stand quiet.
 
 
-**[Sirach 8:8-9](/bible/sirach/8#v8)**  *[[49:33](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2973s)]*
+**[Sirach 8:8-9](/bible/sirach/8#v8)**  *[[49:44](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=2984s)]*
 
 > <sup>[8](/bible/sirach/8#v8)</sup> Despise not the discourse of the wise, but acquaint thyself with their proverbs: for of them thou shalt learn instruction, and how to serve great men with ease.
 
@@ -256,7 +256,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - and of them thou shalt learn understanding, and to give answer as need requireth: They're going to teach you and tell you this ain't the time to speak. Learn to keep quiet. Listen. Don't be unadvisable.
 
 
-**[Proverbs 22:17-21](/bible/proverbs/22#v17)**  *[[52:56](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3176s)]*
+**[Proverbs 22:17-21](/bible/proverbs/22#v17)**  *[[53:03](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3183s)]*
 
 > <sup>[17](/bible/proverbs/22#v17)</sup> Bow down thine ear, and hear the words of the wise, and apply thine heart unto my knowledge.
 
@@ -271,7 +271,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 > <sup>[21](/bible/proverbs/22#v21)</sup> That I might make thee know the certainty of the words of truth; that thou mightest answer the words of truth to them that send unto thee?
 
 
-**[Sirach 38:24-34](/bible/sirach/38#v24)**  *[[54:10](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3250s)]*
+**[Sirach 38:24-34](/bible/sirach/38#v24)**  *[[54:26](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3266s)]*
 
 > <sup>[24](/bible/sirach/38#v24)</sup> The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 > <sup>[34](/bible/sirach/38#v34)</sup> But they will maintain the state of the world, and all their desire is in the work of their craft.
 
 
-*[[57:44](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3464s)]* **Working on the Sabbath** — Remember I tell you, a man well traveled had a lot of experience. Now I'm going to share one with you. Early on the truth for me, I had a job. I was paying my bills, I was getting by, had a roof over my head, and I convinced myself to take another job that was going to cause me to work on the Sabbath day. And I justified it in my mind, saying, well, you know, I could do better for my family, and whatever BS stuff I put in my mind. That's why I don't listen to myself. And I took the job. The job I had was, I was getting by. What I was not content with is what the scripture says: godliness with contentment is great gain. But my ignorant behind didn't listen to what the scripture says, and I convinced myself different. So I took the job, and maybe in a month I lost the contract. Lord winked at my ignorances. The brother who actually put me on to the job, he's gone. He's been back in the world over 27 years now. He's gone because of that job, because he convinced himself to take that job. He justified his own reasons why, and he's gone in the world. You celebrate Christmas, Jesus, kids got Hebrew names, they in the world. I lost that contract, and I was able to go back to my first job, because I was always good and they had no problem with me. So I'm back at the first job, and it had a non-union side and a union side. I was on a non-union side. About a year later a union position came open that would have doubled my pay, but they needed me to work on the Sabbath. Now I'm dumb, but I ain't stupid. These union jobs don't come open. It's grandfathered in, these are all, you don't get into these jobs. I'm like, oh yeah, sure, I'll take it. I said, but I can't work on Saturdays. I said, no, I can't do it. So you sure? I said nope. So I didn't take it, because I just learned. I'm doing it this time, I'm just going to stay where I was. And there was a guy who worked, he had an addictive personality, and he was on those drugs, and I said, you need to stop that. Anyway, he ended up losing a job. They offered to me again, this is another year later. So the position is open. I can't work on the Sabbath. He said, don't worry about it, you can work on Sundays. Sabbath you work on the Sabbath, they paid time and a half; Sundays they pay you double time. So I was making more. I got the job. I took a job to break the Lord's day; Lord said, you dummy, I'll give you more than what you were looking for, just be constant with me. I'm sad to say I've been there and done it. I got experience. Listen to me: when God got something for you, you're going to get it. And God will put holes in your pocket. He will have you spinning your wheels. Chasing that was not the way, because now you're handcuffed to the job, because you're chasing the money. If I took the one on the Sabbath, now, it was around the time World Trade went down, and they were sending all the down to work down to World Trade. But it was good, because they couldn't do their routes, so I had to pick up their routes. Now the same ones that went down there is dead today. All kind of cancers, two or three of them died. Lord showed mercy to me. All right, so you could take that wisdom, do something with it. Hopefully you can learn something from that.
+*[[58:13](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3493s)]* **Working on the Sabbath** — Remember I tell you, a man well traveled had a lot of experience. Now I'm going to share one with you. Early on the truth for me, I had a job. I was paying my bills, I was getting by, had a roof over my head, and I convinced myself to take another job that was going to cause me to work on the Sabbath day. And I justified it in my mind, saying, well, you know, I could do better for my family, and whatever BS stuff I put in my mind. That's why I don't listen to myself. And I took the job. The job I had was, I was getting by. What I was not content with is what the scripture says: godliness with contentment is great gain. But my ignorant behind didn't listen to what the scripture says, and I convinced myself different. So I took the job, and maybe in a month I lost the contract. Lord winked at my ignorances. The brother who actually put me on to the job, he's gone. He's been back in the world over 27 years now. He's gone because of that job, because he convinced himself to take that job. He justified his own reasons why, and he's gone in the world. You celebrate Christmas, Jesus, kids got Hebrew names, they in the world. I lost that contract, and I was able to go back to my first job, because I was always good and they had no problem with me. So I'm back at the first job, and it had a non-union side and a union side. I was on a non-union side. About a year later a union position came open that would have doubled my pay, but they needed me to work on the Sabbath. Now I'm dumb, but I ain't stupid. These union jobs don't come open. It's grandfathered in, these are all, you don't get into these jobs. I'm like, oh yeah, sure, I'll take it. I said, but I can't work on Saturdays. I said, no, I can't do it. So you sure? I said nope. So I didn't take it, because I just learned. I'm doing it this time, I'm just going to stay where I was. And there was a guy who worked, he had an addictive personality, and he was on those drugs, and I said, you need to stop that. Anyway, he ended up losing a job. They offered to me again, this is another year later. So the position is open. I can't work on the Sabbath. He said, don't worry about it, you can work on Sundays. Sabbath you work on the Sabbath, they paid time and a half; Sundays they pay you double time. So I was making more. I got the job. I took a job to break the Lord's day; Lord said, you dummy, I'll give you more than what you were looking for, just be constant with me. I'm sad to say I've been there and done it. I got experience. Listen to me: when God got something for you, you're going to get it. And God will put holes in your pocket. He will have you spinning your wheels. Chasing that was not the way, because now you're handcuffed to the job, because you're chasing the money. If I took the one on the Sabbath, now, it was around the time World Trade went down, and they were sending all the down to work down to World Trade. But it was good, because they couldn't do their routes, so I had to pick up their routes. Now the same ones that went down there is dead today. All kind of cancers, two or three of them died. Lord showed mercy to me. All right, so you could take that wisdom, do something with it. Hopefully you can learn something from that.
 
 **[Sirach 38:31](/bible/sirach/38#v31)**  *[[1:03:32](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3812s)]*
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - All these trust to their hands: and every one is wise in his work: You trust in your hand, your mind will convince you that this is the way to go. All right, cool. You're not gonna be the one to advise anybody about anything, because your advice is going to be what? Work, work, work, work, work, forget the Lord, work, work, work, work.
 
 
-**[Sirach 39:1-4](/bible/sirach/39#v1)**  *[[1:04:16](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3856s)]*
+**[Sirach 39:1-4](/bible/sirach/39#v1)**  *[[1:04:22](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=3862s)]*
 
 > <sup>[1](/bible/sirach/39#v1)</sup> But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and be occupied in prophecies.
 
@@ -332,14 +332,14 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - for he hath tried the good and the evil among men: What is this young man now? He's a man of experience. He can discern between good and evil now, because he has learned. He is now becoming a senior man. He's having more experience. Now he can tell you: don't do this.
 
 
-**[Psalms 37:30](/bible/psalms/37#v30)**  *[[1:06:55](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4015s)]*
+**[Psalms 37:30](/bible/psalms/37#v30)**  *[[1:07:14](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4034s)]*
 
 > <sup>[30](/bible/psalms/37#v30)</sup> The mouth of the righteous speaketh wisdom, and his tongue talketh of judgment.
 
 - The mouth of the righteous speaketh wisdom, and his tongue talketh of judgment: The mouth of the righteous will speak wisdom, and his tongue is going to do what? Talketh of judgment. His tongue is going to be about judgment, so he'll be sought for counsel. His mouth is going to speak wisdom. What's going to come out his mouth is going to be thus saith the Lord. Now here we go: I pray the men and women around that can discern that and rightly divide the word of truth, and realize, okay, what he's saying is wise counsel, what he's telling me is I should apply in my life. I understand that, but many times our mind will tell us something else.
 
 
-**[Psalms 81:10-16](/bible/psalms/81#v10)**  *[[1:07:59](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4079s)]*
+**[Psalms 81:10-16](/bible/psalms/81#v10)**  *[[1:08:06](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4086s)]*
 
 > <sup>[10](/bible/psalms/81#v10)</sup> I am the Lord thy God, which brought thee out of the land of Egypt: open thy mouth wide, and I will fill it.
 
@@ -376,7 +376,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 - He should have fed them also with the finest of the wheat: He said, I would give you all the blessings if you would have just listened.
 
 
-**[Tobit 4:18-19](/bible/tobit/4#v18)**  *[[1:11:08](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4268s)]*
+**[Tobit 4:18-19](/bible/tobit/4#v18)**  *[[1:11:23](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4283s)]*
 
 > <sup>[18](/bible/tobit/4#v18)</sup> Ask counsel of all that are wise, and despise not any counsel that is profitable.
 
@@ -396,7 +396,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "pride", "wisdom"]
 
 ## In Closing
 
-*[[1:14:01](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4441s)]* Okay, so we're gonna stop there. I pray that y'all receive something from today's class. Listen: do not be that unadvisable soul, because if you are, you will suffer great loss. Always say: study, pray, apply. Apply these commandments. And for all you brothers out there laboring today, may God bless and protect. Happy feast.
+*[[1:14:07](https://www.youtube.com/watch?v=uYNDYWSrPRc&t=4447s)]* Okay, so we're gonna stop there. I pray that y'all receive something from today's class. Listen: do not be that unadvisable soul, because if you are, you will suffer great loss. Always say: study, pray, apply. Apply these commandments. And for all you brothers out there laboring today, may God bless and protect. Happy feast.
 
 ---
 

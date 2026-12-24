@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "mercy", "prayer", "satan", "war"
 
 <div class="reading">
 
-Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume one  *[[10:11](https://www.youtube.com/watch?v=SA52HcayWPk&t=611s)]*
+Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume one  *[[10:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=617s)]*
 
 > Recently it has been argued that the Jews in the Hellenistic diaspora, example the Greek speaking Jews,
 
@@ -34,21 +34,21 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 </div>
 
 
-**[Ezra 1:4](/bible/ezra/1#v4)**  *[[11:44](https://www.youtube.com/watch?v=SA52HcayWPk&t=704s)]*
+**[Ezra 1:4](/bible/ezra/1#v4)**  *[[11:46](https://www.youtube.com/watch?v=SA52HcayWPk&t=706s)]*
 
 > <sup>[4](/bible/ezra/1#v4)</sup> And whosoever remaineth in any place where he sojourneth, let the men of his place help him with silver, and with gold, and with goods, and with beasts, beside the freewill offering for the house of God that is in Jerusalem.
 
 - And whosoever remaineth: Meaning some Israelites did not go back. Some stayed in those areas that they were held captive in.
 
 
-**[Acts 2:5](/bible/acts/2#v5)**  *[[11:44](https://www.youtube.com/watch?v=SA52HcayWPk&t=704s)]*
+**[Acts 2:5](/bible/acts/2#v5)**  *[[12:24](https://www.youtube.com/watch?v=SA52HcayWPk&t=744s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
 - Jews, devout men: So these Jews came to celebrate Pentecost from these lands.
 
 
-**[Acts 2:9-11](/bible/acts/2#v9)**  *[[12:38](https://www.youtube.com/watch?v=SA52HcayWPk&t=758s)]*
+**[Acts 2:9-11](/bible/acts/2#v9)**  *[[12:56](https://www.youtube.com/watch?v=SA52HcayWPk&t=776s)]*
 
 > <sup>[9](/bible/acts/2#v9)</sup> Parthians, and Medes, and Elamites, and the dwellers in Mesopotamia, and in Judea, and Cappadocia, in Pontus, and Asia,
 
@@ -69,7 +69,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 
 <div class="reading">
 
-Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume one  *[[14:21](https://www.youtube.com/watch?v=SA52HcayWPk&t=861s)]*
+Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume one  *[[14:37](https://www.youtube.com/watch?v=SA52HcayWPk&t=877s)]*
 
 > In the west, namely the Greek speaking Mediterranean world, the Jews wrote and spoke only Greek,
 
@@ -78,7 +78,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 </div>
 
 
-**[Acts 21:39](/bible/acts/21#v39)**  *[[15:15](https://www.youtube.com/watch?v=SA52HcayWPk&t=915s)]*
+**[Acts 21:39](/bible/acts/21#v39)**  *[[15:46](https://www.youtube.com/watch?v=SA52HcayWPk&t=946s)]*
 
 > <sup>[39](/bible/acts/21#v39)</sup> But Paul said, I am a man which am a Jew of Tarsus, a city in Cilicia, a citizen of no mean city: and, I beseech thee, suffer me to speak unto the people.
 
@@ -89,7 +89,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 
 <div class="reading">
 
-Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume one  *[[16:14](https://www.youtube.com/watch?v=SA52HcayWPk&t=974s)]*
+Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume one  *[[16:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=977s)]*
 
 > except for those like the Apostle Paul who made the effort to leave their Greek speaking abode and come and learn in the land of Israel.
 
@@ -114,14 +114,14 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 </div>
 
 
-**[Matthew 21:13](/bible/matthew/21#v13)**  *[[20:19](https://www.youtube.com/watch?v=SA52HcayWPk&t=1219s)]*
+**[Matthew 21:13](/bible/matthew/21#v13)**  *[[20:32](https://www.youtube.com/watch?v=SA52HcayWPk&t=1232s)]*
 
 > <sup>[13](/bible/matthew/21#v13)</sup> And said unto them, It is written, My house shall be called the house of prayer; but ye have made it a den of thieves.
 
 - It is written: Here's another famous scripture that Christians like to pervert and twist. Now the precept, Isaiah 56 and 7. This is the one they twist.
 
 
-**[Isaiah 56:7-8](/bible/isaiah/56#v7)**  *[[20:19](https://www.youtube.com/watch?v=SA52HcayWPk&t=1219s)]*
+**[Isaiah 56:7-8](/bible/isaiah/56#v7)**  *[[21:02](https://www.youtube.com/watch?v=SA52HcayWPk&t=1262s)]*
 
 > <sup>[7](/bible/isaiah/56#v7)</sup> Even them will I bring to my holy mountain, and make them joyful in my house of prayer: their burnt offerings and their sacrifices shall be accepted upon mine altar; for mine house shall be called an house of prayer for all people.
 
@@ -132,7 +132,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - Yet will I gather: Right, because you had Judah unto him, then you had other, the scattered diaspora.
 
 
-**[Revelation 11:2](/bible/revelation/11#v2)**  *[[21:19](https://www.youtube.com/watch?v=SA52HcayWPk&t=1279s)]*
+**[Revelation 11:2](/bible/revelation/11#v2)**  *[[22:33](https://www.youtube.com/watch?v=SA52HcayWPk&t=1353s)]*
 
 > <sup>[2](/bible/revelation/11#v2)</sup> But the court which is without the temple leave out, and measure it not; for it is given unto the Gentiles: and the holy city shall they tread under foot forty and two months.
 
@@ -141,7 +141,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - and the holy city: Rome destroyed it. The Gentile nations destroyed the temple. So God was never concerned about the other nations. Those that's worshiping in the temple are the Israelites.
 
 
-**[Psalms 145:19-20](/bible/psalms/145#v19)**  *[[22:59](https://www.youtube.com/watch?v=SA52HcayWPk&t=1379s)]*
+**[Psalms 145:19-20](/bible/psalms/145#v19)**  *[[23:38](https://www.youtube.com/watch?v=SA52HcayWPk&t=1418s)]*
 
 > <sup>[19](/bible/psalms/145#v19)</sup> He will fulfil the desire of them that fear him: he also will hear their cry, and will save them.
 
@@ -152,7 +152,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - but all the wicked: That's some of your mothers and fathers. But of course it's the other nations as well.
 
 
-**[Philippians 4:6](/bible/philippians/4#v6)**  *[[23:57](https://www.youtube.com/watch?v=SA52HcayWPk&t=1437s)]*
+**[Philippians 4:6](/bible/philippians/4#v6)**  *[[24:36](https://www.youtube.com/watch?v=SA52HcayWPk&t=1476s)]*
 
 > <sup>[6](/bible/philippians/4#v6)</sup> Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.
 
@@ -161,7 +161,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - but in every thing: Stop worrying. What you worried for? That's what Paul was saying. Everything means everything.
 
 
-**[Psalms 34:19](/bible/psalms/34#v19)**  *[[24:54](https://www.youtube.com/watch?v=SA52HcayWPk&t=1494s)]*
+**[Psalms 34:19](/bible/psalms/34#v19)**  *[[25:59](https://www.youtube.com/watch?v=SA52HcayWPk&t=1559s)]*
 
 - So as you can see, I'm touching on prayer right now.
 
@@ -170,7 +170,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - but the LORD: He's going to deliver us out of all our problems, all our troubles.
 
 
-**[1 Kings 3:9](/bible/1-kings/3#v9)**  *[[26:51](https://www.youtube.com/watch?v=SA52HcayWPk&t=1611s)]*
+**[1 Kings 3:9](/bible/1-kings/3#v9)**  *[[27:01](https://www.youtube.com/watch?v=SA52HcayWPk&t=1621s)]*
 
 > <sup>[9](/bible/1-kings/3#v9)</sup> Give therefore thy servant an understanding heart to judge thy people, that I may discern between good and bad: for who is able to judge this thy so great a people?
 
@@ -179,7 +179,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - that I may discern between: Some brothers know precepts, some brothers cannot discern good from evil. So just like Solomon prayed for a discerning heart, we also must pray for a discerning heart.
 
 
-**[Wisdom of Solomon 7:7](/bible/wisdom-of-solomon/7#v7)**  *[[27:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=1663s)]*
+**[Wisdom of Solomon 7:7](/bible/wisdom-of-solomon/7#v7)**  *[[28:11](https://www.youtube.com/watch?v=SA52HcayWPk&t=1691s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/7#v7)</sup> Wherefore I prayed, and understanding was given me: I called upon God, and the spirit of wisdom came to me.
 
@@ -188,7 +188,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - the spirit of wisdom: That's why we got to pray. You want that understanding heart, you want to be able to discern right from wrong.
 
 
-**[James 1:5-6](/bible/james/1#v5)**  *[[27:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=1663s)]*
+**[James 1:5-6](/bible/james/1#v5)**  *[[28:35](https://www.youtube.com/watch?v=SA52HcayWPk&t=1715s)]*
 
 > <sup>[5](/bible/james/1#v5)</sup> If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
 
@@ -201,7 +201,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - But let him ask: That's why I said meditating on the scriptures is meant to increase our faith, because the things we watch day by day and our lack of reading the four chapters a day start to chip away at our faith.
 
 
-**[1 Corinthians 14:14-15](/bible/1-corinthians/14#v14)**  *[[29:31](https://www.youtube.com/watch?v=SA52HcayWPk&t=1771s)]*
+**[1 Corinthians 14:14-15](/bible/1-corinthians/14#v14)**  *[[30:18](https://www.youtube.com/watch?v=SA52HcayWPk&t=1818s)]*
 
 > <sup>[14](/bible/1-corinthians/14#v14)</sup> For if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful.
 
@@ -214,7 +214,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - I will sing with the understanding: Know exactly what you're singing about. Understanding is the key.
 
 
-**[Matthew 6:9](/bible/matthew/6#v9)**  *[[31:22](https://www.youtube.com/watch?v=SA52HcayWPk&t=1882s)]*
+**[Matthew 6:9](/bible/matthew/6#v9)**  *[[32:18](https://www.youtube.com/watch?v=SA52HcayWPk&t=1938s)]*
 
 > <sup>[9](/bible/matthew/6#v9)</sup> After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.
 
@@ -223,7 +223,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - Our Father which art: So the first thing Christ instructs us is a prayer to the Father.
 
 
-**[Daniel 2:38-41](/bible/daniel/2#v38)**  *[[35:15](https://www.youtube.com/watch?v=SA52HcayWPk&t=2115s)]*
+**[Daniel 2:38-41](/bible/daniel/2#v38)**  *[[35:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=2141s)]*
 
 > <sup>[38](/bible/daniel/2#v38)</sup> And wheresoever the children of men dwell, the beasts of the field and the fowls of the heaven hath he given into thine hand, and hath made thee ruler over them all. Thou art this head of gold.
 
@@ -246,7 +246,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - but there shall be in it of the strength: And the reason we had 1441, because that's when Spain, which is a part of NATO, started to conquer us.
 
 
-**[Daniel 2:43-45](/bible/daniel/2#v43)**  *[[38:11](https://www.youtube.com/watch?v=SA52HcayWPk&t=2291s)]*
+**[Daniel 2:43-45](/bible/daniel/2#v43)**  *[[38:14](https://www.youtube.com/watch?v=SA52HcayWPk&t=2294s)]*
 
 > <sup>[43](/bible/daniel/2#v43)</sup> And whereas thou sawest iron mixed with miry clay, they shall mingle themselves with the seed of men: but they shall not cleave one to another, even as iron is not mixed with clay.
 
@@ -269,7 +269,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - the stone was cut: So that's Christ destroying all nations, all their power.
 
 
-**[Daniel 7:9](/bible/daniel/7#v9)**  *[[44:57](https://www.youtube.com/watch?v=SA52HcayWPk&t=2697s)]*
+**[Daniel 7:9](/bible/daniel/7#v9)**  *[[44:59](https://www.youtube.com/watch?v=SA52HcayWPk&t=2699s)]*
 
 > <sup>[9](/bible/daniel/7#v9)</sup> I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
 
@@ -280,14 +280,14 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - and the hair of his head: In order to have hair on your head, you got to have a body. And wool hair is afro hair.
 
 
-**[2 Esdras 10:54](/bible/2-esdras/10#v54)**  *[[47:33](https://www.youtube.com/watch?v=SA52HcayWPk&t=2853s)]*
+**[2 Esdras 10:54](/bible/2-esdras/10#v54)**  *[[47:40](https://www.youtube.com/watch?v=SA52HcayWPk&t=2860s)]*
 
 > <sup>[54](/bible/2-esdras/10#v54)</sup> For in the place wherein the Highest beginneth to shew his city, there can no man’s building be able to stand.
 
 - there can no man's building: No kingdom can stand when God's kingdom is here. So when you're saying thy kingdom come, you're saying Lord, destroy all kingdoms on this earth.
 
 
-**[Micah 4:1](/bible/micah/4#v1)**  *[[48:29](https://www.youtube.com/watch?v=SA52HcayWPk&t=2909s)]*
+**[Micah 4:1](/bible/micah/4#v1)**  *[[49:14](https://www.youtube.com/watch?v=SA52HcayWPk&t=2954s)]*
 
 > <sup>[1](/bible/micah/4#v1)</sup> But in the last days it shall come to pass, that the mountain of the house of the Lord shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it.
 
@@ -296,7 +296,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - Now that starts with the house, with our people. But then give me the precept in Zechariah.
 
 
-**[Micah 4:3](/bible/micah/4#v3)**  *[[50:10](https://www.youtube.com/watch?v=SA52HcayWPk&t=3010s)]*
+**[Micah 4:3](/bible/micah/4#v3)**  *[[50:59](https://www.youtube.com/watch?v=SA52HcayWPk&t=3059s)]*
 
 > <sup>[3](/bible/micah/4#v3)</sup> And he shall judge among many people, and rebuke strong nations afar off; and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up a sword against nation, neither shall they learn war any more.
 
@@ -309,26 +309,26 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - neither shall they learn: War will end when the 12 tribes are established on this planet earth. There will be no more wars.
 
 
-**[Psalms 82:6](/bible/psalms/82#v6)**  *[[53:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=3197s)]*
+**[Psalms 82:6](/bible/psalms/82#v6)**  *[[53:45](https://www.youtube.com/watch?v=SA52HcayWPk&t=3225s)]*
 
 > <sup>[6](/bible/psalms/82#v6)</sup> I have said, Ye are gods; and all of you are children of the most High.
 
 
-**[Zechariah 12:8](/bible/zechariah/12#v8)**  *[[53:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=3197s)]*
+**[Zechariah 12:8](/bible/zechariah/12#v8)**  *[[54:02](https://www.youtube.com/watch?v=SA52HcayWPk&t=3242s)]*
 
 > <sup>[8](/bible/zechariah/12#v8)</sup> In that day shall the Lord defend the inhabitants of Jerusalem; and he that is feeble among them at that day shall be as David; and the house of David shall be as God, as the angel of the Lord before them.
 
 - shall be as God: Y'all see that?
 
 
-**[Micah 4:5](/bible/micah/4#v5)**  *[[54:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=3257s)]*
+**[Micah 4:5](/bible/micah/4#v5)**  *[[54:22](https://www.youtube.com/watch?v=SA52HcayWPk&t=3262s)]*
 
 > <sup>[5](/bible/micah/4#v5)</sup> For all people will walk every one in the name of his god, and we will walk in the name of the Lord our God for ever and ever.
 
 - For all people will walk: You mean they're worshiping Allah and Buddha? No. Now we know who the God is, with the little g.
 
 
-**[Luke 19:17-19](/bible/luke/19#v17)**  *[[54:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=3257s)]*
+**[Luke 19:17-19](/bible/luke/19#v17)**  *[[54:45](https://www.youtube.com/watch?v=SA52HcayWPk&t=3285s)]*
 
 > <sup>[17](/bible/luke/19#v17)</sup> And he said unto him, Well, thou good servant: because thou hast been faithful in a very little, have thou authority over ten cities.
 
@@ -341,14 +341,14 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - Be thou also over five: You going to be a God over five cities, five kingdoms.
 
 
-**[Matthew 5:19](/bible/matthew/5#v19)**  *[[56:05](https://www.youtube.com/watch?v=SA52HcayWPk&t=3365s)]*
+**[Matthew 5:19](/bible/matthew/5#v19)**  *[[56:25](https://www.youtube.com/watch?v=SA52HcayWPk&t=3385s)]*
 
 > <sup>[19](/bible/matthew/5#v19)</sup> Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.
 
 - but whosoever shall do: So what we're doing now with our people, teaching our people the commandments: when we are lords over 10 cities, five cities, guess what, we're going to be teaching these nations God's laws.
 
 
-**[Micah 4:6-7](/bible/micah/4#v6)**  *[[56:54](https://www.youtube.com/watch?v=SA52HcayWPk&t=3414s)]*
+**[Micah 4:6-7](/bible/micah/4#v6)**  *[[57:10](https://www.youtube.com/watch?v=SA52HcayWPk&t=3430s)]*
 
 > <sup>[6](/bible/micah/4#v6)</sup> In that day, saith the Lord, will I assemble her that halteth, and I will gather her that is driven out, and her that I have afflicted;
 
@@ -365,35 +365,35 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - and the LORD shall reign: So that explains thy kingdom come.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[57:38](https://www.youtube.com/watch?v=SA52HcayWPk&t=3458s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[58:06](https://www.youtube.com/watch?v=SA52HcayWPk&t=3486s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
 - A city that is set: That's what we just read in Micah 4, about the Lord's house shall be established on the top of the mountains. So although it's spiritual, it's also literal.
 
 
-**[Matthew 6:10](/bible/matthew/6#v10)**  *[[58:34](https://www.youtube.com/watch?v=SA52HcayWPk&t=3514s)]*
+**[Matthew 6:10](/bible/matthew/6#v10)**  *[[58:47](https://www.youtube.com/watch?v=SA52HcayWPk&t=3527s)]*
 
 > <sup>[10](/bible/matthew/6#v10)</sup> Thy kingdom come. Thy will be done in earth, as it is in heaven.
 
 - in earth, as it is in heaven: Christians think everyone, when we die or whatever, we going to live up in the sky, play violins and eat hot dogs. That's not happening. It says in earth.
 
 
-**[1 John 5:14](/bible/1-john/5#v14)**  *[[59:26](https://www.youtube.com/watch?v=SA52HcayWPk&t=3566s)]*
+**[1 John 5:14](/bible/1-john/5#v14)**  *[[59:34](https://www.youtube.com/watch?v=SA52HcayWPk&t=3574s)]*
 
 > <sup>[14](/bible/1-john/5#v14)</sup> And this is the confidence that we have in him, that, if we ask any thing according to his will, he heareth us:
 
 - When we're sending up the Lord's Prayer, understand what you are saying.
 
 
-**[Psalms 40:8](/bible/psalms/40#v8)**  *[[59:26](https://www.youtube.com/watch?v=SA52HcayWPk&t=3566s)]*
+**[Psalms 40:8](/bible/psalms/40#v8)**  *[[1:00:10](https://www.youtube.com/watch?v=SA52HcayWPk&t=3610s)]*
 
 > <sup>[8](/bible/psalms/40#v8)</sup> I delight to do thy will, O my God: yea, thy law is within my heart.
 
 - I delight to do: So if we ask accordance to God's will, which is his law.
 
 
-**[James 4:2-3](/bible/james/4#v2)**  *[[1:01:22](https://www.youtube.com/watch?v=SA52HcayWPk&t=3682s)]*
+**[James 4:2-3](/bible/james/4#v2)**  *[[1:01:19](https://www.youtube.com/watch?v=SA52HcayWPk&t=3679s)]*
 
 > <sup>[2](/bible/james/4#v2)</sup> Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not.
 
@@ -406,7 +406,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - that ye may consume it upon your: So you got to examine yourself. Why? Why do you want a wife? Is it because you want a family?
 
 
-**[Zechariah 14:16-17](/bible/zechariah/14#v16)**  *[[1:04:31](https://www.youtube.com/watch?v=SA52HcayWPk&t=3871s)]*
+**[Zechariah 14:16-17](/bible/zechariah/14#v16)**  *[[1:04:49](https://www.youtube.com/watch?v=SA52HcayWPk&t=3889s)]*
 
 > <sup>[16](/bible/zechariah/14#v16)</sup> And it shall come to pass, that every one that is left of all the nations which came against Jerusalem shall even go up from year to year to worship the King, the Lord of hosts, and to keep the feast of tabernacles.
 
@@ -419,26 +419,26 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - even upon them shall be no rain: No rain means no crops. No crops mean the animals in your land die.
 
 
-**[Zechariah 14:19](/bible/zechariah/14#v19)**  *[[1:07:34](https://www.youtube.com/watch?v=SA52HcayWPk&t=4054s)]*
+**[Zechariah 14:19](/bible/zechariah/14#v19)**  *[[1:07:49](https://www.youtube.com/watch?v=SA52HcayWPk&t=4069s)]*
 
 > <sup>[19](/bible/zechariah/14#v19)</sup> This shall be the punishment of Egypt, and the punishment of all nations that come not up to keep the feast of tabernacles.
 
 - This shall be the punishment of Egypt: That's thy will be done in earth.
 
 
-**[Isaiah 66:23](/bible/isaiah/66#v23)**  *[[1:07:34](https://www.youtube.com/watch?v=SA52HcayWPk&t=4054s)]*
+**[Isaiah 66:23](/bible/isaiah/66#v23)**  *[[1:08:19](https://www.youtube.com/watch?v=SA52HcayWPk&t=4099s)]*
 
 > <sup>[23](/bible/isaiah/66#v23)</sup> And it shall come to pass, that from one new moon to another, and from one sabbath to another, shall all flesh come to worship before me, saith the Lord.
 
 - shall all flesh come: Everybody's going to be made to keep the Sabbath, and everyone's going to be forced to keep the new moon. That explains thy will be done in earth as it is in heaven.
 
 
-**[Matthew 6:11](/bible/matthew/6#v11)**  *[[1:08:31](https://www.youtube.com/watch?v=SA52HcayWPk&t=4111s)]*
+**[Matthew 6:11](/bible/matthew/6#v11)**  *[[1:09:09](https://www.youtube.com/watch?v=SA52HcayWPk&t=4149s)]*
 
 > <sup>[11](/bible/matthew/6#v11)</sup> Give us this day our daily bread.
 
 
-**[Sirach 29:21-23](/bible/sirach/29#v21)**  *[[1:08:31](https://www.youtube.com/watch?v=SA52HcayWPk&t=4111s)]*
+**[Sirach 29:21-23](/bible/sirach/29#v21)**  *[[1:09:25](https://www.youtube.com/watch?v=SA52HcayWPk&t=4165s)]*
 
 > <sup>[21](/bible/sirach/29#v21)</sup> The chief thing for life is water, and bread, and clothing, and an house to cover shame.
 
@@ -453,7 +453,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - Be it little or much: Because if you got a little or you got a lot, it's yours. Be content with that.
 
 
-**[Proverbs 30:8-9](/bible/proverbs/30#v8)**  *[[1:10:26](https://www.youtube.com/watch?v=SA52HcayWPk&t=4226s)]*
+**[Proverbs 30:8-9](/bible/proverbs/30#v8)**  *[[1:10:57](https://www.youtube.com/watch?v=SA52HcayWPk&t=4257s)]*
 
 > <sup>[8](/bible/proverbs/30#v8)</sup> Remove far from me vanity and lies: give me neither poverty nor riches; feed me with food convenient for me:
 
@@ -477,7 +477,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 - But godliness with contentment: Why does it say godliness? Godliness: learn who you are, learn God's laws, his moral laws, civil laws, ceremonial laws, dietary laws. Some brothers, some sisters are not content.
 
 
-**[1 Timothy 6:8](/bible/1-timothy/6#v8)**  *[[1:12:54](https://www.youtube.com/watch?v=SA52HcayWPk&t=4374s)]*
+**[1 Timothy 6:8](/bible/1-timothy/6#v8)**  *[[1:13:25](https://www.youtube.com/watch?v=SA52HcayWPk&t=4405s)]*
 
 > <sup>[8](/bible/1-timothy/6#v8)</sup> And having food and raiment let us be therewith content.
 
@@ -486,7 +486,7 @@ Reading from *Encyclopedia of the Jewish Diaspora* by M. Avrum Ehrlich, volume o
 
 <div class="reading">
 
-Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube.com/watch?v=SA52HcayWPk&t=4743s)]*
+Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:40](https://www.youtube.com/watch?v=SA52HcayWPk&t=4780s)]*
 
 > You cannot give a woman everything she needs.
 >
@@ -495,7 +495,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 </div>
 
 
-**[1 Timothy 6:9-10](/bible/1-timothy/6#v9)**  *[[1:19:52](https://www.youtube.com/watch?v=SA52HcayWPk&t=4792s)]*
+**[1 Timothy 6:9-10](/bible/1-timothy/6#v9)**  *[[1:20:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=4841s)]*
 
 > <sup>[9](/bible/1-timothy/6#v9)</sup> But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition.
 
@@ -506,14 +506,14 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - which while some coveted after: See the key word, coveted. Remember the last commandment: Thou shalt not covet. Cuz when you covet, it means you will go against God's laws to achieve what you want.
 
 
-**[Matthew 6:12](/bible/matthew/6#v12)**  *[[1:25:28](https://www.youtube.com/watch?v=SA52HcayWPk&t=5128s)]*
+**[Matthew 6:12](/bible/matthew/6#v12)**  *[[1:25:55](https://www.youtube.com/watch?v=SA52HcayWPk&t=5155s)]*
 
 > <sup>[12](/bible/matthew/6#v12)</sup> And forgive us our debts, as we forgive our debtors.
 
 - And forgive us our debts: Forgiveness, forgiveness.
 
 
-**[Matthew 6:14-15](/bible/matthew/6#v14)**  *[[1:25:28](https://www.youtube.com/watch?v=SA52HcayWPk&t=5128s)]*
+**[Matthew 6:14-15](/bible/matthew/6#v14)**  *[[1:26:09](https://www.youtube.com/watch?v=SA52HcayWPk&t=5169s)]*
 
 > <sup>[14](/bible/matthew/6#v14)</sup> For if ye forgive men their trespasses, your heavenly Father will also forgive you:
 >
@@ -522,7 +522,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - But if ye forgive: This is why when people in Israel speak evil of us, we must forgive them.
 
 
-**[1 John 1:10](/bible/1-john/1#v10)**  *[[1:27:12](https://www.youtube.com/watch?v=SA52HcayWPk&t=5232s)]*
+**[1 John 1:10](/bible/1-john/1#v10)**  *[[1:27:29](https://www.youtube.com/watch?v=SA52HcayWPk&t=5249s)]*
 
 > <sup>[10](/bible/1-john/1#v10)</sup> If we say that we have not sinned, we make him a liar, and his word is not in us.
 
@@ -531,7 +531,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - we make him a liar: We make God a liar.
 
 
-**[Sirach 28:1-3](/bible/sirach/28#v1)**  *[[1:28:09](https://www.youtube.com/watch?v=SA52HcayWPk&t=5289s)]*
+**[Sirach 28:1-3](/bible/sirach/28#v1)**  *[[1:28:14](https://www.youtube.com/watch?v=SA52HcayWPk&t=5294s)]*
 
 > <sup>[1](/bible/sirach/28#v1)</sup> He that revengeth shall find vengeance from the Lord, and he will surely keep his sins in remembrance.
 
@@ -546,7 +546,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - One man beareth: You think you're going to get pardoned by God and you hold hatred for us, who've done you no wrong?
 
 
-**[Matthew 18:21-22](/bible/matthew/18#v21)**  *[[1:29:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=5383s)]*
+**[Matthew 18:21-22](/bible/matthew/18#v21)**  *[[1:29:53](https://www.youtube.com/watch?v=SA52HcayWPk&t=5393s)]*
 
 > <sup>[21](/bible/matthew/18#v21)</sup> Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times?
 >
@@ -555,7 +555,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - until seventy times seven: A brother steals from you, and then he said, I'm sorry brother, I stole from you. Yes, you can forgive him. Does that mean you got to bring him back into your house? No. You can be brotherly from a distance.
 
 
-**[Leviticus 25:39-40](/bible/leviticus/25#v39)**  *[[1:31:22](https://www.youtube.com/watch?v=SA52HcayWPk&t=5482s)]*
+**[Leviticus 25:39-40](/bible/leviticus/25#v39)**  *[[1:31:39](https://www.youtube.com/watch?v=SA52HcayWPk&t=5499s)]*
 
 > <sup>[39](/bible/leviticus/25#v39)</sup> And if thy brother that dwelleth by thee be waxen poor, and be sold unto thee; thou shalt not compel him to serve as a bondservant:
 >
@@ -564,7 +564,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - but as an hired servant: So when the Bible talks about slaves or servants, obey your masters, that's what it's talking about. It's not talking about chattel slavery.
 
 
-**[Matthew 18:27-28](/bible/matthew/18#v27)**  *[[1:32:20](https://www.youtube.com/watch?v=SA52HcayWPk&t=5540s)]*
+**[Matthew 18:27-28](/bible/matthew/18#v27)**  *[[1:32:47](https://www.youtube.com/watch?v=SA52HcayWPk&t=5567s)]*
 
 > <sup>[27](/bible/matthew/18#v27)</sup> Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt.
 
@@ -575,28 +575,28 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - and took him by the throat: Laid hand, meaning he started to whoop the dude, beat him.
 
 
-*[[1:33:07](https://www.youtube.com/watch?v=SA52HcayWPk&t=5587s)]* **In The News: Family Guy, Stewie: "It's been 24 hours. Got my money?"** — That thing is funny, but that's what happened here in this parable.
+*[[1:34:02](https://www.youtube.com/watch?v=SA52HcayWPk&t=5642s)]* **In The News: Family Guy, Stewie: "It's been 24 hours. Got my money?"** — That thing is funny, but that's what happened here in this parable.
 
-**[Matthew 18:35](/bible/matthew/18#v35)**  *[[1:35:00](https://www.youtube.com/watch?v=SA52HcayWPk&t=5700s)]*
+**[Matthew 18:35](/bible/matthew/18#v35)**  *[[1:35:50](https://www.youtube.com/watch?v=SA52HcayWPk&t=5750s)]*
 
 > <sup>[35](/bible/matthew/18#v35)</sup> So likewise shall my heavenly Father do also unto you, if ye from your hearts forgive not every one his brother their trespasses.
 
 - So likewise shall my heavenly: Forgive us our debts as we forgive our debtors, meaning forgive us of our sins as we forgive those who sin against us.
 
 
-**[Matthew 6:13](/bible/matthew/6#v13)**  *[[1:35:53](https://www.youtube.com/watch?v=SA52HcayWPk&t=5753s)]*
+**[Matthew 6:13](/bible/matthew/6#v13)**  *[[1:36:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=5777s)]*
 
 > <sup>[13](/bible/matthew/6#v13)</sup> And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.
 
 
-**[James 1:14](/bible/james/1#v14)**  *[[1:36:51](https://www.youtube.com/watch?v=SA52HcayWPk&t=5811s)]*
+**[James 1:14](/bible/james/1#v14)**  *[[1:36:57](https://www.youtube.com/watch?v=SA52HcayWPk&t=5817s)]*
 
 > <sup>[14](/bible/james/1#v14)</sup> But every man is tempted, when he is drawn away of his own lust, and enticed.
 
 - But every man is tempted: Satan takes a look around in your soul, in your spirit, and sees various things that you've been battling with since childhood, and he uses that to tempt you.
 
 
-**[Luke 8:13](/bible/luke/8#v13)**  *[[1:36:51](https://www.youtube.com/watch?v=SA52HcayWPk&t=5811s)]*
+**[Luke 8:13](/bible/luke/8#v13)**  *[[1:37:42](https://www.youtube.com/watch?v=SA52HcayWPk&t=5862s)]*
 
 > <sup>[13](/bible/luke/8#v13)</sup> They on the rock are they, which, when they hear, receive the word with joy; and these have no root, which for a while believe, and in time of temptation fall away.
 
@@ -607,7 +607,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - and in time of temptation: And when temptation comes, you fall out this truth.
 
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:37:53](https://www.youtube.com/watch?v=SA52HcayWPk&t=5873s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:38:31](https://www.youtube.com/watch?v=SA52HcayWPk&t=5911s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -618,7 +618,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - and make not haste: It means don't leave this truth.
 
 
-**[Sirach 2:4-5](/bible/sirach/2#v4)**  *[[1:38:48](https://www.youtube.com/watch?v=SA52HcayWPk&t=5928s)]*
+**[Sirach 2:4-5](/bible/sirach/2#v4)**  *[[1:39:11](https://www.youtube.com/watch?v=SA52HcayWPk&t=5951s)]*
 
 > <sup>[4](/bible/sirach/2#v4)</sup> Whatsoever is brought upon thee take cheerfully, and be patient when thou art changed to a low estate.
 
@@ -631,14 +631,14 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - and acceptable men: The furnace of adversity is what burns out all the impurities in our hearts, in our souls.
 
 
-**[2 Peter 2:9](/bible/2-peter/2#v9)**  *[[1:39:34](https://www.youtube.com/watch?v=SA52HcayWPk&t=5974s)]*
+**[2 Peter 2:9](/bible/2-peter/2#v9)**  *[[1:40:15](https://www.youtube.com/watch?v=SA52HcayWPk&t=6015s)]*
 
 > <sup>[9](/bible/2-peter/2#v9)</sup> The Lord knoweth how to deliver the godly out of temptations, and to reserve the unjust unto the day of judgment to be punished:
 
 - The Lord knoweth: The godly, not the pervert.
 
 
-**[Revelation 3:10](/bible/revelation/3#v10)**  *[[1:40:33](https://www.youtube.com/watch?v=SA52HcayWPk&t=6033s)]*
+**[Revelation 3:10](/bible/revelation/3#v10)**  *[[1:40:52](https://www.youtube.com/watch?v=SA52HcayWPk&t=6052s)]*
 
 - There's another aspect of temptation, how the scriptures use it another way, a more deadly way.
 
@@ -649,7 +649,7 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 
 *[[1:41:38](https://www.youtube.com/watch?v=SA52HcayWPk&t=6098s)]* **In The News: A man in a Facebook post: "As far as we're concerned, your Jesus is contaminated just like everything else you tried to force upon us."** — That's a good clip.
 
-**[Revelation 18:18-19](/bible/revelation/18#v18)**  *[[1:41:38](https://www.youtube.com/watch?v=SA52HcayWPk&t=6098s)]*
+**[Revelation 18:18-19](/bible/revelation/18#v18)**  *[[1:41:51](https://www.youtube.com/watch?v=SA52HcayWPk&t=6111s)]*
 
 > <sup>[18](/bible/revelation/18#v18)</sup> And cried when they saw the smoke of her burning, saying, What city is like unto this great city!
 
@@ -660,11 +660,11 @@ Reading from *Robert Mugabe quotes* (on screen)  *[[1:19:03](https://www.youtube
 - for in one hour is she: That is the hour of temptation.
 
 
-*[[1:44:50](https://www.youtube.com/watch?v=SA52HcayWPk&t=6290s)]* So Christ taught us how to pray. So what I found: the brother said, your Jesus is contaminated. I love that line.
+*[[1:45:21](https://www.youtube.com/watch?v=SA52HcayWPk&t=6321s)]* So Christ taught us how to pray. So what I found: the brother said, your Jesus is contaminated. I love that line.
 
 <div class="reading">
 
-Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bond  *[[1:45:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=6341s)]*
+Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bond  *[[1:45:50](https://www.youtube.com/watch?v=SA52HcayWPk&t=6350s)]*
 
 > It is an open secret that Cesare Borgia, the son of Pope Alexander, had posed for it.
 
@@ -675,7 +675,7 @@ Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bon
 </div>
 
 
-**[Daniel 11:36](/bible/daniel/11#v36)**  *[[1:47:45](https://www.youtube.com/watch?v=SA52HcayWPk&t=6465s)]*
+**[Daniel 11:36](/bible/daniel/11#v36)**  *[[1:48:38](https://www.youtube.com/watch?v=SA52HcayWPk&t=6518s)]*
 
 > <sup>[36](/bible/daniel/11#v36)</sup> And the king shall do according to his will; and he shall exalt himself, and magnify himself above every god, and shall speak marvellous things against the God of gods, and shall prosper till the indignation be accomplished: for that that is determined shall be done.
 
@@ -686,14 +686,14 @@ Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bon
 - and shall prosper till: This white man I'm talking about has prospered since their inception in all the evils that they have spoken against this Bible.
 
 
-**[2 Thessalonians 2:4](/bible/2-thessalonians/2#v4)**  *[[1:49:37](https://www.youtube.com/watch?v=SA52HcayWPk&t=6577s)]*
+**[2 Thessalonians 2:4](/bible/2-thessalonians/2#v4)**  *[[1:49:50](https://www.youtube.com/watch?v=SA52HcayWPk&t=6590s)]*
 
 > <sup>[4](/bible/2-thessalonians/2#v4)</sup> Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.
 
 - Who opposeth and exalteth: Notice it's saying the same exact thing as Daniel 11:36.
 
 
-**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:50:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=6641s)]*
+**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:51:06](https://www.youtube.com/watch?v=SA52HcayWPk&t=6666s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -706,7 +706,7 @@ Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bon
 - from the foundation of the world: The wicked were chosen to be wicked from the foundation of the world, just like the righteous was chosen from the foundation of the world.
 
 
-**[Revelation 1:1](/bible/revelation/1#v1)**  *[[1:52:15](https://www.youtube.com/watch?v=SA52HcayWPk&t=6735s)]*
+**[Revelation 1:1](/bible/revelation/1#v1)**  *[[1:53:03](https://www.youtube.com/watch?v=SA52HcayWPk&t=6783s)]*
 
 - Christians was so angry that I said Satan was not kicked out of heaven. They said there was war in heaven, in Revelation 12.
 
@@ -715,21 +715,21 @@ Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bon
 - things which must: Meaning what we're about to read in the book of Revelation are things that are about to come to pass in the future, not the past.
 
 
-**[Revelation 12:7](/bible/revelation/12#v7)**  *[[1:53:03](https://www.youtube.com/watch?v=SA52HcayWPk&t=6783s)]*
+**[Revelation 12:7](/bible/revelation/12#v7)**  *[[1:54:00](https://www.youtube.com/watch?v=SA52HcayWPk&t=6840s)]*
 
 > <sup>[7](/bible/revelation/12#v7)</sup> And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels,
 
 - And there was war in heaven: This is what they use.
 
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:54:58](https://www.youtube.com/watch?v=SA52HcayWPk&t=6898s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:55:00](https://www.youtube.com/watch?v=SA52HcayWPk&t=6900s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
 - Now is come salvation: After Satan's cast down, it says now is come salvation. These Christians said all of these verses happen at the beginning of creation.
 
 
-**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[1:55:50](https://www.youtube.com/watch?v=SA52HcayWPk&t=6950s)]*
+**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[1:56:31](https://www.youtube.com/watch?v=SA52HcayWPk&t=6991s)]*
 
 - To be cast out means from your rulership.
 
@@ -738,28 +738,28 @@ Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bon
 - and cast down: We had dominion, we had rulership, and we lost it. We were cast down to the earth, meaning from rulership to slaves.
 
 
-**[Genesis 37:10](/bible/genesis/37#v10)**  *[[1:58:42](https://www.youtube.com/watch?v=SA52HcayWPk&t=7122s)]*
+**[Genesis 37:10](/bible/genesis/37#v10)**  *[[1:58:34](https://www.youtube.com/watch?v=SA52HcayWPk&t=7114s)]*
 
 > <sup>[10](/bible/genesis/37#v10)</sup> And he told it to his father, and to his brethren: and his father rebuked him, and said unto him, What is this dream that thou hast dreamed? Shall I and thy mother and thy brethren indeed come to bow down ourselves to thee to the earth?
 
 - Shall I and thy mother and thy brethren: So those stars represented his brothers.
 
 
-**[Revelation 12:1](/bible/revelation/12#v1)**  *[[1:58:42](https://www.youtube.com/watch?v=SA52HcayWPk&t=7122s)]*
+**[Revelation 12:1](/bible/revelation/12#v1)**  *[[1:59:13](https://www.youtube.com/watch?v=SA52HcayWPk&t=7153s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
 - a woman clothed: The sun and the moon represent light.
 
 
-**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[1:58:42](https://www.youtube.com/watch?v=SA52HcayWPk&t=7122s)]*
+**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[1:59:35](https://www.youtube.com/watch?v=SA52HcayWPk&t=7175s)]*
 
 > <sup>[23](/bible/proverbs/6#v23)</sup> For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life:
 
 - and the law is light: The law is light.
 
 
-**[Revelation 12:2-3](/bible/revelation/12#v2)**  *[[1:59:42](https://www.youtube.com/watch?v=SA52HcayWPk&t=7182s)]*
+**[Revelation 12:2-3](/bible/revelation/12#v2)**  *[[2:00:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=7217s)]*
 
 - So now we got the thought: those stars represent the Israelites, and the light of the sun, the light of the moon represent God's law. Those 12 stars represented 12 tribes of Israel.
 
@@ -770,19 +770,19 @@ Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bon
 - a great red dragon: Why does it say red?
 
 
-**[Job 30:29](/bible/job/30#v29)**  *[[2:00:37](https://www.youtube.com/watch?v=SA52HcayWPk&t=7237s)]*
+**[Job 30:29](/bible/job/30#v29)**  *[[2:00:59](https://www.youtube.com/watch?v=SA52HcayWPk&t=7259s)]*
 
 > <sup>[29](/bible/job/30#v29)</sup> I am a brother to dragons, and a companion to owls.
 
 
-**[Genesis 25:25](/bible/genesis/25#v25)**  *[[2:00:37](https://www.youtube.com/watch?v=SA52HcayWPk&t=7237s)]*
+**[Genesis 25:25](/bible/genesis/25#v25)**  *[[2:01:21](https://www.youtube.com/watch?v=SA52HcayWPk&t=7281s)]*
 
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
 - And the first came: Esau was red. That's the reference point.
 
 
-**[Revelation 12:3](/bible/revelation/12#v3)**  *[[2:01:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=7301s)]*
+**[Revelation 12:3](/bible/revelation/12#v3)**  *[[2:01:35](https://www.youtube.com/watch?v=SA52HcayWPk&t=7295s)]*
 
 > <sup>[3](/bible/revelation/12#v3)</sup> And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
 
@@ -791,7 +791,7 @@ Reading from *The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bon
 
 <div class="reading">
 
-Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=7301s)]*
+Reading from The breakdown for the seven heads (on screen)  *[[2:02:28](https://www.youtube.com/watch?v=SA52HcayWPk&t=7348s)]*
 
 > Seven heads: Greece, Rome, Spain, France, Germany, Russia, Great Britain.
 >
@@ -800,7 +800,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 </div>
 
 
-**[Revelation 12:4](/bible/revelation/12#v4)**  *[[2:02:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=7361s)]*
+**[Revelation 12:4](/bible/revelation/12#v4)**  *[[2:02:50](https://www.youtube.com/watch?v=SA52HcayWPk&t=7370s)]*
 
 > <sup>[4](/bible/revelation/12#v4)</sup> And his tail drew the third part of the stars of heaven, and did cast them to the earth: and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born.
 
@@ -809,14 +809,14 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - for to devour her child: So now, what is that talking about?
 
 
-**[Revelation 12:5](/bible/revelation/12#v5)**  *[[2:05:33](https://www.youtube.com/watch?v=SA52HcayWPk&t=7533s)]*
+**[Revelation 12:5](/bible/revelation/12#v5)**  *[[2:05:52](https://www.youtube.com/watch?v=SA52HcayWPk&t=7552s)]*
 
 > <sup>[5](/bible/revelation/12#v5)</sup> And she brought forth a man child, who was to rule all nations with a rod of iron: and her child was caught up unto God, and to his throne.
 
 - Now we know that this dragon represents who, brothers? Herod, Esau.
 
 
-**[Revelation 12:6](/bible/revelation/12#v6)**  *[[2:06:28](https://www.youtube.com/watch?v=SA52HcayWPk&t=7588s)]*
+**[Revelation 12:6](/bible/revelation/12#v6)**  *[[2:06:58](https://www.youtube.com/watch?v=SA52HcayWPk&t=7618s)]*
 
 - So that's Christ being taken up into a clouded chariot.
 
@@ -825,21 +825,21 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - And the woman fled: That wilderness is referring to Africa, deeper into the continent of Africa. Matthew 2:13, the angel told Joseph to flee where? Into Egypt.
 
 
-**[Luke 21:21](/bible/luke/21#v21)**  *[[2:07:21](https://www.youtube.com/watch?v=SA52HcayWPk&t=7641s)]*
+**[Luke 21:21](/bible/luke/21#v21)**  *[[2:07:45](https://www.youtube.com/watch?v=SA52HcayWPk&t=7665s)]*
 
 > <sup>[21](/bible/luke/21#v21)</sup> Then let them which are in Judea flee to the mountains; and let them which are in the midst of it depart out; and let not them that are in the countries enter thereinto.
 
 - Then let them which are in Judea: He's still referring to the mountains of Africa. So millions of Israelites fled deeper into the interiors of Africa.
 
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[2:09:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=7757s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[2:09:26](https://www.youtube.com/watch?v=SA52HcayWPk&t=7766s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
 - that in the place where: In Malachi chapter 4, Elijah would come first and wake the tribe of Judah up first. Where was that? Here in America.
 
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[2:10:07](https://www.youtube.com/watch?v=SA52HcayWPk&t=7807s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[2:10:28](https://www.youtube.com/watch?v=SA52HcayWPk&t=7828s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -857,7 +857,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - But chose the tribe: See what he called Judah?
 
 
-**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[2:11:12](https://www.youtube.com/watch?v=SA52HcayWPk&t=7872s)]*
+**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[2:11:48](https://www.youtube.com/watch?v=SA52HcayWPk&t=7908s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 
@@ -868,7 +868,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - happy shall he be: So now we understand: Zion was Judah, daughter of Babylon is Edom.
 
 
-**[Revelation 12:6-7](/bible/revelation/12#v6)**  *[[2:12:08](https://www.youtube.com/watch?v=SA52HcayWPk&t=7928s)]*
+**[Revelation 12:6-7](/bible/revelation/12#v6)**  *[[2:12:40](https://www.youtube.com/watch?v=SA52HcayWPk&t=7960s)]*
 
 > <sup>[6](/bible/revelation/12#v6)</sup> And the woman fled into the wilderness, where she hath a place prepared of God, that they should feed her there a thousand two hundred and threescore days.
 
@@ -881,14 +881,14 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - Michael and his angels: So this is war in heaven: God's angelic forces, the chariots of Israel, fighting against Esau and his allies.
 
 
-**[Revelation 19:11](/bible/revelation/19#v11)**  *[[2:13:04](https://www.youtube.com/watch?v=SA52HcayWPk&t=7984s)]*
+**[Revelation 19:11](/bible/revelation/19#v11)**  *[[2:13:49](https://www.youtube.com/watch?v=SA52HcayWPk&t=8029s)]*
 
 > <sup>[11](/bible/revelation/19#v11)</sup> And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war.
 
 - and in righteousness he doth: Make what? Make war.
 
 
-**[Revelation 19:15](/bible/revelation/19#v15)**  *[[2:14:02](https://www.youtube.com/watch?v=SA52HcayWPk&t=8042s)]*
+**[Revelation 19:15](/bible/revelation/19#v15)**  *[[2:14:35](https://www.youtube.com/watch?v=SA52HcayWPk&t=8075s)]*
 
 > <sup>[15](/bible/revelation/19#v15)</sup> And out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron: and he treadeth the winepress of the fierceness and wrath of Almighty God.
 
@@ -897,7 +897,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - the winepress of the fierceness: He's coming back angry.
 
 
-**[Revelation 19:20](/bible/revelation/19#v20)**  *[[2:15:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=8141s)]*
+**[Revelation 19:20](/bible/revelation/19#v20)**  *[[2:16:05](https://www.youtube.com/watch?v=SA52HcayWPk&t=8165s)]*
 
 > <sup>[20](/bible/revelation/19#v20)</sup> And the beast was taken, and with him the false prophet that wrought miracles before him, with which he deceived them that had received the mark of the beast, and them that worshipped his image. These both were cast alive into a lake of fire burning with brimstone.
 
@@ -908,7 +908,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - were cast alive: That's nuclear destruction.
 
 
-**[2 Esdras 13:31-33](/bible/2-esdras/13#v31)**  *[[2:17:18](https://www.youtube.com/watch?v=SA52HcayWPk&t=8238s)]*
+**[2 Esdras 13:31-33](/bible/2-esdras/13#v31)**  *[[2:17:28](https://www.youtube.com/watch?v=SA52HcayWPk&t=8248s)]*
 
 > <sup>[31](/bible/2-esdras/13#v31)</sup> And one shall undertake to fight against another, one city against another, one place against another, one people against another, and one realm against another.
 
@@ -923,42 +923,42 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - every man shall in their own: That lets you know that when Christ returns, it's going to be the midst of World War 3.
 
 
-**[2 Esdras 13:38](/bible/2-esdras/13#v38)**  *[[2:18:53](https://www.youtube.com/watch?v=SA52HcayWPk&t=8333s)]*
+**[2 Esdras 13:38](/bible/2-esdras/13#v38)**  *[[2:19:00](https://www.youtube.com/watch?v=SA52HcayWPk&t=8340s)]*
 
 > <sup>[38](/bible/2-esdras/13#v38)</sup> And shall lay before them their evil thoughts, and the torments wherewith they shall begin to be tormented, which are like unto a flame: and he shall destroy them without labour by the law which is like unto fire.
 
 - and he shall destroy them without: That's the sword that in Revelation 19 came out of Christ's mouth. The law.
 
 
-**[Revelation 20:2](/bible/revelation/20#v2)**  *[[2:19:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=8383s)]*
+**[Revelation 20:2](/bible/revelation/20#v2)**  *[[2:19:56](https://www.youtube.com/watch?v=SA52HcayWPk&t=8396s)]*
 
 > <sup>[2](/bible/revelation/20#v2)</sup> And he laid hold on the dragon, that old serpent, which is the Devil, and Satan, and bound him a thousand years,
 
 - And he laid hold: Cuz the dragon there represents two things: represents Esau and the spiritual demon Satan. It is a two-fold meaning.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[2:20:27](https://www.youtube.com/watch?v=SA52HcayWPk&t=8427s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[2:20:41](https://www.youtube.com/watch?v=SA52HcayWPk&t=8441s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
 - which say they are Jews: So these people are the synagogue of Satan. So when we're reading about Satan being bound, that includes them also.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[2:21:28](https://www.youtube.com/watch?v=SA52HcayWPk&t=8488s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[2:21:47](https://www.youtube.com/watch?v=SA52HcayWPk&t=8507s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
 - behold, the devil: Who was casting us into prison? Herod, the Romans. He's calling them the devil.
 
 
-**[Revelation 20:3](/bible/revelation/20#v3)**  *[[2:22:21](https://www.youtube.com/watch?v=SA52HcayWPk&t=8541s)]*
+**[Revelation 20:3](/bible/revelation/20#v3)**  *[[2:22:25](https://www.youtube.com/watch?v=SA52HcayWPk&t=8545s)]*
 
 > <sup>[3](/bible/revelation/20#v3)</sup> And cast him into the bottomless pit, and shut him up, and set a seal upon him, that he should deceive the nations no more, till the thousand years should be fulfilled: and after that he must be loosed a little season.
 
 - And cast him into: Cast him into Europe, the Caucasus Mountains.
 
 
-**[Isaiah 24:16](/bible/isaiah/24#v16)**  *[[2:23:12](https://www.youtube.com/watch?v=SA52HcayWPk&t=8592s)]*
+**[Isaiah 24:16](/bible/isaiah/24#v16)**  *[[2:23:09](https://www.youtube.com/watch?v=SA52HcayWPk&t=8589s)]*
 
 > <sup>[16](/bible/isaiah/24#v16)</sup> From the uttermost part of the earth have we heard songs, even glory to the righteous. But I said, My leanness, my leanness, woe unto me! the treacherous dealers have dealt treacherously; yea, the treacherous dealers have dealt very treacherously.
 
@@ -967,7 +967,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - the treacherous dealers: That's the white man. There's nobody more treacherous than Esau. He's the one that makes promises and breaks them over and over.
 
 
-**[Isaiah 24:21-22](/bible/isaiah/24#v21)**  *[[2:26:12](https://www.youtube.com/watch?v=SA52HcayWPk&t=8772s)]*
+**[Isaiah 24:21-22](/bible/isaiah/24#v21)**  *[[2:26:09](https://www.youtube.com/watch?v=SA52HcayWPk&t=8769s)]*
 
 > <sup>[21](/bible/isaiah/24#v21)</sup> And it shall come to pass in that day, that the Lord shall punish the host of the high ones that are on high, and the kings of the earth upon the earth.
 
@@ -978,7 +978,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - as prisoners are gathered: That's the same thing Revelation 20 said.
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[2:26:59](https://www.youtube.com/watch?v=SA52HcayWPk&t=8819s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[2:27:29](https://www.youtube.com/watch?v=SA52HcayWPk&t=8849s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -987,14 +987,14 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - and his angels were cast: And his allies were cast out with him.
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[2:28:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=8923s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[2:28:52](https://www.youtube.com/watch?v=SA52HcayWPk&t=8932s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
 - take up this proverb: The king of Babylon, which is a metaphor for America.
 
 
-**[Isaiah 14:12-13](/bible/isaiah/14#v12)**  *[[2:28:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=8923s)]*
+**[Isaiah 14:12-13](/bible/isaiah/14#v12)**  *[[2:29:14](https://www.youtube.com/watch?v=SA52HcayWPk&t=8954s)]*
 
 > <sup>[12](/bible/isaiah/14#v12)</sup> How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!
 
@@ -1011,7 +1011,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - I will sit also upon the mount: That's North America. The congregation is us.
 
 
-**[Isaiah 14:16-17](/bible/isaiah/14#v16)**  *[[2:33:27](https://www.youtube.com/watch?v=SA52HcayWPk&t=9207s)]*
+**[Isaiah 14:16-17](/bible/isaiah/14#v16)**  *[[2:34:04](https://www.youtube.com/watch?v=SA52HcayWPk&t=9244s)]*
 
 - When a nation sits on you, it means they have conquered you, dominated you, they rule you.
 
@@ -1026,7 +1026,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - that opened not the house: They not letting us go.
 
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[2:35:20](https://www.youtube.com/watch?v=SA52HcayWPk&t=9320s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[2:36:25](https://www.youtube.com/watch?v=SA52HcayWPk&t=9385s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
@@ -1035,7 +1035,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - for the accuser of our brethren: How do they accuse us? Their media.
 
 
-**[Revelation 12:11](/bible/revelation/12#v11)**  *[[2:37:46](https://www.youtube.com/watch?v=SA52HcayWPk&t=9466s)]*
+**[Revelation 12:11](/bible/revelation/12#v11)**  *[[2:37:54](https://www.youtube.com/watch?v=SA52HcayWPk&t=9474s)]*
 
 > <sup>[11](/bible/revelation/12#v11)</sup> And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.
 
@@ -1044,7 +1044,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - and by the word of their testimony: The word of our testimony is the testimony of Christ. Our testimony must be Christ's testimony.
 
 
-**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[2:38:37](https://www.youtube.com/watch?v=SA52HcayWPk&t=9517s)]*
+**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[2:38:58](https://www.youtube.com/watch?v=SA52HcayWPk&t=9538s)]*
 
 > <sup>[11](/bible/psalms/132#v11)</sup> The Lord hath sworn in truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne.
 
@@ -1055,21 +1055,21 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - If thy children: Not your testimony. We got to keep the Lord's testimony.
 
 
-**[Romans 8:36](/bible/romans/8#v36)**  *[[2:39:24](https://www.youtube.com/watch?v=SA52HcayWPk&t=9564s)]*
+**[Romans 8:36](/bible/romans/8#v36)**  *[[2:40:22](https://www.youtube.com/watch?v=SA52HcayWPk&t=9622s)]*
 
 > <sup>[36](/bible/romans/8#v36)</sup> As it is written, For thy sake we are killed all the day long; we are accounted as sheep for the slaughter.
 
 - For thy sake we are killed: Now why would Paul say that? Because our life is not our own. We will enter persecution and tribulation.
 
 
-**[2 Timothy 3:12](/bible/2-timothy/3#v12)**  *[[2:40:22](https://www.youtube.com/watch?v=SA52HcayWPk&t=9622s)]*
+**[2 Timothy 3:12](/bible/2-timothy/3#v12)**  *[[2:40:52](https://www.youtube.com/watch?v=SA52HcayWPk&t=9652s)]*
 
 > <sup>[12](/bible/2-timothy/3#v12)</sup> Yea, and all that will live godly in Christ Jesus shall suffer persecution.
 
 - Yea, and all that will live: It doesn't say might. It says shall suffer persecution.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[2:41:17](https://www.youtube.com/watch?v=SA52HcayWPk&t=9677s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[2:41:34](https://www.youtube.com/watch?v=SA52HcayWPk&t=9694s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -1078,7 +1078,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - because he knoweth: How does he know? Because he sees the Israelites waking up.
 
 
-**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:44:30](https://www.youtube.com/watch?v=SA52HcayWPk&t=9870s)]*
+**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:44:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=9883s)]*
 
 > <sup>[14](/bible/revelation/12#v14)</sup> And to the woman were given two wings of a great eagle, that she might fly into the wilderness, into her place, where she is nourished for a time, and times, and half a time, from the face of the serpent.
 
@@ -1089,7 +1089,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - where she is nourished: Who's nourishing us, brothers? Esau, the serpent, the great red dragon. Welfare, Section 8, jobs, WIC.
 
 
-**[Revelation 12:15](/bible/revelation/12#v15)**  *[[2:47:32](https://www.youtube.com/watch?v=SA52HcayWPk&t=10052s)]*
+**[Revelation 12:15](/bible/revelation/12#v15)**  *[[2:48:08](https://www.youtube.com/watch?v=SA52HcayWPk&t=10088s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -1103,7 +1103,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - But we have this treasure: We're the ones as the earth helping the woman, going out teaching and teaching the rest of our people to wake them up.
 
 
-**[Revelation 12:16-17](/bible/revelation/12#v16)**  *[[2:49:06](https://www.youtube.com/watch?v=SA52HcayWPk&t=10146s)]*
+**[Revelation 12:16-17](/bible/revelation/12#v16)**  *[[2:48:54](https://www.youtube.com/watch?v=SA52HcayWPk&t=10134s)]*
 
 > <sup>[16](/bible/revelation/12#v16)</sup> And the earth helped the woman, and the earth opened her mouth, and swallowed up the flood which the dragon cast out of his mouth.
 
@@ -1114,7 +1114,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 - which keep the commandments: Cuz that's what the dragon is angry with: keeping the commandments of God.
 
 
-**[Isaiah 59:19-20](/bible/isaiah/59#v19)**  *[[2:49:49](https://www.youtube.com/watch?v=SA52HcayWPk&t=10189s)]*
+**[Isaiah 59:19-20](/bible/isaiah/59#v19)**  *[[2:50:43](https://www.youtube.com/watch?v=SA52HcayWPk&t=10243s)]*
 
 > <sup>[19](/bible/isaiah/59#v19)</sup> So shall they fear the name of the Lord from the west, and his glory from the rising of the sun. When the enemy shall come in like a flood, the Spirit of the Lord shall lift up a standard against him.
 
@@ -1129,7 +1129,7 @@ Reading from The breakdown for the seven heads (on screen)  *[[2:01:41](https://
 
 ## In Closing
 
-*[[2:52:05](https://www.youtube.com/watch?v=SA52HcayWPk&t=10325s)]* With that, brothers: 12 tribes, 12 tribes, 12 tribes. And with that we say shalom. I hope y'all got it. I hope you glean from it.
+*[[2:52:35](https://www.youtube.com/watch?v=SA52HcayWPk&t=10355s)]* With that, brothers: 12 tribes, 12 tribes, 12 tribes. And with that we say shalom. I hope y'all got it. I hope you glean from it.
 
 ---
 

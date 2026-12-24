@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 
 ## Introduction
 
-*[[2:05](https://www.youtube.com/watch?v=7UmR0A--9WM&t=125s)]* The mistakes we make in this truth: in this truth we do make mistakes, we do make errors, we at times find ourselves in sin, because as we become born again, say at 30 years old, you have 30 years of sin, indoctrination, lies and philosophies in your head that you have to push from your spirit. It is not enough to know that we are Israelites; we must bring forth good fruit, know what sin is by the law, get back up when we fall, separate from the wicked and strive, because once saved always saved is a lie.
+*[[1:52](https://www.youtube.com/watch?v=7UmR0A--9WM&t=112s)]* The mistakes we make in this truth: in this truth we do make mistakes, we do make errors, we at times find ourselves in sin, because as we become born again, say at 30 years old, you have 30 years of sin, indoctrination, lies and philosophies in your head that you have to push from your spirit. It is not enough to know that we are Israelites; we must bring forth good fruit, know what sin is by the law, get back up when we fall, separate from the wicked and strive, because once saved always saved is a lie.
 
 ## Scriptures Opened
 
-**[Matthew 3:8-10](/bible/matthew/3#v8)**  *[[3:06](https://www.youtube.com/watch?v=7UmR0A--9WM&t=186s)]*
+**[Matthew 3:8-10](/bible/matthew/3#v8)**  *[[3:55](https://www.youtube.com/watch?v=7UmR0A--9WM&t=235s)]*
 
 > <sup>[8](/bible/matthew/3#v8)</sup> Bring forth therefore fruits meet for repentance:
 >
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - Many of your listeners may have come to the realization that they're Israelites, but now they must bring forth good fruits.
 
 
-**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[5:08](https://www.youtube.com/watch?v=7UmR0A--9WM&t=308s)]*
+**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[6:04](https://www.youtube.com/watch?v=7UmR0A--9WM&t=364s)]*
 
 > <sup>[22](/bible/galatians/5#v22)</sup> But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
 >
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
     His commandments are not grievous: they're not hard at all, but the world teaches you the commandments are hard and grievous. The commandments he's making reference to is the moral laws and the civil laws, and the ceremonial, which goes with God's holidays; those are very easy to do.
 
 
-**[1 Kings 8:46](/bible/1-kings/8#v46)**  *[[10:17](https://www.youtube.com/watch?v=7UmR0A--9WM&t=617s)]*
+**[1 Kings 8:46](/bible/1-kings/8#v46)**  *[[10:56](https://www.youtube.com/watch?v=7UmR0A--9WM&t=656s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - But that is not an excuse. Many times we come into this truth and we like to make excuses for our sins.
 
 
-**[1 John 3:4](/bible/1-john/3#v4)**  *[[11:20](https://www.youtube.com/watch?v=7UmR0A--9WM&t=680s)]*
+**[1 John 3:4](/bible/1-john/3#v4)**  *[[12:16](https://www.youtube.com/watch?v=7UmR0A--9WM&t=736s)]*
 
 > <sup>[4](/bible/1-john/3#v4)</sup> Whosoever committeth sin transgresseth also the law: for sin is the transgression of the law.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - We want mercy from the Almighty, so the stipulation is: return as Israel, accept his son and keep the commandments. That is the stipulation that he requires of us.
 
 
-**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[13:15](https://www.youtube.com/watch?v=7UmR0A--9WM&t=795s)]*
+**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[13:37](https://www.youtube.com/watch?v=7UmR0A--9WM&t=817s)]*
 
 > <sup>[14](/bible/2-chronicles/7#v14)</sup> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - Then will the Lord hear your prayers, and will forgive their sin and will heal their land. That's the prophecy, but we have to do it in that order.
 
 
-**[Isaiah 63:16-19](/bible/isaiah/63#v16)**  *[[14:11](https://www.youtube.com/watch?v=7UmR0A--9WM&t=851s)]*
+**[Isaiah 63:16-19](/bible/isaiah/63#v16)**  *[[14:30](https://www.youtube.com/watch?v=7UmR0A--9WM&t=870s)]*
 
 > <sup>[16](/bible/isaiah/63#v16)</sup> Doubtless thou art our father, though Abraham be ignorant of us, and Israel acknowledge us not: thou, O Lord, art our father, our redeemer; thy name is from everlasting.
 >
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
     **Host:** Israel is our surname. **Bishop Nathanyel:** Isaiah 44:5, exactly.
 
 
-**[Hebrews 11:25](/bible/hebrews/11#v25)**  *[[17:59](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1079s)]*
+**[Hebrews 11:25](/bible/hebrews/11#v25)**  *[[18:47](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1127s)]*
 
 > <sup>[25](/bible/hebrews/11#v25)</sup> Choosing rather to suffer affliction with the people of God, than to enjoy the pleasures of sin for a season;
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - Some of us like the pleasure of sin when it comes to marijuana or ganja; some of us when it comes to adultery, orgies, homosexuality; some of us when it comes to drunkenness, or excess of eating, gluttony; some of us like the pleasure of sin in gossip and hatred. These types of things we must give up, because they're temporary.
 
 
-**[Ecclesiastes 8:11-12](/bible/ecclesiastes/8#v11)**  *[[20:02](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1202s)]*
+**[Ecclesiastes 8:11-12](/bible/ecclesiastes/8#v11)**  *[[20:15](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1215s)]*
 
 > <sup>[11](/bible/ecclesiastes/8#v11)</sup> Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.
 >
@@ -174,7 +174,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
     The wages of sin is death: you're building up a spiritual bank account of sin.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[21:53](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1313s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[22:24](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1344s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - I don't want anyone to make excuse for their sins.
 
 
-**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[23:50](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1430s)]*
+**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[24:03](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1443s)]*
 
 > <sup>[13](/bible/proverbs/28#v13)</sup> He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
     Before we get to Psalm 51, look at Proverbs 28 verse 4. You see that.
 
 
-**[Proverbs 28:9](/bible/proverbs/28#v9)**  *[[25:43](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1543s)]*
+**[Proverbs 28:9](/bible/proverbs/28#v9)**  *[[26:14](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1574s)]*
 
 > <sup>[9](/bible/proverbs/28#v9)</sup> He that turneth away his ear from hearing the law, even his prayer shall be abomination.
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - This is why we suffer so as a people. We suffer poverty, colonialization and slavery; this is why we suffer.
 
 
-**[Psalms 51:1-3](/bible/psalms/51#v1)**  *[[26:38](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1598s)]*
+**[Psalms 51:1-3](/bible/psalms/51#v1)**  *[[27:11](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1631s)]*
 
 > <sup>[1](/bible/psalms/51#v1)</sup> Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions.
 >
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - In order to acknowledge our transgressions we must know what sins are that we have broken.
 
 
-**[Romans 7:7](/bible/romans/7#v7)**  *[[28:32](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1712s)]*
+**[Romans 7:7](/bible/romans/7#v7)**  *[[28:44](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1724s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - **Host:** If you don't study the law you might feel okay, but because we don't study the law we commit those sins without even knowing it.
 
 
-**[Leviticus 4:27-28](/bible/leviticus/4#v27)**  *[[31:19](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1879s)]*
+**[Leviticus 4:27-28](/bible/leviticus/4#v27)**  *[[31:55](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1915s)]*
 
 > <sup>[27](/bible/leviticus/4#v27)</sup> And if any one of the common people sin through ignorance, while he doeth somewhat against any of the commandments of the Lord concerning things which ought not to be done, and be guilty;
 >
@@ -270,7 +270,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - We still have to acknowledge when we sin through ignorance, because sometimes we do sin through ignorance, because you don't know. This is what our people must understand: there's still a judgment for that.
 
 
-**[Luke 12:47-48](/bible/luke/12#v47)**  *[[32:34](https://www.youtube.com/watch?v=7UmR0A--9WM&t=1954s)]*
+**[Luke 12:47-48](/bible/luke/12#v47)**  *[[33:22](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2002s)]*
 
 > <sup>[47](/bible/luke/12#v47)</sup> And that servant, which knew his lord’s will, and prepared not himself, neither did according to his will, shall be beaten with many stripes.
 >
@@ -283,7 +283,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - He talked about the servant that knew God's will and did it not, then a servant that sinned through ignorance: you're still going to get a punishment. This is what Christ is saying; this is the same thing Moses taught us, about sinning through ignorance and sinning presumptuously.
 
 
-**[Numbers 15:29-31](/bible/numbers/15#v29)**  *[[34:22](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2062s)]*
+**[Numbers 15:29-31](/bible/numbers/15#v29)**  *[[34:46](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2086s)]*
 
 > <sup>[29](/bible/numbers/15#v29)</sup> Ye shall have one law for him that sinneth through ignorance, both for him that is born among the children of Israel, and for the stranger that sojourneth among them.
 >
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - This is what our people must understand regarding the Old Testament and the New Testament: they're saying the same thing. One was under the Levitical covenant of animal sacrifice; this new covenant is under the sacrifice of Christ the Son of God. But they're still saying very similar things.
 
 
-**[Luke 13:24](/bible/luke/13#v24)**  *[[36:16](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2176s)]*
+**[Luke 13:24](/bible/luke/13#v24)**  *[[36:33](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2193s)]*
 
 > <sup>[24](/bible/luke/13#v24)</sup> Strive to enter in at the strait gate: for many, I say unto you, will seek to enter in, and shall not be able.
 
@@ -313,7 +313,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - **Host:** Sometimes when they know that you have become a repented soul, they come with a whole lot of tricks just to get you back. **Bishop Nathanyel:** Yes, that's what they do.
 
 
-**[Luke 14:26](/bible/luke/14#v26)**  *[[37:13](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2233s)]*
+**[Luke 14:26](/bible/luke/14#v26)**  *[[38:08](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2288s)]*
 
 > <sup>[26](/bible/luke/14#v26)</sup> If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.
 
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
     A precept with this, because people say, what does it mean, hate your mother, hate your father? He's using the example of your hand or your foot as someone very close to you, dear to you in your life: you have to be willing to cut them off.
 
 
-**[Deuteronomy 13:6-9](/bible/deuteronomy/13#v6)**  *[[40:09](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2409s)]*
+**[Deuteronomy 13:6-9](/bible/deuteronomy/13#v6)**  *[[40:49](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2449s)]*
 
 > <sup>[6](/bible/deuteronomy/13#v6)</sup> If thy brother, the son of thy mother, or thy son, or thy daughter, or the wife of thy bosom, or thy friend, which is as thine own soul, entice thee secretly, saying, Let us go and serve other gods, which thou hast not known, thou, nor thy fathers;
 >
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "repentance", "sexual-purity", "substan
 - **Host:** The meat of all the New Testament writing is based on the Old Testament writing, which we call the Torah, but unfortunately people just want to make a distinction, Old Testament and New Testament. It is not old; it is the instruction. Anybody who wants to understand the New Testament, please learn the old, learn the law. **Bishop Nathanyel:** Exactly.
 
 
-**[1 Peter 4:3-4](/bible/1-peter/4#v3)**  *[[43:09](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2589s)]*
+**[1 Peter 4:3-4](/bible/1-peter/4#v3)**  *[[43:43](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2623s)]*
 
 - The apostle Peter said something very heavy for us.
 
@@ -397,7 +397,7 @@ Reading from a dictionary, on the words of 1 Peter 4:3  *[[44:12](https://www.yo
 </div>
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[47:45](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2865s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[48:40](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2920s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
@@ -408,7 +408,7 @@ Reading from a dictionary, on the words of 1 Peter 4:3  *[[44:12](https://www.yo
 - But the way of the wicked seduceth them, meaning they will get you to follow them; they will seduce you. Remember when we had fun, when we did this, that and the other? You start to listen to them, and after time you find yourself back in the filth you tried to escape from.
 
 
-**[Ephesians 5:11](/bible/ephesians/5#v11)**  *[[48:50](https://www.youtube.com/watch?v=7UmR0A--9WM&t=2930s)]*
+**[Ephesians 5:11](/bible/ephesians/5#v11)**  *[[50:02](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3002s)]*
 
 > <sup>[11](/bible/ephesians/5#v11)</sup> And have no fellowship with the unfruitful works of darkness, but rather reprove them.
 
@@ -421,7 +421,7 @@ Reading from a dictionary, on the words of 1 Peter 4:3  *[[44:12](https://www.yo
 - Why? Because, like we just read in Proverbs 12:26, the way of the wicked will seduce you to go back to the way you used to live.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[50:40](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3040s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[51:39](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3099s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -436,7 +436,7 @@ Reading from a dictionary, on the words of 1 Peter 4:3  *[[44:12](https://www.yo
 - He will make a way to escape, and the way to escape is several ways: meditating on his scripture, counseling or talking with a brother or sister who's in the scriptures. These are the ways God wants us to escape these temptations.
 
 
-**[Romans 7:15](/bible/romans/7#v15)**  *[[54:24](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3264s)]*
+**[Romans 7:15](/bible/romans/7#v15)**  *[[54:44](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3284s)]*
 
 > <sup>[15](/bible/romans/7#v15)</sup> For that which I do I allow not: for what I would, that do I not; but what I hate, that do I.
 
@@ -447,7 +447,7 @@ Reading from a dictionary, on the words of 1 Peter 4:3  *[[44:12](https://www.yo
 - He was vexed with himself, falling, like we read earlier: a righteous man falleth seven times, but gets back up.
 
 
-**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[55:28](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3328s)]*
+**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[55:45](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3345s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 >
@@ -472,7 +472,7 @@ Reading from a dictionary, on the words of 1 Peter 4:3  *[[44:12](https://www.yo
 - Gold is tried in the fire: when you get gold from the earth, in the gold there may be elements of zinc, tin, iron and silver, and you have to melt it to get the impure elements out of it. Likewise with us: God says, I got to melt you, I'm going to put you in fire, meaning trials, tribulation, struggles, for you to come out of it. **Host:** A purification process. **Bishop Nathanyel:** That's what it is.
 
 
-**[2 Peter 2:20-22](/bible/2-peter/2#v20)**  *[[1:00:07](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3607s)]*
+**[2 Peter 2:20-22](/bible/2-peter/2#v20)**  *[[1:00:26](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3626s)]*
 
 - **Host:** In the past times there's a saying, once saved, saved forever: you know you belong to the church, you may be tempted to do all kinds of things, but in your mind, once you have professed with your mouth, that is all. **Bishop Nathanyel:** That's so wrong. This destroys the stupid teaching once saved always saved; that's false.
 
@@ -491,7 +491,7 @@ Reading from a dictionary, on the words of 1 Peter 4:3  *[[44:12](https://www.yo
 > <sup>[22](/bible/2-peter/2#v22)</sup> But it is happened unto them according to the true proverb, The dog is turned to his own vomit again; and the sow that was washed to her wallowing in the mire.
 
 
-**[Hebrews 6:4-6](/bible/hebrews/6#v4)**  *[[1:02:59](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3779s)]*
+**[Hebrews 6:4-6](/bible/hebrews/6#v4)**  *[[1:03:45](https://www.youtube.com/watch?v=7UmR0A--9WM&t=3825s)]*
 
 > <sup>[4](/bible/hebrews/6#v4)</sup> For it is impossible for those who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost,
 >

@@ -21,24 +21,24 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 
 ## Scriptures Opened
 
-*[[7:28](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=448s)]* Don't you brothers leave your wife on the highway. I don't know where you get that from. I don't know where some of you men get that from. Leave my wife on the highway? What's wrong? So today we're going to discuss the very importance of what I call prayer and proving. We're gonna talk about that. It's in conjunction with you married the Hebrew strangler. Some you're sitting here might be Hebrew stranglers. I'm just gonna tell you straight.
+*[[7:25](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=445s)]* Don't you brothers leave your wife on the highway. I don't know where you get that from. I don't know where some of you men get that from. Leave my wife on the highway? What's wrong? So today we're going to discuss the very importance of what I call prayer and proving. We're gonna talk about that. It's in conjunction with you married the Hebrew strangler. Some you're sitting here might be Hebrew stranglers. I'm just gonna tell you straight.
 
 *[[8:35](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=515s)]* They have books on it; you can look it up for yourself. There's many information on it. Prayer and proving: we will discuss domestic violence among our people. Domestic violence is a shadow of shame amongst blacks and Latinos. It is a shadow of shame. We often don't like to talk about that subject, but I'm gonna tell you what prompted me to put today's lesson together. We got a call. I said, okay, I said, you have two questions. Question number one: did she call the police? That's question one. Question two: who pays the bills in the house? Now that may seem strange to everybody, why you ask those two questions. Ask those two questions for a reason. I don't tell you everything I've been told, but I tell y'all a few things. You gotta say things so you don't incriminate yourself, and then you get a knock on the door from the Popo.
 
 *[[11:43](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=703s)]* We love the sisters; we want to help the sister. Did you call 9-1-1? If she didn't call 9-1-1, she ain't serious. I'm telling you straight: she ain't serious. She want you to get involved; that way she got something over your head. Remember when you did such as such? Remember, I got photos, I got audio, I got video; you better do what I say. So then you gotta find who pays the bills in the house. Remember, you don't work, you ain't got no skills, you have nothing going for you. What you gonna do? Your mama live across country? These are things they gotta consider.
 
-*[[13:18](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=798s)]* So brothers, just listen to what I'm saying: sometimes you got to step back, let these sisters handle their business. Give them counsel, leave it like that, let them handle their business. I'm telling you, cause as nice as they are, some of them suddenly will flip when you trying to do good for them, trying to help them out of a situation. You gonna find yourself behind bars. All I do is help. But I understand how things go with certain women: not all of them, but certain of them.
+*[[13:39](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=819s)]* So brothers, just listen to what I'm saying: sometimes you got to step back, let these sisters handle their business. Give them counsel, leave it like that, let them handle their business. I'm telling you, cause as nice as they are, some of them suddenly will flip when you trying to do good for them, trying to help them out of a situation. You gonna find yourself behind bars. All I do is help. But I understand how things go with certain women: not all of them, but certain of them.
 
-*[[14:54](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=894s)]* Let me ask a question first: how many of you ever been in love at first sight? Let me tell you about love at first sight: love at first sight is the first sign of mental instability. I'm telling y'all: crazy, she look good. Now, lovers are great, and we're not talk about love; we know about the biblical love. I just want to deal with the sexual type of love. Love is good, love is holy, love is divine. Because, you know what, as it turns out, when you ask the sister, did you call the police, the answer is no. And you still haven't called the police? No. Okay, you enjoy your day. Click. That's how the conversation goes.
+*[[14:50](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=890s)]* Let me ask a question first: how many of you ever been in love at first sight? Let me tell you about love at first sight: love at first sight is the first sign of mental instability. I'm telling y'all: crazy, she look good. Now, lovers are great, and we're not talk about love; we know about the biblical love. I just want to deal with the sexual type of love. Love is good, love is holy, love is divine. Because, you know what, as it turns out, when you ask the sister, did you call the police, the answer is no. And you still haven't called the police? No. Okay, you enjoy your day. Click. That's how the conversation goes.
 
-**[Sirach 27:3](/bible/sirach/27#v3)**  *[[17:07](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1027s)]*
+**[Sirach 27:3](/bible/sirach/27#v3)**  *[[17:10](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1030s)]*
 
 > <sup>[3](/bible/sirach/27#v3)</sup> Unless a man hold himself diligently in the fear of the Lord, his house shall soon be overthrown.
 
 - his house shall soon be overthrown: Cause he ain't changing. Not only does she have a place to go, she has skills, she got money on his side. She said, listen, I'm out, I'm gone. Now watch this: some woman's gonna hear today's lesson and interpret everything as I'm justified and leaving my man. That's not what today's lesson is about. We're talking about ass... I mean, butt whippings, I'm sorry: about getting your butt physically whooped for no good cause. Let me add that in there.
 
 
-*[[18:07](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1087s)]* Some women do this thing. You ever see a woman when they be putting your finger in your face like that? I can't take it no more. Now she's all twitching on the ground like he beat me, but she don't tell the cops she was in his face with her finger in his face, poking him, hitting him all upside to him. She don't say that part. So that's why, when you hear things, when I hear about domestic violence, I asked: what is the sister's temperament? What does she like?
+*[[18:16](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1096s)]* Some women do this thing. You ever see a woman when they be putting your finger in your face like that? I can't take it no more. Now she's all twitching on the ground like he beat me, but she don't tell the cops she was in his face with her finger in his face, poking him, hitting him all upside to him. She don't say that part. So that's why, when you hear things, when I hear about domestic violence, I asked: what is the sister's temperament? What does she like?
 
 **[Sirach 25:20](/bible/sirach/25#v20)**  *[[18:56](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1136s)]*
 
@@ -49,16 +49,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - so is a wife full of words to a quiet man: Is she saying, let us come before his presence with thanksgiving and make a joyful noise? Is she saying that? No. This woman is nagging, complaining. He can't stand it; he can't take it. It's a negative connotation for the woman.
 
 
-*[[19:46](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1186s)]* You see the woman, you just fall in love with her because she's beautiful; she might be full of words. Sometimes some people can hold it together till they get you. Somebody young might not know what I'm talking about: women can hold it together. They can hold the demon at bay; then when they sure they got you, just sign your name with a dotted line, as soon as you sign, I do, wow, Satan goes, I'm free. That's what the Hebrew strangler does. She said he was handsome, debonair, he could dress good, he had all the qualities of life, he had a nice car, everything, had it going on. Then a hand went to the throat; he's choking out in the bathtub.
+*[[19:56](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1196s)]* You see the woman, you just fall in love with her because she's beautiful; she might be full of words. Sometimes some people can hold it together till they get you. Somebody young might not know what I'm talking about: women can hold it together. They can hold the demon at bay; then when they sure they got you, just sign your name with a dotted line, as soon as you sign, I do, wow, Satan goes, I'm free. That's what the Hebrew strangler does. She said he was handsome, debonair, he could dress good, he had all the qualities of life, he had a nice car, everything, had it going on. Then a hand went to the throat; he's choking out in the bathtub.
 
-**[Proverbs 11:29](/bible/proverbs/11#v29)**  *[[21:04](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1264s)]*
+**[Proverbs 11:29](/bible/proverbs/11#v29)**  *[[21:13](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1273s)]*
 
 > <sup>[29](/bible/proverbs/11#v29)</sup> He that troubleth his own house shall inherit the wind: and the fool shall be servant to the wise of heart.
 
 - He that troubleth his own house shall inherit the wind: Brothers, that means you come back, the kids is gone, the TV gone, the dog is gone, the fish is gone; everything you thought you had is gone. Why? Because you was living the life of a Hebrew strangler.
 
 
-*[[21:45](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1305s)]* Like in that movie, I just like that movie so much: Sleeping with the Enemy. He would beat her behind. Julia Roberts. It was a good movie. She learned to swim; she took a whole summer, learned to swim. They got on a boat: baby, let's go yachting. And then it was a storm, and she threw herself over, and she swam ashore. He's crying, where's my wife? They had a funeral for her and everything. She changed her name, she changed everything, even her hair color; she wore wigs from that point on. She's, I had to get away from that dude, I had to get away.
+*[[21:39](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1299s)]* Like in that movie, I just like that movie so much: Sleeping with the Enemy. He would beat her behind. Julia Roberts. It was a good movie. She learned to swim; she took a whole summer, learned to swim. They got on a boat: baby, let's go yachting. And then it was a storm, and she threw herself over, and she swam ashore. He's crying, where's my wife? They had a funeral for her and everything. She changed her name, she changed everything, even her hair color; she wore wigs from that point on. She's, I had to get away from that dude, I had to get away.
 
 **[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[22:29](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1349s)]*
 
@@ -69,9 +69,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - but the foolish plucketh it down with her hands: So many women, is that... that's you. Some of you pluck your house down with your hands: you don't wash, you don't clean, all you do is complain. Meanwhile she's the demon and the dragon in the house. She don't wash, she don't clean, she don't take care of responsibilities while the man is at work.
 
 
-*[[23:04](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1384s)]* Brothers, if the husband is paying all the bills in the house and she has no place to go, I advise you not to get involved. Let's just step back and say, sister, you do what you got to do.
+*[[23:27](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1407s)]* Brothers, if the husband is paying all the bills in the house and she has no place to go, I advise you not to get involved. Let's just step back and say, sister, you do what you got to do.
 
-**[Tobit 10:12](/bible/tobit/10#v12)**  *[[23:57](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1437s)]*
+**[Tobit 10:12](/bible/tobit/10#v12)**  *[[24:00](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1440s)]*
 
 > <sup>[12](/bible/tobit/10#v12)</sup> And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee of special trust; wherefore do not entreat her evil.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - wherefore do not entreat her evil: See that part? Wherefore do not entreat her evil: very important, and it's biblical. You men get married, do not treat the woman evil. Some of you brothers, I'm gonna tell you again, you have good jobs, but what you do is, because you are a stingy, or, I don't know the right word, you rent a place, a house or something, and it'll be rundown, dilapidated, and then you want to have kids in that environment. And it's not that you're poor. I'm not talking about the poor brothers; about the brother who's financially able to do better but refuses to. What's the word, is that the word, frugal, or cheap? I like cheap. You got a wife and bringing a baby in, and you got pipes exposed, you got mice and rats running around. You know you could do better, but you choose not to. Sister, you got to read spirits like that when you meet brothers.
 
 
-*[[28:48](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1728s)]* So today we're gonna deal with three types, three major types. It's different, they're about five or six, but we're gonna deal with three major types of domestic violence. Again, brothers, don't leave your wife on the highway. Don't do that. We should not do that. Don't do that. That's not an Israelite thing to do. I'm gonna talk about the verbal and emotional, primarily verbal, the verbal form of domestic violence.
+*[[28:52](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1732s)]* So today we're gonna deal with three types, three major types. It's different, they're about five or six, but we're gonna deal with three major types of domestic violence. Again, brothers, don't leave your wife on the highway. Don't do that. We should not do that. Don't do that. That's not an Israelite thing to do. I'm gonna talk about the verbal and emotional, primarily verbal, the verbal form of domestic violence.
 
 **[Deuteronomy 22:13-18](/bible/deuteronomy/22#v13)**  *[[29:32](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=1772s)]*
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - And the elders of that city shall take that man and chastise him: Gave him a divine behind whooping for lying, speaking evil against the sisters. Now, again, we don't have that. I would love for us to be able to do that today. If they know they can get a whip down, beat down, something, they would not do. Exactly.
 
 
-*[[33:25](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2005s)]* How many of you in here, male and female, are married? Raise your hand. Let me see, raise your hand if you're married. Okay. Some of you are going to relate to today's class; some of you are gonna be divinely angered.
+*[[33:27](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2007s)]* How many of you in here, male and female, are married? Raise your hand. Let me see, raise your hand if you're married. Okay. Some of you are going to relate to today's class; some of you are gonna be divinely angered.
 
 **[Sirach 7:11](/bible/sirach/7#v11)**  *[[33:58](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2038s)]*
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - Laugh no man to scorn in the bitterness of his soul: Now what made me think of it: how many of you saw, I think the name of the movie, it's a Tyler Perry movie, I think it's called Why Did I Get Married. I think there's a scene with Jill Scott; she puts on some Victoria's Secret underwear. Y'all saw that? Her husband, dude, he laughed her to scorn. Oh my God. I did laugh, but let me get my words right. It was humorous, but you feel for the, like, damn, that's his wife and he's laughing at her like that. That's wrong.
 
 
-**[Sirach 8:4](/bible/sirach/8#v4)**  *[[35:11](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2111s)]*
+**[Sirach 8:4](/bible/sirach/8#v4)**  *[[35:14](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2114s)]*
 
 > <sup>[4](/bible/sirach/8#v4)</sup> Jest not with a rude man, lest thy ancestors be disgraced.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - his wickedness shall be shewed before the whole congregation: And some of you, it has come and been shown to the whole congregation. I'm gonna say it again: don't leave your wife on a highway.
 
 
-*[[40:02](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2402s)]* So that's the verbal, verbal emotional. I'm just skimming the surface. I want to talk about money for a second. There's something called financial abuse. Sisters, financial abuse. Now some sisters, you come up and you want us to force your husband. We can't do that. This ain't the Christian Church. You should have prayed and proved that dude before you got with him. Cuz you know what, when you trying to get with a woman, she said, give me $20 here, give me 15 on here. You trying to get the woman, you give her whatever she want. Then if you know he's stingy to begin, before they get married, you should, hmm, this dude's kind of stingy here, maybe I shouldn't get with him, because if I have financial need he ain't gonna help me out here. You got to think about things like that.
+*[[39:51](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2391s)]* So that's the verbal, verbal emotional. I'm just skimming the surface. I want to talk about money for a second. There's something called financial abuse. Sisters, financial abuse. Now some sisters, you come up and you want us to force your husband. We can't do that. This ain't the Christian Church. You should have prayed and proved that dude before you got with him. Cuz you know what, when you trying to get with a woman, she said, give me $20 here, give me 15 on here. You trying to get the woman, you give her whatever she want. Then if you know he's stingy to begin, before they get married, you should, hmm, this dude's kind of stingy here, maybe I shouldn't get with him, because if I have financial need he ain't gonna help me out here. You got to think about things like that.
 
 **[Exodus 21:10-11](/bible/exodus/21#v10)**  *[[41:04](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2464s)]*
 
@@ -173,23 +173,23 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - then shall she go out free without money: So likewise today, you have the black Hebrew Israelite community love verse 10, but they don't want to read verse 11. Nobody in a black Hebrew Israelite community want to read verse 11. We don't deal with verse 11. That's that lascivious nature.
 
 
-**[Sirach 14:3](/bible/sirach/14#v3)**  *[[42:24](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2544s)]*
+**[Sirach 14:3](/bible/sirach/14#v3)**  *[[42:34](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2554s)]*
 
 > <sup>[3](/bible/sirach/14#v3)</sup> Riches are not comely for a niggard: and what should an envious man do with money?
 
 - Riches are not comely for a niggard: and what should an envious man do with money?: What should a jealous man, a hateful man, do with money? He keeps it, he don't do nothing with it, keeps it for itself. He don't give his wife none, he don't give his kids none. He's a niggard; that's what he is. That's what the Bible is saying.
 
 
-*[[43:00](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2580s)]* Now sisters, if you have a brain on your shoulders, in your head, Proverbs 31 teaches you how to be. And this is why, you brothers, when y'all see a sister in Israel that you like, if she ain't going to the Daughters of Sarah meeting, I'm gonna tell you right now, they ain't ready yet. Some of you brothers jump the gun cuz you wanna jump the broom. You see a good-looking sister. Uh-uh. You fall in love at first sight; now you mad as hell.
+*[[42:54](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2574s)]* Now sisters, if you have a brain on your shoulders, in your head, Proverbs 31 teaches you how to be. And this is why, you brothers, when y'all see a sister in Israel that you like, if she ain't going to the Daughters of Sarah meeting, I'm gonna tell you right now, they ain't ready yet. Some of you brothers jump the gun cuz you wanna jump the broom. You see a good-looking sister. Uh-uh. You fall in love at first sight; now you mad as hell.
 
-**[Proverbs 31:16](/bible/proverbs/31#v16)**  *[[43:33](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2613s)]*
+**[Proverbs 31:16](/bible/proverbs/31#v16)**  *[[43:36](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2616s)]*
 
 > <sup>[16](/bible/proverbs/31#v16)</sup> She considereth a field, and buyeth it: with the fruit of her hands she planteth a vineyard.
 
 - She considereth a field, and buyeth it: So this lets you know the sister has skills. She got to know something about agriculture, so she's not a dummy; she's smart.
 
 
-**[Proverbs 31:31](/bible/proverbs/31#v31)**  *[[43:50](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2630s)]*
+**[Proverbs 31:31](/bible/proverbs/31#v31)**  *[[43:55](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2635s)]*
 
 > <sup>[31](/bible/proverbs/31#v31)</sup> Give her of the fruit of her hands; and let her own works praise her in the gates.
 
@@ -198,11 +198,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "women"]
 - and let her own works praise her in the gates: Not, let my husband's work praise me. No, it said, and let her own works praise her in the gates. And I understand that some of you brothers, you like a stupid woman with no skill. I'm gonna tell you why certain brothers like stupid women: so you can keep them under a rock. They can't go, and you make sure she don't got no money. Brother, why don't you want her to have no money? So she don't leave me. Wow. Sister, you knew you wasn't ready, that you have no skills, very little education, but you want to get married. Now you are dependent. That's why I said at the beginning, when she get punched, I asked her who pays the bills in the house. Chances are nine out of ten she's going right back to him.
 
 
-*[[45:07](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2707s)]* And sis, this is why some men don't let you work. I'm gonna tell you, brother, what women do: you give them fifty dollars, they're gonna take like ten dollars and put it in their bank account. Is not wrong with that; that's what they do. The way you interpreted that just now is, she's saving money to get away from me.
+*[[45:05](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2705s)]* And sis, this is why some men don't let you work. I'm gonna tell you, brother, what women do: you give them fifty dollars, they're gonna take like ten dollars and put it in their bank account. Is not wrong with that; that's what they do. The way you interpreted that just now is, she's saving money to get away from me.
 
 ## In Closing
 
-*[[45:46](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2746s)]* But if you're a righteous brother, let her have some money.
+*[[45:43](https://www.youtube.com/watch?v=tT4N3SiU-XI&t=2743s)]* But if you're a righteous brother, let her have some money.
 
 ---
 

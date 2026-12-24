@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 ## Scriptures Opened
 
-**[1 Corinthians 10:20-21](/bible/1-corinthians/10#v20)**  *[[13:51](https://www.youtube.com/watch?v=glPn1X5IJBg&t=831s)]*
+**[1 Corinthians 10:20-21](/bible/1-corinthians/10#v20)**  *[[14:04](https://www.youtube.com/watch?v=glPn1X5IJBg&t=844s)]*
 
 > <sup>[20](/bible/1-corinthians/10#v20)</sup> But I say, that the things which the Gentiles sacrifice, they sacrifice to devils, and not to God: and I would not that ye should have fellowship with devils.
 >
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[21:27](https://www.youtube.com/watch?v=glPn1X5IJBg&t=1287s)]* **In The News: A video on mind control and dark psychology** — Gaslighting, isolation and manipulation of perception erode critical thinking and foster dependence. Keeping the black man and the black woman apart is the isolation; the children end up dead or in jail. And the trauma left behind is the PTSD our people still carry out of slavery, Jim Crow and the black codes — we never fully recovered from it.
 
-**[Revelation 12:9,12](/bible/revelation/12#v9)**  *[[28:25](https://www.youtube.com/watch?v=glPn1X5IJBg&t=1705s)]*
+**[Revelation 12:9,12](/bible/revelation/12#v9)**  *[[28:49](https://www.youtube.com/watch?v=glPn1X5IJBg&t=1729s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 >
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[30:51](https://www.youtube.com/watch?v=glPn1X5IJBg&t=1851s)]* **In The News: A clip of a television executive: television is not the truth, turn your sets off** — We lie like hell, we deal in illusions, you dress like the tube and you think like the tube. Esau will tell you the truth to your face and we do not pick it up. The television used to go off at midnight; now it has to run all night to program you with his witchcraft.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[33:58](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2038s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[34:13](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2053s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[35:23](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2123s)]* **In The News: A chart of the corporations that own ninety-six percent of the media** — It is not coincidence. The earth is given into the hand of the wicked, and the wicked are the ones he is using.
 
-**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[36:09](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2169s)]*
+**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[36:34](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2194s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 > <sup>[15](/bible/2-corinthians/11#v15)</sup> Therefore it is no great thing if his ministers also be transformed as the ministers of righteousness; whose end shall be according to their works.
 
 
-**[Galatians 1:3-4](/bible/galatians/1#v3)**  *[[39:26](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2366s)]*
+**[Galatians 1:3-4](/bible/galatians/1#v3)**  *[[39:51](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2391s)]*
 
 > <sup>[3](/bible/galatians/1#v3)</sup> Grace be to you and peace from God the Father, and from our Lord Jesus Christ,
 >
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - So we have to become more rooted and more grounded in this truth, and our faith has to increase in these last days, because there are too many distractions out here to pull a man back into that world.
 
 
-**[Psalms 64:4-8](/bible/psalms/64#v4)**  *[[41:02](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2462s)]*
+**[Psalms 64:4-8](/bible/psalms/64#v4)**  *[[41:13](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2473s)]*
 
 - They shoot in secret at the perfect and fear not, and they encourage themselves in an evil matter — everything they set up is set up to destroy us, and they start with your mind.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[48:34](https://www.youtube.com/watch?v=glPn1X5IJBg&t=2914s)]* **In The News: A street interview where a brother picks the white image of Christ over Malcolm X, and then over the black Christ** — He says he cannot go with the black one because black people have struggled more than any other people on the planet, and that the white one was there first. Our people are destroyed for a lack of knowledge.
 
-**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[52:35](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3155s)]*
+**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[53:12](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3192s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 > <sup>[15](/bible/revelation/1#v15)</sup> And his feet like unto fine brass, as if they burned in a furnace; and his voice as the sound of many waters.
 
 
-**[Deuteronomy 28:15-16](/bible/deuteronomy/28#v15)**  *[[54:17](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3257s)]*
+**[Deuteronomy 28:15-16](/bible/deuteronomy/28#v15)**  *[[54:40](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3280s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - It works the way it works in your own house: you set the rules, somebody breaks them, you punish them. We are the children of God and we are being punished for breaking his law and commandments.
 
 
-**[Ezekiel 34:1-2](/bible/ezekiel/34#v1)**  *[[55:06](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3306s)]*
+**[Ezekiel 34:1-2](/bible/ezekiel/34#v1)**  *[[55:42](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3342s)]*
 
 > <sup>[1](/bible/ezekiel/34#v1)</sup> And the word of the Lord came unto me, saying,
 >
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[56:39](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3399s)]* **In The News: A clip of a Northern Kingdom service with the Bible thrown on the floor** — A grown man falling out on the floor and the Bible thrown down with him. That is mind control, and Satan working in our own people, not only in the other nations.
 
-**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[58:53](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3533s)]*
+**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[59:40](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3580s)]*
 
 > <sup>[10](/bible/isaiah/56#v10)</sup> His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber.
 
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[1:01:00](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3660s)]* **In The News: A megachurch pastor calling for a thousand-dollar seed, then a thousand plus a thousand, with the doors closed and a hundred dollars charged to the people on the stage** — Greedy dogs which can never have enough. A little boy came up there to be fed with the word of God and to grow up to be a servant of the Lord, and walked away broken, while the man in the five-thousand-dollar suit asked him for more. Take the watch and the bracelet off and the money is right there.
 
-**[Jeremiah 23:1-2](/bible/jeremiah/23#v1)**  *[[1:05:44](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3944s)]*
+**[Jeremiah 23:1-2](/bible/jeremiah/23#v1)**  *[[1:06:28](https://www.youtube.com/watch?v=glPn1X5IJBg&t=3988s)]*
 
 > <sup>[1](/bible/jeremiah/23#v1)</sup> Woe be unto the pastors that destroy and scatter the sheep of my pasture! saith the Lord.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - You never read of Christ or the apostles living in mansions with a stable full of donkeys. We are in the soul-saving business; we want this Bible and the laws of God in your mind, not our own foolishness.
 
 
-**[Isaiah 28:13](/bible/isaiah/28#v13)**  *[[1:08:00](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4080s)]*
+**[Isaiah 28:13](/bible/isaiah/28#v13)**  *[[1:08:45](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4125s)]*
 
 > <sup>[13](/bible/isaiah/28#v13)</sup> But the word of the Lord was unto them precept upon precept, precept upon precept; line upon line, line upon line; here a little, and there a little; that they might go, and fall backward, and be broken, and snared, and taken.
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[1:09:28](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4168s)]* **In The News: A debate clip with a trinitarian who cannot say whether Christ knew the day of his return, and the Who's on First routine played after it** — He says Christ was fully God and fully man, and then has to admit that only the Father knew the day. That is how they sound when they are shut down: confused and lost, because nobody can gainsay this Bible, precept upon precept and line upon line.
 
-**[Luke 21:15](/bible/luke/21#v15)**  *[[1:09:28](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4168s)]*
+**[Luke 21:15](/bible/luke/21#v15)**  *[[1:09:44](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4184s)]*
 
 > <sup>[15](/bible/luke/21#v15)</sup> For I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist.
 
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - Nobody can fight against precept upon precept and line upon line, so the mouth we are given is the Bible we have studied.
 
 
-**[Hebrews 2:16](/bible/hebrews/2#v16)**  *[[1:13:36](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4416s)]*
+**[Hebrews 2:16](/bible/hebrews/2#v16)**  *[[1:13:53](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4433s)]*
 
 > <sup>[16](/bible/hebrews/2#v16)</sup> For verily he took not on him the nature of angels; but he took on him the seed of Abraham.
 
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - So a man who says Christ came into the earth as God and Christ at the same time is saying that everything prophesied in this Bible is not true. That is what a trinitarian is: a person who does not believe the Bible.
 
 
-**[Ezekiel 22:26-28](/bible/ezekiel/22#v26)**  *[[1:16:44](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4604s)]*
+**[Ezekiel 22:26-28](/bible/ezekiel/22#v26)**  *[[1:17:23](https://www.youtube.com/watch?v=glPn1X5IJBg&t=4643s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[1:27:13](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5233s)]* **In The News: A video of rappers with a young boy, around ten or twelve years old, in the middle of it** — Evil communications corrupt good manners. The music industry is destroying the brains of our people — drill music, trap music — and that child is being used as a ploy to pull other children into the same life.
 
-**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:27:13](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5233s)]*
+**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:27:37](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5257s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -271,7 +271,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - A child is clean-minded and looks up to people, so he is influenced by them — which is exactly what they are using to break him.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:30:44](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5444s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:31:17](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5477s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 >
@@ -288,7 +288,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - That is why the young men here are built up: workshops in plumbing, mechanics, carpentry and electrical work, trades to pull them away from what the streets have for them. If we do not protect the children, that is where they end up.
 
 
-**[1 Timothy 4:1-2](/bible/1-timothy/4#v1)**  *[[1:33:09](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5589s)]*
+**[1 Timothy 4:1-2](/bible/1-timothy/4#v1)**  *[[1:33:38](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5618s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 >
@@ -301,7 +301,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - Speaking lies in hypocrisy, having their conscience seared with a hot iron — and our people argue us down for telling them to get off the streets, take care of their household and live a righteous life, because the hot iron is the sin.
 
 
-**[2 Timothy 3:1-4](/bible/2-timothy/3#v1)**  *[[1:35:18](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5718s)]*
+**[2 Timothy 3:1-4](/bible/2-timothy/3#v1)**  *[[1:35:52](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5752s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 
@@ -326,7 +326,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 *[[1:39:01](https://www.youtube.com/watch?v=glPn1X5IJBg&t=5941s)]* **In The News: Videos of children in Chicago beating down a pregnant woman and two nine-year-olds in Cleveland choking a five-year-old** — Children, not adults. The television, the social media and the games are a plot to destroy this younger generation and control their minds.
 
-**[Jeremiah 4:22](/bible/jeremiah/4#v22)**  *[[1:41:37](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6097s)]*
+**[Jeremiah 4:22](/bible/jeremiah/4#v22)**  *[[1:41:59](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6119s)]*
 
 > <sup>[22](/bible/jeremiah/4#v22)</sup> For my people is foolish, they have not known me; they are sottish children, and they have none understanding: they are wise to do evil, but to do good they have no knowledge.
 
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - They are wise to do evil, but to do good they have no knowledge. That is our future out there, which is why the righteous children have to be built up and homeschooled, away from that.
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[1:43:18](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6198s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[1:43:28](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6208s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - He that hasteth with his feet sinneth: a man fast on his feet to fight somebody, steal, kill or rob is a man sinning.
 
 
-**[Mark 7:6-9,13](/bible/mark/7#v6)**  *[[1:44:14](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6254s)]*
+**[Mark 7:6-9,13](/bible/mark/7#v6)**  *[[1:44:24](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6264s)]*
 
 > <sup>[6](/bible/mark/7#v6)</sup> He answered and said unto them, Well hath Esaias prophesied of you hypocrites, as it is written, This people honoureth me with their lips, but their heart is far from me.
 >
@@ -367,7 +367,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - None of these pastors are leading our people back to Christ, back to who they are as Israelites, or back to the law they are supposed to live by. We have to clear the cobwebs out of their minds and get them back on track.
 
 
-**[Colossians 2:6-8](/bible/colossians/2#v6)**  *[[1:47:24](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6444s)]*
+**[Colossians 2:6-8](/bible/colossians/2#v6)**  *[[1:48:54](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6534s)]*
 
 > <sup>[6](/bible/colossians/2#v6)</sup> As ye have therefore received Christ Jesus the Lord, so walk ye in him:
 >
@@ -382,7 +382,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - After the rudiments of the world, and not after Christ. We have to get everybody back on course to follow Christ — the hundred and forty-four thousand and the mixed multitude — and get their minds back to this Bible.
 
 
-**[2 Thessalonians 2:13-17](/bible/2-thessalonians/2#v13)**  *[[1:49:46](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6586s)]*
+**[2 Thessalonians 2:13-17](/bible/2-thessalonians/2#v13)**  *[[1:50:18](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6618s)]*
 
 > <sup>[13](/bible/2-thessalonians/2#v13)</sup> But we are bound to give thanks alway to God for you, brethren beloved of the Lord, because God hath from the beginning chosen you to salvation through sanctification of the Spirit and belief of the truth:
 
@@ -401,7 +401,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 > <sup>[17](/bible/2-thessalonians/2#v17)</sup> Comfort your hearts, and stablish you in every good word and work.
 
 
-**[Luke 22:31-32](/bible/luke/22#v31)**  *[[1:51:21](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6681s)]*
+**[Luke 22:31-32](/bible/luke/22#v31)**  *[[1:51:54](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6714s)]*
 
 > <sup>[31](/bible/luke/22#v31)</sup> And the Lord said, Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat:
 >
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - And when thou art converted, strengthen thy brethren — the strength you are given is for the brother next to you.
 
 
-**[2 Kings 6:15-18](/bible/2-kings/6#v15)**  *[[1:52:54](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6774s)]*
+**[2 Kings 6:15-18](/bible/2-kings/6#v15)**  *[[1:53:31](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6811s)]*
 
 > <sup>[15](/bible/2-kings/6#v15)</sup> And when the servant of the man of God was risen early, and gone forth, behold, an host compassed the city both with horses and chariots. And his servant said unto him, Alas, my master! how shall we do?
 >
@@ -433,7 +433,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - He hears us when we pray to him, if we keep his law and commandments and do what is pleasing in his sight; he will get us out of every situation.
 
 
-**[1 Samuel 1:8-12,17-20](/bible/1-samuel/1#v8)**  *[[1:54:24](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6864s)]*
+**[1 Samuel 1:8-12,17-20](/bible/1-samuel/1#v8)**  *[[1:55:16](https://www.youtube.com/watch?v=glPn1X5IJBg&t=6916s)]*
 
 > <sup>[8](/bible/1-samuel/1#v8)</sup> Then said Elkanah her husband to her, Hannah, why weepest thou? and why eatest thou not? and why is thy heart grieved? am not I better to thee than ten sons?
 >
@@ -464,7 +464,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - She bare a son and called his name Samuel, because she asked him of the Lord. We have to be praying and believing it can happen.
 
 
-**[Acts 10:1-4](/bible/acts/10#v1)**  *[[1:58:13](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7093s)]*
+**[Acts 10:1-4](/bible/acts/10#v1)**  *[[1:58:08](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7088s)]*
 
 > <sup>[1](/bible/acts/10#v1)</sup> There was a certain man in Cesarea called Cornelius, a centurion of the band called the Italian band,
 >
@@ -489,7 +489,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
     People say Cornelius was Italian, a Roman — but Aquila was a Jew born in Pontus, lately come from Italy, because Claudius had commanded all Jews to depart from Rome. The Israelites were living in Rome and in Italy.
 
 
-**[Psalms 55:17-18](/bible/psalms/55#v17)**  *[[2:00:48](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7248s)]*
+**[Psalms 55:17-18](/bible/psalms/55#v17)**  *[[2:00:53](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7253s)]*
 
 > <sup>[17](/bible/psalms/55#v17)</sup> Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.
 
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - That is three times a day, as the Bishop brought out a while back — and for us to overcome it we have to be praying, fasting and anointing ourselves in this truth.
 
 
-**[Daniel 6:10-12](/bible/daniel/6#v10)**  *[[2:01:38](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7298s)]*
+**[Daniel 6:10-12](/bible/daniel/6#v10)**  *[[2:01:56](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7316s)]*
 
 > <sup>[10](/bible/daniel/6#v10)</sup> Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber toward Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God, as he did aforetime.
 >
@@ -517,7 +517,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - The men assembled and found him praying and making supplication, and went to the king with his decree — and the Lord was with Daniel through both captivities.
 
 
-**[Acts 16:22-27](/bible/acts/16#v22)**  *[[2:03:04](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7384s)]*
+**[Acts 16:22-27](/bible/acts/16#v22)**  *[[2:03:34](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7414s)]*
 
 > <sup>[22](/bible/acts/16#v22)</sup> And the multitude rose up together against them: and the magistrates rent off their clothes, and commanded to beat them.
 >
@@ -538,7 +538,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - Suddenly there was a great earthquake — not a little one — and the foundations of the prison were shaken, all the doors were opened and every one's bands were loosed. When I pray I want to feel that, knowing the Lord hears my prayers.
 
 
-**[Sirach 43:27-31](/bible/sirach/43#v27)**  *[[2:04:33](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7473s)]*
+**[Sirach 43:27-31](/bible/sirach/43#v27)**  *[[2:05:03](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7503s)]*
 
 > <sup>[27](/bible/sirach/43#v27)</sup> We may speak much, and yet come short: wherefore in sum, he is all.
 
@@ -559,7 +559,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 > <sup>[31](/bible/sirach/43#v31)</sup> Who hath seen him, that he might tell us? and who can magnify him as he is?
 
 
-**[Luke 18:1-5](/bible/luke/18#v1)**  *[[2:06:55](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7615s)]*
+**[Luke 18:1-5](/bible/luke/18#v1)**  *[[2:08:00](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7680s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 >
@@ -578,7 +578,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 - That is what we do with the Lord when we are going through it: pray and pray, and tell him we cannot do it without him.
 
 
-**[Psalms 149:1-9](/bible/psalms/149#v1)**  *[[2:08:50](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7730s)]*
+**[Psalms 149:1-9](/bible/psalms/149#v1)**  *[[2:09:16](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7756s)]*
 
 > <sup>[1](/bible/psalms/149#v1)</sup> Praise ye the Lord. Sing unto the Lord a new song, and his praise in the congregation of saints.
 
@@ -620,7 +620,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "media", "prayer"]
 
 ## In Closing
 
-*[[2:10:16](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7816s)]* Let the high praises of God be in our mouth and a two-edged sword in our hand. This Bible is the two-edged sword now, and there is a two-edged sword coming from the heavenly Father to execute vengeance upon the heathen, punishments upon the people, to bind their kings with chains and their nobles with fetters of iron, and to execute upon them the judgment written. That is what we are praying for: the judgment that is written against them.
+*[[2:10:05](https://www.youtube.com/watch?v=glPn1X5IJBg&t=7805s)]* Let the high praises of God be in our mouth and a two-edged sword in our hand. This Bible is the two-edged sword now, and there is a two-edged sword coming from the heavenly Father to execute vengeance upon the heathen, punishments upon the people, to bind their kings with chains and their nobles with fetters of iron, and to execute upon them the judgment written. That is what we are praying for: the judgment that is written against them.
 
 ---
 

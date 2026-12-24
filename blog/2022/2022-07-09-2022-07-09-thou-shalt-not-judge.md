@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "justice"]
 
 ## Introduction
 
-*[[4:14](https://www.youtube.com/watch?v=ItLUFQxShXU&t=254s)]* Most High in Christ blessed to you, happy Sabbath. Thank you for tuning in.
+*[[4:24](https://www.youtube.com/watch?v=ItLUFQxShXU&t=264s)]* Most High in Christ blessed to you, happy Sabbath. Thank you for tuning in.
 
 ## Scriptures Opened
 
-**[Luke 21:19](/bible/luke/21#v19)**  *[[19:57](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1197s)]*
+**[Luke 21:19](/bible/luke/21#v19)**  *[[21:46](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1306s)]*
 
 > <sup>[19](/bible/luke/21#v19)</sup> In your patience possess ye your souls.
 
@@ -37,7 +37,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - Surely oppression maketh a wise man mad: I'm aware of the oppression that's around me. You got to be a wise man for you to be upset at the conditions that exist. So if that's the way I sound, it is what it is. I'm a wise man and I'm gonna express my anger according to the word of God.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[28:45](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1725s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[29:50](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1790s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
@@ -48,9 +48,9 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - but the wicked shall fall into mischief: If you're a wicked person, you're just gonna fall into mischief. There's nothing that can save you.
 
 
-*[[30:45](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1845s)]* You're trying to get deep, and the Christian need to know to keep the commandments, not about no four horses. You trying to be deep with that Christian and you're destroying them. Let me show you where Paul said that.
+*[[31:23](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1883s)]* You're trying to get deep, and the Christian need to know to keep the commandments, not about no four horses. You trying to be deep with that Christian and you're destroying them. Let me show you where Paul said that.
 
-**[1 Corinthians 3:1-3](/bible/1-corinthians/3#v1)**  *[[31:35](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1895s)]*
+**[1 Corinthians 3:1-3](/bible/1-corinthians/3#v1)**  *[[32:28](https://www.youtube.com/watch?v=ItLUFQxShXU&t=1948s)]*
 
 > <sup>[1](/bible/1-corinthians/3#v1)</sup> And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ.
 
@@ -69,11 +69,11 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - are ye not carnal, and walk as men?: You are carnal, and you walk as men. So anybody who knows me, the first thing I'm gonna try to do is meet you where you are and show you why my way is the right way and you are going astray. It makes no sense, and that's what Paul was explaining here.
 
 
-*[[49:08](https://www.youtube.com/watch?v=ItLUFQxShXU&t=2948s)]* Picture you're in your bed and you're all nice and comfy and you're warm. But while you're asleep, one of these metal clamps come under your blanket and start pulling on your leg to tear it off, and your arm to tear it off, and your torso to tear it off, and then your head. Because that's the way a baby feels when it's in the womb of the mom. It's the most comfortable place. What if it was you? You in your bed, and you're relaxing, you're warm, and someone comes into your room, goes under the blanket and starts tearing you up limb by limb. That's what an abortion is.
+*[[50:18](https://www.youtube.com/watch?v=ItLUFQxShXU&t=3018s)]* Picture you're in your bed and you're all nice and comfy and you're warm. But while you're asleep, one of these metal clamps come under your blanket and start pulling on your leg to tear it off, and your arm to tear it off, and your torso to tear it off, and then your head. Because that's the way a baby feels when it's in the womb of the mom. It's the most comfortable place. What if it was you? You in your bed, and you're relaxing, you're warm, and someone comes into your room, goes under the blanket and starts tearing you up limb by limb. That's what an abortion is.
 
-*[[52:51](https://www.youtube.com/watch?v=ItLUFQxShXU&t=3171s)]* **The lesson** — So let's get into the class: judge not lest he be judged. And the reason why I got this from was on Clubhouse. Everybody that comes into the room, that's what everybody keeps coming into the room saying: don't the Bible say you're not supposed to judge?
+*[[53:21](https://www.youtube.com/watch?v=ItLUFQxShXU&t=3201s)]* **The lesson** — So let's get into the class: judge not lest he be judged. And the reason why I got this from was on Clubhouse. Everybody that comes into the room, that's what everybody keeps coming into the room saying: don't the Bible say you're not supposed to judge?
 
-**[Matthew 7:1-5](/bible/matthew/7#v1)**  *[[1:03:16](https://www.youtube.com/watch?v=ItLUFQxShXU&t=3796s)]*
+**[Matthew 7:1-5](/bible/matthew/7#v1)**  *[[1:04:00](https://www.youtube.com/watch?v=ItLUFQxShXU&t=3840s)]*
 
 > <sup>[1](/bible/matthew/7#v1)</sup> Judge not, that ye be not judged.
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and then shalt thou see clearly to cast out the mote out of thy brother's eye: Then you can stop your brother from smoking weed, from smoking cigarettes. You have a more serious problem when you're on crack and cocaine, because you will sell your soul, but while you're on a heavier drug you're telling the person on a lesser drug how to get his mind right.
 
 
-**[Matthew 7:6](/bible/matthew/7#v6)**  *[[1:11:22](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4282s)]*
+**[Matthew 7:6](/bible/matthew/7#v6)**  *[[1:11:35](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4295s)]*
 
 > <sup>[6](/bible/matthew/7#v6)</sup> Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them under their feet, and turn again and rend you.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and turn again and rend you: And then they'll attack you. And that's what happens in the Clubhouse: people come in, they say we're judging, and then we explain ourselves. That's why you got to assess the spirit first. Because I myself have been wrong for doing this at times, where I don't hear the person out fully and I rip them apart, and I realized I should have been more patient with them. A lot of those people, their spirit are as a dog and a pig. Their minds is not right, and when we drop the jewels to them, they attack us.
 
 
-**[Matthew 7:7-11](/bible/matthew/7#v7)**  *[[1:12:11](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4331s)]*
+**[Matthew 7:7-11](/bible/matthew/7#v7)**  *[[1:13:04](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4384s)]*
 
 > <sup>[7](/bible/matthew/7#v7)</sup> Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - how much more shall your Father which is in heaven give good things to them that ask him?: How much more, which is God, which is spiritual, which is in heaven. So when someone comes to ask about the word of God, you're giving them good judgment. You're giving them things that are going to benefit them, better than the gifts that we give as evil, ungodly people. The good gift is the judgment from God, because that's what God has given us. God already gave us life, and to preserve that life we must know judgment. So there's nothing wrong with judging, and this is what Christ is trying to explain. When you come here every Friday, it's for me to explain judgment to you. My reward comes from the amount of people's lives who are changed with proper judgment from God.
 
 
-**[Matthew 7:12](/bible/matthew/7#v12)**  *[[1:16:37](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4597s)]*
+**[Matthew 7:12](/bible/matthew/7#v12)**  *[[1:17:15](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4635s)]*
 
 > <sup>[12](/bible/matthew/7#v12)</sup> Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets.
 
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - for this is the law and the prophets: This is what the law says, and this is how a prophet is supposed to behave himself. Don't do anything to anybody that you don't want done to you.
 
 
-**[Matthew 7:13-14](/bible/matthew/7#v13)**  *[[1:21:59](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4919s)]*
+**[Matthew 7:13-14](/bible/matthew/7#v13)**  *[[1:22:10](https://www.youtube.com/watch?v=ItLUFQxShXU&t=4930s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 
@@ -176,7 +176,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and few there be that find it: This is where I'm taking you. This is not for everybody. This is a strait gate here.
 
 
-**[Matthew 7:15-20](/bible/matthew/7#v15)**  *[[1:30:43](https://www.youtube.com/watch?v=ItLUFQxShXU&t=5443s)]*
+**[Matthew 7:15-20](/bible/matthew/7#v15)**  *[[1:30:57](https://www.youtube.com/watch?v=ItLUFQxShXU&t=5457s)]*
 
 > <sup>[15](/bible/matthew/7#v15)</sup> Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 > <sup>[20](/bible/matthew/7#v20)</sup> Wherefore by their fruits ye shall know them.
 
 
-**[Matthew 7:21](/bible/matthew/7#v21)**  *[[1:37:47](https://www.youtube.com/watch?v=ItLUFQxShXU&t=5867s)]*
+**[Matthew 7:21](/bible/matthew/7#v21)**  *[[1:38:31](https://www.youtube.com/watch?v=ItLUFQxShXU&t=5911s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -218,7 +218,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - but he that doeth the will of my Father which is in heaven: Because I read the whole chapter, and what he's talking about when he says judge not lest he be judged, and never changes in the whole chapter. Now he's telling you how to get the kingdom: you got to know the will of the Father, and the will of the Father is judgment.
 
 
-**[Psalms 40:8-10](/bible/psalms/40#v8)**  *[[1:38:40](https://www.youtube.com/watch?v=ItLUFQxShXU&t=5920s)]*
+**[Psalms 40:8-10](/bible/psalms/40#v8)**  *[[1:39:20](https://www.youtube.com/watch?v=ItLUFQxShXU&t=5960s)]*
 
 > <sup>[8](/bible/psalms/40#v8)</sup> I delight to do thy will, O my God: yea, thy law is within my heart.
 
@@ -239,7 +239,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and thy salvation: And you're gonna get salvation from following God's judgment.
 
 
-**[Matthew 7:22-29](/bible/matthew/7#v22)**  *[[1:40:59](https://www.youtube.com/watch?v=ItLUFQxShXU&t=6059s)]*
+**[Matthew 7:22-29](/bible/matthew/7#v22)**  *[[1:41:48](https://www.youtube.com/watch?v=ItLUFQxShXU&t=6108s)]*
 
 > <sup>[22](/bible/matthew/7#v22)</sup> Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils? and in thy name done many wonderful works?
 
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and not as the scribes: Because the scribes were teaching for their benefit.
 
 
-**[John 7:1-10](/bible/john/7#v1)**  *[[1:51:30](https://www.youtube.com/watch?v=ItLUFQxShXU&t=6690s)]*
+**[John 7:1-10](/bible/john/7#v1)**  *[[1:52:45](https://www.youtube.com/watch?v=ItLUFQxShXU&t=6765s)]*
 
 > <sup>[1](/bible/john/7#v1)</sup> After these things Jesus walked in Galilee: for he would not walk in Jewry, because the Jews sought to kill him.
 
@@ -343,7 +343,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - not openly, but as it were in secret: He did it in secret, because he still wanted to keep the high holy day, but he had to do it in secret because of circumstances. You got evil people that want to cause harm to us and try to stop what we're doing, so we can't move how these Christian pastors are.
 
 
-**[John 7:11-13](/bible/john/7#v11)**  *[[2:03:51](https://www.youtube.com/watch?v=ItLUFQxShXU&t=7431s)]*
+**[John 7:11-13](/bible/john/7#v11)**  *[[2:04:11](https://www.youtube.com/watch?v=ItLUFQxShXU&t=7451s)]*
 
 > <sup>[11](/bible/john/7#v11)</sup> Then the Jews sought him at the feast, and said, Where is he?
 >
@@ -417,7 +417,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - but judge righteous judgment: You didn't think that a righteous man was sitting before you drinking water. Expect to come in here and see water in here. Expect to understand that the word of God is being spoken here. I didn't set this up to beg people for money and to lie to people. I set this up to teach the people judgment and righteousness.
 
 
-**[John 7:25-29](/bible/john/7#v25)**  *[[2:19:41](https://www.youtube.com/watch?v=ItLUFQxShXU&t=8381s)]*
+**[John 7:25-29](/bible/john/7#v25)**  *[[2:20:12](https://www.youtube.com/watch?v=ItLUFQxShXU&t=8412s)]*
 
 > <sup>[25](/bible/john/7#v25)</sup> Then said some of them of Jerusalem, Is not this he, whom they seek to kill?
 
@@ -450,7 +450,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and he hath sent me: And he has sent us, because we speak in judgment.
 
 
-**[Isaiah 30:18](/bible/isaiah/30#v18)**  *[[2:30:33](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9033s)]*
+**[Isaiah 30:18](/bible/isaiah/30#v18)**  *[[2:30:42](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9042s)]*
 
 > <sup>[18](/bible/isaiah/30#v18)</sup> And therefore will the Lord wait, that he may be gracious unto you, and therefore will he be exalted, that he may have mercy upon you: for the Lord is a God of judgment: blessed are all they that wait for him.
 
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - blessed are all they that wait for him: He'll bless, if you wait for God while his judgment is being executed on this earth and being taught to the people, so you can connect with him and reap the benefits of what he has to give you when he judges the earth.
 
 
-**[Amos 5:10](/bible/amos/5#v10)**  *[[2:32:19](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9139s)]*
+**[Amos 5:10](/bible/amos/5#v10)**  *[[2:33:00](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9180s)]*
 
 > <sup>[10](/bible/amos/5#v10)</sup> They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly.
 
@@ -474,7 +474,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and they abhor him that speaketh uprightly: They hate people that speak uprightly, and that's what we got to deal with. This is a hard job.
 
 
-**[Psalms 7:11](/bible/psalms/7#v11)**  *[[2:33:45](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9225s)]*
+**[Psalms 7:11](/bible/psalms/7#v11)**  *[[2:33:48](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9228s)]*
 
 > <sup>[11](/bible/psalms/7#v11)</sup> God judgeth the righteous, and God is angry with the wicked every day.
 
@@ -483,7 +483,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and God is angry with the wicked every day: Every day God is angry with your wickedness, so don't be upset when people come with the judgment of God.
 
 
-**[John 16:7-8](/bible/john/16#v7)**  *[[2:33:45](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9225s)]*
+**[John 16:7-8](/bible/john/16#v7)**  *[[2:34:31](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9271s)]*
 
 > <sup>[7](/bible/john/16#v7)</sup> Nevertheless I tell you the truth; It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart, I will send him unto you.
 
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - and of judgment: And we expound to you what judgment is. We don't care what you think.
 
 
-**[Deuteronomy 1:13-17](/bible/deuteronomy/1#v13)**  *[[2:35:50](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9350s)]*
+**[Deuteronomy 1:13-17](/bible/deuteronomy/1#v13)**  *[[2:35:58](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9358s)]*
 
 > <sup>[13](/bible/deuteronomy/1#v13)</sup> Take you wise men, and understanding, and known among your tribes, and I will make them rulers over you.
 
@@ -529,7 +529,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - for the judgment is God's: What we bringing out this Bible is God's. I'm making nothing up.
 
 
-**[2 Chronicles 19:4-6](/bible/2-chronicles/19#v4)**  *[[2:38:38](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9518s)]*
+**[2 Chronicles 19:4-6](/bible/2-chronicles/19#v4)**  *[[2:38:59](https://www.youtube.com/watch?v=ItLUFQxShXU&t=9539s)]*
 
 > <sup>[4](/bible/2-chronicles/19#v4)</sup> And Jehoshaphat dwelt at Jerusalem: and he went out again through the people from Beer–sheba to mount Ephraim, and brought them back unto the Lord God of their fathers.
 
@@ -548,7 +548,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - who is with you in the judgment: So that's what keeps us strong: that we know that although a lot of people don't support us, we know that God will, and God will make a way. That's how we're successful, because God is with us in the judgment, and we got to believe in faith that we're doing his work, and somehow he's going to make a way.
 
 
-**[Psalms 75:1-7](/bible/psalms/75#v1)**  *[[2:47:28](https://www.youtube.com/watch?v=ItLUFQxShXU&t=10048s)]*
+**[Psalms 75:1-7](/bible/psalms/75#v1)**  *[[2:48:16](https://www.youtube.com/watch?v=ItLUFQxShXU&t=10096s)]*
 
 > <sup>[1](/bible/psalms/75#v1)</sup> Unto thee, O God, do we give thanks, unto thee do we give thanks: for that thy name is near thy wondrous works declare.
 
@@ -577,9 +577,9 @@ tags: ["IUIC in the ClassRoom", "justice"]
 - he putteth down one, and setteth up another: Because the one who's over us now shall be put down by God. The ones who's going to be set up is us, because we've learned judgment. We got to learn judgment from God so that we could be put in a position of authority. The reason why we were taken down was because we don't know judgment and we don't want to be judged, and that's what's hindering us.
 
 
-*[[3:40:42](https://www.youtube.com/watch?v=ItLUFQxShXU&t=13242s)]* **Saying happy born day** — That's something of the world. There's nowhere in the Bible do we ever tell people happy birthday or happy born day. You're trying to make friends with the world. Why can't you just tell the person the Bible says not to celebrate birthdays, and I don't do that?
+*[[3:41:29](https://www.youtube.com/watch?v=ItLUFQxShXU&t=13289s)]* **Saying happy born day** — That's something of the world. There's nowhere in the Bible do we ever tell people happy birthday or happy born day. You're trying to make friends with the world. Why can't you just tell the person the Bible says not to celebrate birthdays, and I don't do that?
 
-**[Matthew 10:34](/bible/matthew/10#v34)**  *[[3:41:45](https://www.youtube.com/watch?v=ItLUFQxShXU&t=13305s)]*
+**[Matthew 10:34](/bible/matthew/10#v34)**  *[[3:42:31](https://www.youtube.com/watch?v=ItLUFQxShXU&t=13351s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -595,7 +595,7 @@ tags: ["IUIC in the ClassRoom", "justice"]
 
 ## In Closing
 
-*[[3:42:49](https://www.youtube.com/watch?v=ItLUFQxShXU&t=13369s)]* So I just wanted you to look at it that way, so you don't say that I'm being harsh on you. So with that we say shalom. Most High in Christ bless you, happy Sabbath. Thank you all for coming on, thank you all for your support. Have a good night.
+*[[3:43:16](https://www.youtube.com/watch?v=ItLUFQxShXU&t=13396s)]* So I just wanted you to look at it that way, so you don't say that I'm being harsh on you. So with that we say shalom. Most High in Christ bless you, happy Sabbath. Thank you all for coming on, thank you all for your support. Have a good night.
 
 ---
 

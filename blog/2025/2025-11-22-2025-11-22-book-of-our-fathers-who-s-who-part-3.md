@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[8:17](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=497s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[8:25](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=505s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
 - That hope is the faith we are here for: endure, keep the commandments and the faith in his son, and we receive what the book says we receive. We are not here to hang out with each other.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[10:45](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=645s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[10:37](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=637s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
     The Lord hath made good his word which he pronounced against us, against our judges, our kings, our princes and the men of Israel and Judah, to bring upon us great plagues. That word is Deuteronomy 28, verses 15 to 68, the chapter the nations want you to stay away from; ask when those curses fell and you start putting dates to your own history.
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[16:54](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=1014s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[17:29](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=1049s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
 - When you do read it, you see yourself in it: your temperament, why you move the way you move, and that Abraham, Isaac, Jacob and Judah are your own fathers. That is what brings self-worth, and that is what they do not want.
 
 
-**[Psalms 83:1-5](/bible/psalms/83#v1)**  *[[20:39](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=1239s)]*
+**[Psalms 83:1-5](/bible/psalms/83#v1)**  *[[21:07](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=1267s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
 
 *[[33:44](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=2024s)]* **In The News: A video of a commentator answering Kanye West's claim that black people are of the twelve tribes** — He grants that a large percentage of those sold in the transatlantic slave trade were of Israelite tribes displaced in Africa, then says our people reach false conclusions from a colonised Christian framework and mistranslations of the King James Bible. The information is busting out the seams, so the work now is damage control: admit it, include themselves in it, and steer our people away from Christ. We never needed validation from any nation, only from the Most High and his son, and we had it before they were forced to say it.
 
-**[Joel 3:4-6](/bible/joel/3#v4)**  *[[39:45](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=2385s)]*
+**[Joel 3:4-6](/bible/joel/3#v4)**  *[[40:08](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=2408s)]*
 
 > <sup>[4](/bible/joel/3#v4)</sup> Yea, and what have ye to do with me, O Tyre, and Zidon, and all the coasts of Palestine? will ye render me a recompence? and if ye recompense me, swiftly and speedily will I return your recompence upon your own head;
 
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "faith"]
 
 <div class="reading">
 
-Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown on the screen  *[[43:11](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=2591s)]*
+Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown on the screen  *[[43:43](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=2623s)]*
 
 > Trading and serving as merchants, including owning warehouses with inventories to outfit the largest selling vessels and to make ship repairs. The Jews were the largest ship chandlers in the entire Caribbean region
 
@@ -162,7 +162,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - And notice this is generational study. They watched how our people are destroyed over centuries and learned exactly when to move on us: when Israel keeps the commandments the Lord is with them and they cannot be touched, but in the midst of sin they are got.
 
 
-**[Sirach 46:1-6](/bible/sirach/46#v1)**  *[[49:36](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=2976s)]*
+**[Sirach 46:1-6](/bible/sirach/46#v1)**  *[[50:21](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=3021s)]*
 
 > <sup>[1](/bible/sirach/46#v1)</sup> Jesus the son a Nave was valiant in the wars, and was the successor of Moses in prophecies, who according to his name was made great for the saving of the elect of God, and taking vengeance of the enemies that rose up against them, that he might set Israel in their inheritance.
 >
@@ -211,7 +211,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
     Moses called Joshua in the sight of all Israel: be strong and of a good courage, for thou must go with this people unto the land, and thou shalt cause them to inherit it. Moses already knew he would not see it himself.
 
 
-**[Joshua 1:1-6](/bible/joshua/1#v1)**  *[[56:57](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=3417s)]*
+**[Joshua 1:1-6](/bible/joshua/1#v1)**  *[[57:14](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=3434s)]*
 
 > <sup>[1](/bible/joshua/1#v1)</sup> Now after the death of Moses the servant of the Lord it came to pass, that the Lord spake unto Joshua the son of Nun, Moses’ minister, saying,
 >
@@ -236,7 +236,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - Any seat of leadership takes strength: things come your way that are not yours and are still your responsibility to get rectified.
 
 
-**[Joshua 6:1-10](/bible/joshua/6#v1)**  *[[1:03:42](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=3822s)]*
+**[Joshua 6:1-10](/bible/joshua/6#v1)**  *[[1:04:28](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=3868s)]*
 
 - Jericho was straitly shut up because of the children of Israel; none went out and none came in. That is martial law, and the Canaanites declared it because of us.
 
@@ -275,7 +275,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 > <sup>[10](/bible/joshua/6#v10)</sup> And Joshua had commanded the people, saying, Ye shall not shout, nor make any noise with your voice, neither shall any word proceed out of your mouth, until the day I bid you shout; then shall ye shout.
 
 
-**[Numbers 14:6-12](/bible/numbers/14#v6)**  *[[1:08:53](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4133s)]*
+**[Numbers 14:6-12](/bible/numbers/14#v6)**  *[[1:09:34](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4174s)]*
 
 > <sup>[6](/bible/numbers/14#v6)</sup> And Joshua the son of Nun, and Caleb the son of Jephunneh, which were of them that searched the land, rent their clothes:
 >
@@ -300,7 +300,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - How long will this people provoke me, and how long will it be ere they believe me, for all the signs which I have shewed among them? When the Lord steps in to fix us, look at how he fixes it.
 
 
-**[Joshua 24:15](/bible/joshua/24#v15)**  *[[1:11:18](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4278s)]*
+**[Joshua 24:15](/bible/joshua/24#v15)**  *[[1:11:24](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4284s)]*
 
 > <sup>[15](/bible/joshua/24#v15)</sup> And if it seem evil unto you to serve the Lord, choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites, in whose land ye dwell: but as for me and my house, we will serve the Lord.
 
@@ -309,7 +309,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - But as for me and my house, we will serve the Lord. That was the temperament of Joshua, said after the Canaanites were conquered.
 
 
-**[Joshua 24:29-32](/bible/joshua/24#v29)**  *[[1:12:16](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4336s)]*
+**[Joshua 24:29-32](/bible/joshua/24#v29)**  *[[1:12:18](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4338s)]*
 
 > <sup>[29](/bible/joshua/24#v29)</sup> And it came to pass after these things, that Joshua the son of Nun, the servant of the Lord, died, being an hundred and ten years old.
 >
@@ -336,7 +336,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
     None of the men that came up out of Egypt from twenty years old and upward shall see the land, because they have not wholly followed me, save Caleb the son of Jephunneh and Joshua the son of Nun, for they have wholly followed the Lord. The others had doubt in them somewhere; these two had complete faith and never questioned what the Lord told Moses.
 
 
-**[Sirach 46:7-10](/bible/sirach/46#v7)**  *[[1:16:36](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4596s)]*
+**[Sirach 46:7-10](/bible/sirach/46#v7)**  *[[1:17:01](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4621s)]*
 
 > <sup>[7](/bible/sirach/46#v7)</sup> In the time of Moses also he did a work of mercy, he and Caleb the son of Jephunne, in that they withstood the congregation, and withheld the people from sin, and appeased the wicked murmuring.
 >
@@ -365,7 +365,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
     Caleb the son of Jephunneh the Kenezite said unto Joshua in Gilgal, thou knowest the thing the Lord said unto Moses concerning me and thee in Kadesh-barnea. He is called the Kenezite in places, and it is the same man; these names in the histories are not different people.
 
 
-**[Joshua 14:9-15](/bible/joshua/14#v9)**  *[[1:20:03](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4803s)]*
+**[Joshua 14:9-15](/bible/joshua/14#v9)**  *[[1:20:46](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=4846s)]*
 
 > <sup>[9](/bible/joshua/14#v9)</sup> And Moses sware on that day, saying, Surely the land whereon thy feet have trodden shall be thine inheritance, and thy children’s for ever, because thou hast wholly followed the Lord my God.
 >
@@ -390,7 +390,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - Joshua blessed him and gave Caleb Hebron for an inheritance, the place that was before called Kirjath-arba after a great man among the Anakims, and the land had rest from war.
 
 
-**[Numbers 14:20-24](/bible/numbers/14#v20)**  *[[1:23:23](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5003s)]*
+**[Numbers 14:20-24](/bible/numbers/14#v20)**  *[[1:24:04](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5044s)]*
 
 > <sup>[20](/bible/numbers/14#v20)</sup> And the Lord said, I have pardoned according to thy word:
 >
@@ -409,7 +409,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - But my servant Caleb, because he had another spirit with him and hath followed me fully, him will I bring into the land. That is what the Lord wants from us: a different spirit about faith, following fully whatever everybody else is doing, whatever the peer pressure, the trial or the temptation, and he was rewarded for it.
 
 
-**[Joshua 15:12-16](/bible/joshua/15#v12)**  *[[1:26:06](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5166s)]*
+**[Joshua 15:12-16](/bible/joshua/15#v12)**  *[[1:26:37](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5197s)]*
 
 > <sup>[12](/bible/joshua/15#v12)</sup> And the west border was to the great sea, and the coast thereof. This is the coast of the children of Judah round about according to their families.
 >
@@ -428,7 +428,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - He went up to the inhabitants of Debir, which was before called Kirjath-sepher, and offered his daughter Achsah to the man that would smite it and take it.
 
 
-**[Numbers 13:29-31](/bible/numbers/13#v29)**  *[[1:27:02](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5222s)]*
+**[Numbers 13:29-31](/bible/numbers/13#v29)**  *[[1:28:05](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5285s)]*
 
 > <sup>[29](/bible/numbers/13#v29)</sup> The Amalekites dwell in the land of the south: and the Hittites, and the Jebusites, and the Amorites, dwell in the mountains: and the Canaanites dwell by the sea, and by the coast of Jordan.
 >
@@ -445,7 +445,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 - They brought up an evil report: a land that eateth up the inhabitants thereof, men of great stature, the giants, the sons of Anak, and we were in our own sight as grasshoppers. Those are the giants Caleb went up and took his land from.
 
 
-**[Sirach 46:11](/bible/sirach/46#v11)**  *[[1:30:35](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5435s)]*
+**[Sirach 46:11](/bible/sirach/46#v11)**  *[[1:30:58](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5458s)]*
 
 > <sup>[11](/bible/sirach/46#v11)</sup> And concerning the judges, every one by name, whose heart went not a whoring, nor departed from the Lord, let their memory be blessed.
 
@@ -520,7 +520,7 @@ Reading from a book, *New World Jewry 1493 to 1825*, the highlighted part shown 
 
 <div class="reading">
 
-Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5791s)]*
+Reading from a text looked up on the ox goad  *[[1:36:32](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5792s)]*
 
 > The goad is a formidable weapon. It is sometimes 10 ft long with a sharp point.
 
@@ -529,7 +529,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 </div>
 
 
-**[Judges 6:1-13](/bible/judges/6#v1)**  *[[1:38:18](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5898s)]*
+**[Judges 6:1-13](/bible/judges/6#v1)**  *[[1:38:31](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=5911s)]*
 
 > <sup>[1](/bible/judges/6#v1)</sup> And the children of Israel did evil in the sight of the Lord: and the Lord delivered them into the hand of Midian seven years.
 >
@@ -568,7 +568,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 - And take this with the captivities named all through the book: there is not one nation that has not got something to pay for. All of them play a part in our demise to this day.
 
 
-**[Judges 11:1-6](/bible/judges/11#v1)**  *[[1:42:38](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6158s)]*
+**[Judges 11:1-6](/bible/judges/11#v1)**  *[[1:42:49](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6169s)]*
 
 > <sup>[1](/bible/judges/11#v1)</sup> Now Jephthah the Gileadite was a mighty man of valour, and he was the son of an harlot: and Gilead begat Jephthah.
 >
@@ -589,7 +589,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 - We all have backgrounds. Do not think the Lord cannot use who he wants to use. Read chapters 11 and 12 for the rest.
 
 
-**[Sirach 46:12-20](/bible/sirach/46#v12)**  *[[1:45:33](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6333s)]*
+**[Sirach 46:12-20](/bible/sirach/46#v12)**  *[[1:46:05](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6365s)]*
 
 > <sup>[12](/bible/sirach/46#v12)</sup> Let their bones flourish out of their place, and let the name of them that were honoured be continued upon their children.
 
@@ -628,7 +628,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 > <sup>[20](/bible/sirach/46#v20)</sup> And after his death he prophesied, and shewed the king his end, and lifted up his voice from the earth in prophecy, to blot out the wickedness of the people.
 
 
-**[1 Samuel 1:9-20](/bible/1-samuel/1#v9)**  *[[1:48:13](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6493s)]*
+**[1 Samuel 1:9-20](/bible/1-samuel/1#v9)**  *[[1:49:25](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6565s)]*
 
 > <sup>[9](/bible/1-samuel/1#v9)</sup> So Hannah rose up after they had eaten in Shiloh, and after they had drunk. Now Eli the priest sat upon a seat by a post of the temple of the Lord.
 >
@@ -680,7 +680,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 - Therefore also I have lent him to the Lord; as long as he liveth he shall be lent to the Lord. She kept her end of the bargain, and the child grew up to be a powerful prophet.
 
 
-**[1 Samuel 2:1-10](/bible/1-samuel/2#v1)**  *[[1:53:16](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6796s)]*
+**[1 Samuel 2:1-10](/bible/1-samuel/2#v1)**  *[[1:53:31](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=6811s)]*
 
 > <sup>[1](/bible/1-samuel/2#v1)</sup> And Hannah prayed, and said, My heart rejoiceth in the Lord, mine horn is exalted in the Lord: my mouth is enlarged over mine enemies; because I rejoice in thy salvation.
 >
@@ -713,14 +713,14 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 - The adversaries of the Lord shall be broken to pieces; out of heaven shall he thunder upon them, and the Lord shall judge the ends of the earth, and give strength unto his king and exalt the horn of his anointed.
 
 
-**[1 Samuel 7:15](/bible/1-samuel/7#v15)**  *[[1:56:41](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7001s)]*
+**[1 Samuel 7:15](/bible/1-samuel/7#v15)**  *[[1:57:19](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7039s)]*
 
 > <sup>[15](/bible/1-samuel/7#v15)</sup> And Samuel judged Israel all the days of his life.
 
 - And Samuel judged Israel all the days of his life. He was the last judge, because after him came King Saul and Israel went into kingship.
 
 
-**[1 Samuel 10:1-4](/bible/1-samuel/10#v1)**  *[[1:58:45](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7125s)]*
+**[1 Samuel 10:1-4](/bible/1-samuel/10#v1)**  *[[1:58:37](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7117s)]*
 
 > <sup>[1](/bible/1-samuel/10#v1)</sup> Then Samuel took a vial of oil, and poured it upon his head, and kissed him, and said, Is it not because the Lord hath anointed thee to be captain over his inheritance?
 
@@ -743,7 +743,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 > <sup>[4](/bible/1-samuel/10#v4)</sup> And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands.
 
 
-**[1 Samuel 16:13](/bible/1-samuel/16#v13)**  *[[1:59:33](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7173s)]*
+**[1 Samuel 16:13](/bible/1-samuel/16#v13)**  *[[1:59:58](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7198s)]*
 
 > <sup>[13](/bible/1-samuel/16#v13)</sup> Then Samuel took the horn of oil, and anointed him in the midst of his brethren: and the Spirit of the Lord came upon David from that day forward. So Samuel rose up, and went to Ramah.
 
@@ -752,7 +752,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 - But the spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him. Samuel anointed both kings.
 
 
-**[1 Samuel 3:1-12](/bible/1-samuel/3#v1)**  *[[2:00:28](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7228s)]*
+**[1 Samuel 3:1-12](/bible/1-samuel/3#v1)**  *[[2:00:41](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7241s)]*
 
 > <sup>[1](/bible/1-samuel/3#v1)</sup> And the child Samuel ministered unto the Lord before Eli. And the word of the Lord was precious in those days; there was no open vision.
 
@@ -785,7 +785,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 > <sup>[12](/bible/1-samuel/3#v12)</sup> In that day I will perform against Eli all things which I have spoken concerning his house: when I begin, I will also make an end.
 
 
-**[1 Samuel 7:3-13](/bible/1-samuel/7#v3)**  *[[2:02:47](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7367s)]*
+**[1 Samuel 7:3-13](/bible/1-samuel/7#v3)**  *[[2:03:10](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7390s)]*
 
 > <sup>[3](/bible/1-samuel/7#v3)</sup> And Samuel spake unto all the house of Israel, saying, If ye do return unto the Lord with all your hearts, then put away the strange gods and Ashtaroth from among you, and prepare your hearts unto the Lord, and serve him only: and he will deliver you out of the hand of the Philistines.
 >
@@ -820,7 +820,7 @@ Reading from a text looked up on the ox goad  *[[1:36:31](https://www.youtube.co
 - See how a prophet gets to the root of the problem: the only way we are able to fight is to get the sin out from among us and pray to the Most High for forgiveness.
 
 
-**[1 Samuel 15:22-28](/bible/1-samuel/15#v22)**  *[[2:05:11](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7511s)]*
+**[1 Samuel 15:22-28](/bible/1-samuel/15#v22)**  *[[2:05:51](https://www.youtube.com/watch?v=rlhDrWiUMVs&t=7551s)]*
 
 > <sup>[22](/bible/1-samuel/15#v22)</sup> And Samuel said, Hath the Lord as great delight in burnt offerings and sacrifices, as in obeying the voice of the Lord? Behold, to obey is better than sacrifice, and to hearken than the fat of rams.
 >

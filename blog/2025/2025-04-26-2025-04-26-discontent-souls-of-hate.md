@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "europe-dark-ages", "persecution"]
 
 ## Introduction
 
-*[[11:13](https://www.youtube.com/watch?v=eDpyFObpALA&t=673s)]* Sisters, how are y'all doing this Sabbath? Brothers, how are y'all doing? Good. All praise as well. Today's class is F France. That ain't the name of the class. AKA. It's aka discontent souls of hate. That is the name of the class.
+*[[11:18](https://www.youtube.com/watch?v=eDpyFObpALA&t=678s)]* Sisters, how are y'all doing this Sabbath? Brothers, how are y'all doing? Good. All praise as well. Today's class is F France. That ain't the name of the class. AKA. It's aka discontent souls of hate. That is the name of the class.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Al Jazeera · read by Captain Uri  *[[12:23](https://www.youtube.com/watch?v=eDpyFObpALA&t=743s)]*
+Reading from Al Jazeera · read by Captain Uri  *[[12:58](https://www.youtube.com/watch?v=eDpyFObpALA&t=778s)]*
 
 > Back to Africa. French MP's racist remarks spark outrage.
 
@@ -32,11 +32,11 @@ Reading from Al Jazeera · read by Captain Uri  *[[12:23](https://www.youtube.co
 </div>
 
 
-*[[13:24](https://www.youtube.com/watch?v=eDpyFObpALA&t=804s)]* **In The News: The French parliament session** — That's him right there.
+*[[14:12](https://www.youtube.com/watch?v=eDpyFObpALA&t=852s)]* **In The News: The French parliament session** — That's him right there.
 
 <div class="reading">
 
-Reading from a report on the killing of a 17-year-old by French police · read by Captain Uri  *[[14:52](https://www.youtube.com/watch?v=eDpyFObpALA&t=892s)]*
+Reading from a report on the killing of a 17-year-old by French police · read by Captain Uri  *[[15:11](https://www.youtube.com/watch?v=eDpyFObpALA&t=911s)]*
 
 > The killing of 17-year-old Nahel during a traffic stop has revived long-standing grievances about policing and racial profiling in France's low-income suburbs.
 
@@ -47,9 +47,9 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 </div>
 
 
-*[[16:27](https://www.youtube.com/watch?v=eDpyFObpALA&t=987s)]* **In The News: An interview on a trip to the French Alps: "at the spa we were racially profiled"** — So there is much racism in France. Don't let France deceive you and think they're just so all-encompassing and loving and unity for all mankind. That's a damn lie.
+*[[17:45](https://www.youtube.com/watch?v=eDpyFObpALA&t=1065s)]* **In The News: An interview on a trip to the French Alps: "at the spa we were racially profiled"** — So there is much racism in France. Don't let France deceive you and think they're just so all-encompassing and loving and unity for all mankind. That's a damn lie.
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[18:16](https://www.youtube.com/watch?v=eDpyFObpALA&t=1096s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[18:43](https://www.youtube.com/watch?v=eDpyFObpALA&t=1123s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -58,7 +58,7 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 - and ye shall flee when none pursueth you: Because France enslaved our people. Especially throughout the Caribbean.
 
 
-**[Psalms 2:1](/bible/psalms/2#v1)**  *[[19:04](https://www.youtube.com/watch?v=eDpyFObpALA&t=1144s)]*
+**[Psalms 2:1](/bible/psalms/2#v1)**  *[[19:18](https://www.youtube.com/watch?v=eDpyFObpALA&t=1158s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -67,7 +67,7 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 - and the people imagine a vain thing: Now, you may ask, how does that affect us today? Let's take a look in Acts four where Peter breaks it down.
 
 
-**[Acts 4:19-20](/bible/acts/4#v19)**  *[[20:46](https://www.youtube.com/watch?v=eDpyFObpALA&t=1246s)]*
+**[Acts 4:19-20](/bible/acts/4#v19)**  *[[20:38](https://www.youtube.com/watch?v=eDpyFObpALA&t=1238s)]*
 
 > <sup>[19](/bible/acts/4#v19)</sup> But Peter and John answered and said unto them, Whether it be right in the sight of God to hearken unto you more than unto God, judge ye.
 
@@ -78,7 +78,7 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 - For we cannot but speak the things which we have seen and heard: Because everything we preach and teach is what we've seen and heard.
 
 
-**[Acts 4:27-28](/bible/acts/4#v27)**  *[[21:29](https://www.youtube.com/watch?v=eDpyFObpALA&t=1289s)]*
+**[Acts 4:27-28](/bible/acts/4#v27)**  *[[22:12](https://www.youtube.com/watch?v=eDpyFObpALA&t=1332s)]*
 
 > <sup>[27](/bible/acts/4#v27)</sup> For of a truth against thy holy child Jesus, whom thou hast anointed, both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel, were gathered together,
 
@@ -93,7 +93,7 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 - For to do whatsoever thy hand and thy counsel determined before to be done: Now verse 28 is very important because nobody can do anything to us except what is written in the Bible. So God's counsel, his hand and his counsel is the Bible, the scriptures.
 
 
-**[Psalms 2:1-12](/bible/psalms/2#v1)**  *[[23:56](https://www.youtube.com/watch?v=eDpyFObpALA&t=1436s)]*
+**[Psalms 2:1-12](/bible/psalms/2#v1)**  *[[23:49](https://www.youtube.com/watch?v=eDpyFObpALA&t=1429s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -178,9 +178,9 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 
 *[[31:26](https://www.youtube.com/watch?v=eDpyFObpALA&t=1886s)]* **In The News: A Facebook video: "IUIC was just banned in France."** — Understand that, right?
 
-*[[32:58](https://www.youtube.com/watch?v=eDpyFObpALA&t=1978s)]* Remember, Deuteronomy took place on the continent of Africa. Many Christians think the book of Deuteronomy took place in France or Europe. They don't know nothing.
+*[[33:38](https://www.youtube.com/watch?v=eDpyFObpALA&t=2018s)]* Remember, Deuteronomy took place on the continent of Africa. Many Christians think the book of Deuteronomy took place in France or Europe. They don't know nothing.
 
-**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[33:48](https://www.youtube.com/watch?v=eDpyFObpALA&t=2028s)]*
+**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[33:57](https://www.youtube.com/watch?v=eDpyFObpALA&t=2037s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -193,7 +193,7 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 - The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up: You know 85% of Africa's currency goes into French banks. The colonies in Africa that France is over, they'll have gold. They cannot sell it to any nation without France's permission. That keeps Africa poor. You cannot do your own thing in this system.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[34:36](https://www.youtube.com/watch?v=eDpyFObpALA&t=2076s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[35:04](https://www.youtube.com/watch?v=eDpyFObpALA&t=2104s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -202,7 +202,7 @@ Reading from a report on the killing of a 17-year-old by French police · read b
 
 <div class="reading">
 
-Reading from an article on France and the slave trade · read by Captain Uri  *[[36:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=2170s)]*
+Reading from an article on France and the slave trade · read by Captain Uri  *[[36:12](https://www.youtube.com/watch?v=eDpyFObpALA&t=2172s)]*
 
 > France was significantly involved in the transatlantic slave trade and it did have enslaved Africans in its colonies. Between the 1620s and 1840s, more than 1 million Africans and thousands of Amerindians
 
@@ -221,7 +221,7 @@ Reading from an article on France and the slave trade · read by Captain Uri  *[
 
 <div class="reading">
 
-Reading from The Progressive · read by Captain Uri  *[[37:59](https://www.youtube.com/watch?v=eDpyFObpALA&t=2279s)]*
+Reading from The Progressive · read by Captain Uri  *[[38:29](https://www.youtube.com/watch?v=eDpyFObpALA&t=2309s)]*
 
 > My decision to destroy the authority of the blacks in Saint-Domingue is not so much based on considerations of commerce and money
 
@@ -236,7 +236,7 @@ Reading from The Progressive · read by Captain Uri  *[[37:59](https://www.youtu
 
 <div class="reading">
 
-Reading from the article they wrote on us · read by Captain Uri  *[[38:47](https://www.youtube.com/watch?v=eDpyFObpALA&t=2327s)]*
+Reading from the article they wrote on us · read by Captain Uri  *[[39:46](https://www.youtube.com/watch?v=eDpyFObpALA&t=2386s)]*
 
 > the Israel United in Christ association, which has repeatedly called for violence in recent years
 
@@ -253,7 +253,7 @@ Reading from the article they wrote on us · read by Captain Uri  *[[38:47](http
 
 <div class="reading">
 
-Reading from another article on us · read by Captain Uri  *[[45:28](https://www.youtube.com/watch?v=eDpyFObpALA&t=2728s)]*
+Reading from another article on us · read by Captain Uri  *[[46:15](https://www.youtube.com/watch?v=eDpyFObpALA&t=2775s)]*
 
 > The highly detailed decree specifically highlights the association's social media post which regularly used the term war in its speeches explaining that Christ is a man of war.
 
@@ -264,7 +264,7 @@ Reading from another article on us · read by Captain Uri  *[[45:28](https://www
 
 <div class="reading">
 
-Reading from the Jehovah's Witnesses on Revelation 19 · read by Captain Uri  *[[46:26](https://www.youtube.com/watch?v=eDpyFObpALA&t=2786s)]*
+Reading from the Jehovah's Witnesses on Revelation 19 · read by Captain Uri  *[[48:24](https://www.youtube.com/watch?v=eDpyFObpALA&t=2904s)]*
 
 > The sword coming from his mouth symbolizes Jesus's authority to deliver judgments and execute those who reject God's sovereignty.
 
@@ -279,7 +279,7 @@ Reading from the Jehovah's Witnesses on Revelation 19 · read by Captain Uri  *[
 
 <div class="reading">
 
-Reading from what Deacon Isaac sent, on Charles Leclerc · read by Captain Uri  *[[50:52](https://www.youtube.com/watch?v=eDpyFObpALA&t=3052s)]*
+Reading from what Deacon Isaac sent, on Charles Leclerc · read by Captain Uri  *[[51:51](https://www.youtube.com/watch?v=eDpyFObpALA&t=3111s)]*
 
 > Leclerc wrote a letter to Napoleon advocating for a war of annihilation, declaring that we must destroy all the blacks of the mountains, men and women, and spare only children under 12 years of age.
 
@@ -301,7 +301,7 @@ Reading from the Jehovah's Witnesses in France · read by Captain Uri  *[[55:02]
 
 <div class="reading">
 
-Reading from the eugenics tree · read by Captain Uri  *[[56:06](https://www.youtube.com/watch?v=eDpyFObpALA&t=3366s)]*
+Reading from the eugenics tree · read by Captain Uri  *[[56:36](https://www.youtube.com/watch?v=eDpyFObpALA&t=3396s)]*
 
 > Psychology, genetics, mental testing, geography, economics, education, religion, medicine.
 
@@ -312,7 +312,7 @@ Reading from the eugenics tree · read by Captain Uri  *[[56:06](https://www.you
 </div>
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[59:29](https://www.youtube.com/watch?v=eDpyFObpALA&t=3569s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[59:46](https://www.youtube.com/watch?v=eDpyFObpALA&t=3586s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -323,9 +323,9 @@ Reading from the eugenics tree · read by Captain Uri  *[[56:06](https://www.you
 
 *[[1:00:23](https://www.youtube.com/watch?v=eDpyFObpALA&t=3623s)]* **In The News: A speaker on student self-esteem: "Should first of all teach our children who they are."** — Remember one of the eugenics roots was education. So now what he said is 100% correct. Knowing who we are is more important than math, reading, and writing. And that's what black and Latino parents ignore. Why? Because the educational system has ignored it on purpose.
 
-*[[1:00:23](https://www.youtube.com/watch?v=eDpyFObpALA&t=3623s)]* So these religions came about from slavery to Jim Crow. That's when these religions came and they had nothing to do with black people. It was all white supremacy. All lies. And because we've gone into those lies, it has caused us racial amnesia.
+*[[1:00:29](https://www.youtube.com/watch?v=eDpyFObpALA&t=3629s)]* So these religions came about from slavery to Jim Crow. That's when these religions came and they had nothing to do with black people. It was all white supremacy. All lies. And because we've gone into those lies, it has caused us racial amnesia.
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:03:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=3790s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:03:30](https://www.youtube.com/watch?v=eDpyFObpALA&t=3810s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
@@ -371,7 +371,7 @@ Reading from the eugenics tree · read by Captain Uri  *[[56:06](https://www.you
 - whose custom they followed so earnestly: We ate Greek, spoke Greek, worshiped Greek gods. This is what the Apostle Paul had to deal with.
 
 
-**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:11:48](https://www.youtube.com/watch?v=eDpyFObpALA&t=4308s)]*
+**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:12:06](https://www.youtube.com/watch?v=eDpyFObpALA&t=4326s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -404,11 +404,11 @@ Reading from the eugenics tree · read by Captain Uri  *[[56:06](https://www.you
     We've been scattered amongst the Gentiles. So when we suffered under racial amnesia, we were taught of a white Jesus.
 
 
-*[[1:15:31](https://www.youtube.com/watch?v=eDpyFObpALA&t=4531s)]* **In The News: The same speaker: "62% of all black children live in a single parent household."** — Today is worse.
+*[[1:15:52](https://www.youtube.com/watch?v=eDpyFObpALA&t=4552s)]* **In The News: The same speaker: "62% of all black children live in a single parent household."** — Today is worse.
 
 <div class="reading">
 
-Reading from Ebony, March 1969 · read by Captain Uri  *[[1:17:50](https://www.youtube.com/watch?v=eDpyFObpALA&t=4670s)]*
+Reading from Ebony, March 1969 · read by Captain Uri  *[[1:18:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=4690s)]*
 
 > The quest for a black Christ.
 
@@ -417,9 +417,9 @@ Reading from Ebony, March 1969 · read by Captain Uri  *[[1:17:50](https://www.y
 </div>
 
 
-*[[1:18:47](https://www.youtube.com/watch?v=eDpyFObpALA&t=4727s)]* So, racial amnesia led us into racial idolatry. Racial idolatry is when you are worshiping a race outside of your own.
+*[[1:18:50](https://www.youtube.com/watch?v=eDpyFObpALA&t=4730s)]* So, racial amnesia led us into racial idolatry. Racial idolatry is when you are worshiping a race outside of your own.
 
-**[Jeremiah 2:11-14](/bible/jeremiah/2#v11)**  *[[1:18:47](https://www.youtube.com/watch?v=eDpyFObpALA&t=4727s)]*
+**[Jeremiah 2:11-14](/bible/jeremiah/2#v11)**  *[[1:19:17](https://www.youtube.com/watch?v=eDpyFObpALA&t=4757s)]*
 
 > <sup>[11](/bible/jeremiah/2#v11)</sup> Hath a nation changed their gods, which are yet no gods? but my people have changed their glory for that which doth not profit.
 
@@ -447,14 +447,14 @@ Reading from Ebony, March 1969 · read by Captain Uri  *[[1:17:50](https://www.y
 - he covereth the faces of the judges thereof: They take all the black images and make them white. Make them Esau. For the judges is God, Christ, the angels, and the Israelites. And they cover our faces.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:22:37](https://www.youtube.com/watch?v=eDpyFObpALA&t=4957s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:22:55](https://www.youtube.com/watch?v=eDpyFObpALA&t=4975s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 - wherein the heathen had sought to paint the likeness of their images: They put their images throughout the world and in our Bibles. Look at Joshua, black man. They said we cannot have black people in France or America or anywhere in Europe to believe or understand that the forefather Joshua was a black man. So they erased this.
 
 
-**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[1:23:32](https://www.youtube.com/watch?v=eDpyFObpALA&t=5012s)]*
+**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[1:24:05](https://www.youtube.com/watch?v=eDpyFObpALA&t=5045s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 >
@@ -463,7 +463,7 @@ Reading from Ebony, March 1969 · read by Captain Uri  *[[1:17:50](https://www.y
 - and shall deceive many: The many is the white man. The many is Esau Edom. The many is the French. The many is America. They painted themselves as God and Christ. That's what Christ was warning us about.
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:24:35](https://www.youtube.com/watch?v=eDpyFObpALA&t=5075s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:24:52](https://www.youtube.com/watch?v=eDpyFObpALA&t=5092s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -476,7 +476,7 @@ Reading from Ebony, March 1969 · read by Captain Uri  *[[1:17:50](https://www.y
 - ye might well bear with him: We bear with you by correcting you in the scriptures.
 
 
-**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[1:26:17](https://www.youtube.com/watch?v=eDpyFObpALA&t=5177s)]*
+**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[1:26:28](https://www.youtube.com/watch?v=eDpyFObpALA&t=5188s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -497,7 +497,7 @@ Reading from Ebony, March 1969 · read by Captain Uri  *[[1:17:50](https://www.y
 - And all that dwell upon the earth shall worship him: And if you're confused about who the him is, everybody you ask, who's that? Jesus. Everybody says, even Muslims, Jesus. That's racial idolatry right there.
 
 
-**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[1:33:13](https://www.youtube.com/watch?v=eDpyFObpALA&t=5593s)]*
+**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[1:33:22](https://www.youtube.com/watch?v=eDpyFObpALA&t=5602s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
@@ -520,7 +520,7 @@ Reading from Ebony, March 1969 · read by Captain Uri  *[[1:17:50](https://www.y
 
 <div class="reading">
 
-Reading from a compilation of false flag anti-semitic attacks · read by Captain Uri  *[[1:36:08](https://www.youtube.com/watch?v=eDpyFObpALA&t=5768s)]*
+Reading from a compilation of false flag anti-semitic attacks · read by Captain Uri  *[[1:37:22](https://www.youtube.com/watch?v=eDpyFObpALA&t=5842s)]*
 
 > Jewish suspects arrested over swastika graffiti on synagogue.
 
@@ -529,7 +529,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 </div>
 
 
-**[Psalms 58:1-10](/bible/psalms/58#v1)**  *[[1:39:17](https://www.youtube.com/watch?v=eDpyFObpALA&t=5957s)]*
+**[Psalms 58:1-10](/bible/psalms/58#v1)**  *[[1:40:18](https://www.youtube.com/watch?v=eDpyFObpALA&t=6018s)]*
 
 > <sup>[1](/bible/psalms/58#v1)</sup> Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men?
 
@@ -574,7 +574,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - The righteous shall rejoice when he seeth the vengeance: That's you and me. We not verse one. We're here in verse 10. This is the vengeance Christ said in Luke 18 to pray for.
 
 
-**[Wisdom of Solomon 2:16-22](/bible/wisdom-of-solomon/2#v16)**  *[[1:45:26](https://www.youtube.com/watch?v=eDpyFObpALA&t=6326s)]*
+**[Wisdom of Solomon 2:16-22](/bible/wisdom-of-solomon/2#v16)**  *[[1:45:39](https://www.youtube.com/watch?v=eDpyFObpALA&t=6339s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/2#v16)</sup> We are esteemed of him as counterfeits: he abstaineth from our ways as from filthiness: he pronounceth the end of the just to be blessed, and maketh his boast that God is his father.
 
@@ -611,7 +611,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - As for the mysteries of God, they knew them not: Right after 2012, they shut down every Israelite YouTube page for at least eight months. That's why we tell y'all download the videos on a thumb drive. They're going to do it again.
 
 
-**[Jeremiah 6:13-16](/bible/jeremiah/6#v13)**  *[[1:53:48](https://www.youtube.com/watch?v=eDpyFObpALA&t=6828s)]*
+**[Jeremiah 6:13-16](/bible/jeremiah/6#v13)**  *[[1:55:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=6910s)]*
 
 > <sup>[13](/bible/jeremiah/6#v13)</sup> For from the least of them even unto the greatest of them every one is given to covetousness; and from the prophet even unto the priest every one dealeth falsely.
 
@@ -634,7 +634,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - But they said, We will not walk therein: That's what our people said. So now due to covetousness, due to racial amnesia, racial idolatry, we've went into sin after sin after sin.
 
 
-**[1 Samuel 2:12-17](/bible/1-samuel/2#v12)**  *[[1:57:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=7030s)]*
+**[1 Samuel 2:12-17](/bible/1-samuel/2#v12)**  *[[1:57:28](https://www.youtube.com/watch?v=eDpyFObpALA&t=7048s)]*
 
 > <sup>[12](/bible/1-samuel/2#v12)</sup> Now the sons of Eli were sons of Belial; they knew not the Lord.
 
@@ -669,7 +669,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
     The point is verse 24. Being a hypocrite will make people turn from the Lord.
 
 
-**[1 Samuel 2:22-25](/bible/1-samuel/2#v22)**  *[[2:03:02](https://www.youtube.com/watch?v=eDpyFObpALA&t=7382s)]*
+**[1 Samuel 2:22-25](/bible/1-samuel/2#v22)**  *[[2:03:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=7390s)]*
 
 > <sup>[22](/bible/1-samuel/2#v22)</sup> Now Eli was very old, and heard all that his sons did unto all Israel; and how they lay with the women that assembled at the door of the tabernacle of the congregation.
 
@@ -686,9 +686,9 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - because the Lord would slay them: So the Lord hardened their hearts. Whatever it is, we tell you to stop it. If you keep doing it, the Lord will harden your heart in your sin and God will kill you. All we can do is warn y'all.
 
 
-*[[2:06:20](https://www.youtube.com/watch?v=eDpyFObpALA&t=7580s)]* I'm not saying there's no sin amongst us, because some of y'all there's sin, but we deal with you. We don't put it on YouTube. But we're warning you, stop the sin.
+*[[2:06:24](https://www.youtube.com/watch?v=eDpyFObpALA&t=7584s)]* I'm not saying there's no sin amongst us, because some of y'all there's sin, but we deal with you. We don't put it on YouTube. But we're warning you, stop the sin.
 
-**[Psalms 81:15](/bible/psalms/81#v15)**  *[[2:07:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=7630s)]*
+**[Psalms 81:15](/bible/psalms/81#v15)**  *[[2:07:16](https://www.youtube.com/watch?v=eDpyFObpALA&t=7636s)]*
 
 > <sup>[15](/bible/psalms/81#v15)</sup> The haters of the Lord should have submitted themselves unto him: but their time should have endured for ever.
 
@@ -697,14 +697,14 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - but their time should have endured for ever: We were supposed to rule this planet forever. But because we hated the Lord, we went into captivity.
 
 
-**[Hosea 9:7](/bible/hosea/9#v7)**  *[[2:07:57](https://www.youtube.com/watch?v=eDpyFObpALA&t=7677s)]*
+**[Hosea 9:7](/bible/hosea/9#v7)**  *[[2:08:02](https://www.youtube.com/watch?v=eDpyFObpALA&t=7682s)]*
 
 > <sup>[7](/bible/hosea/9#v7)</sup> The days of visitation are come, the days of recompence are come; Israel shall know it: the prophet is a fool, the spiritual man is mad, for the multitude of thine iniquity, and the great hatred.
 
 - for the multitude of thine iniquity, and the great hatred: When you're in the midst of sin, you bear a great hatred towards the one true God. Check yourselves.
 
 
-**[2 Esdras 16:77](/bible/2-esdras/16#v77)**  *[[2:08:55](https://www.youtube.com/watch?v=eDpyFObpALA&t=7735s)]*
+**[2 Esdras 16:77](/bible/2-esdras/16#v77)**  *[[2:08:53](https://www.youtube.com/watch?v=eDpyFObpALA&t=7733s)]*
 
 > <sup>[77](/bible/2-esdras/16#v77)</sup> Woe be unto them that are bound with their sins, and covered with their iniquities, like as a field is covered over with bushes, and the path thereof covered with thorns, that no man may travel through!
 
@@ -713,7 +713,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - that no man may travel through: Meaning we can't reach you. There's no scripture that can reach you at this point. Mortify your members which are upon the earth.
 
 
-**[Proverbs 24:10-12](/bible/proverbs/24#v10)**  *[[2:09:49](https://www.youtube.com/watch?v=eDpyFObpALA&t=7789s)]*
+**[Proverbs 24:10-12](/bible/proverbs/24#v10)**  *[[2:10:15](https://www.youtube.com/watch?v=eDpyFObpALA&t=7815s)]*
 
 > <sup>[10](/bible/proverbs/24#v10)</sup> If thou faint in the day of adversity, thy strength is small.
 
@@ -728,7 +728,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - and shall not he render to every man according to his works: The brother and sister who's complicit with evil, who stays silent, you will get the same judgment as the initiator of the iniquity.
 
 
-**[Susanna 1:3](/bible/susanna/1#v3)**  *[[2:12:17](https://www.youtube.com/watch?v=eDpyFObpALA&t=7937s)]*
+**[Susanna 1:3](/bible/susanna/1#v3)**  *[[2:12:40](https://www.youtube.com/watch?v=eDpyFObpALA&t=7960s)]*
 
 > <sup>[3](/bible/susanna/1#v3)</sup> Her parents also were righteous, and taught their daughter according to the law of Moses.
 
@@ -746,14 +746,14 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - that they might not look unto heaven: They wouldn't even look to heaven. These dudes was so wicked.
 
 
-**[Susanna 1:12](/bible/susanna/1#v12)**  *[[2:18:03](https://www.youtube.com/watch?v=eDpyFObpALA&t=8283s)]*
+**[Susanna 1:12](/bible/susanna/1#v12)**  *[[2:18:16](https://www.youtube.com/watch?v=eDpyFObpALA&t=8296s)]*
 
 > <sup>[12](/bible/susanna/1#v12)</sup> Yet they watched diligently from day to day to see her.
 
 - Yet they watched diligently from day to day to see her: Some of you brothers, you're watching porn. Porn will lead you to actually buy prostitutes. We had that case this morning. There's stages and steps in this thing. All we can do is warn you.
 
 
-**[Susanna 1:22-23](/bible/susanna/1#v22)**  *[[2:21:16](https://www.youtube.com/watch?v=eDpyFObpALA&t=8476s)]*
+**[Susanna 1:22-23](/bible/susanna/1#v22)**  *[[2:21:57](https://www.youtube.com/watch?v=eDpyFObpALA&t=8517s)]*
 
 > <sup>[22](/bible/susanna/1#v22)</sup> Then Susanna sighed, and said, I am straitened on every side: for if I do this thing, it is death unto me: and if I do it not, I cannot escape your hands.
 
@@ -783,14 +783,14 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - Then the assembly believed them: King David, as great as he was, did he go off? All great men have gone off at one time or another. Never think a man is walking like Christ.
 
 
-**[Susanna 1:44](/bible/susanna/1#v44)**  *[[2:28:36](https://www.youtube.com/watch?v=eDpyFObpALA&t=8916s)]*
+**[Susanna 1:44](/bible/susanna/1#v44)**  *[[2:28:56](https://www.youtube.com/watch?v=eDpyFObpALA&t=8936s)]*
 
 > <sup>[44](/bible/susanna/1#v44)</sup> And the Lord heard her voice.
 
 - And the Lord heard her voice: This is what we tell sisters. They get an issue with their husband. Go to the Lord on it. We don't know who lying. We can't just take your word. We can't just take his word. That's what Susanna did.
 
 
-**[Susanna 1:51-52](/bible/susanna/1#v51)**  *[[2:30:51](https://www.youtube.com/watch?v=eDpyFObpALA&t=9051s)]*
+**[Susanna 1:51-52](/bible/susanna/1#v51)**  *[[2:31:08](https://www.youtube.com/watch?v=eDpyFObpALA&t=9068s)]*
 
 > <sup>[51](/bible/susanna/1#v51)</sup> Then said Daniel unto them, Put these two aside one far from another, and I will examine them.
 
@@ -801,7 +801,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - O thou that art waxen old in wickedness: This ain't your first time. You've been doing this.
 
 
-**[Susanna 1:56-57](/bible/susanna/1#v56)**  *[[2:32:21](https://www.youtube.com/watch?v=eDpyFObpALA&t=9141s)]*
+**[Susanna 1:56-57](/bible/susanna/1#v56)**  *[[2:32:54](https://www.youtube.com/watch?v=eDpyFObpALA&t=9174s)]*
 
 > <sup>[56](/bible/susanna/1#v56)</sup> So he put him aside, and commanded to bring the other, and said unto him, O thou seed of Chanaan, and not of Juda, beauty hath deceived thee, and lust hath perverted thine heart.
 
@@ -825,16 +825,16 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
     You wanted to have that brother or that sister put to death, now you going to get put to death.
 
 
-*[[2:37:18](https://www.youtube.com/watch?v=eDpyFObpALA&t=9438s)]* So that history of Susanna is very very important. Don't be a false witness. Don't let your lust consume you to the point where you want to bear false witness and destroy somebody, destroy a marriage.
+*[[2:37:50](https://www.youtube.com/watch?v=eDpyFObpALA&t=9470s)]* So that history of Susanna is very very important. Don't be a false witness. Don't let your lust consume you to the point where you want to bear false witness and destroy somebody, destroy a marriage.
 
-**[Sirach 28:14](/bible/sirach/28#v14)**  *[[2:38:04](https://www.youtube.com/watch?v=eDpyFObpALA&t=9484s)]*
+**[Sirach 28:14](/bible/sirach/28#v14)**  *[[2:38:12](https://www.youtube.com/watch?v=eDpyFObpALA&t=9492s)]*
 
 > <sup>[14](/bible/sirach/28#v14)</sup> A backbiting tongue hath disquieted many, and driven them from nation to nation: strong cities hath it pulled down, and overthrown the houses of great men.
 
 - A backbiting tongue hath disquieted many, and driven them from nation to nation: A backbiting tongue is a lying, deceitful tongue. That's what France is doing to us.
 
 
-**[Psalms 27:12](/bible/psalms/27#v12)**  *[[2:38:59](https://www.youtube.com/watch?v=eDpyFObpALA&t=9539s)]*
+**[Psalms 27:12](/bible/psalms/27#v12)**  *[[2:39:15](https://www.youtube.com/watch?v=eDpyFObpALA&t=9555s)]*
 
 > <sup>[12](/bible/psalms/27#v12)</sup> Deliver me not over unto the will of mine enemies: for false witnesses are risen up against me, and such as breathe out cruelty.
 
@@ -843,14 +843,14 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 - for false witnesses are risen up against me: These evil souls, these evil spirits filled with hate, they're saying that we're violent. That's all lies. Just like the lies those two elders did against Susanna.
 
 
-**[Matthew 26:60](/bible/matthew/26#v60)**  *[[2:40:41](https://www.youtube.com/watch?v=eDpyFObpALA&t=9641s)]*
+**[Matthew 26:60](/bible/matthew/26#v60)**  *[[2:40:52](https://www.youtube.com/watch?v=eDpyFObpALA&t=9652s)]*
 
 > <sup>[60](/bible/matthew/26#v60)</sup> But found none: yea, though many false witnesses came, yet found they none. At the last came two false witnesses,
 
 - At the last came two false witnesses: Christ went through the same things. You're always going to have false witnesses.
 
 
-**[Psalms 124:1-3](/bible/psalms/124#v1)**  *[[2:41:42](https://www.youtube.com/watch?v=eDpyFObpALA&t=9702s)]*
+**[Psalms 124:1-3](/bible/psalms/124#v1)**  *[[2:42:01](https://www.youtube.com/watch?v=eDpyFObpALA&t=9721s)]*
 
 > <sup>[1](/bible/psalms/124#v1)</sup> If it had not been the Lord who was on our side, now may Israel say;
 >
@@ -869,7 +869,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
     We are the woman, Israel, the 12 tribes. This is war, brothers and sisters. This is just the beginning stages.
 
 
-**[Psalms 122:1-4](/bible/psalms/122#v1)**  *[[2:44:10](https://www.youtube.com/watch?v=eDpyFObpALA&t=9850s)]*
+**[Psalms 122:1-4](/bible/psalms/122#v1)**  *[[2:44:23](https://www.youtube.com/watch?v=eDpyFObpALA&t=9863s)]*
 
 > <sup>[1](/bible/psalms/122#v1)</sup> I was glad when they said unto me, Let us go into the house of the Lord.
 
@@ -898,7 +898,7 @@ Reading from a compilation of false flag anti-semitic attacks · read by Captain
 
 ## In Closing
 
-*[[2:47:26](https://www.youtube.com/watch?v=eDpyFObpALA&t=10046s)]* So, brothers, 12 tribes. 12 tribes. 12 tribes. And with that, we say shalom.
+*[[2:47:33](https://www.youtube.com/watch?v=eDpyFObpALA&t=10053s)]* So, brothers, 12 tribes. 12 tribes. 12 tribes. And with that, we say shalom.
 
 ---
 

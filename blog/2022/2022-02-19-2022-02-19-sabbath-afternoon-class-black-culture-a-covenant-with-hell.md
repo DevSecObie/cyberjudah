@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 
 ## Introduction
 
-*[[7:49](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=469s)]* Happy Sabbath Israel. Happy Sabbath. So check it, the topic I'm going to touch on today is black culture. I'm doing this because, you know, it's so-called Black History Month, so you know we got to do something on black history. Now I know a lot of you all see the things that have been going on on the news, going on in Ukraine and Russia. Those of you all are paying attention to what's going on, a lot of you all asking yourself, is World War III about to take place? A lot of you all have them thoughts in your mind. You're wondering what's going on, man. I just want to touch on that because that's been on my mind and I know it's a lot of your concern also. You all see what's going on, so you're saying, is Christ coming back? Is the world coming to an end now? Is this the time? You all see Russia, America, Ukraine, they all squaring off like something's going to happen.
+*[[8:34](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=514s)]* Happy Sabbath Israel. Happy Sabbath. So check it, the topic I'm going to touch on today is black culture. I'm doing this because, you know, it's so-called Black History Month, so you know we got to do something on black history. Now I know a lot of you all see the things that have been going on on the news, going on in Ukraine and Russia. Those of you all are paying attention to what's going on, a lot of you all asking yourself, is World War III about to take place? A lot of you all have them thoughts in your mind. You're wondering what's going on, man. I just want to touch on that because that's been on my mind and I know it's a lot of your concern also. You all see what's going on, so you're saying, is Christ coming back? Is the world coming to an end now? Is this the time? You all see Russia, America, Ukraine, they all squaring off like something's going to happen.
 
 ## Scriptures Opened
 
-**[Matthew 24:6](/bible/matthew/24#v6)**  *[[10:11](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=611s)]*
+**[Matthew 24:6](/bible/matthew/24#v6)**  *[[10:36](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=636s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - but the end is not yet: It's not no World War III, you understand. It's not as yet. I don't think it's going to go that far to them using nuclear weapons as yet. And why do I say that? Let's go to the scriptures.
 
 
-**[Revelation 7:1](/bible/revelation/7#v1)**  *[[14:51](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=891s)]*
+**[Revelation 7:1](/bible/revelation/7#v1)**  *[[15:11](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=911s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - that the wind should not blow on the earth: So that that destruction don't blow on the earth.
 
 
-**[Revelation 7:2-3](/bible/revelation/7#v2)**  *[[16:36](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=996s)]*
+**[Revelation 7:2-3](/bible/revelation/7#v2)**  *[[17:00](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1020s)]*
 
 > <sup>[2](/bible/revelation/7#v2)</sup> And I saw another angel ascending from the east, having the seal of the living God: and he cried with a loud voice to the four angels, to whom it was given to hurt the earth and the sea,
 
@@ -70,18 +70,18 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - till we have sealed the servants of our God: So destruction is not going to come until that number is sealed. And we don't know when that last soul gonna be sealed. We don't know when that's gonna take place, but I do know it's taking place right now. You got millions of Israelites waking up all over America, all over the world, and they learn in this gospel and they are being sealed.
 
 
-**[Matthew 24:6](/bible/matthew/24#v6)**  *[[20:57](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1257s)]*
+**[Matthew 24:6](/bible/matthew/24#v6)**  *[[21:36](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1296s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
 - And ye shall hear of wars and rumours of wars: So we're gonna hear about wars and we're gonna have rumors of wars, meaning wars is gonna take place, and you're gonna also have rumors of wars. And the reason why you're gonna have rumors of wars is because the angels and them gonna be holding back them wars. The angels and them is subduing kings and so forth and fighting to prevent certain wars from taking place. Why? Because the servants of God have not been sealed as yet. But as soon as that number is sealed, it's a wrap.
 
 
-*[[21:48](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1308s)]* **Black culture** — So let me get into the topic: black culture, a covenant with hell. Black culture came around in the late 1900s. I want to say black culture, I mean the culture that we as a people follow today. When you look around society, the culture that black people call their culture, that came around in the late 1900s, like the hip-hop culture, the way we dress, the way we talk, the way we carry ourselves and so forth. All of that culture that we say is part of us, it came about in the late 1900s. But that culture was created here in slavery. That culture was created here in America. That culture was created in Babylon, and it's not your real culture. Today our people is celebrating this month Black History Month, and it's supposed to be about the history of the black race here in America. And that black history just goes back, mostly gonna teach you about is Martin Luther King or Malcolm X, but it doesn't go further than that. But that culture that we follow was engineered and created here in America, and that culture is what is destroying our people, man. When you go down the street you see brothers killing each other, you see sisters prostituting themselves. All that wickedness you see out in society today is because of black culture.
+*[[22:29](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1349s)]* **Black culture** — So let me get into the topic: black culture, a covenant with hell. Black culture came around in the late 1900s. I want to say black culture, I mean the culture that we as a people follow today. When you look around society, the culture that black people call their culture, that came around in the late 1900s, like the hip-hop culture, the way we dress, the way we talk, the way we carry ourselves and so forth. All of that culture that we say is part of us, it came about in the late 1900s. But that culture was created here in slavery. That culture was created here in America. That culture was created in Babylon, and it's not your real culture. Today our people is celebrating this month Black History Month, and it's supposed to be about the history of the black race here in America. And that black history just goes back, mostly gonna teach you about is Martin Luther King or Malcolm X, but it doesn't go further than that. But that culture that we follow was engineered and created here in America, and that culture is what is destroying our people, man. When you go down the street you see brothers killing each other, you see sisters prostituting themselves. All that wickedness you see out in society today is because of black culture.
 
-*[[24:39](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1479s)]* Black culture, it glorifies drugs. Am I right or am I wrong? It glorify sex, adultery. It glorified drugs, adultery and murder. That's what the black culture promotes. The culture we follow is murder, drugs and adultery, and you could see it in the music videos. You can see it when you go down the street and you see how our people, the sisters and them, carry themselves. One point of time we were called Afro-American, right? I think that was the era when we was rocking the afro. Then they start calling us, Negro American, right? African-American, that's the last term they gave us. 1970s they started calling us African-American. So all these different titles they put on us, and they give us a culture, and we call that culture black culture. But that culture is death culture. That's what it is, man.
+*[[25:14](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1514s)]* Black culture, it glorifies drugs. Am I right or am I wrong? It glorify sex, adultery. It glorified drugs, adultery and murder. That's what the black culture promotes. The culture we follow is murder, drugs and adultery, and you could see it in the music videos. You can see it when you go down the street and you see how our people, the sisters and them, carry themselves. One point of time we were called Afro-American, right? I think that was the era when we was rocking the afro. Then they start calling us, Negro American, right? African-American, that's the last term they gave us. 1970s they started calling us African-American. So all these different titles they put on us, and they give us a culture, and we call that culture black culture. But that culture is death culture. That's what it is, man.
 
-**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[26:38](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1598s)]*
+**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[27:27](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1647s)]*
 
 > <sup>[15](/bible/isaiah/65#v15)</sup> And ye shall leave your name for a curse unto my chosen: for the Lord God shall slay thee, and call his servants by another name:
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - and call his servants by another name: So God's servants is called by another name today. That's the prophecy. God's servants, the Israelites, they are called by other names: Dominicans, Puerto Ricans, Cubans, Trinidadians, Jamaicans, Americans, Afro-Americans, all these different terms. And as we were slain and we are called by a different name, we also develop a different culture. And the culture that we follow and we learn here in America is not our culture. As I said, that culture promote drugs, murder, sex. That's all it promote, man. It promotes sin. That's not our culture.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[29:32](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1772s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[30:09](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1809s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - in the land which thou knowest not: That thou knowest not is talking about America. It's talking about Puerto Rico, it's talking about Mexico, it's talking about Trinidad, Jamaica, it's talking about England. That's the land that thou knowest not.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[31:28](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1888s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[31:56](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=1916s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - I will also forget thy children: And we are the children that was forgotten. God said because you reject my laws, he said I'm gonna reject you and I'm gonna forget your children. So the Lord stopped dealing with us. He sent our enemy against us. We're here in captivity, we forgot who we are, and we made up a new culture.
 
 
-**[Hosea 4:1-3](/bible/hosea/4#v1)**  *[[34:17](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=2057s)]*
+**[Hosea 4:1-3](/bible/hosea/4#v1)**  *[[34:54](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=2094s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - every one that dwelleth therein shall languish: Because of what? Because of the murders, because of their adultery, because there is no truth here, man. There is no truth amongst the Israelites. There is no truth amongst our people.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[39:40](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=2380s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[40:13](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=2413s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - and destroy the way of thy paths: You the one that's supposed to lead and rule her. But society have turned things upside down today. So the children is our oppressors, but I'm going to show you all why the children is the oppressors.
 
 
-**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[44:27](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=2667s)]*
+**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[45:19](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=2719s)]*
 
 > <sup>[8](/bible/2-esdras/5#v8)</sup> There shall be a confusion also in many places, and the fire shall be oft sent out again, and the wild beasts shall change their places, and menstruous women shall bring forth monsters:
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - shall bring forth monsters: Their kids gonna be evil and wicked as hell. And that's what you see going on in the black community.
 
 
-**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[51:24](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3084s)]*
+**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[52:16](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3136s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
@@ -182,20 +182,20 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - to take away our reproach: What is the reproach, brothers? The reproach is Isaiah 3 and 12, a chapter earlier. The reproach is them ruling over you and raising up wicked monstrous kids. Their reproach is them not listening, them giving you a hard time all the damn time on this side of the world. In that day they're gonna understand how precious you are, when they see all nations bow before you.
 
 
-**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[54:59](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3299s)]*
+**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[55:37](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3337s)]*
 
 > <sup>[8](/bible/2-esdras/5#v8)</sup> There shall be a confusion also in many places, and the fire shall be oft sent out again, and the wild beasts shall change their places, and menstruous women shall bring forth monsters:
 
 - and menstruous women shall bring forth monsters: The reason why we got all these crime in the black community today is because you got wicked single black woman, independent woman, raising kids, raising boy kids, raising monsters. That's the reason why crime is so high in the black community today, because of these evil single black women.
 
 
-*[[57:03](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3423s)]* **In The News: ABC News, on a shooting in the Bronx: "A gunman chasing another man on a crowded sidewalk, opening fire just inches from children who huddled in terror to avoid the bullets."** — Let me show you some of the monsters, man.
+*[[57:04](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3424s)]* **In The News: ABC News, on a shooting in the Bronx: "A gunman chasing another man on a crowded sidewalk, opening fire just inches from children who huddled in terror to avoid the bullets."** — Let me show you some of the monsters, man.
 
-*[[59:02](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3542s)]* **In The News: ABC News: "According to the NYPD, shootings are up more than 64 percent compared to this time last year."** — So shooting is up 64 percent. Pure daylight, he had kids right there. So that's a monster that we just saw right there, man.
+*[[59:00](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3540s)]* **In The News: ABC News: "According to the NYPD, shootings are up more than 64 percent compared to this time last year."** — So shooting is up 64 percent. Pure daylight, he had kids right there. So that's a monster that we just saw right there, man.
 
-*[[59:02](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3542s)]* Now I'm telling you all the way how things is getting in the future. Yo, people ain't gonna care. These monsters, they don't care, man. I'm telling you all straight, they're not gonna hesitate to put you six feet under. Some of you brothers, you all like to fight. Leave them alone, cause them dudes is monsters.
+*[[59:47](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3587s)]* Now I'm telling you all the way how things is getting in the future. Yo, people ain't gonna care. These monsters, they don't care, man. I'm telling you all straight, they're not gonna hesitate to put you six feet under. Some of you brothers, you all like to fight. Leave them alone, cause them dudes is monsters.
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[59:54](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3594s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[1:00:32](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3632s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - the love of many shall wax cold: A lot of brothers and sisters gonna be cold-hearted.
 
 
-**[Proverbs 1:10-17](/bible/proverbs/1#v10)**  *[[1:01:29](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3689s)]*
+**[Proverbs 1:10-17](/bible/proverbs/1#v10)**  *[[1:01:58](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3718s)]*
 
 > <sup>[10](/bible/proverbs/1#v10)</sup> My son, if sinners entice thee, consent thou not.
 
@@ -239,7 +239,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 > <sup>[17](/bible/proverbs/1#v17)</sup> Surely in vain the net is spread in the sight of any bird.
 
 
-**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[1:05:49](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3949s)]*
+**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[1:06:37](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=3997s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
@@ -252,11 +252,11 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - they are full of the fury of the Lord, the rebuke of thy God: You got shootings that always taking place, dudes getting put to death. The police rolling up and locking up a lot of brothers, putting them in prison for 10, 15, 20, 30, 40 years. And God keep rebuking them.
 
 
-*[[1:10:54](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4254s)]* **Don't look back** — You came from a certain life and you did certain things, the Bible says all things are passed away, man. Don't revisit it. You left that, you came into the truth, don't look back, man. Don't go back, because once you look back, that's it, man. You all know what Paul did. He killed Stephen. He imprisoned a lot of brothers and sisters. Y'all think that wasn't weighing heavy on him? But he ain't look back, man. So you brothers and sisters that have them weight on top of your mind and so forth, don't be looking back. So you brothers, use wisdom, man. If you did certain things, we don't want to hear about it. That's between you and the Lord.
+*[[1:11:26](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4286s)]* **Don't look back** — You came from a certain life and you did certain things, the Bible says all things are passed away, man. Don't revisit it. You left that, you came into the truth, don't look back, man. Don't go back, because once you look back, that's it, man. You all know what Paul did. He killed Stephen. He imprisoned a lot of brothers and sisters. Y'all think that wasn't weighing heavy on him? But he ain't look back, man. So you brothers and sisters that have them weight on top of your mind and so forth, don't be looking back. So you brothers, use wisdom, man. If you did certain things, we don't want to hear about it. That's between you and the Lord.
 
-*[[1:14:43](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4483s)]* Now the black culture, right, black culture was created by design to keep our people in the midst of sin. Black culture, which our people is celebrating today, Black History Month, that culture was created to keep our people in sin, because it's about what? It's about sex, drugs, adultery. So what I want you all to understand is that the culture that we follow today, that culture was created by design. It's not a coincidence. That culture was created to keep us in the midst of sin, to keep us wicked, the so-called black culture.
+*[[1:15:42](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4542s)]* Now the black culture, right, black culture was created by design to keep our people in the midst of sin. Black culture, which our people is celebrating today, Black History Month, that culture was created to keep our people in sin, because it's about what? It's about sex, drugs, adultery. So what I want you all to understand is that the culture that we follow today, that culture was created by design. It's not a coincidence. That culture was created to keep us in the midst of sin, to keep us wicked, the so-called black culture.
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:16:32](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4592s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:16:56](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4616s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -269,11 +269,11 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - that the name of Israel may be no more in remembrance: So part of the crafty counsel is them destroying our history. The Black History Month that our people celebrate today, that's not our history. So part of the crafty counsel is them destroying our history and giving us a new history. And the history or the culture that they give us is a death culture, man. It's a culture that was designed to keep us in the midst of sin. And the culture, referring to the food, the language, the music, all of that, the clothing, all of that was meant to keep us in the midst of sin.
 
 
-*[[1:18:51](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4731s)]* **The clothing** — For those of you brothers, you like wearing them tight jeans with it below your butt, you brothers online, yo, that's some homosexual stuff. I'm telling you all straight up. Where that dress code came from, it came from prison. That culture came from prison. Sagging your pants below your butt came from prison. These dudes drop it all the way down here with the belt. I'm like, yo, that's some crazy stuff. You see that? Lil Wayne, he wasn't dressing like that back in the days, man. That thing makes no sense.
+*[[1:18:45](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4725s)]* **The clothing** — For those of you brothers, you like wearing them tight jeans with it below your butt, you brothers online, yo, that's some homosexual stuff. I'm telling you all straight up. Where that dress code came from, it came from prison. That culture came from prison. Sagging your pants below your butt came from prison. These dudes drop it all the way down here with the belt. I'm like, yo, that's some crazy stuff. You see that? Lil Wayne, he wasn't dressing like that back in the days, man. That thing makes no sense.
 
-*[[1:20:25](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4825s)]* So they have taken crafty counsel with their music, with television, all of that. They took our history from us and they gave us a new history, a new culture, right? But how were they able to do that?
+*[[1:20:32](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4832s)]* So they have taken crafty counsel with their music, with television, all of that. They took our history from us and they gave us a new history, a new culture, right? But how were they able to do that?
 
-**[Genesis 49:1](/bible/genesis/49#v1)**  *[[1:20:25](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4825s)]*
+**[Genesis 49:1](/bible/genesis/49#v1)**  *[[1:20:59](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=4859s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
@@ -295,11 +295,11 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - and as an old lion: Was a system set up systematically to destroy the tribe of Judah, to turn them into that old lion. They set up liquor stores in every corner, then they started putting movies out there, then they turned his wife against him. All of these things that they did to destroy the tribe of Judah. That's why it says he became an old lion. They brought drugs in the community.
 
 
-*[[1:26:48](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=5208s)]* **Scarface** — The worst thing that could have happened here in America was this movie right there. This is the worst thing that could have happened in the black community right here, man. After Negroes watch that movie, Negroes wanna be just like him. It's not real. They want to be Scarface. They want to be a big drug dealer. The so-called culture we follow today is about being a drug dealer, about selling drugs and all of that stuff. They put that movie out, every Negro wanna be Scarface, every Negro wanna sell drugs. That movie wasn't geared at Esau. It was geared at you poor brothers and sisters in the black community, because crime increased after that movie. Why? Because dudes start selling drugs, fighting over corner, all of that stuff. So Judah became an old lion, and that's why I went here to show you all, the black culture was created by design to keep us in the midst of sin.
+*[[1:26:46](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=5206s)]* **Scarface** — The worst thing that could have happened here in America was this movie right there. This is the worst thing that could have happened in the black community right here, man. After Negroes watch that movie, Negroes wanna be just like him. It's not real. They want to be Scarface. They want to be a big drug dealer. The so-called culture we follow today is about being a drug dealer, about selling drugs and all of that stuff. They put that movie out, every Negro wanna be Scarface, every Negro wanna sell drugs. That movie wasn't geared at Esau. It was geared at you poor brothers and sisters in the black community, because crime increased after that movie. Why? Because dudes start selling drugs, fighting over corner, all of that stuff. So Judah became an old lion, and that's why I went here to show you all, the black culture was created by design to keep us in the midst of sin.
 
 *[[1:30:35](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=5435s)]* **In The News: A CBS 2 report on New York Mayor Eric Adams meeting with drill rap artists: "It's been a lot of talk about drill rap, drill music, New York City connecting violence with the culture."** — You know what he said? With the culture. That's why I'm telling you, this is what they say black culture is, man. I tell you, man, these dudes, that music, yo listen, it pushed violence in our community like crazy, and them dudes that do that music is monsters, man.
 
-*[[1:31:52](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=5512s)]* **In The News: The same report: "...to post who they killed and then antagonize the people who they are going to kill is what the problem is."** — Y'all hear that? They killing people and then they turning around and saying who they kill, and then they're talking about who they kill and who they gonna kill.
+*[[1:32:37](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=5557s)]* **In The News: The same report: "...to post who they killed and then antagonize the people who they are going to kill is what the problem is."** — Y'all hear that? They killing people and then they turning around and saying who they kill, and then they're talking about who they kill and who they gonna kill.
 
 *[[1:32:46](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=5566s)]* **In The News: A drill song by rappers from Jacksonville, played in parts** — So the music that is being put out there, the mayor is right concerning that. But let me tell you, you think these record labels and them gonna stop? No, because guess what, that's what the people wanna listen to. All these big record labels paying them millions to sing like that, and turning them into superstars for singing like that. All he talking about is killing somebody. A chopper is a gun, a machine gun. That's what they singing about, man: murder, murder. The drill music, they say that's kill music. They're talking about who they killing and stuff like that. And guess what, the record labels love this. They make it millions over it. And this is the culture, what they call black culture. And a lot of these rappers, the record label, they put insurance on all of these rappers, so when these rappers end up dead, the record labels get paid, man.
 
@@ -307,15 +307,15 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 
 *[[1:38:58](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=5938s)]* **In The News: The same video, on the artists "who are campaigning to stop the use of rap lyrics as evidence in court"** — So Jay-Z, Big Sean, Meek Mill, all of them, that's part of that rapping murder culture. Fat Joe, all of them is trying to campaign to stop the courts from using rap lyrics in court as evidence. So the court system said, listen, we're gonna start using you dumb Negro song to put you in jail.
 
-*[[1:40:40](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6040s)]* **In The News: The same video: "It only applies to rap songs. They're not doing this for country and rock, even though they rap about guns and drugs and violence."** — Listen to me, what this brother's saying right here. I don't give a crap about no damn country song. I know they sniff a lot of drugs, these damn white boys. I care about my people. And if these little monsters is committing crimes and murdering and doing songs and becoming celebrities and all of that, listen, they all gotta go, man.
+*[[1:40:47](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6047s)]* **In The News: The same video: "It only applies to rap songs. They're not doing this for country and rock, even though they rap about guns and drugs and violence."** — Listen to me, what this brother's saying right here. I don't give a crap about no damn country song. I know they sniff a lot of drugs, these damn white boys. I care about my people. And if these little monsters is committing crimes and murdering and doing songs and becoming celebrities and all of that, listen, they all gotta go, man.
 
-*[[1:41:25](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6085s)]* They call them demon time, these young demons, these monsters. They got a slang, they say we live fast and die young. That's all these monsters thinking. That's why 16 year old driving Benz committing murders and stuff like that. They live fast and they die young, and that's supposed to be black culture.
+*[[1:42:09](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6129s)]* They call them demon time, these young demons, these monsters. They got a slang, they say we live fast and die young. That's all these monsters thinking. That's why 16 year old driving Benz committing murders and stuff like that. They live fast and they die young, and that's supposed to be black culture.
 
 *[[1:42:11](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6131s)]* **In The News: A clip from The Boondocks, on a rapper who rapped about an assault he was reported for** — The Boondocks, they was on it, on point, man. It's about snitching. It's about doing songs about things you do, crimes you commit. Yo, if you stupid enough to do a song and then say what you did in the song, your behind need to go to jail.
 
-*[[1:43:52](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6232s)]* **In The News: A Gucci Mane song** — So our people glorify the culture of crime, drugs and murder, and that's supposed to be our culture. But this whole music industry, that's what they talk about. They do evil stuff and they put it in a music.
+*[[1:43:54](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6234s)]* **In The News: A Gucci Mane song** — So our people glorify the culture of crime, drugs and murder, and that's supposed to be our culture. But this whole music industry, that's what they talk about. They do evil stuff and they put it in a music.
 
-**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:45:18](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6318s)]*
+**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:45:59](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6359s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -326,18 +326,18 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - evil communications corrupt good manners: So evil communication, you communicate with your ears and your eyes. This could corrupt you.
 
 
-**[1 Samuel 16:23](/bible/1-samuel/16#v23)**  *[[1:50:06](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6606s)]*
+**[1 Samuel 16:23](/bible/1-samuel/16#v23)**  *[[1:50:42](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6642s)]*
 
 > <sup>[23](/bible/1-samuel/16#v23)</sup> And it came to pass, when the evil spirit from God was upon Saul, that David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him.
 
 - so Saul was refreshed, and was well, and the evil spirit departed from him: This shows that music could change the kind of spirit you got on you. Music could put spirits on you. If you listen that murder killing spirit, listen, he gonna put a murder spirit on you.
 
 
-*[[1:52:13](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6733s)]* **The sisters** — This is the culture that our people follow, right? The way how you see sisters look today, they wasn't looking like that 10 years ago. On the left, that's how look. The way how sisters do up they face and carry their self today, they act like transvestites. And that's part of the culture today. You see how she look? Where she got that from? It's usually transvestites or homosexuals is the ones that dress in them, or is their stylist. So these is making them look like them. You even got sisters in IUIC looking like that. I'm gonna fire shots at y'all, man. Repent, kingdom of heaven is at hand. That look come from a transvestite. You're trying to look like another nation, man. You hate yourself. Sisters, you're online right now, stop trying to look like Miss Piggy, man.
+*[[1:52:26](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6746s)]* **The sisters** — This is the culture that our people follow, right? The way how you see sisters look today, they wasn't looking like that 10 years ago. On the left, that's how look. The way how sisters do up they face and carry their self today, they act like transvestites. And that's part of the culture today. You see how she look? Where she got that from? It's usually transvestites or homosexuals is the ones that dress in them, or is their stylist. So these is making them look like them. You even got sisters in IUIC looking like that. I'm gonna fire shots at y'all, man. Repent, kingdom of heaven is at hand. That look come from a transvestite. You're trying to look like another nation, man. You hate yourself. Sisters, you're online right now, stop trying to look like Miss Piggy, man.
 
-*[[1:56:09](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6969s)]* **The rappers** — All of these rappers that died, they died because of black culture. I hope you all understand that. All of these black rappers that died, they died because of black culture, because black culture is a murder culture. You had Nipsey Hussle, you had Pop Smoke, you have King Von. Young Dolph, right? And a bunch more, at least a hundred more. Young Dolph, guess what, he was a gangster. Nipsey Hussle, he was a gangster. He was a Rollin 60s. When you're part of these gangs you got to put in work. And not just that, the songs that these men sing, songs about what? Murdering and violence. Like King Von, he was talking all that murdering and violent stuff. Another dude, he did a song called Head Shot, and then they shot him in the head. When you all say I do it for the culture, this is what you do it for. All them radio stations are playing these music, all these record labels that pushing these, it is designed to keep you in the midst of sin, man. That's what it's designed to do. Murder culture. They are a product of the environment.
+*[[1:56:24](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=6984s)]* **The rappers** — All of these rappers that died, they died because of black culture. I hope you all understand that. All of these black rappers that died, they died because of black culture, because black culture is a murder culture. You had Nipsey Hussle, you had Pop Smoke, you have King Von. Young Dolph, right? And a bunch more, at least a hundred more. Young Dolph, guess what, he was a gangster. Nipsey Hussle, he was a gangster. He was a Rollin 60s. When you're part of these gangs you got to put in work. And not just that, the songs that these men sing, songs about what? Murdering and violence. Like King Von, he was talking all that murdering and violent stuff. Another dude, he did a song called Head Shot, and then they shot him in the head. When you all say I do it for the culture, this is what you do it for. All them radio stations are playing these music, all these record labels that pushing these, it is designed to keep you in the midst of sin, man. That's what it's designed to do. Murder culture. They are a product of the environment.
 
-**[Galatians 6:7](/bible/galatians/6#v7)**  *[[1:59:03](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7143s)]*
+**[Galatians 6:7](/bible/galatians/6#v7)**  *[[2:00:19](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7219s)]*
 
 > <sup>[7](/bible/galatians/6#v7)</sup> Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - for whatsoever a man soweth, that shall he also reap: Whatever you sow, that you're gonna reap. You singing songs about murder, you probably commit two, three murders in your past. Guess what, you're gonna reap it, man. You think Nipsey Hussle ain't murder nobody? He was an OG of a or at least sanction somebody to get murdered. Come on, man. Same thing with all these rappers. All of these dudes that's singing their murder song, them kill music, you think they innocent?
 
 
-**[Genesis 9:6](/bible/genesis/9#v6)**  *[[2:00:44](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7244s)]*
+**[Genesis 9:6](/bible/genesis/9#v6)**  *[[2:02:10](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7330s)]*
 
 > <sup>[6](/bible/genesis/9#v6)</sup> Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man.
 
@@ -355,14 +355,14 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 - by man shall his blood be shed: So when you see these rappers dropping dead, don't feel sorry for them. When you see these brothers getting murdered on the street, these rappers getting dropped, it's because of the evil that they did and they never change. That's what it is. King Von, all these drill rappers, Pop Smoke, all of them is because of the past is catching up to them.
 
 
-**[Job 4:7](/bible/job/4#v7)**  *[[2:04:08](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7448s)]*
+**[Job 4:7](/bible/job/4#v7)**  *[[2:05:04](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7504s)]*
 
 > <sup>[7](/bible/job/4#v7)</sup> Remember, I pray thee, who ever perished, being innocent? or where were the righteous cut off?
 
 - who ever perished, being innocent: Nobody perished being innocent, brothers. Perish, we all got to perish one point of time. We all got to die. We all got to leave this earth. But it's talking about perish where the judgment of death come forth on you. Somebody come and put you to death, unless it's for the truth or something like that. Listen, when you see these Negroes all day committing crime and all of that, they get put to death, they ain't innocent, man. You singing songs about murder and killing, and then when that thing come at you, people must feel sorry for you? No. You all gotta repent. The culture we follow today is a dead culture.
 
 
-**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[2:05:49](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7549s)]*
+**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[2:06:04](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7564s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
@@ -380,7 +380,7 @@ tags: ["IUIC in the ClassRoom", "angels", "heaven-hell", "sabbath", "substance-a
 
 ## In Closing
 
-*[[2:06:38](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7598s)]* So brothers and sisters, I hope you all got some out of that. All of that drill music, listen, the crime is not going to stop. It's going to get worse. The record labels, they look for dumb Negroes and give them millions of dollars to sing about murder and killing. That's not going to stop. So with that, brothers and sisters, I say shalom.
+*[[2:07:09](https://www.youtube.com/watch?v=iNQSMSkN5OI&t=7629s)]* So brothers and sisters, I hope you all got some out of that. All of that drill music, listen, the crime is not going to stop. It's going to get worse. The record labels, they look for dumb Negroes and give them millions of dollars to sing about murder and killing. That's not going to stop. So with that, brothers and sisters, I say shalom.
 
 ---
 

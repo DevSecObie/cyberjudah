@@ -17,21 +17,21 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 
 ## Introduction
 
-*[[5:31](https://www.youtube.com/watch?v=YG3WGun6jEw&t=331s)]* Shalom, happy Sabbath. Hey, this has been a draining week for me. I'm tired, man. It got hot in New York, first time we had heat like this, and it's just been long days, man, a lot of foolishness to deal with. So bear with me. I didn't want to leave you all alone this Sabbath, although I didn't need some rest tonight, but I said let me go over a little something with you. I'm not going to stay too long. So let me just get right to the point of one of the things that depressed me this week.
+*[[6:01](https://www.youtube.com/watch?v=YG3WGun6jEw&t=361s)]* Shalom, happy Sabbath. Hey, this has been a draining week for me. I'm tired, man. It got hot in New York, first time we had heat like this, and it's just been long days, man, a lot of foolishness to deal with. So bear with me. I didn't want to leave you all alone this Sabbath, although I didn't need some rest tonight, but I said let me go over a little something with you. I'm not going to stay too long. So let me just get right to the point of one of the things that depressed me this week.
 
 ## Scriptures Opened
 
-*[[6:50](https://www.youtube.com/watch?v=YG3WGun6jEw&t=410s)]* **Shanquella Robinson** — How many of y'all heard that the FBI said to hella with Shanquella? They said they can't find no means for grounds to investigate the case.
+*[[6:48](https://www.youtube.com/watch?v=YG3WGun6jEw&t=408s)]* **Shanquella Robinson** — How many of y'all heard that the FBI said to hella with Shanquella? They said they can't find no means for grounds to investigate the case.
 
 *[[9:33](https://www.youtube.com/watch?v=YG3WGun6jEw&t=573s)]* **In The News: A news report on Shanquella Robinson's death: "In a statement Wednesday U.S. authorities announcing they would not pursue charges, the DOJ saying, based on the results..."** — Let that have been an IUIC member. Let that offend any one of us, anybody in purple, it would have been on the news every single day. Every Black Hebrew Israelite camp that hate us would have been doing videos. The world would have stopped.
 
-*[[16:31](https://www.youtube.com/watch?v=YG3WGun6jEw&t=991s)]* **In The News: The family's attorney: "So it's up to the U.S. authorities now."** — They say the Mexico's ready to prosecute, all they need is for the United States to extradite, and they won't do it. They won't do it. And I bet you it's all political. I bet you it's all racial.
+*[[16:57](https://www.youtube.com/watch?v=YG3WGun6jEw&t=1017s)]* **In The News: The family's attorney: "So it's up to the U.S. authorities now."** — They say the Mexico's ready to prosecute, all they need is for the United States to extradite, and they won't do it. They won't do it. And I bet you it's all political. I bet you it's all racial.
 
-*[[18:12](https://www.youtube.com/watch?v=YG3WGun6jEw&t=1092s)]* **In The News: The anchor: "It has been 200 days and we are just thinking of this family."** — That's sad, man. That's really sad. And again, it's not what you know, it's who you know. If her family would have been connected, politics, law enforcement, whatever, something would have got done, but they just was like, yo, we don't care about the video.
+*[[18:10](https://www.youtube.com/watch?v=YG3WGun6jEw&t=1090s)]* **In The News: The anchor: "It has been 200 days and we are just thinking of this family."** — That's sad, man. That's really sad. And again, it's not what you know, it's who you know. If her family would have been connected, politics, law enforcement, whatever, something would have got done, but they just was like, yo, we don't care about the video.
 
 *[[19:26](https://www.youtube.com/watch?v=YG3WGun6jEw&t=1166s)]* **In The News: A report on the Cabo six: "The family of Shanquella Robinson has presented new disturbing details concerning the ongoing case to the president of the United States."** — Since black people have no power, it's a shame, you may need some white power.
 
-**[Amos 8:1-3](/bible/amos/8#v1)**  *[[28:26](https://www.youtube.com/watch?v=YG3WGun6jEw&t=1706s)]*
+**[Amos 8:1-3](/bible/amos/8#v1)**  *[[29:03](https://www.youtube.com/watch?v=YG3WGun6jEw&t=1743s)]*
 
 > <sup>[1](/bible/amos/8#v1)</sup> Thus hath the Lord God shewed unto me: and behold a basket of summer fruit.
 >
@@ -50,29 +50,29 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - they shall cast them forth with silence: This woman is dead and nobody's talking about it. Nobody's talking about it. It's just silence. When there was lies on us everybody was vocal for years, from 2018 all the way up to now.
 
 
-*[[35:25](https://www.youtube.com/watch?v=YG3WGun6jEw&t=2125s)]* **When I say Black Hebrew Israelites** — When I say Black Hebrew Israelites, it's in the derogatory fashion, okay. It's for them with Bibles that don't conduct themselves as the children of God, as the people of the book that walk in righteousness.
+*[[35:49](https://www.youtube.com/watch?v=YG3WGun6jEw&t=2149s)]* **When I say Black Hebrew Israelites** — When I say Black Hebrew Israelites, it's in the derogatory fashion, okay. It's for them with Bibles that don't conduct themselves as the children of God, as the people of the book that walk in righteousness.
 
-*[[52:56](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3176s)]* It kills me when they say you cussing. As I said before, that's a tactic that they use to say you're not a man of God because you said s-h-i-t. The Bible says d-u-n-g. It's the exact same thing.
+*[[53:41](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3221s)]* It kills me when they say you cussing. As I said before, that's a tactic that they use to say you're not a man of God because you said s-h-i-t. The Bible says d-u-n-g. It's the exact same thing.
 
-**[2 Kings 9:37](/bible/2-kings/9#v37)**  *[[54:06](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3246s)]*
+**[2 Kings 9:37](/bible/2-kings/9#v37)**  *[[54:42](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3282s)]*
 
 > <sup>[37](/bible/2-kings/9#v37)</sup> And the carcase of Jezebel shall be as dung upon the face of the field in the portion of Jezreel; so that they shall not say, This is Jezebel.
 
 - And the carcase of Jezebel shall be as dung: But I say s-h-i-t, I'm the bad guy now.
 
 
-**[2 Kings 18:27](/bible/2-kings/18#v27)**  *[[55:18](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3318s)]*
+**[2 Kings 18:27](/bible/2-kings/18#v27)**  *[[55:29](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3329s)]*
 
 > <sup>[27](/bible/2-kings/18#v27)</sup> But Rab–shakeh said unto them, Hath my master sent me to thy master, and to thee, to speak these words? hath he not sent me to the men which sit on the wall, that they may eat their own dung, and drink their own piss with you?
 
 - that they may eat their own dung, and drink their own piss with you: The Bible says that about men eating doo-doo, but let me say that in there and use the word s-h-i-t, you're bad, you're going to hell, you're going to hell in a handbasket, you're not a nice guy.
 
 
-*[[1:02:13](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3733s)]* **I'm threatening people** — In case you are not clear, that's exactly what I'm doing. I'm threatening people, I'm judging people, I'm condemning the people that are wicked, as the prophets were doing. Why? Christ said ye shall be hated of all men for my name's sake. They didn't put Christ to death because he was talking nice. They didn't stone Paul because he was talking nice.
+*[[1:03:05](https://www.youtube.com/watch?v=YG3WGun6jEw&t=3785s)]* **I'm threatening people** — In case you are not clear, that's exactly what I'm doing. I'm threatening people, I'm judging people, I'm condemning the people that are wicked, as the prophets were doing. Why? Christ said ye shall be hated of all men for my name's sake. They didn't put Christ to death because he was talking nice. They didn't stone Paul because he was talking nice.
 
-*[[1:10:09](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4209s)]* **The fast** — Here at Israel United in Christ we do two fasts a month, and we fast because Christ said when he leaves we will have to fast and pray often. So we do two fasts a month, which consists of no food for 24 hours.
+*[[1:10:23](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4223s)]* **The fast** — Here at Israel United in Christ we do two fasts a month, and we fast because Christ said when he leaves we will have to fast and pray often. So we do two fasts a month, which consists of no food for 24 hours.
 
-**[Jonah 3:5-8](/bible/jonah/3#v5)**  *[[1:11:58](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4318s)]*
+**[Jonah 3:5-8](/bible/jonah/3#v5)**  *[[1:13:03](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4383s)]*
 
 > <sup>[5](/bible/jonah/3#v5)</sup> So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and cry mightily unto God: Humble yourself and cry mightily unto God and pray. So when we fast, we pray.
 
 
-**[Sirach 23:11](/bible/sirach/23#v11)**  *[[1:16:43](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4603s)]*
+**[Sirach 23:11](/bible/sirach/23#v11)**  *[[1:17:20](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4640s)]*
 
 > <sup>[11](/bible/sirach/23#v11)</sup> A man that useth much swearing shall be filled with iniquity, and the plague shall never depart from his house: if he shall offend, his sin shall be upon him: and if he acknowledge not his sin, he maketh a double offence: and if he swear in vain, he shall not be innocent, but his house shall be full of calamities.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - A man that useth much swearing: Because I know to swear in the Bible means to wish something bad upon someone. That's evil. That's what it means by much swearing.
 
 
-**[Ephesians 1:16-17](/bible/ephesians/1#v16)**  *[[1:19:20](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4760s)]*
+**[Ephesians 1:16-17](/bible/ephesians/1#v16)**  *[[1:19:42](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4782s)]*
 
 > <sup>[16](/bible/ephesians/1#v16)</sup> Cease not to give thanks for you, making mention of you in my prayers;
 >
@@ -109,14 +109,14 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - the spirit of wisdom and revelation in the knowledge of him: He just was saying that he was praying that they get revelation, wisdom and knowledge. I think it's self-explanatory.
 
 
-**[Ezra 9:13](/bible/ezra/9#v13)**  *[[1:20:23](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4823s)]*
+**[Ezra 9:13](/bible/ezra/9#v13)**  *[[1:20:21](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4821s)]*
 
 > <sup>[13](/bible/ezra/9#v13)</sup> And after all that is come upon us for our evil deeds, and for our great trespass, seeing that thou our God hast punished us less than our iniquities deserve, and hast given us such deliverance as this;
 
 - seeing that thou our God hast punished us less than our iniquities deserve: Meaning God hasn't really put his foot in your ass. God has not punished you according to how you should be punished. He had mercy on us. So that's what it's saying there in Ezra.
 
 
-**[James 5:14-16](/bible/james/5#v14)**  *[[1:21:16](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4876s)]*
+**[James 5:14-16](/bible/james/5#v14)**  *[[1:21:55](https://www.youtube.com/watch?v=YG3WGun6jEw&t=4915s)]*
 
 > <sup>[14](/bible/james/5#v14)</sup> Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
 
@@ -139,14 +139,14 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - The effectual fervent prayer of a righteous man availeth much: So if you're not in righteousness, there's no power in your prayer.
 
 
-**[John 9:31](/bible/john/9#v31)**  *[[1:29:31](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5371s)]*
+**[John 9:31](/bible/john/9#v31)**  *[[1:29:44](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5384s)]*
 
 > <sup>[31](/bible/john/9#v31)</sup> Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.
 
 - Now we know that God heareth not sinners: Before I came into this truth, not one person that said they would pray for me was being a worshiper of God and doing his will, and they all will tell you in a minute, I'm going to pray for you.
 
 
-**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[1:30:33](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5433s)]*
+**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[1:31:13](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5473s)]*
 
 > <sup>[11](/bible/ecclesiastes/8#v11)</sup> Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - therefore the heart of the sons of men is fully set in them to do evil: Their heart, their mind, it's fully set on evil. They like, I've been smoking all this time, I've been getting high, I've been committing adultery, nothing happens. That's not how God works.
 
 
-**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:31:27](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5487s)]*
+**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:32:47](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5567s)]*
 
 > <sup>[28](/bible/matthew/10#v28)</sup> And fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell.
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - but rather fear him which is able to destroy both soul and body in hell: Okay, the Lord has special destruction reserved.
 
 
-**[2 Esdras 9:7-13](/bible/2-esdras/9#v7)**  *[[1:32:43](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5563s)]*
+**[2 Esdras 9:7-13](/bible/2-esdras/9#v7)**  *[[1:33:46](https://www.youtube.com/watch?v=YG3WGun6jEw&t=5626s)]*
 
 > <sup>[7](/bible/2-esdras/9#v7)</sup> And every one that shall be saved, and shall be able to escape by his works, and by faith, whereby ye have believed,
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - but enquire how the righteous shall be saved: And that's what this room is for, to tell you how to walk in righteousness and be saved.
 
 
-**[Amos 5:10](/bible/amos/5#v10)**  *[[1:43:45](https://www.youtube.com/watch?v=YG3WGun6jEw&t=6225s)]*
+**[Amos 5:10](/bible/amos/5#v10)**  *[[1:45:00](https://www.youtube.com/watch?v=YG3WGun6jEw&t=6300s)]*
 
 > <sup>[10](/bible/amos/5#v10)</sup> They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly.
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and they abhor him that speaketh uprightly: The people that are happy that I'm showing them the scriptures, they know I'm not pointing fingers. So it is what it is.
 
 
-**[Matthew 16:28](/bible/matthew/16#v28)**  *[[1:50:01](https://www.youtube.com/watch?v=YG3WGun6jEw&t=6601s)]*
+**[Matthew 16:28](/bible/matthew/16#v28)**  *[[1:50:11](https://www.youtube.com/watch?v=YG3WGun6jEw&t=6611s)]*
 
 > <sup>[28](/bible/matthew/16#v28)</sup> Verily I say unto you, There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom.
 
@@ -227,7 +227,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
     When he comes back everybody's going to see him. And they also which pierced him: this is proof that people come back to the Earth, because the person that pierced him is dead and gone, but he says when he returns the people who pierced him are going to see him. He says all kindreds of the Earth shall wail when Christ returns.
 
 
-**[Exodus 34:7](/bible/exodus/34#v7)**  *[[1:52:36](https://www.youtube.com/watch?v=YG3WGun6jEw&t=6756s)]*
+**[Exodus 34:7](/bible/exodus/34#v7)**  *[[1:53:21](https://www.youtube.com/watch?v=YG3WGun6jEw&t=6801s)]*
 
 > <sup>[7](/bible/exodus/34#v7)</sup> Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children’s children, unto the third and to the fourth generation.
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - visiting the iniquity of the fathers upon the children, and upon the children's children, unto the third and to the fourth generation: Why? He didn't say I'm going to take his sin and put it on the first generation or the second. He said I'm going to put it on the third or the fourth, because that's the cycle in which you die and come back. Okay, so that soul that dies, when you sit in the judgment seat of God, he sends you back to the Earth and you pay for the sin that you did.
 
 
-**[Matthew 11:11](/bible/matthew/11#v11)**  *[[1:56:15](https://www.youtube.com/watch?v=YG3WGun6jEw&t=6975s)]*
+**[Matthew 11:11](/bible/matthew/11#v11)**  *[[1:56:52](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7012s)]*
 
 > <sup>[11](/bible/matthew/11#v11)</sup> Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he.
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - notwithstanding he that is least in the kingdom of heaven is greater than he: When the kingdom of God is set up, because it has not been set up yet, the ones of you who make it will be great, because you've learned the example that Christ put forth.
 
 
-**[Psalms 68:20](/bible/psalms/68#v20)**  *[[2:02:15](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7335s)]*
+**[Psalms 68:20](/bible/psalms/68#v20)**  *[[2:02:43](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7363s)]*
 
 > <sup>[20](/bible/psalms/68#v20)</sup> He that is our God is the God of salvation; and unto God the Lord belong the issues from death.
 
@@ -258,7 +258,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and unto God the Lord belong the issues from death: Anything that applies to death. God designs your birthday and your death day. He decides how you leave the Earth. So he could easily say I'm gonna make you jump off a building and kill yourself.
 
 
-**[Deuteronomy 32:39](/bible/deuteronomy/32#v39)**  *[[2:03:23](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7403s)]*
+**[Deuteronomy 32:39](/bible/deuteronomy/32#v39)**  *[[2:04:05](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7445s)]*
 
 > <sup>[39](/bible/deuteronomy/32#v39)</sup> See now that I, even I, am he, and there is no god with me: I kill, and I make alive; I wound, and I heal: neither is there any that can deliver out of my hand.
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - neither is there any that can deliver out of my hand: You could go see Dr. Sebi: neither is there any that can deliver out of my hand. What does God say? Neither is there any that can deliver out of my hand. Okay, God can make you walk in traffic.
 
 
-**[Zechariah 11:10-11](/bible/zechariah/11#v10)**  *[[2:08:43](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7723s)]*
+**[Zechariah 11:10-11](/bible/zechariah/11#v10)**  *[[2:09:39](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7779s)]*
 
 > <sup>[10](/bible/zechariah/11#v10)</sup> And I took my staff, even Beauty, and cut it asunder, that I might break my covenant which I had made with all the people.
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and so the poor of the flock that waited upon me knew that it was the word of the Lord: Okay, we have a new covenant with Jesus' blood.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:09:47](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7787s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:10:22](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7822s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - in their affliction they will seek me early: So God says I'm going to remove my presence from you, I'm going to let the other nations afflict you, and then you're going to return back to me. But the New Covenant is with my son.
 
 
-**[Hebrews 9:11-12](/bible/hebrews/9#v11)**  *[[2:11:19](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7879s)]*
+**[Hebrews 9:11-12](/bible/hebrews/9#v11)**  *[[2:12:28](https://www.youtube.com/watch?v=YG3WGun6jEw&t=7948s)]*
 
 > <sup>[11](/bible/hebrews/9#v11)</sup> But Christ being come an high priest of good things to come, by a greater and more perfect tabernacle, not made with hands, that is to say, not of this building;
 
@@ -308,9 +308,9 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - but by his own blood he entered in once into the holy place: But by Christ's blood, because Christ can't die multiple times for your sin. But after he died once, his blood was spilled, you're in a New Covenant with his blood.
 
 
-*[[2:20:08](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8408s)]* **Different crowns and rewards in the Kingdom** — Yes. Everybody's gonna have a different place in the Kingdom. Because my father believed, we all will just be, no, there's going to be a system of hierarchy. Everybody ain't going to be on the same level.
+*[[2:20:20](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8420s)]* **Different crowns and rewards in the Kingdom** — Yes. Everybody's gonna have a different place in the Kingdom. Because my father believed, we all will just be, no, there's going to be a system of hierarchy. Everybody ain't going to be on the same level.
 
-**[Matthew 19:27-29](/bible/matthew/19#v27)**  *[[2:21:23](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8483s)]*
+**[Matthew 19:27-29](/bible/matthew/19#v27)**  *[[2:22:23](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8543s)]*
 
 > <sup>[27](/bible/matthew/19#v27)</sup> Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee; what shall we have therefore?
 
@@ -331,9 +331,9 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - shall receive an hundredfold, and shall inherit everlasting life: So Christ said I'm going to give you back a hundred times what you lost. On top of it you're gonna live forever. That's the reward, that's the victory.
 
 
-*[[2:27:07](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8827s)]* **Gifts of God, gifts of man** — Gifts of God, gifts of man. Let's get gifts of men first. And I brought this up because in the Clubhouse room there was a sister saying that God speaks to her and she knows by the gifts that she gets. And when I was trying to get clarification on gifts according to the Bible, she was explaining worldly stuff that made no sense, absolutely no sense.
+*[[2:27:56](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8876s)]* **Gifts of God, gifts of man** — Gifts of God, gifts of man. Let's get gifts of men first. And I brought this up because in the Clubhouse room there was a sister saying that God speaks to her and she knows by the gifts that she gets. And when I was trying to get clarification on gifts according to the Bible, she was explaining worldly stuff that made no sense, absolutely no sense.
 
-**[Exodus 23:8](/bible/exodus/23#v8)**  *[[2:28:46](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8926s)]*
+**[Exodus 23:8](/bible/exodus/23#v8)**  *[[2:29:09](https://www.youtube.com/watch?v=YG3WGun6jEw&t=8949s)]*
 
 > <sup>[8](/bible/exodus/23#v8)</sup> And thou shalt take no gift: for the gift blindeth the wise, and perverteth the words of the righteous.
 
@@ -342,7 +342,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and perverteth the words of the righteous: Meaning if you pay enough money, if you pay a big enough gift, you could get away with anything. And it's the same thing with you Christians in church. You pay that pastor enough money, you'll keep a Creflo Dollar, you'll keep a TD Jakes in place with money, and not support men like us who are not asking you for nothing.
 
 
-**[Proverbs 17:23-24](/bible/proverbs/17#v23)**  *[[2:44:48](https://www.youtube.com/watch?v=YG3WGun6jEw&t=9888s)]*
+**[Proverbs 17:23-24](/bible/proverbs/17#v23)**  *[[2:46:00](https://www.youtube.com/watch?v=YG3WGun6jEw&t=9960s)]*
 
 > <sup>[23](/bible/proverbs/17#v23)</sup> A wicked man taketh a gift out of the bosom to pervert the ways of judgment.
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - but the eyes of a fool are in the ends of the earth: It's hard to find a man of understanding with wisdom, so when you do come across them you should treasure them. There's fools to the ends of the Earth. If I go outside, I guarantee you I could go through 500 people and they will not know this Bible. That's why Solomon says of a thousand are only found one.
 
 
-**[Proverbs 18:6](/bible/proverbs/18#v6)**  *[[2:48:18](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10098s)]*
+**[Proverbs 18:6](/bible/proverbs/18#v6)**  *[[2:49:03](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10143s)]*
 
 > <sup>[6](/bible/proverbs/18#v6)</sup> A fool’s lips enter into contention, and his mouth calleth for strokes.
 
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and every man is a friend to him that giveth gifts: Some people have people on their side because they have a payroll, or they have people that they can align themselves with because of opportunities that can be given from them. Okay, everybody's not in power because they deserve it. The way this world works is not what you know, but who you know. Same thing with Shanquella.
 
 
-**[Proverbs 21:14](/bible/proverbs/21#v14)**  *[[2:51:15](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10275s)]*
+**[Proverbs 21:14](/bible/proverbs/21#v14)**  *[[2:52:21](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10341s)]*
 
 > <sup>[14](/bible/proverbs/21#v14)</sup> A gift in secret pacifieth anger: and a reward in the bosom strong wrath.
 
@@ -380,7 +380,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and a reward in the bosom strong wrath: And that's what they do. You come out and say something publicly, they get you in a place, secret, they make deals with you, and your anger goes away. And you know what, I misspoke. Nick Cannon: I misspoke, I need sensitivity training, I need to sit down with a rabbi and have him explain to me, I spoke in a way where I didn't understand that culture.
 
 
-**[Proverbs 25:14](/bible/proverbs/25#v14)**  *[[2:53:16](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10396s)]*
+**[Proverbs 25:14](/bible/proverbs/25#v14)**  *[[2:55:37](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10537s)]*
 
 > <sup>[14](/bible/proverbs/25#v14)</sup> Whoso boasteth himself of a false gift is like clouds and wind without rain.
 
@@ -391,14 +391,14 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - Whoso boasteth himself of a false gift: And rappers do that, entertainers do that, ball players do that. And then: I want to thank God and Jesus Christ, my Lord and Savior, for my ignorant negro behavior. No, don't thank God. Everything you're doing is against God. You got a false gift from Satan and now you're boasting.
 
 
-**[Proverbs 29:4](/bible/proverbs/29#v4)**  *[[2:58:02](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10682s)]*
+**[Proverbs 29:4](/bible/proverbs/29#v4)**  *[[2:58:26](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10706s)]*
 
 > <sup>[4](/bible/proverbs/29#v4)</sup> The king by judgment establisheth the land: but he that receiveth gifts overthroweth it.
 
 - but he that receiveth gifts overthroweth it: You don't see that in our communities? A politician will allow fried chicken stores to stay in the hood neighborhoods, and good neighborhoods ain't no fried chicken stores. A lot of the bad stores that we see in our neighborhood, how come when you go to the good prominent communities they're not there? Okay, they set up fire departments based on where the money is, not what a need is.
 
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[2:59:06](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10746s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[3:00:11](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10811s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -407,7 +407,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and a gift destroyeth the heart: Obama gave out phones and y'all forgot that he was in office to fix the lives of the people. He gave out confusing health care offers, and y'all forgot that this is a man of color that you were raging about that should fix the people. But there were people bragging, I got an Obama phone. A free phone with 200 minutes on, and then run out.
 
 
-**[Proverbs 15:27](/bible/proverbs/15#v27)**  *[[3:00:14](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10814s)]*
+**[Proverbs 15:27](/bible/proverbs/15#v27)**  *[[3:01:06](https://www.youtube.com/watch?v=YG3WGun6jEw&t=10866s)]*
 
 > <sup>[27](/bible/proverbs/15#v27)</sup> He that is greedy of gain troubleth his own house; but he that hateth gifts shall live.
 
@@ -416,9 +416,9 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - but he that hateth gifts shall live: There's no dollar amount that can make you go against what the scriptures say and put your livelihood and your family in harm's way. You know what it means to hate gifts? To know, yo, I need this, I could use this, but you're looking at the consequences behind the gifts. He that hateth gifts shall live: you're going to survive, because the greatest gift is life.
 
 
-*[[3:04:18](https://www.youtube.com/watch?v=YG3WGun6jEw&t=11058s)]* **The best gift** — You know what's the best gift to me? The best gift to me is just people being nice. That's hard to find. Like on the Sabbath day, I'll look forward to it. I got the little kids running up to me and they hug me, and I know it's genuine, I know it's not fake, and that's like a big gift, because you can't put a dollar amount on it.
+*[[3:04:55](https://www.youtube.com/watch?v=YG3WGun6jEw&t=11095s)]* **The best gift** — You know what's the best gift to me? The best gift to me is just people being nice. That's hard to find. Like on the Sabbath day, I'll look forward to it. I got the little kids running up to me and they hug me, and I know it's genuine, I know it's not fake, and that's like a big gift, because you can't put a dollar amount on it.
 
-**[Isaiah 1:23-26](/bible/isaiah/1#v23)**  *[[3:06:22](https://www.youtube.com/watch?v=YG3WGun6jEw&t=11182s)]*
+**[Isaiah 1:23-26](/bible/isaiah/1#v23)**  *[[3:06:33](https://www.youtube.com/watch?v=YG3WGun6jEw&t=11193s)]*
 
 > <sup>[23](/bible/isaiah/1#v23)</sup> Thy princes are rebellious, and companions of thieves: every one loveth gifts, and followeth after rewards: they judge not the fatherless, neither doth the cause of the widow come unto them.
 
@@ -451,7 +451,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - afterward thou shalt be called, The city of righteousness: And then we will establish a city of righteousness, but it has to be for men who will not take gifts. Now you need to align yourself with men and women that don't care about gifts. Now when you see somebody getting a lot of gifts, they're being compromised. When some people won't move unless they get a gift, they're being compromised. Something for you to think about.
 
 
-**[Romans 11:25-33](/bible/romans/11#v25)**  *[[3:13:12](https://www.youtube.com/watch?v=YG3WGun6jEw&t=11592s)]*
+**[Romans 11:25-33](/bible/romans/11#v25)**  *[[3:13:44](https://www.youtube.com/watch?v=YG3WGun6jEw&t=11624s)]*
 
 > <sup>[25](/bible/romans/11#v25)</sup> For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in.
 
@@ -504,7 +504,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 - and his ways past finding out: We cannot figure out why God chose us. That's the ultimate gift. What keeps me going is the gift. I know the man that I was. I didn't know no scriptures, I didn't know no Bible, and my life just turned around, and here I am quoting scriptures and reading to you people. That's what keeps me alive. That's what makes me thrive.
 
 
-**[Ephesians 2:1-10](/bible/ephesians/2#v1)**  *[[3:30:38](https://www.youtube.com/watch?v=YG3WGun6jEw&t=12638s)]*
+**[Ephesians 2:1-10](/bible/ephesians/2#v1)**  *[[3:31:42](https://www.youtube.com/watch?v=YG3WGun6jEw&t=12702s)]*
 
 > <sup>[1](/bible/ephesians/2#v1)</sup> And you hath he quickened, who were dead in trespasses and sins;
 
@@ -582,7 +582,7 @@ tags: ["IUIC in the ClassRoom", "health", "mercy", "prayer", "repentance", "salv
 
 ## In Closing
 
-*[[3:56:22](https://www.youtube.com/watch?v=YG3WGun6jEw&t=14182s)]* So look, I don't want to drag this out. I just want you to understand that God has given you a gift to know this truth, to know this Bible. Just be honest with yourself: how many other people do you know that know this Bible? And I'm not saying the way we break the scriptures down; just knowing you're an Israelite, knowing the prophecies, knowing Christ, knowing why he died, knowing that you're special, knowing that you matter, knowing that even if you die there's hope for you. How many people can you come across? Because that's what I do. I'm driving in my car, I'm at work, and things are going wrong, and I just look at them like, yo, look, I got the gift. You got to remind yourself of that, or else Satan is going to get you, man. Satan's job is to break you. You got to remind yourself that God gave you a gift. God gave you a gift. So I'm gonna let y'all go. I feel good now. Most High in Christ bless to you all, and shalom.
+*[[3:56:54](https://www.youtube.com/watch?v=YG3WGun6jEw&t=14214s)]* So look, I don't want to drag this out. I just want you to understand that God has given you a gift to know this truth, to know this Bible. Just be honest with yourself: how many other people do you know that know this Bible? And I'm not saying the way we break the scriptures down; just knowing you're an Israelite, knowing the prophecies, knowing Christ, knowing why he died, knowing that you're special, knowing that you matter, knowing that even if you die there's hope for you. How many people can you come across? Because that's what I do. I'm driving in my car, I'm at work, and things are going wrong, and I just look at them like, yo, look, I got the gift. You got to remind yourself of that, or else Satan is going to get you, man. Satan's job is to break you. You got to remind yourself that God gave you a gift. God gave you a gift. So I'm gonna let y'all go. I feel good now. Most High in Christ bless to you all, and shalom.
 
 ---
 

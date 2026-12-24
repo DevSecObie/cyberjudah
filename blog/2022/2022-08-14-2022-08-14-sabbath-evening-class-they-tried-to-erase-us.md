@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 
 ## Introduction
 
-*[[9:55](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=595s)]* Well, today we're going to discuss a few things. We're going to discuss a topic that I entitled They Tried To Erase Us. They tried to erase us from history, from everything. And we're going to open up with Deuteronomy the 32nd chapter. This is Moses speaking to us in the wilderness, and the Most High is telling Moses to give us a song.
+*[[10:25](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=625s)]* Well, today we're going to discuss a few things. We're going to discuss a topic that I entitled They Tried To Erase Us. They tried to erase us from history, from everything. And we're going to open up with Deuteronomy the 32nd chapter. This is Moses speaking to us in the wilderness, and the Most High is telling Moses to give us a song.
 
 ## Scriptures Opened
 
-**[Deuteronomy 32:20-21](/bible/deuteronomy/32#v20)**  *[[10:55](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=655s)]*
+**[Deuteronomy 32:20-21](/bible/deuteronomy/32#v20)**  *[[11:32](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=692s)]*
 
 > <sup>[20](/bible/deuteronomy/32#v20)</sup> And he said, I will hide my face from them, I will see what their end shall be: for they are a very froward generation, children in whom is no faith.
 
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - I will move them to jealousy with those which are not a people: Because when northern kingdom came in, Judah was pissed off. Christ brought them all back.
 
 
-**[Deuteronomy 32:24-27](/bible/deuteronomy/32#v24)**  *[[16:04](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=964s)]*
+**[Deuteronomy 32:24-27](/bible/deuteronomy/32#v24)**  *[[16:08](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=968s)]*
 
 > <sup>[24](/bible/deuteronomy/32#v24)</sup> They shall be burnt with hunger, and devoured with burning heat, and with bitter destruction: I will also send the teeth of beasts upon them, with the poison of serpents of the dust.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
     So God is displeased with the nations that are at ease. Why? Because they conquered us; they got wealth, fame and fortune. You know the Lord had his hand in our destruction, because he took our strength, our power, our understanding from us.
 
 
-**[1 Kings 12:16](/bible/1-kings/12#v16)**  *[[18:53](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1133s)]*
+**[1 Kings 12:16](/bible/1-kings/12#v16)**  *[[19:34](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1174s)]*
 
 > <sup>[16](/bible/1-kings/12#v16)</sup> So when all Israel saw that the king hearkened not unto them, the people answered the king, saying, What portion have we in David? neither have we inheritance in the son of Jesse: to your tents, O Israel: now see to thine own house, David. So Israel departed unto their tents.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - neither have we inheritance in the son of Jesse: We don't have an inheritance in the son of Jesse. So now they said, northern kingdom said, see to your own house.
 
 
-**[Matthew 1:17](/bible/matthew/1#v17)**  *[[24:18](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1458s)]*
+**[Matthew 1:17](/bible/matthew/1#v17)**  *[[24:48](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1488s)]*
 
 > <sup>[17](/bible/matthew/1#v17)</sup> So all the generations from Abraham to David are fourteen generations; and from David until the carrying away into Babylon are fourteen generations; and from the carrying away into Babylon unto Christ are fourteen generations.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - from the carrying away into Babylon unto Christ are fourteen generations: So from Babylon to Christ was the Persian captivity, write that down, Greek captivity, and by the time this is being written, it's regarding Rome, the Roman captivity.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[28:34](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1714s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[29:09](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1749s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
@@ -98,9 +98,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - A lot of people, they read, churches will say, well, let's start at verse 18. They don't want verse 17 about the captivities, and they definitely don't want verse one, his genealogy of his fathers. They have been instructed to ignore verse one through seventeen. But as teachers, we gotta make them go back.
 
 
-*[[30:07](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1807s)]* **The images on the church of Voroneț** — This is during the Middle Ages. This is called the church of Voroneț, built by Stefan the Great in Romania. So on the side of this church there are images of the saints, of the Israelites. Here's a picture of Christ. We always knew Christ, the angels, the apostles were black. We always knew that. But remember, during this time period, during the Dark Ages, we were not righteous people. I hear some Israelites say we ruled with Christ for a thousand years during the Dark Ages. I'm like, no, we did not. No, we was wicked as hell: worshiping idols, committing fornication and adultery, and murdering. That thousand year reign is talking about future time to come.
+*[[30:41](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=1841s)]* **The images on the church of Voroneț** — This is during the Middle Ages. This is called the church of Voroneț, built by Stefan the Great in Romania. So on the side of this church there are images of the saints, of the Israelites. Here's a picture of Christ. We always knew Christ, the angels, the apostles were black. We always knew that. But remember, during this time period, during the Dark Ages, we were not righteous people. I hear some Israelites say we ruled with Christ for a thousand years during the Dark Ages. I'm like, no, we did not. No, we was wicked as hell: worshiping idols, committing fornication and adultery, and murdering. That thousand year reign is talking about future time to come.
 
-**[Psalms 83:2-8](/bible/psalms/83#v2)**  *[[40:24](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2424s)]*
+**[Psalms 83:2-8](/bible/psalms/83#v2)**  *[[40:21](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2421s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -141,9 +141,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 > <sup>[8](/bible/psalms/83#v8)</sup> Assur also is joined with them: they have holpen the children of Lot. Selah.
 
 
-*[[43:37](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2617s)]* Many of our people, during the time of Rome, we fled deeper, listen to my wording, deeper into Africa. Because Israel was in the land of Ham. Remember, the name of Israel was called what? Canaan. That was in the land of Ham, but that was our land. So I'll say, like, we fled deeper into the land of Ham.
+*[[44:12](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2652s)]* Many of our people, during the time of Rome, we fled deeper, listen to my wording, deeper into Africa. Because Israel was in the land of Ham. Remember, the name of Israel was called what? Canaan. That was in the land of Ham, but that was our land. So I'll say, like, we fled deeper into the land of Ham.
 
-**[Luke 21:20-21](/bible/luke/21#v20)**  *[[44:27](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2667s)]*
+**[Luke 21:20-21](/bible/luke/21#v20)**  *[[44:46](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2686s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
     Egypt is in Africa, in case anybody don't know. And listen: during that time there was nothing called the Suez Canal. That was created in the 1800s.
 
 
-**[Luke 21:22-24](/bible/luke/21#v22)**  *[[47:43](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2863s)]*
+**[Luke 21:22-24](/bible/luke/21#v22)**  *[[48:20](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2900s)]*
 
 > <sup>[22](/bible/luke/21#v22)</sup> For these be the days of vengeance, that all things which are written may be fulfilled.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - until the times of the Gentiles be fulfilled: Now, what happened to the Israelites that fled into Africa?
 
 
-**[Judges 3:5-6](/bible/judges/3#v5)**  *[[49:06](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2946s)]*
+**[Judges 3:5-6](/bible/judges/3#v5)**  *[[49:42](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=2982s)]*
 
 > <sup>[5](/bible/judges/3#v5)</sup> And the children of Israel dwelt among the Canaanites, Hittites, and Amorites, and Perizzites, and Hivites, and Jebusites:
 
@@ -192,14 +192,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - served their gods: See that? We started serving their gods.
 
 
-**[Psalms 106:35](/bible/psalms/106#v35)**  *[[50:37](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3037s)]*
+**[Psalms 106:35](/bible/psalms/106#v35)**  *[[50:59](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3059s)]*
 
 > <sup>[35](/bible/psalms/106#v35)</sup> But were mingled among the heathen, and learned their works.
 
 - But were mingled among the heathen, and learned their works: So we started to assimilate amongst the Hamitic nations. This is why there's a lot of confusion. People say, well, the people that came on the boat, they were Muslim, some were Christians, some was worshiping rocks. Yeah, because when we was amongst the Zulus, the Mandingo, we learned all that stuff. But guess what: they always knew, amongst them tribes, who was their people and who was not.
 
 
-**[Hosea 7:8-9](/bible/hosea/7#v8)**  *[[53:48](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3228s)]*
+**[Hosea 7:8-9](/bible/hosea/7#v8)**  *[[54:17](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3257s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - and he knoweth it not: And Ephraim don't realize that it was the Spanish that took their strength. They don't know their history.
 
 
-**[Joel 3:1-6](/bible/joel/3#v1)**  *[[56:33](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3393s)]*
+**[Joel 3:1-6](/bible/joel/3#v1)**  *[[56:50](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3410s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 
@@ -263,9 +263,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 - that ye might remove them far from their border: We were sold to the white man to be removed far from our border. And that's what happened.
 
 
-*[[1:05:57](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3957s)]* **The map** — How did they know who to go get? They had maps drawn up on who to go get. At the bottom code it says Yemen Jews, Falasha. So the Falashas, those are Israel. That name was put on them by the other Ethiopians. It says Bene Ephraim, meaning sons of Ephraim. You had some of the northern kingdom amongst us. Not all of the northern kingdom, but a remnant of them were with us in Africa. You see Daggatuns there. Daggatun means scattered Jews. So wherever you see the word Daggatun on this map, that's us there, period. This is how they knew who to get. This is how they knew who to make agreements with, to sell the children of Israel into slavery.
+*[[1:06:20](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=3980s)]* **The map** — How did they know who to go get? They had maps drawn up on who to go get. At the bottom code it says Yemen Jews, Falasha. So the Falashas, those are Israel. That name was put on them by the other Ethiopians. It says Bene Ephraim, meaning sons of Ephraim. You had some of the northern kingdom amongst us. Not all of the northern kingdom, but a remnant of them were with us in Africa. You see Daggatuns there. Daggatun means scattered Jews. So wherever you see the word Daggatun on this map, that's us there, period. This is how they knew who to get. This is how they knew who to make agreements with, to sell the children of Israel into slavery.
 
-**[Hosea 3:4-5](/bible/hosea/3#v4)**  *[[1:20:13](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=4813s)]*
+**[Hosea 3:4-5](/bible/hosea/3#v4)**  *[[1:20:44](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=4844s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "prophecy", "sabbath", "
 
 <div class="reading">
 
-Reading from The Willie Lynch letter  *[[1:30:18](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5418s)]*
+Reading from The Willie Lynch letter  *[[1:30:39](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5439s)]*
 
 > If she shows any signs of resistance in submitting completely to your will, do not hesitate to use the bull whip on her to strike the last bit of out of her.
 
@@ -325,7 +325,7 @@ Reading from The Willie Lynch letter  *[[1:30:18](https://www.youtube.com/watch?
 </div>
 
 
-**[Acts 12:3](/bible/acts/12#v3)**  *[[1:34:06](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5646s)]*
+**[Acts 12:3](/bible/acts/12#v3)**  *[[1:34:50](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5690s)]*
 
 > <sup>[3](/bible/acts/12#v3)</sup> And because he saw it pleased the Jews, he proceeded further to take Peter also. (Then were the days of unleavened bread.)
 
@@ -334,7 +334,7 @@ Reading from The Willie Lynch letter  *[[1:30:18](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5741s)]*
+Reading from The Willie Lynch letter (continued)  *[[1:35:35](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5735s)]*
 
 > By her being left alone, unprotected, with the male image destroyed,
 
@@ -347,7 +347,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 </div>
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[1:37:16](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5836s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[1:37:54](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5874s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -358,7 +358,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - whatsoever I have said unto you: And Christ spoke about us going into captivity amongst all nations. So when somebody asks you, do you have the Holy Ghost, what's the answer, brothers? The answer is yes. We remember what the Bible says: we are who we are, what happened to us.
 
 
-**[John 14:15-16](/bible/john/14#v15)**  *[[1:39:42](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=5982s)]*
+**[John 14:15-16](/bible/john/14#v15)**  *[[1:40:04](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6004s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
@@ -369,7 +369,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - he shall give you another Comforter: So the stipulation to the Holy Ghost is keeping God's commandments.
 
 
-**[Ezekiel 37:1-2](/bible/ezekiel/37#v1)**  *[[1:41:18](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6078s)]*
+**[Ezekiel 37:1-2](/bible/ezekiel/37#v1)**  *[[1:41:56](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6116s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 
@@ -386,7 +386,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - they were very dry: So these dead bodies represented what? Our people in the midst of sodomy. Egypt: we were worshiping all kinds of idols. And then it said, where also our Lord was crucified: we hated the true sayings of Christ, we hated his image, we wanted him dead. So that's what the bones represented amongst the Israelites: those three things.
 
 
-**[Ezekiel 37:6-8](/bible/ezekiel/37#v6)**  *[[1:43:43](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6223s)]*
+**[Ezekiel 37:6-8](/bible/ezekiel/37#v6)**  *[[1:44:12](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6252s)]*
 
 > <sup>[6](/bible/ezekiel/37#v6)</sup> And I will lay sinews upon you, and will bring up flesh upon you, and cover you with skin, and put breath in you, and ye shall live; and ye shall know that I am the Lord.
 
@@ -413,11 +413,11 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
     That's what I wanted: breathed into his nostrils the breath of life. Then you got John 6:63, then you got Proverbs 7 and 2. So those three go together.
 
 
-*[[1:47:21](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6441s)]* **Black unity with no laws** — Marcus Garvey had one of the largest organizations, the UNIA. But guess what: with all that black unity, they were not keeping no laws of God. Malcolm X didn't keep no laws, not no laws of the Bible. But they were trying to unite and unify black people. Martin Luther King, Stokely Carmichael: they were not keeping any laws, though. Black Panther Party: don't get me wrong, they had great ideas, admirable ideas, and the Lord used them to get us to this point today. So I'm not knocking them. This was the Brown Berets. This was Issachar coming together, because the Black Panthers inspired the other tribes to unite and come together. That was AIM, the American Indian Movement. And this is when Israel started coming up.
+*[[1:47:50](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6470s)]* **Black unity with no laws** — Marcus Garvey had one of the largest organizations, the UNIA. But guess what: with all that black unity, they were not keeping no laws of God. Malcolm X didn't keep no laws, not no laws of the Bible. But they were trying to unite and unify black people. Martin Luther King, Stokely Carmichael: they were not keeping any laws, though. Black Panther Party: don't get me wrong, they had great ideas, admirable ideas, and the Lord used them to get us to this point today. So I'm not knocking them. This was the Brown Berets. This was Issachar coming together, because the Black Panthers inspired the other tribes to unite and come together. That was AIM, the American Indian Movement. And this is when Israel started coming up.
 
-*[[1:56:24](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=6984s)]* There was no breath in them, meaning no laws. They weren't keeping the commandments. Now, when I came in, they were keeping some laws, not like we are doing today, all praises, but that's what the Lord gave them in understanding. We were buying and selling, we were going to restaurants on the Sabbath. We didn't have sex on the Sabbath. That was it. Don't eat pork. We did keep Passover. We didn't have tents, none of that.
+*[[1:57:00](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7020s)]* There was no breath in them, meaning no laws. They weren't keeping the commandments. Now, when I came in, they were keeping some laws, not like we are doing today, all praises, but that's what the Lord gave them in understanding. We were buying and selling, we were going to restaurants on the Sabbath. We didn't have sex on the Sabbath. That was it. Don't eat pork. We did keep Passover. We didn't have tents, none of that.
 
-**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[1:57:54](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7074s)]*
+**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[1:58:16](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7096s)]*
 
 > <sup>[9](/bible/ezekiel/37#v9)</sup> Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord God; Come from the four winds, O breath, and breathe upon these slain, that they may live.
 
@@ -434,7 +434,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - an exceeding great army: And you know what Ezekiel saw? He saw you brothers marching on. That's what the Lord showed Ezekiel in the vision.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[2:02:45](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7365s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[2:03:19](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7399s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -443,7 +443,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - and great fear fell upon them which saw them: Why? Because they said, they're waking up. They're waking up, all that Psalms 83 thing we did, they're waking up. So the Holy Spirit would remind us, and bring all things to our remembrance: that we are the Israelites, and the curses we fell under for breaking God's commandments. The spirit will show us why we went into slavery.
 
 
-**[Galatians 3:13](/bible/galatians/3#v13)**  *[[2:04:22](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7462s)]*
+**[Galatians 3:13](/bible/galatians/3#v13)**  *[[2:04:30](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7470s)]*
 
 > <sup>[13](/bible/galatians/3#v13)</sup> Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree:
 
@@ -462,14 +462,14 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - Christ hath redeemed us from the curse of the law: So now somebody might say, well, if Christ redeemed us from the curse of the law in Galatians 3, why did we go into slavery on ships, and why are we still suffering today? Remember, we read that all things must be fulfilled.
 
 
-**[Luke 21:22](/bible/luke/21#v22)**  *[[2:07:56](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7676s)]*
+**[Luke 21:22](/bible/luke/21#v22)**  *[[2:08:01](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7681s)]*
 
 > <sup>[22](/bible/luke/21#v22)</sup> For these be the days of vengeance, that all things which are written may be fulfilled.
 
 - For these be the days of vengeance, that all things which are written may be fulfilled: That's the answer. So there's a time limit to these curses having an end, and we know that we're in that time because what? We're waking up. So we're at the end time now, the very end.
 
 
-**[Jeremiah 33:24-26](/bible/jeremiah/33#v24)**  *[[2:09:34](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7774s)]*
+**[Jeremiah 33:24-26](/bible/jeremiah/33#v24)**  *[[2:09:30](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7770s)]*
 
 > <sup>[24](/bible/jeremiah/33#v24)</sup> Considerest thou not what this people have spoken, saying, The two families which the Lord hath chosen, he hath even cast them off? thus they have despised my people, that they should be no more a nation before them.
 
@@ -486,7 +486,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - for I will cause their captivity to return, and have mercy on them: That's some heavy stuff right there. The Lord said, as long as the sun, moon and stars is there, we would always be around, the Israelites. He would set us up as leaders, as rulers over the seed of Abraham, Isaac and Jacob.
 
 
-**[Zechariah 11:6-7](/bible/zechariah/11#v6)**  *[[2:11:12](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7872s)]*
+**[Zechariah 11:6-7](/bible/zechariah/11#v6)**  *[[2:11:16](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=7876s)]*
 
 > <sup>[6](/bible/zechariah/11#v6)</sup> For I will no more pity the inhabitants of the land, saith the Lord: but, lo, I will deliver the men every one into his neighbour’s hand, and into the hand of his king: and they shall smite the land, and out of their hand I will not deliver them.
 
@@ -513,7 +513,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - and I fed the flock: Who fed us during this time? It was Christ that fed us.
 
 
-**[Zechariah 11:8-10](/bible/zechariah/11#v8)**  *[[2:13:30](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8010s)]*
+**[Zechariah 11:8-10](/bible/zechariah/11#v8)**  *[[2:13:23](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8003s)]*
 
 > <sup>[8](/bible/zechariah/11#v8)</sup> Three shepherds also I cut off in one month; and my soul lothed them, and their soul also abhorred me.
 
@@ -552,7 +552,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
     He was ending the old covenant. When he said it is finished, the old covenant was over.
 
 
-**[Zechariah 11:11-14](/bible/zechariah/11#v11)**  *[[2:17:52](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8272s)]*
+**[Zechariah 11:11-14](/bible/zechariah/11#v11)**  *[[2:18:36](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8316s)]*
 
 > <sup>[11](/bible/zechariah/11#v11)</sup> And it was broken in that day: and so the poor of the flock that waited upon me knew that it was the word of the Lord.
 
@@ -585,7 +585,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - that I might break the brotherhood between Judah and Israel: Remember, when Christ was on the scene, he was starting to bring them back.
 
 
-**[John 4:9](/bible/john/4#v9)**  *[[2:23:20](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8600s)]*
+**[John 4:9](/bible/john/4#v9)**  *[[2:23:54](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8634s)]*
 
 > <sup>[9](/bible/john/4#v9)</sup> Then saith the woman of Samaria unto him, How is it that thou, being a Jew, askest drink of me, which am a woman of Samaria? for the Jews have no dealings with the Samaritans.
 
@@ -600,7 +600,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - for the Jews have no dealings with the Samaritans: Remember, there was a split in the kingdom. She's reminding Christ about the history: y'all don't talk to us, y'all don't deal with us.
 
 
-**[John 4:12](/bible/john/4#v12)**  *[[2:24:56](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8696s)]*
+**[John 4:12](/bible/john/4#v12)**  *[[2:25:10](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8710s)]*
 
 > <sup>[12](/bible/john/4#v12)</sup> Art thou greater than our father Jacob, which gave us the well, and drank thereof himself, and his children, and his cattle?
 
@@ -626,14 +626,14 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
     Meaning the kingship shall not depart from Judah. Until Shiloh come: Christ come. And unto him shall the gathering of the people be: this Messiah of Judah would gather the people.
 
 
-**[John 4:42](/bible/john/4#v42)**  *[[2:28:35](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8915s)]*
+**[John 4:42](/bible/john/4#v42)**  *[[2:28:40](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8920s)]*
 
 > <sup>[42](/bible/john/4#v42)</sup> And said unto the woman, Now we believe, not because of thy saying: for we have heard him ourselves, and know that this is indeed the Christ, the Saviour of the world.
 
 - this is indeed the Christ, the Saviour of the world: Christ stayed with Ephraim for two days. So they said, this is the Christ, the Savior of the world. How you're not gonna know that this is Israelites?
 
 
-**[Acts 15:16](/bible/acts/15#v16)**  *[[2:29:23](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8963s)]*
+**[Acts 15:16](/bible/acts/15#v16)**  *[[2:29:39](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=8979s)]*
 
 > <sup>[16](/bible/acts/15#v16)</sup> After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will set it up:
 
@@ -642,7 +642,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - and I will set it up: The Lord said, I'm gonna rebuild the twelve tribes. That is God's plan. They'll say, oh, this is talking about Baptists and Pentecostals. Nobody ain't talking about that garbage.
 
 
-**[Ezekiel 37:16-17](/bible/ezekiel/37#v16)**  *[[2:31:38](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9098s)]*
+**[Ezekiel 37:16-17](/bible/ezekiel/37#v16)**  *[[2:32:13](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9133s)]*
 
 > <sup>[16](/bible/ezekiel/37#v16)</sup> Moreover, thou son of man, take thee one stick, and write upon it, For Judah, and for the children of Israel his companions: then take another stick, and write upon it, For Joseph, the stick of Ephraim, and for all the house of Israel his companions:
 
@@ -653,7 +653,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - they shall become one in thine hand: He said, so don't worry about that split with Judah and Ephraim and them: I'm bringing them back together. That's the prophecy. That's what we just read about in Acts 15. That's what we just read in John 4.
 
 
-**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[2:34:45](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9285s)]*
+**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[2:35:05](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9305s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
@@ -666,7 +666,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - the dispersed of Judah from the four corners of the earth: He's bringing the two kingdoms right back. That's what the whole Bible is about.
 
 
-**[Romans 11:1-2](/bible/romans/11#v1)**  *[[2:38:55](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9535s)]*
+**[Romans 11:1-2](/bible/romans/11#v1)**  *[[2:39:17](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9557s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -675,7 +675,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 > <sup>[2](/bible/romans/11#v2)</sup> God hath not cast away his people which he foreknew. Wot ye not what the scripture saith of Elias? how he maketh intercession to God against Israel, saying,
 
 
-**[Romans 11:11](/bible/romans/11#v11)**  *[[2:40:37](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9637s)]*
+**[Romans 11:11](/bible/romans/11#v11)**  *[[2:40:26](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9626s)]*
 
 > <sup>[11](/bible/romans/11#v11)</sup> I say then, Have they stumbled that they should fall? God forbid: but rather through their fall salvation is come unto the Gentiles, for to provoke them to jealousy.
 
@@ -686,7 +686,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 - for to provoke them to jealousy: Where did we read that earlier today? We read that at the beginning. Paul is saying the same quote.
 
 
-**[Romans 11:14-15](/bible/romans/11#v14)**  *[[2:41:24](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9684s)]*
+**[Romans 11:14-15](/bible/romans/11#v14)**  *[[2:41:51](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9711s)]*
 
 > <sup>[14](/bible/romans/11#v14)</sup> If by any means I may provoke to emulation them which are my flesh, and might save some of them.
 
@@ -699,7 +699,7 @@ Reading from The Willie Lynch letter (continued)  *[[1:35:41](https://www.youtub
 
 <div class="reading">
 
-Reading from A definition of reconcile  *[[2:43:06](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9786s)]*
+Reading from A definition of reconcile  *[[2:43:02](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9782s)]*
 
 > restore friendly relations between
 
@@ -708,7 +708,7 @@ Reading from A definition of reconcile  *[[2:43:06](https://www.youtube.com/watc
 </div>
 
 
-**[Romans 11:17-21](/bible/romans/11#v17)**  *[[2:45:34](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9934s)]*
+**[Romans 11:17-21](/bible/romans/11#v17)**  *[[2:45:40](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=9940s)]*
 
 > <sup>[17](/bible/romans/11#v17)</sup> And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;
 
@@ -735,7 +735,7 @@ Reading from A definition of reconcile  *[[2:43:06](https://www.youtube.com/watc
 - take heed lest he also spare not thee: He didn't spare Judah. He said, take heed lest he also spare not you, northern kingdom.
 
 
-**[Romans 11:28](/bible/romans/11#v28)**  *[[2:53:45](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=10425s)]*
+**[Romans 11:28](/bible/romans/11#v28)**  *[[2:53:40](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=10420s)]*
 
 > <sup>[28](/bible/romans/11#v28)</sup> As concerning the gospel, they are enemies for your sakes: but as touching the election, they are beloved for the fathers’ sakes.
 
@@ -744,7 +744,7 @@ Reading from A definition of reconcile  *[[2:43:06](https://www.youtube.com/watc
 - but as touching the election, they are beloved for the fathers' sakes: They are beloved, because those are Israelites. They're enemies to the gospel, but they are beloved for the Father's sake. Always remember that. So don't turn these people into devout enemies, because they could, like Paul. Always go back to Paul: he was an enemy, and look what happened.
 
 
-**[Psalms 50:16-21](/bible/psalms/50#v16)**  *[[2:54:24](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=10464s)]*
+**[Psalms 50:16-21](/bible/psalms/50#v16)**  *[[2:54:50](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=10490s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 
@@ -787,7 +787,7 @@ Reading from A definition of reconcile  *[[2:43:06](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[2:58:19](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=10699s)]* Never give up, never give up, never give up, never give up. All praises to the Lord with that.
+*[[2:58:46](https://www.youtube.com/watch?v=9XB_A5eEkqg&t=10726s)]* Never give up, never give up, never give up, never give up. All praises to the Lord with that.
 
 ---
 

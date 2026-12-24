@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 
 ## Scriptures Opened
 
-**[Galatians 3:10-11](/bible/galatians/3#v10)**  *[[1:29](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=89s)]*
+**[Galatians 3:10-11](/bible/galatians/3#v10)**  *[[1:21](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=81s)]*
 
 > <sup>[10](/bible/galatians/3#v10)</sup> For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.
 
@@ -40,9 +40,9 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - The just shall live by faith: Let's see who the just is.
 
 
-*[[2:16](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=136s)]* We're explaining the just, because you have Edomite saying, oh, we're just people. You're not just, you're not a just people, not near one of you. The Bible says you are a nation of fierce countenance. That's how God describes them. I was paraphrasing Deuteronomy 28:49. The Lord don't care if one of them treats you nice, one of them gave you welfare, a job; that don't change their inherit nature.
+*[[2:18](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=138s)]* We're explaining the just, because you have Edomite saying, oh, we're just people. You're not just, you're not a just people, not near one of you. The Bible says you are a nation of fierce countenance. That's how God describes them. I was paraphrasing Deuteronomy 28:49. The Lord don't care if one of them treats you nice, one of them gave you welfare, a job; that don't change their inherit nature.
 
-**[Ezekiel 18:2](/bible/ezekiel/18#v2)**  *[[2:16](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=136s)]*
+**[Ezekiel 18:2](/bible/ezekiel/18#v2)**  *[[2:58](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=178s)]*
 
 > <sup>[2](/bible/ezekiel/18#v2)</sup> What mean ye, that ye use this proverb concerning the land of Israel, saying, The fathers have eaten sour grapes, and the children’s teeth are set on edge?
 
@@ -56,42 +56,42 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - But if a man be just, and do that which is lawful and right: So the just is making reference to Israel. That's why I put verse 2 and verse 5 together, so y'all can see the just is making reference to Israel. I'm gonna give you some more; I'm not gonna leave you hanging with that.
 
 
-**[Matthew 27:19](/bible/matthew/27#v19)**  *[[3:08](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=188s)]*
+**[Matthew 27:19](/bible/matthew/27#v19)**  *[[3:43](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=223s)]*
 
 > <sup>[19](/bible/matthew/27#v19)</sup> When he was set down on the judgment seat, his wife sent unto him, saying, Have thou nothing to do with that just man: for I have suffered many things this day in a dream because of him.
 
 - Have thou nothing to do with that just man: So who was this man that this woman was talking about? Christ.
 
 
-**[Mark 6:20](/bible/mark/6#v20)**  *[[3:59](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=239s)]*
+**[Mark 6:20](/bible/mark/6#v20)**  *[[4:18](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=258s)]*
 
 > <sup>[20](/bible/mark/6#v20)</sup> For Herod feared John, knowing that he was a just man and an holy, and observed him; and when he heard him, he did many things, and heard him gladly.
 
 - Herod feared John, knowing that he was a just man: That just is only making reference to the Israelite; it's not making reference to other nations. See that John was a just man. Who's that? John the Baptist was a just man.
 
 
-**[Luke 2:25](/bible/luke/2#v25)**  *[[3:59](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=239s)]*
+**[Luke 2:25](/bible/luke/2#v25)**  *[[4:38](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=278s)]*
 
 > <sup>[25](/bible/luke/2#v25)</sup> And, behold, there was a man in Jerusalem, whose name was Simeon; and the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him.
 
 - The same man was just and devout, waiting for the consolation of Israel: So it says Simeon, and said he was just and devout. So who was just? Simeon. He was an Israelite, waiting for the consolation of Israel, waiting for the birth of Messiah.
 
 
-**[Luke 23:50](/bible/luke/23#v50)**  *[[5:01](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=301s)]*
+**[Luke 23:50](/bible/luke/23#v50)**  *[[5:21](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=321s)]*
 
 > <sup>[50](/bible/luke/23#v50)</sup> And, behold, there was a man named Joseph, a counsellor; and he was a good man, and a just:
 
 - He was a good man, and a just: See that he was just. Who was this? An Israelite.
 
 
-**[Acts 10:22](/bible/acts/10#v22)**  *[[5:01](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=301s)]*
+**[Acts 10:22](/bible/acts/10#v22)**  *[[5:41](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=341s)]*
 
 > <sup>[22](/bible/acts/10#v22)</sup> And they said, Cornelius the centurion, a just man, and one that feareth God, and of good report among all the nation of the Jews, was warned from God by an holy angel to send for thee into his house, and to hear words of thee.
 
 - Cornelius the centurion, a just man: Now this would be throwing people off, Acts 10, about Cornelius. You see that Cornelius was a just man, letting you know again he was an Israelite.
 
 
-**[Acts 10:34-36](/bible/acts/10#v34)**  *[[6:10](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=370s)]*
+**[Acts 10:34-36](/bible/acts/10#v34)**  *[[6:16](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=376s)]*
 
 > <sup>[34](/bible/acts/10#v34)</sup> Then Peter opened his mouth, and said, Of a truth I perceive that God is no respecter of persons:
 >
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - The word which God sent unto the children of Israel: So when it said, but in every nation he that feareth him and worketh righteousness is accepted with him, the word which God sent unto the children of Israel: this word was not sent to all nations on earth. Does everybody understand that?
 
 
-**[Hebrews 10:38](/bible/hebrews/10#v38)**  *[[6:59](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=419s)]*
+**[Hebrews 10:38](/bible/hebrews/10#v38)**  *[[7:07](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=427s)]*
 
 > <sup>[38](/bible/hebrews/10#v38)</sup> Now the just shall live by faith: but if any man draw back, my soul shall have no pleasure in him.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - But if any man draw back, my soul shall have no pleasure in him: So now let me say this to y'all, especially all online: those brothers and sisters who were among us and they drew back, the Bible says, my soul shall have no pleasure in him. The Lord has no pleasure in him. The Lord has no pleasure on those men and women you see on Facebook who have drawn back. Some of you might still be in communication with them; when they get their judgment, yours are gonna come right along with them.
 
 
-**[Galatians 3:11-13](/bible/galatians/3#v11)**  *[[7:51](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=471s)]*
+**[Galatians 3:11-13](/bible/galatians/3#v11)**  *[[8:28](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=508s)]*
 
 > <sup>[11](/bible/galatians/3#v11)</sup> But that no man is justified by the law in the sight of God, it is evident: for, The just shall live by faith.
 
@@ -128,21 +128,21 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - Christ hath redeemed us from the curse of the law: Hold on right there. So now you're reading this and go, Christ has redeemed us from the curse of the law, so then why we still suffering the curses? Watch this. Why are we still suffering if Christ redeemed us from the curse of the law, which is slavery, oppression?
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[8:36](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=516s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[9:31](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=571s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
 - I am not come to destroy, but to fulfil: He said, I'm come to fulfil. I'm here to make sure these things come to pass.
 
 
-**[Luke 21:22](/bible/luke/21#v22)**  *[[9:25](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=565s)]*
+**[Luke 21:22](/bible/luke/21#v22)**  *[[10:07](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=607s)]*
 
 > <sup>[22](/bible/luke/21#v22)</sup> For these be the days of vengeance, that all things which are written may be fulfilled.
 
 - For these be the days of vengeance, that all things which are written may be fulfilled: This is why we're still under the curses. All things which are written, written in Deuteronomy 28, the curses, may be fulfilled. So what does that mean? All these curses must come to pass first. Meaning what? These curses have an end, but they all had to play itself up. These curses have an end. Now watch this, I'm gonna prove it further, what I just said.
 
 
-**[Isaiah 51:21-23](/bible/isaiah/51#v21)**  *[[10:24](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=624s)]*
+**[Isaiah 51:21-23](/bible/isaiah/51#v21)**  *[[11:16](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=676s)]*
 
 > <sup>[21](/bible/isaiah/51#v21)</sup> Therefore hear now this, thou afflicted, and drunken, but not with wine:
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - But I will put it into the hand of them that afflict thee: This last kingdom, the kingdom of Esau, Edom, Idumea: they go and drink what we drink.
 
 
-**[Lamentations 4:21-22](/bible/lamentations/4#v21)**  *[[12:45](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=765s)]*
+**[Lamentations 4:21-22](/bible/lamentations/4#v21)**  *[[12:56](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=776s)]*
 
 > <sup>[21](/bible/lamentations/4#v21)</sup> Rejoice and be glad, O daughter of Edom, that dwellest in the land of Uz; the cup also shall pass through unto thee: thou shalt be drunken, and shalt make thyself naked.
 
@@ -176,7 +176,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - He will visit thine iniquity, O daughter of Edom; he will discover thy sins: Now the curse is gonna be put on the. Oh, there's no saving him, brothers and sisters. Every man, woman, boy and girl will drink the dregs of the cup. Do y'all understand that?
 
 
-**[Galatians 3:13-22](/bible/galatians/3#v13)**  *[[13:39](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=819s)]*
+**[Galatians 3:13-22](/bible/galatians/3#v13)**  *[[14:16](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=856s)]*
 
 > <sup>[13](/bible/galatians/3#v13)</sup> Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree:
 
@@ -223,7 +223,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - But the scripture hath concluded all under sin: Now notice that: but the scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe.
 
 
-**[Romans 11:26-28](/bible/romans/11#v26)**  *[[18:35](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1115s)]*
+**[Romans 11:26-28](/bible/romans/11#v26)**  *[[14:16](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=856s)]*
 
 > <sup>[26](/bible/romans/11#v26)</sup> And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob:
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - But as touching the election, they are beloved for the fathers' sakes: They can do what? Repent. Paul is a perfect example: was he not the enemy of the Israelites that follow Christ? Oh hell yeah, the top enemy. But guess what he did: he repented, he changed, he amended his ways, he changed his life. This is what Christ often said: Father, forgive them, for they know not what they do. Stephen said the same thing. Because you have men and women who are of Israel but they've not woken up to the truth yet; they are our enemies. Does everybody understand that?
 
 
-**[Galatians 3:22-23](/bible/galatians/3#v22)**  *[[21:01](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1261s)]*
+**[Galatians 3:22-23](/bible/galatians/3#v22)**  *[[18:33](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1113s)]*
 
 > <sup>[22](/bible/galatians/3#v22)</sup> But the scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - But before faith came, we were kept under the law: Meaning before Christ came. You gotta stress that, because dealing on the street with a Christian, they'll say that this is for everybody. You want to stress the key words in these verses. Who was the law given to? Because if you say the Moabites, the Ammonites, I want to see the scripture and verse. If you say the, I want the scripture and verse. If you say the Philistines and Jebusites, I want the scripture and verse.
 
 
-**[Psalms 78:5](/bible/psalms/78#v5)**  *[[21:53](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1313s)]*
+**[Psalms 78:5](/bible/psalms/78#v5)**  *[[22:23](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1343s)]*
 
 > <sup>[5](/bible/psalms/78#v5)</sup> For he established a testimony in Jacob, and appointed a law in Israel, which he commanded our fathers, that they should make them known to their children:
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - For this is the covenant that I will make with the house of Israel after those days: So the new covenant is for the house of Israel.
 
 
-**[Galatians 3:23-25](/bible/galatians/3#v23)**  *[[23:30](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1410s)]*
+**[Galatians 3:23-25](/bible/galatians/3#v23)**  *[[23:49](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1429s)]*
 
 > <sup>[23](/bible/galatians/3#v23)</sup> But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.
 
@@ -296,7 +296,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - But after that faith is come, we are no longer under a schoolmaster: Now right there they'll say, see, we're not under the law. You got to take him right back, brothers, to Hebrews 10. That's what you got to do, because they'll go, see, we are no longer under a schoolmaster.
 
 
-**[Hebrews 10:8-9](/bible/hebrews/10#v8)**  *[[25:18](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1518s)]*
+**[Hebrews 10:8-9](/bible/hebrews/10#v8)**  *[[25:44](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1544s)]*
 
 > <sup>[8](/bible/hebrews/10#v8)</sup> Above when he said, Sacrifice and offering and burnt offerings and offering for sin thou wouldest not, neither hadst pleasure therein; which are offered by the law;
 >
@@ -305,7 +305,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - He taketh away the first, that he may establish the second: Does everybody understand what we're reading? I'm gonna give you another piece of Hebrews.
 
 
-**[Hebrews 9:9-14](/bible/hebrews/9#v9)**  *[[26:07](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1567s)]*
+**[Hebrews 9:9-14](/bible/hebrews/9#v9)**  *[[26:13](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1573s)]*
 
 > <sup>[9](/bible/hebrews/9#v9)</sup> Which was a figure for the time then present, in which were offered both gifts and sacrifices, that could not make him that did the service perfect, as pertaining to the conscience;
 >
@@ -330,14 +330,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - Purge your conscience from dead works to serve the living God: So Paul is saying the same thing. Everybody understand that? You got to stress that. Christian will say, oh, so remember the Sabbath day to keep, no, we don't got to keep that no more; thou shalt not kill, we don't got to keep that no more. That's not what it's talking about. It's talking about these sacrificial laws and the things that pertained to those sacrifices that the Levites did on our behalf.
 
 
-**[Hebrews 9:10](/bible/hebrews/9#v10)**  *[[28:42](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1722s)]*
+**[Hebrews 9:10](/bible/hebrews/9#v10)**  *[[29:17](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1757s)]*
 
 > <sup>[10](/bible/hebrews/9#v10)</sup> Which stood only in meats and drinks, and divers washings, and carnal ordinances, imposed on them until the time of reformation.
 
 - Which stood only in meats and drinks, and divers washings, and carnal ordinances: Meats meaning meat offerings, and drinks being drink offerings, and divers washings and carnal ordinances: those various stipulations that we had to follow, tit for tat, word for word. So though we may say a vague statement, animal sacrifice, there were more things that went with it. That's why it says carnal ordinances, imposed on them, forced on them, until the time of reformation: until the time of the new covenant.
 
 
-**[Galatians 3:24-26](/bible/galatians/3#v24)**  *[[29:25](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1765s)]*
+**[Galatians 3:24-26](/bible/galatians/3#v24)**  *[[30:00](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1800s)]*
 
 > <sup>[24](/bible/galatians/3#v24)</sup> Wherefore the law was our schoolmaster to bring us unto Christ, that we might be justified by faith.
 
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - For ye are all the children of God by faith in Christ Jesus: Stop that verse right there. A Christian will take that and go, see, we are all children of God by faith in Jesus Christ. Again, you gotta hit him with Romans 9.
 
 
-**[Romans 9:7-8](/bible/romans/9#v7)**  *[[31:11](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1871s)]*
+**[Romans 9:7-8](/bible/romans/9#v7)**  *[[31:26](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1886s)]*
 
 > <sup>[7](/bible/romans/9#v7)</sup> Neither, because they are the seed of Abraham, are they all children: but, In Isaac shall thy seed be called.
 
@@ -367,7 +367,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - These are not the children of God: Especially if it's a Edomite, you gotta say: you are not the children of God. Get the whole camp to echo: you are not the children of God, you are not the children of God. They gotta feel it in a soul, if they got one.
 
 
-**[Galatians 3:26-27](/bible/galatians/3#v26)**  *[[32:01](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1921s)]*
+**[Galatians 3:26-27](/bible/galatians/3#v26)**  *[[32:09](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1929s)]*
 
 > <sup>[26](/bible/galatians/3#v26)</sup> For ye are all the children of God by faith in Christ Jesus.
 >
@@ -376,7 +376,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - For as many of you as have been baptized into Christ have put on Christ: So now here you go, baptized. Some of you are crazy, like the water got some magic in it. When you go home tonight, fill your tub with the water and jump yourself in there and say thank you Jesus; there you go, you are baptized with water. But let's get the true baptism. Imagine you got a dude that's a crackhead baptized y'all. We've seen that. A thief or a liar baptizing you. This is crazy.
 
 
-**[1 Peter 3:21](/bible/1-peter/3#v21)**  *[[32:56](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1976s)]*
+**[1 Peter 3:21](/bible/1-peter/3#v21)**  *[[33:17](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=1997s)]*
 
 > <sup>[21](/bible/1-peter/3#v21)</sup> The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ:
 
@@ -389,7 +389,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - By the resurrection of Jesus Christ: That's what saves you. When you got a good conscience, you say, Lord, I used to commit adultery, but I don't commit that no more; I used to be a fornicator, I don't commit that no more; I used to celebrate pagan holidays, I don't celebrate them no more; I believe in your son Christ. You have a good conscience now toward Christ. Everyone understand that? That's what saves you; that's the baptism that saves you. You could dip and dive in water till the cow comes home; you're just a wet adulterer, or wet crackhead. You just wet, that's it.
 
 
-**[Galatians 3:27-28](/bible/galatians/3#v27)**  *[[34:33](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2073s)]*
+**[Galatians 3:27-28](/bible/galatians/3#v27)**  *[[34:56](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2096s)]*
 
 > <sup>[27](/bible/galatians/3#v27)</sup> For as many of you as have been baptized into Christ have put on Christ.
 >
@@ -398,14 +398,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - There is neither Jew nor Greek: You say there's neither Jew nor Greek, this is the first images that pop in their mind. Cuz when you ask them what are the Greeks, they're gonna say white people. You ask them what are the Jews, they're gonna say white people. You gotta ask a black or Latin Christian: so then if that's the case, how do you fit in this? You don't fit in that at all, if that's the proper understanding. Because they'll say neither Jew nor Greek means everybody. No: Jews, according to you, the Jews are white and the Greeks are white.
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[36:19](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2179s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[36:31](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2191s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
 - There is neither Jew nor Greek: Let's get to history. Write this down: Second Maccabees 4, verse 13 to 15. What happened to those black Jews that you read about in the Bible?
 
 
-**[2 Maccabees 4:13-16](/bible/2-maccabees/4#v13)**  *[[37:09](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2229s)]*
+**[2 Maccabees 4:13-16](/bible/2-maccabees/4#v13)**  *[[37:06](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2226s)]*
 
 > <sup>[13](/bible/2-maccabees/4#v13)</sup> Now such was the height of Greek fashions, and increase of heathenish manners, through the exceeding profaneness of Jason, that ungodly wretch, and no high priest;
 
@@ -432,14 +432,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - And unto whom they desired to be like in all things: We desire to be like the Greeks in all things: in speech, in language and culture, in custom, dress code, diet, you name it, we did it. We wanted to be like them.
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[39:37](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2377s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[39:44](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2384s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
 - There is neither Jew nor Greek: Now we have a better understanding of what Paul's talking about. Why? He's saying you're the same people. You call yourselves Greeks, but you're the Israelites that the Bible speaks of. Just like today, we call ourselves Israelites, another half of us call ourselves American. We're same people. One group, which is us, we have a better understanding, a better enlightenment of who we are and where we came from. The other group just want to assimilate. Everybody understand that?
 
 
-**[Acts 22:27-28](/bible/acts/22#v27)**  *[[40:21](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2421s)]*
+**[Acts 22:27-28](/bible/acts/22#v27)**  *[[40:39](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2439s)]*
 
 > <sup>[27](/bible/acts/22#v27)</sup> Then the chief captain came, and said unto him, Tell me, art thou a Roman? He said, Yea.
 
@@ -459,21 +459,21 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 - And as being heirs together of the grace of life: As being heirs together, because sometimes, brothers, you may think you getting the kingdom but your wife not. The Bible says as being heirs together, together. Why? Because the two shall be what? One flesh.
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[42:11](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2531s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[41:58](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2518s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
 - There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: Now we got the precepts, now we got the understanding. There is neither Jew nor Greek; why? Because we're one race, one people. There is neither bond nor free; why? Because we're one race, one people. There is neither male nor female; why? Because we're one race, one people. It's the same message, one word to sum it up: unity. Paul was teaching unity: let there be no divisions among you. You are one in Christ.
 
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[43:01](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2581s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[41:58](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2518s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - Gather yourselves together, yea, gather together: That's what he's saying.
 
 
-**[Galatians 3:28-29](/bible/galatians/3#v28)**  *[[43:01](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2581s)]*
+**[Galatians 3:28-29](/bible/galatians/3#v28)**  *[[42:51](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2571s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
@@ -486,7 +486,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "greece", "purpose", "the-law
 
 ## In Closing
 
-*[[43:49](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2629s)]* All praises to the Most High. I pray you brothers and your sisters, you study this, today's lesson. Study the chapter, get the understanding.
+*[[44:17](https://www.youtube.com/watch?v=1ZCTyqoKbVs&t=2657s)]* All praises to the Most High. I pray you brothers and your sisters, you study this, today's lesson. Study the chapter, get the understanding.
 
 ---
 

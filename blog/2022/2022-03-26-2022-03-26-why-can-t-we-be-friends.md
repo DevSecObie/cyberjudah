@@ -44,13 +44,13 @@ Reading from A post about his class from another Israelite camp, with comments u
 </div>
 
 
-*[[19:30](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=1170s)]* Scriptures are being posted, but scriptures are not being applied, and I could easily just clear things up right here. Don't do stuff like this, because this is why people can't be friends in the Israelite community. This is wickedness, man. This is pure wickedness.
+*[[19:39](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=1179s)]* Scriptures are being posted, but scriptures are not being applied, and I could easily just clear things up right here. Don't do stuff like this, because this is why people can't be friends in the Israelite community. This is wickedness, man. This is pure wickedness.
 
-*[[22:50](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=1370s)]* **The dark moon date** — The bishop reminded me that there are Israelite camps that still follow the dark moon, so I'm going to show y'all now how they got the date that they got. That's for people who follow the dark moon: they'll be two weeks different from our Passover. That's how they arrived at April fourteen. We don't follow the new moon that way. I misspoke. It was a slip of the tongue. As a matter of fact, because of me misspeaking, I apologize to any camp for calling them idiots for using the 14th, because the bishop brought it to my attention.
+*[[23:27](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=1407s)]* **The dark moon date** — The bishop reminded me that there are Israelite camps that still follow the dark moon, so I'm going to show y'all now how they got the date that they got. That's for people who follow the dark moon: they'll be two weeks different from our Passover. That's how they arrived at April fourteen. We don't follow the new moon that way. I misspoke. It was a slip of the tongue. As a matter of fact, because of me misspeaking, I apologize to any camp for calling them idiots for using the 14th, because the bishop brought it to my attention.
 
 *[[35:26](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=2126s)]* **In The News: His own words from last week's class, as clipped and posted: "Saying it's April 14th because they're idiots."** — This is to turn public opinion against me. This is to make people think that I got beef. I don't have no beef. My page is not geared towards arguing other people. My audience was not built on arguing with other people; my audience was not built on controversy. I misspoke, and I apologize. It was not meant to disrespect you or disrespect the leader of your camp.
 
-**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[43:25](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=2605s)]*
+**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[44:19](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=2659s)]*
 
 - The Bible speaks about how to resolve conflict.
 
@@ -75,7 +75,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - let him be unto thee as an heathen man: This is not love. This is just to slander me and to destroy my reputation.
 
 
-**[James 3:1-4](/bible/james/3#v1)**  *[[48:48](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=2928s)]*
+**[James 3:1-4](/bible/james/3#v1)**  *[[48:50](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=2930s)]*
 
 > <sup>[1](/bible/james/3#v1)</sup> My brethren, be not many masters, knowing that we shall receive the greater condemnation.
 
@@ -96,7 +96,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - Behold also the ships: A very small device is used to steer this huge ship. That's the analogy he's given.
 
 
-**[Proverbs 18:19](/bible/proverbs/18#v19)**  *[[54:50](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3290s)]*
+**[Proverbs 18:19](/bible/proverbs/18#v19)**  *[[55:08](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3308s)]*
 
 > <sup>[19](/bible/proverbs/18#v19)</sup> A brother offended is harder to be won than a strong city: and their contentions are like the bars of a castle.
 
@@ -107,7 +107,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - and their contentions: To say, you know what, I ain't asking that nothing. He meant that to us. Did he say your name? No, but y'all know what he's saying; he's saying that to us. That's contention.
 
 
-**[Sirach 22:22](/bible/sirach/22#v22)**  *[[56:43](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3403s)]*
+**[Sirach 22:22](/bible/sirach/22#v22)**  *[[57:12](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3432s)]*
 
 > <sup>[22](/bible/sirach/22#v22)</sup> If thou hast opened thy mouth against thy friend, fear not; for there may be a reconciliation: except for upbraiding, or pride, or disclosing of secrets, or a treacherous wound: for, for these things every friend will depart.
 
@@ -126,14 +126,14 @@ Reading from A post about his class from another Israelite camp, with comments u
 - for these things every friend will depart: For things like this, you're not friends with somebody no more. The Bible says to depart; the person is making it clear they don't like you. It's sad, it hurts me, but it is what it is. So now I just got to defend myself and defend my congregation, my name and my honor, with the scriptures.
 
 
-**[Sirach 28:9](/bible/sirach/28#v9)**  *[[1:05:25](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3925s)]*
+**[Sirach 28:9](/bible/sirach/28#v9)**  *[[1:05:29](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3929s)]*
 
 > <sup>[9](/bible/sirach/28#v9)</sup> A sinful man disquieteth friends, and maketh debate among them that be at peace.
 
 - among them that be at peace: This didn't have to be a debate. I misspoke. I said I didn't know; I spoke in ignorance.
 
 
-**[Sirach 7:7](/bible/sirach/7#v7)**  *[[1:05:25](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3925s)]*
+**[Sirach 7:7](/bible/sirach/7#v7)**  *[[1:06:23](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=3983s)]*
 
 > <sup>[7](/bible/sirach/7#v7)</sup> Offend not against the multitude of a city, and then thou shalt not cast thyself down among the people.
 
@@ -142,7 +142,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - and then thou shalt not cast thyself down among the people: I'm not stupid. I'm not coming here just to disrespect people. People come on my platform and they challenge me; I'll take the questions live, and if y'all try to test my gangster, you're gonna see me get gangsta.
 
 
-**[Ephesians 4:1-3](/bible/ephesians/4#v1)**  *[[1:07:11](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4031s)]*
+**[Ephesians 4:1-3](/bible/ephesians/4#v1)**  *[[1:07:37](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4057s)]*
 
 > <sup>[1](/bible/ephesians/4#v1)</sup> I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called,
 
@@ -170,7 +170,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - Fear God: I have fear of God, so I'm not gonna attack nobody unjustly. You got to have the fear of God in you to say, yo, I'm not going to do this, this is wrong.
 
 
-**[Sirach 41:14](/bible/sirach/41#v14)**  *[[1:11:04](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4264s)]*
+**[Sirach 41:14](/bible/sirach/41#v14)**  *[[1:11:49](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4309s)]*
 
 > <sup>[14](/bible/sirach/41#v14)</sup> My children, keep discipline in peace: for wisdom that is hid, and a treasure that is not seen, what profit is in them both?
 
@@ -206,7 +206,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - give place to the law of the most High: Follow what the laws say. That's what I'm showing you here. Don't use your anger to attack; give place to the laws of God. Don't let your pride come out.
 
 
-**[Sirach 37:10](/bible/sirach/37#v10)**  *[[1:19:11](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4751s)]*
+**[Sirach 37:10](/bible/sirach/37#v10)**  *[[1:19:44](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4784s)]*
 
 - I saw somebody type, well, why didn't you call him? This is my answer.
 
@@ -217,7 +217,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - hide thy counsel: Envy is hatred. In the back they got secret hatred for you, so they waiting for the right time to attack.
 
 
-**[Sirach 3:24](/bible/sirach/3#v24)**  *[[1:20:09](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4809s)]*
+**[Sirach 3:24](/bible/sirach/3#v24)**  *[[1:21:06](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4866s)]*
 
 > <sup>[24](/bible/sirach/3#v24)</sup> For many are deceived by their own vain opinion; and an evil suspicion hath overthrown their judgment.
 
@@ -226,7 +226,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - hath overthrown their judgment: Brought you to bad judgment, to think that you're going to put me on the defensive. That was bad judgment.
 
 
-**[James 4:1-11](/bible/james/4#v1)**  *[[1:21:18](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4878s)]*
+**[James 4:1-11](/bible/james/4#v1)**  *[[1:22:10](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=4930s)]*
 
 - So the Bible defines where this comes from.
 
@@ -293,7 +293,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - speaketh evil of the law: What you did was against the laws. I just proved it. You did not admonish me; you did not come to me one on one, as Yahweh says.
 
 
-**[Psalms 101:1-8](/bible/psalms/101#v1)**  *[[1:35:36](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=5736s)]*
+**[Psalms 101:1-8](/bible/psalms/101#v1)**  *[[1:37:10](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=5830s)]*
 
 > <sup>[1](/bible/psalms/101#v1)</sup> I will sing of mercy and judgment: unto thee, O Lord, will I sing.
 
@@ -336,7 +336,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - that I may cut off all wicked doers from the city of the Lord: The Most High said, I don't want no people doing wicked against each other in my city.
 
 
-**[Proverbs 6:1-5](/bible/proverbs/6#v1)**  *[[1:53:10](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=6790s)]*
+**[Proverbs 6:1-5](/bible/proverbs/6#v1)**  *[[1:54:12](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=6852s)]*
 
 > <sup>[1](/bible/proverbs/6#v1)</sup> My son, if thou be surety for thy friend, if thou hast stricken thy hand with a stranger,
 >
@@ -394,11 +394,11 @@ Reading from A post about his class from another Israelite camp, with comments u
 - to him it is sin: That's a sin. That's a man walking in sin.
 
 
-*[[2:04:37](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=7477s)]* **Why can't we be friends** — Any more post y'all see about me, it's on them; I'm not gonna address it. I don't have no hatred for them. That's why we can't be friends: because everything that I just explained here. This is wickedness. This is why camps don't get along. I don't mind the disagreement, but stay in your lane; I'ma stay on my lane. I just gave y'all all the scriptures, and I showed you why the camps cannot get along: it's because of pride. I didn't get this platform attacking nobody. When I start attacking another leader or another camp, I'm going to lose the trust of the people; I'm setting a bad example. The Bible shows conflict resolution, and I showed it to y'all here today.
+*[[2:05:51](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=7551s)]* **Why can't we be friends** — Any more post y'all see about me, it's on them; I'm not gonna address it. I don't have no hatred for them. That's why we can't be friends: because everything that I just explained here. This is wickedness. This is why camps don't get along. I don't mind the disagreement, but stay in your lane; I'ma stay on my lane. I just gave y'all all the scriptures, and I showed you why the camps cannot get along: it's because of pride. I didn't get this platform attacking nobody. When I start attacking another leader or another camp, I'm going to lose the trust of the people; I'm setting a bad example. The Bible shows conflict resolution, and I showed it to y'all here today.
 
-*[[2:16:23](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8183s)]* **Why we fast** — For you people who are new: every last Friday of the month we do a voluntary fast. This is why we do the voluntary fast every last Friday of the month.
+*[[2:17:00](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8220s)]* **Why we fast** — For you people who are new: every last Friday of the month we do a voluntary fast. This is why we do the voluntary fast every last Friday of the month.
 
-**[Luke 5:30-35](/bible/luke/5#v30)**  *[[2:18:32](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8312s)]*
+**[Luke 5:30-35](/bible/luke/5#v30)**  *[[2:19:24](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8364s)]*
 
 > <sup>[30](/bible/luke/5#v30)</sup> But their scribes and Pharisees murmured against his disciples, saying, Why do ye eat and drink with publicans and sinners?
 
@@ -427,7 +427,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - and then shall they fast in those days: In those days when Christ is taken away, we're gonna have to fast. So now that Christ is not here to keep us in fasting consistency, we use every last Friday of the month.
 
 
-**[James 5:16](/bible/james/5#v16)**  *[[2:24:34](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8674s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[2:25:08](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8708s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -438,9 +438,9 @@ Reading from A post about his class from another Israelite camp, with comments u
 - The effectual fervent prayer of a righteous man: You confess your faults to a righteous man. Why? His prayers will avail. The Most High has respect to his prayer, because he's doing it in sincerity, he's doing it because he truly cares. So that's why we fast: because there's people who come to us, they're broken. When a person comes and they ask us for prayer requests, we don't judge them; we take the prayers while we're on the fast to the Most High.
 
 
-*[[2:28:24](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8904s)]* If you're not medically fit to fast, don't do it. If you are not physically fit to fast, consult your physician. I am not a doctor.
+*[[2:28:55](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=8935s)]* If you're not medically fit to fast, don't do it. If you are not physically fit to fast, consult your physician. I am not a doctor.
 
-**[Philippians 1:15-17](/bible/philippians/1#v15)**  *[[2:35:33](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=9333s)]*
+**[Philippians 1:15-17](/bible/philippians/1#v15)**  *[[2:36:03](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=9363s)]*
 
 > <sup>[15](/bible/philippians/1#v15)</sup> Some indeed preach Christ even of envy and strife; and some also of good will:
 
@@ -459,7 +459,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 
 *[[2:42:18](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=9738s)]* Just keep the day. So what if they don't match the same day? You're not dying. I don't care what camp is keeping another day; just don't come here argue me about mine. That's what I meant by your camp leaders are idiots: because they're forcing you to come and argue, instead of just explaining to you, yo, there's a difference in the camps.
 
-**[Matthew 19:6](/bible/matthew/19#v6)**  *[[2:43:58](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=9838s)]*
+**[Matthew 19:6](/bible/matthew/19#v6)**  *[[2:44:38](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=9878s)]*
 
 > <sup>[6](/bible/matthew/19#v6)</sup> Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
 
@@ -468,7 +468,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - let not man put asunder: So if you're together, if the union was according to God and not according to lust, leave the union alone. That's not a marriage of God; don't force it just to make you feel good. If he comes around later on and he becomes a man of God, then y'all join each other together, but stop forcing things to work. That's not of God. When it says therefore what God has joined together, it means according to the laws of God.
 
 
-**[Revelation 3:12](/bible/revelation/3#v12)**  *[[2:46:31](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=9991s)]*
+**[Revelation 3:12](/bible/revelation/3#v12)**  *[[2:47:28](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=10048s)]*
 
 > <sup>[12](/bible/revelation/3#v12)</sup> Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.
 
@@ -498,7 +498,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - will he speak to this people: So God says he's going to speak to us in a different language. So only a will say, well, I'm not saying Jesus because it's in the English. What the hell do you speak? you speak English. You sound stupid. The prophecy is we will be speaking a different language. I speak English; I say Jesus Christ. If you don't like that, go kick rocks. The prophecy said God's going to speak to us in the language of our captivity.
 
 
-**[Zephaniah 3:8-9](/bible/zephaniah/3#v8)**  *[[2:59:14](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=10754s)]*
+**[Zephaniah 3:8-9](/bible/zephaniah/3#v8)**  *[[2:59:44](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=10784s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
@@ -511,7 +511,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - that they may all call upon the name of the Lord: And that's when we're all going to say the right name. I'm going by what the scriptures say.
 
 
-**[1 Peter 4:1-2](/bible/1-peter/4#v1)**  *[[3:05:12](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11112s)]*
+**[1 Peter 4:1-2](/bible/1-peter/4#v1)**  *[[3:06:07](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11167s)]*
 
 > <sup>[1](/bible/1-peter/4#v1)</sup> Forasmuch then as Christ hath suffered for us in the flesh, arm yourselves likewise with the same mind: for he that hath suffered in the flesh hath ceased from sin;
 
@@ -524,7 +524,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - the rest of his time in the flesh: So you realize that this way that felt good to me, that was in sin, I need to stop it. But some of you have to suffer first.
 
 
-**[Exodus 23:13](/bible/exodus/23#v13)**  *[[3:11:16](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11476s)]*
+**[Exodus 23:13](/bible/exodus/23#v13)**  *[[3:12:23](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11543s)]*
 
 > <sup>[13](/bible/exodus/23#v13)</sup> And in all things that I have said unto you be circumspect: and make no mention of the name of other gods, neither let it be heard out of thy mouth.
 
@@ -533,7 +533,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - neither let it be heard out of thy mouth: What was coming out of your mouth: how to worship that god. How could I tell you not to follow them if I don't say the name? I have to let you know the worship of Easter is another god, the worship of Christmas is another god, the worship of Mother's Day is another god. Exodus 23:13 has nothing to do with what you call the God of Abraham, Isaac and Jacob. We have plenty of titles for our God, but we knew we were talking about the God of Abraham, Isaac and Jacob.
 
 
-**[Psalms 96:4-5](/bible/psalms/96#v4)**  *[[3:14:15](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11655s)]*
+**[Psalms 96:4-5](/bible/psalms/96#v4)**  *[[3:16:26](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11786s)]*
 
 > <sup>[4](/bible/psalms/96#v4)</sup> For the Lord is great, and greatly to be praised: he is to be feared above all gods.
 
@@ -544,7 +544,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 - For all the gods of the nations are idols: They had names for their gods, so when God says don't let them be named among you, meaning you're not talking about following them. It's not saying a wrong name for God. That makes no sense.
 
 
-*[[3:16:34](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11794s)]* **Saying the name** — Some people say Yahweh, some people say Jehovah. If that's your title that you use for the God of Abraham, Isaac and Jacob, there's nothing wrong. That's your dialect. God is not going to say, oh, you said my name wrong. You're keeping all my commandments, you have your fringes, you have your beard, oh, you said my name wrong. That's stupid. That makes no sense.
+*[[3:17:19](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=11839s)]* **Saying the name** — Some people say Yahweh, some people say Jehovah. If that's your title that you use for the God of Abraham, Isaac and Jacob, there's nothing wrong. That's your dialect. God is not going to say, oh, you said my name wrong. You're keeping all my commandments, you have your fringes, you have your beard, oh, you said my name wrong. That's stupid. That makes no sense.
 
 ## Class Questions
 
@@ -560,7 +560,7 @@ Reading from A post about his class from another Israelite camp, with comments u
 
 ## In Closing
 
-*[[3:32:57](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=12777s)]* I hope everybody has a good Passover. I love all you guys. I don't want no beef with no camp. Please stop ripping my words. Come to me first. If you come to me, you could even record the conversation. If I'm disrespectful, I'm belligerent or arrogant, you can record it and put it up, but give me the decency and the respect and just the due process the Bible says, and call me first. Reach out to me first. Don't rip my words and then put me on the defensive. Shalom, happy Sabbath, happy Passover.
+*[[3:33:18](https://www.youtube.com/watch?v=_O2Eaqywyy4&t=12798s)]* I hope everybody has a good Passover. I love all you guys. I don't want no beef with no camp. Please stop ripping my words. Come to me first. If you come to me, you could even record the conversation. If I'm disrespectful, I'm belligerent or arrogant, you can record it and put it up, but give me the decency and the respect and just the due process the Bible says, and call me first. Reach out to me first. Don't rip my words and then put me on the defensive. Shalom, happy Sabbath, happy Passover.
 
 ---
 

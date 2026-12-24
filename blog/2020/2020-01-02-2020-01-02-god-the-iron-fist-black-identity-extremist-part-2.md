@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "persecution"]
 
 ## Scriptures Opened
 
-**[Galatians 5:10-11](/bible/galatians/5#v10)**  *[[0:36](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=36s)]*
+**[Galatians 5:10-11](/bible/galatians/5#v10)**  *[[1:25](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=85s)]*
 
 > <sup>[10](/bible/galatians/5#v10)</sup> I have confidence in you through the Lord, that ye will be none otherwise minded: but he that troubleth you shall bear his judgment, whosoever he be.
 >
@@ -30,14 +30,14 @@ tags: ["IUIC in the ClassRoom", "christ", "persecution"]
 - if I yet preach circumcision, why do I yet suffer persecution: He said, if I went around preaching circumcision, the Old Covenant, why am I being persecuted?
 
 
-**[Galatians 6:12](/bible/galatians/6#v12)**  *[[1:25](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=85s)]*
+**[Galatians 6:12](/bible/galatians/6#v12)**  *[[2:15](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=135s)]*
 
 > <sup>[12](/bible/galatians/6#v12)</sup> As many as desire to make a fair shew in the flesh, they constrain you to be circumcised; only lest they should suffer persecution for the cross of Christ.
 
 - they constrain you to be circumcised; only lest they should suffer persecution for the cross of Christ: This is the flipside. They said is better to preach circumcision than Christ, because if we preach Christ we're going to be persecuted. Understand, when you preach the true gospel you will be persecuted. I want all you men and women to understand that.
 
 
-**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[3:03](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=183s)]*
+**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[3:18](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=198s)]*
 
 > <sup>[20](/bible/matthew/20#v20)</sup> Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him.
 
@@ -54,16 +54,16 @@ tags: ["IUIC in the ClassRoom", "christ", "persecution"]
 - Ye shall drink indeed of my cup: They're gonna hate your guts. That's what you see: many Israelites, they look for a group that waters down the gospel. No, we're not gonna rule, we're all gonna be equals in the kingdom. And brothers go, okay, we can roll with that group, cuz they're safe. They're not getting the kingdom. Christ said you must drink the drink that I drink and be baptized with my baptism.
 
 
-*[[5:31](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=331s)]* **Safe mode** — Safe mode is when you go start saying things like: it's not America, America is not bad. We have jobs, we can travel, we can travel the world. Different levels of captivity. That's the safe mode. We're all Israel, we're all God's people, let's give it time.
+*[[5:27](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=327s)]* **Safe mode** — Safe mode is when you go start saying things like: it's not America, America is not bad. We have jobs, we can travel, we can travel the world. Different levels of captivity. That's the safe mode. We're all Israel, we're all God's people, let's give it time.
 
-**[Galatians 5:10](/bible/galatians/5#v10)**  *[[5:31](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=331s)]*
+**[Galatians 5:10](/bible/galatians/5#v10)**  *[[6:18](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=378s)]*
 
 > <sup>[10](/bible/galatians/5#v10)</sup> I have confidence in you through the Lord, that ye will be none otherwise minded: but he that troubleth you shall bear his judgment, whosoever he be.
 
 - he that troubleth you shall bear his judgment, whosoever he be: You gonna bear your judgment. Let's see what kind of judgment you gonna get. Don't think God don't see you. He sees your tactics.
 
 
-**[Galatians 1:7-9](/bible/galatians/1#v7)**  *[[6:20](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=380s)]*
+**[Galatians 1:7-9](/bible/galatians/1#v7)**  *[[7:05](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=425s)]*
 
 > <sup>[7](/bible/galatians/1#v7)</sup> Which is not another; but there be some that trouble you, and would pervert the gospel of Christ.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "christ", "persecution"]
 - If any man preach any other gospel unto you than that ye have received, let him be accursed: He said, damn, I got to say it again in this letter, cuz you know people be in denial. In denial is not a river in Africa.
 
 
-**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[7:49](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=469s)]*
+**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[8:42](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=522s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "christ", "persecution"]
 
 <div class="reading">
 
-Reading from Wikipedia, The Day Shall Come  *[[10:25](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=625s)]*
+Reading from Wikipedia, The Day Shall Come  *[[10:07](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=607s)]*
 
 > The Day Shall Come is an upcoming 2019 British American satirical black comedy thriller film written by Chris Morris and Jesse Armstrong and directed by Morris. The film stars Marchant Davis, Anna Kendrick, Danielle Brooks and Denis O'Hare.
 
@@ -110,13 +110,13 @@ Reading from Wikipedia, The Day Shall Come  *[[10:25](https://www.youtube.com/wa
 </div>
 
 
-*[[12:14](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=734s)]* **In The News: The trailer for The Day Shall Come: "If necessary we'll call along the dinosaurs there. At the sound of a trumpet they will come to our aid."** — Although it's a joke, they make a mockery of Israelites.
+*[[11:02](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=662s)]* **In The News: The trailer for The Day Shall Come: "If necessary we'll call along the dinosaurs there. At the sound of a trumpet they will come to our aid."** — Although it's a joke, they make a mockery of Israelites.
 
-*[[12:14](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=734s)]* Now there's a lot of Israelite camps. Now you may think, oh, this is UPK. But when you think it is spiritually, when Esau don't attack just one group, you got to think of it: Esau, when he come for one, he comes for all. So the joke is really against all Israelites.
+*[[12:20](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=740s)]* Now there's a lot of Israelite camps. Now you may think, oh, this is UPK. But when you think it is spiritually, when Esau don't attack just one group, you got to think of it: Esau, when he come for one, he comes for all. So the joke is really against all Israelites.
 
-*[[15:27](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=927s)]* Remember there was some time ago where they got three brothers, they were Trinidadian, and I believe they worked in LaGuardia, one of the airports, and the FBI was talking with them, trying to convince them that they should buy weapons. And it was an undercover FBI guy, and they had agreed, although they never bought weapons or any type of thing, they got arrested. Be mindful of people coming to y'all like that on the side. They're trying to sell like the nukes, like they were saying in the video, in a movie. It's fake, but they'll use that to say, oh, you are potentially a terrorist. I remember somebody sending me emails about purchasing all manner of types of weapons. I said delete, delete. That's what they do. And sometimes, brothers, they will send a woman to you. So if you weak-minded brothers, be mindful.
+*[[15:56](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=956s)]* Remember there was some time ago where they got three brothers, they were Trinidadian, and I believe they worked in LaGuardia, one of the airports, and the FBI was talking with them, trying to convince them that they should buy weapons. And it was an undercover FBI guy, and they had agreed, although they never bought weapons or any type of thing, they got arrested. Be mindful of people coming to y'all like that on the side. They're trying to sell like the nukes, like they were saying in the video, in a movie. It's fake, but they'll use that to say, oh, you are potentially a terrorist. I remember somebody sending me emails about purchasing all manner of types of weapons. I said delete, delete. That's what they do. And sometimes, brothers, they will send a woman to you. So if you weak-minded brothers, be mindful.
 
-**[Psalms 22:7](/bible/psalms/22#v7)**  *[[16:25](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=985s)]*
+**[Psalms 22:7](/bible/psalms/22#v7)**  *[[16:58](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1018s)]*
 
 > <sup>[7](/bible/psalms/22#v7)</sup> All they that see me laugh me to scorn: they shoot out the lip, they shake the head, saying,
 
@@ -160,11 +160,11 @@ Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump", Ken Kl
 
 *[[27:16](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1636s)]* **In The News: Jeff Sessions, in the clip: "They usually do an excellent job, objective and fair, on those kind of reports."** — He was glad she got off. So her name is Karen Bass. She's a representative in California.
 
-*[[28:06](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1686s)]* So I wanted to fill in a gap on what she said. So as a result of her interviewing Jeff Sessions, they made a few changes in the report.
+*[[28:20](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1700s)]* So I wanted to fill in a gap on what she said. So as a result of her interviewing Jeff Sessions, they made a few changes in the report.
 
 <div class="reading">
 
-Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (continued)  *[[28:06](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1686s)]*
+Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (continued)  *[[28:31](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1711s)]*
 
 > Under President Trump the FBI's official counterterrorism priorities have included black identity extremists, anti-authority extremists and animal rights environmental extremists, according to the leaked Bureau documents obtained exclusively by The Young Turks.
 >
@@ -175,14 +175,14 @@ Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (contin
 </div>
 
 
-**[Acts 15:5](/bible/acts/15#v5)**  *[[28:55](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1735s)]*
+**[Acts 15:5](/bible/acts/15#v5)**  *[[29:43](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1783s)]*
 
 > <sup>[5](/bible/acts/15#v5)</sup> But there rose up certain of the sect of the Pharisees which believed, saying, That it was needful to circumcise them, and to command them to keep the law of Moses.
 
 - But there rose up certain of the sect of the Pharisees which believed: Case you forgot, I'm gonna go to the past and bring it on up to today.
 
 
-**[Galatians 2:4](/bible/galatians/2#v4)**  *[[29:54](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1794s)]*
+**[Galatians 2:4](/bible/galatians/2#v4)**  *[[30:03](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1803s)]*
 
 > <sup>[4](/bible/galatians/2#v4)</sup> And that because of false brethren unawares brought in, who came in privily to spy out our liberty which we have in Christ Jesus, that they might bring us into bondage:
 
@@ -191,7 +191,7 @@ Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (contin
 - who came in privily to spy out our liberty: Observe them, record them.
 
 
-**[Luke 20:20](/bible/luke/20#v20)**  *[[29:54](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1794s)]*
+**[Luke 20:20](/bible/luke/20#v20)**  *[[30:46](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=1846s)]*
 
 > <sup>[20](/bible/luke/20#v20)</sup> And they watched him, and sent forth spies, which should feign themselves just men, that they might take hold of his words, that so they might deliver him unto the power and authority of the governor.
 
@@ -204,7 +204,7 @@ Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (contin
 
 <div class="reading">
 
-Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (continued)  *[[35:53](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2153s)]*
+Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (continued)  *[[37:05](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2225s)]*
 
 > The FBI became the subject of intense criticism for adopting what critics alleged was a racially loaded term.
 
@@ -235,11 +235,11 @@ Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (contin
 </div>
 
 
-*[[39:56](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2396s)]* Now if I said this in the video on YouTube, they took me down for hate speech. They took down a video, 15 Hours of Bloodshed, just took it down.
+*[[39:59](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2399s)]* Now if I said this in the video on YouTube, they took me down for hate speech. They took down a video, 15 Hours of Bloodshed, just took it down.
 
 <div class="reading">
 
-Reading from Headline on screen  *[[39:56](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2396s)]*
+Reading from Headline on screen  *[[40:29](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2429s)]*
 
 > FBI admits Black Lives Matter was never a threat. It's white people you should be worried about.
 
@@ -250,7 +250,7 @@ Reading from Headline on screen  *[[39:56](https://www.youtube.com/watch?v=bxk6_
 
 <div class="reading">
 
-Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (continued)  *[[41:31](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2491s)]*
+Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (continued)  *[[41:40](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2500s)]*
 
 > Black identity extremists: what's in a name?
 >
@@ -283,23 +283,23 @@ Reading from "Leaked FBI Documents Reveal Bureau Priorities Under Trump" (contin
 </div>
 
 
-*[[49:41](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2981s)]* **The clip from Boardwalk Empire** — Marcus Garvey, Boardwalk Empire. What happens: they catch you, and most people don't know the law, and they flip you. That's the one where J. Edgar Hoover flipped one of the friends of Marcus Garvey. They caught him on something: numbers, he's a pimp, numbers. Now this guy, believe it or not, this guy helped fund, he bought buildings for Marcus Garvey. He did a lot with the money he made from pimping and all that. He did believe in his friend Marcus Garvey, and he helped finance a lot of what he did. But Hoover caught him on something, on him being a pimp and all that. Watch what happens. That's Hoover right there, J. Edgar Hoover. One of the FBI buildings named after him.
+*[[49:38](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=2978s)]* **The clip from Boardwalk Empire** — Marcus Garvey, Boardwalk Empire. What happens: they catch you, and most people don't know the law, and they flip you. That's the one where J. Edgar Hoover flipped one of the friends of Marcus Garvey. They caught him on something: numbers, he's a pimp, numbers. Now this guy, believe it or not, this guy helped fund, he bought buildings for Marcus Garvey. He did a lot with the money he made from pimping and all that. He did believe in his friend Marcus Garvey, and he helped finance a lot of what he did. But Hoover caught him on something, on him being a pimp and all that. Watch what happens. That's Hoover right there, J. Edgar Hoover. One of the FBI buildings named after him.
 
-*[[51:50](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3110s)]* **In The News: In the clip: "I doubt that I could make you to understand."** — He says that: doubt I can make you understand. White folks always want you to explain things to them. We don't have to explain nothing to them. You don't understand. This is our Bible, written by our forefathers for our people. That's it.
+*[[52:00](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3120s)]* **In The News: In the clip: "I doubt that I could make you to understand."** — He says that: doubt I can make you understand. White folks always want you to explain things to them. We don't have to explain nothing to them. You don't understand. This is our Bible, written by our forefathers for our people. That's it.
 
 *[[52:49](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3169s)]* **In The News: In the clip: "During the course of investigating the seditious activities of Marcus Garvey, James M Tolliver, special agent with the Bureau of Investigation, was murdered."** — He said Marcus Garvey was doing seditious activity. Marcus Garvey was organizing black people to go back to the continent. They don't want the slaves to leave. Y'all understand that? Stay here and build Babylon the Great, build America. That's what they were doing.
 
-*[[54:02](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3242s)]* **In The News: In the clip: "Brother Garvey is a hero devoted to the liberation of his people."** — Now remember they arrested him on some minuscule mail fraud, because he put an advertisement for a ship that had not yet been purchased yet. So they said, oh, mail fraud. To this day he's still listed as a criminal. Every four years a new president comes; Jamaica writes, many brothers and sisters in England and America write the president: can you remove his name or pardon him from the crime he allegedly committed? The answer's no. Even your President Obama said no. Why? They didn't want our people to see him as any kind of a hero at all.
+*[[54:24](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3264s)]* **In The News: In the clip: "Brother Garvey is a hero devoted to the liberation of his people."** — Now remember they arrested him on some minuscule mail fraud, because he put an advertisement for a ship that had not yet been purchased yet. So they said, oh, mail fraud. To this day he's still listed as a criminal. Every four years a new president comes; Jamaica writes, many brothers and sisters in England and America write the president: can you remove his name or pardon him from the crime he allegedly committed? The answer's no. Even your President Obama said no. Why? They didn't want our people to see him as any kind of a hero at all.
 
-*[[54:58](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3298s)]* **In The News: In the clip: "I am a businessman and a follower of Christ."** — He said he's a follower. A lot of people like to say that the great leaders of the past didn't deal with the Bible. They all dealt with the Bible. The Bible is the key to our liberation. Do you all understand that?
+*[[55:28](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3328s)]* **In The News: In the clip: "I am a businessman and a follower of Christ."** — He said he's a follower. A lot of people like to say that the great leaders of the past didn't deal with the Bible. They all dealt with the Bible. The Bible is the key to our liberation. Do you all understand that?
 
-*[[55:53](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3353s)]* **In The News: In the clip: "I cannot hear you." "I said yes."** — So they flipped. What did he mumble under his breath? Sufficient is the evil a day. Sufficient is the day of the evil thereof. Evil every day, pretty much. But this is how to get you. That's not a paid employee, that's a confidential informant. Okay? Everybody with me so far? That's how they get you. They get you on something.
+*[[56:08](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3368s)]* **In The News: In the clip: "I cannot hear you." "I said yes."** — So they flipped. What did he mumble under his breath? Sufficient is the evil a day. Sufficient is the day of the evil thereof. Evil every day, pretty much. But this is how to get you. That's not a paid employee, that's a confidential informant. Okay? Everybody with me so far? That's how they get you. They get you on something.
 
-*[[58:03](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3483s)]* So this is how to get you, brothers and sisters. Don't sleep on the sisters. Never sleep on the women.
+*[[58:33](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3513s)]* So this is how to get you, brothers and sisters. Don't sleep on the sisters. Never sleep on the women.
 
 ## In Closing
 
-*[[59:39](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3579s)]* Remember, when it was time to take down Christ, they got people to false witnesses, just like you see it now.
+*[[59:44](https://www.youtube.com/watch?v=bxk6_iD0iz8&t=3584s)]* Remember, when it was time to take down Christ, they got people to false witnesses, just like you see it now.
 
 ---
 

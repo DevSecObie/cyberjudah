@@ -17,32 +17,32 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "prophecy", "sabbath", "s
 
 ## Introduction
 
-*[[22:49](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1369s)]* Brothers, how you doing? The Sabbath day. Sisters, how are y'all doing? Good. All praises, all praises. Today we're going to discuss Jacob's trouble. You know, about five years ago, when I was in Jamaica, I was asked, were we in Jacob's trouble? I said no, cuz about five, six, seven years ago it was really not too much going on. So as of late there's been a rise in sickness, disease, economic failure and in wars.
+*[[22:54](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1374s)]* Brothers, how you doing? The Sabbath day. Sisters, how are y'all doing? Good. All praises, all praises. Today we're going to discuss Jacob's trouble. You know, about five years ago, when I was in Jamaica, I was asked, were we in Jacob's trouble? I said no, cuz about five, six, seven years ago it was really not too much going on. So as of late there's been a rise in sickness, disease, economic failure and in wars.
 
 ## Scriptures Opened
 
-**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[23:56](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1436s)]*
+**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[24:17](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1457s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
 - it is even the time of Jacob's trouble; but he shall be saved out of it: So we're going to discuss today: Jacob's trouble is great tribulation.
 
 
-**[Revelation 7:14](/bible/revelation/7#v14)**  *[[24:31](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1471s)]*
+**[Revelation 7:14](/bible/revelation/7#v14)**  *[[24:46](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1486s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
 - These are they which came out of great tribulation: If you notice, the two verses are saying the same thing that we just read. Jacob's trouble is the great tribulation.
 
 
-**[Deuteronomy 4:30](/bible/deuteronomy/4#v30)**  *[[25:08](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1508s)]*
+**[Deuteronomy 4:30](/bible/deuteronomy/4#v30)**  *[[25:19](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1519s)]*
 
 > <sup>[30](/bible/deuteronomy/4#v30)</sup> When thou art in tribulation, and all these things are come upon thee, even in the latter days, if thou turn to the Lord thy God, and shalt be obedient unto his voice;
 
 - even in the latter days: So Moses spoke prophetically about the great tribulation being in the latter days.
 
 
-**[Daniel 12:1](/bible/daniel/12#v1)**  *[[25:43](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1543s)]*
+**[Daniel 12:1](/bible/daniel/12#v1)**  *[[26:06](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1566s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
@@ -51,21 +51,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "prophecy", "sabbath", "s
 - there shall be a time of trouble, such as never was: That's saying the same thing Jeremiah 30:7 says. It's saying the same thing Revelation 7:14 said, where it used the word tribulation. Deuteronomy 4:30, they're all saying the same thing, and it's promising that the people of the Lord shall be delivered.
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[27:00](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1620s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[27:10](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1630s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
 - of war, and of evil, and of pestilence: So Jeremiah the prophet prophesied as well of war, evil and pestilence. Write that down.
 
 
-**[Ezekiel 14:21](/bible/ezekiel/14#v21)**  *[[27:44](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1664s)]*
+**[Ezekiel 14:21](/bible/ezekiel/14#v21)**  *[[27:59](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1679s)]*
 
 > <sup>[21](/bible/ezekiel/14#v21)</sup> For thus saith the Lord God; How much more when I send my four sore judgments upon Jerusalem, the sword, and the famine, and the noisome beast, and the pestilence, to cut off from it man and beast?
 
 - the sword, and the famine, and the noisome beast, and the pestilence: So what does Jacob's trouble, which is great tribulation, consist of? Next to Ezekiel 14:21 in your notebook, write down those four words: sword, famine, noisome beast and pestilence.
 
 
-**[Deuteronomy 32:24](/bible/deuteronomy/32#v24)**  *[[28:55](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1735s)]*
+**[Deuteronomy 32:24](/bible/deuteronomy/32#v24)**  *[[29:02](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1742s)]*
 
 > <sup>[24](/bible/deuteronomy/32#v24)</sup> They shall be burnt with hunger, and devoured with burning heat, and with bitter destruction: I will also send the teeth of beasts upon them, with the poison of serpents of the dust.
 
@@ -78,23 +78,23 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "prophecy", "sabbath", "s
 - During the 60s, same thing. They did the same thing to us. So the Bible is a true book.
 
 
-**[2 Esdras 15:5](/bible/2-esdras/15#v5)**  *[[31:54](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1914s)]*
+**[2 Esdras 15:5](/bible/2-esdras/15#v5)**  *[[32:11](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1931s)]*
 
 > <sup>[5](/bible/2-esdras/15#v5)</sup> Behold, saith the Lord, I will bring plagues upon the world; the sword, famine, death, and destruction.
 
 - the sword, famine, death, and destruction: Regarding sword, that's going to happen throughout the world.
 
 
-*[[32:31](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1951s)]* **In The News: News report: a woman beheaded and two others killed in a suspected terrorist attack at a church in Nice, France** — So there's a lot of turmoil over there in France, and it's not just going to be over in France. It's going to happen over here as well.
+*[[32:58](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=1978s)]* **In The News: News report: a woman beheaded and two others killed in a suspected terrorist attack at a church in Nice, France** — So there's a lot of turmoil over there in France, and it's not just going to be over in France. It's going to happen over here as well.
 
-**[2 Esdras 16:19](/bible/2-esdras/16#v19)**  *[[36:56](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=2216s)]*
+**[2 Esdras 16:19](/bible/2-esdras/16#v19)**  *[[37:21](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=2241s)]*
 
 > <sup>[19](/bible/2-esdras/16#v19)</sup> Behold, famine and plague, tribulation and anguish, are sent as scourges for amendment.
 
 - famine and plague, tribulation and anguish: It's the same four things that we read about from Ezekiel.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[37:44](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=2264s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[37:52](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=2272s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "prophecy", "sabbath", "s
 
 *[[47:09](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=2829s)]* **In The News: News report: the coronavirus surging across the U.S. and new restrictions state by state** — This is what you guys don't understand about Esau. Esau is not stupid. Esau is not even going to force you to take it. Some of you going to take it voluntarily. So they created the chaos, and they come behind closed door: we got the solution, the vaccine. They're not even going to beg you to take it. You going to beg to take it.
 
-**[Revelation 6:5-8](/bible/revelation/6#v5)**  *[[53:48](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3228s)]*
+**[Revelation 6:5-8](/bible/revelation/6#v5)**  *[[54:00](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3240s)]*
 
 > <sup>[5](/bible/revelation/6#v5)</sup> And when he had opened the third seal, I heard the third beast say, Come and see. And I beheld, and lo a black horse; and he that sat on him had a pair of balances in his hand.
 
@@ -138,11 +138,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "prophecy", "sabbath", "s
 - over the fourth part of the earth: The fourth part of the earth goes into the fourth kingdom, which goes into America.
 
 
-*[[58:27](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3507s)]* When it says jumps from, that means in a laboratory. So my point is they use the beasts of the field. What they do is taking that DNA, mix it with human DNA to create these things. So Corona is no different than Ebola. So now we understand what it means by the beast of the earth.
+*[[58:33](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3513s)]* When it says jumps from, that means in a laboratory. So my point is they use the beasts of the field. What they do is taking that DNA, mix it with human DNA to create these things. So Corona is no different than Ebola. So now we understand what it means by the beast of the earth.
 
-*[[1:04:14](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3854s)]* This man creates the disease, lets it loose, causes a surge in a pandemic, then the masses of the people said, we need a vaccine. He just sits back and waits. He said, I'm your oppressor and I'm your savior at the same damn time.
+*[[1:04:18](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3858s)]* This man creates the disease, lets it loose, causes a surge in a pandemic, then the masses of the people said, we need a vaccine. He just sits back and waits. He said, I'm your oppressor and I'm your savior at the same damn time.
 
-**[2 Esdras 15:1-3](/bible/2-esdras/15#v1)**  *[[1:04:46](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3886s)]*
+**[2 Esdras 15:1-3](/bible/2-esdras/15#v1)**  *[[1:04:52](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3892s)]*
 
 > <sup>[1](/bible/2-esdras/15#v1)</sup> Behold, speak thou in the ears of my people the words of prophecy, which I will put in thy mouth, saith the Lord:
 >
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "health", "prophecy", "sabbath", "s
 
 <div class="reading">
 
-Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3980s)]*
+Reading from Incredulity  *[[1:06:28](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=3988s)]*
 
 > Incredulity: the quality or state of being incredulous: disbelief.
 
@@ -166,7 +166,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 </div>
 
 
-**[2 Esdras 15:3-4](/bible/2-esdras/15#v3)**  *[[1:06:47](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4007s)]*
+**[2 Esdras 15:3-4](/bible/2-esdras/15#v3)**  *[[1:06:49](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4009s)]*
 
 > <sup>[3](/bible/2-esdras/15#v3)</sup> Fear not the imaginations against thee, let not the incredulity of them trouble thee, that speak against thee.
 
@@ -177,9 +177,9 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - For all the unfaithful shall die in their unfaithfulness: God has promised that they shall die in their unfaithfulness.
 
 
-*[[1:09:22](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4162s)]* This Egypt is spiritual Egypt that it's talking about. That's the United States.
+*[[1:09:55](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4195s)]* This Egypt is spiritual Egypt that it's talking about. That's the United States.
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:11:25](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4285s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:11:30](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4290s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -188,7 +188,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - which spiritually is called Sodom and Egypt: So this place is spiritually called Sodom, and this place is spiritually called Egypt. Why is it spiritually called Sodom? Because they have gay rights here.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:11:56](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4316s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:12:18](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4338s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -205,7 +205,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you: No man will be able to save you from the curse of God.
 
 
-**[2 Esdras 15:11-17](/bible/2-esdras/15#v11)**  *[[1:14:56](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4496s)]*
+**[2 Esdras 15:11-17](/bible/2-esdras/15#v11)**  *[[1:15:03](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4503s)]*
 
 > <sup>[11](/bible/2-esdras/15#v11)</sup> But I will bring them with a mighty hand and a stretched out arm, and smite Egypt with plagues, as before, and will destroy all the land thereof.
 
@@ -244,7 +244,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 
 *[[1:19:15](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4755s)]* **In The News: Interview clip: Judy Mikovits on Anthony Fauci and the patents on the vaccine** — There's a disease and you got a patent for the same disease? They had the patent long ago. Some of y'all love this white man so much, y'all don't realize he's the devil the Bible speaks of.
 
-**[2 Esdras 15:19-21](/bible/2-esdras/15#v19)**  *[[1:22:11](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4931s)]*
+**[2 Esdras 15:19-21](/bible/2-esdras/15#v19)**  *[[1:22:26](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=4946s)]*
 
 > <sup>[19](/bible/2-esdras/15#v19)</sup> A man shall have no pity upon his neighbour, but shall destroy their houses with the sword, and spoil their goods, because of the lack of bread, and for great tribulation.
 
@@ -261,7 +261,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - Like as they do yet this day unto my chosen: That's the proof right there.
 
 
-**[2 Esdras 15:24](/bible/2-esdras/15#v24)**  *[[1:24:13](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5053s)]*
+**[2 Esdras 15:24](/bible/2-esdras/15#v24)**  *[[1:24:18](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5058s)]*
 
 > <sup>[24](/bible/2-esdras/15#v24)</sup> Woe to them that sin, and keep not my commandments! saith the Lord.
 
@@ -283,23 +283,23 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 
 *[[1:28:51](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5331s)]* **In The News: Interview clip: Judy Mikovits on teaching the Ebola virus to infect human cells at Fort Detrick in 1999** — Do you see that? She's telling on herself.
 
-**[Psalms 64:8](/bible/psalms/64#v8)**  *[[1:30:59](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5459s)]*
+**[Psalms 64:8](/bible/psalms/64#v8)**  *[[1:31:03](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5463s)]*
 
 > <sup>[8](/bible/psalms/64#v8)</sup> So they shall make their own tongue to fall upon themselves: all that see them shall flee away.
 
 - all that see them shall flee away: Y'all better run from these white folks. Y'all better flee away from them. That's what the Bible says.
 
 
-*[[1:34:22](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5662s)]* The big talk now is about Africa. Africa have no money. Africa cannot afford the vaccine. They're going to give them the vaccine and say you owe us billions of dollars, and if you ain't got the money, we're going to take this land. They're going to take these resources, take your oil, your gold.
+*[[1:34:45](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5685s)]* The big talk now is about Africa. Africa have no money. Africa cannot afford the vaccine. They're going to give them the vaccine and say you owe us billions of dollars, and if you ain't got the money, we're going to take this land. They're going to take these resources, take your oil, your gold.
 
-**[2 Esdras 16:1](/bible/2-esdras/16#v1)**  *[[1:35:44](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5744s)]*
+**[2 Esdras 16:1](/bible/2-esdras/16#v1)**  *[[1:35:52](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5752s)]*
 
 > <sup>[1](/bible/2-esdras/16#v1)</sup> Woe be unto thee, Babylon, and Asia! woe be unto thee, Egypt, and Syria!
 
 - Woe be unto thee, Babylon, and Asia: So these countries are going to get hit too.
 
 
-**[2 Esdras 16:18-22](/bible/2-esdras/16#v18)**  *[[1:35:56](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5756s)]*
+**[2 Esdras 16:18-22](/bible/2-esdras/16#v18)**  *[[1:36:03](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5763s)]*
 
 > <sup>[18](/bible/2-esdras/16#v18)</sup> The beginning of sorrows and great mournings; the beginning of famine and great death; the beginning of wars, and the powers shall stand in fear; the beginning of evils! what shall I do when these evils shall come?
 
@@ -322,7 +322,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - and the other, that escape the hunger, shall the sword destroy: When it talk about sword, talking about opposition, people coming against you. This goes into race wars, nation against nation.
 
 
-**[2 Esdras 16:35-36](/bible/2-esdras/16#v35)**  *[[1:39:07](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5947s)]*
+**[2 Esdras 16:35-36](/bible/2-esdras/16#v35)**  *[[1:39:13](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=5953s)]*
 
 > <sup>[35](/bible/2-esdras/16#v35)</sup> Hear now these things, and understand them, ye servants of the Lord.
 
@@ -343,7 +343,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 
 *[[1:43:48](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6228s)]* **In The News: A flyer setting the photographs of Emmett Till and Quawan Charles side by side, 65 years apart, with Deuteronomy 28:50** — This what white folks did to that little boy. Some of y'all keep saying it's just the police. It ain't just the police. It's Esau. They ain't your friends. The Bible said flee from them. You better teach your kids right.
 
-**[Luke 4:18](/bible/luke/4#v18)**  *[[1:48:15](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6495s)]*
+**[Luke 4:18](/bible/luke/4#v18)**  *[[1:48:21](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6501s)]*
 
 > <sup>[18](/bible/luke/4#v18)</sup> The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,
 
@@ -358,7 +358,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - to set at liberty them that are bruised: We're the bruised. The gospel's for us. This is a time of Jacob's trouble, brothers and sisters, and it's going to escalate.
 
 
-**[2 Esdras 16:38-41](/bible/2-esdras/16#v38)**  *[[1:50:05](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6605s)]*
+**[2 Esdras 16:38-41](/bible/2-esdras/16#v38)**  *[[1:50:17](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6617s)]*
 
 > <sup>[38](/bible/2-esdras/16#v38)</sup> As when a woman with child in the ninth month bringeth forth her son, within two or three hours of her birth great pains compass her womb, which pains, when the child cometh forth, they slack not a moment:
 
@@ -375,9 +375,9 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - and he that buyeth, as one that will lose: We got to have the mindset that what we think we got right now, we can lose it so easily.
 
 
-*[[1:53:07](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6787s)]* The Lord is recovering sight to the blind. He's recovering our sight, so now we can see with our physical and spiritual eyes the atrocities that is prophesied in the Bible. We see it taking place before us, so there's no reason for us to be blind anymore.
+*[[1:53:17](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6797s)]* The Lord is recovering sight to the blind. He's recovering our sight, so now we can see with our physical and spiritual eyes the atrocities that is prophesied in the Bible. We see it taking place before us, so there's no reason for us to be blind anymore.
 
-**[Psalms 91:1-4](/bible/psalms/91#v1)**  *[[1:55:10](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6910s)]*
+**[Psalms 91:1-4](/bible/psalms/91#v1)**  *[[1:55:20](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=6920s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 
@@ -422,7 +422,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
     Thy law is the truth. I'm just giving an example about how God's law is his truth and how it is our shield and buckler.
 
 
-**[Sirach 37:29-31](/bible/sirach/37#v29)**  *[[2:00:10](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7210s)]*
+**[Sirach 37:29-31](/bible/sirach/37#v29)**  *[[2:00:19](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7219s)]*
 
 > <sup>[29](/bible/sirach/37#v29)</sup> Be not unsatiable in any dainty thing, nor too greedy upon meats:
 
@@ -437,7 +437,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 > <sup>[31](/bible/sirach/37#v31)</sup> By surfeiting have many perished; but he that taketh heed prolongeth his life.
 
 
-**[Sirach 31:17-21](/bible/sirach/31#v17)**  *[[2:04:10](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7450s)]*
+**[Sirach 31:17-21](/bible/sirach/31#v17)**  *[[2:04:26](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7466s)]*
 
 > <sup>[17](/bible/sirach/31#v17)</sup> Leave off first for manners’ sake; and be not unsatiable, lest thou offend.
 
@@ -460,9 +460,9 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - And if thou hast been forced to eat, arise, go forth, vomit, and thou shalt have rest: The Bible say if you've been forced to eat, go vomit somewhere. Get that out of you.
 
 
-*[[2:07:27](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7647s)]* His truth, his law shall be thy shield and buckler, shall be your protection. If we follow that, we going to be good through this time.
+*[[2:07:42](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7662s)]* His truth, his law shall be thy shield and buckler, shall be your protection. If we follow that, we going to be good through this time.
 
-**[Psalms 91:5-9](/bible/psalms/91#v5)**  *[[2:07:50](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7670s)]*
+**[Psalms 91:5-9](/bible/psalms/91#v5)**  *[[2:07:56](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7676s)]*
 
 > <sup>[5](/bible/psalms/91#v5)</sup> Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;
 
@@ -485,7 +485,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - thy habitation: We got to make the Lord our habitation, and I hope every IUIC school has its pantry stock to the rim.
 
 
-**[Job 20:24-26](/bible/job/20#v24)**  *[[2:09:36](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7776s)]*
+**[Job 20:24-26](/bible/job/20#v24)**  *[[2:09:42](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7782s)]*
 
 > <sup>[24](/bible/job/20#v24)</sup> He shall flee from the iron weapon, and the bow of steel shall strike him through.
 
@@ -502,7 +502,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - a fire not blown shall consume him: This fire is going to be thermonuclear fire.
 
 
-**[Revelation 18:8-10](/bible/revelation/18#v8)**  *[[2:12:01](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7921s)]*
+**[Revelation 18:8-10](/bible/revelation/18#v8)**  *[[2:12:10](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=7930s)]*
 
 > <sup>[8](/bible/revelation/18#v8)</sup> Therefore shall her plagues come in one day, death, and mourning, and famine; and she shall be utterly burned with fire: for strong is the Lord God who judgeth her.
 
@@ -519,7 +519,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 
 *[[2:13:32](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=8012s)]* **In The News: Article: RT's Keiser Report says the U.S. will see another financial crash if Biden is elected** — I just wanted to show you all that in the midst of all this is going to be a financial crisis.
 
-**[Job 20:28-29](/bible/job/20#v28)**  *[[2:16:07](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=8167s)]*
+**[Job 20:28-29](/bible/job/20#v28)**  *[[2:16:02](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=8162s)]*
 
 > <sup>[28](/bible/job/20#v28)</sup> The increase of his house shall depart, and his goods shall flow away in the day of his wrath.
 
@@ -530,7 +530,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - This is the portion of a wicked man from God: That's his heritage. Y'all not saving America. You ain't saving Becky. You ain't saving Miss Laura or Chuck and Bob. I don't care how nice they are to you.
 
 
-**[Job 5:12-22](/bible/job/5#v12)**  *[[2:18:00](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=8280s)]*
+**[Job 5:12-22](/bible/job/5#v12)**  *[[2:18:08](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=8288s)]*
 
 > <sup>[12](/bible/job/5#v12)</sup> He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.
 
@@ -593,7 +593,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
     You know who's going to be hungry? Those men and women that rejected this truth.
 
 
-**[Daniel 12:1](/bible/daniel/12#v1)**  *[[2:29:18](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=8958s)]*
+**[Daniel 12:1](/bible/daniel/12#v1)**  *[[2:29:31](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=8971s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
@@ -602,14 +602,14 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - such as never was since there was a nation even to that same time: That ain't talking about disease, cuz there's always been disease on earth. There's been famines on the earth. There's been wars on the earth. So what is this talking about? This is talking about Revelation 18, where we read 8 through 10, about America shall be destroyed in one hour with fire.
 
 
-**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[2:31:02](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9062s)]*
+**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[2:31:08](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9068s)]*
 
 > <sup>[12](/bible/zechariah/14#v12)</sup> And this shall be the plague wherewith the Lord will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
 
 - Their flesh shall consume away while they stand upon their feet: What can take your flesh from your body while you're standing on your feet? Thermonuclear war. That's what it's talking about.
 
 
-**[2 Peter 3:10-13](/bible/2-peter/3#v10)**  *[[2:34:30](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9270s)]*
+**[2 Peter 3:10-13](/bible/2-peter/3#v10)**  *[[2:34:35](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9275s)]*
 
 > <sup>[10](/bible/2-peter/3#v10)</sup> But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.
 >
@@ -626,7 +626,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - look for new heavens and a new earth, wherein dwelleth righteousness: Do you realize that there's no Christian that looks for and hastens for the coming of the day of the Lord? Not one. They all talk about they want America to stay. God bless America. Are you kidding me? No, this place is damned, and we want to go home.
 
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[2:37:18](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9438s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[2:37:21](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9441s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -641,9 +641,9 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - And he shall send his angels with a great sound of a trumpet: That's Michael, the great prince, right there.
 
 
-*[[2:38:27](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9507s)]* He don't stand for everybody. He's only standing for the Israelites. Can somebody tell a Christian that? So this is talking about thermonuclear proliferation.
+*[[2:38:45](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9525s)]* He don't stand for everybody. He's only standing for the Israelites. Can somebody tell a Christian that? So this is talking about thermonuclear proliferation.
 
-**[Daniel 12:1-3](/bible/daniel/12#v1)**  *[[2:39:18](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9558s)]*
+**[Daniel 12:1-3](/bible/daniel/12#v1)**  *[[2:39:29](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9569s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
@@ -660,14 +660,14 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - and they that turn many to righteousness: The way you speak, the way you conduct yourself. Don't underestimate yourself.
 
 
-**[Psalms 18:3](/bible/psalms/18#v3)**  *[[2:42:10](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9730s)]*
+**[Psalms 18:3](/bible/psalms/18#v3)**  *[[2:42:21](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9741s)]*
 
 > <sup>[3](/bible/psalms/18#v3)</sup> I will call upon the Lord, who is worthy to be praised: so shall I be saved from mine enemies.
 
 - so shall I be saved from mine enemies: The purpose of calling on the Lord is to be saved from your enemies.
 
 
-**[Psalms 18:6-9](/bible/psalms/18#v6)**  *[[2:43:05](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9785s)]*
+**[Psalms 18:6-9](/bible/psalms/18#v6)**  *[[2:43:11](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9791s)]*
 
 > <sup>[6](/bible/psalms/18#v6)</sup> In my distress I called upon the Lord, and cried unto my God: he heard my voice out of his temple, and my cry came before him, even into his ears.
 
@@ -684,14 +684,14 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 - He bowed the heavens also, and came down: This didn't happen during the time of David. This is going to happen in these last days.
 
 
-**[Psalms 18:17](/bible/psalms/18#v17)**  *[[2:46:35](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=9995s)]*
+**[Psalms 18:17](/bible/psalms/18#v17)**  *[[2:46:45](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=10005s)]*
 
 > <sup>[17](/bible/psalms/18#v17)</sup> He delivered me from my strong enemy, and from them which hated me: for they were too strong for me.
 
 - He delivered me from my strong enemy: That's why we got to be delivered from the enemy. Our enemy is too strong for us. He'll create a disease and kill us all. Germ warfare, you can't fight that thing.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:47:43](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=10063s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:47:47](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=10067s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -708,7 +708,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
     I saw upon the mount Sion: that's Israelites right there.
 
 
-**[Jeremiah 30:7-17](/bible/jeremiah/30#v7)**  *[[2:51:19](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=10279s)]*
+**[Jeremiah 30:7-17](/bible/jeremiah/30#v7)**  *[[2:51:35](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=10295s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -778,7 +778,7 @@ Reading from Incredulity  *[[1:06:20](https://www.youtube.com/watch?v=uEJR7DwL6u
 
 ## In Closing
 
-*[[3:02:59](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=10979s)]* Let's get the Lord a hand for that. All praises to the Lord. All praises to the Lord. That's it, we out of here. Shalom.
+*[[3:03:06](https://www.youtube.com/watch?v=uEJR7DwL6uQ&t=10986s)]* Let's get the Lord a hand for that. All praises to the Lord. All praises to the Lord. That's it, we out of here. Shalom.
 
 ---
 

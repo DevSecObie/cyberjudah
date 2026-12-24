@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 
 ## Introduction
 
-*[[9:18](https://www.youtube.com/watch?v=Zk9FA121PN4&t=558s)]* Shalom, shalom, shalom Israel. Shalom brothers and sisters online. It's always good to be with you all to bring the word out. The name of this class is why can we support each other.
+*[[9:51](https://www.youtube.com/watch?v=Zk9FA121PN4&t=591s)]* Shalom, shalom, shalom Israel. Shalom brothers and sisters online. It's always good to be with you all to bring the word out. The name of this class is why can we support each other.
 
 ## Scriptures Opened
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - If you call yourself, you said I was sent to teach the gospel, but I thought you were sent to teach the gospel, not go against the men that's doing the same thing you were sent to do. You want to fight them, you want to stab them, you want to kill them. That make no sense to me, because the last time I look, if all of us pushing the same thing, we should be able to get a little faster. But you, instead of doing the work they sent you to do, you decide to hate your brother.
 
 
-**[Romans 8:28](/bible/romans/8#v28)**  *[[12:35](https://www.youtube.com/watch?v=Zk9FA121PN4&t=755s)]*
+**[Romans 8:28](/bible/romans/8#v28)**  *[[13:13](https://www.youtube.com/watch?v=Zk9FA121PN4&t=793s)]*
 
 > <sup>[28](/bible/romans/8#v28)</sup> And we know that all things work together for good to them that love God, to them who are the called according to his purpose.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - to them who are the called according to his purpose: According to God purpose. There is a purpose. Some brothers don't understand that call. What is the purpose of you been born? There's a purpose behind your life. There's a purpose. Some of us, we know the purpose, but in the midst of walking we miss the purpose. We forget the purpose. We forgot the mission. We forgot the first love. There is a purpose. It's according to his purpose.
 
 
-**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[14:13](https://www.youtube.com/watch?v=Zk9FA121PN4&t=853s)]*
+**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[15:09](https://www.youtube.com/watch?v=Zk9FA121PN4&t=909s)]*
 
 > <sup>[13](/bible/jeremiah/22#v13)</sup> Woe unto him that buildeth his house by unrighteousness, and his chambers by wrong; that useth his neighbour’s service without wages, and giveth him not for his work;
 
@@ -58,9 +58,9 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
     That's the precept for the scripture. When does that happen? That happened in slavery.
 
 
-*[[18:13](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1093s)]* **Why can't we support each other** — Why can't we support each other? Why can we speak highly of each other? We just finished watching, we watched that one last month, Oppenheimer. And I was talking to Bishop about that movie. In the movie, I did not know Einstein was alive during that time. But the point is, in the movie Esau trying to make Einstein look greater than he was. That's the point. Why is that Esau always found a way to uplift his people? We disrespect our leaders whenever we feel like it. What is wrong with us? We the only one who do stuff like that. Esau always found a way to uplift his people, but us, we always do the opposite. You know what we always do? We always find a way to destroy each other. We find a way to put each other down. Why is that? Me plus myself plus I equal. That's what that equal to.
+*[[18:20](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1100s)]* **Why can't we support each other** — Why can't we support each other? Why can we speak highly of each other? We just finished watching, we watched that one last month, Oppenheimer. And I was talking to Bishop about that movie. In the movie, I did not know Einstein was alive during that time. But the point is, in the movie Esau trying to make Einstein look greater than he was. That's the point. Why is that Esau always found a way to uplift his people? We disrespect our leaders whenever we feel like it. What is wrong with us? We the only one who do stuff like that. Esau always found a way to uplift his people, but us, we always do the opposite. You know what we always do? We always find a way to destroy each other. We find a way to put each other down. Why is that? Me plus myself plus I equal. That's what that equal to.
 
-**[Esther 4:11-14](/bible/esther/4#v11)**  *[[20:41](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1241s)]*
+**[Esther 4:11-14](/bible/esther/4#v11)**  *[[22:56](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1376s)]*
 
 - Esther was an Israelite. Esther was actually hand-picked to be the next queen, right? But when they married her to the king, something happened where, what is that guy name, Haman. By the way, Haman was Amalek. So Haman conspired to destroy the Israelite. So Mordecai was Esther uncle; she was his niece. So Mordecai want Esther to use her power to help the Israelite stay alive.
 
@@ -87,9 +87,9 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - then shall there enlargement and deliverance arise to the Jews from another place: Every one of us here can be replaced. So don't let that get into your head, that without me this is not going to get done. Listen, I've been in IUIC a long time. I see people get that mindset: I'm gonna see what your gonna do now. I'm out. As a matter of fact, I'm glad you go. None of us is important. You're not important. You just important to you. By the grace of Most High God, IUIC will always move forward.
 
 
-*[[29:07](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1747s)]* The last time I teach I give you the same secret. I know some of you mad right now: why he talk like that? Why we untouchable? You know why? Because we keep the law of God.
+*[[29:51](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1791s)]* The last time I teach I give you the same secret. I know some of you mad right now: why he talk like that? Why we untouchable? You know why? Because we keep the law of God.
 
-**[Joshua 1:8-9](/bible/joshua/1#v8)**  *[[30:01](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1801s)]*
+**[Joshua 1:8-9](/bible/joshua/1#v8)**  *[[30:20](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1820s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - for the Lord thy God is with thee: The Lord God is with us. God is our defense. God is a protector. We're not afraid of you. You're no different than the Pharisees, than the Sadducees. You're the same spirit who hate Christ for no reason. There is no way you're going to be that successful, you're not gonna have no haters. It's impossible. Listen, it comes with the territory, brother. We know that. It's okay.
 
 
-**[Esther 4:14](/bible/esther/4#v14)**  *[[33:16](https://www.youtube.com/watch?v=Zk9FA121PN4&t=1996s)]*
+**[Esther 4:14](/bible/esther/4#v14)**  *[[33:22](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2002s)]*
 
 > <sup>[14](/bible/esther/4#v14)</sup> For if thou altogether holdest thy peace at this time, then shall there enlargement and deliverance arise to the Jews from another place; but thou and thy father’s house shall be destroyed: and who knoweth whether thou art come to the kingdom for such a time as this?
 
@@ -121,14 +121,14 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - So right now, at this time, Most High God use Esther, because Most High know we're gonna need that help. Why can we support each other? What is wrong with us?
 
 
-**[Hebrews 11:25](/bible/hebrews/11#v25)**  *[[34:07](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2047s)]*
+**[Hebrews 11:25](/bible/hebrews/11#v25)**  *[[35:25](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2125s)]*
 
 > <sup>[25](/bible/hebrews/11#v25)</sup> Choosing rather to suffer affliction with the people of God, than to enjoy the pleasures of sin for a season;
 
 - Choosing rather to suffer affliction with the people of God: The precept for this verse is Acts 7. Let's go to Acts 7, explain it more in detail.
 
 
-**[Acts 7:21-27](/bible/acts/7#v21)**  *[[35:22](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2122s)]*
+**[Acts 7:21-27](/bible/acts/7#v21)**  *[[36:02](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2162s)]*
 
 > <sup>[21](/bible/acts/7#v21)</sup> And when he was cast out, Pharaoh’s daughter took him up, and nourished him for her own son.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - who made thee a ruler and a judge over us: He said, who make you a judge over us? Leave us alone.
 
 
-**[Acts 7:52-58](/bible/acts/7#v52)**  *[[45:32](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2732s)]*
+**[Acts 7:52-58](/bible/acts/7#v52)**  *[[46:52](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2812s)]*
 
 > <sup>[52](/bible/acts/7#v52)</sup> Which of the prophets have not your fathers persecuted? and they have slain them which shewed before of the coming of the Just One; of whom ye have been now the betrayers and murderers:
 
@@ -190,14 +190,14 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - So in their mind, guess what, those who kill Stephen, they're thinking they were doing God work. Don't we have the same thing today? Their mindset, they're thinking they're doing God work. God is not with them.
 
 
-*[[49:13](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2953s)]* So you actually think the prophet come back? You can have sex with 14 years old? Come on, brother, stop. You actually believe that? Satan is working with them. You're supposed to be a prophet of God? I don't think so. You're definitely not within the same Bible I'm reading.
+*[[49:39](https://www.youtube.com/watch?v=Zk9FA121PN4&t=2979s)]* So you actually think the prophet come back? You can have sex with 14 years old? Come on, brother, stop. You actually believe that? Satan is working with them. You're supposed to be a prophet of God? I don't think so. You're definitely not within the same Bible I'm reading.
 
 **[Ezekiel 3:4](/bible/ezekiel/3#v4)**  *[[50:52](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3052s)]*
 
 > <sup>[4](/bible/ezekiel/3#v4)</sup> And he said unto me, Son of man, go, get thee unto the house of Israel, and speak with my words unto them.
 
 
-**[Acts 7:59-60](/bible/acts/7#v59)**  *[[51:41](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3101s)]*
+**[Acts 7:59-60](/bible/acts/7#v59)**  *[[52:14](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3134s)]*
 
 > <sup>[59](/bible/acts/7#v59)</sup> And they stoned Stephen, calling upon God, and saying, Lord Jesus, receive my spirit.
 >
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - Christ said, can you drink the cup that I'm drinking? If you're sitting right here right now, what you're saying is yes, I can drink that cup. That's what you're saying. I want you guys to understand something: the kingdom not gonna give it to you just like that. There is a price for the kingdom, brothers. Stephen pay with his life, because he was dealing with knuckles. I know some of you thinking, the white man, the white man. Nope. When I'm opening my car door, I don't look for the white man. I look for knuckles. I'm telling you, those are the same knuckles you got to look out for.
 
 
-**[Acts 8:1-4](/bible/acts/8#v1)**  *[[55:24](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3324s)]*
+**[Acts 8:1-4](/bible/acts/8#v1)**  *[[55:26](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3326s)]*
 
 > <sup>[1](/bible/acts/8#v1)</sup> And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles.
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - Therefore they that were scattered abroad went every where preaching the word: Guess what happened when Saul was doing that? They was in hiding. Saul was putting them in prison and killing them. Those believers, they know something back then some of us don't know today: men only can kill the flesh. They understand the mission. They understand their vision. They know what they were sent for. That's why they continue pushing the way forward. They do not let a little prosecution stop them.
 
 
-**[Acts 9:1-3](/bible/acts/9#v1)**  *[[1:01:04](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3664s)]*
+**[Acts 9:1-3](/bible/acts/9#v1)**  *[[1:01:06](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3666s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 
@@ -246,9 +246,9 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - And as he journeyed, he came near Damascus: Even those Israelite camps, those other camps, they still can repent. That's what I'm trying to show you. They are still our brothers. Remember the scripture talk about when you see your enemy fall, do not rejoice. They still can repent. Remember earlier I was talking about coincidence: the way they are today, they are there for a reason.
 
 
-*[[1:03:18](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3798s)]* Saul, later on his name changed to Paul. He repented and he become one of the, he put more work than the apostles. Because when you look at the history of Paul, Paul tried to make up for what he did, and Paul push hard. When you look at the New Testament, Paul put a lot of work. Some of us, we just sit there. Brother, there's always work to be done in Israel. You're not coming here to be a professional student. Take it out there and wake up your people. That's what you sign for.
+*[[1:03:55](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3835s)]* Saul, later on his name changed to Paul. He repented and he become one of the, he put more work than the apostles. Because when you look at the history of Paul, Paul tried to make up for what he did, and Paul push hard. When you look at the New Testament, Paul put a lot of work. Some of us, we just sit there. Brother, there's always work to be done in Israel. You're not coming here to be a professional student. Take it out there and wake up your people. That's what you sign for.
 
-**[Philippians 3:4-8](/bible/philippians/3#v4)**  *[[1:05:39](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3939s)]*
+**[Philippians 3:4-8](/bible/philippians/3#v4)**  *[[1:06:29](https://www.youtube.com/watch?v=Zk9FA121PN4&t=3989s)]*
 
 > <sup>[4](/bible/philippians/3#v4)</sup> Though I might also have confidence in the flesh. If any other man thinketh that he hath whereof he might trust in the flesh, I more:
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - and do count them but dung, that I may win Christ: Paul pay a heavy price, brothers. He said I give up everything so I can win Christ. Remember the scripture: Christ said do not lay down your treasure on earth. Paul understand that.
 
 
-**[James 5:1-3](/bible/james/5#v1)**  *[[1:16:23](https://www.youtube.com/watch?v=Zk9FA121PN4&t=4583s)]*
+**[James 5:1-3](/bible/james/5#v1)**  *[[1:16:30](https://www.youtube.com/watch?v=Zk9FA121PN4&t=4590s)]*
 
 > <sup>[1](/bible/james/5#v1)</sup> Go to now, ye rich men, weep and howl for your miseries that shall come upon you.
 >
@@ -292,9 +292,9 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - Ye have heaped treasure together for the last days: The reason I read this: some brothers and sisters have it better than the rest of us. But what is the purpose Most High give you more, if you don't use it for the betterment of the kingdom of God? Some of you refuse to support. Remember this: money is a defense. Everything we do in this truth, yes, money involved. When you look at Paul: Paul said I give everything. Paul had to eat. He had to travel. He got to wear clothes, right? Where this thing was coming from? He was coming from brothers and sisters who support the truth.
 
 
-*[[1:19:19](https://www.youtube.com/watch?v=Zk9FA121PN4&t=4759s)]* **A map of Paul's journeys** — You look at the map. But my point is this: that's a lot of traveling. And Paul was not traveling by plane, brothers. Some of this traveling was days, month, and boat. That's what I'm showing you. And when you read the book of what Paul written, Paul mentioned a lot of names. When you look at the church of Corinth, there was a bunch of knuckles there. They don't want to support Paul in nothing, and Paul have to curse them out. But what I'm showing you, that this support have to come somewhere.
+*[[1:19:21](https://www.youtube.com/watch?v=Zk9FA121PN4&t=4761s)]* **A map of Paul's journeys** — You look at the map. But my point is this: that's a lot of traveling. And Paul was not traveling by plane, brothers. Some of this traveling was days, month, and boat. That's what I'm showing you. And when you read the book of what Paul written, Paul mentioned a lot of names. When you look at the church of Corinth, there was a bunch of knuckles there. They don't want to support Paul in nothing, and Paul have to curse them out. But what I'm showing you, that this support have to come somewhere.
 
-**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[1:23:36](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5016s)]*
+**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[1:24:29](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5069s)]*
 
 > <sup>[1](/bible/1-corinthians/8#v1)</sup> Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth.
 
@@ -305,7 +305,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - And if any man think that he knoweth any thing, he knoweth nothing yet as he ought to know: Let me tell you, I see knowledge puffed up in Israel. No matter what knowledge, no matter what understanding Most High God bless you with, is for the betterment of the body, to better Israel. It's to better the body. He can take it away if you're not doing what you're supposed to do with it. He can take it away, and he will. I'm telling you right now, don't be puffed up, because some of you, I see some puffed up brothers in Israel. Whatever you have, you have it because Most High God bless you with it. There's a reason he bless you with it.
 
 
-**[1 Corinthians 13:1-2](/bible/1-corinthians/13#v1)**  *[[1:25:26](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5126s)]*
+**[1 Corinthians 13:1-2](/bible/1-corinthians/13#v1)**  *[[1:26:38](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5198s)]*
 
 > <sup>[1](/bible/1-corinthians/13#v1)</sup> Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal.
 
@@ -324,14 +324,14 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - and have not charity, I am nothing: You're missing something. You don't have no charity. You know what he's going to? The love of the brotherhood. That's what charity means: the love of the brotherhood. You can do all this thing, but you hate your brother, you hate your sister in your heart, your wisdom doesn't mean a damn thing. It doesn't mean nothing.
 
 
-**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[1:28:15](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5295s)]*
+**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[1:28:54](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5334s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
 - Thou shalt not hate thy brother in thine heart: That spirit of hate is very, very heavy in Israel right now. And I'm going to tell you something: that spirit can sneak on you where you actually believe you didn't do nothing wrong. The spirit of hate, it's like murder. Because that spirit of hate can lead to murder. If you hate your brother, it's basically murder. I'm talking to this camp. I know some of you say, well, I never killed anybody. Well, brother, guess what: if you hate your brother, it's the same thing with murder.
 
 
-**[1 Corinthians 13:2-3](/bible/1-corinthians/13#v2)**  *[[1:30:21](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5421s)]*
+**[1 Corinthians 13:2-3](/bible/1-corinthians/13#v2)**  *[[1:30:43](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5443s)]*
 
 > <sup>[2](/bible/1-corinthians/13#v2)</sup> And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing.
 
@@ -344,14 +344,14 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - and though I give my body to be burned, and have not charity, it profiteth me nothing: You know what's so heavy about that? Today we got something called, I call them attention junkies. They'll do anything for attention, for a 15-minute attention. We got some Israelite camp out here just like that, dying for attention. Look at me, me, me, me. So what that verse is saying: there is no love behind it.
 
 
-**[Philippians 1:15-16](/bible/philippians/1#v15)**  *[[1:36:13](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5773s)]*
+**[Philippians 1:15-16](/bible/philippians/1#v15)**  *[[1:38:34](https://www.youtube.com/watch?v=Zk9FA121PN4&t=5914s)]*
 
 > <sup>[15](/bible/philippians/1#v15)</sup> Some indeed preach Christ even of envy and strife; and some also of good will:
 >
 > <sup>[16](/bible/philippians/1#v16)</sup> The one preach Christ of contention, not sincerely, supposing to add affliction to my bonds:
 
 
-**[Sirach 12:1-2](/bible/sirach/12#v1)**  *[[1:40:03](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6003s)]*
+**[Sirach 12:1-2](/bible/sirach/12#v1)**  *[[1:40:27](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6027s)]*
 
 > <sup>[1](/bible/sirach/12#v1)</sup> When thou wilt do good, know to whom thou doest it; so shalt thou be thanked for thy benefits.
 
@@ -362,28 +362,28 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - Do good to the godly man: I read that because I know what some of our sisters thinking right now: oh, I'm gonna try to feed the homeless. The scripture said when you do good, know who you do good to. You see a homeless in the street, he's hungry, he's weak, you give him food, he become strong and kill your black behind. Don't be stupid. Hey, I didn't make it up.
 
 
-**[Psalms 37:25](/bible/psalms/37#v25)**  *[[1:41:58](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6118s)]*
+**[Psalms 37:25](/bible/psalms/37#v25)**  *[[1:42:03](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6123s)]*
 
 > <sup>[25](/bible/psalms/37#v25)</sup> I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread.
 
 - yet have I not seen the righteous forsaken: The righteous, that's a godly man. Do good to the righteous. That's the godly man. That's what he's saying. We only supposed to help those who keep Most High God laws, right? That's what they're saying.
 
 
-**[Sirach 12:2](/bible/sirach/12#v2)**  *[[1:42:56](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6176s)]*
+**[Sirach 12:2](/bible/sirach/12#v2)**  *[[1:42:50](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6170s)]*
 
 > <sup>[2](/bible/sirach/12#v2)</sup> Do good to the godly man, and thou shalt find a recompence; and if not from him, yet from the most High.
 
 - and if not from him, yet from the most High: In other words, don't do something for me because you expect me to pay you back. I might not be able to pay you back. This is what Christ was talking about in Matthew.
 
 
-**[Matthew 25:40](/bible/matthew/25#v40)**  *[[1:42:56](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6176s)]*
+**[Matthew 25:40](/bible/matthew/25#v40)**  *[[1:44:52](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6292s)]*
 
 > <sup>[40](/bible/matthew/25#v40)</sup> And the King shall answer and say unto them, Verily I say unto you, Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.
 
 - Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me: When you was do it to the believers, you actually do it for me, because that brother, that sister, they was doing it in sincerity. They was not doing it because they want to get paid back. Christ said when you are doing it, you have done it to me. When a brother or sister in need of food, Christ said when you've done it, you doing it to me.
 
 
-**[Sirach 12:2-3](/bible/sirach/12#v2)**  *[[1:45:43](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6343s)]*
+**[Sirach 12:2-3](/bible/sirach/12#v2)**  *[[1:46:15](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6375s)]*
 
 > <sup>[2](/bible/sirach/12#v2)</sup> Do good to the godly man, and thou shalt find a recompence; and if not from him, yet from the most High.
 
@@ -398,7 +398,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - nor to him that giveth no alms: This is why they're not supporting the truth. They have it, but they're not supporting. But this is the same brother, this is the same sister who buy Creflo Dollar his 65 million dollar private jet.
 
 
-**[Tobit 2:1-2](/bible/tobit/2#v1)**  *[[1:49:20](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6560s)]*
+**[Tobit 2:1-2](/bible/tobit/2#v1)**  *[[1:50:26](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6626s)]*
 
 > <sup>[1](/bible/tobit/2#v1)</sup> Now when I was come home again, and my wife Anna was restored unto me, with my son Tobias, in the feast of Pentecost, which is the holy feast of the seven weeks, there was a good dinner prepared me, in the which I sat down to eat.
 
@@ -411,7 +411,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - Go and bring what poor man soever thou shalt find out of our brethren, who is mindful of the Lord: He's talking about the godly man. It's mindful of the Lord. In other words, men who was keeping God laws, right? That's what he's saying. So Psalm 27 said the same thing. Matthew said the same thing. They are godly men. Do good to the godly men.
 
 
-**[Acts 4:34-35](/bible/acts/4#v34)**  *[[1:52:30](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6750s)]*
+**[Acts 4:34-35](/bible/acts/4#v34)**  *[[1:52:56](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6776s)]*
 
 > <sup>[34](/bible/acts/4#v34)</sup> Neither was there any among them that lacked: for as many as were possessors of lands or houses sold them, and brought the prices of the things that were sold,
 
@@ -422,7 +422,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - and distribution was made unto every man according as he had need: For example, some of you might have four kids. If I have one, I'm not gonna need the same thing you need. You're going to need more food than me. That's what he's talking about. Everybody's not going to have the same needs. The apostles, when they give them that money, they didn't buy a brand new chariot. Every school, we have what you call a food pantry. We give according to your needs. Some of you still don't want to give four quarters. That's a sad thing.
 
 
-**[Psalms 37:25](/bible/psalms/37#v25)**  *[[1:54:56](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6896s)]*
+**[Psalms 37:25](/bible/psalms/37#v25)**  *[[1:55:56](https://www.youtube.com/watch?v=Zk9FA121PN4&t=6956s)]*
 
 > <sup>[25](/bible/psalms/37#v25)</sup> I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread.
 
@@ -431,7 +431,7 @@ tags: ["IUIC in the ClassRoom", "love", "purpose"]
 - yet have I not seen the righteous forsaken: Why? Because the elders always prepare. We're telling you guys to prepare. Why? Because you're not going to see the righteous go hungry. And some of you, you're very prideful. We got the food. Some of you refuse to ask for it because you're very prideful, because you're still a knuckle. It's time to let that knuckle spirit go. You're in Israel right now. We are supposed to be families. You know what that's called, right? It's called unity. Four quarters, you think four quarters is nothing. Now imagine a hundred people give four quarters, a thousand people give four quarters. We can help a lot of people with that.
 
 
-**[Proverbs 27:23](/bible/proverbs/27#v23)**  *[[1:56:49](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7009s)]*
+**[Proverbs 27:23](/bible/proverbs/27#v23)**  *[[1:58:01](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7081s)]*
 
 > <sup>[23](/bible/proverbs/27#v23)</sup> Be thou diligent to know the state of thy flocks, and look well to thy herds.
 
@@ -455,28 +455,28 @@ Reading from Diligent, a definition on screen  *[[2:00:38](https://www.youtube.c
 </div>
 
 
-**[Proverbs 27:23](/bible/proverbs/27#v23)**  *[[2:01:37](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7297s)]*
+**[Proverbs 27:23](/bible/proverbs/27#v23)**  *[[2:00:57](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7257s)]*
 
 > <sup>[23](/bible/proverbs/27#v23)</sup> Be thou diligent to know the state of thy flocks, and look well to thy herds.
 
 - Be thou diligent to know the state of thy flocks: I'm going to give you an example. Let's say you have a little cage full of chicken. So the chicken is the flock. You put water there. You know the state of your chicken. You're attentive to it. That's what that scripture is talking about. You're not gonna know what's going on if you do not talk. You don't know, you cannot be a leader. You're supposed to know. There is no such thing, I don't know. You got to be attentive, tireless, untiring. And listen, I'll be honest with you, it's not easy. But that's what you signed for. That's a must.
 
 
-**[Sirach 7:21-22](/bible/sirach/7#v21)**  *[[2:04:32](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7472s)]*
+**[Sirach 7:21-22](/bible/sirach/7#v21)**  *[[2:04:47](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7487s)]*
 
 > <sup>[21](/bible/sirach/7#v21)</sup> Let thy soul love a good servant, and defraud him not of liberty.
 >
 > <sup>[22](/bible/sirach/7#v22)</sup> Hast thou cattle? have an eye to them: and if they be for thy profit, keep them with thee.
 
 
-**[1 Corinthians 13:4](/bible/1-corinthians/13#v4)**  *[[2:05:33](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7533s)]*
+**[1 Corinthians 13:4](/bible/1-corinthians/13#v4)**  *[[2:06:54](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7614s)]*
 
 > <sup>[4](/bible/1-corinthians/13#v4)</sup> Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,
 
 - Charity suffereth long, and is kind: Love suffer long. Love is kind. Love envy not. Love vaunted not itself. It's not puffed up.
 
 
-**[Romans 15:1-2](/bible/romans/15#v1)**  *[[2:06:24](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7584s)]*
+**[Romans 15:1-2](/bible/romans/15#v1)**  *[[2:07:21](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7641s)]*
 
 > <sup>[1](/bible/romans/15#v1)</sup> We then that are strong ought to bear the infirmities of the weak, and not to please ourselves.
 
@@ -489,14 +489,14 @@ Reading from Diligent, a definition on screen  *[[2:00:38](https://www.youtube.c
 - Let every one of us please his neighbour: Brothers, it's talking about charity.
 
 
-**[Matthew 5:3](/bible/matthew/5#v3)**  *[[2:08:41](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7721s)]*
+**[Matthew 5:3](/bible/matthew/5#v3)**  *[[2:09:07](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7747s)]*
 
 > <sup>[3](/bible/matthew/5#v3)</sup> Blessed are the poor in spirit: for theirs is the kingdom of heaven.
 
 - Blessed are the poor in spirit: That's us.
 
 
-**[1 Corinthians 13:5-9](/bible/1-corinthians/13#v5)**  *[[2:08:41](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7721s)]*
+**[1 Corinthians 13:5-9](/bible/1-corinthians/13#v5)**  *[[2:09:31](https://www.youtube.com/watch?v=Zk9FA121PN4&t=7771s)]*
 
 > <sup>[5](/bible/1-corinthians/13#v5)</sup> Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;
 
@@ -523,14 +523,14 @@ Reading from Diligent, a definition on screen  *[[2:00:38](https://www.youtube.c
 - For we know in part, and we prophesy in part: Brothers, whatever you know, you don't know everything. That's what he's saying. Whatever you think you know, you do not know what you think you know. In other words, we're not going to know everything until Christ come back.
 
 
-**[Sirach 17:30](/bible/sirach/17#v30)**  *[[2:14:41](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8081s)]*
+**[Sirach 17:30](/bible/sirach/17#v30)**  *[[2:15:11](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8111s)]*
 
 > <sup>[30](/bible/sirach/17#v30)</sup> For all things cannot be in men, because the son of man is not immortal.
 
 - For all things cannot be in men, because the son of man is not immortal: That's a heavy scripture right there. God is not going to reveal everything to us. Not right now, not until Christ come back. But whatever you have, hold on to it. But for right now all things cannot be. Why? Because you're not immortal. But when Christ come back, make sure you hold on to what you have right now. Whatever little bit you have now, do not let that go. Hold on to it.
 
 
-**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[2:17:10](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8230s)]*
+**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[2:17:14](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8234s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -545,14 +545,14 @@ Reading from Diligent, a definition on screen  *[[2:00:38](https://www.youtube.c
 - I never knew you: That's gonna be a sad day. These guys, they say Lord, Lord, and when the time come, Christ gonna say I never knew you, because you hate your brother, you hate your sister. I never knew you. Oh yeah, I was calling in purple. I never knew you. Trust me, brothers, you don't want this to be you.
 
 
-**[Zechariah 13:8](/bible/zechariah/13#v8)**  *[[2:19:00](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8340s)]*
+**[Zechariah 13:8](/bible/zechariah/13#v8)**  *[[2:19:04](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8344s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
 - two parts therein shall be cut off and die: Two Israel are gonna die, and we're talking millions. You don't want it to be you. Make sure you find yourself in the right side of history, brothers, sisters. You are in the right place.
 
 
-**[Philippians 2:2-3](/bible/philippians/2#v2)**  *[[2:20:04](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8404s)]*
+**[Philippians 2:2-3](/bible/philippians/2#v2)**  *[[2:20:13](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8413s)]*
 
 > <sup>[2](/bible/philippians/2#v2)</sup> Fulfil ye my joy, that ye be likeminded, having the same love, being of one accord, of one mind.
 
@@ -571,7 +571,7 @@ Reading from Diligent, a definition on screen  *[[2:00:38](https://www.youtube.c
 
 ## In Closing
 
-*[[2:28:31](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8911s)]* Never give up. Never give up. Never give up.
+*[[2:29:10](https://www.youtube.com/watch?v=Zk9FA121PN4&t=8950s)]* Never give up. Never give up. Never give up.
 
 ---
 

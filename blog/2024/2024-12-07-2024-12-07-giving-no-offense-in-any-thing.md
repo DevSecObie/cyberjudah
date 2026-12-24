@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 ## Introduction
 
-*[[7:06](https://www.youtube.com/watch?v=gQom0f42Qi0&t=426s)]* Shalom, shalom, shalom brothers. Shalom sisters. Happy Sabbath to you in here, happy Sabbath to you online. Been a while. It's good to be back. You know how I do: before I start my class I go a little news with you all, for some of you who don't watch the news, some of you who have no clue what's going on in the world. Some of you living your best lives: you have no idea what about to happen. We still got war going on all over the world, and some of you are clueless. This is nothing have to do with my class, but however my class also have a little bit to do with this. You're going to see where I'm going with this.
+*[[7:52](https://www.youtube.com/watch?v=gQom0f42Qi0&t=472s)]* Shalom, shalom, shalom brothers. Shalom sisters. Happy Sabbath to you in here, happy Sabbath to you online. Been a while. It's good to be back. You know how I do: before I start my class I go a little news with you all, for some of you who don't watch the news, some of you who have no clue what's going on in the world. Some of you living your best lives: you have no idea what about to happen. We still got war going on all over the world, and some of you are clueless. This is nothing have to do with my class, but however my class also have a little bit to do with this. You're going to see where I'm going with this.
 
 ## Scriptures Opened
 
-**[Matthew 24:4-6](/bible/matthew/24#v4)**  *[[9:13](https://www.youtube.com/watch?v=gQom0f42Qi0&t=553s)]*
+**[Matthew 24:4-6](/bible/matthew/24#v4)**  *[[9:19](https://www.youtube.com/watch?v=gQom0f42Qi0&t=559s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 <div class="reading">
 
-Reading from The Global Peace Index  *[[10:11](https://www.youtube.com/watch?v=gQom0f42Qi0&t=611s)]*
+Reading from The Global Peace Index  *[[10:31](https://www.youtube.com/watch?v=gQom0f42Qi0&t=631s)]*
 
 > Highest number of countries engaged in conflict since World War II.
 
@@ -55,17 +55,17 @@ Reading from The Global Peace Index  *[[10:11](https://www.youtube.com/watch?v=g
 </div>
 
 
-*[[11:55](https://www.youtube.com/watch?v=gQom0f42Qi0&t=715s)]* Some of these war I call them the Forgotten War, especially in the black nations. Some of these wars, the media do not cover them. If you notice, when you look at ABC, NBC, CBS, CNN, CNBC, Fox: all these I just mentioned, guess who they control by? Amalek. Every single media company you see: yes, the people call themselves Jewish, they are actually Amalek. But you call them Jews, that's blasphemy. Do not call them Jews, they Amalek. What you notice is, they always bring what? October 7. Every single one of them. For example, one might say, oh yeah, so far we got 42,000 Palestinian die over there, however you know that's because of October 7. That's what they do.
+*[[12:13](https://www.youtube.com/watch?v=gQom0f42Qi0&t=733s)]* Some of these war I call them the Forgotten War, especially in the black nations. Some of these wars, the media do not cover them. If you notice, when you look at ABC, NBC, CBS, CNN, CNBC, Fox: all these I just mentioned, guess who they control by? Amalek. Every single media company you see: yes, the people call themselves Jewish, they are actually Amalek. But you call them Jews, that's blasphemy. Do not call them Jews, they Amalek. What you notice is, they always bring what? October 7. Every single one of them. For example, one might say, oh yeah, so far we got 42,000 Palestinian die over there, however you know that's because of October 7. That's what they do.
 
 *[[14:08](https://www.youtube.com/watch?v=gQom0f42Qi0&t=848s)]* **In The News: A woman speaking on Gaza (not named): "Is it possible that after 42,000 people killed you cannot empathize with the Palestinians?"** — No, they cannot. What you guys understand is, white people have no conscience. Listen, these people is animals. They have no conscience. Some of us thinking they got conscience. They don't have no conscience. That's what you guys don't get. Some of our people still don't get it. White people was not created with a conscious.
 
-*[[15:57](https://www.youtube.com/watch?v=gQom0f42Qi0&t=957s)]* **In The News: The same woman: "...demonstrating the human rights..."** — Human right. That's what I was looking for. America was built on human right. America was built on democracy. America was built in Christianity. Hallelujah. That's what I was looking for: human right.
+*[[15:52](https://www.youtube.com/watch?v=gQom0f42Qi0&t=952s)]* **In The News: The same woman: "...demonstrating the human rights..."** — Human right. That's what I was looking for. America was built on human right. America was built on democracy. America was built in Christianity. Hallelujah. That's what I was looking for: human right.
 
-*[[15:57](https://www.youtube.com/watch?v=gQom0f42Qi0&t=957s)]* Put that picture of Gaza, because she said human right. This is human right right there. That's human right right there. The hypocrisy of America. You know why I'm glad this is happening? I'm happy as hell this is happening. I celebrate this is happening. What you guys going to realize is, America can never take this back. Amalek can never take this back. The whole world can never take this back. We talking about human right. America was built on human right, because America pushed this thing all over the world. America condemn, America overthrow government over so-called human right. America murder a million of people over so-called human right.
+*[[16:34](https://www.youtube.com/watch?v=gQom0f42Qi0&t=994s)]* Put that picture of Gaza, because she said human right. This is human right right there. That's human right right there. The hypocrisy of America. You know why I'm glad this is happening? I'm happy as hell this is happening. I celebrate this is happening. What you guys going to realize is, America can never take this back. Amalek can never take this back. The whole world can never take this back. We talking about human right. America was built on human right, because America pushed this thing all over the world. America condemn, America overthrow government over so-called human right. America murder a million of people over so-called human right.
 
 *[[18:15](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1095s)]* **In The News: A video on human rights in America: "As you see, modern slavery is happening in the United States."** — Human right. The hypocrisy of the white man, this place right here.
 
-**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[21:03](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1263s)]*
+**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[21:55](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1315s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 >
@@ -76,7 +76,7 @@ Reading from The Global Peace Index  *[[10:11](https://www.youtube.com/watch?v=g
 
 <div class="reading">
 
-Reading from Conflict in the Democratic Republic of Congo  *[[23:11](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1391s)]*
+Reading from Conflict in the Democratic Republic of Congo  *[[23:37](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1417s)]*
 
 > In the aftermath of flawed, violent national elections in the Democratic Republic of Congo (DRC) in December 2023, severe clashes between the military and insurgents, most prominently M23 and the Allied Democratic Forces (ADF), continue in eastern DRC.
 >
@@ -93,7 +93,7 @@ Reading from Conflict in the Democratic Republic of Congo  *[[23:11](https://www
 
 <div class="reading">
 
-Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1459s)]*
+Reading from What's going on in Haiti  *[[25:23](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1523s)]*
 
 > Famine: In 2024, famine condition struck Haiti, with 5,636 people suffering from starvation and 5.4 million civilians suffering from crisis levels of hunger or worse.
 >
@@ -104,14 +104,14 @@ Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v
 </div>
 
 
-**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[26:38](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1598s)]*
+**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[27:39](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1659s)]*
 
 > <sup>[3](/bible/1-thessalonians/5#v3)</sup> For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.
 
 
 *[[27:43](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1663s)]* **In The News: A report on the Lebanon-Israel ceasefire: "Everyone does feel like a final battle, a final showdown is going to be coming up in the future, and because of Lebanon's location and power, we can see already that Lebanon's going to have a big giant part of that final battle and be there for the final victory too."** — You hear what he said? There's going to be a final showdown. The devil himself know. Some of you sleeping, that's why I told some of you sleeping. He said we all know there's going to be a final showdown. Lebanon is going to play major part in the final battle. See, while you guys sleeping, Most High God is got all these nations together for the final battle. That's what you should be prayed for, for the final battle. They know there's a final battle. But one thing he mistaken: he said for the victory also. There's only going to be one victory, that's Christ. I'm telling you, Christ is going to be the only one. Christ is going to be the last man stand.
 
-**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[32:18](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1938s)]*
+**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[32:51](https://www.youtube.com/watch?v=gQom0f42Qi0&t=1971s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 
@@ -124,7 +124,7 @@ Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v
 - and with great power shall they come: Remember the Iranian, they are not Arab. They're Persians. You guys understand that? They're Persian, they're not Arab. Remember, that's why in verse 29 he said the Arabian, the Arab. Iran is going to join with them, but they are Persians. The Muslim: yes, they practice Muslim, but they are not Arab, they are Persians.
 
 
-*[[33:37](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2017s)]* Last week Bishop play video about Syria. You guys know what happened this week? Nobody have any idea what happened this week. They try to overthrow what's his name, Assad, the government. This happened this week. They already control the second biggest city in Syria right now, and none of you have a clue that's happening.
+*[[34:10](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2050s)]* Last week Bishop play video about Syria. You guys know what happened this week? Nobody have any idea what happened this week. They try to overthrow what's his name, Assad, the government. This happened this week. They already control the second biggest city in Syria right now, and none of you have a clue that's happening.
 
 **[Matthew 26:41](/bible/matthew/26#v41)**  *[[34:31](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2071s)]*
 
@@ -133,7 +133,7 @@ Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v
 - Watch and pray: You guys understand that's what it mean, right? Pray, but also pay attention what's going on. How you getting ready if you don't know what's going on? The scripture said to watch and pray. Brothers, watch and pray.
 
 
-*[[35:39](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2139s)]* Almost a month since election, the black women still lost the damn mind. Our people is crazy. Why? I cannot have no abortion, I cannot kill my babies. You can't make this stuff up, bro. Now let's jump right to it: the title of the class, Giving No Offense In Any Thing.
+*[[36:00](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2160s)]* Almost a month since election, the black women still lost the damn mind. Our people is crazy. Why? I cannot have no abortion, I cannot kill my babies. You can't make this stuff up, bro. Now let's jump right to it: the title of the class, Giving No Offense In Any Thing.
 
 **[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[37:11](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2231s)]*
 
@@ -154,7 +154,7 @@ Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v
 
 *[[38:43](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2323s)]* Let me tell you something. As you guys know, Bishop, myself and the captains, we spent a whole month outside of America, bring the gospel forth to our people. We faced a lot of backlash. We face a little persecution; I'm not going to say big persecution, little persecution. What you got to realize: some of our people, they're going to die. There's nothing you or me can do to save them. There is no magic scripture to help them. It's not only in America that our people is buck up against the truth. No matter where you go, no matter what country you travel to, you will face the same thing you face here in America. That's how you know those are our people. What you going to found out is, when you travel, the Catholic Church have a big, big, major influence on our people when you go to those places.
 
-**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[40:55](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2455s)]*
+**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[41:21](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2481s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 
@@ -173,9 +173,9 @@ Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v
 
 *[[48:34](https://www.youtube.com/watch?v=gQom0f42Qi0&t=2914s)]* **In The News: A short video on the Catholic Church: "It wasn't until the invention of the printing press and the mass availability of books that people learned how to read and could make their own minds up about the Bible. People that control the flow of information control public consciousness too."** — He said it's not until people know how to read the Bible, now they start making their own mind about the Bible. The Catholic Church have so much power over the world. People that control the flow of information: put that sign back about Amalek. Those are the people that control the flow of information.
 
-*[[50:59](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3059s)]* You know what that guy saying? Whatever you thinking right now is not your own thought. You didn't come up with that. When your wife says something stupid to you, is not her own thought. You know the sister that say, I want a charming prince come with a white horse, scoop me up? I don't remember the last time I see a damn white horse. You know where she got it from? She get it from these people. It's not her who come up with that. She bring that devil inside your house. Same thing with you: when you do something stupid, we correct you, you said you hate me. It's not you talking. You take it from these people, because these people been training you all your lives to hate the black man that sit next to you. They've been teaching you all your life to hate your wife, to hate your children, hate your husband, hate you.
+*[[50:50](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3050s)]* You know what that guy saying? Whatever you thinking right now is not your own thought. You didn't come up with that. When your wife says something stupid to you, is not her own thought. You know the sister that say, I want a charming prince come with a white horse, scoop me up? I don't remember the last time I see a damn white horse. You know where she got it from? She get it from these people. It's not her who come up with that. She bring that devil inside your house. Same thing with you: when you do something stupid, we correct you, you said you hate me. It's not you talking. You take it from these people, because these people been training you all your lives to hate the black man that sit next to you. They've been teaching you all your life to hate your wife, to hate your children, hate your husband, hate you.
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[53:10](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3190s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[53:14](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3194s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -186,14 +186,14 @@ Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v
 - making wise the simple: Before you come to the law of God, you was the most stupid person in the world. We know you are stupid because you were standing out there voting. Every Sunday you go to church, jump up and down; on Monday you go start sleeping with all the woman again, you go start sleeping with all the men again. You can buy the most expensive perfume in the world, shower the pig, and put a suit in the pig. The pig smell good. Guess where the pig is going to go back to. Some of us, we was like that pig. I mean no disrespect.
 
 
-**[Isaiah 61:2](/bible/isaiah/61#v2)**  *[[56:27](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3387s)]*
+**[Isaiah 61:2](/bible/isaiah/61#v2)**  *[[56:39](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3399s)]*
 
 > <sup>[2](/bible/isaiah/61#v2)</sup> To proclaim the acceptable year of the Lord, and the day of vengeance of our God; to comfort all that mourn;
 
 - to comfort all that mourn: What is the word mourn mean? Crying. Guess what, brothers: the word of God is what comfort us. Is through the word of God we got our comfort.
 
 
-**[1 Corinthians 4:9-14](/bible/1-corinthians/4#v9)**  *[[57:40](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3460s)]*
+**[1 Corinthians 4:9-14](/bible/1-corinthians/4#v9)**  *[[57:56](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3476s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 
@@ -216,26 +216,26 @@ Reading from What's going on in Haiti  *[[24:19](https://www.youtube.com/watch?v
 - I write not these things to shame you, but as my beloved sons I warn you: Paul said, I did not write this thing to shame your prophets, your apostle, but to warn you. Guess what, brothers: every time you open Bible, you're teaching, what are you doing? You warning the people. That's our job as leaders. We warning the people, we telling the people what's about to happen, because our people clueless what's about to happen. All of you here should have an idea, because some of you been here one year, two years, 3 years, 10 years. You should know what's about to happen, and you should know that's not a joke. When you travel, expect the unexpected. Every time you step your foot out of that door, you teaching or you travel, expect the unexpected. Prepare not only your mind, prepare your wife mind and prepare your kids mind. There's a chance daddy might not come back. Might be the last time. Expect the unexpected. That's actually what the class is about today, for you prophets that's teaching, that's traveling: expect the unexpected.
 
 
-**[Romans 8:36](/bible/romans/8#v36)**  *[[1:02:13](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3733s)]*
+**[Romans 8:36](/bible/romans/8#v36)**  *[[1:02:36](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3756s)]*
 
 > <sup>[36](/bible/romans/8#v36)</sup> As it is written, For thy sake we are killed all the day long; we are accounted as sheep for the slaughter.
 
 
-**[Hebrews 10:33](/bible/hebrews/10#v33)**  *[[1:02:13](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3733s)]*
+**[Hebrews 10:33](/bible/hebrews/10#v33)**  *[[1:03:02](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3782s)]*
 
 > <sup>[33](/bible/hebrews/10#v33)</sup> Partly, whilst ye were made a gazingstock both by reproaches and afflictions; and partly, whilst ye became companions of them that were so used.
 
 
 <div class="reading">
 
-Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3733s)]*
+Reading from Definition: gazing stock  *[[1:03:26](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3806s)]*
 
 > A gazing stock is a person or thing that is looked at by many people, often with curiosity or contempt.
 
 </div>
 
 
-**[1 Corinthians 1:18-21](/bible/1-corinthians/1#v18)**  *[[1:03:35](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3815s)]*
+**[1 Corinthians 1:18-21](/bible/1-corinthians/1#v18)**  *[[1:04:03](https://www.youtube.com/watch?v=gQom0f42Qi0&t=3843s)]*
 
 > <sup>[18](/bible/1-corinthians/1#v18)</sup> For the preaching of the cross is to them that perish foolishness; but unto us which are saved it is the power of God.
 
@@ -254,14 +254,14 @@ Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch
 > <sup>[21](/bible/1-corinthians/1#v21)</sup> For after that in the wisdom of God the world by wisdom knew not God, it pleased God by the foolishness of preaching to save them that believe.
 
 
-**[2 Corinthians 13:8](/bible/2-corinthians/13#v8)**  *[[1:08:52](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4132s)]*
+**[2 Corinthians 13:8](/bible/2-corinthians/13#v8)**  *[[1:09:42](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4182s)]*
 
 > <sup>[8](/bible/2-corinthians/13#v8)</sup> For we can do nothing against the truth, but for the truth.
 
 - For we can do nothing against the truth, but for the truth: Listen, some of you, the devil might jump on you tomorrow, and you end up, you said, I don't be in this truth no more, I'm out. You cannot do nothing against this truth. Whatever it is you think you're doing. Because now you got Israelite on YouTube talking about Paul letters is not right, is not canon. They don't know who wrote it. All type of foolishness. Those same Israelite brothers, eventually guess what they're going to say: we don't have to keep the law no more. I hope you guys see where this leading to. We not under the New Covenant? Even when they say we're not under the New Covenant: well, where's y'all sacrifices? Because half of them should be dead for the things they're doing. So where's the animals? Where's the sacrifices? They're not doing it. Brothers, so don't be moved. Don't be swayed. Stand the truth.
 
 
-**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[1:11:51](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4311s)]*
+**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[1:12:17](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4337s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -274,7 +274,7 @@ Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch
 - whose end shall be according to their works: Brothers, you are in the right place. I hope you guys know that. That's why I always tell you, no matter what happened, it's going to get hard. Don't make no mistake about it. This is not going to be a walk in the park. Do not put your mind the way it's going right now is going to stay like that. It's not going to be like that. The kingdom, you have to fight for it. It's not going to be easy. But guess what: when you look at a fight, the person who don't give up the fight, that's the person usually win the fight. Keep swinging. How did Paul say it? Paul call it the race. Keep running until you reach the finish line. This race is not for the swift. You don't have to be the fastest, but you must finish that race.
 
 
-**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[1:13:54](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4434s)]*
+**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[1:14:18](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4458s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
@@ -305,14 +305,14 @@ Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch
 - despising the shame: They put Christ to shame. They spit in his face, you guys understand that? They slap him, they pull out his beard. How many of you get spit in the face yet in this truth?
 
 
-**[Hebrews 11:36-37](/bible/hebrews/11#v36)**  *[[1:21:04](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4864s)]*
+**[Hebrews 11:36-37](/bible/hebrews/11#v36)**  *[[1:21:19](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4879s)]*
 
 > <sup>[36](/bible/hebrews/11#v36)</sup> And others had trial of cruel mockings and scourgings, yea, moreover of bonds and imprisonment:
 >
 > <sup>[37](/bible/hebrews/11#v37)</sup> They were stoned, they were sawn asunder, were tempted, were slain with the sword: they wandered about in sheepskins and goatskins; being destitute, afflicted, tormented;
 
 
-**[Hebrews 12:2-4](/bible/hebrews/12#v2)**  *[[1:22:37](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4957s)]*
+**[Hebrews 12:2-4](/bible/hebrews/12#v2)**  *[[1:22:48](https://www.youtube.com/watch?v=gQom0f42Qi0&t=4968s)]*
 
 > <sup>[2](/bible/hebrews/12#v2)</sup> Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.
 
@@ -329,7 +329,7 @@ Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch
 - Ye have not yet resisted unto blood: Paul said you have not yet. He said not yet. What Paul is saying is, there going to be bloodshed. Here you are, the prophet: you come to erase what they spent years put in our people mind, destroy our people mind. Don't you think there's going to be bloodshed? Oh yeah, there's going to be bloodshed, brothers, sisters. Make no mistake about it. Without bloodshed there is no revolution. Last week Bishop was talking about revolution. I'm going to repeat that again: without bloodshed there is no revolution. Every single revolution that ever happened in the earth, there is bloodshed. You can check history. The kingdom of heaven will not come without bloodshed. And guess whose blood they're going to shed? Your blood and my blood, our blood. Why? We are soldiers in the army of the Living God. We are fighting for the soul of our people. In the middle of that fight there's going to be casualty. Don't walk in here thinking this is a walk in the park. This is not a boys club. This is serious business. This is spiritual warfare. There's going to be a day they will put hand on us. Make no mistake about it. It's coming, and believe it or not, it's coming sooner than you think. Don't sleep.
 
 
-**[2 Corinthians 11:23-27](/bible/2-corinthians/11#v23)**  *[[1:27:40](https://www.youtube.com/watch?v=gQom0f42Qi0&t=5260s)]*
+**[2 Corinthians 11:23-27](/bible/2-corinthians/11#v23)**  *[[1:28:25](https://www.youtube.com/watch?v=gQom0f42Qi0&t=5305s)]*
 
 > <sup>[23](/bible/2-corinthians/11#v23)</sup> Are they ministers of Christ? (I speak as a fool) I am more; in labours more abundant, in stripes above measure, in prisons more frequent, in deaths oft.
 
@@ -364,14 +364,14 @@ Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch
 - in cold and nakedness: Those are the thing that happened to Paul. Some of you, not even 10% of those thing have happened to you yet. But you complain about, oh cap, I cannot pay my light bill. I'm going through tribulation right now, man. What happened? They cut my light bill. That's not tribulation. What the hell you talking about? That's not what that scripture is talking about. Paul went through it. Guess what: you going to go through it as a teacher, cuz some of you going to start traveling. You're going to experience a lot of stuff. Just prepare your mind. Prepare yourself for it.
 
 
-**[Matthew 26:67](/bible/matthew/26#v67)**  *[[1:36:58](https://www.youtube.com/watch?v=gQom0f42Qi0&t=5818s)]*
+**[Matthew 26:67](/bible/matthew/26#v67)**  *[[1:38:03](https://www.youtube.com/watch?v=gQom0f42Qi0&t=5883s)]*
 
 > <sup>[67](/bible/matthew/26#v67)</sup> Then did they spit in his face, and buffeted him; and others smote him with the palms of their hands,
 
 - and buffeted him: What does buffeted mean? They beat him. They spit in his face and they beat him, and they slap him in the face. Guess what, those are what they do to the Son of God. That's what they do to the King of Kings. Don't you think they're going to do worse to you? If they can do that to Christ, the Son of the Living God, the King of Kings, the King of Israel: you say you are follower of Christ, what you think going to happen to you? So none of you should complain when that happen. Be a good soldier, brother. It is what it is, man. This is what you sign for.
 
 
-**[John 15:19-22](/bible/john/15#v19)**  *[[1:39:06](https://www.youtube.com/watch?v=gQom0f42Qi0&t=5946s)]*
+**[John 15:19-22](/bible/john/15#v19)**  *[[1:39:43](https://www.youtube.com/watch?v=gQom0f42Qi0&t=5983s)]*
 
 > <sup>[19](/bible/john/15#v19)</sup> If ye were of the world, the world would love his own: but because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you.
 
@@ -398,7 +398,7 @@ Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch
 - but now they have no cloke for their sin: Guess what: because you went, they got no excuse for their sin. That is why you must travel. You must go out there and teach the word. That's what Christ is saying to you here. You must go. How are they going to hear it if you don't, without a teacher, without the prophet going and tell them? That's your job. That's what you was called for.
 
 
-**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[1:44:24](https://www.youtube.com/watch?v=gQom0f42Qi0&t=6264s)]*
+**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[1:45:13](https://www.youtube.com/watch?v=gQom0f42Qi0&t=6313s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -417,14 +417,14 @@ Reading from Definition: gazing stock  *[[1:02:13](https://www.youtube.com/watch
 - but thou hast delivered thy soul: But you have delivered your soul. Your job is to go out there. Get your passport. Go out there. Wake the people up.
 
 
-**[Sirach 5:15](/bible/sirach/5#v15)**  *[[1:46:55](https://www.youtube.com/watch?v=gQom0f42Qi0&t=6415s)]*
+**[Sirach 5:15](/bible/sirach/5#v15)**  *[[1:47:34](https://www.youtube.com/watch?v=gQom0f42Qi0&t=6454s)]*
 
 > <sup>[15](/bible/sirach/5#v15)</sup> Be not ignorant of any thing in a great matter or a small.
 
 - Be not ignorant of any thing in a great matter or a small: The scripture say don't be ignorant of anything. What does that mean? I'm talking to you prophets, you leaders: always try to know a little bit about everything. The word I don't know should not be the first that come out of your mouth, especially you that's traveling. Know a little bit about the law. For example, whatever country you travel to, try to find out a little bit about the law of that country. You don't have to know the whole law. Know just enough, just in case something happen. Know the law of the land. Do your research, cuz some of you are clueless. And I know you clueless, because if you can be clueless here, then I'm sure you're going to be clueless wherever you go. Do your diligent search about that particular land. Find out the culture. Know how many languages: I didn't say speak the language, I say know the name of the languages. Find out what is the percentage of literacy, literacy level. Do your research. The crime rate. Know a little bit about everything.
 
 
-*[[1:49:20](https://www.youtube.com/watch?v=gQom0f42Qi0&t=6560s)]* Another thing you got to be mindful: you know how Bishop say two and two. Right now we got the Isaiah 11 going on, where we got more than two. We might have six, seven, maybe even 10 brothers. Out of that 10 or out of that six, there's going to be the head of the camp, somebody that's over the camp. Listen to him. There's a reason he's over that camp. Don't be hard-headed. Do not leave the country, think you're going to do whatever the hell you want. By one little stupid thing you do, you can get everybody jammed up. There is no such a thing, I'mma go on, man, I'm going to do whatever I want. No, you're not traveling with me. No, brother, it doesn't work like that. You will get people killed by your stupidity, by you not listening. Pay attention of your surrounding. Listen to the leader of the camp. There's a reason leadership put him over that camp, over that trip.
+*[[1:50:20](https://www.youtube.com/watch?v=gQom0f42Qi0&t=6620s)]* Another thing you got to be mindful: you know how Bishop say two and two. Right now we got the Isaiah 11 going on, where we got more than two. We might have six, seven, maybe even 10 brothers. Out of that 10 or out of that six, there's going to be the head of the camp, somebody that's over the camp. Listen to him. There's a reason he's over that camp. Don't be hard-headed. Do not leave the country, think you're going to do whatever the hell you want. By one little stupid thing you do, you can get everybody jammed up. There is no such a thing, I'mma go on, man, I'm going to do whatever I want. No, you're not traveling with me. No, brother, it doesn't work like that. You will get people killed by your stupidity, by you not listening. Pay attention of your surrounding. Listen to the leader of the camp. There's a reason leadership put him over that camp, over that trip.
 
 **[Sirach 34:9-12](/bible/sirach/34#v9)**  *[[1:51:56](https://www.youtube.com/watch?v=gQom0f42Qi0&t=6716s)]*
 

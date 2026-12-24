@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 
 ## Introduction
 
-*[[14:45](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=885s)]* Most High in Christ bless to you all. It's the last Friday of the month. As you know, the people were following us regularly: every last Friday of the month we do a voluntary fast, so the fast began when the Sun went down. There's a lot of brothers and sisters who look forward to us fasting on their behalf. I like to rhyme sometime, so that's why I put the title out that way: we're gonna go over Halloween, and we still got people around us who are unclean. So I'm gonna elaborate on both.
+*[[15:12](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=912s)]* Most High in Christ bless to you all. It's the last Friday of the month. As you know, the people were following us regularly: every last Friday of the month we do a voluntary fast, so the fast began when the Sun went down. There's a lot of brothers and sisters who look forward to us fasting on their behalf. I like to rhyme sometime, so that's why I put the title out that way: we're gonna go over Halloween, and we still got people around us who are unclean. So I'm gonna elaborate on both.
 
 ## Scriptures Opened
 
 *[[19:53](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=1193s)]* **In The News: A commercial that came up on Facebook, men marching through the street: "We're gonna have to challenge the things that are destroying our community, so this ain't no time, this ain't no temple time, mosque time. Getting them streets now, block by block, we gonna have to clean it up."** — I wanted to show you the minds of our people. At the very end of the video you see them pass by Israel United in Christ. How many of you think that that was by chance, or that was orchestrated? I see men with purple and gold and fringes, and these people impeding upon the area where the gospel is being taught. This is hatred, this is just pure hatred, and this is what we have to deal with as we try to gather ourselves together, O nation not desired. You got black people hating us because we're trying to come together with the understanding of God.
 
-*[[29:16](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=1756s)]* The Bible speaks about emulation, and that is evil, and it's an evil spirit to have, to want to emulate people. Now the Bible speaks about ways that emulation could be good, and the Bible speaks on ways that emulation could be bad.
+*[[29:23](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=1763s)]* The Bible speaks about emulation, and that is evil, and it's an evil spirit to have, to want to emulate people. Now the Bible speaks about ways that emulation could be good, and the Bible speaks on ways that emulation could be bad.
 
-**[Romans 11:11-14](/bible/romans/11#v11)**  *[[29:16](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=1756s)]*
+**[Romans 11:11-14](/bible/romans/11#v11)**  *[[30:32](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=1832s)]*
 
 > <sup>[11](/bible/romans/11#v11)</sup> I say then, Have they stumbled that they should fall? God forbid: but rather through their fall salvation is come unto the Gentiles, for to provoke them to jealousy.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 > <sup>[14](/bible/romans/11#v14)</sup> If by any means I may provoke to emulation them which are my flesh, and might save some of them.
 
 
-**[Acts 13:45-46](/bible/acts/13#v45)**  *[[35:40](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=2140s)]*
+**[Acts 13:45-46](/bible/acts/13#v45)**  *[[36:48](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=2208s)]*
 
 > <sup>[45](/bible/acts/13#v45)</sup> But when the Jews saw the multitudes, they were filled with envy, and spake against those things which were spoken by Paul, contradicting and blaspheming.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - lo, we turn to the Gentiles: Meaning we're gonna go to our lost brothers and sisters and start waking them up to the understanding. That's happening right now. We've done enough in the United States. It's time to start branching out, it's time to start going overseas, time to start looking for our lost brothers and sisters who are out there.
 
 
-**[Romans 11:12-14](/bible/romans/11#v12)**  *[[48:21](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=2901s)]*
+**[Romans 11:12-14](/bible/romans/11#v12)**  *[[49:16](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=2956s)]*
 
 > <sup>[12](/bible/romans/11#v12)</sup> Now if the fall of them be the riches of the world, and the diminishing of them the riches of the Gentiles; how much more their fulness?
 
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - and might save some of them: As you can see, even right now, a lot of our brothers and sisters are wicked as hell, evil as hell. So we just got to move through the ones that ain't right and look for the ones that are trying to get right. So that's what Paul was doing. That's a good way to emulate: if you can emulate what Paul was doing to save your brothers and sisters, that's good.
 
 
-**[Galatians 5:19-20](/bible/galatians/5#v19)**  *[[53:53](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3233s)]*
+**[Galatians 5:19-20](/bible/galatians/5#v19)**  *[[54:18](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3258s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - So that spirit of emulation is a dangerous spirit, and that's the reason why it's so difficult for us to come together the way we need to come together, because some people don't want to demonstrate, they want to emulate. They should be demonstrating what is necessary to rebuild our broken nation. They should be demonstrating what is necessary to take back our communities and come together as one and to rebuild families.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[1:00:07](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3607s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[1:00:33](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3633s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -120,9 +120,9 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - might have hope: Now we have hope. So we got to look into the Bible and see: is he making this up? Is he angry? Or is there history in the Bible on showing why it's not good to emulate?
 
 
-*[[1:01:04](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3664s)]* During the time of the Maccabees, Judas Maccabeus and his family were valiant men, and you had men on the sides that watched him fight wars, and they said, we gonna do it too. They got a name and they famous; we want to get famous also. They weren't fighting of their own accord. God was moving them, God was with them. But you always have, historically, people who just want to emulate. What's gonna bring the people together is the ones who believe in the Bible, the one-third who believe in the Bible, and they're gonna move according to how God wants them to move.
+*[[1:01:42](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3702s)]* During the time of the Maccabees, Judas Maccabeus and his family were valiant men, and you had men on the sides that watched him fight wars, and they said, we gonna do it too. They got a name and they famous; we want to get famous also. They weren't fighting of their own accord. God was moving them, God was with them. But you always have, historically, people who just want to emulate. What's gonna bring the people together is the ones who believe in the Bible, the one-third who believe in the Bible, and they're gonna move according to how God wants them to move.
 
-**[1 Maccabees 5:56-60](/bible/1-maccabees/5#v56)**  *[[1:01:04](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3664s)]*
+**[1 Maccabees 5:56-60](/bible/1-maccabees/5#v56)**  *[[1:03:18](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=3798s)]*
 
 > <sup>[56](/bible/1-maccabees/5#v56)</sup> Joseph the son of Zacharias, and Azarias, captains of the garrisons, heard of the valiant acts and warlike deeds which they had done.
 >
@@ -143,9 +143,9 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 
 *[[1:11:26](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=4286s)]* **In The News: A Key & Peele sketch, on screen** — This is perfect explanation of what emulation is about. That's why there's splits and division in the nation of Israel.
 
-*[[1:12:39](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=4359s)]* A lot of you are gonna say, not me, not me, I'm not the one, and you are the primary cause. You are the primary cause of the evil that exists that's stopping us from coming together. Cain started this: that's the first brothers you read about in the Bible. You read about envy, you read about emulation, you read about hatred. So I can't copy you, but I'm gonna kill you. It's the same thing going on YouTube: the people who cannot copy what we're doing, they say, you know what, let's just slander them.
+*[[1:13:35](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=4415s)]* A lot of you are gonna say, not me, not me, I'm not the one, and you are the primary cause. You are the primary cause of the evil that exists that's stopping us from coming together. Cain started this: that's the first brothers you read about in the Bible. You read about envy, you read about emulation, you read about hatred. So I can't copy you, but I'm gonna kill you. It's the same thing going on YouTube: the people who cannot copy what we're doing, they say, you know what, let's just slander them.
 
-**[1 Maccabees 5:60-64](/bible/1-maccabees/5#v60)**  *[[1:15:49](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=4549s)]*
+**[1 Maccabees 5:60-64](/bible/1-maccabees/5#v60)**  *[[1:16:38](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=4598s)]*
 
 > <sup>[60](/bible/1-maccabees/5#v60)</sup> And so it was, that Joseph and Azarias were put to flight, and pursued unto the borders of Judea: and there were slain that day of the people of Israel about two thousand men.
 
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - Insomuch as the people assembled unto them with joyful acclamations: So the people assemble with a specific group with joyful acclamations, to be like, these are the men right here, these are the ones to follow. The nation of Israel gather together with them, and they were joyful to see these men, to see these real leaders.
 
 
-**[Acts 8:14-15](/bible/acts/8#v14)**  *[[1:34:29](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=5669s)]*
+**[Acts 8:14-15](/bible/acts/8#v14)**  *[[1:35:14](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=5714s)]*
 
 > <sup>[14](/bible/acts/8#v14)</sup> Now when the apostles which were at Jerusalem heard that Samaria had received the word of God, they sent unto them Peter and John:
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - Pray ye to the LORD for me: Let's see, this man, he wised up. He said, you pray for me. He acknowledged that he was fake. He said, you pray to God for me. I don't want this stuff to come on me.
 
 
-**[Acts 13:2-4](/bible/acts/13#v2)**  *[[1:46:29](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=6389s)]*
+**[Acts 13:2-4](/bible/acts/13#v2)**  *[[1:47:32](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=6452s)]*
 
 > <sup>[2](/bible/acts/13#v2)</sup> As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them.
 
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - So they, being sent forth by the Holy Ghost: That's a spirit in this movement: it's the Holy Ghost, it's the Most High. It's a spiritual movement, and it's not no one man's movement, it's not no one man's ideology.
 
 
-**[Acts 13:6-8](/bible/acts/13#v6)**  *[[1:49:14](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=6554s)]*
+**[Acts 13:6-8](/bible/acts/13#v6)**  *[[1:49:26](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=6566s)]*
 
 - they found a certain sorcerer, a false prophet, a Jew, whose name was Barjesus: Same way you got fake men right now who are doing things deceitful behind the scenes.
 
@@ -250,21 +250,21 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - seeking to turn away the deputy from the faith: You have men that are just in this truth to turn other people away. They don't care about building the nation up; they just want to turn people away. What kind of man would hear this truth, learn about it, and now want to turn people away? So you got men who want to turn away people who want to learn.
 
 
-**[Acts 13:12](/bible/acts/13#v12)**  *[[2:16:54](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8214s)]*
+**[Acts 13:12](/bible/acts/13#v12)**  *[[2:16:57](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8217s)]*
 
 > <sup>[12](/bible/acts/13#v12)</sup> Then the deputy, when he saw what was done, believed, being astonished at the doctrine of the Lord.
 
 - Then the deputy, when he saw what was done, believed: Sometimes y'all are only gonna believe when you see harm come to somebody. The deputy now believed because he saw harm come to this person who was trying to stop the truth from going out.
 
 
-**[Acts 13:15](/bible/acts/13#v15)**  *[[2:17:46](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8266s)]*
+**[Acts 13:15](/bible/acts/13#v15)**  *[[2:18:32](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8312s)]*
 
 > <sup>[15](/bible/acts/13#v15)</sup> And after the reading of the law and the prophets the rulers of the synagogue sent unto them, saying, Ye men and brethren, if ye have any word of exhortation for the people, say on.
 
 - If ye have any word of exhortation for the people, say on: Because the leaders of the church beckon them and say, yo, if you got something to say, go ahead, talk.
 
 
-**[Acts 13:23-24](/bible/acts/13#v23)**  *[[2:20:23](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8423s)]*
+**[Acts 13:23-24](/bible/acts/13#v23)**  *[[2:20:51](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8451s)]*
 
 > <sup>[23](/bible/acts/13#v23)</sup> Of this man’s seed hath God according to his promise raised unto Israel a Saviour, Jesus:
 
@@ -275,14 +275,14 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - When John had first preached before his coming the baptism of repentance to all the people of Israel: Because John the Baptist was the announcer for Christ. When he stepped on the scene, he was telling the people, make your way straight.
 
 
-**[Acts 13:35](/bible/acts/13#v35)**  *[[2:23:40](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8620s)]*
+**[Acts 13:35](/bible/acts/13#v35)**  *[[2:23:42](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8622s)]*
 
 > <sup>[35](/bible/acts/13#v35)</sup> Wherefore he saith also in another psalm, Thou shalt not suffer thine Holy One to see corruption.
 
 - Thou shalt not suffer thine Holy One to see corruption: So David was speaking about the return of Christ in the Psalms. He was shown things in the spirit, and when you read the Book of Psalms, you were reading about the return of the Messiah to the earth, dying and coming back, the brutality that he was gonna suffer because of people that are hateful.
 
 
-**[Acts 13:38-39](/bible/acts/13#v38)**  *[[2:24:26](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8666s)]*
+**[Acts 13:38-39](/bible/acts/13#v38)**  *[[2:24:19](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8659s)]*
 
 > <sup>[38](/bible/acts/13#v38)</sup> Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:
 
@@ -293,14 +293,14 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - And by him all that believe are justified from all things: All of you that believe in what we're preaching. It's justified from all things, because if we stay with the law of animal sacrifice, which is what they were arguing to do, that can't fix us from the state that we are. We have to believe on the son of the Most High for salvation.
 
 
-**[Acts 13:41](/bible/acts/13#v41)**  *[[2:25:13](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8713s)]*
+**[Acts 13:41](/bible/acts/13#v41)**  *[[2:25:16](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8716s)]*
 
 > <sup>[41](/bible/acts/13#v41)</sup> Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe, though a man declare it unto you.
 
 - Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe: You don't believe that there's gonna be judgment for the evil that you're doing. That's why he went through the whole history of why the nation of Israel is in the condition that they're in. There were gonna be people in these last days who are not gonna believe.
 
 
-**[Acts 13:42-46](/bible/acts/13#v42)**  *[[2:29:18](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8958s)]*
+**[Acts 13:42-46](/bible/acts/13#v42)**  *[[2:29:49](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=8989s)]*
 
 > <sup>[42](/bible/acts/13#v42)</sup> And when the Jews were gone out of the synagogue, the Gentiles besought that these words might be preached to them the next sabbath.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 > <sup>[46](/bible/acts/13#v46)</sup> Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.
 
 
-**[Daniel 12:9-10](/bible/daniel/12#v9)**  *[[2:36:10](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=9370s)]*
+**[Daniel 12:9-10](/bible/daniel/12#v9)**  *[[2:37:32](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=9452s)]*
 
 > <sup>[9](/bible/daniel/12#v9)</sup> And he said, Go thy way, Daniel: for the words are closed up and sealed till the time of the end.
 
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - and none of the wicked shall understand: Fighting against us, you're fighting against the Most High, because we're doing the work.
 
 
-**[Revelation 22:10-12](/bible/revelation/22#v10)**  *[[2:38:59](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=9539s)]*
+**[Revelation 22:10-12](/bible/revelation/22#v10)**  *[[2:39:31](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=9571s)]*
 
 > <sup>[10](/bible/revelation/22#v10)</sup> And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand.
 >
@@ -349,9 +349,9 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 - And, behold, I come quickly; and my reward is with me, to give every man according as his work shall be: You gonna get your reward.
 
 
-*[[2:43:47](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=9827s)]* **Halloween** — Now let's go into the Halloween. Around this time the world gets into that spirit: you got the Halloween and you got Thanksgiving and you got Christmas, then you got New Years, and after that you got Valentine's Day. I rather speak to you passionately to let you know, look, I feel your pain. I feel the same way when I go anywhere. My son, he was about three or four years old, and where we lived they decorated the hallway with Halloween stuff. He came downstairs and he got the shock of his life. He was like, this is evil. His little soul, he just wanted to get out the hallway. So I understand now the scriptures say we must become as little children, we must be born again, and I saw the disdain and the disgust in him for the Halloween stuff. He hated it. Although you're grown and you're born again and you're around it, there's no way around it, especially if you work: they're gonna have this stuff set up. The same thing with Christmas. I can't tell you what to say on your job. I don't say Merry Christmas, but I'll say happy holiday or enjoy your holiday. The scriptures say that the wicked shall do wickedly, and that's what you're around.
+*[[2:44:19](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=9859s)]* **Halloween** — Now let's go into the Halloween. Around this time the world gets into that spirit: you got the Halloween and you got Thanksgiving and you got Christmas, then you got New Years, and after that you got Valentine's Day. I rather speak to you passionately to let you know, look, I feel your pain. I feel the same way when I go anywhere. My son, he was about three or four years old, and where we lived they decorated the hallway with Halloween stuff. He came downstairs and he got the shock of his life. He was like, this is evil. His little soul, he just wanted to get out the hallway. So I understand now the scriptures say we must become as little children, we must be born again, and I saw the disdain and the disgust in him for the Halloween stuff. He hated it. Although you're grown and you're born again and you're around it, there's no way around it, especially if you work: they're gonna have this stuff set up. The same thing with Christmas. I can't tell you what to say on your job. I don't say Merry Christmas, but I'll say happy holiday or enjoy your holiday. The scriptures say that the wicked shall do wickedly, and that's what you're around.
 
-**[Matthew 10:16](/bible/matthew/10#v16)**  *[[2:48:12](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10092s)]*
+**[Matthew 10:16](/bible/matthew/10#v16)**  *[[2:48:38](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10118s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "faith", "prayer"]
 
 <div class="reading">
 
-Reading from The Halloween flyer on the website, on screen  *[[2:54:17](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10457s)]*
+Reading from The Halloween flyer on the website, on screen  *[[2:54:51](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10491s)]*
 
 > The origins of Halloween: some folklorists have detected its origins in Roman feast of Pomona, the goddess of fruit and seeds.
 >
@@ -377,7 +377,7 @@ Reading from The Halloween flyer on the website, on screen  *[[2:54:17](https://
 </div>
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:55:20](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10520s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:55:52](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10552s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -407,14 +407,14 @@ Reading from The Halloween flyer, on screen  *[[2:57:56](https://www.youtube.com
 </div>
 
 
-**[Exodus 22:18](/bible/exodus/22#v18)**  *[[2:59:33](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10773s)]*
+**[Exodus 22:18](/bible/exodus/22#v18)**  *[[3:00:54](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10854s)]*
 
 > <sup>[18](/bible/exodus/22#v18)</sup> Thou shalt not suffer a witch to live.
 
 - Thou shalt not suffer a witch to live: This is what the Bible says about witches. What the scriptures say: when you find out that this woman is a witch, you should not be living around.
 
 
-**[Deuteronomy 18:9-11](/bible/deuteronomy/18#v9)**  *[[3:00:35](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10835s)]*
+**[Deuteronomy 18:9-11](/bible/deuteronomy/18#v9)**  *[[3:01:18](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=10878s)]*
 
 > <sup>[9](/bible/deuteronomy/18#v9)</sup> When thou art come into the land which the Lord thy God giveth thee, thou shalt not learn to do after the abominations of those nations.
 
@@ -435,7 +435,7 @@ Reading from The Halloween flyer, on screen  *[[2:57:56](https://www.youtube.com
 
 <div class="reading">
 
-Reading from The Halloween flyer: trick-or-treat, on screen  *[[3:14:54](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=11694s)]*
+Reading from The Halloween flyer: trick-or-treat, on screen  *[[3:16:39](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=11799s)]*
 
 > You see, while it's out of sight, out of mind to those of us privileged to live where we do, we still live in a world that relies on slave labor to keep up the demands for us to be able to purchase our goods at the cheapest price possible.
 >
@@ -450,7 +450,7 @@ Reading from The Halloween flyer: trick-or-treat, on screen  *[[3:14:54](https:/
 </div>
 
 
-**[Judith 5:20-21](/bible/judith/5#v20)**  *[[3:17:50](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=11870s)]*
+**[Judith 5:20-21](/bible/judith/5#v20)**  *[[3:18:14](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=11894s)]*
 
 > <sup>[20](/bible/judith/5#v20)</sup> Now therefore, my lord and governor, if there be any error in this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them.
 
@@ -467,7 +467,7 @@ Reading from The Halloween flyer: trick-or-treat, on screen  *[[3:14:54](https:/
 
 *[[3:24:00](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=12240s)]* **In The News: A video an officer sent about Halloween, a man speaking: "Once a year the whole country goes, hey, let's party with this guy."** — He just told the truth straight up. Y'all dealing in witchcraft one day at a year in unison.
 
-**[Luke 6:2-4](/bible/luke/6#v2)**  *[[3:37:14](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13034s)]*
+**[Luke 6:2-4](/bible/luke/6#v2)**  *[[3:37:58](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13078s)]*
 
 > <sup>[2](/bible/luke/6#v2)</sup> And certain of the Pharisees said unto them, Why do ye that which is not lawful to do on the sabbath days?
 
@@ -480,9 +480,9 @@ Reading from The Halloween flyer: trick-or-treat, on screen  *[[3:14:54](https:/
 - How he went into the house of God, and did take and eat the shewbread: So when David was on the run in the Old Testament, when Saul was trying to kill him, he went into the temple and took bread that was ordained for the priests. So Christ was giving you the analogy of David: back then there were certain circumstances; for survival, things were done that people will be deemed as unlawful. So he gave that analogy because they were questioning Christ about healing on the Sabbath.
 
 
-*[[3:42:56](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13376s)]* **How can I be rooted in this truth?** — The scriptures say not to be hearers of the word only, but doers. And first you gotta build your faith up, and faith cometh by hearing. You get rooted by listening to the right people speak to you. The way you get rooted is the right people around you. If you have the wrong people around you, you're wasting your time.
+*[[3:42:52](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13372s)]* **How can I be rooted in this truth?** — The scriptures say not to be hearers of the word only, but doers. And first you gotta build your faith up, and faith cometh by hearing. You get rooted by listening to the right people speak to you. The way you get rooted is the right people around you. If you have the wrong people around you, you're wasting your time.
 
-**[Proverbs 26:12](/bible/proverbs/26#v12)**  *[[3:43:39](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13419s)]*
+**[Proverbs 26:12](/bible/proverbs/26#v12)**  *[[3:44:23](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13463s)]*
 
 > <sup>[12](/bible/proverbs/26#v12)</sup> Seest thou a man wise in his own conceit? there is more hope of a fool than of him.
 
@@ -491,7 +491,7 @@ Reading from The Halloween flyer: trick-or-treat, on screen  *[[3:14:54](https:/
 - there is more hope of a fool than of him: There's more hope of a fool than a man that believes that what he says and feels and thinks is better. So you need the right men around you.
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[3:44:31](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13471s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[3:44:53](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13493s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
@@ -514,7 +514,7 @@ Reading from The Halloween flyer: trick-or-treat, on screen  *[[3:14:54](https:/
 
 ## In Closing
 
-*[[3:49:28](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13768s)]* So look, I'm gonna let y'all go. Most High in Christ bless to you. I want to finish reading my email so I can send a prayer for the people who asked for prayer. While I'm on the fast, I want to stay in the spirit. I gotta keep my focus, my mind on the people. I do this for you and you only: you servants of the Lord, you people that truly love God. As long as you need me and you want to hear me speak, I'll do it. When I become fake, don't listen to me no more. If you love me, you check me. Please like and share. Most High in Christ bless you.
+*[[3:49:46](https://www.youtube.com/watch?v=5M3jzHIrQMI&t=13786s)]* So look, I'm gonna let y'all go. Most High in Christ bless to you. I want to finish reading my email so I can send a prayer for the people who asked for prayer. While I'm on the fast, I want to stay in the spirit. I gotta keep my focus, my mind on the people. I do this for you and you only: you servants of the Lord, you people that truly love God. As long as you need me and you want to hear me speak, I'll do it. When I become fake, don't listen to me no more. If you love me, you check me. Please like and share. Most High in Christ bless you.
 
 ---
 

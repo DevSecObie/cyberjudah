@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 
 ## Introduction
 
-*[[0:40](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=40s)]* You all know that Christianity has been used against us since the 1400s. So when we attack it, the Christianity cult members get defensive as if Christianity is innocent, when it has been the most destructive force against our people for the past 500 plus years, 400, 500 years. When I teach these classes against it, y'all take notes. Don't sit inside of my face all day. Make sure you're taking notes, because Christianity is a very, very cunning demon, and it plays the victim as if it's innocent and we're attacking it, and we're mean and we hate people. It's a role reversal doctrine. It makes the men soften and women hard. That's the whole purpose of it: to make men boys, that's what it does, and make women. Christianity is a club with a pastor. That's what it is, a club with a pastor. This topic is called the curse of the law. The curse of the law is the question that's being posed to us, and I'm going to address it. And like I said before, Christianity is garbage. Chapters and verses are added later on in the Bible as reference points. Chapters and verses are added later on for reference. Now this class is gonna be hard, so I'm gonna take it very slow. I'm gonna try to speak slower, go very slow, because it's not an easy class.
+*[[0:48](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=48s)]* You all know that Christianity has been used against us since the 1400s. So when we attack it, the Christianity cult members get defensive as if Christianity is innocent, when it has been the most destructive force against our people for the past 500 plus years, 400, 500 years. When I teach these classes against it, y'all take notes. Don't sit inside of my face all day. Make sure you're taking notes, because Christianity is a very, very cunning demon, and it plays the victim as if it's innocent and we're attacking it, and we're mean and we hate people. It's a role reversal doctrine. It makes the men soften and women hard. That's the whole purpose of it: to make men boys, that's what it does, and make women. Christianity is a club with a pastor. That's what it is, a club with a pastor. This topic is called the curse of the law. The curse of the law is the question that's being posed to us, and I'm going to address it. And like I said before, Christianity is garbage. Chapters and verses are added later on in the Bible as reference points. Chapters and verses are added later on for reference. Now this class is gonna be hard, so I'm gonna take it very slow. I'm gonna try to speak slower, go very slow, because it's not an easy class.
 
 ## Scriptures Opened
 
-**[Deuteronomy 27:9-10](/bible/deuteronomy/27#v9)**  *[[3:37](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=217s)]*
+**[Deuteronomy 27:9-10](/bible/deuteronomy/27#v9)**  *[[4:21](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=261s)]*
 
 > <sup>[9](/bible/deuteronomy/27#v9)</sup> And Moses and the priests the Levites spake unto all Israel, saying, Take heed, and hearken, O Israel; this day thou art become the people of the Lord thy God.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Thou shalt therefore obey the voice of the Lord thy God: He's speaking this to all Israel.
 
 
-**[Deuteronomy 27:14-17](/bible/deuteronomy/27#v14)**  *[[4:20](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=260s)]*
+**[Deuteronomy 27:14-17](/bible/deuteronomy/27#v14)**  *[[5:07](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=307s)]*
 
 > <sup>[14](/bible/deuteronomy/27#v14)</sup> And the Levites shall speak, and say unto all the men of Israel with a loud voice,
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 > <sup>[17](/bible/deuteronomy/27#v17)</sup> Cursed be he that removeth his neighbour’s landmark. And all the people shall say, Amen.
 
 
-**[Deuteronomy 27:20-26](/bible/deuteronomy/27#v20)**  *[[7:33](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=453s)]*
+**[Deuteronomy 27:20-26](/bible/deuteronomy/27#v20)**  *[[7:35](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=455s)]*
 
 > <sup>[20](/bible/deuteronomy/27#v20)</sup> Cursed be he that lieth with his father’s wife; because he uncovereth his father’s skirt. And all the people shall say, Amen.
 
@@ -76,32 +76,32 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Cursed be he that confirmeth not all the words of this law to do them: So we agree if we do any of these things in the law, that we're cursed. If we go against these commandments. All the people mean all of us held accountable for that. All of us, not just one. Everybody.
 
 
-**[Jeremiah 11:4](/bible/jeremiah/11#v4)**  *[[9:08](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=548s)]*
+**[Jeremiah 11:4](/bible/jeremiah/11#v4)**  *[[10:00](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=600s)]*
 
 > <sup>[4](/bible/jeremiah/11#v4)</sup> Which I commanded your fathers in the day that I brought them forth out of the land of Egypt, from the iron furnace, saying, Obey my voice, and do them, according to all which I command you: so shall ye be my people, and I will be your God:
 
 - From the iron furnace: Place of slavery, affliction.
 
 
-*[[10:03](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=603s)]* So all Israel as a nation agree.
+*[[10:24](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=624s)]* So all Israel as a nation agree.
 
-**[Exodus 24:8](/bible/exodus/24#v8)**  *[[10:03](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=603s)]*
+**[Exodus 24:8](/bible/exodus/24#v8)**  *[[11:34](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=694s)]*
 
 > <sup>[8](/bible/exodus/24#v8)</sup> And Moses took the blood, and sprinkled it on the people, and said, Behold the blood of the covenant, which the Lord hath made with you concerning all these words.
 
 - Behold the blood of the covenant, which the Lord hath made with you concerning all these words: So he made a sacrifice. Made a covenant with the Lord through blood sacrifice, blood being shed. So this symbolizes the Old Testament requiring bloodshed. That's why he did that: he sprinkle blood on a book, on the people, symbolizing that this covenant will be applied through bloodshed of animals. That's how we atone for our sins: animal sacrifice.
 
 
-**[Psalms 50:5](/bible/psalms/50#v5)**  *[[11:43](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=703s)]*
+**[Psalms 50:5](/bible/psalms/50#v5)**  *[[12:28](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=748s)]*
 
 > <sup>[5](/bible/psalms/50#v5)</sup> Gather my saints together unto me; those that have made a covenant with me by sacrifice.
 
 - Those that have made a covenant with me by sacrifice: Bloodshed. You made a covenant with them by sacrifice. That's why Moses sprinkled the blood in the people, symbolizing that blood had to be shed for them to atone for their sins.
 
 
-*[[12:34](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=754s)]* Let's go to Hebrews 9, one of my favorite chapters.
+*[[12:48](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=768s)]* Let's go to Hebrews 9, one of my favorite chapters.
 
-**[Hebrews 9:18-22](/bible/hebrews/9#v18)**  *[[12:34](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=754s)]*
+**[Hebrews 9:18-22](/bible/hebrews/9#v18)**  *[[12:59](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=779s)]*
 
 > <sup>[18](/bible/hebrews/9#v18)</sup> Whereupon neither the first testament was dedicated without blood.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - And without shedding of blood is no remission: Without shedding of blood is no mercy or repentance, no remission of sin. That's what he's saying. Under the first Testament or Old Testament there's no remission. So the sacrifice coupled with the commandments was mandatory, was mandated. You cannot under the Old Covenant have the law without animal sacrifice.
 
 
-**[Acts 10:39-41](/bible/acts/10#v39)**  *[[15:03](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=903s)]*
+**[Acts 10:39-41](/bible/acts/10#v39)**  *[[16:15](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=975s)]*
 
 > <sup>[39](/bible/acts/10#v39)</sup> And we are witnesses of all things which he did both in the land of the Jews, and in Jerusalem; whom they slew and hanged on a tree:
 
@@ -137,14 +137,14 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Not to all the people, but unto witnesses chosen before of God: Not everybody was allowed to see him when he came back from the dead. The select few were allowed, or chosen by God his father, to see him alive again after being killed.
 
 
-**[Acts 10:43](/bible/acts/10#v43)**  *[[16:46](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=1006s)]*
+**[Acts 10:43](/bible/acts/10#v43)**  *[[17:19](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=1039s)]*
 
 > <sup>[43](/bible/acts/10#v43)</sup> To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins.
 
 - Whosoever believeth in him shall receive remission of sins: So through him they now receive remission of sins.
 
 
-**[Romans 3:19-20](/bible/romans/3#v19)**  *[[17:32](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=1052s)]*
+**[Romans 3:19-20](/bible/romans/3#v19)**  *[[18:18](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=1098s)]*
 
 > <sup>[19](/bible/romans/3#v19)</sup> Now we know that what things soever the law saith, it saith to them who are under the law: that every mouth may be stopped, and all the world may become guilty before God.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - For by the law is the knowledge of sin: All you got to do is believe. No actions required. Just do what you want to do, just believe. That's why in the ghetto, in the slums, you find a Christian church in the corner. Nothing has changed. The people who live around it remain the same. In church they say, you come as you are. That means stay as you are, don't become somebody else, cuz then you won't put money in a plate. Give us money, buy my private jet. That's Christianity, that's what it is. It is a business, is a club.
 
 
-**[Hebrews 10:1-3](/bible/hebrews/10#v1)**  *[[20:56](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=1256s)]*
+**[Hebrews 10:1-3](/bible/hebrews/10#v1)**  *[[21:51](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=1311s)]*
 
 > <sup>[1](/bible/hebrews/10#v1)</sup> For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 > <sup>[3](/bible/hebrews/10#v3)</sup> But in those sacrifices there is a remembrance again made of sins every year.
 
 
-**[Romans 3:20](/bible/romans/3#v20)**  *[[38:40](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2320s)]*
+**[Romans 3:20](/bible/romans/3#v20)**  *[[39:13](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2353s)]*
 
 > <sup>[20](/bible/romans/3#v20)</sup> Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin.
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - For by the law is the knowledge of sin: Sacrifices for their sins, either done willfully or out of ignorance, that they offered up acknowledging that there was sin involved, year by year, because they were not perfect.
 
 
-**[Romans 3:21-23](/bible/romans/3#v21)**  *[[39:34](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2374s)]*
+**[Romans 3:21-23](/bible/romans/3#v21)**  *[[40:02](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2402s)]*
 
 > <sup>[21](/bible/romans/3#v21)</sup> But now the righteousness of God without the law is manifested, being witnessed by the law and the prophets;
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - For all have sinned, and come short of the glory of God: So Christianity slogan right there. We all fall short. All have sinned, they say that means anybody.
 
 
-**[Romans 3:19-20](/bible/romans/3#v19)**  *[[41:09](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2469s)]*
+**[Romans 3:19-20](/bible/romans/3#v19)**  *[[41:12](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2472s)]*
 
 > <sup>[19](/bible/romans/3#v19)</sup> Now we know that what things soever the law saith, it saith to them who are under the law: that every mouth may be stopped, and all the world may become guilty before God.
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Therefore by the deeds of the law there shall no flesh be justified in his sight: Verse 20 is the key to everything. The forgiveness of sin was the deed of animal sacrifice. The Christian is so demonic, they're trying to find a way to break God's law. That's all it is.
 
 
-**[Romans 3:23-25](/bible/romans/3#v23)**  *[[42:06](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2526s)]*
+**[Romans 3:23-25](/bible/romans/3#v23)**  *[[42:33](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2553s)]*
 
 > <sup>[23](/bible/romans/3#v23)</sup> For all have sinned, and come short of the glory of God;
 >
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Whom God hath set forth to be a propitiation: Conciliate means to bring together, brings us back. So how we were brought to the Father, or kept our connection with the Father: animal blood, animal sacrifice. That kept our connection to the Father: animal sacrifice. The Messiah died on the cross, redeemed us back to the Father through his blood. Propitiate means to concil, or to bring together. Reconcile means bring together again. So Christ died on the cross, brought us back to the Father, because we went against his covenant. We put ourselves away from the Father. Christ on a cross brings us back, or redeems us. Something belongs to you: when you redeem it, you're getting it back, which was once yours before.
 
 
-**[Romans 3:25-26](/bible/romans/3#v25)**  *[[48:54](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2934s)]*
+**[Romans 3:25-26](/bible/romans/3#v25)**  *[[49:04](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=2944s)]*
 
 > <sup>[25](/bible/romans/3#v25)</sup> Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God;
 
@@ -249,9 +249,9 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - That he might be just: Christ is just. We acknowledge that the Messiah died justly, in righteousness. Him dying on the cross, he justifies us, because he died without sin, without blemish.
 
 
-*[[51:33](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3093s)]* Now we're gonna go to that precept, Hebrews 9 and 15.
+*[[52:12](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3132s)]* Now we're gonna go to that precept, Hebrews 9 and 15.
 
-**[Hebrews 9:15](/bible/hebrews/9#v15)**  *[[51:33](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3093s)]*
+**[Hebrews 9:15](/bible/hebrews/9#v15)**  *[[52:26](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3146s)]*
 
 > <sup>[15](/bible/hebrews/9#v15)</sup> And for this cause he is the mediator of the new testament, that by means of death, for the redemption of the transgressions that were under the first testament, they which are called might receive the promise of eternal inheritance.
 
@@ -260,23 +260,23 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - For the redemption of the transgressions that were under the first testament: Y'all heard that? So he's always talking to Israel. So who was under the law? Under Moses' days. So the death of Christ is for the redemption of the Israelite, the return of the Israelite.
 
 
-*[[53:13](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3193s)]* Let's see who the Messiah came to justify. Was that everyone?
+*[[54:00](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3240s)]* Let's see who the Messiah came to justify. Was that everyone?
 
-**[Isaiah 45:25](/bible/isaiah/45#v25)**  *[[53:13](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3193s)]*
+**[Isaiah 45:25](/bible/isaiah/45#v25)**  *[[54:10](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3250s)]*
 
 > <sup>[25](/bible/isaiah/45#v25)</sup> In the Lord shall all the seed of Israel be justified, and shall glory.
 
 - In the Lord shall all the seed of Israel be justified, and shall glory: Here you go. It goes in circles. And we get the kingdom. They shall be justified, and we shall glory.
 
 
-**[Romans 3:26](/bible/romans/3#v26)**  *[[54:16](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3256s)]*
+**[Romans 3:26](/bible/romans/3#v26)**  *[[54:41](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3281s)]*
 
 > <sup>[26](/bible/romans/3#v26)</sup> To declare, I say, at this time his righteousness: that he might be just, and the justifier of him which believeth in Jesus.
 
 - And the justifier of him which believeth in Jesus: So if you believe in Jesus Christ, then you justify your sin. Because the elders, they were pushing the commandments and sacrifice that got your salvation. The commandments and sacrifice got you the kingdom, that's all you need. That was the elders' foundation: animal sacrifice and keeping the commandments, not the Messiah. No, that's wrong. Animal sacrifice and the law couple together get you salvation: that was the argument Paul was proposing was wrong. You remember Paul was raised by a Pharisee; he was a Pharisee. He knew what they believed. They knew if Israel begins to accept that animal sacrifices no more, their money is gone. That's their bread and butter.
 
 
-**[Acts 13:38-39](/bible/acts/13#v38)**  *[[56:35](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3395s)]*
+**[Acts 13:38-39](/bible/acts/13#v38)**  *[[57:21](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3441s)]*
 
 > <sup>[38](/bible/acts/13#v38)</sup> Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - The baptism of repentance to all the people of Israel: To all the people of Israel. I love Acts. Acts is the best book ever. Acts, period, is the prologue to all of Paul's letters. If you don't read Acts, you're going to be lost. I'm telling you straight. Acts is the best book to go read.
 
 
-**[Acts 13:25-27](/bible/acts/13#v25)**  *[[1:03:39](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3819s)]*
+**[Acts 13:25-27](/bible/acts/13#v25)**  *[[1:03:29](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=3809s)]*
 
 > <sup>[25](/bible/acts/13#v25)</sup> And as John fulfilled his course, he said, Whom think ye that I am? I am not he. But, behold, there cometh one after me, whose shoes of his feet I am not worthy to loose.
 
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Nor yet the voices of the prophets which are read every sabbath day, they have fulfilled them in condemning him: They fulfilled the prophecies that they read out there every Sabbath day, of them killing him for no reason. Imagine you reading the Bible and not understanding that it talked about you killing an innocent man who's gonna die for your sins. It's crazy. The Most High put that blinders on them; they didn't see it.
 
 
-**[Acts 13:32-33](/bible/acts/13#v32)**  *[[1:06:47](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4007s)]*
+**[Acts 13:32-33](/bible/acts/13#v32)**  *[[1:06:53](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4013s)]*
 
 > <sup>[32](/bible/acts/13#v32)</sup> And we declare unto you glad tidings, how that the promise which was made unto the fathers,
 
@@ -334,14 +334,14 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Thou art my Son, this day have I begotten thee: So the gospel is the promise that he was to our fathers, that he was going to raise up his son to die for us. That's gospel, because that's good news, cuz under the Old Covenant is bad news. Old Covenant, you get death. But the good news is that you don't have to die, because his son died for us instead. That's gospel. So the gospel is for us, children of the fathers. That's the glad tidings. When Christ on the cross, he died to redeem his people from the past transgressions. The Bible pertains to you and only you. That's good news.
 
 
-**[Romans 10:15](/bible/romans/10#v15)**  *[[1:11:54](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4314s)]*
+**[Romans 10:15](/bible/romans/10#v15)**  *[[1:11:35](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4295s)]*
 
 > <sup>[15](/bible/romans/10#v15)</sup> And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!
 
 - And bring glad tidings of good things: Glad tidings of the gospel. Glad tidings is the gospel.
 
 
-**[Isaiah 52:7](/bible/isaiah/52#v7)**  *[[1:11:54](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4314s)]*
+**[Isaiah 52:7](/bible/isaiah/52#v7)**  *[[1:12:27](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4347s)]*
 
 > <sup>[7](/bible/isaiah/52#v7)</sup> How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!
 
@@ -352,14 +352,14 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Thy God reigneth: Your King's coming. That's the good news: a black man gonna come and give us the kingdom. That's gospel.
 
 
-**[Isaiah 53:1](/bible/isaiah/53#v1)**  *[[1:12:51](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4371s)]*
+**[Isaiah 53:1](/bible/isaiah/53#v1)**  *[[1:13:07](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4387s)]*
 
 > <sup>[1](/bible/isaiah/53#v1)</sup> Who hath believed our report? and to whom is the arm of the Lord revealed?
 
 - Who hath believed our report? and to whom is the arm of the Lord revealed?: Because not all were gonna believe the Messiah's gonna show up. The arm of the Lord is the Messiah. He quoted both those verses in Romans 10 verse 15 and 16.
 
 
-**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[1:12:51](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4371s)]*
+**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[1:13:39](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4419s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 
@@ -370,7 +370,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - And the opening of the prison to them that are bound: That are captive.
 
 
-**[Isaiah 61:3](/bible/isaiah/61#v3)**  *[[1:14:15](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4455s)]*
+**[Isaiah 61:3](/bible/isaiah/61#v3)**  *[[1:14:16](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4456s)]*
 
 > <sup>[3](/bible/isaiah/61#v3)</sup> To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the Lord, that he might be glorified.
 
@@ -379,9 +379,9 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - That they might be called trees of righteousness: Because trees live for a very, very, very long, long time, as we will in the kingdom.
 
 
-*[[1:14:44](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4484s)]* I'm going back to this because I already know the Christianity. Read the whole thing and explain to everybody. I gotta cover my corners.
+*[[1:15:08](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4508s)]* I'm going back to this because I already know the Christianity. Read the whole thing and explain to everybody. I gotta cover my corners.
 
-**[Romans 3:27](/bible/romans/3#v27)**  *[[1:14:44](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4484s)]*
+**[Romans 3:27](/bible/romans/3#v27)**  *[[1:15:29](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4529s)]*
 
 > <sup>[27](/bible/romans/3#v27)</sup> Where is boasting then? It is excluded. By what law? of works? Nay: but by the law of faith.
 
@@ -392,16 +392,16 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - By what law? of works? Nay: but by the law of faith: The law of works was referring to sacrifice. Where's your boasting? It's excluded. The Most High don't care about that. Now who's he writing to?
 
 
-**[Romans 2:1](/bible/romans/2#v1)**  *[[1:15:39](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4539s)]*
+**[Romans 2:1](/bible/romans/2#v1)**  *[[1:16:24](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4584s)]*
 
 > <sup>[1](/bible/romans/2#v1)</sup> Therefore thou art inexcusable, O man, whosoever thou art that judgest: for wherein thou judgest another, thou condemnest thyself; for thou that judgest doest the same things.
 
 - Whosoever thou art that judgest: So he's writing to those who are able to judge.
 
 
-*[[1:16:36](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4596s)]* Let's go to Acts 28, the very last chapter of Acts. That's the good book to read, because it is a prologue to the letters of Paul.
+*[[1:16:43](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4603s)]* Let's go to Acts 28, the very last chapter of Acts. That's the good book to read, because it is a prologue to the letters of Paul.
 
-**[Acts 28:16-22](/bible/acts/28#v16)**  *[[1:16:36](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4596s)]*
+**[Acts 28:16-22](/bible/acts/28#v16)**  *[[1:16:59](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4619s)]*
 
 > <sup>[16](/bible/acts/28#v16)</sup> And when we came to Rome, the centurion delivered the prisoners to the captain of the guard: but Paul was suffered to dwell by himself with a soldier that kept him.
 
@@ -438,7 +438,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - We know that every where it is spoken against: People despise it everywhere. We hear about it, we hear people hate it all the time: it's a cult, guys are brainwashed, they're a hate group.
 
 
-**[Acts 28:28-31](/bible/acts/28#v28)**  *[[1:22:56](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4976s)]*
+**[Acts 28:28-31](/bible/acts/28#v28)**  *[[1:22:59](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=4979s)]*
 
 > <sup>[28](/bible/acts/28#v28)</sup> Be it known therefore unto you, that the salvation of God is sent unto the Gentiles, and that they will hear it.
 
@@ -455,9 +455,9 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - No man forbidding him: He had permission to do so. No man forbade him to do it. He had freedom to do what he wasn't allowed to do in Jerusalem. He had freedom from Rome to teach his people.
 
 
-*[[1:25:10](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5110s)]* So now you understand the letter of Romans. So Paul was writing to the Israelite elders and their synagogues in Rome. So when he wrote to the Israelites in Rome, he referred to them as Romans, citizens of Rome. Paul was a Roman citizen: not nationality, but citizen. So Romans chapter one to the end, he's writing to those we just read about in Acts 28. That's why Acts 28 ends with him in Rome, speaking to the Jews. Not all nations: to the Jews. Then it goes into Romans 1, which takes place after Acts.
+*[[1:25:15](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5115s)]* So now you understand the letter of Romans. So Paul was writing to the Israelite elders and their synagogues in Rome. So when he wrote to the Israelites in Rome, he referred to them as Romans, citizens of Rome. Paul was a Roman citizen: not nationality, but citizen. So Romans chapter one to the end, he's writing to those we just read about in Acts 28. That's why Acts 28 ends with him in Rome, speaking to the Jews. Not all nations: to the Jews. Then it goes into Romans 1, which takes place after Acts.
 
-**[Romans 2:17-20](/bible/romans/2#v17)**  *[[1:26:02](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5162s)]*
+**[Romans 2:17-20](/bible/romans/2#v17)**  *[[1:26:09](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5169s)]*
 
 > <sup>[17](/bible/romans/2#v17)</sup> Behold, thou art called a Jew, and restest in the law, and makest thy boast of God,
 
@@ -476,7 +476,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Which hast the form of knowledge and of the truth in the law: Knowledge and truth come from the law. Knowledge and truth come out of the law.
 
 
-**[Romans 2:22-24](/bible/romans/2#v22)**  *[[1:26:54](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5214s)]*
+**[Romans 2:22-24](/bible/romans/2#v22)**  *[[1:27:08](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5228s)]*
 
 > <sup>[22](/bible/romans/2#v22)</sup> Thou that sayest a man should not commit adultery, dost thou commit adultery? thou that abhorrest idols, dost thou commit sacrilege?
 
@@ -489,7 +489,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - For the name of God is blasphemed among the Gentiles through you, as it is written: So he's speaking to the elders, and what they were not doing. This proves he's writing to a Jew that is in Rome. Elders, or Jews that were in Rome.
 
 
-**[Isaiah 52:5](/bible/isaiah/52#v5)**  *[[1:27:45](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5265s)]*
+**[Isaiah 52:5](/bible/isaiah/52#v5)**  *[[1:28:11](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5291s)]*
 
 > <sup>[5](/bible/isaiah/52#v5)</sup> Now therefore, what have I here, saith the Lord, that my people is taken away for nought? they that rule over them make them to howl, saith the Lord; and my name continually every day is blasphemed.
 
@@ -498,7 +498,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - And my name continually every day is blasphemed: The elders are doing wrong by the people. Among our people scatter, but you do evil amongst them. You judge them being wicked, and you're wicked yourself. So Paul was writing to the Israelites in Rome. Romans.
 
 
-**[Romans 3:27-31](/bible/romans/3#v27)**  *[[1:28:37](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5317s)]*
+**[Romans 3:27-31](/bible/romans/3#v27)**  *[[1:28:54](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5334s)]*
 
 > <sup>[27](/bible/romans/3#v27)</sup> Where is boasting then? It is excluded. By what law? of works? Nay: but by the law of faith.
 
@@ -523,7 +523,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Do we then make void the law through faith? God forbid: yea, we establish the law: Just in case there's any doubts. Done away with because we have faith in Christ now? God forbid, no. Yea, we established the law. They still kept the law, still taught the law, and even offer sacrifices, because the temple was still standing. But they knew eventually it would fall. Paul says God forbid, meaning no. Yea, we establish: so we keep, or publish, or teach the law.
 
 
-**[Romans 3:9](/bible/romans/3#v9)**  *[[1:36:28](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5788s)]*
+**[Romans 3:9](/bible/romans/3#v9)**  *[[1:36:56](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5816s)]*
 
 > <sup>[9](/bible/romans/3#v9)</sup> What then? are we better than they? No, in no wise: for we have before proved both Jews and Gentiles, that they are all under sin;
 
@@ -532,7 +532,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - For we have before proved both Jews and Gentiles, that they are all under sin: Romans said for all have sinned. He says the Jews and Gentiles, that they are all under sin. But to be under the sin, you had to have been under one law, the law. The heathens were not ever under the law. So Gentiles cannot be the other nations, because all nations didn't see the laws of Moses.
 
 
-**[Daniel 9:11](/bible/daniel/9#v11)**  *[[1:37:25](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5845s)]*
+**[Daniel 9:11](/bible/daniel/9#v11)**  *[[1:37:55](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5875s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 
@@ -543,7 +543,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Because we have sinned against him: All Israel has sinned against him.
 
 
-**[Isaiah 43:27-28](/bible/isaiah/43#v27)**  *[[1:38:20](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5900s)]*
+**[Isaiah 43:27-28](/bible/isaiah/43#v27)**  *[[1:39:02](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5942s)]*
 
 > <sup>[27](/bible/isaiah/43#v27)</sup> Thy first father hath sinned, and thy teachers have transgressed against me.
 
@@ -558,16 +558,16 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - And Israel to reproaches: The shame and slavery.
 
 
-**[Romans 3:31](/bible/romans/3#v31)**  *[[1:39:11](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=5951s)]*
+**[Romans 3:31](/bible/romans/3#v31)**  *[[1:40:00](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6000s)]*
 
 > <sup>[31](/bible/romans/3#v31)</sup> Do we then make void the law through faith? God forbid: yea, we establish the law.
 
 - Yea, we establish the law: Yes, we establish the law. One more time. The law will still be established through Christ. That's the law of faith.
 
 
-*[[1:40:07](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6007s)]* Now let's get Galatians 3:10, the Christianity chapter that they run to, to confound you. And Israelites as well shall use this for some reason. Our people despise the law, and will seek any outlet they can to justify not having to keep it, period.
+*[[1:40:17](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6017s)]* Now let's get Galatians 3:10, the Christianity chapter that they run to, to confound you. And Israelites as well shall use this for some reason. Our people despise the law, and will seek any outlet they can to justify not having to keep it, period.
 
-**[Galatians 3:10-13](/bible/galatians/3#v10)**  *[[1:40:07](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6007s)]*
+**[Galatians 3:10-13](/bible/galatians/3#v10)**  *[[1:40:51](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6051s)]*
 
 > <sup>[10](/bible/galatians/3#v10)</sup> For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.
 
@@ -596,7 +596,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Christ hath redeemed us from the curse of the law, being made a curse for us: He was made a curse for us. Made a curse means killed for us. Curse of the law means the death of the law. It basically means you've received death for transgressing the law.
 
 
-**[Deuteronomy 21:22-23](/bible/deuteronomy/21#v22)**  *[[1:42:48](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6168s)]*
+**[Deuteronomy 21:22-23](/bible/deuteronomy/21#v22)**  *[[1:43:24](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6204s)]*
 
 > <sup>[22](/bible/deuteronomy/21#v22)</sup> And if a man have committed a sin worthy of death, and he be to be put to death, and thou hang him on a tree:
 >
@@ -609,7 +609,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - That thy land be not defiled: So he was hung on a tree, or hung on wood. They call it tree, or hung on wood. He was hung on the wood and the cross. He was made a curse for us: he was killed for us in this way, in his fashion.
 
 
-**[Romans 8:1-4](/bible/romans/8#v1)**  *[[1:44:29](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6269s)]*
+**[Romans 8:1-4](/bible/romans/8#v1)**  *[[1:45:03](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6303s)]*
 
 > <sup>[1](/bible/romans/8#v1)</sup> There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.
 
@@ -640,14 +640,14 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - That the righteousness of the law might be fulfilled in us: So the law is to be fulfilled in us. We must keep it.
 
 
-**[Colossians 1:25](/bible/colossians/1#v25)**  *[[1:49:52](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6592s)]*
+**[Colossians 1:25](/bible/colossians/1#v25)**  *[[1:50:08](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6608s)]*
 
 > <sup>[25](/bible/colossians/1#v25)</sup> Whereof I am made a minister, according to the dispensation of God which is given to me for you, to fulfil the word of God;
 
 - To fulfil the word of God: To fulfill means to do. To fulfill the Word of God, which is the law. The Most High gave Paul a ministry, told Paul to tell them to fulfill the Word of God through faith in Christ.
 
 
-**[Romans 6:15-16](/bible/romans/6#v15)**  *[[1:49:52](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6592s)]*
+**[Romans 6:15-16](/bible/romans/6#v15)**  *[[1:51:09](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6669s)]*
 
 > <sup>[15](/bible/romans/6#v15)</sup> What then? shall we sin, because we are not under the law, but under grace? God forbid.
 
@@ -658,7 +658,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - Whether of sin unto death, or of obedience unto righteousness?: So he's telling you, you still have to apply the commandments to faith in Christ. That doesn't change. Animal sacrifice: that's done away with. The temple is gone. We don't have animals up in here.
 
 
-**[John 8:34](/bible/john/8#v34)**  *[[1:51:50](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6710s)]*
+**[John 8:34](/bible/john/8#v34)**  *[[1:52:11](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6731s)]*
 
 > <sup>[34](/bible/john/8#v34)</sup> Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin.
 
@@ -667,14 +667,14 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 
 *[[1:52:45](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6765s)]* So what is righteousness? Because we usually use Deuteronomy 6:25; that's Old Testament. Let's see a precept to explain what makes you righteous in the New Testament. Luke 1 and verse 6: this is concerning John the Baptist parents, father and mother.
 
-**[Luke 1:6](/bible/luke/1#v6)**  *[[1:52:45](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6765s)]*
+**[Luke 1:6](/bible/luke/1#v6)**  *[[1:53:10](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6790s)]*
 
 > <sup>[6](/bible/luke/1#v6)</sup> And they were both righteous before God, walking in all the commandments and ordinances of the Lord blameless.
 
 - Walking in all the commandments and ordinances of the Lord blameless: Blameless. That's what made them righteous: keeping the laws. They kept the laws and all the commandments and the ordinances, blameless. Righteous before God.
 
 
-**[1 Corinthians 15:34](/bible/1-corinthians/15#v34)**  *[[1:53:40](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6820s)]*
+**[1 Corinthians 15:34](/bible/1-corinthians/15#v34)**  *[[1:53:56](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6836s)]*
 
 > <sup>[34](/bible/1-corinthians/15#v34)</sup> Awake to righteousness, and sin not; for some have not the knowledge of God: I speak this to your shame.
 
@@ -683,14 +683,14 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 - For some have not the knowledge of God: I speak this to your shame: Some of y'all still sin. I speak to your shame.
 
 
-**[Matthew 26:28](/bible/matthew/26#v28)**  *[[1:53:40](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6820s)]*
+**[Matthew 26:28](/bible/matthew/26#v28)**  *[[1:54:43](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6883s)]*
 
 > <sup>[28](/bible/matthew/26#v28)</sup> For this is my blood of the new testament, which is shed for many for the remission of sins.
 
 - Which is shed for many for the remission of sins: What do we do? Break bread. So his blood was shed for many, for the what? For the remission of sins. Y'all remember that, Hebrews.
 
 
-**[Hebrews 10:4](/bible/hebrews/10#v4)**  *[[1:54:43](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6883s)]*
+**[Hebrews 10:4](/bible/hebrews/10#v4)**  *[[1:55:12](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6912s)]*
 
 > <sup>[4](/bible/hebrews/10#v4)</sup> For it is not possible that the blood of bulls and of goats should take away sins.
 
@@ -703,7 +703,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
     This is just as Christ speaking to King David in Book of Psalms chapter 40 verse 7 and down. So Paul's expounding upon what he meant when he said, I will do your will.
 
 
-**[Hebrews 10:8-10](/bible/hebrews/10#v8)**  *[[1:56:17](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6977s)]*
+**[Hebrews 10:8-10](/bible/hebrews/10#v8)**  *[[1:56:18](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=6978s)]*
 
 > <sup>[8](/bible/hebrews/10#v8)</sup> Above when he said, Sacrifice and offering and burnt offerings and offering for sin thou wouldest not, neither hadst pleasure therein; which are offered by the law;
 
@@ -716,7 +716,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 > <sup>[10](/bible/hebrews/10#v10)</sup> By the which will we are sanctified through the offering of the body of Jesus Christ once for all.
 
 
-**[Hebrews 10:12-13](/bible/hebrews/10#v12)**  *[[1:57:10](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=7030s)]*
+**[Hebrews 10:12-13](/bible/hebrews/10#v12)**  *[[1:57:36](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=7056s)]*
 
 > <sup>[12](/bible/hebrews/10#v12)</sup> But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God;
 
@@ -733,7 +733,7 @@ tags: ["IUIC in the ClassRoom", "faith", "purpose", "rome", "salvation", "the-la
 
 ## In Closing
 
-*[[1:58:01](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=7081s)]* He's waiting for the Most High to allow him to unleash havoc, and to have our enemies, including his, be his footstool. That's the footstool. The Messiah is waiting to do that.
+*[[1:58:29](https://www.youtube.com/watch?v=Cp0MZRokXYw&t=7109s)]* He's waiting for the Most High to allow him to unleash havoc, and to have our enemies, including his, be his footstool. That's the footstool. The Messiah is waiting to do that.
 
 ---
 

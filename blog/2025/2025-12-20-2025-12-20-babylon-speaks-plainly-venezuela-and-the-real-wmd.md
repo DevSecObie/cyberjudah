@@ -59,7 +59,7 @@ Reading from an AI summary on whether Larry Ellison is a Zionist  *[[19:16](http
 
 </div>
 
-**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[23:28](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=1408s)]*
+**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[22:59](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=1379s)]*
 
 > <sup>[55](/bible/2-esdras/6#v55)</sup> All this have I spoken before thee, O Lord, because thou madest the world for our sakes
 
@@ -84,7 +84,7 @@ Reading from a news article on the fentanyl order  *[[30:47](https://www.youtube
 
 </div>
 
-**[Habakkuk 2:1](/bible/habakkuk/2#v1)**  *[[31:18](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=1878s)]*
+**[Habakkuk 2:1](/bible/habakkuk/2#v1)**  *[[31:32](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=1892s)]*
 
 > <sup>[1](/bible/habakkuk/2#v1)</sup> I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved.
 
@@ -117,7 +117,7 @@ Reading from a post by Donald J. Trump on Venezuela  *[[39:10](https://www.youtu
 
 </div>
 
-**[Obadiah 1:5](/bible/obadiah/1#v5)**  *[[40:24](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2424s)]*
+**[Obadiah 1:5](/bible/obadiah/1#v5)**  *[[40:47](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2447s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 
@@ -131,7 +131,7 @@ Reading from a post by Donald J. Trump on Venezuela  *[[39:10](https://www.youtu
 
 <div class="reading">
 
-Reading from a post by Donald J. Trump on Venezuela, continued  *[[42:36](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2556s)]*
+Reading from a post by Donald J. Trump on Venezuela, continued  *[[42:38](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2558s)]*
 
 > The illegitimate Maduro regime is using oil from these stolen oil fields to finance themselves. Drug terrorism, human trafficking, murder, and kidnapping.
 
@@ -155,7 +155,7 @@ Reading from a post by Donald J. Trump on Venezuela, continued  *[[42:36](https:
 
 </div>
 
-**[Psalms 64:1](/bible/psalms/64#v1)**  *[[45:27](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2727s)]*
+**[Psalms 64:1](/bible/psalms/64#v1)**  *[[45:21](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2721s)]*
 
 > <sup>[1](/bible/psalms/64#v1)</sup> Hear my voice, O God, in my prayer: preserve my life from fear of the enemy.
 
@@ -166,7 +166,7 @@ Reading from a post by Donald J. Trump on Venezuela, continued  *[[42:36](https:
 - Labels like 'illegal' and 'terrorist' are those arrows, laying a foundation for what they will do next.
 
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[49:41](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2981s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[49:35](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=2975s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -229,7 +229,7 @@ Reading from a news headline on the pardon of a former president of Honduras  *[
 
 </div>
 
-**[1 Maccabees 8:13](/bible/1-maccabees/8#v13)**  *[[1:22:50](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=4970s)]*
+**[1 Maccabees 8:13](/bible/1-maccabees/8#v13)**  *[[1:22:23](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=4943s)]*
 
 > <sup>[13](/bible/1-maccabees/8#v13)</sup> Also that, whom they would help to a kingdom, those reign; and whom again they would, they displace: finally, that they were greatly exalted:
 
@@ -294,7 +294,7 @@ Reading from slides on whether Venezuela stole US oil and land  *[[1:24:02](http
 
 </div>
 
-**[Isaiah 10:1](/bible/isaiah/10#v1)**  *[[1:30:20](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=5420s)]*
+**[Isaiah 10:1](/bible/isaiah/10#v1)**  *[[1:30:21](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=5421s)]*
 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
@@ -318,7 +318,7 @@ Reading from an excerpt on the heavy crude that Venezuela produces  *[[1:35:38](
 
 </div>
 
-**[Deuteronomy 4:6](/bible/deuteronomy/4#v6)**  *[[1:36:28](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=5788s)]*
+**[Deuteronomy 4:6](/bible/deuteronomy/4#v6)**  *[[1:37:02](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=5822s)]*
 
 > <sup>[6](/bible/deuteronomy/4#v6)</sup> Keep therefore and do them; for this is your wisdom and your understanding in the sight of the nations, which shall hear all these statutes, and say, Surely this great nation is a wise and understanding people.
 
@@ -341,7 +341,7 @@ Reading from an excerpt on the heavy crude that Venezuela produces  *[[1:35:38](
     Making the ephah small and the shekel great, and falsifying the balances by deceit.
 
 
-**[Ezekiel 28:2](/bible/ezekiel/28#v2)**  *[[1:47:48](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=6468s)]*
+**[Ezekiel 28:2](/bible/ezekiel/28#v2)**  *[[1:47:55](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=6475s)]*
 
 > <sup>[2](/bible/ezekiel/28#v2)</sup> Son of man, say unto the prince of Tyrus, Thus saith the Lord God; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; yet thou art a man, and not God, though thou set thine heart as the heart of God:
 
@@ -403,7 +403,7 @@ Reading from a thesaurus entry for "robbed", then dictionary.com, definition thr
 
 </div>
 
-**[Jeremiah 50:35](/bible/jeremiah/50#v35)**  *[[2:07:58](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=7678s)]*
+**[Jeremiah 50:35](/bible/jeremiah/50#v35)**  *[[2:07:49](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=7669s)]*
 
 > <sup>[35](/bible/jeremiah/50#v35)</sup> A sword is upon the Chaldeans, saith the Lord, and upon the inhabitants of Babylon, and upon her princes, and upon her wise men.
 
@@ -422,7 +422,7 @@ Reading from a thesaurus entry for "robbed", then dictionary.com, definition thr
     Babylon, the glory of kingdoms, shall be as when God overthrew Sodom and Gomorrah.
 
 
-**[Habakkuk 2:8](/bible/habakkuk/2#v8)**  *[[2:14:17](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8057s)]*
+**[Habakkuk 2:8](/bible/habakkuk/2#v8)**  *[[2:15:03](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8103s)]*
 
 > <sup>[8](/bible/habakkuk/2#v8)</sup> Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein.
 
@@ -431,7 +431,7 @@ Reading from a thesaurus entry for "robbed", then dictionary.com, definition thr
 - Woe to him who gets an evil covetousness to his house and builds a town with blood.
 
 
-**[Hosea 9:1](/bible/hosea/9#v1)**  *[[2:16:39](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8199s)]*
+**[Hosea 9:1](/bible/hosea/9#v1)**  *[[2:16:56](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8216s)]*
 
 > <sup>[1](/bible/hosea/9#v1)</sup> Rejoice not, O Israel, for joy, as other people: for thou hast gone a whoring from thy God, thou hast loved a reward upon every cornfloor.
 
@@ -450,7 +450,7 @@ Reading from a thesaurus entry for "robbed", then dictionary.com, definition thr
     Thou shalt serve thine enemies in hunger, thirst, nakedness and want of all things.
 
 
-**[Sirach 34:21](/bible/sirach/34#v21)**  *[[2:19:32](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8372s)]*
+**[Sirach 34:21](/bible/sirach/34#v21)**  *[[2:20:56](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8456s)]*
 
 > <sup>[21](/bible/sirach/34#v21)</sup> The bread of the needy is their life: he that defraudeth him thereof is a man of blood.
 
@@ -465,7 +465,7 @@ Reading from a thesaurus entry for "robbed", then dictionary.com, definition thr
     The principal things for the whole use of man's life are water, fire, iron, salt, flour, honey, milk, wine, oil and clothing.
 
 
-**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[2:21:47](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8507s)]*
+**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[2:21:49](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=8509s)]*
 
 > <sup>[1](/bible/lamentations/5#v1)</sup> Remember, O Lord, what is come upon us: consider, and behold our reproach.
 
@@ -598,7 +598,7 @@ Reading from slides on the Bretton Woods system, "The Deal That Reordered the Wo
 
 </div>
 
-**[Revelation 18:2](/bible/revelation/18#v2)**  *[[2:45:07](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=9907s)]*
+**[Revelation 18:2](/bible/revelation/18#v2)**  *[[2:45:44](https://www.youtube.com/watch?v=ExR7Cd5rqyQ&t=9944s)]*
 
 > <sup>[2](/bible/revelation/18#v2)</sup> And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "salvation", "wisdom"]
 
 ## Scriptures Opened
 
-**[2 Peter 2:10,12-13](/bible/2-peter/2#v10)**  *[[10:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=616s)]*
+**[2 Peter 2:10,12-13](/bible/2-peter/2#v10)**  *[[10:59](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=659s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 >
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "salvation", "wisdom"]
 - Men like this are not afraid to speak evil of dignities, which is to disrespect, go against and defect from their own elders.
 
 
-**[2 Peter 3:16-17](/bible/2-peter/3#v16)**  *[[14:51](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=891s)]*
+**[2 Peter 3:16-17](/bible/2-peter/3#v16)**  *[[15:01](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=901s)]*
 
 > <sup>[16](/bible/2-peter/3#v16)</sup> As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "salvation", "wisdom"]
 - Peter puts the men who wrestle with Paul's letters among the unlearned, the unstable and the wicked, not Paul among the false prophets.
 
 
-**[Jude 1:8,10-11](/bible/jude/1#v8)**  *[[21:53](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=1313s)]*
+**[Jude 1:8,10-11](/bible/jude/1#v8)**  *[[22:12](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=1332s)]*
 
 > <sup>[8](/bible/jude/1#v8)</sup> Likewise also these filthy dreamers defile the flesh, despise dominion, and speak evil of dignities.
 >
@@ -69,11 +69,11 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "salvation", "wisdom"]
 
 - Brothers are trying to be discreet and slick about it rather than say outright what they are teaching, but this is not new and it has been seen before.
 
-*[[25:39](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=1539s)]* **In The News: a video the Bishop brought out years ago on the origin of the Israelite schools and their successors, with the photographs of the school at 1 West 125th Street, room 211** — Played to show that the men in the room sat with those elders and have the photographs, while the men pushing the new doctrine are going off a book.
+*[[25:55](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=1555s)]* **In The News: a video the Bishop brought out years ago on the origin of the Israelite schools and their successors, with the photographs of the school at 1 West 125th Street, room 211** — Played to show that the men in the room sat with those elders and have the photographs, while the men pushing the new doctrine are going off a book.
 
 <div class="reading">
 
-Reading from the old website's history of the schools, shown in a video the Bishop brought out years ago on the origin of the Israelite schools  *[[27:56](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=1676s)]*
+Reading from the old website's history of the schools, shown in a video the Bishop brought out years ago on the origin of the Israelite schools  *[[27:59](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=1679s)]*
 
 > 1973 Moshe Ben Karim aka Masha was chosen to carry on teaching in Aba Bivvens' place where Peter Sherad also known as Yaquab … they took over the Israeli school adding up UPK, universal practical knowledge. Later in the 70s they were helped by five other brothers and they were called the seven. They were offered several million dollars by the Roshians to teach a more Christian or Jewish message of unity for all mankind.
 
@@ -90,7 +90,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
 </div>
 
 
-**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[42:47](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=2567s)]*
+**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[43:12](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=2592s)]*
 
 > <sup>[9](/bible/isaiah/28#v9)</sup> Whom shall he teach knowledge? and whom shall he make to understand doctrine? them that are weaned from the milk, and drawn from the breasts.
 >
@@ -111,7 +111,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
     Rightly dividing the word of truth is the same instruction as being weaned from the milk: here a little and there a little, and no concordance needed.
 
 
-**[Revelation 21:1](/bible/revelation/21#v1)**  *[[46:39](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=2799s)]*
+**[Revelation 21:1](/bible/revelation/21#v1)**  *[[47:25](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=2845s)]*
 
 > <sup>[1](/bible/revelation/21#v1)</sup> And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.
 
@@ -130,7 +130,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
     The gathering together of the waters he called seas, so waters and seas are the same thing in the Old Testament too.
 
 
-**[Psalms 144:7-8,11](/bible/psalms/144#v7)**  *[[49:04](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=2944s)]*
+**[Psalms 144:7-8,11](/bible/psalms/144#v7)**  *[[49:55](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=2995s)]*
 
 > <sup>[7](/bible/psalms/144#v7)</sup> Send thine hand from above; rid me, and deliver me out of great waters, from the hand of strange children;
 >
@@ -143,7 +143,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
 - The kings that salvation is given to are us, not every nation; the great waters are what we are delivered out of.
 
 
-**[Habakkuk 3:8,12-13](/bible/habakkuk/3#v8)**  *[[50:54](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3054s)]*
+**[Habakkuk 3:8,12-13](/bible/habakkuk/3#v8)**  *[[52:26](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3146s)]*
 
 > <sup>[8](/bible/habakkuk/3#v8)</sup> Was the Lord displeased against the rivers? was thine anger against the rivers? was thy wrath against the sea, that thou didst ride upon thine horses and thy chariots of salvation?
 >
@@ -166,7 +166,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
     The multitude of many people make a noise like the noise of the seas and rush like mighty waters, and God rebukes them and they flee far off.
 
 
-**[Isaiah 2:19-21](/bible/isaiah/2#v19)**  *[[54:43](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3283s)]*
+**[Isaiah 2:19-21](/bible/isaiah/2#v19)**  *[[55:14](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3314s)]*
 
 > <sup>[19](/bible/isaiah/2#v19)</sup> And they shall go into the holes of the rocks, and into the caves of the earth, for fear of the Lord, and for the glory of his majesty, when he ariseth to shake terribly the earth.
 >
@@ -179,7 +179,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
 - A man who is going to be saved does not build a bunker; the ones who know the history are hiding from the destruction, not waiting for salvation.
 
 
-**[Jeremiah 16:14-16](/bible/jeremiah/16#v14)**  *[[56:21](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3381s)]*
+**[Jeremiah 16:14-16](/bible/jeremiah/16#v14)**  *[[56:39](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3399s)]*
 
 > <sup>[14](/bible/jeremiah/16#v14)</sup> Therefore, behold, the days come, saith the Lord, that it shall no more be said, The Lord liveth, that brought up the children of Israel out of the land of Egypt;
 >
@@ -200,7 +200,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
     Israel is called God's elect by name; there is no precept anywhere that calls a nation outside Israel his elect.
 
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[1:00:28](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3628s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[1:01:19](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3679s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 >
@@ -221,7 +221,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
     When these things begin to come to pass, look up, because the chariots are showing up; and it says your redemption, not everyone's redemption.
 
 
-**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[1:06:15](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=3975s)]*
+**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[1:07:22](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4042s)]*
 
 > <sup>[6](/bible/1-timothy/3#v6)</sup> Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
 
@@ -234,7 +234,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
 - The elders and the ones you learn from determine whether or not you get the kingdom, so window shopping among teachers is not harmless.
 
 
-**[Jeremiah 30:10-11](/bible/jeremiah/30#v10)**  *[[1:08:00](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4080s)]*
+**[Jeremiah 30:10-11](/bible/jeremiah/30#v10)**  *[[1:08:58](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4138s)]*
 
 > <sup>[10](/bible/jeremiah/30#v10)</sup> Therefore fear thou not, O my servant Jacob, saith the Lord; neither be dismayed, O Israel: for, lo, I will save thee from afar, and thy seed from the land of their captivity; and Jacob shall return, and shall be in rest, and be quiet, and none shall make him afraid.
 >
@@ -248,7 +248,7 @@ Reading from the old website's history of the schools, shown in a video the Bish
 
 <div class="reading">
 
-Reading from Bible Hub, other versions of Jeremiah 30:11  *[[1:11:31](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4291s)]*
+Reading from Bible Hub, other versions of Jeremiah 30:11  *[[1:11:36](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4296s)]*
 
 > New International Version. I am with you and will save you, declares the Lord. Though I completely destroy all the nations among which I scatter you, I will not completely destroy you, I will discipline you, but only in due measure. I will not let you go entirely unpunished.
 
@@ -266,7 +266,7 @@ Reading from Bible Hub, other versions of Jeremiah 30:11  *[[1:11:31](https://ww
 
 <div class="reading">
 
-Reading from a commentary on Obadiah, from 1871  *[[1:13:26](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4406s)]*
+Reading from a commentary on Obadiah, from 1871  *[[1:13:34](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4414s)]*
 
 > This verse confirms the statement of the proceeding, that in the day of the Lord upon all nations an exact retribution shall be meed out to Edom.
 
@@ -301,7 +301,7 @@ Reading from a commentary on Obadiah, from 1871  *[[1:13:26](https://www.youtube
 </div>
 
 
-**[Isaiah 65:20](/bible/isaiah/65#v20)**  *[[1:17:07](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4627s)]*
+**[Isaiah 65:20](/bible/isaiah/65#v20)**  *[[1:17:35](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4655s)]*
 
 > <sup>[20](/bible/isaiah/65#v20)</sup> There shall be no more thence an infant of days, nor an old man that hath not filled his days: for the child shall die an hundred years old; but the sinner being an hundred years old shall be accursed.
 
@@ -312,7 +312,7 @@ Reading from a commentary on Obadiah, from 1871  *[[1:13:26](https://www.youtube
 - The child that dies a hundred years old and the sinner accursed at a hundred years old are the nations, who still carry the sinful nature that is removed from the elect.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:20:46](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4846s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:21:32](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=4892s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -327,7 +327,7 @@ Reading from a commentary on Obadiah, from 1871  *[[1:13:26](https://www.youtube
     The natural man is the sinful man: he cannot receive the things of the Spirit of God, because they are spiritually discerned and the spirit in him is the spirit of antichrist.
 
 
-**[Genesis 1:1,26](/bible/genesis/1#v1)**  *[[1:26:34](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5194s)]*
+**[Genesis 1:1,26](/bible/genesis/1#v1)**  *[[1:27:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5236s)]*
 
 > <sup>[1](/bible/genesis/1#v1)</sup> In the beginning God created the heaven and the earth.
 >
@@ -346,7 +346,7 @@ Reading from a commentary on Obadiah, from 1871  *[[1:13:26](https://www.youtube
     In the beginning was the Word, and the Word was with God, and the Word was God: the us is the Father and the Son, and the image is the Father's and his Son's.
 
 
-**[Proverbs 8:22-27,30](/bible/proverbs/8#v22)**  *[[1:29:39](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5379s)]*
+**[Proverbs 8:22-27,30](/bible/proverbs/8#v22)**  *[[1:31:41](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5501s)]*
 
 > <sup>[22](/bible/proverbs/8#v22)</sup> The Lord possessed me in the beginning of his way, before his works of old.
 >
@@ -370,7 +370,7 @@ Reading from a commentary on Obadiah, from 1871  *[[1:13:26](https://www.youtube
 
 <div class="reading">
 
-Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34:10](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5650s)]*
+Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5656s)]*
 
 > This Jesus was the son of Sirach and grandchild to Jesus of the same name with him. This man therefore lived in the latter times, after the people had been led away captive and called home again, and almost after all the prophets. Now his grandfather Jesus, as he himself witnesseth, was a man of great diligence and wisdom among the Hebrews, who did not only gather the grave and short sentences of wise men that had been before him, but himself also uttered some of his own, full of much understanding and wisdom. When as therefore the first Jesus died,
 
@@ -397,7 +397,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 </div>
 
 
-**[Sirach 24:3-8](/bible/sirach/24#v3)**  *[[1:36:22](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5782s)]*
+**[Sirach 24:3-8](/bible/sirach/24#v3)**  *[[1:36:42](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=5802s)]*
 
 > <sup>[3](/bible/sirach/24#v3)</sup> I came out of the mouth of the most High, and covered the earth as a cloud.
 
@@ -426,7 +426,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     Thou art my Son, this day have I begotten thee: David recites what the Father said to the Son, and the moment he was made the nations were given him for his inheritance.
 
 
-**[2 Esdras 3:5](/bible/2-esdras/3#v5)**  *[[1:42:48](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6168s)]*
+**[2 Esdras 3:5](/bible/2-esdras/3#v5)**  *[[1:44:08](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6248s)]*
 
 > <sup>[5](/bible/2-esdras/3#v5)</sup> And gavest a body unto Adam without soul, which was the workmanship of thine hands, and didst breathe into him the breath of life, and he was made living before thee.
 
@@ -445,7 +445,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     Now the Lord is that Spirit: so the breath of life, the spirit of life, is Christ, and that is what was breathed into Adam.
 
 
-**[Wisdom of Solomon 7:25-26](/bible/wisdom-of-solomon/7#v25)**  *[[1:47:03](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6423s)]*
+**[Wisdom of Solomon 7:25-26](/bible/wisdom-of-solomon/7#v25)**  *[[1:47:52](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6472s)]*
 
 > <sup>[25](/bible/wisdom-of-solomon/7#v25)</sup> For she is the breath of the power of God, and a pure influence flowing from the glory of the Almighty: therefore can no defiled thing fall into her.
 >
@@ -456,7 +456,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - The brightness of the everlasting light, the unspotted mirror of the power of God and the image of his goodness are the same words Hebrews uses of the Son.
 
 
-**[Hebrews 1:2-3](/bible/hebrews/1#v2)**  *[[1:48:34](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6514s)]*
+**[Hebrews 1:2-3](/bible/hebrews/1#v2)**  *[[1:48:55](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6535s)]*
 
 > <sup>[2](/bible/hebrews/1#v2)</sup> Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
 >
@@ -475,7 +475,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     Being but one she can do all things, and in all ages entering into holy souls she maketh them friends of God and prophets.
 
 
-**[2 Corinthians 5:4](/bible/2-corinthians/5#v4)**  *[[1:51:04](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6664s)]*
+**[2 Corinthians 5:4](/bible/2-corinthians/5#v4)**  *[[1:51:33](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6693s)]*
 
 > <sup>[4](/bible/2-corinthians/5#v4)</sup> For we that are in this tabernacle do groan, being burdened: not for that we would be unclothed, but clothed upon, that mortality might be swallowed up of life.
 
@@ -511,7 +511,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     Him that inspired into him an active soul and breathed in him a living spirit: Adam was a body first, and then the Father put Christ in it.
 
 
-**[2 Esdras 3:6](/bible/2-esdras/3#v6)**  *[[1:56:23](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=6983s)]*
+**[2 Esdras 3:6](/bible/2-esdras/3#v6)**  *[[1:57:09](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=7029s)]*
 
 > <sup>[6](/bible/2-esdras/3#v6)</sup> And thou leadest him into paradise, which thy right hand had planted, before ever the earth came forward.
 
@@ -528,7 +528,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     The garden eastward in Eden is not flowers and roses and trees; the garden of God is paradise, and that is where the man he formed was put.
 
 
-**[2 Esdras 8:52](/bible/2-esdras/8#v52)**  *[[1:58:55](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=7135s)]*
+**[2 Esdras 8:52](/bible/2-esdras/8#v52)**  *[[1:58:53](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=7133s)]*
 
 > <sup>[52](/bible/2-esdras/8#v52)</sup> For unto you is paradise opened, the tree of life is planted, the time to come is prepared, plenteousness is made ready, a city is builded, and rest is allowed, yea, perfect goodness and wisdom.
 
@@ -539,7 +539,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Adam was made of the earth, which was not perfect and was fallible, so the stay was temporary, because flesh and blood cannot inherit the kingdom.
 
 
-**[2 Esdras 10:27,44](/bible/2-esdras/10#v27)**  *[[2:02:02](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=7322s)]*
+**[2 Esdras 10:27,44](/bible/2-esdras/10#v27)**  *[[2:03:12](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=7392s)]*
 
 > <sup>[27](/bible/2-esdras/10#v27)</sup> And I looked, and, behold, the woman appeared unto me no more, but there was a city builded, and a large place shewed itself from the foundations: then was I afraid, and cried with a loud voice, and said,
 >
@@ -550,7 +550,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Uriel tells him what it meant: the woman he saw is Zion, and in the place where the Highest begins to show his city no man's building is able to stand.
 
 
-**[2 Esdras 7:26](/bible/2-esdras/7#v26)**  *[[2:08:32](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=7712s)]*
+**[2 Esdras 7:26](/bible/2-esdras/7#v26)**  *[[2:08:54](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=7734s)]*
 
 > <sup>[26](/bible/2-esdras/7#v26)</sup> Behold, the time shall come, that these tokens which I have told thee shall come to pass, and the bride shall appear, and she coming forth shall be seen, that now is withdrawn from the earth.
 
@@ -567,7 +567,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     The holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband: that is the bridal woman Ezra saw, put back on the earth.
 
 
-**[Sirach 24:9-10](/bible/sirach/24#v9)**  *[[2:13:53](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8033s)]*
+**[Sirach 24:9-10](/bible/sirach/24#v9)**  *[[2:14:26](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8066s)]*
 
 > <sup>[9](/bible/sirach/24#v9)</sup> He created me from the beginning before the world, and I shall never fail.
 
@@ -584,7 +584,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 > <sup>[10](/bible/sirach/24#v10)</sup> In the holy tabernacle I served before him; and so was I established in Sion.
 
 
-**[John 16:25](/bible/john/16#v25)**  *[[2:15:32](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8132s)]*
+**[John 16:25](/bible/john/16#v25)**  *[[2:15:45](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8145s)]*
 
 > <sup>[25](/bible/john/16#v25)</sup> These things have I spoken unto you in proverbs: but the time cometh, when I shall no more speak unto you in proverbs, but I shall shew you plainly of the Father.
 
@@ -593,7 +593,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Solomon wrote the Proverbs, which is why wisdom in them is called a she, and the time comes when he shows them plainly of the Father instead.
 
 
-**[Psalms 78:1-3](/bible/psalms/78#v1)**  *[[2:16:18](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8178s)]*
+**[Psalms 78:1-3](/bible/psalms/78#v1)**  *[[2:16:43](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8203s)]*
 
 > <sup>[1](/bible/psalms/78#v1)</sup> Give ear, O my people, to my law: incline your ears to the words of my mouth.
 >
@@ -606,7 +606,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Our fathers told us those dark sayings, and our fathers were quoting Moses and the prophets, so Moses spoke dark sentences too.
 
 
-**[2 Esdras 14:5-6](/bible/2-esdras/14#v5)**  *[[2:18:09](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8289s)]*
+**[2 Esdras 14:5-6](/bible/2-esdras/14#v5)**  *[[2:18:47](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8327s)]*
 
 > <sup>[5](/bible/2-esdras/14#v5)</sup> And told him many wondrous things, and shewed him the secrets of the times, and the end; and commanded him, saying,
 >
@@ -625,7 +625,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     I have multiplied visions and used similitudes by the ministry of the prophets: the prophets spoke in parables, proverbs and dark sayings as well.
 
 
-**[Wisdom of Solomon 8:8](/bible/wisdom-of-solomon/8#v8)**  *[[2:20:39](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8439s)]*
+**[Wisdom of Solomon 8:8](/bible/wisdom-of-solomon/8#v8)**  *[[2:20:42](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8442s)]*
 
 > <sup>[8](/bible/wisdom-of-solomon/8#v8)</sup> If a man desire much experience, she knoweth things of old, and conjectureth aright what is to come: she knoweth the subtilties of speeches, and can expound dark sentences: she foreseeth signs and wonders, and the events of seasons and times.
 
@@ -634,7 +634,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - To conjecture aright what is to come is from what the Bible says, not making things up the way the nation-salvation doctrine does.
 
 
-**[Deuteronomy 4:5-6](/bible/deuteronomy/4#v5)**  *[[2:22:27](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8547s)]*
+**[Deuteronomy 4:5-6](/bible/deuteronomy/4#v5)**  *[[2:22:44](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8564s)]*
 
 > <sup>[5](/bible/deuteronomy/4#v5)</sup> Behold, I have taught you statutes and judgments, even as the Lord my God commanded me, that ye should do so in the land whither ye go to possess it.
 >
@@ -651,7 +651,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     The covenant that was confirmed before of God in Christ, the law: so covenant, law and wisdom are all the same thing.
 
 
-**[Galatians 4:22-24,30](/bible/galatians/4#v22)**  *[[2:25:00](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8700s)]*
+**[Galatians 4:22-24,30](/bible/galatians/4#v22)**  *[[2:25:44](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=8744s)]*
 
 - Paul calls the history of Abraham's two sons the law, which tells you what the law is and that the Old Testament is layers.
 
@@ -668,7 +668,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 > <sup>[30](/bible/galatians/4#v30)</sup> Nevertheless what saith the scripture? Cast out the bondwoman and her son: for the son of the bondwoman shall not be heir with the son of the freewoman.
 
 
-**[1 Kings 4:32](/bible/1-kings/4#v32)**  *[[2:30:03](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9003s)]*
+**[1 Kings 4:32](/bible/1-kings/4#v32)**  *[[2:30:37](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9037s)]*
 
 > <sup>[32](/bible/1-kings/4#v32)</sup> And he spake three thousand proverbs: and his songs were a thousand and five.
 
@@ -683,7 +683,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     The countries marvelled at thee for thy songs, and proverbs, and parables, and interpretation: Sirach says the same thing about Solomon.
 
 
-**[1 Corinthians 1:24](/bible/1-corinthians/1#v24)**  *[[2:31:54](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9114s)]*
+**[1 Corinthians 1:24](/bible/1-corinthians/1#v24)**  *[[2:32:14](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9134s)]*
 
 > <sup>[24](/bible/1-corinthians/1#v24)</sup> But unto them which are called, both Jews and Greeks, Christ the power of God, and the wisdom of God.
 
@@ -711,7 +711,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 > <sup>[13](/bible/sirach/24#v13)</sup> I was exalted like a cedar in Libanus, and as a cypress tree upon the mountains of Hermon.
 
 
-**[Genesis 2:18,20-23](/bible/genesis/2#v18)**  *[[2:41:54](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9714s)]*
+**[Genesis 2:18,20-23](/bible/genesis/2#v18)**  *[[2:42:01](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9721s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 >
@@ -730,7 +730,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Eve was in Adam before she was ever taken out of him, and woman means out of man: that is the pattern the whole class is built on.
 
 
-**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[2:45:42](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9942s)]*
+**[2 Esdras 3:21](/bible/2-esdras/3#v21)**  *[[2:46:14](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9974s)]*
 
 > <sup>[21](/bible/2-esdras/3#v21)</sup> For the first Adam bearing a wicked heart transgressed, and was overcome; and so be all they that are born of him.
 
@@ -739,7 +739,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - He bore a wicked heart because of what he was made of, the earth, which is corrupt, and so are all they that are born of him.
 
 
-**[2 Esdras 6:53-55](/bible/2-esdras/6#v53)**  *[[2:46:35](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=9995s)]*
+**[2 Esdras 6:53-55](/bible/2-esdras/6#v53)**  *[[2:47:22](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10042s)]*
 
 - Adam was made on the sixth day, after the beasts and the cattle and the creeping things, not the fifth and not the fourth.
 
@@ -754,7 +754,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 > <sup>[55](/bible/2-esdras/6#v55)</sup> All this have I spoken before thee, O Lord, because thou madest the world for our sakes
 
 
-**[Wisdom of Solomon 10:1-2](/bible/wisdom-of-solomon/10#v1)**  *[[2:49:11](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10151s)]*
+**[Wisdom of Solomon 10:1-2](/bible/wisdom-of-solomon/10#v1)**  *[[2:49:51](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10191s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/10#v1)</sup> She preserved the first formed father of the world, that was created alone, and brought him out of his fall,
 
@@ -771,7 +771,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 > <sup>[2](/bible/wisdom-of-solomon/10#v2)</sup> And gave him power to rule all things.
 
 
-**[Revelation 3:14](/bible/revelation/3#v14)**  *[[2:52:56](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10376s)]*
+**[Revelation 3:14](/bible/revelation/3#v14)**  *[[2:53:34](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10414s)]*
 
 > <sup>[14](/bible/revelation/3#v14)</sup> And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;
 
@@ -780,7 +780,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - He is the first thing the Father made, and you do not have to believe it.
 
 
-**[Colossians 1:15-18](/bible/colossians/1#v15)**  *[[2:54:40](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10480s)]*
+**[Colossians 1:15-18](/bible/colossians/1#v15)**  *[[2:54:52](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10492s)]*
 
 > <sup>[15](/bible/colossians/1#v15)</sup> Who is the image of the invisible God, the firstborn of every creature:
 >
@@ -797,7 +797,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - That is why he has the preeminence in all things, as the everlasting father of everything, though not his own Father and not the Ancient of days.
 
 
-**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[2:59:36](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10776s)]*
+**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[3:00:47](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10847s)]*
 
 > <sup>[2](/bible/hebrews/12#v2)</sup> Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.
 
@@ -814,7 +814,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     Being made perfect, he became the author of eternal salvation unto all them that obey him.
 
 
-**[Revelation 1:1](/bible/revelation/1#v1)**  *[[3:03:05](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=10985s)]*
+**[Revelation 1:1](/bible/revelation/1#v1)**  *[[3:03:25](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11005s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
@@ -823,7 +823,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - So when you read Isaiah, Jeremiah, Daniel or Revelation, the one who showed the prophets those things is the author of our faith.
 
 
-**[Matthew 6:9](/bible/matthew/6#v9)**  *[[3:08:36](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11316s)]*
+**[Matthew 6:9](/bible/matthew/6#v9)**  *[[3:08:52](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11332s)]*
 
 > <sup>[9](/bible/matthew/6#v9)</sup> After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.
 
@@ -832,7 +832,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - There is a hierarchy and an order in the godhead; you do not go directly, and the heavenly Father is not up there without order.
 
 
-**[John 15:1,5](/bible/john/15#v1)**  *[[3:11:52](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11512s)]*
+**[John 15:1,5](/bible/john/15#v1)**  *[[3:11:56](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11516s)]*
 
 > <sup>[1](/bible/john/15#v1)</sup> I am the true vine, and my Father is the husbandman.
 
@@ -843,7 +843,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 > <sup>[5](/bible/john/15#v5)</sup> I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.
 
 
-**[Ezekiel 31:3-6,8-9](/bible/ezekiel/31#v3)**  *[[3:12:39](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11559s)]*
+**[Ezekiel 31:3-6,8-9](/bible/ezekiel/31#v3)**  *[[3:13:44](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11624s)]*
 
 > <sup>[3](/bible/ezekiel/31#v3)</sup> Behold, the Assyrian was a cedar in Lebanon with fair branches, and with a shadowing shroud, and of an high stature; and his top was among the thick boughs.
 >
@@ -870,7 +870,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     The tree planted by the rivers of water is the man whose delight is in the law of the Lord, so the water is God's laws, his commandments, his wisdom.
 
 
-**[Genesis 49:10](/bible/genesis/49#v10)**  *[[3:18:05](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11885s)]*
+**[Genesis 49:10](/bible/genesis/49#v10)**  *[[3:18:35](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=11915s)]*
 
 > <sup>[10](/bible/genesis/49#v10)</sup> The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be.
 
@@ -879,7 +879,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Shiloh means the peaceable one, and so does Solomon: when Solomon ruled there was peace, and when Christ returns there will be peace for our people.
 
 
-**[Isaiah 48:1](/bible/isaiah/48#v1)**  *[[3:21:03](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=12063s)]*
+**[Isaiah 48:1](/bible/isaiah/48#v1)**  *[[3:21:15](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=12075s)]*
 
 > <sup>[1](/bible/isaiah/48#v1)</sup> Hear ye this, O house of Jacob, which are called by the name of Israel, and are come forth out of the waters of Judah, which swear by the name of the Lord, and make mention of the God of Israel, but not in truth, nor in righteousness.
 
@@ -907,7 +907,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - As a nation put into a land we were formed last, which is the first shall be last and the last shall be first; as a people we were first.
 
 
-**[Ephesians 1:17-18](/bible/ephesians/1#v17)**  *[[4:27:13](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16033s)]*
+**[Ephesians 1:17-18](/bible/ephesians/1#v17)**  *[[4:28:05](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16085s)]*
 
 > <sup>[17](/bible/ephesians/1#v17)</sup> That the God of our Lord Jesus Christ, the Father of glory, may give unto you the spirit of wisdom and revelation in the knowledge of him:
 
@@ -926,7 +926,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 > <sup>[18](/bible/ephesians/1#v18)</sup> The eyes of your understanding being enlightened; that ye may know what is the hope of his calling, and what the riches of the glory of his inheritance in the saints,
 
 
-**[Sirach 24:18](/bible/sirach/24#v18)**  *[[4:34:28](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16468s)]*
+**[Sirach 24:18](/bible/sirach/24#v18)**  *[[4:35:07](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16507s)]*
 
 > <sup>[18](/bible/sirach/24#v18)</sup> I am the mother of fair love, and fear, and knowledge, and holy hope: I therefore, being eternal, am given to all my children which are named of him.
 
@@ -935,7 +935,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Given to all my children which are named of him means the Father named which ones are Christ's children and which are not.
 
 
-**[1 John 5:20](/bible/1-john/5#v20)**  *[[4:36:28](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16588s)]*
+**[1 John 5:20](/bible/1-john/5#v20)**  *[[4:37:18](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16638s)]*
 
 > <sup>[20](/bible/1-john/5#v20)</sup> And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life.
 
@@ -952,7 +952,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     This is life eternal, that they might know thee the only true God, and Jesus Christ whom thou hast sent: the only true God is his Father.
 
 
-**[John 17:5,22-24](/bible/john/17#v5)**  *[[4:39:36](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16776s)]*
+**[John 17:5,22-24](/bible/john/17#v5)**  *[[4:39:41](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=16781s)]*
 
 > <sup>[5](/bible/john/17#v5)</sup> And now, O Father, glorify thou me with thine own self with the glory which I had with thee before the world was.
 >
@@ -979,7 +979,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     But wisdom is justified of all her children: wisdom, which is Christ, is received and understood by his own.
 
 
-**[Hebrews 1:4-6](/bible/hebrews/1#v4)**  *[[4:49:55](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=17395s)]*
+**[Hebrews 1:4-6](/bible/hebrews/1#v4)**  *[[4:49:53](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=17393s)]*
 
 > <sup>[4](/bible/hebrews/1#v4)</sup> Being made so much better than the angels, as he hath by inheritance obtained a more excellent name than they.
 >
@@ -994,7 +994,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Paul pulls Psalms and then runs all the way to 2 Samuel for the same point: that is line upon line and rightly dividing, not a Strong's or a commentary.
 
 
-**[2 Samuel 7:13-14](/bible/2-samuel/7#v13)**  *[[4:52:12](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=17532s)]*
+**[2 Samuel 7:13-14](/bible/2-samuel/7#v13)**  *[[4:53:08](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=17588s)]*
 
 > <sup>[13](/bible/2-samuel/7#v13)</sup> He shall build an house for my name, and I will stablish the throne of his kingdom for ever.
 >
@@ -1013,7 +1013,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     Rather being good, I came into a body undefiled: Solomon's body was defiled and Christ's was not, and Solomon knew who he was.
 
 
-**[Revelation 4:2-4,8](/bible/revelation/4#v2)**  *[[4:57:39](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=17859s)]*
+**[Revelation 4:2-4,8](/bible/revelation/4#v2)**  *[[4:58:14](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=17894s)]*
 
 > <sup>[2](/bible/revelation/4#v2)</sup> And immediately I was in the spirit: and, behold, a throne was set in heaven, and one sat on the throne.
 >
@@ -1032,7 +1032,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 
 *[[5:04:48](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=18288s)]* **In The News: the Living Tribunal from Marvel comics put up on the screen, and the Bifrost from Thor** — The entity with the three faces that answers to the one above all, and the long glass bridge with the colour running through it, are the four beasts with their faces and the sea of glass like unto crystal. Esau knows what is up there and puts it in the movies; it is our own people who are confused.
 
-**[Revelation 5:2-7,9-10](/bible/revelation/5#v2)**  *[[5:09:14](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=18554s)]*
+**[Revelation 5:2-7,9-10](/bible/revelation/5#v2)**  *[[5:11:14](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=18674s)]*
 
 > <sup>[2](/bible/revelation/5#v2)</sup> And I saw a strong angel proclaiming with a loud voice, Who is worthy to open the book, and to loose the seals thereof?
 >
@@ -1063,7 +1063,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     The four and twenty elders which sat before God had thrones, not benches; and if they have thrones, so does the Son.
 
 
-**[1 Peter 3:21-22](/bible/1-peter/3#v21)**  *[[5:20:51](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19251s)]*
+**[1 Peter 3:21-22](/bible/1-peter/3#v21)**  *[[5:21:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19276s)]*
 
 > <sup>[21](/bible/1-peter/3#v21)</sup> The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ:
 >
@@ -1076,7 +1076,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Those seals opening is history unfolding: nations coming into existence, technology increasing, the bombs made, us waking up, the world coming to an end, our captivity ended.
 
 
-**[Revelation 3:21](/bible/revelation/3#v21)**  *[[5:22:33](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19353s)]*
+**[Revelation 3:21](/bible/revelation/3#v21)**  *[[5:23:20](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19400s)]*
 
 > <sup>[21](/bible/revelation/3#v21)</sup> To him that overcometh will I grant to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne.
 
@@ -1085,7 +1085,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - To him that overcometh will I grant to sit with me in my throne is what we are fighting for, the same access by the same steps.
 
 
-**[Psalms 110:1](/bible/psalms/110#v1)**  *[[5:25:53](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19553s)]*
+**[Psalms 110:1](/bible/psalms/110#v1)**  *[[5:25:47](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19547s)]*
 
 > <sup>[1](/bible/psalms/110#v1)</sup> The Lord said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.
 
@@ -1096,7 +1096,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - He is waiting for the Father to tell him to come, which means two separate entities; a man does not sit and wait for himself.
 
 
-**[Matthew 22:42-45](/bible/matthew/22#v42)**  *[[5:29:19](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19759s)]*
+**[Matthew 22:42-45](/bible/matthew/22#v42)**  *[[5:30:11](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=19811s)]*
 
 > <sup>[42](/bible/matthew/22#v42)</sup> Saying, What think ye of Christ? whose son is he? They say unto him, The Son of David.
 >
@@ -1132,7 +1132,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     I called upon the Lord, the Father of my Lord: that is who Solomon called upon, and it is the same two.
 
 
-**[Hebrews 1:7-9,14](/bible/hebrews/1#v7)**  *[[5:36:43](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=20203s)]*
+**[Hebrews 1:7-9,14](/bible/hebrews/1#v7)**  *[[5:37:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=20236s)]*
 
 > <sup>[7](/bible/hebrews/1#v7)</sup> And of the angels he saith, Who maketh his angels spirits, and his ministers a flame of fire.
 >
@@ -1147,7 +1147,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - Paul puts Psalms 45 in the Son's mouth and tells you plainly who it was said to; and the angels are sent to minister to the heirs of salvation, which is us.
 
 
-**[Hebrews 2:10-13](/bible/hebrews/2#v10)**  *[[5:39:18](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=20358s)]*
+**[Hebrews 2:10-13](/bible/hebrews/2#v10)**  *[[5:39:52](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=20392s)]*
 
 > <sup>[10](/bible/hebrews/2#v10)</sup> For it became him, for whom are all things, and by whom are all things, in bringing many sons unto glory, to make the captain of their salvation perfect through sufferings.
 >
@@ -1172,7 +1172,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     I and the children whom the Lord hath given me are for signs and for wonders in Israel: Christ was a sign, the disciples were signs, and the prophets were signs.
 
 
-**[Hebrews 2:14,16-17](/bible/hebrews/2#v14)**  *[[5:47:13](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=20833s)]*
+**[Hebrews 2:14,16-17](/bible/hebrews/2#v14)**  *[[5:47:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=20836s)]*
 
 > <sup>[14](/bible/hebrews/2#v14)</sup> Forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, the devil;
 >
@@ -1193,7 +1193,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     I am the root and the offspring of David: he formed David and he came out of David, which is why he asked the Pharisees that question.
 
 
-**[1 Samuel 8:5-7](/bible/1-samuel/8#v5)**  *[[5:52:41](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=21161s)]*
+**[1 Samuel 8:5-7](/bible/1-samuel/8#v5)**  *[[5:53:02](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=21182s)]*
 
 > <sup>[5](/bible/1-samuel/8#v5)</sup> And said unto him, Behold, thou art old, and thy sons walk not in thy ways: now make us a king to judge us like all the nations.
 >
@@ -1216,7 +1216,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     One from among thy brethren shalt thou set king over thee, and not a stranger: that is the law the elders asked under.
 
 
-**[Isaiah 62:2-5](/bible/isaiah/62#v2)**  *[[5:57:19](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=21439s)]*
+**[Isaiah 62:2-5](/bible/isaiah/62#v2)**  *[[5:58:02](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=21482s)]*
 
 > <sup>[2](/bible/isaiah/62#v2)</sup> And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the Lord shall name.
 >
@@ -1239,7 +1239,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
     I have espoused you to one husband, that I may present you as a chaste virgin to Christ: that is the same ten virgins.
 
 
-**[2 Esdras 6:57-58](/bible/2-esdras/6#v57)**  *[[6:01:45](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=21705s)]*
+**[2 Esdras 6:57-58](/bible/2-esdras/6#v57)**  *[[6:01:57](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=21717s)]*
 
 > <sup>[57](/bible/2-esdras/6#v57)</sup> And now, O Lord, behold, these heathen, which have ever been reputed as nothing, have begun to be lords over us, and to devour us.
 >
@@ -1252,7 +1252,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - And thy fervent lover is us being his wife: so he is our God, our father, our brother and our husband as a nation of people, which is oh my God and my Lord.
 
 
-**[Romans 8:16-17,23](/bible/romans/8#v16)**  *[[6:09:32](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=22172s)]*
+**[Romans 8:16-17,23](/bible/romans/8#v16)**  *[[6:09:56](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=22196s)]*
 
 > <sup>[16](/bible/romans/8#v16)</sup> The Spirit itself beareth witness with our spirit, that we are the children of God:
 >
@@ -1284,7 +1284,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 - And so do the glory, both covenants, the giving of the law, the service of God and the promises.
 
 
-**[Romans 8:29-30](/bible/romans/8#v29)**  *[[6:27:20](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=23240s)]*
+**[Romans 8:29-30](/bible/romans/8#v29)**  *[[6:27:07](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=23227s)]*
 
 > <sup>[29](/bible/romans/8#v29)</sup> For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren.
 >
@@ -1306,7 +1306,7 @@ Reading from *Ecclesiasticus*, the prologue made by an uncertain author  *[[1:34
 
 <div class="reading">
 
-Reading from a definition of the word predestinate  *[[6:28:26](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=23306s)]*
+Reading from a definition of the word predestinate  *[[6:28:28](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=23308s)]*
 
 > Predestined means something is decided or determined in advance,
 
@@ -1319,7 +1319,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 </div>
 
 
-**[Ephesians 1:3-5](/bible/ephesians/1#v3)**  *[[6:36:25](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=23785s)]*
+**[Ephesians 1:3-5](/bible/ephesians/1#v3)**  *[[6:37:11](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=23831s)]*
 
 > <sup>[3](/bible/ephesians/1#v3)</sup> Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ:
 
@@ -1340,7 +1340,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 > <sup>[5](/bible/ephesians/1#v5)</sup> Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will,
 
 
-**[John 10:16](/bible/john/10#v16)**  *[[6:42:29](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24149s)]*
+**[John 10:16](/bible/john/10#v16)**  *[[6:42:57](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24177s)]*
 
 > <sup>[16](/bible/john/10#v16)</sup> And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd.
 
@@ -1359,7 +1359,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     That he should gather together in one the children of God that were scattered abroad: the other sheep are the Israelites, all twelve tribes.
 
 
-**[2 Timothy 1:9](/bible/2-timothy/1#v9)**  *[[6:44:53](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24293s)]*
+**[2 Timothy 1:9](/bible/2-timothy/1#v9)**  *[[6:45:01](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24301s)]*
 
 > <sup>[9](/bible/2-timothy/1#v9)</sup> Who hath saved us, and called us with an holy calling, not according to our works, but according to his own purpose and grace, which was given us in Christ Jesus before the world began,
 
@@ -1368,7 +1368,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - That is why he told Jeremiah, Before I formed thee in the belly I knew thee.
 
 
-**[Acts 7:38](/bible/acts/7#v38)**  *[[6:45:41](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24341s)]*
+**[Acts 7:38](/bible/acts/7#v38)**  *[[6:45:57](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24357s)]*
 
 > <sup>[38](/bible/acts/7#v38)</sup> This is he, that was in the church in the wilderness with the angel which spake to him in the mount Sina, and with our fathers: who received the lively oracles to give unto us:
 
@@ -1377,7 +1377,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - And it says the angel spake to him in the mount Sinai: that is the voice they heard, not the Father.
 
 
-**[Ephesians 5:23,25,30-32](/bible/ephesians/5#v23)**  *[[6:46:36](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24396s)]*
+**[Ephesians 5:23,25,30-32](/bible/ephesians/5#v23)**  *[[6:47:30](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24450s)]*
 
 > <sup>[23](/bible/ephesians/5#v23)</sup> For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body.
 >
@@ -1396,7 +1396,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - We are members of his body, of his flesh and of his bones, just as Eve was to Adam; that is what being chosen in Christ means, and it is called a great mystery.
 
 
-**[Isaiah 43:10-11,15](/bible/isaiah/43#v10)**  *[[6:50:09](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24609s)]*
+**[Isaiah 43:10-11,15](/bible/isaiah/43#v10)**  *[[6:50:46](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24646s)]*
 
 > <sup>[10](/bible/isaiah/43#v10)</sup> Ye are my witnesses, saith the Lord, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.
 >
@@ -1421,7 +1421,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     The unclean spirit said, I know thee who thou art, the Holy One of God, and Christ told him to hold his peace and come out, because he did not want it known.
 
 
-**[Acts 2:29-31](/bible/acts/2#v29)**  *[[6:54:48](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24888s)]*
+**[Acts 2:29-31](/bible/acts/2#v29)**  *[[6:55:22](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24922s)]*
 
 > <sup>[29](/bible/acts/2#v29)</sup> Men and brethren, let me freely speak unto you of the patriarch David, that he is both dead and buried, and his sepulchre is with us unto this day.
 >
@@ -1440,7 +1440,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Thou wilt not suffer thine Holy One to see corruption: that is Christ speaking through David about himself.
 
 
-**[Isaiah 45:11](/bible/isaiah/45#v11)**  *[[6:55:46](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24946s)]*
+**[Isaiah 45:11](/bible/isaiah/45#v11)**  *[[6:56:29](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=24989s)]*
 
 > <sup>[11](/bible/isaiah/45#v11)</sup> Thus saith the Lord, the Holy One of Israel, and his Maker, Ask me of things to come concerning my sons, and concerning the work of my hands command ye me.
 
@@ -1459,7 +1459,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Blessed be my rock, and exalted be the God of the rock of my salvation: the rock and the God of the rock, the same two as the Holy One and his Maker.
 
 
-**[Isaiah 54:5](/bible/isaiah/54#v5)**  *[[6:59:21](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25161s)]*
+**[Isaiah 54:5](/bible/isaiah/54#v5)**  *[[6:59:49](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25189s)]*
 
 > <sup>[5](/bible/isaiah/54#v5)</sup> For thy Maker is thine husband; the Lord of hosts is his name; and thy Redeemer the Holy One of Israel; The God of the whole earth shall he be called.
 
@@ -1468,7 +1468,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - The Lord of hosts and the God of the whole earth are titles they share; the Ancient of days and the most High are not.
 
 
-**[Isaiah 57:15](/bible/isaiah/57#v15)**  *[[7:01:11](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25271s)]*
+**[Isaiah 57:15](/bible/isaiah/57#v15)**  *[[7:01:18](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25278s)]*
 
 > <sup>[15](/bible/isaiah/57#v15)</sup> For thus saith the high and lofty One that inhabiteth eternity, whose name is Holy; I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones.
 
@@ -1479,7 +1479,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - That one is not Christ at all.
 
 
-**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[7:02:10](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25330s)]*
+**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[7:03:06](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25386s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 >
@@ -1492,7 +1492,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - The government upon his shoulder is Israel's government, upon the throne of David, established with judgment and justice from henceforth even for ever.
 
 
-**[Jeremiah 23:5-6](/bible/jeremiah/23#v5)**  *[[7:04:41](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25481s)]*
+**[Jeremiah 23:5-6](/bible/jeremiah/23#v5)**  *[[7:05:23](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25523s)]*
 
 > <sup>[5](/bible/jeremiah/23#v5)</sup> Behold, the days come, saith the Lord, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth.
 >
@@ -1505,7 +1505,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - No Father ever came out of David's line, so the capital letters settle nothing.
 
 
-**[Isaiah 6:1-3,5,8-10](/bible/isaiah/6#v1)**  *[[7:06:27](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25587s)]*
+**[Isaiah 6:1-3,5,8-10](/bible/isaiah/6#v1)**  *[[7:07:17](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25637s)]*
 
 > <sup>[1](/bible/isaiah/6#v1)</sup> In the year that king Uzziah died I saw also the Lord sitting upon a throne, high and lifted up, and his train filled the temple.
 >
@@ -1530,7 +1530,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - The charge is to make the heart of this people fat, their ears heavy and their eyes shut, lest they understand and convert and be healed.
 
 
-**[John 12:40-41](/bible/john/12#v40)**  *[[7:11:43](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25903s)]*
+**[John 12:40-41](/bible/john/12#v40)**  *[[7:13:03](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=25983s)]*
 
 > <sup>[40](/bible/john/12#v40)</sup> He hath blinded their eyes, and hardened their heart; that they should not see with their eyes, nor understand with their heart, and be converted, and I should heal them.
 >
@@ -1543,7 +1543,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - So the King, the Lord of hosts on the throne, was the Son; the capital letters cannot tell you who is who.
 
 
-**[Isaiah 8:13-14](/bible/isaiah/8#v13)**  *[[7:14:26](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26066s)]*
+**[Isaiah 8:13-14](/bible/isaiah/8#v13)**  *[[7:14:37](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26077s)]*
 
 > <sup>[13](/bible/isaiah/8#v13)</sup> Sanctify the Lord of hosts himself; and let him be your fear, and let him be your dread.
 >
@@ -1560,7 +1560,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Peter names that stone of stumbling and rock of offence, and it is Christ, so the Lord of hosts in Isaiah 8 is Christ.
 
 
-**[John 14:8-9](/bible/john/14#v8)**  *[[7:16:02](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26162s)]*
+**[John 14:8-9](/bible/john/14#v8)**  *[[7:17:23](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26243s)]*
 
 > <sup>[8](/bible/john/14#v8)</sup> Philip saith unto him, Lord, shew us the Father, and it sufficeth us.
 >
@@ -1579,7 +1579,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Then opened he their understanding, that they might understand the scriptures: he showed them in Moses, the prophets and the psalms that it was him.
 
 
-**[Numbers 20:8](/bible/numbers/20#v8)**  *[[7:21:15](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26475s)]*
+**[Numbers 20:8](/bible/numbers/20#v8)**  *[[7:22:05](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26525s)]*
 
 > <sup>[8](/bible/numbers/20#v8)</sup> Take the rod, and gather thou the assembly together, thou, and Aaron thy brother, and speak ye unto the rock before their eyes; and it shall give forth his water, and thou shalt bring forth to them water out of the rock: so thou shalt give the congregation and their beasts drink.
 
@@ -1588,7 +1588,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - Because the rock represents who he is, which is what David meant by the rock of my salvation.
 
 
-**[Genesis 28:12-13](/bible/genesis/28#v12)**  *[[7:23:49](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26629s)]*
+**[Genesis 28:12-13](/bible/genesis/28#v12)**  *[[7:24:38](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26678s)]*
 
 > <sup>[12](/bible/genesis/28#v12)</sup> And he dreamed, and behold a ladder set up on the earth, and the top of it reached to heaven: and behold the angels of God ascending and descending on it.
 >
@@ -1605,7 +1605,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man: what Jacob saw, Nathanael is told he will see.
 
 
-**[John 1:3,18](/bible/john/1#v3)**  *[[7:25:24](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26724s)]*
+**[John 1:3,18](/bible/john/1#v3)**  *[[7:25:36](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=26736s)]*
 
 > <sup>[3](/bible/john/1#v3)</sup> All things were made by him; and without him was not any thing made that was made.
 >
@@ -1628,7 +1628,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Afterward did he shew himself upon earth, and conversed with men: that is what the God of Israel did.
 
 
-**[John 6:45-46](/bible/john/6#v45)**  *[[7:32:25](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27145s)]*
+**[John 6:45-46](/bible/john/6#v45)**  *[[7:33:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27196s)]*
 
 > <sup>[45](/bible/john/6#v45)</sup> It is written in the prophets, And they shall be all taught of God. Every man therefore that hath heard, and hath learned of the Father, cometh unto me.
 
@@ -1647,7 +1647,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     The Father judgeth no man, but hath committed all judgment unto the Son, and that includes teaching his laws and bringing about the end.
 
 
-**[Exodus 20:18-20](/bible/exodus/20#v18)**  *[[7:37:52](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27472s)]*
+**[Exodus 20:18-20](/bible/exodus/20#v18)**  *[[7:38:12](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27492s)]*
 
 - The people saw the thunderings and the lightnings and the mountain smoking, and they removed and stood afar off.
 
@@ -1662,7 +1662,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 > <sup>[20](/bible/exodus/20#v20)</sup> And Moses said unto the people, Fear not: for God is come to prove you, and that his fear may be before your faces, that ye sin not.
 
 
-**[Hebrews 12:25-27,29](/bible/hebrews/12#v25)**  *[[7:40:02](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27602s)]*
+**[Hebrews 12:25-27,29](/bible/hebrews/12#v25)**  *[[7:42:29](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27749s)]*
 
 > <sup>[25](/bible/hebrews/12#v25)</sup> See that ye refuse not him that speaketh. For if they escaped not who refused him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven:
 >
@@ -1681,7 +1681,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - If he created all things in Genesis 1, there is no way he is not the God of the Old Testament.
 
 
-**[1 Corinthians 10:2-4,9](/bible/1-corinthians/10#v2)**  *[[7:44:50](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27890s)]*
+**[1 Corinthians 10:2-4,9](/bible/1-corinthians/10#v2)**  *[[7:45:57](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=27957s)]*
 
 - All our fathers were baptized unto Moses in the cloud and in the sea, which was not Moses dipping millions of people in water.
 
@@ -1710,7 +1710,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Serving the peculiar commandments that were given unto them, that thy children might be kept without hurt: that is the baptism.
 
 
-**[Exodus 3:2,14-15](/bible/exodus/3#v2)**  *[[7:50:16](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=28216s)]*
+**[Exodus 3:2,14-15](/bible/exodus/3#v2)**  *[[7:50:41](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=28241s)]*
 
 > <sup>[2](/bible/exodus/3#v2)</sup> And the angel of the Lord appeared unto him in a flame of fire out of the midst of a bush: and he looked, and, behold, the bush burned with fire, and the bush was not consumed.
 >
@@ -1733,7 +1733,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     I appeared unto Abraham, unto Isaac, and unto Jacob, by the name of God Almighty, but by my name JEHOVAH was I not known to them.
 
 
-**[Exodus 12:23](/bible/exodus/12#v23)**  *[[8:06:15](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29175s)]*
+**[Exodus 12:23](/bible/exodus/12#v23)**  *[[8:06:22](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29182s)]*
 
 > <sup>[23](/bible/exodus/12#v23)</sup> For the Lord will pass through to smite the Egyptians; and when he seeth the blood upon the lintel, and on the two side posts, the Lord will pass over the door, and will not suffer the destroyer to come in unto your houses to smite you.
 
@@ -1750,7 +1750,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     The Egyptians might not eat bread with the Hebrews, for that is an abomination unto the Egyptians: that is how we were given Goshen, isolated, which is Jim Crow.
 
 
-**[Wisdom of Solomon 18:14-15](/bible/wisdom-of-solomon/18#v14)**  *[[8:10:32](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29432s)]*
+**[Wisdom of Solomon 18:14-15](/bible/wisdom-of-solomon/18#v14)**  *[[8:10:35](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29435s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/18#v14)</sup> For while all things were in quiet silence, and that night was in the midst of her swift course,
 >
@@ -1767,7 +1767,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     Before Abraham was, I am: the same name the angel gave Moses out of the bush.
 
 
-**[John 18:5-6](/bible/john/18#v5)**  *[[8:12:21](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29541s)]*
+**[John 18:5-6](/bible/john/18#v5)**  *[[8:12:32](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29552s)]*
 
 > <sup>[5](/bible/john/18#v5)</sup> They answered him, Jesus of Nazareth. Jesus saith unto them, I am he. And Judas also, which betrayed him, stood with them.
 >
@@ -1778,7 +1778,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - As soon as he said I am he they went backward and fell to the ground, because he gave them the name he gave Moses, and flexed a little.
 
 
-**[Exodus 23:20-21](/bible/exodus/23#v20)**  *[[8:14:02](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29642s)]*
+**[Exodus 23:20-21](/bible/exodus/23#v20)**  *[[8:14:14](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29654s)]*
 
 > <sup>[20](/bible/exodus/23#v20)</sup> Behold, I send an Angel before thee, to keep thee in the way, and to bring thee into the place which I have prepared.
 
@@ -1795,7 +1795,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 > <sup>[21](/bible/exodus/23#v21)</sup> Beware of him, and obey his voice, provoke him not; for he will not pardon your transgressions: for my name is in him.
 
 
-**[Genesis 19:24](/bible/genesis/19#v24)**  *[[8:15:45](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29745s)]*
+**[Genesis 19:24](/bible/genesis/19#v24)**  *[[8:16:11](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29771s)]*
 
 > <sup>[24](/bible/genesis/19#v24)</sup> Then the Lord rained upon Sodom and upon Gomorrah brimstone and fire from the Lord out of heaven;
 
@@ -1806,7 +1806,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - A father passes his name on to his son, the way a man is called by his father's name after his father is gone.
 
 
-**[Revelation 2:17](/bible/revelation/2#v17)**  *[[8:19:42](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29982s)]*
+**[Revelation 2:17](/bible/revelation/2#v17)**  *[[8:19:45](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=29985s)]*
 
 > <sup>[17](/bible/revelation/2#v17)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the hidden manna, and will give him a white stone, and in the stone a new name written, which no man knoweth saving he that receiveth it.
 
@@ -1815,7 +1815,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - We get a new name because our Father gets his new name and we are named after him, and it is a name we will know, because we had it before.
 
 
-**[Romans 16:25-26](/bible/romans/16#v25)**  *[[8:21:43](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30103s)]*
+**[Romans 16:25-26](/bible/romans/16#v25)**  *[[8:21:38](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30098s)]*
 
 > <sup>[25](/bible/romans/16#v25)</sup> Now to him that is of power to stablish you according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery, which was kept secret since the world began,
 >
@@ -1834,7 +1834,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
     The hidden wisdom which God ordained before the world unto our glory is Christ, hidden then from the Pharisees and the scribes and hidden now from our people.
 
 
-**[Ephesians 3:4-5](/bible/ephesians/3#v4)**  *[[8:24:08](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30248s)]*
+**[Ephesians 3:4-5](/bible/ephesians/3#v4)**  *[[8:24:27](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30267s)]*
 
 > <sup>[4](/bible/ephesians/3#v4)</sup> Whereby, when ye read, ye may understand my knowledge in the mystery of Christ)
 >
@@ -1845,7 +1845,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 - The spirit of Christ has to dwell in you for it to be revealed, so do not expect everybody to understand what was covered tonight.
 
 
-**[Deuteronomy 29:29](/bible/deuteronomy/29#v29)**  *[[8:27:20](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30440s)]*
+**[Deuteronomy 29:29](/bible/deuteronomy/29#v29)**  *[[8:26:59](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30419s)]*
 
 > <sup>[29](/bible/deuteronomy/29#v29)</sup> The secret things belong unto the Lord our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.
 
@@ -1865,7 +1865,7 @@ Reading from a definition of the word predestinate  *[[6:28:26](https://www.yout
 
 ## In Closing
 
-*[[8:31:10](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30670s)]* Brothers and sisters, pay attention: we are living in the last days and things are getting worse and worse. A lot of you are already losing your jobs and losing a lot. It is happening because the most High wants us to seek him. He wants our people out there living comfortably, thinking that Babylon is their rest, to wake up. So he is going to make things bad, but it is not meant for our destruction. It is for us to draw near to him, because that is the time our people always want to serve God. Stay in the Bible and never leave.
+*[[8:31:27](https://www.youtube.com/watch?v=lLhmy-FkxmY&t=30687s)]* Brothers and sisters, pay attention: we are living in the last days and things are getting worse and worse. A lot of you are already losing your jobs and losing a lot. It is happening because the most High wants us to seek him. He wants our people out there living comfortably, thinking that Babylon is their rest, to wake up. So he is going to make things bad, but it is not meant for our destruction. It is for us to draw near to him, because that is the time our people always want to serve God. Stay in the Bible and never leave.
 
 ## Announcements & References
 

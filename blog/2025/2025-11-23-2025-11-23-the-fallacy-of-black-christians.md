@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "mercy"]
 
 ## Scriptures Opened
 
-**[Galatians 1:6-12](/bible/galatians/1#v6)**  *[[18:07](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=1087s)]*
+**[Galatians 1:6-12](/bible/galatians/1#v6)**  *[[18:23](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=1103s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 >
@@ -152,7 +152,7 @@ Reading from an on-screen answer to "Why is Pope called Vicar of Christ?" · rea
 
 <div class="reading">
 
-Reading from *The Critical Review or Annals of Literature*, by a Society of Gentlemen, volume the 57th, published 1783  *[[35:15](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2115s)]*
+Reading from *The Critical Review or Annals of Literature*, by a Society of Gentlemen, volume the 57th, published 1783  *[[35:28](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2128s)]*
 
 > On the Pope Nicholas V. Pope Nicholas V, in that famous bull by which he granted the unknown world to the Portuguese and Spaniards, expressly permitted and ordered the Christians to reduce all infidels into slavery.
 
@@ -166,7 +166,7 @@ Reading from *The Critical Review or Annals of Literature*, by a Society of Gent
 
 <div class="reading">
 
-Reading from an on-screen chart, "Roman Catholic white supremacy" · read by Captain Uri  *[[36:30](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2190s)]*
+Reading from an on-screen chart, "Roman Catholic white supremacy" · read by Captain Uri  *[[36:33](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2193s)]*
 
 > Roman Catholic white supremacy.
 
@@ -182,7 +182,7 @@ Reading from an on-screen chart, "Roman Catholic white supremacy" · read by Cap
 
 <div class="reading">
 
-Reading from *The Rise of Christendom*, published 1890  *[[37:19](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2239s)]*
+Reading from *The Rise of Christendom*, published 1890  *[[37:31](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2251s)]*
 
 > There is the curious notice of our Benjamin of Tudela, which describes Rabbins as forming part of the suite of the Pope, the head of the …
 
@@ -199,7 +199,7 @@ Reading from *The Rise of Christendom*, published 1890  *[[37:19](https://www.yo
 </div>
 
 
-**[Job 18:3](/bible/job/18#v3)**  *[[38:45](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2325s)]*
+**[Job 18:3](/bible/job/18#v3)**  *[[39:37](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2377s)]*
 
 > <sup>[3](/bible/job/18#v3)</sup> Wherefore are we counted as beasts, and reputed vile in your sight?
 
@@ -208,7 +208,7 @@ Reading from *The Rise of Christendom*, published 1890  *[[37:19](https://www.yo
 
 <div class="reading">
 
-Reading from *Human Zoos* · read by Captain Uri  *[[39:54](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2394s)]*
+Reading from *Human Zoos* · read by Captain Uri  *[[40:54](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2454s)]*
 
 > Jessie Tarbox Beals, Ota Benga, Louisiana Purchase Exposition, St. Louis photograph, 1904.
 >
@@ -251,7 +251,7 @@ Reading from *Human Zoos* · read by Captain Uri  *[[39:54](https://www.youtube.
 </div>
 
 
-**[John 3:16](/bible/john/3#v16)**  *[[45:55](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2755s)]*
+**[John 3:16](/bible/john/3#v16)**  *[[46:08](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=2768s)]*
 
 > <sup>[16](/bible/john/3#v16)</sup> For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.
 
@@ -294,7 +294,7 @@ Reading from an on-screen list of what the Protestants took from the Roman Catho
 
 <div class="reading">
 
-Reading from *A Treatise on Physical Geography* by Barrington, published 1850  *[[52:24](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3144s)]*
+Reading from *A Treatise on Physical Geography* by Barrington, published 1850  *[[52:43](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3163s)]*
 
 > Rome received the intellectual treasures of Greece, added to the store, exhibited a new phase of law, government, and public policy, and spread civilization to the Atlantic Ocean, along which it spread from Gibraltar to the Norwegian snows. In the meantime, immense changes had taken place to the whole face of civilized society.
 
@@ -346,7 +346,7 @@ Reading from *A Treatise on Physical Geography* by Barrington, published 1850  *
 
 <div class="reading">
 
-Reading from *A History of the Jewish People*, 1956, on Kairouan  *[[56:35](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3395s)]*
+Reading from *A History of the Jewish People*, 1956, on Kairouan  *[[56:52](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3412s)]*
 
 > The voice of Torah and wisdom was hushed, and the community itself soon crumbled away in consequence of … fanaticism.
 
@@ -386,7 +386,7 @@ Reading from *A History of the Jewish People*, 1956, on Kairouan  *[[56:35](http
 
 <div class="reading">
 
-Reading from *A History of the Jews from the Babylonian Exile to the Present* by Solomon Grayzel, 1968  *[[59:15](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3555s)]*
+Reading from *A History of the Jews from the Babylonian Exile to the Present* by Solomon Grayzel, 1968  *[[59:25](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3565s)]*
 
 > The result of Paul's teachings. It is not what happened to Paul personally that is important, but rather what happened to Paul's teaching.
 
@@ -420,7 +420,7 @@ Reading from *A History of the Jews from the Babylonian Exile to the Present* by
 
 <div class="reading">
 
-Reading from *Africa, Being an Accurate Description of the Regions of Egypt, Barbary, Libya, and Biledulgerid*, published 1670 · read by Captain Uri  *[[1:02:01](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3721s)]*
+Reading from *Africa, Being an Accurate Description of the Regions of Egypt, Barbary, Libya, and Biledulgerid*, published 1670 · read by Captain Uri  *[[1:02:25](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3745s)]*
 
 > Africa. Many Jews also are scattered over this region.
 
@@ -466,7 +466,7 @@ Reading from *Africa, Being an Accurate Description of the Regions of Egypt, Bar
 
 <div class="reading">
 
-Reading from a Crusades timeline on fiveable.me · read by Captain Uri  *[[1:04:48](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3888s)]*
+Reading from a Crusades timeline on fiveable.me · read by Captain Uri  *[[1:05:02](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=3902s)]*
 
 > Crusades timeline to know for religions of the West.
 
@@ -514,7 +514,7 @@ Reading from *The Image of the Black in Western Art* · read by Captain Uri  *[[
 
 <div class="reading">
 
-Reading from a book published in 1920, on the bust of the saviour posed for by Caesar Borgia  *[[1:09:46](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=4186s)]*
+Reading from a book published in 1920, on the bust of the saviour posed for by Caesar Borgia  *[[1:10:00](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=4200s)]*
 
 > Bust of the savior posed for by Caesar Borgia.
 
@@ -527,7 +527,7 @@ Reading from a book published in 1920, on the bust of the saviour posed for by C
 </div>
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:10:57](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=4257s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:11:02](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=4262s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -600,7 +600,7 @@ Reading from a book published in 1920, on the bust of the saviour posed for by C
 
 *[[1:32:13](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=5533s)]* **In The News: A white woman explaining her own Ashkenazi family out of Baden-Baden and Khazaria** — Those who claim the name in that counterfeit country are Eastern European, not Semitic, and 97.5 percent carry no ancient Hebrew DNA.
 
-**[2 Maccabees 4:1-10](/bible/2-maccabees/4#v1)**  *[[1:34:03](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=5643s)]*
+**[2 Maccabees 4:1-10](/bible/2-maccabees/4#v1)**  *[[1:34:38](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=5678s)]*
 
 > <sup>[1](/bible/2-maccabees/4#v1)</sup> This Simon now, of whom we spake afore, having been a betrayer of the money, and of his country, slandered Onias, as if he had terrified Heliodorus, and been the worker of these evils.
 >
@@ -645,7 +645,7 @@ Reading from a book published in 1920, on the bust of the saviour posed for by C
     The scribes and Pharisees charged the disciples with transgressing the tradition of the elders, and Christ asked them why they transgress the commandment of God by their tradition. Traditions are what Christians teach: white Jesus, Sunday worship, Christmas, New Year's Eve, Mother's Day. If you want to know who the Pharisees are today, it is them.
 
 
-**[Isaiah 28:14-20](/bible/isaiah/28#v14)**  *[[1:39:00](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=5940s)]*
+**[Isaiah 28:14-20](/bible/isaiah/28#v14)**  *[[1:39:26](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=5966s)]*
 
 - The scornful men that rule this people in Jerusalem in Isaiah's day were the same rulers in Christ's day and are the same spirits ruling our people now.
 
@@ -684,7 +684,7 @@ Reading from a book published in 1920, on the bust of the saviour posed for by C
 
 *[[1:50:20](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=6620s)]* **In The News: Instagram and YouTube clips of pastors and apologists grieving over Charlie Kirk's death** — Not one of them made a video for Assata Shakur, who died two weeks later, or for any of our people murdered; they honour the man who hated them.
 
-**[Deuteronomy 22:1-4](/bible/deuteronomy/22#v1)**  *[[1:57:46](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=7066s)]*
+**[Deuteronomy 22:1-4](/bible/deuteronomy/22#v1)**  *[[1:58:25](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=7105s)]*
 
 > <sup>[1](/bible/deuteronomy/22#v1)</sup> Thou shalt not see thy brother’s ox or his sheep go astray, and hide thyself from them: thou shalt in any case bring them again unto thy brother.
 >
@@ -751,7 +751,7 @@ Reading from a book published in 1920, on the bust of the saviour posed for by C
 
 *[[2:07:21](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=7641s)]* **In The News: A clip of a pastor preaching that black children be taught to obey authority and not fight cops** — The sermon was about black children being killed, and it absolved the officers and made the victims the wicked ones.
 
-**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[2:09:12](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=7752s)]*
+**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[2:09:31](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=7771s)]*
 
 > <sup>[11](/bible/1-maccabees/1#v11)</sup> In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.
 
@@ -766,7 +766,7 @@ Reading from a book published in 1920, on the bust of the saviour posed for by C
     Certain ungodly persons who hated their own people went unto the king and told him that Jonathan besieged the tower. Today that would be black Christians. Write this down: a black Christian will mourn for the oppressor but not for the oppressed.
 
 
-**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[2:11:13](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=7873s)]*
+**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[2:11:25](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=7885s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -823,11 +823,11 @@ Reading from a book published in 1920, on the bust of the saviour posed for by C
 
 *[[2:19:06](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=8346s)]* **In The News: A news report on Trey Reed, the 21-year-old found hanging from a tree at Delta State on September 15** — The independent examination paid for after the sheriff called it suicide found the back of his head broken in; not one black Christian mourned him.
 
-*[[2:20:56](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=8456s)]* **In The News: An Instagram clip of the FBI director, Kash Patel, saying black people should not mourn Assata Shakur** — Nobody outside our nation tells us who our heroes are or who we mourn.
+*[[2:21:21](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=8481s)]* **In The News: An Instagram clip of the FBI director, Kash Patel, saying black people should not mourn Assata Shakur** — Nobody outside our nation tells us who our heroes are or who we mourn.
 
 <div class="reading">
 
-Reading from FBI Director Kash Patel's statement on Assata Shakur  *[[2:21:51](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=8511s)]*
+Reading from FBI Director Kash Patel's statement on Assata Shakur  *[[2:21:54](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=8514s)]*
 
 > JoAnne Chesimard didn't fight for justice.
 
@@ -859,7 +859,7 @@ Reading from a statement of the Cancillería de Cuba  *[[2:22:30](https://www.yo
 
 <div class="reading">
 
-Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Culture*, M. Avrum Ehrlich, editor, volume one · read by Captain Uri  *[[2:38:45](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=9525s)]*
+Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Culture*, M. Avrum Ehrlich, editor, volume one · read by Captain Uri  *[[2:39:10](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=9550s)]*
 
 > To escape censorship and arrest by the non-Jewish authorities, rabbinic sages often referred to Rome euphemistically
 
@@ -914,7 +914,7 @@ Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Cul
 </div>
 
 
-**[Matthew 4:15](/bible/matthew/4#v15)**  *[[2:44:27](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=9867s)]*
+**[Matthew 4:15](/bible/matthew/4#v15)**  *[[2:45:11](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=9911s)]*
 
 > <sup>[15](/bible/matthew/4#v15)</sup> The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles;
 
@@ -945,7 +945,7 @@ Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Cul
     Behold, the days come when I will make a new covenant with the house of Israel and with the house of Judah, and I will put my laws into their mind and write them in their hearts. He does not say Gentiles there. All through the New Testament it is Jew and Gentile, Jew and Greek, and here he makes plain who he means: the two kingdoms that split in the book of Kings. The Jews and the Gentiles are Judah and Israel.
 
 
-**[Romans 3:20-22](/bible/romans/3#v20)**  *[[2:49:45](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=10185s)]*
+**[Romans 3:20-22](/bible/romans/3#v20)**  *[[2:49:52](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=10192s)]*
 
 > <sup>[20](/bible/romans/3#v20)</sup> Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin.
 
@@ -998,7 +998,7 @@ Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Cul
 > <sup>[22](/bible/romans/3#v22)</sup> Even the righteousness of God which is by faith of Jesus Christ unto all and upon all them that believe: for there is no difference:
 
 
-**[Jeremiah 31:7](/bible/jeremiah/31#v7)**  *[[2:56:20](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=10580s)]*
+**[Jeremiah 31:7](/bible/jeremiah/31#v7)**  *[[2:56:39](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=10599s)]*
 
 > <sup>[7](/bible/jeremiah/31#v7)</sup> For thus saith the Lord; Sing with gladness for Jacob, and shout among the chief of the nations: publish ye, praise ye, and say, O Lord, save thy people, the remnant of Israel.
 
@@ -1039,7 +1039,7 @@ Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Cul
     And so all Israel shall be saved, as it is written, there shall come out of Zion the Deliverer.
 
 
-**[1 Timothy 1:12-14](/bible/1-timothy/1#v12)**  *[[3:00:59](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=10859s)]*
+**[1 Timothy 1:12-14](/bible/1-timothy/1#v12)**  *[[3:00:50](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=10850s)]*
 
 > <sup>[12](/bible/1-timothy/1#v12)</sup> And I thank Christ Jesus our Lord, who hath enabled me, for that he counted me faithful, putting me into the ministry;
 >
@@ -1139,7 +1139,7 @@ Reading from a Google result on glossolalia  *[[3:10:15](https://www.youtube.com
 
 *[[3:11:16](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=11476s)]* **In The News: Clips of men showing that speaking in tongues in the churches is made up on the spot** — Let the white man tell you.
 
-**[Acts 2:8](/bible/acts/2#v8)**  *[[3:14:24](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=11664s)]*
+**[Acts 2:8](/bible/acts/2#v8)**  *[[3:15:37](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=11737s)]*
 
 > <sup>[8](/bible/acts/2#v8)</sup> And how hear we every man in our own tongue, wherein we were born?
 
@@ -1148,7 +1148,7 @@ Reading from a Google result on glossolalia  *[[3:10:15](https://www.youtube.com
 
 <div class="reading">
 
-Reading from *A Treatise on Physical Geography*, published 1850, page 318 · read by Captain Uri  *[[3:16:15](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=11775s)]*
+Reading from *A Treatise on Physical Geography*, published 1850, page 318 · read by Captain Uri  *[[3:16:26](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=11786s)]*
 
 > The Hebrew was spoken by the people of that name to the Babylonius captivity, soon after which it became a dead language.
 
@@ -1172,11 +1172,11 @@ Reading from *A Treatise on Physical Geography*, published 1850, page 318 · rea
 
 </div>
 
-*[[3:17:44](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=11864s)]* **In The News: Videos on the revival of Hebrew by Eliezer Ben Yehuda, a Russian Ashkenazi linguist whose own language was Yiddish** — The language black Israelites argue over is 150 years old, overlaid with Yiddish, Russian, Polish and German pronunciation, and it was made by the white man.
+*[[3:19:07](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=11947s)]* **In The News: Videos on the revival of Hebrew by Eliezer Ben Yehuda, a Russian Ashkenazi linguist whose own language was Yiddish** — The language black Israelites argue over is 150 years old, overlaid with Yiddish, Russian, Polish and German pronunciation, and it was made by the white man.
 
 <div class="reading">
 
-Reading from an on-screen quote of Eliezer Ben Yehuda  *[[3:21:22](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12082s)]*
+Reading from an on-screen quote of Eliezer Ben Yehuda  *[[3:21:25](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12085s)]*
 
 > There are two things without which the Jews will not be a nation, their land and their language.
 
@@ -1185,7 +1185,7 @@ Reading from an on-screen quote of Eliezer Ben Yehuda  *[[3:21:22](https://www.y
 </div>
 
 
-**[Isaiah 28:11](/bible/isaiah/28#v11)**  *[[3:21:51](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12111s)]*
+**[Isaiah 28:11](/bible/isaiah/28#v11)**  *[[3:22:05](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12125s)]*
 
 > <sup>[11](/bible/isaiah/28#v11)</sup> For with stammering lips and another tongue will he speak to this people.
 
@@ -1200,7 +1200,7 @@ Reading from an on-screen quote of Eliezer Ben Yehuda  *[[3:21:22](https://www.y
     In the law it is written, with men of other tongues and other lips will I speak unto this people, and yet for all that will they not hear me, saith the Lord. Paul quoted Isaiah 28 on it, and the chapter says that where there is no interpreter the man is to keep quiet.
 
 
-**[Revelation 3:12](/bible/revelation/3#v12)**  *[[3:22:48](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12168s)]*
+**[Revelation 3:12](/bible/revelation/3#v12)**  *[[3:23:16](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12196s)]*
 
 > <sup>[12](/bible/revelation/3#v12)</sup> Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.
 
@@ -1223,7 +1223,7 @@ Reading from an on-screen quote of Eliezer Ben Yehuda  *[[3:21:22](https://www.y
     Wait ye upon me until the day that I rise up to the prey, for my determination is to gather the nations and assemble the kingdoms to pour upon them mine indignation, and all the earth shall be devoured with the fire of my jealousy. Then, after that, will I turn to the people a pure language, that they may all call upon the name of the Lord to serve him with one consent. The pure language comes after God destroys the nations and their armies.
 
 
-**[Hosea 1:1-11](/bible/hosea/1#v1)**  *[[3:26:01](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12361s)]*
+**[Hosea 1:1-11](/bible/hosea/1#v1)**  *[[3:26:21](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12381s)]*
 
 > <sup>[1](/bible/hosea/1#v1)</sup> The word of the Lord that came unto Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.
 >
@@ -1269,7 +1269,7 @@ Reading from an on-screen quote of Eliezer Ben Yehuda  *[[3:21:22](https://www.y
 - Plead with your mother, for she is not my wife, and let her put away her whoredoms: God wanted us to repent.
 
 
-**[Hosea 2:14-23](/bible/hosea/2#v14)**  *[[3:31:01](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12661s)]*
+**[Hosea 2:14-23](/bible/hosea/2#v14)**  *[[3:31:04](https://www.youtube.com/watch?v=aSKl5k_IWzo&t=12664s)]*
 
 > <sup>[14](/bible/hosea/2#v14)</sup> Therefore, behold, I will allure her, and bring her into the wilderness, and speak comfortably unto her.
 

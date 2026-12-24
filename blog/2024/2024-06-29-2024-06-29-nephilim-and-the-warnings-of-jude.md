@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sexual-purity", "war"]
 
 <div class="reading">
 
-Reading from *Modern Judaism: or, A Brief Account of the Opinions, Traditions, Rites, and Ceremonies of the Jews in Modern Times* by John Allen (1830), p. 231 · read by Officer Yuri  *[[14:29](https://www.youtube.com/watch?v=p07mRoV4BYo&t=869s)]*
+Reading from *Modern Judaism: or, A Brief Account of the Opinions, Traditions, Rites, and Ceremonies of the Jews in Modern Times* by John Allen (1830), p. 231 · read by Officer Yuri  *[[14:50](https://www.youtube.com/watch?v=p07mRoV4BYo&t=890s)]*
 
 > Modern Judaism, or a brief account of the opinions, traditions, rites and ceremonies of the Jews in modern times, by John Allen.
 
@@ -122,7 +122,7 @@ Reading from *Modern Judaism: or, A Brief Account of the Opinions, Traditions, R
 
 <div class="reading">
 
-Reading from *The Negroes and the Jews* by Lenora E. Berson, p. 212 · read by Officer Yuri  *[[22:14](https://www.youtube.com/watch?v=p07mRoV4BYo&t=1334s)]*
+Reading from *The Negroes and the Jews* by Lenora E. Berson, p. 212 · read by Officer Yuri  *[[23:15](https://www.youtube.com/watch?v=p07mRoV4BYo&t=1395s)]*
 
 > Negroes' claim to be Jewish is legitimate.
 
@@ -149,7 +149,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson, p. 212 · read by O
 
 <div class="reading">
 
-Reading from *Feats and Wisdom of the Ancients* (Time-Life Books): "The Ancient Hebrews of Tennessee" · read by Officer Yuri  *[[24:07](https://www.youtube.com/watch?v=p07mRoV4BYo&t=1447s)]*
+Reading from *Feats and Wisdom of the Ancients* (Time-Life Books): "The Ancient Hebrews of Tennessee" · read by Officer Yuri  *[[24:55](https://www.youtube.com/watch?v=p07mRoV4BYo&t=1495s)]*
 
 > The ancient Hebrews of Tennessee. Throughout the river valleys of the southeastern United States lie hundreds of man-made mounds in which American Indians laid their dead to rest. But in one such mound, according to some researchers, there are non-Indian remains as well: the bones of Jewish refugees who may have fled the brutal Roman occupation of Palestine in the first century AD. This tomb first came to light in 1889, when a team from the Smithsonian Institution excavated three burial mounds along Bat Creek in Loudon County, Tennessee. Nine skeletons were found in one mound, two of them set apart from the other seven. Beneath one of these two skeletons lay several unusual artifacts, among them a stone tablet bearing nine carved letters. The director of the mound excavation project, a man by the name of Cyrus Thomas, decided that the inscription contained letters of the Cherokee alphabet, which had been devised around 1820 by the Cherokee scholar Sequoyah. The bones and the tablet were sent to the Smithsonian for later consideration. Thomas published his report in 1894, and there the matter seemed to rest. But in the 1950s, archaeologist Joseph Mahan happened upon a picture of the Bat Creek tablet and reached a conclusion remarkably more exotic than Thomas's. Mahan knew the Cherokee alphabet and, as he wrote later, could see no relationship whatever between the symbols of the stone and those developed by Sequoyah. What Mahan did see, upon turning the picture of the stone upside down, was a striking similarity between several of the letters in ancient Canaanite writings.
 
@@ -172,7 +172,7 @@ Reading from *Feats and Wisdom of the Ancients* (Time-Life Books): "The Ancient 
 
 <div class="reading">
 
-Reading from *Feats and Wisdom of the Ancients* (Time-Life Books): "Phoenicians in America" · read by Officer Yuri  *[[28:44](https://www.youtube.com/watch?v=p07mRoV4BYo&t=1724s)]*
+Reading from *Feats and Wisdom of the Ancients* (Time-Life Books): "Phoenicians in America" · read by Officer Yuri  *[[28:53](https://www.youtube.com/watch?v=p07mRoV4BYo&t=1733s)]*
 
 > Phoenicians in America. "We are some of Canaan from Sidon," begins the manuscript. It is written in a Phoenician language, some 500 years before the birth of Christ. In only eight lines it tells a story of a voyage around Africa, of storm, human sacrifice, and salvation on the shores of what is now Brazil.
 
@@ -191,11 +191,11 @@ Reading from *Feats and Wisdom of the Ancients* (Time-Life Books): "Phoenicians 
 
 *[[33:15](https://www.youtube.com/watch?v=p07mRoV4BYo&t=1995s)]* So in this captivity, brothers and sisters, oh, you know, I forgot to say shalom to the brothers and sisters online. Shalom.
 
-*[[34:00](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2040s)]* Well, anyway, in this captivity, our people have tried everything. I'm going back to the 1900s. Our people have tried everything, and so we're going to touch on it in brief, and we're going to discuss what happened to our great black leaders who had some great black ideas to redeem us from this captivity.
+*[[34:36](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2076s)]* Well, anyway, in this captivity, our people have tried everything. I'm going back to the 1900s. Our people have tried everything, and so we're going to touch on it in brief, and we're going to discuss what happened to our great black leaders who had some great black ideas to redeem us from this captivity.
 
 <div class="reading">
 
-Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2091s)]*
+Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[35:03](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2103s)]*
 
 > When FBI director J. Edgar Hoover was asked what was the single greatest threat to the USA, he answered: Negro unity.
 
@@ -204,9 +204,9 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 </div>
 
 
-*[[34:51](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2091s)]* So that's Marcus Garvey on the far right. A lot of you West Indians, Jamaicans particularly, you may be familiar with him. Y'all hated his guts so much that he had to leave Jamaica and come to America to get support, because Marcus Garvey was not preaching Catholicism or white Jesus. Jamaica hated his guts. Now you go over there, they act like they always loved him. That's a lie, lie, lie, lie. Oh, you loved him? I did. You did too? You were from England, what the hell you talking about? Anyway, under Marcus Garvey, we tried uniting under black pan-Africanism. Marcus Garvey was arrested by the FBI and exiled to Jamaica. From there he went to England, where he died a mysterious death. They say it was a heart attack, but in my personal opinion, he was assassinated. I'll always hold to that, cuz they could not let him start all over again in England. They said, no, get rid of this guy. They killed him. So after Marcus Garvey was assassinated, back here in America, under his teachings of black unity, our people built our own society of schools, banks. We had our own airport, buses, hospitals, believing that economics was our way out. And what did America do to our humble black society, where we lived amongst ourselves, nobody was bothering nobody? What they do, brothers? They bombed us. They bombed us. Look at it, this a postcard: Little Africa on fire, Tulsa race riot, June 1921. So economics and pan-Africanism didn't work. So do we decide the next concept we had: let's love everybody. They exiled Marcus Garvey and killed him; let's forget about that. They bombed us in Tulsa; let's forget about that. Let's try love under Christianity. Let's hoist up white Jesus with Martin Luther King, hold hands and integrate with white America. And what did America do, brothers? They assassinated Martin Luther King Jr. And the worst communities that you find in the black community, they put streets: Martin Luther King Jr. Highway, Martin Luther King Jr. Street, Martin Luther King Jr. Avenue, Martin Luther King school. If y'all see that name, y'all better run. It's the worst of the worst. Next thing, during that turbulent time, we decided maybe Christianity wasn't the way, maybe it's Islam. So we came under Malcolm X. And guess what, brother? America paid some of you sellout blacks out there to kill and assassinate him. That's what they did. Black sellouts working for America. Black sellouts, you can't make this stuff up. During that time also, we tried to take up arms. We said, listen, economics ain't get us nowhere, pan-Africanism ain't get us nowhere, Christianity ain't get us nowhere, Islam ain't get us nowhere. Let's take up arms. Arms, A-R-M-S, not alms. A-R-M-S, meaning firearms. Let's take up arms as the Black Panthers and take over California's capitol building, which they did. And guess what? Although they had guns, black people got outgunned. Where were we getting the guns from? Our enemies. Where we getting the bullets from? Our enemies. One thing, brothers and sisters, that we've never tried: we've never tried keeping the commandments and the faith of Christ as Israelites. Y'all understand that? Our people have never tried keeping the commandments of God and the faith of Christ as the 12 tribes of Israel. We've never tried that.
+*[[35:32](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2132s)]* So that's Marcus Garvey on the far right. A lot of you West Indians, Jamaicans particularly, you may be familiar with him. Y'all hated his guts so much that he had to leave Jamaica and come to America to get support, because Marcus Garvey was not preaching Catholicism or white Jesus. Jamaica hated his guts. Now you go over there, they act like they always loved him. That's a lie, lie, lie, lie. Oh, you loved him? I did. You did too? You were from England, what the hell you talking about? Anyway, under Marcus Garvey, we tried uniting under black pan-Africanism. Marcus Garvey was arrested by the FBI and exiled to Jamaica. From there he went to England, where he died a mysterious death. They say it was a heart attack, but in my personal opinion, he was assassinated. I'll always hold to that, cuz they could not let him start all over again in England. They said, no, get rid of this guy. They killed him. So after Marcus Garvey was assassinated, back here in America, under his teachings of black unity, our people built our own society of schools, banks. We had our own airport, buses, hospitals, believing that economics was our way out. And what did America do to our humble black society, where we lived amongst ourselves, nobody was bothering nobody? What they do, brothers? They bombed us. They bombed us. Look at it, this a postcard: Little Africa on fire, Tulsa race riot, June 1921. So economics and pan-Africanism didn't work. So do we decide the next concept we had: let's love everybody. They exiled Marcus Garvey and killed him; let's forget about that. They bombed us in Tulsa; let's forget about that. Let's try love under Christianity. Let's hoist up white Jesus with Martin Luther King, hold hands and integrate with white America. And what did America do, brothers? They assassinated Martin Luther King Jr. And the worst communities that you find in the black community, they put streets: Martin Luther King Jr. Highway, Martin Luther King Jr. Street, Martin Luther King Jr. Avenue, Martin Luther King school. If y'all see that name, y'all better run. It's the worst of the worst. Next thing, during that turbulent time, we decided maybe Christianity wasn't the way, maybe it's Islam. So we came under Malcolm X. And guess what, brother? America paid some of you sellout blacks out there to kill and assassinate him. That's what they did. Black sellouts working for America. Black sellouts, you can't make this stuff up. During that time also, we tried to take up arms. We said, listen, economics ain't get us nowhere, pan-Africanism ain't get us nowhere, Christianity ain't get us nowhere, Islam ain't get us nowhere. Let's take up arms. Arms, A-R-M-S, not alms. A-R-M-S, meaning firearms. Let's take up arms as the Black Panthers and take over California's capitol building, which they did. And guess what? Although they had guns, black people got outgunned. Where were we getting the guns from? Our enemies. Where we getting the bullets from? Our enemies. One thing, brothers and sisters, that we've never tried: we've never tried keeping the commandments and the faith of Christ as Israelites. Y'all understand that? Our people have never tried keeping the commandments of God and the faith of Christ as the 12 tribes of Israel. We've never tried that.
 
-**[Hosea 13:10](/bible/hosea/13#v10)**  *[[40:16](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2416s)]*
+**[Hosea 13:10](/bible/hosea/13#v10)**  *[[40:47](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2447s)]*
 
 > <sup>[10](/bible/hosea/13#v10)</sup> I will be thy king: where is any other that may save thee in all thy cities? and thy judges of whom thou saidst, Give me a king and princes?
 
@@ -221,14 +221,14 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - where is any other that may save thee in all thy cities?: Because we always looking for a leader to save us, but our King is the Lord.
 
 
-**[Isaiah 33:22](/bible/isaiah/33#v22)**  *[[41:18](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2478s)]*
+**[Isaiah 33:22](/bible/isaiah/33#v22)**  *[[41:53](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2513s)]*
 
 > <sup>[22](/bible/isaiah/33#v22)</sup> For the Lord is our judge, the Lord is our lawgiver, the Lord is our king; he will save us.
 
 - For the Lord is our judge, the Lord is our lawgiver, the Lord is our king; he will save us: Do y'all see that? In Christianity we ignore that. In Islam we ignore that. As the Black Panthers we ignore that. Under the economics, Marcus Garvey, we ignore that. We always ignore the Lord being our King, our God.
 
 
-**[Jeremiah 33:10-11](/bible/jeremiah/33#v10)**  *[[42:18](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2538s)]*
+**[Jeremiah 33:10-11](/bible/jeremiah/33#v10)**  *[[42:28](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2548s)]*
 
 > <sup>[10](/bible/jeremiah/33#v10)</sup> Thus saith the Lord; Again there shall be heard in this place, which ye say shall be desolate without man and without beast, even in the cities of Judah, and in the streets of Jerusalem, that are desolate, without man, and without inhabitant, and without beast,
 
@@ -243,7 +243,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - For I will cause to return the captivity of the land, as at the first, saith the Lord: He's going to bring it back to as at the first.
 
 
-**[Jeremiah 46:27-28](/bible/jeremiah/46#v27)**  *[[43:15](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2595s)]*
+**[Jeremiah 46:27-28](/bible/jeremiah/46#v27)**  *[[43:49](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2629s)]*
 
 > <sup>[27](/bible/jeremiah/46#v27)</sup> But fear not thou, O my servant Jacob, and be not dismayed, O Israel: for, behold, I will save thee from afar off, and thy seed from the land of their captivity; and Jacob shall return, and be in rest and at ease, and none shall make him afraid.
 
@@ -262,7 +262,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - but I will not make a full end of thee: He said he will not make a full end of thee. Why? Why you say not a full end? Because two-thirds of our people got to go. They're too stuck in Christianity with white Jesus. They're too stuck in Islam with Muhammad. They're too stuck in the economic theory of salvation with money. Two-thirds of them got to go.
 
 
-**[Zechariah 8:13](/bible/zechariah/8#v13)**  *[[45:56](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2756s)]*
+**[Zechariah 8:13](/bible/zechariah/8#v13)**  *[[46:05](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2765s)]*
 
 > <sup>[13](/bible/zechariah/8#v13)</sup> And it shall come to pass, that as ye were a curse among the heathen, O house of Judah, and house of Israel; so will I save you, and ye shall be a blessing: fear not, but let your hands be strong.
 
@@ -279,7 +279,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - fear not, but let your hands be strong: Brothers and sisters, he says don't fear, but let your hands be strong, meaning don't give up. Endure.
 
 
-**[Zechariah 10:6](/bible/zechariah/10#v6)**  *[[46:50](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2810s)]*
+**[Zechariah 10:6](/bible/zechariah/10#v6)**  *[[47:04](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2824s)]*
 
 > <sup>[6](/bible/zechariah/10#v6)</sup> And I will strengthen the house of Judah, and I will save the house of Joseph, and I will bring them again to place them; for I have mercy upon them: and they shall be as though I had not cast them off: for I am the Lord their God, and will hear them.
 
@@ -292,9 +292,9 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - and they shall be as though I had not cast them off: It's going to be as if the Lord never sent us into captivity. That's how glorious it's going to be. We going to forget all about this time.
 
 
-*[[47:33](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2853s)]* Now give me the New Testament, cuz you know, I know what the Christian is now thinking. You don't even, your Old Testament, Old Testament, New Testament is one book. The hell is wrong with you? You let these dumb Christians split it up. It's the complete word of God.
+*[[47:39](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2859s)]* Now give me the New Testament, cuz you know, I know what the Christian is now thinking. You don't even, your Old Testament, Old Testament, New Testament is one book. The hell is wrong with you? You let these dumb Christians split it up. It's the complete word of God.
 
-**[Luke 1:68-74](/bible/luke/1#v68)**  *[[47:33](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2853s)]*
+**[Luke 1:68-74](/bible/luke/1#v68)**  *[[47:59](https://www.youtube.com/watch?v=p07mRoV4BYo&t=2879s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -327,7 +327,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - might serve him without fear: So let us remember that in this truth, because now we're waking up. We see us waking up in droves, by the hundreds and thousands. We are waking up. Let us all remember that there will be trials and tribulations to try us, to test us.
 
 
-**[Luke 14:23-34](/bible/luke/14#v23)**  *[[50:51](https://www.youtube.com/watch?v=p07mRoV4BYo&t=3051s)]*
+**[Luke 14:23-34](/bible/luke/14#v23)**  *[[51:44](https://www.youtube.com/watch?v=p07mRoV4BYo&t=3104s)]*
 
 > <sup>[23](/bible/luke/14#v23)</sup> And the lord said unto the servant, Go out into the highways and hedges, and compel them to come in, that my house may be filled.
 
@@ -446,7 +446,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - but if the salt have lost his savour: If the salt has lost his savour. Hey, give me that description on savour real quick. 2 Corinthians 2:14. I got to explain this.
 
 
-**[2 Corinthians 2:14-17](/bible/2-corinthians/2#v14)**  *[[1:16:35](https://www.youtube.com/watch?v=p07mRoV4BYo&t=4595s)]*
+**[2 Corinthians 2:14-17](/bible/2-corinthians/2#v14)**  *[[1:17:09](https://www.youtube.com/watch?v=p07mRoV4BYo&t=4629s)]*
 
 > <sup>[14](/bible/2-corinthians/2#v14)</sup> Now thanks be unto God, which always causeth us to triumph in Christ, and maketh manifest the savour of his knowledge by us in every place.
 
@@ -471,7 +471,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 > <sup>[17](/bible/2-corinthians/2#v17)</sup> For we are not as many, which corrupt the word of God: but as of sincerity, but as of God, in the sight of God speak we in Christ.
 
 
-**[Luke 14:34-35](/bible/luke/14#v34)**  *[[1:18:21](https://www.youtube.com/watch?v=p07mRoV4BYo&t=4701s)]*
+**[Luke 14:34-35](/bible/luke/14#v34)**  *[[1:19:13](https://www.youtube.com/watch?v=p07mRoV4BYo&t=4753s)]*
 
 > <sup>[34](/bible/luke/14#v34)</sup> Salt is good: but if the salt have lost his savour, wherewith shall it be seasoned?
 
@@ -519,7 +519,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 - are ye now made perfect by the flesh?: Being perfect, the flesh he talking about there is a covenant of animal sacrifice.
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[1:22:55](https://www.youtube.com/watch?v=p07mRoV4BYo&t=4975s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[1:23:25](https://www.youtube.com/watch?v=p07mRoV4BYo&t=5005s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -552,7 +552,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
     The what? Thy law is the truth. Thy law is the truth. Some of you going to get disheartened with that. You're going to stop. "I'm tired of hearing about the law." Why? You're going to start to doubt this truth because of your sins, the lust that's within you, the lust that's knocking on your door of your mind every day. "Go back, go back to what you used to be in. Forget that Bible law. Israelite is garbage. Look at a TikTok video and whack off than twerk." "Yeah, I should do that. Go right back to my old sins." That's what y'all see right there. That's what's going on in some of your minds, some of your spirits, some of your souls. So our brother Jude tried to warn us.
 
 
-**[Jude 1:1-4](/bible/jude/1#v1)**  *[[1:27:20](https://www.youtube.com/watch?v=p07mRoV4BYo&t=5240s)]*
+**[Jude 1:1-4](/bible/jude/1#v1)**  *[[1:27:24](https://www.youtube.com/watch?v=p07mRoV4BYo&t=5244s)]*
 
 > <sup>[1](/bible/jude/1#v1)</sup> Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called:
 
@@ -631,7 +631,7 @@ Reading from On the screen: J. Edgar Hoover · read by Officer Yuri  *[[34:51](h
 
 <div class="reading">
 
-Reading from A commentary on Jude 1:4, on the screen · read by Officer Yuri  *[[1:38:20](https://www.youtube.com/watch?v=p07mRoV4BYo&t=5900s)]*
+Reading from A commentary on Jude 1:4, on the screen · read by Officer Yuri  *[[1:39:07](https://www.youtube.com/watch?v=p07mRoV4BYo&t=5947s)]*
 
 > For there are certain men crept in unawares, insinuating themselves into people's affections by their plausible pretences,
 
@@ -674,7 +674,7 @@ Reading from A commentary on Jude 1:4, on the screen · read by Officer Yuri  *[
 </div>
 
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[1:43:14](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6194s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[1:43:47](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6227s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
@@ -707,7 +707,7 @@ Reading from A commentary on Jude 1:4, on the screen · read by Officer Yuri  *[
 
 <div class="reading">
 
-Reading from On the screen: lasciviousness · read by Officer Yuri  *[[1:51:35](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6695s)]*
+Reading from On the screen: lasciviousness · read by Officer Yuri  *[[1:51:48](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6708s)]*
 
 > What is lasciviousness? Also known as debauchery. The word is derived from the Latin, meaning lustful. Biblical meaning: inappropriate and overt expressions of sexual desire; being driven by sexual desire, filled with it and expressing it; intentional provoking or exciting of sexual lust; given to lust, filthy immorality, debauchery or living in debauchery, lecherous, promiscuous.
 
@@ -716,14 +716,14 @@ Reading from On the screen: lasciviousness · read by Officer Yuri  *[[1:51:35](
 </div>
 
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[1:52:42](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6762s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[1:52:38](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6758s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
 - and denying the only Lord God, and our Lord Jesus Christ: I've heard camps on the street teaching about concubines, how we are going to, we going to rape white women. I'm like, what are y'all talking about? The hell is this? The saints of God running around raping people? No, no. Imagine Christ in the middle of tomorrow: "Hey, go rape her." That's not happening. That is not, that's lasciviousness. I hope y'all understand that. Hey, give me 2 Peter 2:1 and 2.
 
 
-**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[1:52:42](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6762s)]*
+**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[1:53:29](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6809s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -740,14 +740,14 @@ Reading from On the screen: lasciviousness · read by Officer Yuri  *[[1:51:35](
 - by reason of whom the way of truth shall be evil spoken of: They speak evil of what? God's laws. They hate anything law. They denounce it. They despise it.
 
 
-**[Jude 1:5](/bible/jude/1#v5)**  *[[1:54:34](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6874s)]*
+**[Jude 1:5](/bible/jude/1#v5)**  *[[1:54:46](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6886s)]*
 
 > <sup>[5](/bible/jude/1#v5)</sup> I will therefore put you in remembrance, though ye once knew this, how that the Lord, having saved the people out of the land of Egypt, afterward destroyed them that believed not.
 
 - how that the Lord, having saved the people out of the land of Egypt, afterward destroyed them that believed not: So Jude is reminding us, when we came out of Egypt, you had rebellious Israelites that God had to kill. Paul reminded us the same thing in 1 Corinthians 10. Now this is also the same chapter where Paul explains that the Corinthians are Israelites.
 
 
-**[1 Corinthians 10:1-11](/bible/1-corinthians/10#v1)**  *[[1:54:34](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6874s)]*
+**[1 Corinthians 10:1-11](/bible/1-corinthians/10#v1)**  *[[1:55:28](https://www.youtube.com/watch?v=p07mRoV4BYo&t=6928s)]*
 
 > <sup>[1](/bible/1-corinthians/10#v1)</sup> Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;
 >
@@ -788,7 +788,7 @@ Reading from On the screen: lasciviousness · read by Officer Yuri  *[[1:51:35](
 - and they are written for our admonition: And they are written for our correction.
 
 
-**[Jude 1:5-6](/bible/jude/1#v5)**  *[[1:57:18](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7038s)]*
+**[Jude 1:5-6](/bible/jude/1#v5)**  *[[1:57:23](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7043s)]*
 
 > <sup>[5](/bible/jude/1#v5)</sup> I will therefore put you in remembrance, though ye once knew this, how that the Lord, having saved the people out of the land of Egypt, afterward destroyed them that believed not.
 
@@ -801,7 +801,7 @@ Reading from On the screen: lasciviousness · read by Officer Yuri  *[[1:51:35](
 
 <div class="reading">
 
-Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7094s)]*
+Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:59](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7139s)]*
 
 > The Nephilim are mysterious beings or people in the Bible, traditionally imagined as being of great size and strength. The origins of the Nephilim are disputed.
 
@@ -836,7 +836,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 
 *[[2:01:07](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7267s)]* So we're going to show you who the Nephilim is actually, but we're going to start with Genesis chapter five. You must start with chapter five to understand chapter six, verse one.
 
-**[Genesis 5:1-32](/bible/genesis/5#v1)**  *[[2:01:07](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7267s)]*
+**[Genesis 5:1-32](/bible/genesis/5#v1)**  *[[2:01:38](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7298s)]*
 
 > <sup>[1](/bible/genesis/5#v1)</sup> This is the book of the generations of Adam. In the day that God created man, in the likeness of God made he him;
 >
@@ -935,7 +935,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - and Noah begat Shem, Ham, and Japheth: And Noah begat three sons mentioned. Now we getting to the point of chapter six.
 
 
-**[Genesis 6:1-2](/bible/genesis/6#v1)**  *[[2:06:34](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7594s)]*
+**[Genesis 6:1-2](/bible/genesis/6#v1)**  *[[2:07:06](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7626s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 >
@@ -944,14 +944,14 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - That the sons of God saw the daughters of men that they were fair: Now y'all see verse two, right? The sons of God. Go back to chapter 5 and verse three.
 
 
-**[Genesis 5:3](/bible/genesis/5#v3)**  *[[2:06:34](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7594s)]*
+**[Genesis 5:3](/bible/genesis/5#v3)**  *[[2:07:31](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7651s)]*
 
 > <sup>[3](/bible/genesis/5#v3)</sup> And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth:
 
 - and called his name Seth: Now who was Adam? Let's go to Luke chapter 3, Luke 3, and we going to start at 23. Who was Adam?
 
 
-**[Luke 3:23](/bible/luke/3#v23)**  *[[2:07:37](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7657s)]*
+**[Luke 3:23](/bible/luke/3#v23)**  *[[2:08:03](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7683s)]*
 
 > <sup>[23](/bible/luke/3#v23)</sup> And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli,
 
@@ -968,7 +968,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - which was the son of Heli: So now when we go to Luke chapter 3 and verse 23, notice it says Heli here, but in Matthew it said Jacob. This Heli is Mary's father. This Heli is, write that down so you don't forget, cuz in some translation tells you father-in-law for that word son there. Son-in-law of Heli. Son-in-law of Heli. So Heli was Joseph's father-in-law. Joseph was Heli's son-in-law. Does everybody understand? Now, for time sake, it gives genealogy. Let's go to verse 36 and read down, for time sake.
 
 
-**[Luke 3:36-38](/bible/luke/3#v36)**  *[[2:09:54](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7794s)]*
+**[Luke 3:36-38](/bible/luke/3#v36)**  *[[2:10:08](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7808s)]*
 
 > <sup>[36](/bible/luke/3#v36)</sup> Which was the son of Cainan, which was the son of Arphaxad, which was the son of Sem, which was the son of Noe, which was the son of Lamech,
 
@@ -981,14 +981,14 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - which was the son of Adam, which was the son of God: Do y'all see that? Adam was the son of God. So now let's go back to Genesis 5. Now we understand the importance of what it's saying in verse three.
 
 
-**[Genesis 5:3](/bible/genesis/5#v3)**  *[[2:10:46](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7846s)]*
+**[Genesis 5:3](/bible/genesis/5#v3)**  *[[2:10:48](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7848s)]*
 
 > <sup>[3](/bible/genesis/5#v3)</sup> And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth:
 
 - and called his name Seth: So this is the lineage of the son of God. Does everybody understand that?
 
 
-**[Genesis 6:1-2](/bible/genesis/6#v1)**  *[[2:10:46](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7846s)]*
+**[Genesis 6:1-2](/bible/genesis/6#v1)**  *[[2:11:11](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7871s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 >
@@ -999,7 +999,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - and they took them wives of all which they chose: So they started to deal with the other people, like the children of Cain, like the children that were born before being expelled from the garden. That's why in chapter, the punishment of Cain, 4:14.
 
 
-**[Genesis 4:14-17](/bible/genesis/4#v14)**  *[[2:11:39](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7899s)]*
+**[Genesis 4:14-17](/bible/genesis/4#v14)**  *[[2:11:56](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7916s)]*
 
 > <sup>[14](/bible/genesis/4#v14)</sup> Behold, thou hast driven me out this day from the face of the earth; and from thy face shall I be hid; and I shall be a fugitive and a vagabond in the earth; and it shall come to pass, that every one that findeth me shall slay me.
 
@@ -1016,7 +1016,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - And Cain knew his wife: And Cain knew his wife. Where did he get his wife from? There were other people already there. Everybody understand that? Don't let Christians fool you, cuz Christians are stupid.
 
 
-**[Genesis 6:2-8](/bible/genesis/6#v2)**  *[[2:12:37](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7957s)]*
+**[Genesis 6:2-8](/bible/genesis/6#v2)**  *[[2:13:03](https://www.youtube.com/watch?v=p07mRoV4BYo&t=7983s)]*
 
 > <sup>[2](/bible/genesis/6#v2)</sup> That the sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose.
 
@@ -1067,23 +1067,23 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - But Noah found grace in the eyes of the Lord: So out of all those kids, remember all those people of our line had sons and daughters, and this one had sons and daughters, and that one had sons and daughters, and that one, and that one, and that one, and that one. I need y'all to stay in the spirit. So before he destroys the earth with the flood, he says, out of all the seed of the sons of God and men, Noah, I'm going to save Noah and his sons and have them repopulate the earth again. Is everybody with me now? Okay. So we have identified the sons of God before the flood was that line of Adam, Adam to Seth, down through Methuselah. Everybody understand that? Right. And their sons and daughters, they sons and daughters.
 
 
-*[[2:17:14](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8234s)]* Give me Exodus 4:22. Now after the flood, the sons of God had a name, cause everybody, hey, wait, hold on, hold on, hold on. Get me Ecclesiastes 4:16, cuz you might be thinking, well, if God killed everybody, he's starting with some new people. No.
+*[[2:17:53](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8273s)]* Give me Exodus 4:22. Now after the flood, the sons of God had a name, cause everybody, hey, wait, hold on, hold on, hold on. Get me Ecclesiastes 4:16, cuz you might be thinking, well, if God killed everybody, he's starting with some new people. No.
 
-**[Ecclesiastes 4:16](/bible/ecclesiastes/4#v16)**  *[[2:18:16](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8296s)]*
+**[Ecclesiastes 4:16](/bible/ecclesiastes/4#v16)**  *[[2:18:27](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8307s)]*
 
 > <sup>[16](/bible/ecclesiastes/4#v16)</sup> There is no end of all the people, even of all that have been before them: they also that come after shall not rejoice in him. Surely this also is vanity and vexation of spirit.
 
 - There is no end of all the people, even of all that have been before them: Watch this. I need everybody pay attention, and if it's going over your head, I'm sorry, just rewatch the class over and over. So what I want y'all to see is that top part. There's no end of all the people. You think the people that died, that was it? The Bible says no. There's no end of all the people. Why? Because people all get regenerated. I know your church don't teach that, but they always... That's why there going to be a great and final judgment day for everybody. Give me Exodus 4:22, cuz I said after the flood, the sons of God had a name.
 
 
-**[Exodus 4:22](/bible/exodus/4#v22)**  *[[2:19:14](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8354s)]*
+**[Exodus 4:22](/bible/exodus/4#v22)**  *[[2:19:19](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8359s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 
 - Israel is my son, even my firstborn: Do y'all see the name of the sons of God there? What's the name? Israel. Israel. Give me John 10:34. Christ had to remind the Pharisees about this thing.
 
 
-**[John 10:34-36](/bible/john/10#v34)**  *[[2:19:14](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8354s)]*
+**[John 10:34-36](/bible/john/10#v34)**  *[[2:19:48](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8388s)]*
 
 > <sup>[34](/bible/john/10#v34)</sup> Jesus answered them, Is it not written in your law, I said, Ye are gods?
 
@@ -1098,7 +1098,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - Thou blasphemest; because I said, I am the Son of God?: See that? Cuz he said he's the son of God. So he cut him and said, in your law it says ye are gods, and you mad at me cuz I said I'm the Son of God? You see the hypocrisy?
 
 
-**[Romans 9:4-8](/bible/romans/9#v4)**  *[[2:20:18](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8418s)]*
+**[Romans 9:4-8](/bible/romans/9#v4)**  *[[2:20:55](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8455s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
@@ -1129,7 +1129,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - these are not the children of God: Why do you allow Christians to tell you that everybody's the children of God? The Bible says they are not all the children of God. But in Isaac shall the seed be called. Only we are the children of God. Right? That's what he's saying right here in the New Testament.
 
 
-*[[2:22:50](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8570s)]* So from the seed of the rebellious sons of God, later called Israelites, came giants. Giants came from us. From us, the rebellious sons of God, that laid with the daughters of men. Wait, what is that called when you leave your race to have children with other people? That was the sin. That was the sin we committed before the flood. These, we had, there were mighty men, giants and mighty men, men of renown. These were these famous men that you read about in your books. Names like, bear with me, when you read about people like Achilles, all these, they got, and you had Jake say those come from African folklore. There's, like I said, there's always just a little bit of truth. All those famous Hercules, those, like when we went to Ephesus, they are statues of Hercules with an afro, and his nose and lips knocked off. And I asked the devil, why was his nose and mouth knocked off? You were there. He said, "Oh, it fell." Huh? That's why. Damn. Just the nose. Just the nose and the lips. We said, really? That's what the devil told us. But my point is, in those folklores, our sons had power. That's what the Lord said: I got to kill everybody. Now that's some good stuff. Wars, bloody wars. Come on. We was fighting with some giants. That's right. They called them, I'm going to show you that they were called Titans. I'm going to show you that in the Bible. Some of y'all know that's in the Bible. Now watch this. Watch, I'mma show you. I said something. Give me Judith chapter 16 and verse 7. Watch this, cuz she makes reference to the same thing.
+*[[2:23:15](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8595s)]* So from the seed of the rebellious sons of God, later called Israelites, came giants. Giants came from us. From us, the rebellious sons of God, that laid with the daughters of men. Wait, what is that called when you leave your race to have children with other people? That was the sin. That was the sin we committed before the flood. These, we had, there were mighty men, giants and mighty men, men of renown. These were these famous men that you read about in your books. Names like, bear with me, when you read about people like Achilles, all these, they got, and you had Jake say those come from African folklore. There's, like I said, there's always just a little bit of truth. All those famous Hercules, those, like when we went to Ephesus, they are statues of Hercules with an afro, and his nose and lips knocked off. And I asked the devil, why was his nose and mouth knocked off? You were there. He said, "Oh, it fell." Huh? That's why. Damn. Just the nose. Just the nose and the lips. We said, really? That's what the devil told us. But my point is, in those folklores, our sons had power. That's what the Lord said: I got to kill everybody. Now that's some good stuff. Wars, bloody wars. Come on. We was fighting with some giants. That's right. They called them, I'm going to show you that they were called Titans. I'm going to show you that in the Bible. Some of y'all know that's in the Bible. Now watch this. Watch, I'mma show you. I said something. Give me Judith chapter 16 and verse 7. Watch this, cuz she makes reference to the same thing.
 
 **[Judith 16:7](/bible/judith/16#v7)**  *[[2:25:51](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8751s)]*
 
@@ -1142,7 +1142,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - but Judith the daughter of Merari weakened him with the beauty of her countenance: So you hear that? So Judith mentions what Gen 6 is talking about, what Jude 6 is talking about. She called them Titans. Titans and giants. Yeah, y'all thought the white man made all that, like that movie, what's that movie? Clash of the Titans. And there a newer one, where it came from heaven and the Titans was getting unloosed. Immortals. The Immortals. And that other movie with Achilles, what was the name? Troy. Troy. They said nothing could kill Achilles. He had one weak spot. God could kill anybody. Men of renown, giants. They took all this from the Bible. Okay.
 
 
-**[Sirach 16:6-8](/bible/sirach/16#v6)**  *[[2:26:47](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8807s)]*
+**[Sirach 16:6-8](/bible/sirach/16#v6)**  *[[2:27:17](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8837s)]*
 
 > <sup>[6](/bible/sirach/16#v6)</sup> In the congregation of the ungodly shall a fire be kindled; and in a rebellious nation wrath is set on fire.
 >
@@ -1155,7 +1155,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - but abhorred them for their pride: From there, give me Wisdom of Solomon 14 and 6. So I'm here in the Sirach, mentioned the old giants.
 
 
-**[Wisdom of Solomon 14:6](/bible/wisdom-of-solomon/14#v6)**  *[[2:27:49](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8869s)]*
+**[Wisdom of Solomon 14:6](/bible/wisdom-of-solomon/14#v6)**  *[[2:27:57](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8877s)]*
 
 > <sup>[6](/bible/wisdom-of-solomon/14#v6)</sup> For in the old time also, when the proud giants perished, the hope of the world governed by thy hand escaped in a weak vessel, and left to all ages a seed of generation.
 
@@ -1166,7 +1166,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - and left to all ages a seed of generation: And left to all ages a seed of generation. Give me Baruch 3:24.
 
 
-**[Baruch 3:24-28](/bible/baruch/3#v24)**  *[[2:27:49](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8869s)]*
+**[Baruch 3:24-28](/bible/baruch/3#v24)**  *[[2:28:31](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8911s)]*
 
 > <sup>[24](/bible/baruch/3#v24)</sup> O Israel, how great is the house of God! and how large is the place of his possession!
 >
@@ -1189,7 +1189,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - But they were destroyed, because they had no wisdom, and perished through their own foolishness: Y'all see that? All right. Now let's compare that with Second Peter 2 and 4. I didn't forget Jude. I didn't forget it.
 
 
-**[2 Peter 2:4-5](/bible/2-peter/2#v4)**  *[[2:29:44](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8984s)]*
+**[2 Peter 2:4-5](/bible/2-peter/2#v4)**  *[[2:29:55](https://www.youtube.com/watch?v=p07mRoV4BYo&t=8995s)]*
 
 > <sup>[4](/bible/2-peter/2#v4)</sup> For if God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved unto judgment;
 
@@ -1234,7 +1234,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
     Y'all see that? That the wicked is reserved to the day of destruction, that they may be brought forth to the day of wrath. So that gives us a little bit more understanding.
 
 
-**[Jude 1:6-7](/bible/jude/1#v6)**  *[[2:33:44](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9224s)]*
+**[Jude 1:6-7](/bible/jude/1#v6)**  *[[2:34:37](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9277s)]*
 
 > <sup>[6](/bible/jude/1#v6)</sup> And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day.
 
@@ -1255,14 +1255,14 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - Even as Sodom and Gomorrha: Now we talking about Sodom and Gomorrah.
 
 
-**[Jude 1:7](/bible/jude/1#v7)**  *[[2:36:33](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9393s)]*
+**[Jude 1:7](/bible/jude/1#v7)**  *[[2:36:24](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9384s)]*
 
 > <sup>[7](/bible/jude/1#v7)</sup> Even as Sodom and Gomorrha, and the cities about them in like manner, giving themselves over to fornication, and going after strange flesh, are set forth for an example, suffering the vengeance of eternal fire.
 
 - and going after strange flesh: So they went, brothers, they went after strange flesh. Give me that Leviticus 20. Here's the strange, write this down, Leviticus 20, we going to read 13 to 16. This is the strange flesh.
 
 
-**[Leviticus 20:13-16](/bible/leviticus/20#v13)**  *[[2:36:33](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9393s)]*
+**[Leviticus 20:13-16](/bible/leviticus/20#v13)**  *[[2:36:55](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9415s)]*
 
 > <sup>[13](/bible/leviticus/20#v13)</sup> If a man also lie with mankind, as he lieth with a woman, both of them have committed an abomination: they shall surely be put to death; their blood shall be upon them.
 
@@ -1289,7 +1289,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 - their blood shall be upon them: Their blood shall be upon them, meaning there's no animal sacrifice for them. They cannot go to the priest and say, can you sacrifice for me for this sin? No, no. You have to die, you and that animal. Some of you sisters out there online, buying these little Chihuahuas and a thing of peanut butter, y'all better stop that, your little nasty selves. Judgment is, what was the judgment? Death. Y'all better stop that. You better repent in the name of the Lord.
 
 
-**[Jude 1:7-8](/bible/jude/1#v7)**  *[[2:39:06](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9546s)]*
+**[Jude 1:7-8](/bible/jude/1#v7)**  *[[2:39:21](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9561s)]*
 
 > <sup>[7](/bible/jude/1#v7)</sup> Even as Sodom and Gomorrha, and the cities about them in like manner, giving themselves over to fornication, and going after strange flesh, are set forth for an example, suffering the vengeance of eternal fire.
 
@@ -1336,7 +1336,7 @@ Reading from On the screen: the Nephilim · read by Officer Yuri  *[[1:58:14](ht
 
 <div class="reading">
 
-Reading from On the screen: dignity · read by Officer Yuri  *[[2:43:50](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9830s)]*
+Reading from On the screen: dignity · read by Officer Yuri  *[[2:44:22](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9862s)]*
 
 > Dignity: the state or quality of being worthy of honor or respect.
 >
@@ -1347,7 +1347,7 @@ Reading from On the screen: dignity · read by Officer Yuri  *[[2:43:50](https:/
 </div>
 
 
-**[3 John 1:9-10](/bible/3-john/1#v9)**  *[[2:43:50](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9830s)]*
+**[3 John 1:9-10](/bible/3-john/1#v9)**  *[[2:44:48](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9888s)]*
 
 > <sup>[9](/bible/3-john/1#v9)</sup> I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not.
 >
@@ -1380,7 +1380,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - and forbiddeth them that would, and casteth them out of the church: Anybody that wanted to visit the apostles, this dude was casting them out the church. Don't come back now.
 
 
-**[Jude 1:8-9](/bible/jude/1#v8)**  *[[2:45:53](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9953s)]*
+**[Jude 1:8-9](/bible/jude/1#v8)**  *[[2:46:10](https://www.youtube.com/watch?v=p07mRoV4BYo&t=9970s)]*
 
 > <sup>[8](/bible/jude/1#v8)</sup> Likewise also these filthy dreamers defile the flesh, despise dominion, and speak evil of dignities.
 >
@@ -1411,7 +1411,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - Likewise also these filthy dreamers defile the flesh, despise dominion, and speak evil of dignities: So we read example. Now these are things that make you mad, get you pissed off. But then Jude said, but remember this, in verse 9.
 
 
-**[Jude 1:10-11](/bible/jude/1#v10)**  *[[2:49:37](https://www.youtube.com/watch?v=p07mRoV4BYo&t=10177s)]*
+**[Jude 1:10-11](/bible/jude/1#v10)**  *[[2:50:00](https://www.youtube.com/watch?v=p07mRoV4BYo&t=10200s)]*
 
 > <sup>[10](/bible/jude/1#v10)</sup> But these speak evil of those things which they know not: but what they know naturally, as brute beasts, in those things they corrupt themselves.
 
@@ -1478,7 +1478,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - and what is Aaron, that ye murmur against him?: So, and what is Aaron? What did Aaron do to y'all? Aaron and Moses didn't do, when you read the whole thing, they did nothing to these men. They just wanted their position.
 
 
-**[Numbers 16:31-35](/bible/numbers/16#v31)**  *[[2:57:18](https://www.youtube.com/watch?v=p07mRoV4BYo&t=10638s)]*
+**[Numbers 16:31-35](/bible/numbers/16#v31)**  *[[2:57:30](https://www.youtube.com/watch?v=p07mRoV4BYo&t=10650s)]*
 
 > <sup>[31](/bible/numbers/16#v31)</sup> And it came to pass, as he had made an end of speaking all these words, that the ground clave asunder that was under them:
 >
@@ -1495,7 +1495,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - And there came out a fire from the Lord, and consumed the two hundred and fifty men that offered incense: Now let's go back to Jude. Hey, brothers, what I want you guys to notice also: remember, it took a long time to convince 250 men. This is not one to three. 250 men, that's a long time. Keep in mind, they might start with one, two, and then he keep growing, keep growing. The reason I want to bring that is because even today, in the congregation, even today. So I'm telling you, be mindful. He had 250 princes. Come on. This guy had a small legion of Negroes following behind him.
 
 
-**[Jude 1:12](/bible/jude/1#v12)**  *[[2:59:05](https://www.youtube.com/watch?v=p07mRoV4BYo&t=10745s)]*
+**[Jude 1:12](/bible/jude/1#v12)**  *[[2:59:24](https://www.youtube.com/watch?v=p07mRoV4BYo&t=10764s)]*
 
 > <sup>[12](/bible/jude/1#v12)</sup> These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;
 
@@ -1548,7 +1548,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - plucked up by the roots: Plucked up by the roots. God's going to kill you.
 
 
-**[Jude 1:13](/bible/jude/1#v13)**  *[[3:05:54](https://www.youtube.com/watch?v=p07mRoV4BYo&t=11154s)]*
+**[Jude 1:13](/bible/jude/1#v13)**  *[[3:07:18](https://www.youtube.com/watch?v=p07mRoV4BYo&t=11238s)]*
 
 > <sup>[13](/bible/jude/1#v13)</sup> Raging waves of the sea, foaming out their own shame; wandering stars, to whom is reserved the blackness of darkness for ever.
 
@@ -1583,7 +1583,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - wandering stars, to whom is reserved the blackness of darkness for ever: Souls of the same spirits. It's saying the same thing. You can't wake up. You're here, but you're not here.
 
 
-**[Jude 1:14-15](/bible/jude/1#v14)**  *[[3:09:50](https://www.youtube.com/watch?v=p07mRoV4BYo&t=11390s)]*
+**[Jude 1:14-15](/bible/jude/1#v14)**  *[[3:09:53](https://www.youtube.com/watch?v=p07mRoV4BYo&t=11393s)]*
 
 > <sup>[14](/bible/jude/1#v14)</sup> And Enoch also, the seventh from Adam, prophesied of these, saying, Behold, the Lord cometh with ten thousands of his saints,
 
@@ -1600,7 +1600,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
     Hey, remember when the angel said, Michael said to Satan, the Lord rebuke you? Above it, it talked about those filthy dreamers saying things and despising governments and dominion, not, said despising dominion and dignities. But then it says Michael said, the Lord rebuke you. Why? What did Michael understand? That the problem wasn't between Satan and him. Satan's spirit hates righteousness, hates the Lord. So men and women who are against us, their hatred is not so much against us. It's against the Lord that's in us.
 
 
-**[Jude 1:16](/bible/jude/1#v16)**  *[[3:10:47](https://www.youtube.com/watch?v=p07mRoV4BYo&t=11447s)]*
+**[Jude 1:16](/bible/jude/1#v16)**  *[[3:11:48](https://www.youtube.com/watch?v=p07mRoV4BYo&t=11508s)]*
 
 > <sup>[16](/bible/jude/1#v16)</sup> These are murmurers, complainers, walking after their own lusts; and their mouth speaketh great swelling words, having men’s persons in admiration because of advantage.
 
@@ -1653,7 +1653,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - having men's persons in admiration because of advantage: So you would think, when you meditate on that, they have to examine the character of the leadership, because that's really who the advantage comes from: the leaders, the captains, the deacons, the bishops. They got to examine our character and say, I can draw close to this one, or I can draw close to this one. Then they begin to murmur, complain, they walk after their own. But he, or he will not correct them. Why? Because, "Hey, can I take the officers test? Yeah, can you help me study with that?" "Yeah, yeah." "And then make me a captain." That's how it goes down.
 
 
-**[Jude 1:17-19](/bible/jude/1#v17)**  *[[3:19:56](https://www.youtube.com/watch?v=p07mRoV4BYo&t=11996s)]*
+**[Jude 1:17-19](/bible/jude/1#v17)**  *[[3:20:40](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12040s)]*
 
 > <sup>[17](/bible/jude/1#v17)</sup> But, beloved, remember ye the words which were spoken before of the apostles of our Lord Jesus Christ;
 >
@@ -1672,7 +1672,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - having not the Spirit: They don't have the spirit.
 
 
-**[Jude 1:20-21](/bible/jude/1#v20)**  *[[3:21:44](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12104s)]*
+**[Jude 1:20-21](/bible/jude/1#v20)**  *[[3:22:20](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12140s)]*
 
 > <sup>[20](/bible/jude/1#v20)</sup> But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost,
 
@@ -1703,7 +1703,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - Keep yourselves in the love of God: I cannot keep you in God's commandments. Captain Shemiah cannot keep you in the commandments. Deacon Malachi cannot keep you in the commandments.
 
 
-**[Jude 1:22-23](/bible/jude/1#v22)**  *[[3:26:15](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12375s)]*
+**[Jude 1:22-23](/bible/jude/1#v22)**  *[[3:26:19](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12379s)]*
 
 > <sup>[22](/bible/jude/1#v22)</sup> And of some have compassion, making a difference:
 
@@ -1738,7 +1738,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 - hating even the garment spotted by the flesh: Hating even a garment spotted by the flesh, mean, but the spirit spotted by sin. That's what it's talking about.
 
 
-**[Jude 1:24-25](/bible/jude/1#v24)**  *[[3:29:03](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12543s)]*
+**[Jude 1:24-25](/bible/jude/1#v24)**  *[[3:29:38](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12578s)]*
 
 > <sup>[24](/bible/jude/1#v24)</sup> Now unto him that is able to keep you from falling, and to present you faultless before the presence of his glory with exceeding joy,
 
@@ -1769,7 +1769,7 @@ Reading from On the screen: prate · read by Officer Yuri  *[[2:44:58](https://w
 
 ## In Closing
 
-*[[3:32:37](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12757s)]* 12 tribes. 12 tribes. 12 tribes. And with that we say shalom. All praises, all praises to the Lord. All praises. I hope y'all glean some from today's lesson. I hope you glean something. All praises to the Lord.
+*[[3:33:14](https://www.youtube.com/watch?v=p07mRoV4BYo&t=12794s)]* 12 tribes. 12 tribes. 12 tribes. And with that we say shalom. All praises, all praises to the Lord. All praises. I hope y'all glean some from today's lesson. I hope you glean something. All praises to the Lord.
 
 ---
 

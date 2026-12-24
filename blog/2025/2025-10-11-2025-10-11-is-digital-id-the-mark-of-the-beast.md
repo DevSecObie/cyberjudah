@@ -17,22 +17,22 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "false-re
 
 ## Introduction
 
-*[[5:53](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=353s)]* Happy Sabbath. Most High in Christ bless you all. Hope everybody having a blessed Sabbath. Okay, a lot of things is going on. So I'm going to just jump straight into it, man. A lot of things I want to touch on.
+*[[5:51](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=351s)]* Happy Sabbath. Most High in Christ bless you all. Hope everybody having a blessed Sabbath. Okay, a lot of things is going on. So I'm going to just jump straight into it, man. A lot of things I want to touch on.
 
 ## Scriptures Opened
 
 *[[5:53](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=353s)]* **In The News: Video number six, a news report from the Scottish borders: "This is the so-called kingdom of Kubala, home to the self-proclaimed African tribe who set up camp here for months on the outskirts of a small town in the Scottish borders."** — So right here, she from America. She ran away and went over there in Scotland living with these crazy people. Yo, she's living in the woods in Scotland with a crazy dude.
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[10:38](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=638s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[11:06](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=666s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
 - The Lord shall smite thee with madness: Some of our people is mad. You got this dude and these two sisters, they move on Scottish land and talking about they forming the kingdom of Kubala. God say he's going to smite our people with madness, okay? With mental disease.
 
 
-*[[11:34](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=694s)]* **In The News: Video number seven: "A viral moment. Christians in Uganda gathered in the forest awaiting rapture."** — Now, on September the 24th, a lot of people in America and a lot of people all over the world, I guess Jesus is supposed to return, but the rapture supposed to take place, right? There are a lot of people they sold their cars, they sold their house, they quit their job because somebody said that the rapture was about to take place. So okay. Jesus did not return. The rapture did not take place.
+*[[12:14](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=734s)]* **In The News: Video number seven: "A viral moment. Christians in Uganda gathered in the forest awaiting rapture."** — Now, on September the 24th, a lot of people in America and a lot of people all over the world, I guess Jesus is supposed to return, but the rapture supposed to take place, right? There are a lot of people they sold their cars, they sold their house, they quit their job because somebody said that the rapture was about to take place. So okay. Jesus did not return. The rapture did not take place.
 
-**[Matthew 24:26-27](/bible/matthew/24#v26)**  *[[13:59](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=839s)]*
+**[Matthew 24:26-27](/bible/matthew/24#v26)**  *[[14:05](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=845s)]*
 
 > <sup>[26](/bible/matthew/24#v26)</sup> Wherefore if they shall say unto you, Behold, he is in the desert; go not forth: behold, he is in the secret chambers; believe it not.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "europe-dark-ages", "false-re
 
 *[[14:53](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=893s)]* **In The News: Video number eight, on a Jewish custom before Yom Kippur: "We take a chicken and we symbolically transfer our sins to the chicken. ... the chicken isn't wasted. God forbid. They're donated to four families that need it the most for the upcoming holiday."** — So, they say they transferred their sins to the chicken, right? And what they do with the chicken? They donate it to blacks and Hispanics. For the next month or two, brothers and sisters, don't eat any chicken.
 
-*[[17:39](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1059s)]* **The peace plan** — Now, also what's taking place in the news, if you are paying attention with what's going on in Israel and Gaza, they are about to sign a so-called peace plan. The war is about to end. And while they signing the peace plan, Netanyahu was bombing Gaza.
+*[[17:41](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1061s)]* **The peace plan** — Now, also what's taking place in the news, if you are paying attention with what's going on in Israel and Gaza, they are about to sign a so-called peace plan. The war is about to end. And while they signing the peace plan, Netanyahu was bombing Gaza.
 
 <div class="reading">
 
@@ -66,7 +66,7 @@ Reading from *International Stabilization Force* (an article he sent the reader)
 </div>
 
 
-**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[22:52](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1372s)]*
+**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[23:13](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1393s)]*
 
 > <sup>[3](/bible/1-thessalonians/5#v3)</sup> For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.
 
@@ -75,7 +75,7 @@ Reading from *International Stabilization Force* (an article he sent the reader)
 - as travail upon a woman with child: Because when a woman is pregnant, when she's in labor, the pain comes and goes. There will be no peace in the Middle East. The war might slow down for a little while, then it going to flare up back again.
 
 
-**[2 Esdras 15:5](/bible/2-esdras/15#v5)**  *[[24:45](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1485s)]*
+**[2 Esdras 15:5](/bible/2-esdras/15#v5)**  *[[25:24](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1524s)]*
 
 > <sup>[5](/bible/2-esdras/15#v5)</sup> Behold, saith the Lord, I will bring plagues upon the world; the sword, famine, death, and destruction.
 
@@ -84,7 +84,7 @@ Reading from *International Stabilization Force* (an article he sent the reader)
 - Behold, saith the Lord, I will bring plagues upon the world: So who is bringing plagues on the world? The Lord. So as the Lord bringing these plagues on the earth, Esau, the white man, the nations, they going to try to set up peace plans for all these wars. But they are not going to stop God program. Why? Because the Lord is behind it.
 
 
-**[2 Esdras 16:16-21](/bible/2-esdras/16#v16)**  *[[26:35](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1595s)]*
+**[2 Esdras 16:16-21](/bible/2-esdras/16#v16)**  *[[27:10](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1630s)]*
 
 > <sup>[16](/bible/2-esdras/16#v16)</sup> Like as an arrow which is shot of a mighty archer returneth not backward: even so the plagues that shall be sent upon earth shall not return again.
 
@@ -111,9 +111,9 @@ Reading from *International Stabilization Force* (an article he sent the reader)
 - that they shall think themselves to be in good case: You know cost of living is low and so forth. But guess what? Things is changing. It's not going to be cheap all the time. The Bible prophesied famine is coming.
 
 
-*[[30:13](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1813s)]* So Netanyahu is not going to stop nothing. Trump is not going to stop nothing. Ain't no peace plan. Palestinians will always be oppressed by the Israelis. That's their judgment for going against God people.
+*[[30:54](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1854s)]* So Netanyahu is not going to stop nothing. Trump is not going to stop nothing. Ain't no peace plan. Palestinians will always be oppressed by the Israelis. That's their judgment for going against God people.
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[31:53](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1913s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[32:01](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=1921s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
@@ -124,7 +124,7 @@ Reading from *International Stabilization Force* (an article he sent the reader)
 
 <div class="reading">
 
-Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=2180s)]*
+Reading from Definition of *lasciviousness*  *[[36:58](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=2218s)]*
 
 > Lasciviousness. Number one. Unrestrained sexual behavior.
 
@@ -137,7 +137,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 </div>
 
 
-**[2 Timothy 3:3-6](/bible/2-timothy/3#v3)**  *[[38:52](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=2332s)]*
+**[2 Timothy 3:3-6](/bible/2-timothy/3#v3)**  *[[39:45](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=2385s)]*
 
 > <sup>[3](/bible/2-timothy/3#v3)</sup> Without natural affection, trucebreakers, false accusers, incontinent, fierce, despisers of those that are good,
 
@@ -162,7 +162,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - led away with divers lusts: So it's not just the man, he love pleasures and he dealing with lust. Guess who also dealing with it too? The sisters that get caught up in that thing today.
 
 
-**[1 Timothy 3:1-2](/bible/1-timothy/3#v1)**  *[[46:41](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=2801s)]*
+**[1 Timothy 3:1-2](/bible/1-timothy/3#v1)**  *[[47:06](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=2826s)]*
 
 > <sup>[1](/bible/1-timothy/3#v1)</sup> This is a true saying, If a man desire the office of a bishop, he desireth a good work.
 
@@ -173,7 +173,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - the husband of one wife: Now, I saw a dumb Israelite break this down. When it says the husband of one wife, they said that one wife is Christ. The scripture says one wife. Let the leaders have one wife today.
 
 
-**[1 Timothy 3:12](/bible/1-timothy/3#v12)**  *[[50:52](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3052s)]*
+**[1 Timothy 3:12](/bible/1-timothy/3#v12)**  *[[50:59](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3059s)]*
 
 > <sup>[12](/bible/1-timothy/3#v12)</sup> Let the deacons be the husbands of one wife, ruling their children and their own houses well.
 
@@ -182,9 +182,9 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - ruling their children and their own houses well: Your wife in order, your kids in order. You supposed to be an example.
 
 
-*[[52:56](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3176s)]* **Multiple wives in the kingdom** — Now, in the kingdom, with multiple wives be allowed? Yes. But right now, you and your destroyed mind and your lustful way of thinking, get that out of your mind. What's one of the main reason we going to be dealing with multiple wives? Because we going to love our neighbor as ourselves. There will be no single sisters in the kingdom. Any sisters that single, they will fall under a brother house.
+*[[54:42](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3282s)]* **Multiple wives in the kingdom** — Now, in the kingdom, with multiple wives be allowed? Yes. But right now, you and your destroyed mind and your lustful way of thinking, get that out of your mind. What's one of the main reason we going to be dealing with multiple wives? Because we going to love our neighbor as ourselves. There will be no single sisters in the kingdom. Any sisters that single, they will fall under a brother house.
 
-**[Matthew 19:8-9](/bible/matthew/19#v8)**  *[[55:42](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3342s)]*
+**[Matthew 19:8-9](/bible/matthew/19#v8)**  *[[56:10](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3370s)]*
 
 > <sup>[8](/bible/matthew/19#v8)</sup> He saith unto them, Moses because of the hardness of your hearts suffered you to put away your wives: but from the beginning it was not so.
 
@@ -197,7 +197,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - Whosoever shall put away his wife, except it be for fornication: So Christ says, "You are not allowed to put her away, even though Moses say you can."
 
 
-**[Deuteronomy 21:11-13](/bible/deuteronomy/21#v11)**  *[[59:23](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3563s)]*
+**[Deuteronomy 21:11-13](/bible/deuteronomy/21#v11)**  *[[59:58](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3598s)]*
 
 > <sup>[11](/bible/deuteronomy/21#v11)</sup> And seest among the captives a beautiful woman, and hast a desire unto her, that thou wouldest have her to thy wife;
 
@@ -212,7 +212,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - and bewail her father and her mother a full month: So why Moses had to set this law up? Do we supposed to be sleeping with our enemies when we go to war with them? No. But Moses set up this law because of the hardness of our heart. So God said, "Don't do that. Take her to be your wife and do it that way then, because I already know the evil that you all going to do." But that's wrong.
 
 
-**[Nehemiah 13:23-26](/bible/nehemiah/13#v23)**  *[[1:01:12](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3672s)]*
+**[Nehemiah 13:23-26](/bible/nehemiah/13#v23)**  *[[1:02:12](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3732s)]*
 
 > <sup>[23](/bible/nehemiah/13#v23)</sup> In those days also saw I Jews that had married wives of Ashdod, of Ammon, and of Moab:
 
@@ -231,7 +231,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - who was beloved of his God, and God made him king over all Israel: But Solomon sinned when he had all these concubines. Why is it Nehemiah had to say this to these brothers? Because they was using Solomon as the example to justify themselves. The same way today you got Israelites try to use Solomon, King David, and a lot of people in the Old Testament to justify their lust and desires.
 
 
-**[2 Corinthians 13:2-3](/bible/2-corinthians/13#v2)**  *[[1:06:21](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=3981s)]*
+**[2 Corinthians 13:2-3](/bible/2-corinthians/13#v2)**  *[[1:07:22](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4042s)]*
 
 > <sup>[2](/bible/2-corinthians/13#v2)</sup> I told you before, and foretell you, as if I were present, the second time; and being absent now I write to them which heretofore have sinned, and to all other, that, if I come again, I will not spare:
 >
@@ -240,7 +240,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - Since ye seek a proof of Christ speaking in me: What I want you all to understand is that when Paul spoke was Christ speaking in him. So in Timothy, when he says one wife, that was Christ speaking through Paul. But you know what brothers do? Brothers say, well, I ain't got to listen to Paul. Paul was taught by Christ. Paul is an apostle.
 
 
-**[1 Thessalonians 4:1-3](/bible/1-thessalonians/4#v1)**  *[[1:08:22](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4102s)]*
+**[1 Thessalonians 4:1-3](/bible/1-thessalonians/4#v1)**  *[[1:08:42](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4122s)]*
 
 > <sup>[1](/bible/1-thessalonians/4#v1)</sup> Furthermore then we beseech you, brethren, and exhort you by the Lord Jesus, that as ye have received of us how ye ought to walk and to please God, so ye would abound more and more.
 
@@ -253,7 +253,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 > <sup>[3](/bible/1-thessalonians/4#v3)</sup> For this is the will of God, even your sanctification, that ye should abstain from fornication:
 
 
-**[1 Corinthians 14:37](/bible/1-corinthians/14#v37)**  *[[1:11:05](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4265s)]*
+**[1 Corinthians 14:37](/bible/1-corinthians/14#v37)**  *[[1:11:09](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4269s)]*
 
 > <sup>[37](/bible/1-corinthians/14#v37)</sup> If any man think himself to be a prophet, or spiritual, let him acknowledge that the things that I write unto you are the commandments of the Lord.
 
@@ -266,7 +266,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 
 *[[1:16:30](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4590s)]* **In The News: Video number three, from that group: "Listen, if you don't want any join the IUIC. ... But if you want some If you want some, join the ISUPK."** — This goes back to changing the grace of God into lasciviousness, because all what on these mind is sexual lust and desires. When you come to this truth, your mind supposed to be getting yourself right. You're supposed to be practicing abstinence.
 
-**[1 Timothy 5:1-2](/bible/1-timothy/5#v1)**  *[[1:19:19](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4759s)]*
+**[1 Timothy 5:1-2](/bible/1-timothy/5#v1)**  *[[1:19:43](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=4783s)]*
 
 > <sup>[1](/bible/1-timothy/5#v1)</sup> Rebuke not an elder, but intreat him as a father; and the younger men as brethren;
 
@@ -277,7 +277,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - the younger as sisters, with all purity: These are your sisters, brothers. And it must be pure. Deal with them as your daughter and as your sister.
 
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[1:25:38](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5138s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[1:25:50](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5150s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
@@ -288,15 +288,15 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 
 *[[1:28:53](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5333s)]* **In The News: Video number 15, the British prime minister: "You will not be able to work in the United Kingdom if you do not have digital ID. It's as simple as that."** — So they rolled out something. This was like two weeks ago. They rolled this out that you cannot work unless you got the digital ID. Some of you all in America say, "Oh my gosh, look what they doing in Britain. They're about to bring it to America." It already happened in America. Our people is so blind. They didn't see it happen.
 
-*[[1:28:53](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5333s)]* **Is digital ID the mark of the beast?** — Let's go into the topic. Now, who is the mark of the beast? Who is the mark of the beast?
+*[[1:29:12](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5352s)]* **Is digital ID the mark of the beast?** — Let's go into the topic. Now, who is the mark of the beast? Who is the mark of the beast?
 
-*[[1:31:06](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5466s)]* **In The News: Video number 13: "The British government is pushing forward with plans for a national digital ID system. They've called it the Brit card. ... It's quite frankly a digital dog tag."** — So people going crazy.
+*[[1:31:21](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5481s)]* **In The News: Video number 13: "The British government is pushing forward with plans for a national digital ID system. They've called it the Brit card. ... It's quite frankly a digital dog tag."** — So people going crazy.
 
-*[[1:32:53](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5573s)]* **In The News: Video number 12: "A coordinated global policy push for digital IDs ... they're essentially all based on your biometric data, which can be your fingerprints, your face, the iris of your eyeball."** — Those of y'all that got the real ID, right? Cuz I tell you, our people in America, they laughing at Britain, but they don't understand.
+*[[1:33:25](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5605s)]* **In The News: Video number 12: "A coordinated global policy push for digital IDs ... they're essentially all based on your biometric data, which can be your fingerprints, your face, the iris of your eyeball."** — Those of y'all that got the real ID, right? Cuz I tell you, our people in America, they laughing at Britain, but they don't understand.
 
 *[[1:34:01](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5641s)]* **In The News: Video number 11, a talk show on the mark of the beast: "You can't buy or sell without the mark of the beast." "So now all the things that need to exist physically are all here now so that the prophecies that have been laid out could now physically manifest."** — A bunch of white people, they running around. They think the mark of the beast is coming where everybody will be chipped and so forth. I'm going to show you all the mark of the beast is already here. The whole world got the mark. The only person that don't have the mark is who? Those of us that repented. Those of us inside here that waking up to this truth that we are Israel and changing our lives.
 
-**[Daniel 7:19-25](/bible/daniel/7#v19)**  *[[1:38:15](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5895s)]*
+**[Daniel 7:19-25](/bible/daniel/7#v19)**  *[[1:38:29](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=5909s)]*
 
 > <sup>[19](/bible/daniel/7#v19)</sup> Then I would know the truth of the fourth beast, which was diverse from all the others, exceeding dreadful, whose teeth were of iron, and his nails of brass; which devoured, brake in pieces, and stamped the residue with his feet;
 
@@ -336,7 +336,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - The eagle, whom thou sawest come up from the sea, is the kingdom which was seen in the vision of thy brother Daniel: So that eagle that Ezra saw is what Daniel saw. The fourth beast, his symbol is an eagle. Who symbol is an eagle today? You got America. Their symbol is an eagle. Rome, their symbol was an eagle.
 
 
-**[Revelation 13:1-2](/bible/revelation/13#v1)**  *[[1:44:37](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6277s)]*
+**[Revelation 13:1-2](/bible/revelation/13#v1)**  *[[1:44:25](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6265s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -351,14 +351,14 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - and the dragon gave him his power: Is letting you know that the power that Europe and America have, they got it from Satan.
 
 
-**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[1:46:16](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6376s)]*
+**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[1:46:51](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6411s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
 - Even him, whose coming is after the working of Satan with all power and signs: The dragon gave him power. So it says him, meaning America coming to power, Europe coming to power, is after the working of Satan.
 
 
-**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:47:18](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6438s)]*
+**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:47:42](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6462s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -371,7 +371,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - And all that dwell upon the earth shall worship him: So what is this saying? Everybody's worshiping the beast. So these Christians talking about, "Oh, the mark of the beast is coming." No, they already worshiping the beast. Ever since the 1400s, when they came and they conquer us, they taught us Christianity. They taught us that lie, that blasphemy. They worship the white man. They worship the white man god. You worship the beast through following Christianity. The only persons that does not worship the beast is us. You white Christians, you white Christian nationalists, y'all are the beast.
 
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:51:50](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6710s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:51:55](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6715s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -382,7 +382,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - and he spake as a dragon: And he spake that same wickedness that Rome was speaking.
 
 
-**[Revelation 17:1-5](/bible/revelation/17#v1)**  *[[1:52:43](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6763s)]*
+**[Revelation 17:1-5](/bible/revelation/17#v1)**  *[[1:52:39](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6759s)]*
 
 > <sup>[1](/bible/revelation/17#v1)</sup> And there came one of the seven angels which had the seven vials, and talked with me, saying unto me, Come hither; I will shew unto thee the judgment of the great whore that sitteth upon many waters:
 
@@ -401,7 +401,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - MYSTERY, BABYLON THE GREAT, THE MOTHER OF HARLOTS: So America is also called mystery Babylon. Why is it mystery Babylon? Because a lot of you all don't understand the same characteristics of ancient Babylon in America. It's a mystery to a lot of our people that this place is Babylon the great.
 
 
-**[Revelation 17:7-13](/bible/revelation/17#v7)**  *[[1:54:15](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6855s)]*
+**[Revelation 17:7-13](/bible/revelation/17#v7)**  *[[1:54:54](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=6894s)]*
 
 > <sup>[7](/bible/revelation/17#v7)</sup> And the angel said unto me, Wherefore didst thou marvel? I will tell thee the mystery of the woman, and of the beast that carrieth her, which hath the seven heads and ten horns.
 
@@ -430,7 +430,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - and shall give their power and strength unto the beast: That happened in the 1945. They formed the European Union. They formed NATO, and they gave their power, their economic and military strength to America. That's Bible prophecy.
 
 
-**[Revelation 6:1-2](/bible/revelation/6#v1)**  *[[1:58:11](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7091s)]*
+**[Revelation 6:1-2](/bible/revelation/6#v1)**  *[[1:58:36](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7116s)]*
 
 > <sup>[1](/bible/revelation/6#v1)</sup> And I saw when the Lamb opened one of the seals, and I heard, as it were the noise of thunder, one of the four beasts saying, Come and see.
 >
@@ -439,14 +439,14 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - behold a white horse: Let me show you all who this white horse really represent.
 
 
-**[Revelation 19:11](/bible/revelation/19#v11)**  *[[1:59:03](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7143s)]*
+**[Revelation 19:11](/bible/revelation/19#v11)**  *[[1:59:17](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7157s)]*
 
 > <sup>[11](/bible/revelation/19#v11)</sup> And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war.
 
 - behold a white horse: So this white horse here is talking about Christ.
 
 
-**[Revelation 6:2](/bible/revelation/6#v2)**  *[[1:59:50](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7190s)]*
+**[Revelation 6:2](/bible/revelation/6#v2)**  *[[2:00:01](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7201s)]*
 
 > <sup>[2](/bible/revelation/6#v2)</sup> And I saw, and behold a white horse: and he that sat on him had a bow; and a crown was given unto him: and he went forth conquering, and to conquer.
 
@@ -455,7 +455,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - and he went forth conquering, and to conquer: Now, this is going into Christianity. The pope signed the papal bulls in the 1400s during the renaissance. They conquered and they colonized Africa. They conquered and they colonized the new world. They conquer in the name of Christianity. That's why it says a white horse, because the white horse really represent Christ.
 
 
-**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:01:31](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7291s)]*
+**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:02:04](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7324s)]*
 
 > <sup>[5](/bible/matthew/24#v5)</sup> For many shall come in my name, saying, I am Christ; and shall deceive many.
 
@@ -464,7 +464,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - and shall deceive many: They came and they conquer everybody on the earth and taught them white Jesus and taught them Christianity. You got destroyed black men and black women running around worshiping a white god, worshiping the beast, worshiping his image.
 
 
-**[2 Thessalonians 2:9-10](/bible/2-thessalonians/2#v9)**  *[[2:03:13](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7393s)]*
+**[2 Thessalonians 2:9-10](/bible/2-thessalonians/2#v9)**  *[[2:03:51](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7431s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
@@ -479,14 +479,14 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - because they received not the love of the truth: You hear the truth and you hate it. For you Christians out there, you hear that you got to keep God laws. You said, "No, the white man told me that God laws is done away with." So you was deceived in unrighteousness and you got the mark of the beast.
 
 
-**[Revelation 13:2](/bible/revelation/13#v2)**  *[[2:07:10](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7630s)]*
+**[Revelation 13:2](/bible/revelation/13#v2)**  *[[2:08:08](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7688s)]*
 
 > <sup>[2](/bible/revelation/13#v2)</sup> And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.
 
 - and the dragon gave him his power: Now this beast got all the characteristic from the different kingdoms that rule before it. The bear is the Persians and the Medes. The lion is ancient Babylon. The leopard is Greek.
 
 
-**[Revelation 13:4-5](/bible/revelation/13#v4)**  *[[2:08:16](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7696s)]*
+**[Revelation 13:4-5](/bible/revelation/13#v4)**  *[[2:09:08](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7748s)]*
 
 > <sup>[4](/bible/revelation/13#v4)</sup> And they worshipped the dragon which gave power unto the beast: and they worshipped the beast, saying, Who is like unto the beast? who is able to make war with him?
 
@@ -501,7 +501,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - a mouth speaking great things and blasphemies: That mouth speaking great things and blasphemy goes into all the lies that he teach. He said that he's a Christian. He said that he's a Jew. When he was colonizing us, he was pushing the mark of the beast, the image of the beast.
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[2:12:07](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7927s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[2:13:16](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=7996s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -514,35 +514,35 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - or another gospel: That's not the gospel of Christ. The gospel of Christ is that Christ coming to save the Israelites that have been scattered through the four corners of the earth in slavery. That's the gospel.
 
 
-**[1 John 2:18](/bible/1-john/2#v18)**  *[[2:14:30](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8070s)]*
+**[1 John 2:18](/bible/1-john/2#v18)**  *[[2:14:49](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8089s)]*
 
 > <sup>[18](/bible/1-john/2#v18)</sup> Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time.
 
 - even now are there many antichrists: So why he says you heard that antichrist shall come? Who is the antichrist? Europe and America. Because they are against Christ. They against the teachings of Christ.
 
 
-**[2 John 1:7](/bible/2-john/1#v7)**  *[[2:15:34](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8134s)]*
+**[2 John 1:7](/bible/2-john/1#v7)**  *[[2:15:29](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8129s)]*
 
 > <sup>[7](/bible/2-john/1#v7)</sup> For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.
 
 - who confess not that Jesus Christ is come in the flesh: So these Christians, they don't teach that Jesus Christ came in the flesh. They said Jesus Christ is a spirit. They don't teach that because if Jesus Christ came in the flesh, the Jews were black people. They are against Christ. They are antichrist.
 
 
-**[Job 7:20](/bible/job/7#v20)**  *[[2:16:26](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8186s)]*
+**[Job 7:20](/bible/job/7#v20)**  *[[2:16:43](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8203s)]*
 
 > <sup>[20](/bible/job/7#v20)</sup> I have sinned; what shall I do unto thee, O thou preserver of men? why hast thou set me as a mark against thee, so that I am a burden to myself?
 
 - why hast thou set me as a mark against thee: What is the mark of the beast? What is the image of the beast? His mark, his image, it's all going into sin, going into idol worshiping, and the sins that come behind them idol worshiping. So when you sin, what does the Lord does? He set you as a mark against him. He's against you. Why? Because you sin.
 
 
-**[Job 10:14](/bible/job/10#v14)**  *[[2:17:21](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8241s)]*
+**[Job 10:14](/bible/job/10#v14)**  *[[2:17:24](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8244s)]*
 
 > <sup>[14](/bible/job/10#v14)</sup> If I sin, then thou markest me, and thou wilt not acquit me from mine iniquity.
 
 - If I sin, then thou markest me: The mark all goes back to sin. The man of sin got to be revealed. The person that is pushing wickedness and sin on this earth, it's Europe and America. They pushing homosexuality. They pushing lies. They call themselves the people of God.
 
 
-**[Revelation 13:12-15](/bible/revelation/13#v12)**  *[[2:18:22](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8302s)]*
+**[Revelation 13:12-15](/bible/revelation/13#v12)**  *[[2:18:33](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8313s)]*
 
 > <sup>[12](/bible/revelation/13#v12)</sup> And he exerciseth all the power of the first beast before him, and causeth the earth and them which dwell therein to worship the first beast, whose deadly wound was healed.
 
@@ -563,28 +563,28 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - And he had power to give life unto the image of the beast: We were slaves. He was the one ruling. He put himself as the Christians. He put himself as Jews. That's how he gave them our life. The life of Christ, the life of Moses. He changed the images.
 
 
-**[Matthew 24:9](/bible/matthew/24#v9)**  *[[2:20:43](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8443s)]*
+**[Matthew 24:9](/bible/matthew/24#v9)**  *[[2:21:14](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8474s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
 - Then shall they deliver you up to be afflicted, and shall kill you: Same thing they did back then to the apostles, they going to do it again today.
 
 
-**[Revelation 18:20](/bible/revelation/18#v20)**  *[[2:21:42](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8502s)]*
+**[Revelation 18:20](/bible/revelation/18#v20)**  *[[2:21:51](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8511s)]*
 
 > <sup>[20](/bible/revelation/18#v20)</sup> Rejoice over her, thou heaven, and ye holy apostles and prophets; for God hath avenged you on her.
 
 - for God hath avenged you on her: The holy apostles and prophets is where? Here in America. America, freedom of religion will be taken away. Freedom of speech going to be taken away. And America will become a white Christian nationalist country. And those of us that do not want that, it's going to be forced worship.
 
 
-**[Revelation 18:24](/bible/revelation/18#v24)**  *[[2:22:44](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8564s)]*
+**[Revelation 18:24](/bible/revelation/18#v24)**  *[[2:23:12](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8592s)]*
 
 > <sup>[24](/bible/revelation/18#v24)</sup> And in her was found the blood of prophets, and of saints, and of all that were slain upon the earth.
 
 - and of saints, and of all that were slain upon the earth: It's going to get bad here in America. It's not talking about these white people. It's all about us. That's who they going to kill here.
 
 
-**[Revelation 13:15-17](/bible/revelation/13#v15)**  *[[2:23:39](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8619s)]*
+**[Revelation 13:15-17](/bible/revelation/13#v15)**  *[[2:24:11](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8651s)]*
 
 > <sup>[15](/bible/revelation/13#v15)</sup> And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed.
 
@@ -599,17 +599,17 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 - And that no man might buy or sell: It's levels to the mark of the beast. One level is force worship. You remember in Maccabees how they force us to sacrifice, and any one of us that did not, they put us to death. Antiochus, remember, they did that. The ultimate form of the mark of the beast is force worship. So when it says no man should buy or sell, this right here goes into the digital ID system that they setting up.
 
 
-*[[2:29:50](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8990s)]* **The real ID** — Now, let me tell you all something. Those of you all that's here in America, you all already got the digital ID. For every last one of you all that went and got the real ID. Just America is slick with it. They said we can't say it's the digital ID. The country gonna fight against us. So let's call it the real ID. And you need this to travel on the plane. But guess what? It got all your biometrics and so forth. So the real ID is the digital ID. The same thing that Britain did, America did the same thing. Is another form of control.
+*[[2:29:51](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=8991s)]* **The real ID** — Now, let me tell you all something. Those of you all that's here in America, you all already got the digital ID. For every last one of you all that went and got the real ID. Just America is slick with it. They said we can't say it's the digital ID. The country gonna fight against us. So let's call it the real ID. And you need this to travel on the plane. But guess what? It got all your biometrics and so forth. So the real ID is the digital ID. The same thing that Britain did, America did the same thing. Is another form of control.
 
-*[[2:31:44](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9104s)]* **In The News: Video number 16: "There are about 110 million Americans who have not chosen to do the Real ID. ... You're going to have to give them your social security number, your birth certificate, and your marriage certificate, and they will hold them."** — They got your biometrics and all of that. It's about controlling the masses. It's about surveillance and monitoring you. Especially us, the Israelites. We are the threat to them. It's about economic warfare. Say for instance you send us offerings, they're going to see that. They're going to say, oh, you part of this organization, that's a hate group. You lose your job. Your social media presence, your bank accounts, your medical information, everything will be in one. And if you don't agree with these white Christian nationalists, they going to cut you off of their system.
+*[[2:31:36](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9096s)]* **In The News: Video number 16: "There are about 110 million Americans who have not chosen to do the Real ID. ... You're going to have to give them your social security number, your birth certificate, and your marriage certificate, and they will hold them."** — They got your biometrics and all of that. It's about controlling the masses. It's about surveillance and monitoring you. Especially us, the Israelites. We are the threat to them. It's about economic warfare. Say for instance you send us offerings, they're going to see that. They're going to say, oh, you part of this organization, that's a hate group. You lose your job. Your social media presence, your bank accounts, your medical information, everything will be in one. And if you don't agree with these white Christian nationalists, they going to cut you off of their system.
 
-*[[2:35:13](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9313s)]* **Self-sufficient** — Now brothers and sisters, listen up clearly. If they're going to cut us off of their system, we not going to be able to buy and sell, what we supposed to do? We got to become self-sufficient. We got to build communities. We got to separate. Is much more than coming together here every Sabbath and coming to the class. Buy land. Start planting crops on the land. When it says no man shall buy and sell, it's talking about us.
+*[[2:35:26](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9326s)]* **Self-sufficient** — Now brothers and sisters, listen up clearly. If they're going to cut us off of their system, we not going to be able to buy and sell, what we supposed to do? We got to become self-sufficient. We got to build communities. We got to separate. Is much more than coming together here every Sabbath and coming to the class. Buy land. Start planting crops on the land. When it says no man shall buy and sell, it's talking about us.
 
-*[[2:36:10](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9370s)]* **In The News: Video number 10: "If World War II started today, would you be able to survive? Here's five things we're doing to prepare. Number one, got land. Land is the foundation of independence. Without access to land, you rely on someone else for everything."** — Without land, you depend on someone else for everything. If you lose your job right now, what's going to happen? Most of us will end up homeless. Why? Because we are dependent on the government. So if the government go and set it up where we cannot buy and sell, and monitor us through that digital currency and digital ID, guess what we got to do? We got to separate from that.
+*[[2:36:41](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9401s)]* **In The News: Video number 10: "If World War II started today, would you be able to survive? Here's five things we're doing to prepare. Number one, got land. Land is the foundation of independence. Without access to land, you rely on someone else for everything."** — Without land, you depend on someone else for everything. If you lose your job right now, what's going to happen? Most of us will end up homeless. Why? Because we are dependent on the government. So if the government go and set it up where we cannot buy and sell, and monitor us through that digital currency and digital ID, guess what we got to do? We got to separate from that.
 
-*[[2:37:48](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9468s)]* **In The News: Video number 10, continued: "No one is going to survive the 2030 agenda solo. True independence isn't self-sufficiency, it's community sufficiency. It takes a village."** — It's about community. It's about having all things in common. It's about coming together and preparing for what's coming.
+*[[2:38:54](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9534s)]* **In The News: Video number 10, continued: "No one is going to survive the 2030 agenda solo. True independence isn't self-sufficiency, it's community sufficiency. It takes a village."** — It's about community. It's about having all things in common. It's about coming together and preparing for what's coming.
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[2:40:00](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9600s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[2:40:41](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9641s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
@@ -624,7 +624,7 @@ Reading from Definition of *lasciviousness*  *[[36:20](https://www.youtube.com/w
 
 ## In Closing
 
-*[[2:41:31](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9691s)]* Let's start coming together and form communities. So when they cut us off, we give them the finger, like, the hell with you. I don't care. So what, you fire me? I go on my farm. I got my own food and stuff like that. Christ bless. I got to go.
+*[[2:41:50](https://www.youtube.com/watch?v=n2qZGAJGZK4&t=9710s)]* Let's start coming together and form communities. So when they cut us off, we give them the finger, like, the hell with you. I don't care. So what, you fire me? I go on my farm. I got my own food and stuff like that. Christ bless. I got to go.
 
 ---
 

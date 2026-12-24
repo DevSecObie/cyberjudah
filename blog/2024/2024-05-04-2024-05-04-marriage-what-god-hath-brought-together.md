@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 
 ## Introduction
 
-*[[13:13](https://www.youtube.com/watch?v=Pi673Psnl0I&t=793s)]* Shalom shalom family, most high Christ bless y'all. I miss y'all. Today we touching... I see Deacon Malachi, he went in. That was a good class, good lesson, and these are the things that we need to heal us, to make us better in this walk. This is what we need. So good class Deacon Malachi. So the topic I'm touching on today is marriage. I'm following along with Deacon Malachi, same Spirit. Topic I touching on today is marriage: what God have brought together. Now I know a lot of you all saying God brought my marriage together, God have brought us together. Let me tell you all something: everybody God have not brought together. Let me tell you all something, man, for real: everybody that got married, even in IUIC, some of your marriage will fall apart. God didn't bring that together.
+*[[13:21](https://www.youtube.com/watch?v=Pi673Psnl0I&t=801s)]* Shalom shalom family, most high Christ bless y'all. I miss y'all. Today we touching... I see Deacon Malachi, he went in. That was a good class, good lesson, and these are the things that we need to heal us, to make us better in this walk. This is what we need. So good class Deacon Malachi. So the topic I'm touching on today is marriage. I'm following along with Deacon Malachi, same Spirit. Topic I touching on today is marriage: what God have brought together. Now I know a lot of you all saying God brought my marriage together, God have brought us together. Let me tell you all something: everybody God have not brought together. Let me tell you all something, man, for real: everybody that got married, even in IUIC, some of your marriage will fall apart. God didn't bring that together.
 
 ## Scriptures Opened
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[15:43](https://www.youtube.com/watch?v=Pi673Psnl0I&t=943s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[16:20](https://www.youtube.com/watch?v=Pi673Psnl0I&t=980s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - For many are called, but few are chosen: So every last one of us got to make up our mind whether we are the called or whether we are the chosen.
 
 
-**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[17:44](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1064s)]*
+**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[17:40](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1060s)]*
 
 > <sup>[10](/bible/2-peter/1#v10)</sup> Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall:
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - for if ye do these things, ye shall never fall: If you do these things where you read in the verses above, you're not going to fail. It all goes into you keeping God Commandments, you being righteous, and if you fall you get up back. If you do these things you're not going to fail. Your election going to be sure, your calling and election going to be sure.
 
 
-**[2 Esdras 7:56](/bible/2-esdras/7#v56)**  *[[18:34](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1114s)]*
+**[2 Esdras 7:56](/bible/2-esdras/7#v56)**  *[[19:06](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1146s)]*
 
 > <sup>[56](/bible/2-esdras/7#v56)</sup> For while we lived and committed iniquity, we considered not that we should begin to suffer for it after death.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - begin to suffer for it after death: I thought you just die and that's it. No. When Christ return there will be judgment on you. That's what I want every last one of you to understand when it come to keeping God laws.
 
 
-**[Mark 9:43-44](/bible/mark/9#v43)**  *[[20:28](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1228s)]*
+**[Mark 9:43-44](/bible/mark/9#v43)**  *[[21:03](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1263s)]*
 
 > <sup>[43](/bible/mark/9#v43)</sup> And if thy hand offend thee, cut it off: it is better for thee to enter into life maimed, than having two hands to go into hell, into the fire that never shall be quenched:
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and the fire is not quenched: For those of y'all that in the midst of your sins, this is your future if you don't repent.
 
 
-**[2 Esdras 9:10-12](/bible/2-esdras/9#v10)**  *[[22:28](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1348s)]*
+**[2 Esdras 9:10-12](/bible/2-esdras/9#v10)**  *[[23:21](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1401s)]*
 
 > <sup>[10](/bible/2-esdras/9#v10)</sup> For such as in their life have received benefits, and have not known me;
 
@@ -80,9 +80,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - The same must know it after death by pain: By what? By pain. That's being burned in that fire, that fire that quench it not, and the spirit don't die.
 
 
-*[[26:03](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1563s)]* This is the fear that you brothers and sisters need to understand when you keep breaking God Commandments. Judgment is coming, and not just destruction of the wicked on this Earth.
+*[[26:05](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1565s)]* This is the fear that you brothers and sisters need to understand when you keep breaking God Commandments. Judgment is coming, and not just destruction of the wicked on this Earth.
 
-**[Daniel 12:2](/bible/daniel/12#v2)**  *[[26:03](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1563s)]*
+**[Daniel 12:2](/bible/daniel/12#v2)**  *[[26:38](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1598s)]*
 
 > <sup>[2](/bible/daniel/12#v2)</sup> And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.
 
@@ -93,9 +93,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and some to shame and everlasting contempt: That's them being cast in the Lake of Fire. Everlasting contempt is them being tortured, them being cast into that Lake of Fire. So brothers and sisters, get yourself together. Overcome.
 
 
-*[[26:57](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1617s)]* Now IUIC is our Institute of learning. We are here to teach you brothers and sisters what you must do to inherit the Kingdom of Heaven. Once you come through them doors, you are saying to yourself, listen, I'm ready to change, I'm ready to start to change my life. Our job is to wake up the 12 tribes of Israel that have been scatter throughout the four corners of the earth, and to teach our people repentance, change. So once you brothers come up in here, that's what should be on your mind: change. You must change.
+*[[27:29](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1649s)]* Now IUIC is our Institute of learning. We are here to teach you brothers and sisters what you must do to inherit the Kingdom of Heaven. Once you come through them doors, you are saying to yourself, listen, I'm ready to change, I'm ready to start to change my life. Our job is to wake up the 12 tribes of Israel that have been scatter throughout the four corners of the earth, and to teach our people repentance, change. So once you brothers come up in here, that's what should be on your mind: change. You must change.
 
-**[Matthew 19:3-9](/bible/matthew/19#v3)**  *[[28:46](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1726s)]*
+**[Matthew 19:3-9](/bible/matthew/19#v3)**  *[[28:43](https://www.youtube.com/watch?v=Pi673Psnl0I&t=1723s)]*
 
 > <sup>[3](/bible/matthew/19#v3)</sup> The Pharisees also came unto him, tempting him, and saying unto him, Is it lawful for a man to put away his wife for every cause?
 
@@ -130,21 +130,21 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and whoso marrieth her which is put away doth commit adultery: Whosoever marry the woman that you put away, that person also commit adultery.
 
 
-**[Tobit 7:14](/bible/tobit/7#v14)**  *[[35:07](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2107s)]*
+**[Tobit 7:14](/bible/tobit/7#v14)**  *[[35:45](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2145s)]*
 
 > <sup>[14](/bible/tobit/7#v14)</sup> And called Edna his wife, and took paper, and did write an instrument of covenants, and sealed it.
 
 - did write an instrument of covenants, and sealed it: So the point I want out of there: in marriage, what's supposed to take place? You need paperworks. So first and foremost in getting married, you supposed to get paperwork.
 
 
-**[Sirach 42:7](/bible/sirach/42#v7)**  *[[36:11](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2171s)]*
+**[Sirach 42:7](/bible/sirach/42#v7)**  *[[37:11](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2231s)]*
 
 > <sup>[7](/bible/sirach/42#v7)</sup> Deliver all things in number and weight; and put all in writing that thou givest out, or receivest in.
 
 - put all in writing that thou givest out, or receivest in: So if you get a wife, brothers, guess what, you're supposed to have that in writing: this woman is my wife. If you get a car, guess what, you got a title for your car saying that that car belonged to you. So you telling me your wife is your possession and you don't have no paperwork saying that she belongs to you?
 
 
-**[Nehemiah 7:64](/bible/nehemiah/7#v64)**  *[[39:17](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2357s)]*
+**[Nehemiah 7:64](/bible/nehemiah/7#v64)**  *[[39:31](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2371s)]*
 
 > <sup>[64](/bible/nehemiah/7#v64)</sup> These sought their register among those that were reckoned by genealogy, but it was not found: therefore were they, as polluted, put from the priesthood.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - therefore were they, as polluted, put from the priesthood: So they was put from the priesthood because they were idiots. They couldn't be found in the registry.
 
 
-**[Tobit 3:7-8](/bible/tobit/3#v7)**  *[[44:10](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2650s)]*
+**[Tobit 3:7-8](/bible/tobit/3#v7)**  *[[44:17](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2657s)]*
 
 > <sup>[7](/bible/tobit/3#v7)</sup> It came to pass the same day, that in Ecbatane a city of Media Sara the daughter of Raguel was also reproached by her father’s maids;
 >
@@ -166,7 +166,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - neither wast thou named after any of them: So what is that saying? A woman supposed to take a husband name. So sisters, you're supposed to take your husband name. That's part of marriage.
 
 
-**[John 4:17-18](/bible/john/4#v17)**  *[[46:13](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2773s)]*
+**[John 4:17-18](/bible/john/4#v17)**  *[[47:11](https://www.youtube.com/watch?v=Pi673Psnl0I&t=2831s)]*
 
 > <sup>[17](/bible/john/4#v17)</sup> The woman answered and said, I have no husband. Jesus said unto her, Thou hast well said, I have no husband:
 >
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - he whom thou now hast is not thy husband: Man you have right now, he just having sex with you. He's not your husband. You and him is some booty call stuff.
 
 
-**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[51:30](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3090s)]*
+**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[51:55](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3115s)]*
 
 > <sup>[16](/bible/exodus/22#v16)</sup> And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife.
 
@@ -198,7 +198,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - he shall pay money according to the dowry of virgins: So what we read, if a man entice a maid, that's the wrong way. You supposed to go to the father. You supposed to go to the leaders of the school: hey, I interested in this sister, is she talking to anybody, can I speak to her? That's the way it's supposed to be done. Not you see the sister on Facebook, you like shalom. Social media is a trap.
 
 
-**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[57:44](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3464s)]*
+**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[57:59](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3479s)]*
 
 > <sup>[28](/bible/deuteronomy/22#v28)</sup> If a man find a damsel that is a virgin, which is not betrothed, and lay hold on her, and lie with her, and they be found;
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - he may not put her away all his days: A lot of time God bring a lot of confusions that's happen in that marriage. Chaos always arise in that marriage. So it be like a punishment, because you didn't go about doing it the right way. She gets you on your nerve all the time, she disrespectful, she don't listen: God say you could never put her away. You know why? Because you found her. You didn't talk to the father.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[1:01:18](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3678s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[1:02:14](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3734s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -224,14 +224,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - but whoremongers and adulterers God will judge: God will judge you if you continue in their sin. Now the marriages that's honorable in the sight of God is the marriages that God bring together, and God did not bring everybody together. Some of you all came together because of lust and for the wrong reasons. It was because of your lust, and you did things the wrong way.
 
 
-**[Sirach 3:9](/bible/sirach/3#v9)**  *[[1:04:01](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3841s)]*
+**[Sirach 3:9](/bible/sirach/3#v9)**  *[[1:04:13](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3853s)]*
 
 > <sup>[9](/bible/sirach/3#v9)</sup> For the blessing of the father establisheth the houses of children; but the curse of the mother rooteth out foundations.
 
 - For the blessing of the father establisheth the houses of children: When you all getting married you want your father to bless that union. Now I'm going to take it on a spiritual sense.
 
 
-**[1 Timothy 5:1](/bible/1-timothy/5#v1)**  *[[1:05:05](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3905s)]*
+**[1 Timothy 5:1](/bible/1-timothy/5#v1)**  *[[1:05:46](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3946s)]*
 
 > <sup>[1](/bible/1-timothy/5#v1)</sup> Rebuke not an elder, but intreat him as a father; and the younger men as brethren;
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and the younger men as brethren: And the younger men, they are your brothers.
 
 
-**[1 Corinthians 4:14-15](/bible/1-corinthians/4#v14)**  *[[1:06:02](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3962s)]*
+**[1 Corinthians 4:14-15](/bible/1-corinthians/4#v14)**  *[[1:06:32](https://www.youtube.com/watch?v=Pi673Psnl0I&t=3992s)]*
 
 > <sup>[14](/bible/1-corinthians/4#v14)</sup> I write not these things to shame you, but as my beloved sons I warn you.
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - yet have ye not many fathers: So what were Paul to the Corinthians? He was their father, their spiritual father. He said you might have a lot of instructors, but you only have one father, that's me. The Lord used me to wake you all up.
 
 
-**[Sirach 3:9](/bible/sirach/3#v9)**  *[[1:08:50](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4130s)]*
+**[Sirach 3:9](/bible/sirach/3#v9)**  *[[1:09:25](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4165s)]*
 
 > <sup>[9](/bible/sirach/3#v9)</sup> For the blessing of the father establisheth the houses of children; but the curse of the mother rooteth out foundations.
 
@@ -262,13 +262,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - establisheth the houses of children: So you want your house to be established, you want your marriage to be established, you need blessings from the fathers.
 
 
-*[[1:09:37](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4177s)]* There was a brother, he been sexing the sister for 3 years, so as soon as they get married, every legion of demon just come out. Brother been sexing her for three years. If he didn't confess, she would have still be here secretly having sex with that brother.
+*[[1:09:53](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4193s)]* There was a brother, he been sexing the sister for 3 years, so as soon as they get married, every legion of demon just come out. Brother been sexing her for three years. If he didn't confess, she would have still be here secretly having sex with that brother.
 
-*[[1:10:26](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4226s)]* Let me tell you brother something: if a sister see you disrespect the leaders, and brothers tell you leave that sister alone, and you secretly doing whatever, that woman will never respect you. You think this sister going to respect you? Come on, man. So you want blessings. You want God to bless their union, and if you all do things the right way, guess what, that's what's going to happen. We bless the union, the Lord show mercy, and the house is established. Sometime, hey, you need to repent and ask God for forgiveness, and he might have mercy on your union.
+*[[1:11:08](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4268s)]* Let me tell you brother something: if a sister see you disrespect the leaders, and brothers tell you leave that sister alone, and you secretly doing whatever, that woman will never respect you. You think this sister going to respect you? Come on, man. So you want blessings. You want God to bless their union, and if you all do things the right way, guess what, that's what's going to happen. We bless the union, the Lord show mercy, and the house is established. Sometime, hey, you need to repent and ask God for forgiveness, and he might have mercy on your union.
 
-*[[1:13:30](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4410s)]* **The proving process** — Now from there I want to touch on the proving process. A lot of you brothers and sisters inside here, I don't think you all understand what proving is. Some of y'all have never really proved each other and you all get married. You all talking for 2 years and never really prove each other. Everybody inside here, we always say this, they got a representative. The person who you are inside here is not the person you are when you leave up out of here. When you by yourself, that's the real you. When somebody get you mad, that's the real you. But you all got to come to the level where the person you is here is the same person you is when you not here, and that take time.
+*[[1:13:52](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4432s)]* **The proving process** — Now from there I want to touch on the proving process. A lot of you brothers and sisters inside here, I don't think you all understand what proving is. Some of y'all have never really proved each other and you all get married. You all talking for 2 years and never really prove each other. Everybody inside here, we always say this, they got a representative. The person who you are inside here is not the person you are when you leave up out of here. When you by yourself, that's the real you. When somebody get you mad, that's the real you. But you all got to come to the level where the person you is here is the same person you is when you not here, and that take time.
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[1:16:00](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4560s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[1:16:02](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4562s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -279,24 +279,24 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - but try the spirits whether they are of God: Brothers, you got to prove sisters too, to see if they of the Lord. Ask them questions, to see what their conversation is, to see whether that spirit fear God, if they love God. You got to see each other bad ways. All of these things must be done in proving.
 
 
-*[[1:18:48](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4728s)]* **Health paperwork** — So in marriage also got to have health paperworks. You must have medical records showing that you don't have HIV AIDS, because guess what, some people came to me and confessed to me that they got AIDS inside IUIC. If you proving somebody, it's not my job to tell that person what you have. It's up to you to talk to that person and say, yo, I'm dealing with this. And if that person say okay, I willing to deal with it, then you all could go along, keep courting.
+*[[1:19:15](https://www.youtube.com/watch?v=Pi673Psnl0I&t=4755s)]* **Health paperwork** — So in marriage also got to have health paperworks. You must have medical records showing that you don't have HIV AIDS, because guess what, some people came to me and confessed to me that they got AIDS inside IUIC. If you proving somebody, it's not my job to tell that person what you have. It's up to you to talk to that person and say, yo, I'm dealing with this. And if that person say okay, I willing to deal with it, then you all could go along, keep courting.
 
-*[[1:25:37](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5137s)]* **Erectile dysfunction** — Brothers, if you suffering from erectile dysfunction, you should not marry a sister and don't let her know. That's evil. I just letting you all know straight: that is evil and wicked. That didn't mean you cannot have a wife. It mean you got to fix that, or you got to let the sister know before. That's affliction for some sisters. That's a sickness, that's a burden. That's evil, brothers.
+*[[1:25:59](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5159s)]* **Erectile dysfunction** — Brothers, if you suffering from erectile dysfunction, you should not marry a sister and don't let her know. That's evil. I just letting you all know straight: that is evil and wicked. That didn't mean you cannot have a wife. It mean you got to fix that, or you got to let the sister know before. That's affliction for some sisters. That's a sickness, that's a burden. That's evil, brothers.
 
 *[[1:27:26](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5246s)]* **In The News: A woman in the clip: "I can barely concentrate at work. I can't remember the last time I smiled and meant it. I am moody all the time. All I want is for you to hold me and make love to me, but you can't."** — A lot of time when you see a woman is angry all the time, frustrated, we know what's going on.
 
 *[[1:28:31](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5311s)]* **In The News: A woman in the clip: "I am one of the women of God who thinks that before you marry a man you must see his penis, you must see it, you must hold it, you must feel it and make sure it's working."** — One time I was doing a radio show, and a lady call in, and she said that she talking to a dude, and the dude want to test it first before he marry her. Now sisters, you all don't supposed to be asking the brother to send you dick pics to see how big it is. She have damaged herself. She been messing with toys, so she damaged herself. That's a whole way of thinking: you have not been born again, you have not changed. Sisters should not be thinking like that.
 
-**[Leviticus 19:11](/bible/leviticus/19#v11)**  *[[1:33:29](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5609s)]*
+**[Leviticus 19:11](/bible/leviticus/19#v11)**  *[[1:34:16](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5656s)]*
 
 > <sup>[11](/bible/leviticus/19#v11)</sup> Ye shall not steal, neither deal falsely, neither lie one to another.
 
 - neither deal falsely, neither lie one to another: So the Bible says we should not be lying to each other. A sister, she had some kind of disease where she cannot have sex: endometriosis. That's a sickness. Anytime her husband penetrate her, she feel pain. So what end up happening, the brother marry her, so it's like he can't have sex with her. That's oppression. So if you dealing with those type of sicknesses, you got to let your spouse know. Let them make that decision theyself.
 
 
-*[[1:36:35](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5795s)]* Sister, get rid of that whole spirit. That's a whole state of mind. When the scripture talk about being born again, you have to be born again. That's how women in the world thinks. According to the law you supposed to be a virgin, how about that. No other man supposed to have been touched you.
+*[[1:36:38](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5798s)]* Sister, get rid of that whole spirit. That's a whole state of mind. When the scripture talk about being born again, you have to be born again. That's how women in the world thinks. According to the law you supposed to be a virgin, how about that. No other man supposed to have been touched you.
 
-**[Matthew 1:18-20](/bible/matthew/1#v18)**  *[[1:36:35](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5795s)]*
+**[Matthew 1:18-20](/bible/matthew/1#v18)**  *[[1:37:26](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5846s)]*
 
 > <sup>[18](/bible/matthew/1#v18)</sup> Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.
 
@@ -313,7 +313,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - fear not to take unto thee Mary thy wife: So before they came together, why is the angel calling Mary Joseph wife? I'm showing you where marriage began.
 
 
-**[Deuteronomy 22:23-24](/bible/deuteronomy/22#v23)**  *[[1:39:21](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5961s)]*
+**[Deuteronomy 22:23-24](/bible/deuteronomy/22#v23)**  *[[1:39:55](https://www.youtube.com/watch?v=Pi673Psnl0I&t=5995s)]*
 
 > <sup>[23](/bible/deuteronomy/22#v23)</sup> If a damsel that is a virgin be betrothed unto an husband, and a man find her in the city, and lie with her;
 
@@ -326,32 +326,32 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - because he hath humbled his neighbour's wife: You all are not to make announcement, oh, I'm about to take this sister to be my wife, and then you turn around and say, you know, I ain't doing it again. No. Unless something real crazy come up down the line that she was hiding from you. Once that woman is promised to you, that woman is your wife. I want you to understand that.
 
 
-*[[1:42:36](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6156s)]* **In The News: A courthouse clip: "How much younger is Mr Dickerson than you?" "20 years." ... "She 64, and how old are you?" "21."** — Let me tell you cougars something, and you leaders over the camp: no sister in her 60s and 50s should be messing with any 20-some-year-old brother. Something wrong with that sister mentally. Those marriages never work. So you brothers that's over the camps, when you see these things happening, shut it down. Do not allow it to happen, because as long as I've been in this truth, I never see that last. It don't work.
+*[[1:43:37](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6217s)]* **In The News: A courthouse clip: "How much younger is Mr Dickerson than you?" "20 years." ... "She 64, and how old are you?" "21."** — Let me tell you cougars something, and you leaders over the camp: no sister in her 60s and 50s should be messing with any 20-some-year-old brother. Something wrong with that sister mentally. Those marriages never work. So you brothers that's over the camps, when you see these things happening, shut it down. Do not allow it to happen, because as long as I've been in this truth, I never see that last. It don't work.
 
-**[Genesis 38:11](/bible/genesis/38#v11)**  *[[1:47:16](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6436s)]*
+**[Genesis 38:11](/bible/genesis/38#v11)**  *[[1:47:47](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6467s)]*
 
 > <sup>[11](/bible/genesis/38#v11)</sup> Then said Judah to Tamar his daughter in law, Remain a widow at thy father’s house, till Shelah my son be grown: for he said, Lest peradventure he die also, as his brethren did. And Tamar went and dwelt in her father’s house.
 
 - till Shelah my son be grown: Judah gave his sons, and his sons got killed. The daughter-in-law was asking for his youngest son, but he said no, I can't give you my young son, he's too young. So showing even us, we had moral values back then. You sisters, for you to go, you 60 and you go mess with a 20, 21-year-old, 25-year-old, you got no morals. Goddamn, you got no morals.
 
 
-*[[1:49:10](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6550s)]* Brothers, you in your 50s, 60s and you want to marry a 20-year-old, I don't think that's right in this time. When you up there in age, you marry a young woman: what that young woman want all the time? Can you do that all the time? So that's why I say it's unequally yoke.
+*[[1:49:32](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6572s)]* Brothers, you in your 50s, 60s and you want to marry a 20-year-old, I don't think that's right in this time. When you up there in age, you marry a young woman: what that young woman want all the time? Can you do that all the time? So that's why I say it's unequally yoke.
 
-**[Tobit 8:7](/bible/tobit/8#v7)**  *[[1:49:10](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6550s)]*
+**[Tobit 8:7](/bible/tobit/8#v7)**  *[[1:50:10](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6610s)]*
 
 > <sup>[7](/bible/tobit/8#v7)</sup> And now, O Lord, I take not this my sister for lust, but uprightly: therefore mercifully ordain that we may become aged together.
 
 - therefore mercifully ordain that we may become aged together: That's what you want: you want to become old together. You don't want she become old as hell and you young and you watching on her, she like a grandma. Same thing, you don't want to be a man and you growing old and your wife still young. Guess what's going to happen? Satan going to intervene in that marriage. When a man get old, sometime things don't work properly no more, but you go marry a young woman: you creating problems.
 
 
-**[Leviticus 15:24](/bible/leviticus/15#v24)**  *[[1:52:19](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6739s)]*
+**[Leviticus 15:24](/bible/leviticus/15#v24)**  *[[1:53:02](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6782s)]*
 
 > <sup>[24](/bible/leviticus/15#v24)</sup> And if any man lie with her at all, and her flowers be upon him, he shall be unclean seven days; and all the bed whereon he lieth shall be unclean.
 
 - and her flowers be upon him: So the flowers is her blood, menstrual. This going into, if you dealing with your wife, and in the midst of you dealing with her, her period comes down. So the flowers is talking about her menstrual.
 
 
-**[Sirach 42:9](/bible/sirach/42#v9)**  *[[1:53:26](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6806s)]*
+**[Sirach 42:9](/bible/sirach/42#v9)**  *[[1:54:06](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6846s)]*
 
 > <sup>[9](/bible/sirach/42#v9)</sup> The father waketh for the daughter, when no man knoweth; and the care for her taketh away sleep: when she is young, lest she pass away the flower of her age; and being married, lest she should be hated:
 
@@ -360,14 +360,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and being married, lest she should be hated: Being hated why? Because she can't have kids.
 
 
-**[Luke 1:25](/bible/luke/1#v25)**  *[[1:55:28](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6928s)]*
+**[Luke 1:25](/bible/luke/1#v25)**  *[[1:55:50](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6950s)]*
 
 > <sup>[25](/bible/luke/1#v25)</sup> Thus hath the Lord dealt with me in the days wherein he looked on me, to take away my reproach among men.
 
 - to take away my reproach among men: So her reproach amongst men was that she can't have kids, but God took away that reproach. The reproach that Elizabeth had, God took it away. She got pregnant at an old age, because it's a shame for a woman to be barren or can't have kids.
 
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:56:28](https://www.youtube.com/watch?v=Pi673Psnl0I&t=6988s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[1:56:52](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7012s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
@@ -376,7 +376,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - a good understanding have all they that do his commandments: The reason a man is not going to commit adultery and certain things on you is not because he love you so much, is because he fear God. That's what stopped men from doing certain things: the fear of God, and he keeping the Commandments.
 
 
-**[1 Peter 3:3-5](/bible/1-peter/3#v3)**  *[[1:58:28](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7108s)]*
+**[1 Peter 3:3-5](/bible/1-peter/3#v3)**  *[[1:58:37](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7117s)]*
 
 > <sup>[3](/bible/1-peter/3#v3)</sup> Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel;
 
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - being in subjection unto their own husbands: When you get married, it's about being in subjection to your own husband.
 
 
-**[1 Timothy 2:14-15](/bible/1-timothy/2#v14)**  *[[2:00:12](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7212s)]*
+**[1 Timothy 2:14-15](/bible/1-timothy/2#v14)**  *[[2:00:52](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7252s)]*
 
 > <sup>[14](/bible/1-timothy/2#v14)</sup> And Adam was not deceived, but the woman being deceived was in the transgression.
 >
@@ -408,7 +408,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and holiness: And you holy, you keeping the Commandments. That's how you going to be saved. So these are the good qualities you're looking for when you're looking for a woman, brothers.
 
 
-**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:02:59](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7379s)]*
+**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:03:28](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7408s)]*
 
 > <sup>[23](/bible/sirach/26#v23)</sup> A wicked woman is given as a portion to a wicked man: but a godly woman is given to him that feareth the Lord.
 
@@ -417,7 +417,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - A wicked woman is given as a portion to a wicked man: So brothers, when you turn around and you said, bro, man, my wife, she wicked, she don't listen, you got to ask yourself, why did I choose that sister if that's how she is? A lot of time you brothers ain't right. She ain't right. Both of you all is wicked, children of Satan. So be very careful when you come around me and tell me your wife is wicked. When you tell me that, I watch you sideways.
 
 
-**[Sirach 13:16](/bible/sirach/13#v16)**  *[[2:06:38](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7598s)]*
+**[Sirach 13:16](/bible/sirach/13#v16)**  *[[2:07:16](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7636s)]*
 
 > <sup>[16](/bible/sirach/13#v16)</sup> All flesh consorteth according to kind, and a man will cleave to his like.
 
@@ -426,7 +426,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - All flesh consorteth according to kind: Because he dealing with that lust demon, and you got the same demon on you. If you come in here from the world and you still got that worldly spirit, that's why you attracted to him, because you never really repented as yet. That's why that brother attracted to you: he sees something in you that he used to mess with in the world, and it's still there. So you better examine yourself.
 
 
-**[2 Timothy 3:6](/bible/2-timothy/3#v6)**  *[[2:09:09](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7749s)]*
+**[2 Timothy 3:6](/bible/2-timothy/3#v6)**  *[[2:09:37](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7777s)]*
 
 > <sup>[6](/bible/2-timothy/3#v6)</sup> For of this sort are they which creep into houses, and lead captive silly women laden with sins, led away with divers lusts,
 
@@ -435,9 +435,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - laden with sins: Because you full of a lot of sin, that's why that brother is attracted to you. You dealing with a lot of sin that you have yet to repent of.
 
 
-*[[2:10:12](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7812s)]* **Broken people break people** — We be watching how brothers and sisters be moving. We know who need time: yo, get yourself together. The first thing on your mind should not be marriage when in repentance; it's getting yourself together. Because let me tell you all something: when you come from the world, you got a lot of baggage, and a lot of us is broken, and broken people break people. A lot of you have been through a lot of things in your life and you are broken. What you need? You need the word of God to heal you. Broken people break people, man.
+*[[2:10:44](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7844s)]* **Broken people break people** — We be watching how brothers and sisters be moving. We know who need time: yo, get yourself together. The first thing on your mind should not be marriage when in repentance; it's getting yourself together. Because let me tell you all something: when you come from the world, you got a lot of baggage, and a lot of us is broken, and broken people break people. A lot of you have been through a lot of things in your life and you are broken. What you need? You need the word of God to heal you. Broken people break people, man.
 
-**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:12:47](https://www.youtube.com/watch?v=Pi673Psnl0I&t=7967s)]*
+**[Sirach 26:23](/bible/sirach/26#v23)**  *[[2:13:42](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8022s)]*
 
 > <sup>[23](/bible/sirach/26#v23)</sup> A wicked woman is given as a portion to a wicked man: but a godly woman is given to him that feareth the Lord.
 
@@ -446,21 +446,21 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - but a godly woman is given to him that feareth the Lord: But the wicked brother, he going to sneak around. He's going to see a sister come up in here with a big booty and a pretty face, and he going to say, I want her. Why? Because a lust.
 
 
-**[Sirach 26:14](/bible/sirach/26#v14)**  *[[2:15:19](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8119s)]*
+**[Sirach 26:14](/bible/sirach/26#v14)**  *[[2:15:51](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8151s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 
 - A silent and loving woman is a gift of the Lord: God give you that as a gift. Those of you all brothers that got a silent and loving woman, you better pray to God and thank him: thank you Lord.
 
 
-**[Sirach 26:3](/bible/sirach/26#v3)**  *[[2:16:10](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8170s)]*
+**[Sirach 26:3](/bible/sirach/26#v3)**  *[[2:16:17](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8177s)]*
 
 > <sup>[3](/bible/sirach/26#v3)</sup> A good wife is a good portion, which shall be given in the portion of them that fear the Lord.
 
 - A good wife is a good portion, which shall be given in the portion of them that fear the Lord: If you don't fear him, you going to get that wicked woman, that unrepented sister that come up in here with fringes and a ribbon of blue and she ain't right. Her beauty is just the outward beauty, not the inward beauty.
 
 
-**[Tobit 6:17](/bible/tobit/6#v17)**  *[[2:17:09](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8229s)]*
+**[Tobit 6:17](/bible/tobit/6#v17)**  *[[2:17:13](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8233s)]*
 
 > <sup>[17](/bible/tobit/6#v17)</sup> And the devil shall smell it, and flee away, and never come again any more: but when thou shalt come to her, rise up both of you, and pray to God which is merciful, who will have pity on you, and save you: fear not, for she is appointed unto thee from the beginning; and thou shalt preserve her, and she shall go with thee. Moreover I suppose that she shall bear thee children. Now when Tobias had heard these things, he loved her, and his heart was effectually joined to her.
 
@@ -469,7 +469,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - for she is appointed unto thee from the beginning: When it says what God have brought together, it mean that person that was appointed for you from the beginning. It's talking about that sister that was chosen, not called. When you praying for a wife, you supposed to be praying and asking God, God, send me a sister that is chosen, not a sister that is called. A sister that is called going to be up in here for a couple years; she might marry you for 10 years, then leave you behind.
 
 
-**[Malachi 2:14](/bible/malachi/2#v14)**  *[[2:19:08](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8348s)]*
+**[Malachi 2:14](/bible/malachi/2#v14)**  *[[2:19:37](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8377s)]*
 
 > <sup>[14](/bible/malachi/2#v14)</sup> Yet ye say, Wherefore? Because the Lord hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.
 
@@ -478,7 +478,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - and the wife of thy covenant: That's the wife of our covenant. We went into a covenant with these women in Deuteronomy. That's why nobody going to be able to destroy that, because God brought it together.
 
 
-**[Matthew 19:5-6](/bible/matthew/19#v5)**  *[[2:21:02](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8462s)]*
+**[Matthew 19:5-6](/bible/matthew/19#v5)**  *[[2:21:45](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8505s)]*
 
 > <sup>[5](/bible/matthew/19#v5)</sup> And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?
 >
@@ -487,11 +487,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - What therefore God hath joined together, let not man put asunder: God have joined that righteous brother and that righteous sister together. Everybody God did not join together. A righteous woman is given to a righteous man; a wicked woman, they going to be attracted to wicked men. So the marriages that God bring together is the marriages that is going to last.
 
 
-*[[2:22:11](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8531s)]* **No perfect marriage** — There's no such thing as a perfect marriage. When you get married, what's going to tell whether that marriage going to endure is whether you all apply the Commandments of God when you all going through your problems.
+*[[2:22:51](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8571s)]* **No perfect marriage** — There's no such thing as a perfect marriage. When you get married, what's going to tell whether that marriage going to endure is whether you all apply the Commandments of God when you all going through your problems.
 
-*[[2:23:06](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8586s)]* **Love is an action word** — Now let me tell you sisters something: love is a action word. I don't tell my wife I love all the time, but she know that I love her. A man show you he love you many times in the day, but you ain't paying attention. When your husband get up in the morning and he tired and he go to work, guess what, he's saying baby I love you. Even when we correct you and we say, yo, what you doing is wrong, that's I telling you I love you, because I want you to be a better person, I want you to be a better wife.
+*[[2:23:36](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8616s)]* **Love is an action word** — Now let me tell you sisters something: love is a action word. I don't tell my wife I love all the time, but she know that I love her. A man show you he love you many times in the day, but you ain't paying attention. When your husband get up in the morning and he tired and he go to work, guess what, he's saying baby I love you. Even when we correct you and we say, yo, what you doing is wrong, that's I telling you I love you, because I want you to be a better person, I want you to be a better wife.
 
-**[1 John 3:18](/bible/1-john/3#v18)**  *[[2:25:59](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8759s)]*
+**[1 John 3:18](/bible/1-john/3#v18)**  *[[2:26:19](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8779s)]*
 
 > <sup>[18](/bible/1-john/3#v18)</sup> My little children, let us not love in word, neither in tongue; but in deed and in truth.
 
@@ -500,7 +500,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - but in deed and in truth: Sisters, pay attention: everything your husband do every day in your life that benefit you, that's him showing you that he loves you, man.
 
 
-*[[2:26:53](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8813s)]* Love is a choice to stay and to build with that man no matter what you're going through in life. That's real love. Love is you still loving that person although you see that person bad ways. Love is forgiveness and not carrying grudges. Bitterness is one of the main causes of resentment and marriages being destroyed.
+*[[2:27:23](https://www.youtube.com/watch?v=Pi673Psnl0I&t=8843s)]* Love is a choice to stay and to build with that man no matter what you're going through in life. That's real love. Love is you still loving that person although you see that person bad ways. Love is forgiveness and not carrying grudges. Bitterness is one of the main causes of resentment and marriages being destroyed.
 
 **[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[2:30:39](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9039s)]*
 
@@ -515,18 +515,18 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - Not rendering evil for evil: Not cursing each other, saying hurtful stuff to each other.
 
 
-*[[2:31:31](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9091s)]* **In The News: A clip: "Learn to apologize to one another and forgive one another and don't remember it again."** — So yo, we got to forgive and forget. That's why a lot of time problems, bitterness and so forth arise, because you all don't forgive.
+*[[2:32:04](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9124s)]* **In The News: A clip: "Learn to apologize to one another and forgive one another and don't remember it again."** — So yo, we got to forgive and forget. That's why a lot of time problems, bitterness and so forth arise, because you all don't forgive.
 
-*[[2:36:07](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9367s)]* **In The News: A clip: "You can never see the true character of a woman when you are providing and giving her everything. Wait until you lost your job, you are sick, or your business crumble... that's when you will see the true colors of a woman."** — That's some real stuff right there, man. That's when you see a woman true color.
+*[[2:36:17](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9377s)]* **In The News: A clip: "You can never see the true character of a woman when you are providing and giving her everything. Wait until you lost your job, you are sick, or your business crumble... that's when you will see the true colors of a woman."** — That's some real stuff right there, man. That's when you see a woman true color.
 
-**[Sirach 12:8](/bible/sirach/12#v8)**  *[[2:36:51](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9411s)]*
+**[Sirach 12:8](/bible/sirach/12#v8)**  *[[2:37:09](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9429s)]*
 
 > <sup>[8](/bible/sirach/12#v8)</sup> A friend cannot be known in prosperity: and an enemy cannot be hidden in adversity.
 
 - A friend cannot be known in prosperity: If everything is going good in your life, guess what, you ain't going to know if your wife is your friend. If everything is good, she getting whatever she want, the bills being paid, you're not going to know if she a ride or die.
 
 
-**[Mark 4:16-19](/bible/mark/4#v16)**  *[[2:37:48](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9468s)]*
+**[Mark 4:16-19](/bible/mark/4#v16)**  *[[2:37:50](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9470s)]*
 
 > <sup>[16](/bible/mark/4#v16)</sup> And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;
 
@@ -555,9 +555,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 - choke the word, and it becometh unfruitful: And you become unfruitful. You end up leaving this truth.
 
 
-*[[2:44:12](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9852s)]* So all that I went over, those of you newly married brothers and sisters: sisters, your husband show you he love you all the time, man. But I want to read this scripture for brothers, because some of you brothers come to the truth, you get married, and y'all be holding back sex from each other. Don't be doing that, man.
+*[[2:44:41](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9881s)]* So all that I went over, those of you newly married brothers and sisters: sisters, your husband show you he love you all the time, man. But I want to read this scripture for brothers, because some of you brothers come to the truth, you get married, and y'all be holding back sex from each other. Don't be doing that, man.
 
-**[Ecclesiastes 9:8-9](/bible/ecclesiastes/9#v8)**  *[[2:45:03](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9903s)]*
+**[Ecclesiastes 9:8-9](/bible/ecclesiastes/9#v8)**  *[[2:45:20](https://www.youtube.com/watch?v=Pi673Psnl0I&t=9920s)]*
 
 > <sup>[8](/bible/ecclesiastes/9#v8)</sup> Let thy garments be always white; and let thy head lack no ointment.
 >
@@ -572,7 +572,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sexual-purity", "women"]
 
 ## In Closing
 
-*[[2:46:52](https://www.youtube.com/watch?v=Pi673Psnl0I&t=10012s)]* I'm going to end it there. Bishop coming up next.
+*[[2:46:49](https://www.youtube.com/watch?v=Pi673Psnl0I&t=10009s)]* I'm going to end it there. Bishop coming up next.
 
 ---
 

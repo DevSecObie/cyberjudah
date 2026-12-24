@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 
 ## Introduction
 
-*[[3:19](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=199s)]* The American system of hypocrisy is the name of our class today. We're going to start with the book of Sirach chapter 2 verse one. And what I want to talk about is us coming into this truth. We're coming out of the world of evil and temptations. We're coming out of a world where there's many trains of thought, where there's all kinds of philosophies and temptations that's trying to pull us away from the commandments. And that's really what it's about.
+*[[3:58](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=238s)]* The American system of hypocrisy is the name of our class today. We're going to start with the book of Sirach chapter 2 verse one. And what I want to talk about is us coming into this truth. We're coming out of the world of evil and temptations. We're coming out of a world where there's many trains of thought, where there's all kinds of philosophies and temptations that's trying to pull us away from the commandments. And that's really what it's about.
 
 ## Scriptures Opened
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[4:47](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=287s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[4:44](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=284s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - prepare thy soul for temptation: That's not just a commandment for the men, that's a commandment for the women as well. The Bible talks about the four different types of Israelites that's going to come through the door. I'm talking about the parable about the sower and the seeds. That's in Mark the 4th chapter.
 
 
-**[Mark 4:12-20](/bible/mark/4#v12)**  *[[7:05](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=425s)]*
+**[Mark 4:12-20](/bible/mark/4#v12)**  *[[7:31](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=451s)]*
 
 > <sup>[12](/bible/mark/4#v12)</sup> That seeing they may see, and not perceive; and hearing they may hear, and not understand; lest at any time they should be converted, and their sins should be forgiven them.
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - And these are they which are sown on good ground: That's the fourth group. That's the group that we all want to make it in. This is where the Most High begins to multiply your blessings and your talents and everything else. And that's how the nation moves forward.
 
 
-**[Sirach 2:1-3](/bible/sirach/2#v1)**  *[[20:53](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1253s)]*
+**[Sirach 2:1-3](/bible/sirach/2#v1)**  *[[21:29](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1289s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -106,9 +106,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - that thou mayest be increased at thy last end: Because we're looking for a blessing at the end.
 
 
-*[[23:01](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1381s)]* I'm bringing these things out before I get to the American system of hypocrisy for a reason. I'm laying out the first steps of showing you how we got from being a negro, meaning in the mind. The negro is a mentality. And as we're coming out of that foolishness, our enemies who look to keep us in continual slavery, they don't want to ever see what they call their slaves waking up.
+*[[23:08](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1388s)]* I'm bringing these things out before I get to the American system of hypocrisy for a reason. I'm laying out the first steps of showing you how we got from being a negro, meaning in the mind. The negro is a mentality. And as we're coming out of that foolishness, our enemies who look to keep us in continual slavery, they don't want to ever see what they call their slaves waking up.
 
-**[James 1:12](/bible/james/1#v12)**  *[[23:41](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1421s)]*
+**[James 1:12](/bible/james/1#v12)**  *[[24:07](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1447s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - which the Lord hath promised to them that love him: Let me show you what it means when it says to them that love him.
 
 
-**[Exodus 20:5-6](/bible/exodus/20#v5)**  *[[24:28](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1468s)]*
+**[Exodus 20:5-6](/bible/exodus/20#v5)**  *[[25:14](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1514s)]*
 
 > <sup>[5](/bible/exodus/20#v5)</sup> Thou shalt not bow down thyself to them, nor serve them: for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me;
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - And shewing mercy unto thousands of them that love me, and keep my commandments: So to love God means to keep God's commandments. So to hate God is to break God's commandments. They understand that as long as we are breaking God's commandments, we're showing that we hate God. And if God perceives that we hate him, our enemies will continue to destroy us. That's what Holofernes was talking about in the book of Judith. If the Israelites keep the commandments of God, you better not touch them. But if you can get them to sin, then we shall prevail against them. So they knew this.
 
 
-**[James 1:12-15](/bible/james/1#v12)**  *[[29:30](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1770s)]*
+**[James 1:12-15](/bible/james/1#v12)**  *[[30:02](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=1802s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death: Once the thought of sin is there, then the action of sin comes there, and the wages of sin is death. So this is what our fight is about.
 
 
-**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[35:35](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=2135s)]*
+**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[36:38](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=2198s)]*
 
 > <sup>[1](/bible/hebrews/2#v1)</sup> Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip.
 
@@ -183,9 +183,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - corrupt good manners: Your good manners is the commandments. You get the wrong people to continue to keep talking to you, after a while you're going to begin to justify wickedness, and it will begin to erode your good conscience. So you have to be firm and say no right off the bat.
 
 
-*[[45:55](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=2755s)]* Now I'm getting ready to get into the subject. Do not be deceived, because we are in a time now where major deception is coming through. The Bible says that the dragon is angry and he's sending floods of lies all over trying to subvert the awakened Israelites to put them back to sleep.
+*[[46:18](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=2778s)]* Now I'm getting ready to get into the subject. Do not be deceived, because we are in a time now where major deception is coming through. The Bible says that the dragon is angry and he's sending floods of lies all over trying to subvert the awakened Israelites to put them back to sleep.
 
-*[[46:46](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=2806s)]* I'm getting ready to play a video. This is Edomite, so-called Jew. He says that there are categories of cults. The categories of cults described by Esau. I found that an oxymoron. This is about Rick Alan Ross, the Cult Education Institute. The first cult he spoke about was a political cult. Then he talks about a racist cult. Then he's going to talk about terrorist cults. That's why I said the American system of hypocrisy here.
+*[[46:49](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=2809s)]* I'm getting ready to play a video. This is Edomite, so-called Jew. He says that there are categories of cults. The categories of cults described by Esau. I found that an oxymoron. This is about Rick Alan Ross, the Cult Education Institute. The first cult he spoke about was a political cult. Then he talks about a racist cult. Then he's going to talk about terrorist cults. That's why I said the American system of hypocrisy here.
 
 *[[49:20](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=2960s)]* **In The News: Rick Alan Ross, in the video: "There is the white Christian identity movement which is a movement within Christianity that claims that the white race are the chosen people of God and they are the new Israel."** — He's talking as if he's separate from the damn KKK. Like he's unbiased. Unbelievable.
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 
 *[[52:11](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3131s)]* **In The News: Rick Alan Ross, in the video: "So they believe conversely that God is black and that Jesus was black."** — He said that we believe. In other words, God is not black. In other words, Jesus is not black. He's saying we are a cult because we believe that God is black. Let's see if we are in a cult.
 
-**[Daniel 7:9](/bible/daniel/7#v9)**  *[[53:13](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3193s)]*
+**[Daniel 7:9](/bible/daniel/7#v9)**  *[[54:32](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3272s)]*
 
 > <sup>[9](/bible/daniel/7#v9)</sup> I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - and the hair of his head like the pure wool: So he had a head. If he had a head, he had a body. So God is given the texture, the texture of the supreme being got woolly hair. What are we reading? The Bible.
 
 
-**[John 14:8-9](/bible/john/14#v8)**  *[[55:54](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3354s)]*
+**[John 14:8-9](/bible/john/14#v8)**  *[[57:03](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3423s)]*
 
 > <sup>[8](/bible/john/14#v8)</sup> Philip saith unto him, Lord, shew us the Father, and it sufficeth us.
 >
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - he that hath seen me hath seen the Father: If you have seen me, you've seen the image of God.
 
 
-**[Revelation 1:1-2](/bible/revelation/1#v1)**  *[[57:42](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3462s)]*
+**[Revelation 1:1-2](/bible/revelation/1#v1)**  *[[58:01](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3481s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 >
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - and of all things that he saw: And John also wrote all things that he saw with his eyes. So that mean he was awake.
 
 
-**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[58:26](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3506s)]*
+**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[59:18](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3558s)]*
 
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 >
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - And his feet like unto fine brass, as if they burned in a furnace: Why did he jump to his feet? Because the rest of his body was covered with the garment. So what else is left? His feet. So Jesus Christ's feet look like brass burned in a furnace. That's a black man with woolly hair. Crystal clear.
 
 
-*[[1:00:25](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3625s)]* You said that we believe that God is black, that we believe that Jesus is black. They're trying to say it as if you going to create doubt. If you believe that somebody's coming to save you, your whole action going to be different. They don't want us to even believe in it.
+*[[1:01:10](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3670s)]* You said that we believe that God is black, that we believe that Jesus is black. They're trying to say it as if you going to create doubt. If you believe that somebody's coming to save you, your whole action going to be different. They don't want us to even believe in it.
 
 **[Hebrews 1:1-3](/bible/hebrews/1#v1)**  *[[1:01:10](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3670s)]*
 
@@ -262,7 +262,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 
 *[[1:04:24](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3864s)]* **In The News: Rick Alan Ross, in the video: "And that being black is being godly and that being white is being ungodly and not part of the chosen people of God."** — So they're saying that's what we're saying. The Bible says that. I can't take it no more.
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:05:09](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3909s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:05:54](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=3954s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -273,14 +273,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 - above all people that are upon the face of the earth: That's crystal clear. That's the Israelites.
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[1:08:16](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4096s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[1:08:42](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4122s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
 - And ye shall know that I am in the midst of Israel: The Most High is talking about the 12 tribes of Israel.
 
 
-**[Amos 3:1-2](/bible/amos/3#v1)**  *[[1:09:03](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4143s)]*
+**[Amos 3:1-2](/bible/amos/3#v1)**  *[[1:09:04](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4144s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 
@@ -299,7 +299,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "endurance", "satan", "the-wo
 
 <div class="reading">
 
-Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4372s)]*
+Reading from On-screen definition: cult  *[[1:13:17](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4397s)]*
 
 > In modern English, a cult is a social group that is defined by its unusual religious, spiritual, or philosophical beliefs
 
@@ -316,9 +316,9 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
 </div>
 
 
-*[[1:18:22](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4702s)]* This is supreme hypocrisy of these people trying to point their fingers at somebody else. This man is no different from the KKK. Who gave them the authority to demonize anyone as a destructive cult, when it took destructive cultism on their part to even become such an authority? But because we are against you killing us, we're a cult. So now you understand what the battle of Armageddon is all about.
+*[[1:18:58](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4738s)]* This is supreme hypocrisy of these people trying to point their fingers at somebody else. This man is no different from the KKK. Who gave them the authority to demonize anyone as a destructive cult, when it took destructive cultism on their part to even become such an authority? But because we are against you killing us, we're a cult. So now you understand what the battle of Armageddon is all about.
 
-**[Matthew 6:9-10](/bible/matthew/6#v9)**  *[[1:20:16](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4816s)]*
+**[Matthew 6:9-10](/bible/matthew/6#v9)**  *[[1:20:25](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4825s)]*
 
 > <sup>[9](/bible/matthew/6#v9)</sup> After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.
 
@@ -329,7 +329,7 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
 - Thy will be done in earth, as it is in heaven: If the will of God and the kingdom of God is going to be done on this earth, what has to happen? This kingdom got to be destroyed. So that means the kingdom of Satan got to be destroyed.
 
 
-**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[1:22:00](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4920s)]*
+**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[1:22:20](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=4940s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -352,7 +352,7 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
 - for the accuser of our brethren is cast down: For the one that called us For the one that called us monkey, those are our accusers. That's when we going to jump for joy.
 
 
-**[Isaiah 42:13-14](/bible/isaiah/42#v13)**  *[[1:32:41](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=5561s)]*
+**[Isaiah 42:13-14](/bible/isaiah/42#v13)**  *[[1:32:42](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=5562s)]*
 
 > <sup>[13](/bible/isaiah/42#v13)</sup> The Lord shall go forth as a mighty man, he shall stir up jealousy like a man of war: he shall cry, yea, roar; he shall prevail against his enemies.
 
@@ -377,14 +377,14 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
     When you read Isaiah the 63rd chapter, he says that he's going to bring complete destruction. His garments going to be red up with Edom's blood. Who is this that cometh from Edom with his garments dyed in Bozrah? That's the day we're waiting for.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:36:50](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=5810s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:37:23](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=5843s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - The earth is given into the hand of the wicked: Who gave him the authority? The Most High did, because the Most High is raising him up like he did King Pharaoh. So when I destroy you, everybody will know that I am God. That's what he's doing to this man here.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:37:29](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=5849s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:38:17](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=5897s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -405,7 +405,7 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
     That's the reason why he says that in Romans 9:13, where that white boy confirmed it on the show. He said, "What do you do in Romans 9:13, where it says, Jacob have I loved, but Esau have I," not disliked, not got mad at, "but he hated Esau." The white man said that.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:41:57](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=6117s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:42:20](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=6140s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -420,7 +420,7 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
 
 *[[1:47:41](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=6461s)]* **In The News: Charles, on the Ricki Lake show: "What do you do with Romans 9:13 that says, As it is written, Jacob have I loved, but Esau have I not disliked, not his sins disliked, but hated. He hated Esau. God hates."** — Okay, I think y'all got the picture. Let's get back to the scriptures, man.
 
-**[Proverbs 29:2](/bible/proverbs/29#v2)**  *[[1:48:35](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=6515s)]*
+**[Proverbs 29:2](/bible/proverbs/29#v2)**  *[[1:48:54](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=6534s)]*
 
 > <sup>[2](/bible/proverbs/29#v2)</sup> When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn.
 
@@ -439,7 +439,7 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
     That's the reason why Isaiah says what it says. The whole earth is at rest when this man go down, in Isaiah 14.
 
 
-**[Psalms 82:1-8](/bible/psalms/82#v1)**  *[[1:52:21](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=6741s)]*
+**[Psalms 82:1-8](/bible/psalms/82#v1)**  *[[1:53:07](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=6787s)]*
 
 > <sup>[1](/bible/psalms/82#v1)</sup> God standeth in the congregation of the mighty; he judgeth among the gods.
 
@@ -474,7 +474,7 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
 - for thou shalt inherit all nations: Meaning all the nations are gonna be forced to bow down to the Bible. Every knee going to bend and bow. That's the kind of power that the Lord is going to give these gods, meaning the princes of the Most High, to rule this planet in righteousness. That's what the kingdom of heaven is all about. And it's going to be done right here on this earth.
 
 
-**[Romans 8:19](/bible/romans/8#v19)**  *[[1:57:06](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7026s)]*
+**[Romans 8:19](/bible/romans/8#v19)**  *[[1:57:10](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7030s)]*
 
 > <sup>[19](/bible/romans/8#v19)</sup> For the earnest expectation of the creature waiteth for the manifestation of the sons of God.
 
@@ -489,7 +489,7 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
     So you're being manifested. That's what Ezekiel 37 is talking about, that you shall stand up as men, as an exceeding great army of discipline, of keeping the commandments and making sure that everyone around you keeps the commandments.
 
 
-**[Habakkuk 3:15-16](/bible/habakkuk/3#v15)**  *[[2:01:04](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7264s)]*
+**[Habakkuk 3:15-16](/bible/habakkuk/3#v15)**  *[[2:01:10](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7270s)]*
 
 > <sup>[15](/bible/habakkuk/3#v15)</sup> Thou didst walk through the sea with thine horses, through the heap of great waters.
 
@@ -504,11 +504,11 @@ Reading from On-screen definition: cult  *[[1:12:52](https://www.youtube.com/wat
 - he will invade them with his troops: He will invade this country with his troops, with his chariots. With his troops of angels. 200 million angels are coming. You think we going to have a problem with salvation? I think we're going to be okay. So, fear not, brothers.
 
 
-*[[2:04:42](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7482s)]* He makes the point of saying that he is an expert authority on cults and courts use him in the courtroom to get his expert opinion. Can you believe this? And he is so deceptive that he actually thinks that he could disassociate himself from people like Jeffrey Dahmer. They want to say, "No, that's not us." These people all think the same way.
+*[[2:05:08](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7508s)]* He makes the point of saying that he is an expert authority on cults and courts use him in the courtroom to get his expert opinion. Can you believe this? And he is so deceptive that he actually thinks that he could disassociate himself from people like Jeffrey Dahmer. They want to say, "No, that's not us." These people all think the same way.
 
 <div class="reading">
 
-Reading from On-screen text: Jeffrey Dahmer  *[[2:06:21](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7581s)]*
+Reading from On-screen text: Jeffrey Dahmer  *[[2:06:39](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7599s)]*
 
 > Jeffrey Dahmer was a convicted American serial killer and sex offender who committed the murder and dismemberment of 17 men and boys
 >
@@ -521,7 +521,7 @@ Reading from On-screen text: Jeffrey Dahmer  *[[2:06:21](https://www.youtube.com
 
 <div class="reading">
 
-Reading from On-screen text: Timothy McVeigh  *[[2:07:14](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7634s)]*
+Reading from On-screen text: Timothy McVeigh  *[[2:07:34](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7654s)]*
 
 > Timothy James McVeigh was an American domestic terrorist responsible for the 1995 Oklahoma City bombing that killed 168 people, 19 of them were children
 
@@ -532,19 +532,19 @@ Reading from On-screen text: Timothy McVeigh  *[[2:07:14](https://www.youtube.co
 </div>
 
 
-*[[2:09:06](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7746s)]* **In The News: A video on Columbus: "Columbus thought that the indigenous people that he discovered would make great slaves."** — What kind of cult is this? They celebrate Columbus Day in this country. This is what they're celebrating. And some of the people that's supporting are the very victims of the destruction that these people brought. You don't have any kind of pulpit that you could stand on to point your filthy fingers at anybody talking about a cult.
+*[[2:09:51](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7791s)]* **In The News: A video on Columbus: "Columbus thought that the indigenous people that he discovered would make great slaves."** — What kind of cult is this? They celebrate Columbus Day in this country. This is what they're celebrating. And some of the people that's supporting are the very victims of the destruction that these people brought. You don't have any kind of pulpit that you could stand on to point your filthy fingers at anybody talking about a cult.
 
-*[[2:11:24](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7884s)]* **In The News: The video on Columbus: "The bold explorer raped, pillaged, enslaved, and slaughtered people just to get rich."** — Terrorist cult. That's terrorist cult.
+*[[2:11:29](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=7889s)]* **In The News: The video on Columbus: "The bold explorer raped, pillaged, enslaved, and slaughtered people just to get rich."** — Terrorist cult. That's terrorist cult.
 
-*[[2:13:50](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8030s)]* **In The News: The video on Columbus: "By 1555, every single native was dead. Every last one."** — That's not true, cuz you ain't getting rid of the seed of Israel. This same expert that's trying to point to who cults are, they in agreement with this.
+*[[2:14:12](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8052s)]* **In The News: The video on Columbus: "By 1555, every single native was dead. Every last one."** — That's not true, cuz you ain't getting rid of the seed of Israel. This same expert that's trying to point to who cults are, they in agreement with this.
 
-*[[2:14:42](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8082s)]* The scriptures say that the Most High will cause Esau to fall on his own sword. I was living in Harlem and I used to record off the radio. This was in the late 80s, and this professor named Edward Scobie was at the Apollo Theater. He began to tell about what the French did to Haiti. And he got so much on a roll, he began to spill over into what the Spanish did, which y'all just saw on the screen. All of a sudden, they pulled the plug. The brother was still speaking. It's WLIB AM radio, New York.
+*[[2:14:51](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8091s)]* The scriptures say that the Most High will cause Esau to fall on his own sword. I was living in Harlem and I used to record off the radio. This was in the late 80s, and this professor named Edward Scobie was at the Apollo Theater. He began to tell about what the French did to Haiti. And he got so much on a roll, he began to spill over into what the Spanish did, which y'all just saw on the screen. All of a sudden, they pulled the plug. The brother was still speaking. It's WLIB AM radio, New York.
 
-*[[2:15:26](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8126s)]* **In The News: Professor Edward Scobie at the Apollo Theater, on WLIB radio: "The same kind of thing that the Spanish did during the time of Columbus. They have a whole history of genocide."** — Y'all heard it for yourselves. He was making a point of saying that the same thing the Spanish did. And that's what you just heard the white man himself tell you.
+*[[2:15:32](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8132s)]* **In The News: Professor Edward Scobie at the Apollo Theater, on WLIB radio: "The same kind of thing that the Spanish did during the time of Columbus. They have a whole history of genocide."** — Y'all heard it for yourselves. He was making a point of saying that the same thing the Spanish did. And that's what you just heard the white man himself tell you.
 
 ## In Closing
 
-*[[2:21:05](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8465s)]* So when these people talk about an occult, tell the truth. You don't have no business pointing your filthy fingers at anybody about anything, you so-called white folks in this country. The American system of hypocrisy is about political cultism, racism, and terrorists. They're about all three. So, how in the world could a man that's benefiting from the terrorism that his fathers did going to get up there and point his fingers at the people who are the victims of what they've done? Even though all of this went down, some people will hear all of this and still talk about this is a cult, and we just read out of the Bible crystal clear that Christ and the Most High is black. But this is an example of our people not enduring the temptation to make it through and persevere.
+*[[2:21:20](https://www.youtube.com/watch?v=rw-pg7_4UlQ&t=8480s)]* So when these people talk about an occult, tell the truth. You don't have no business pointing your filthy fingers at anybody about anything, you so-called white folks in this country. The American system of hypocrisy is about political cultism, racism, and terrorists. They're about all three. So, how in the world could a man that's benefiting from the terrorism that his fathers did going to get up there and point his fingers at the people who are the victims of what they've done? Even though all of this went down, some people will hear all of this and still talk about this is a cult, and we just read out of the Bible crystal clear that Christ and the Most High is black. But this is an example of our people not enduring the temptation to make it through and persevere.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 
 ## Introduction
 
-*[[15:44](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=944s)]* Why the black Christian church is stuck in a delusional orbiting cycle of stupidity: 2 Thessalonians 2 says God sends a strong delusion to the people who received not the love of the truth, and the truth is the law. Taught at the Thanksgiving and Christmas season to put strength into anybody new in the truth whose family and job are pulling them back, and to answer the apologetics who want to debate the trinity and the law instead of the colour of Christ and who the real Jews are.
+*[[16:40](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=1000s)]* Why the black Christian church is stuck in a delusional orbiting cycle of stupidity: 2 Thessalonians 2 says God sends a strong delusion to the people who received not the love of the truth, and the truth is the law. Taught at the Thanksgiving and Christmas season to put strength into anybody new in the truth whose family and job are pulling them back, and to answer the apologetics who want to debate the trinity and the law instead of the colour of Christ and who the real Jews are.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[20:18](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=1218s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[20:39](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=1239s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - They are going to talk about you, make memes about you, make shorts and AI videos about you; the scriptures are what tell you everything is going to be all right, and that is where our hope is.
 
 
-**[1 Timothy 4:1-2](/bible/1-timothy/4#v1)**  *[[23:22](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=1402s)]*
+**[1 Timothy 4:1-2](/bible/1-timothy/4#v1)**  *[[23:33](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=1413s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - So there is no use sitting around debating whether God is one or three, or whether a man should have wives and concubines. Keep teaching what you believe is the word of God, and when Christ comes back he will lay it all out.
 
 
-**[Proverbs 1:20-23](/bible/proverbs/1#v20)**  *[[38:00](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=2280s)]*
+**[Proverbs 1:20-23](/bible/proverbs/1#v20)**  *[[38:01](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=2281s)]*
 
 - Wisdom crying without is the wisdom of Christ and of the most high God, not the wisdom of this world.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 
 *[[48:39](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=2919s)]* **In The News: A video of three boys stealing in a store, one of them dressed and carrying on like his mother, with the shopkeeper locking the door on them while they curse her and threaten to break the glass** — This is what the black Christian church is raising, and what the apologetics want our children to go back to so badly. You can tell where those kids come from, because when one of them gets shot for stealing they are carried straight back to the first Baptist church or the church of God in Christ. We have our young men in formation being taught thou shalt not steal, taught to be masculine, and our young girls taught to be feminine, and they hate that.
 
-**[Isaiah 1:16](/bible/isaiah/1#v16)**  *[[1:00:19](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=3619s)]*
+**[Isaiah 1:16](/bible/isaiah/1#v16)**  *[[1:00:24](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=3624s)]*
 
 > <sup>[16](/bible/isaiah/1#v16)</sup> Wash you, make you clean; put away the evil of your doings from before mine eyes; cease to do evil;
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - Put away the evil of your doings: that is what the Bible requires, not a bowl of leftovers out of the freezer.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:03:26](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=3806s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:03:36](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=3816s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - All these curses shall come upon thee and overtake thee — black people have to understand that we are under a curse. The black pastor, the black bishop, the black ministers and the evangelists have to understand it too, and stop trying to fix us politically. We did not vote our way into this and we cannot vote our way out of it.
 
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:04:10](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=3850s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:04:38](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=3878s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 
 *[[1:09:18](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4158s)]* **In The News: A video of a pastor spraying a screaming, jumping woman from a bottle of water that goes in clear and comes out yellow, calling the spirit to come out of her** — That is not water, and people think this man has power. This is the witchcraft going on in the black church. Where are the apologetics making videos against this pastor? Why do you keep messing with us about the trinity, about the law, about the Gentiles, and say nothing about this? Black people, stop playing with the Lord.
 
-**[Ephesians 4:18](/bible/ephesians/4#v18)**  *[[1:14:33](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4473s)]*
+**[Ephesians 4:18](/bible/ephesians/4#v18)**  *[[1:15:09](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4509s)]*
 
 > <sup>[18](/bible/ephesians/4#v18)</sup> Having the understanding darkened, being alienated from the life of God through the ignorance that is in them, because of the blindness of their heart:
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - The blindness of their heart is why they cannot see the simplicity that is in Christ.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:15:20](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4520s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:15:52](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4552s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - The simplicity is the simple things, like the colour of Christ. When they say it does not matter what colour he is, that nobody was there, that nobody knows what Jesus looked like — that is a corrupted mind, because it is written in the Bible and he wrote it in there for a reason.
 
 
-**[John 7:38](/bible/john/7#v38)**  *[[1:17:02](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4622s)]*
+**[John 7:38](/bible/john/7#v38)**  *[[1:17:15](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4635s)]*
 
 > <sup>[38](/bible/john/7#v38)</sup> He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - Saying it does not matter what your forefathers looked like is an evil spirit on you. It is like saying a hundred years from now that Martin Luther King was a little short white man, or that Malcolm X was somebody else. Those men died for the people, and you keep letting white supremacy erase black history — critical race theory is already here, and it is not for the children living now, it is for your grandchildren's grandchildren.
 
 
-**[1 John 2:18](/bible/1-john/2#v18)**  *[[1:21:38](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4898s)]*
+**[1 John 2:18](/bible/1-john/2#v18)**  *[[1:21:59](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=4919s)]*
 
 > <sup>[18](/bible/1-john/2#v18)</sup> Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - They are rebuilding America right in front of us — letting the old buildings dilapidate, letting us run the city council, then moving out and rebuilding the cities under our nose, building subdivisions for their grandchildren's grandchildren while we wait on the Super Bowl and the NBA finals. They are playing chess and we are playing checkers.
 
 
-**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[1:24:11](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=5051s)]*
+**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[1:24:07](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=5047s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 
 *[[1:35:56](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=5756s)]* **In The News: A picture of a congregation with their eyes closed, praying to the white Jesus** — Behind a false image is a false spirit. That is what they see when they close their eyes, and that is why they fight so hard for him. He is not Jesus; he is the son of perdition.
 
-**[2 Thessalonians 2:3-7](/bible/2-thessalonians/2#v3)**  *[[1:36:54](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=5814s)]*
+**[2 Thessalonians 2:3-7](/bible/2-thessalonians/2#v3)**  *[[1:37:22](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=5842s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 >
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - The mystery of iniquity already works. He already has you in a state of delusion turning on its own axis, so the devil can sit back and let his minions do his job — the movies, the magazines, the calendars, all of social media, and YouTube will strike your video if you do not say Jesus is white.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:47:14](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6434s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:47:27](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6447s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 
 *[[1:50:37](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6637s)]* **In The News: A photograph of the apologist God Logic with his arm around a man dressed as the devil, whose shirt reads I hate Satan** — Coconut heads: brown on the outside and white on the inside. He has a Christianity cross on and he is hugging the deceiver. These are the people making videos against us. When we say the white man is the devil we mean he is the deceiver, Esau — we are not teaching anybody to hate white people; you just have to know the deck of cards you are playing with.
 
-**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[1:53:12](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6792s)]*
+**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[1:53:20](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6800s)]*
 
 > <sup>[21](/bible/proverbs/11#v21)</sup> Though hand join in hand, the wicked shall not be unpunished: but the seed of the righteous shall be delivered.
 
@@ -233,7 +233,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - They have to get their judgment for what Esau did to his brother's children, for what Esau did to Jacob.
 
 
-**[2 Thessalonians 2:8-10](/bible/2-thessalonians/2#v8)**  *[[1:54:02](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6842s)]*
+**[2 Thessalonians 2:8-10](/bible/2-thessalonians/2#v8)**  *[[1:54:25](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6865s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 >
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 
 *[[1:54:44](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6884s)]* **In The News: Pictures of Israelite camps now wearing fringes with baseball caps, the menorah and the six-pointed star** — One ball of confusion on them, and they are changing the doctrine to say Esau is not going to get his judgment and that Esau can be saved.
 
-**[1 John 5:3](/bible/1-john/5#v3)**  *[[1:56:12](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6972s)]*
+**[1 John 5:3](/bible/1-john/5#v3)**  *[[1:56:36](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=6996s)]*
 
 > <sup>[3](/bible/1-john/5#v3)</sup> For this is the love of God, that we keep his commandments: and his commandments are not grievous.
 
@@ -265,7 +265,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - So do not let these people shake your faith with a debate. It is a miracle that you woke up and came out of the mind that ate chitlins every fourth Thursday in November; let the other camps debate, because they are in it for the clickbait and the monetisation.
 
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[2:00:07](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7207s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[2:00:19](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7219s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - All they are going to do is regurgitate what their slave master taught them, through their grandparents, their parents or their religious school system.
 
 
-**[2 Thessalonians 2:11](/bible/2-thessalonians/2#v11)**  *[[2:00:55](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7255s)]*
+**[2 Thessalonians 2:11](/bible/2-thessalonians/2#v11)**  *[[2:01:02](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7262s)]*
 
 > <sup>[11](/bible/2-thessalonians/2#v11)</sup> And for this cause God shall send them strong delusion, that they should believe a lie:
 
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - Things are not going to get better in our communities until we come back to God's laws. That is the only way.
 
 
-**[1 Corinthians 14:33](/bible/1-corinthians/14#v33)**  *[[2:07:17](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7637s)]*
+**[1 Corinthians 14:33](/bible/1-corinthians/14#v33)**  *[[2:07:30](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7650s)]*
 
 > <sup>[33](/bible/1-corinthians/14#v33)</sup> For God is not the author of confusion, but of peace, as in all churches of the saints.
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - The debates are there to set up confusion, so to hell with them: teach God's laws. That is what wakes the people up and brings more men, women, teenagers and children into the body of Christ.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:08:01](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7681s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:08:06](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7686s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -313,7 +313,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - We teach the law, and that means all of it: marriage, the dietary law, the civil law and the moral law according to God, according to the Bible. That is what is missing in the black community.
 
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[2:08:52](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7732s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[2:09:15](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7755s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 >
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - Constantly endure: do not let them pull you and make you feel bad for not coming.
 
 
-**[1 Corinthians 15:58](/bible/1-corinthians/15#v58)**  *[[2:10:12](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7812s)]*
+**[1 Corinthians 15:58](/bible/1-corinthians/15#v58)**  *[[2:10:56](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7856s)]*
 
 > <sup>[58](/bible/1-corinthians/15#v58)</sup> Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.
 
@@ -339,7 +339,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 - Your labour is not in vain. If you missed Thanksgiving, know that you are here on the Sabbath day, watching class and taking notes, getting ready for the Sabbath — do not let that detour you back into the delusion of Christianity, because that is Satan's job.
 
 
-**[Sirach 5:10](/bible/sirach/5#v10)**  *[[2:11:51](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7911s)]*
+**[Sirach 5:10](/bible/sirach/5#v10)**  *[[2:12:22](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7942s)]*
 
 > <sup>[10](/bible/sirach/5#v10)</sup> Be stedfast in thy understanding; and let thy word be the same.
 
@@ -357,7 +357,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "false-religion", "media", "t
 
 ## In Closing
 
-*[[2:12:42](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7962s)]* Be steadfast in what you have been awakened to in the word of God, and let your word be the same: do not be a hypocrite. Stay in the spirit.
+*[[2:12:44](https://www.youtube.com/watch?v=r2TgBDuOkyY&t=7964s)]* Be steadfast in what you have been awakened to in the word of God, and let your word be the same: do not be a hypocrite. Stay in the spirit.
 
 ## Announcements & References
 

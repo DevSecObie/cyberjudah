@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 
 ## Introduction
 
-*[[7:18](https://www.youtube.com/watch?v=p2qeiT1HunU&t=438s)]* Shalom Israel. Shalom sisters. Shalom brothers. Happy Sabbath and happy Feast of Purim. All praise to the Most High. We're actually in the second day of the feast. It begins with the destruction of Nicanor, then we go to Purim for two days. My particular class is about, as you see, the paranoia of the inevitable phenomenon. And there's a paranoia that is surrounding that, and the phenomenon, which is what's being feared by our enemies, is inevitable. They can't stop it. So that's a big problem to them, but if it's a big problem to them, they're going to want to make it a big problem for us for waking up. There's a punishment for coming out of slavery. There's a punishment for coming out of ignorance. You get rewarded for evil. You get rap music deals if you promote violence and guns and fire, blowing your people up and all of that. But if you try to bring brothers to righteousness, then all of a sudden they try to find a way to shut that down. So the paranoia of the inevitable phenomenon is what this class is about.
+*[[7:14](https://www.youtube.com/watch?v=p2qeiT1HunU&t=434s)]* Shalom Israel. Shalom sisters. Shalom brothers. Happy Sabbath and happy Feast of Purim. All praise to the Most High. We're actually in the second day of the feast. It begins with the destruction of Nicanor, then we go to Purim for two days. My particular class is about, as you see, the paranoia of the inevitable phenomenon. And there's a paranoia that is surrounding that, and the phenomenon, which is what's being feared by our enemies, is inevitable. They can't stop it. So that's a big problem to them, but if it's a big problem to them, they're going to want to make it a big problem for us for waking up. There's a punishment for coming out of slavery. There's a punishment for coming out of ignorance. You get rewarded for evil. You get rap music deals if you promote violence and guns and fire, blowing your people up and all of that. But if you try to bring brothers to righteousness, then all of a sudden they try to find a way to shut that down. So the paranoia of the inevitable phenomenon is what this class is about.
 
 ## Scriptures Opened
 
-**[Psalms 83:1-6](/bible/psalms/83#v1)**  *[[9:10](https://www.youtube.com/watch?v=p2qeiT1HunU&t=550s)]*
+**[Psalms 83:1-6](/bible/psalms/83#v1)**  *[[9:44](https://www.youtube.com/watch?v=p2qeiT1HunU&t=584s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 - The tabernacles of Edom: So it's talking about all the nations. All of the nations had a hand in our destruction, and they plotted to make sure that we stayed destroyed. That's the reason why our women are all messed up, our men are all messed up, because they have not been brought home yet. When you come home, that's when you're going to realize the totality and the essence of you.
 
 
-**[Micah 4:11-12](/bible/micah/4#v11)**  *[[14:57](https://www.youtube.com/watch?v=p2qeiT1HunU&t=897s)]*
+**[Micah 4:11-12](/bible/micah/4#v11)**  *[[15:29](https://www.youtube.com/watch?v=p2qeiT1HunU&t=929s)]*
 
 > <sup>[11](/bible/micah/4#v11)</sup> Now also many nations are gathered against thee, that say, Let her be defiled, and let our eye look upon Zion.
 
@@ -61,21 +61,21 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 - But they know not the thoughts of the Lord: Like it says in the book of Psalms, you thought that I was altogether with you. You took comfort in destroying my people, thinking that I was on your side, but I will reprove you, Esau, and I will set them up right up underneath your eyes. That's what the Lord's going to do, and that's the paranoia. They're paranoid, worried about the wake up of you.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[16:58](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1018s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[17:16](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1036s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
 - Woe to the inhabiters of the earth: The white man's the devil. That's who it's talking about. He is the negative pole of everything. He is the opposite of righteousness. He is the epitome of evil. God made him that way. So all of the earth catches hell up underneath him.
 
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[18:37](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1117s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[18:45](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1125s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
 - Prepare slaughter for his children for the iniquity of their fathers: Prepare slaughter for Esau's children, for the crimes that their fathers have done to everything. They got a hell of a day coming, and they're paranoid about that. That sand running out of the hourglass. Every second that goes by is a second closer to their demise and doom.
 
 
-**[Isaiah 14:5-6](/bible/isaiah/14#v5)**  *[[19:15](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1155s)]*
+**[Isaiah 14:5-6](/bible/isaiah/14#v5)**  *[[19:39](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1179s)]*
 
 > <sup>[5](/bible/isaiah/14#v5)</sup> The Lord hath broken the staff of the wicked, and the sceptre of the rulers.
 
@@ -90,11 +90,11 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 - he that ruled the nations in anger: You go in somebody else's land, put your damn feet down and tell them where they can and cannot fly their own planes. You don't have the right to build weapons in your own land, because I said so. That's a level of arrogance that most people can't even understand.
 
 
-*[[21:35](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1295s)]* Many of the brothers was coming in late. A group of them came in about 3:00, 4 in the morning. Esau standing there. They don't look like negroes, they don't walk like negroes, they don't talk like negroes. So he finally, after about two or three trips, he goes up to a group of the brothers: well, it's 3:00 in the morning, there's no clubs open. What are y'all doing? The reason why he asked that question, he's saying, y'all are my children. Just like if you are fathers of your own house, and your son or daughter got up at 3 in the morning talking about going out somewhere, you would ask, where you going? That's how they think. They're thinking that we owe them an explanation. That's what I meant when I say that we have lost the soul of self. We're so far removed from where we are that we actually think that we're obligated to answer these people. They really believe that we're their property.
+*[[22:23](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1343s)]* Many of the brothers was coming in late. A group of them came in about 3:00, 4 in the morning. Esau standing there. They don't look like negroes, they don't walk like negroes, they don't talk like negroes. So he finally, after about two or three trips, he goes up to a group of the brothers: well, it's 3:00 in the morning, there's no clubs open. What are y'all doing? The reason why he asked that question, he's saying, y'all are my children. Just like if you are fathers of your own house, and your son or daughter got up at 3 in the morning talking about going out somewhere, you would ask, where you going? That's how they think. They're thinking that we owe them an explanation. That's what I meant when I say that we have lost the soul of self. We're so far removed from where we are that we actually think that we're obligated to answer these people. They really believe that we're their property.
 
 *[[30:47](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1847s)]* I had a conversation with an Edomite many years ago. I said, what if the Lord took the people and put them over you? Wouldn't that be a display of some power? He said, you damn right, you got me with that one. But God is powerful, but he ain't that powerful. That's arrogance. I said, that's exactly why your ass going to get it. He sees you as the children of slaves, and if he hated your father, he'll hate you too. How in the hell you going to love the fruit of a tree but hate the tree itself?
 
-**[Isaiah 14:6-8](/bible/isaiah/14#v6)**  *[[33:09](https://www.youtube.com/watch?v=p2qeiT1HunU&t=1989s)]*
+**[Isaiah 14:6-8](/bible/isaiah/14#v6)**  *[[33:37](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2017s)]*
 
 > <sup>[6](/bible/isaiah/14#v6)</sup> He who smote the people in wrath with a continual stroke, he that ruled the nations in anger, is persecuted, and none hindereth.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 - no feller is come up against us: Nobody is worse than you. That's the point. All of the nations, even though they going to pay for what they did to us, Esau going to get it the worst, because God made him the anointed cherub.
 
 
-**[Ezekiel 28:14](/bible/ezekiel/28#v14)**  *[[35:19](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2119s)]*
+**[Ezekiel 28:14](/bible/ezekiel/28#v14)**  *[[35:27](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2127s)]*
 
 > <sup>[14](/bible/ezekiel/28#v14)</sup> Thou art the anointed cherub that covereth; and I have set thee so: thou wast upon the holy mountain of God; thou hast walked up and down in the midst of the stones of fire.
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 - and I have set thee so: And I have made you to be the devil. I made you for that. You can't clean them up.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[38:11](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2291s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[38:20](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2300s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 - he hath but a short time: As he see Israel repenting, as he see the brothers out on the streets teaching and waking the people up, he knows, and he's reading that Bible. Believe me, he's watching this congregation here big time, and they paranoid as hell. The more you progress, the more the paranoia grows, because he knows that your complete wake up means the destruction of him. They understand that two kings can't sit on the same throne.
 
 
-**[Micah 4:11](/bible/micah/4#v11)**  *[[41:47](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2507s)]*
+**[Micah 4:11](/bible/micah/4#v11)**  *[[42:30](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2550s)]*
 
 > <sup>[11](/bible/micah/4#v11)</sup> Now also many nations are gathered against thee, that say, Let her be defiled, and let our eye look upon Zion.
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
     Bastard is the word of the Lord. Those are holy words. And a bastard shall dwell in Tel Aviv. So you can understand, the so-called Jews, God calls them bastards.
 
 
-**[Isaiah 40:13-17](/bible/isaiah/40#v13)**  *[[47:59](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2879s)]*
+**[Isaiah 40:13-17](/bible/isaiah/40#v13)**  *[[48:59](https://www.youtube.com/watch?v=p2qeiT1HunU&t=2939s)]*
 
 > <sup>[13](/bible/isaiah/40#v13)</sup> Who hath directed the Spirit of the Lord, or being his counsellor hath taught him?
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell"]
 
 <div class="reading">
 
-Reading from the board, on J. Edgar Hoover  *[[57:11](https://www.youtube.com/watch?v=p2qeiT1HunU&t=3431s)]*
+Reading from the board, on J. Edgar Hoover  *[[57:14](https://www.youtube.com/watch?v=p2qeiT1HunU&t=3434s)]*
 
 > When the FBI director J. Edgar Hoover was asked what in his opinion was the single greatest threat to the United States of America, his response: Negro unity. Take a moment to let that sink in.
 
@@ -188,7 +188,7 @@ Reading from the board, on J. Edgar Hoover  *[[57:11](https://www.youtube.com/wa
 </div>
 
 
-**[Deuteronomy 28:64-65](/bible/deuteronomy/28#v64)**  *[[58:14](https://www.youtube.com/watch?v=p2qeiT1HunU&t=3494s)]*
+**[Deuteronomy 28:64-65](/bible/deuteronomy/28#v64)**  *[[58:43](https://www.youtube.com/watch?v=p2qeiT1HunU&t=3523s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -209,7 +209,7 @@ Reading from the board, on J. Edgar Hoover  *[[57:11](https://www.youtube.com/wa
 - neither shall the sole of thy foot have rest: For our foot to have no rest, that means somebody's constantly nudging you. Keep on moving. We really got no damn home here. Even spiritually we can't get any rest.
 
 
-**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[1:07:47](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4067s)]*
+**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[1:07:51](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4071s)]*
 
 > <sup>[12](/bible/proverbs/13#v12)</sup> Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.
 
@@ -218,18 +218,18 @@ Reading from the board, on J. Edgar Hoover  *[[57:11](https://www.youtube.com/wa
 - Hope deferred maketh the heart sick: Hope deferred maketh your mind sick. Because there's a spirit in man that questions the fact that you ain't doing a damn thing, and you got to quiet that voice down. Give me that dope, give me that crack, give me that church, give me Christianity. It's the same damn thing.
 
 
-**[Deuteronomy 28:66](/bible/deuteronomy/28#v66)**  *[[1:14:35](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4475s)]*
+**[Deuteronomy 28:66](/bible/deuteronomy/28#v66)**  *[[1:14:13](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4453s)]*
 
 > <sup>[66](/bible/deuteronomy/28#v66)</sup> And thy life shall hang in doubt before thee; and thou shalt fear day and night, and shalt have none assurance of thy life:
 
 - and shalt have none assurance of thy life: You can't really make any plans. I want my sons to do this, I want my daughters to do that, and you don't even know what might happen the next minute. That's total paranoia on our side, but the Most High is going to bring us out of that, and he going to bring our enemies down. I said all of that because I'm making a point that there was a lot of work that was done by our enemies to put us in that condition.
 
 
-*[[1:15:35](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4535s)]* **The Willie Lynch Letter** — This is the Willie Lynch Letter and the making of a slave. A lot of people try to say this is bogus. I said, looking at you proves the book. Don't get swayed by the words that they're using here. The reason why they would call you a boy was to break you down mentally. There's a film that depicted that. He held the knife up: if you don't, I'll castrate you. Then the demon told the other demon, go get her husband, and brought the husband in there and made him watch. That's what they were doing to us. So that was the purpose, to break us so that we lose all semblance of dignity, respect.
+*[[1:16:18](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4578s)]* **The Willie Lynch Letter** — This is the Willie Lynch Letter and the making of a slave. A lot of people try to say this is bogus. I said, looking at you proves the book. Don't get swayed by the words that they're using here. The reason why they would call you a boy was to break you down mentally. There's a film that depicted that. He held the knife up: if you don't, I'll castrate you. Then the demon told the other demon, go get her husband, and brought the husband in there and made him watch. That's what they were doing to us. So that was the purpose, to break us so that we lose all semblance of dignity, respect.
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[1:21:43](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4903s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[1:21:41](https://www.youtube.com/watch?v=p2qeiT1HunU&t=4901s)]*
 
 > Furthermore, we talked about paying particular attention to the female savage and her offspring for orderly future planning.
 
@@ -254,18 +254,18 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[1:21:43](ht
 </div>
 
 
-**[Psalms 83:3](/bible/psalms/83#v3)**  *[[1:28:38](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5318s)]*
+**[Psalms 83:3](/bible/psalms/83#v3)**  *[[1:29:12](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5352s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
 - They have taken crafty counsel: Who's the they? These evil witches that run this whole thing. That's the they it's talking about. How do we keep the Israelites in captivity? Crafty counsel, meaning that it has an effect many, many years down the road.
 
 
-*[[1:29:32](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5372s)]* I'm going to give you an example of crafty counsel: the Rube Goldberg machine. How many of y'all remember this game called Mouse Trap? The ball rolls down the ramp, zigzag, and hits this, and man flip over, hits a bell, and the watcher is fascinated. But the end result of all of that is that the mouse got caught. You know who the mouse is? Us. All of the different things in the society that we all excited about, all of them have a contributory component to our destruction, and we don't even know it.
+*[[1:29:56](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5396s)]* I'm going to give you an example of crafty counsel: the Rube Goldberg machine. How many of y'all remember this game called Mouse Trap? The ball rolls down the ramp, zigzag, and hits this, and man flip over, hits a bell, and the watcher is fascinated. But the end result of all of that is that the mouse got caught. You know who the mouse is? Us. All of the different things in the society that we all excited about, all of them have a contributory component to our destruction, and we don't even know it.
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter*  *[[1:32:12](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5532s)]*
+Reading from *The Willie Lynch Letter*  *[[1:32:29](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5549s)]*
 
 > Our experts warned us about the possibility of this phenomenon occurring, for they say that the mind has a strong drive to correct and recorrect itself
 
@@ -286,7 +286,7 @@ Reading from *The Willie Lynch Letter*  *[[1:32:12](https://www.youtube.com/watc
 </div>
 
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[1:38:33](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5913s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[1:39:06](https://www.youtube.com/watch?v=p2qeiT1HunU&t=5946s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
@@ -299,7 +299,7 @@ Reading from *The Willie Lynch Letter*  *[[1:32:12](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from the screen, on phenomenon  *[[1:40:18](https://www.youtube.com/watch?v=p2qeiT1HunU&t=6018s)]*
+Reading from the screen, on phenomenon  *[[1:42:06](https://www.youtube.com/watch?v=p2qeiT1HunU&t=6126s)]*
 
 > a fact or situation that is observed to exist or happen, especially one whose cause or explanation is in question
 
@@ -316,7 +316,7 @@ Reading from the screen, on phenomenon  *[[1:40:18](https://www.youtube.com/watc
 
 *[[1:50:35](https://www.youtube.com/watch?v=p2qeiT1HunU&t=6635s)]* **In The News: Cicero, in the clip: "You peckerwoods was oppressed in your own land. We was free, and you brought us here in chains."** — How the hell did he know that? He been doing some reading. He knew history.
 
-**[Deuteronomy 27:17](/bible/deuteronomy/27#v17)**  *[[1:57:39](https://www.youtube.com/watch?v=p2qeiT1HunU&t=7059s)]*
+**[Deuteronomy 27:17](/bible/deuteronomy/27#v17)**  *[[1:58:32](https://www.youtube.com/watch?v=p2qeiT1HunU&t=7112s)]*
 
 > <sup>[17](/bible/deuteronomy/27#v17)</sup> Cursed be he that removeth his neighbour’s landmark. And all the people shall say, Amen.
 
@@ -325,7 +325,7 @@ Reading from the screen, on phenomenon  *[[1:40:18](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from the screen, on paranoia  *[[2:02:30](https://www.youtube.com/watch?v=p2qeiT1HunU&t=7350s)]*
+Reading from the screen, on paranoia  *[[2:03:01](https://www.youtube.com/watch?v=p2qeiT1HunU&t=7381s)]*
 
 > unjustified suspicion and mistrust of other people or their actions
 
@@ -344,7 +344,7 @@ Reading from the screen, on paranoia  *[[2:02:30](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from the screen, on inevitable  *[[2:19:04](https://www.youtube.com/watch?v=p2qeiT1HunU&t=8344s)]*
+Reading from the screen, on inevitable  *[[2:20:17](https://www.youtube.com/watch?v=p2qeiT1HunU&t=8417s)]*
 
 > sure to occur, happen
 
@@ -357,7 +357,7 @@ Reading from the screen, on inevitable  *[[2:19:04](https://www.youtube.com/watc
 </div>
 
 
-**[Psalms 64:2-8](/bible/psalms/64#v2)**  *[[2:21:02](https://www.youtube.com/watch?v=p2qeiT1HunU&t=8462s)]*
+**[Psalms 64:2-8](/bible/psalms/64#v2)**  *[[2:22:53](https://www.youtube.com/watch?v=p2qeiT1HunU&t=8573s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -384,7 +384,7 @@ Reading from the screen, on inevitable  *[[2:19:04](https://www.youtube.com/watc
 - So they shall make their own tongue to fall upon themselves: So this is how the Most High deals. He'll make them tell the truth, because they think they're going to keep it among themselves, but we end up getting it.
 
 
-**[Luke 21:20-23](/bible/luke/21#v20)**  *[[2:29:38](https://www.youtube.com/watch?v=p2qeiT1HunU&t=8978s)]*
+**[Luke 21:20-23](/bible/luke/21#v20)**  *[[2:30:18](https://www.youtube.com/watch?v=p2qeiT1HunU&t=9018s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -405,7 +405,7 @@ Reading from the screen, on inevitable  *[[2:19:04](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from *Imperial Rome* (Great Ages of Man: A History of the World's Cultures) by Moses Hadas and the editors of Time-Life Books  *[[2:33:32](https://www.youtube.com/watch?v=p2qeiT1HunU&t=9212s)]*
+Reading from *Imperial Rome* (Great Ages of Man: A History of the World's Cultures) by Moses Hadas and the editors of Time-Life Books  *[[2:34:15](https://www.youtube.com/watch?v=p2qeiT1HunU&t=9255s)]*
 
 > A triumphant lion brought to a pitch of madness by starvation prepares to devour a fallen gladiator.
 
@@ -424,7 +424,7 @@ Reading from *Imperial Rome* (Great Ages of Man: A History of the World's Cultur
 
 <div class="reading">
 
-Reading from *Our Living Bible*  *[[2:38:14](https://www.youtube.com/watch?v=p2qeiT1HunU&t=9494s)]*
+Reading from *Our Living Bible*  *[[2:39:38](https://www.youtube.com/watch?v=p2qeiT1HunU&t=9578s)]*
 
 > Priests on a fresco from Dura-Europos, 3rd century AD.
 
@@ -433,11 +433,11 @@ Reading from *Our Living Bible*  *[[2:38:14](https://www.youtube.com/watch?v=p2q
 </div>
 
 
-*[[2:41:01](https://www.youtube.com/watch?v=p2qeiT1HunU&t=9661s)]* **The Middle Ages** — Why would the rulers of this society label a section of their history the Middle Ages if he didn't have any idea when the ends were? How could you determine the middle if you don't know the ends? He knows the records. He don't have the exact number. Nobody does. But we know we're in the time.
+*[[2:41:34](https://www.youtube.com/watch?v=p2qeiT1HunU&t=9694s)]* **The Middle Ages** — Why would the rulers of this society label a section of their history the Middle Ages if he didn't have any idea when the ends were? How could you determine the middle if you don't know the ends? He knows the records. He don't have the exact number. Nobody does. But we know we're in the time.
 
 <div class="reading">
 
-Reading from *The Oxford Illustrated History of Medieval Europe*, p. 176  *[[2:48:23](https://www.youtube.com/watch?v=p2qeiT1HunU&t=10103s)]*
+Reading from *The Oxford Illustrated History of Medieval Europe*, p. 176  *[[2:49:03](https://www.youtube.com/watch?v=p2qeiT1HunU&t=10143s)]*
 
 > These remarkable windows at Augsburg Cathedral date from about 1100 and depict the prophets Daniel, Hosea, and Jonah, together with King David.
 
@@ -448,7 +448,7 @@ Reading from *The Oxford Illustrated History of Medieval Europe*, p. 176  *[[2:4
 
 <div class="reading">
 
-Reading from *The Oxford Illustrated History of the British Monarchy*  *[[2:51:34](https://www.youtube.com/watch?v=p2qeiT1HunU&t=10294s)]*
+Reading from *The Oxford Illustrated History of the British Monarchy*  *[[2:53:02](https://www.youtube.com/watch?v=p2qeiT1HunU&t=10382s)]*
 
 > Beneath the royal arms, five justices are shown presiding.
 
@@ -457,7 +457,7 @@ Reading from *The Oxford Illustrated History of the British Monarchy*  *[[2:51:3
 </div>
 
 
-**[Daniel 7:7-9](/bible/daniel/7#v7)**  *[[2:54:41](https://www.youtube.com/watch?v=p2qeiT1HunU&t=10481s)]*
+**[Daniel 7:7-9](/bible/daniel/7#v7)**  *[[2:55:23](https://www.youtube.com/watch?v=p2qeiT1HunU&t=10523s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 
@@ -478,7 +478,7 @@ Reading from *The Oxford Illustrated History of the British Monarchy*  *[[2:51:3
 
 <div class="reading">
 
-Reading from the early Spanish book by John Williams  *[[3:04:33](https://www.youtube.com/watch?v=p2qeiT1HunU&t=11073s)]*
+Reading from the early Spanish book by John Williams  *[[3:05:44](https://www.youtube.com/watch?v=p2qeiT1HunU&t=11144s)]*
 
 > Christ, whose darkened flesh tones now give him an almost negroid cast
 
@@ -502,11 +502,11 @@ Reading from *The Icon*  *[[3:10:06](https://www.youtube.com/watch?v=p2qeiT1HunU
 </div>
 
 
-*[[3:20:01](https://www.youtube.com/watch?v=p2qeiT1HunU&t=12001s)]* **In The News: A video, The Moors in Europe (music, no words): coats of arms and buildings with black heads** — Notice what you're looking at. Black heads. Spain, Germany, all them areas. You had a brother named J. A. Rogers. He got the photographs and put it in his book called Nature Knows No Color-Line, showing you that we were ruling in all them areas. Most people know about the Moors of 711 AD, but we was ruling Spain even before that.
+*[[3:19:11](https://www.youtube.com/watch?v=p2qeiT1HunU&t=11951s)]* **In The News: A video, The Moors in Europe (music, no words): coats of arms and buildings with black heads** — Notice what you're looking at. Black heads. Spain, Germany, all them areas. You had a brother named J. A. Rogers. He got the photographs and put it in his book called Nature Knows No Color-Line, showing you that we were ruling in all them areas. Most people know about the Moors of 711 AD, but we was ruling Spain even before that.
 
 *[[3:26:17](https://www.youtube.com/watch?v=p2qeiT1HunU&t=12377s)]* **In The News: The video: the black heads now blindfolded, and in chains** — The thing that they were wearing over their heads, now it's over their eyes. That represent captivity. From this point was when they took our areas back, and the white man is ruling over us again.
 
-**[Lamentations 2:16](/bible/lamentations/2#v16)**  *[[3:30:50](https://www.youtube.com/watch?v=p2qeiT1HunU&t=12650s)]*
+**[Lamentations 2:16](/bible/lamentations/2#v16)**  *[[3:32:24](https://www.youtube.com/watch?v=p2qeiT1HunU&t=12744s)]*
 
 > <sup>[16](/bible/lamentations/2#v16)</sup> All thine enemies have opened their mouth against thee: they hiss and gnash the teeth: they say, We have swallowed her up: certainly this is the day that we looked for; we have found, we have seen it.
 
@@ -515,7 +515,7 @@ Reading from *The Icon*  *[[3:10:06](https://www.youtube.com/watch?v=p2qeiT1HunU
 - certainly this is the day that we looked for: We got the children of God to serve us in captivity, and we've wiped their minds clean. So they couldn't wait to get us in captivity, and they want us to stay in captivity.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[3:34:34](https://www.youtube.com/watch?v=p2qeiT1HunU&t=12874s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[3:34:50](https://www.youtube.com/watch?v=p2qeiT1HunU&t=12890s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -524,7 +524,7 @@ Reading from *The Icon*  *[[3:10:06](https://www.youtube.com/watch?v=p2qeiT1HunU
 - and great fear fell upon them which saw them: Great paranoia of the inevitable phenomenon that they could not stop fell upon them, scared to death. This is the phenomenon that they could not avoid. They can't stop it, and it's terrifying to them. We are literally in that prophecy.
 
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[3:37:53](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13073s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[3:38:54](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13134s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -533,7 +533,7 @@ Reading from *The Icon*  *[[3:10:06](https://www.youtube.com/watch?v=p2qeiT1HunU
 - shall the God of heaven set up a kingdom, which shall never be destroyed: That's what he's worried about. That's why it says he knoweth that he has but a short time, 'cause he's looking at you grow. That's why they're trying to pass all kind of laws, SPLC and ADL. They are afraid of this, 'cause they know what's coming.
 
 
-**[Revelation 11:12](/bible/revelation/11#v12)**  *[[3:41:24](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13284s)]*
+**[Revelation 11:12](/bible/revelation/11#v12)**  *[[3:41:39](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13299s)]*
 
 > <sup>[12](/bible/revelation/11#v12)</sup> And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them.
 
@@ -544,7 +544,7 @@ Reading from *The Icon*  *[[3:10:06](https://www.youtube.com/watch?v=p2qeiT1HunU
 - and their enemies beheld them: Our enemies going to watch us for a small time, because right after that, they ass going to die.
 
 
-**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[3:42:08](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13328s)]*
+**[Psalms 91:5-8](/bible/psalms/91#v5)**  *[[3:42:38](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13358s)]*
 
 > <sup>[5](/bible/psalms/91#v5)</sup> Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;
 
@@ -563,7 +563,7 @@ Reading from *The Icon*  *[[3:10:06](https://www.youtube.com/watch?v=p2qeiT1HunU
 - Only with thine eyes shalt thou behold and see the reward of the wicked: Because we're going to be looking down while our enemies behold us. That's what they're afraid of.
 
 
-**[Revelation 11:13-14](/bible/revelation/11#v13)**  *[[3:44:16](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13456s)]*
+**[Revelation 11:13-14](/bible/revelation/11#v13)**  *[[3:44:42](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13482s)]*
 
 > <sup>[13](/bible/revelation/11#v13)</sup> And the same hour was there a great earthquake, and the tenth part of the city fell, and in the earthquake were slain of men seven thousand: and the remnant were affrighted, and gave glory to the God of heaven.
 
@@ -578,7 +578,7 @@ Reading from *The Icon*  *[[3:10:06](https://www.youtube.com/watch?v=p2qeiT1HunU
 
 ## In Closing
 
-*[[3:48:11](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13691s)]* I'mma end it there. I just leave you on the cliff. Come back next week, 'cause there's a lot that I got to talk about. There's this effect called behavioral sync. I wanted to talk about that. There's a lot of stuff that I wanted to bring out, so I don't want to mess it up. So this is a good stopping point. All praise to the Most High. Happy feast, brothers. Shalom.
+*[[3:48:28](https://www.youtube.com/watch?v=p2qeiT1HunU&t=13708s)]* I'mma end it there. I just leave you on the cliff. Come back next week, 'cause there's a lot that I got to talk about. There's this effect called behavioral sync. I wanted to talk about that. There's a lot of stuff that I wanted to bring out, so I don't want to mess it up. So this is a good stopping point. All praise to the Most High. Happy feast, brothers. Shalom.
 
 ---
 

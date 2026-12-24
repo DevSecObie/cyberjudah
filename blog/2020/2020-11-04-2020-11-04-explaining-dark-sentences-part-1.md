@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 
 ## Scriptures Opened
 
-**[Psalms 78:1-5](/bible/psalms/78#v1)**  *[[2:07](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=127s)]*
+**[Psalms 78:1-5](/bible/psalms/78#v1)**  *[[2:42](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=162s)]*
 
 > <sup>[1](/bible/psalms/78#v1)</sup> Give ear, O my people, to my law: incline your ears to the words of my mouth.
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - which he commanded our fathers, that they should make them known to their children: So our children must learn the words of the Most High, the laws of the Most High.
 
 
-**[Wisdom of Solomon 8:8](/bible/wisdom-of-solomon/8#v8)**  *[[5:29](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=329s)]*
+**[Wisdom of Solomon 8:8](/bible/wisdom-of-solomon/8#v8)**  *[[6:07](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=367s)]*
 
 > <sup>[8](/bible/wisdom-of-solomon/8#v8)</sup> If a man desire much experience, she knoweth things of old, and conjectureth aright what is to come: she knoweth the subtilties of speeches, and can expound dark sentences: she foreseeth signs and wonders, and the events of seasons and times.
 
@@ -69,16 +69,16 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - she foreseeth signs and wonders: Wisdom foresees signs and wonders and the events of seasons and times.
 
 
-**[Hosea 12:10](/bible/hosea/12#v10)**  *[[7:01](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=421s)]*
+**[Hosea 12:10](/bible/hosea/12#v10)**  *[[7:07](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=427s)]*
 
 > <sup>[10](/bible/hosea/12#v10)</sup> I have also spoken by the prophets, and I have multiplied visions, and used similitudes, by the ministry of the prophets.
 
 - and used similitudes, by the ministry of the prophets: See that? I've multiplied visions and used similitude.
 
 
-*[[7:57](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=477s)]* So it's letting you know how the Bible is the Bible. That's why you can't read it like a novel. There's going to be things in there that, although it may read one way, it's talking about something completely different, and we're going to show you some examples of that today.
+*[[7:53](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=473s)]* So it's letting you know how the Bible is the Bible. That's why you can't read it like a novel. There's going to be things in there that, although it may read one way, it's talking about something completely different, and we're going to show you some examples of that today.
 
-**[John 7:15-17](/bible/john/7#v15)**  *[[7:57](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=477s)]*
+**[John 7:15-17](/bible/john/7#v15)**  *[[8:09](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=489s)]*
 
 > <sup>[15](/bible/john/7#v15)</sup> And the Jews marvelled, saying, How knoweth this man letters, having never learned?
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - he shall know of the doctrine, whether it be of God, or whether I speak of myself: So if you were studying and keeping the commandments, you knew that when Christ taught the things he did, you know whether if it was of the Father or not.
 
 
-**[Matthew 13:34-35](/bible/matthew/13#v34)**  *[[10:23](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=623s)]*
+**[Matthew 13:34-35](/bible/matthew/13#v34)**  *[[10:43](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=643s)]*
 
 > <sup>[34](/bible/matthew/13#v34)</sup> All these things spake Jesus unto the multitude in parables; and without a parable spake he not unto them:
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - I will utter things which have been kept secret from the foundation of the world: That's what we just read in Psalm 78. That's the same thing we just read right there. So when it talks about dark sayings, it's talking about secrets from the foundation of the world.
 
 
-**[Luke 10:25-37](/bible/luke/10#v25)**  *[[11:14](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=674s)]*
+**[Luke 10:25-37](/bible/luke/10#v25)**  *[[11:38](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=698s)]*
 
 > <sup>[25](/bible/luke/10#v25)</sup> And, behold, a certain lawyer stood up, and tempted him, saying, Master, what shall I do to inherit eternal life?
 >
@@ -165,9 +165,9 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
     So what we want out of there is the head of Ephraim and Samaria.
 
 
-*[[15:13](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=913s)]* So I want you to see what's happening here. The young man tried to justify himself before the Lord, asking him what are the greatest commandments, okay, what does he need to do to live. Christ told him, what saith the law? Then Christ gives this man, this Israelite, a story. The story involved a priest and a Levite. Now these two were esteemed in Israel, but the man that was beaten up and left for half dead, they stepped over them. It was the Samaritan of the kingdom of Israel, who the kingdom of Judah hated, that helped the brother. Christ said, which of these was your neighbor? Now you got to know the law about the neighbor. Let's read the law about the neighbor. Remember what the Samaritan woman said. She said the Jews have no dealings. Judah does not deal with Ephraim. That's what she said to Christ.
+*[[15:38](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=938s)]* So I want you to see what's happening here. The young man tried to justify himself before the Lord, asking him what are the greatest commandments, okay, what does he need to do to live. Christ told him, what saith the law? Then Christ gives this man, this Israelite, a story. The story involved a priest and a Levite. Now these two were esteemed in Israel, but the man that was beaten up and left for half dead, they stepped over them. It was the Samaritan of the kingdom of Israel, who the kingdom of Judah hated, that helped the brother. Christ said, which of these was your neighbor? Now you got to know the law about the neighbor. Let's read the law about the neighbor. Remember what the Samaritan woman said. She said the Jews have no dealings. Judah does not deal with Ephraim. That's what she said to Christ.
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[16:05](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=965s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[16:45](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1005s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - Go, and do thou likewise: Go and do exactly what Ephraim did, that you hate so much. So Christ was cutting southern kingdom. Do y'all see that?
 
 
-**[Luke 13:6-9](/bible/luke/13#v6)**  *[[17:46](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1066s)]*
+**[Luke 13:6-9](/bible/luke/13#v6)**  *[[18:35](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1115s)]*
 
 > <sup>[6](/bible/luke/13#v6)</sup> He spake also this parable; A certain man had a fig tree planted in his vineyard; and he came and sought fruit thereon, and found none.
 
@@ -242,14 +242,14 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - and if not, then after that thou shalt cut it down: And remember what happened to Israel. Israel got cut down in 70 A.D. Destroyed, totally destroyed, because remember what happened: Israel slaughtered the prophets, killed the righteous men and women, and the Muslims destroyed the nation, destroyed our people in 70 A.D., and we were scattered and sold into slavery.
 
 
-**[Luke 13:10](/bible/luke/13#v10)**  *[[23:08](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1388s)]*
+**[Luke 13:10](/bible/luke/13#v10)**  *[[23:45](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1425s)]*
 
 > <sup>[10](/bible/luke/13#v10)</sup> And he was teaching in one of the synagogues on the sabbath.
 
 - And he was teaching in one of the synagogues on the sabbath: You know why I like that verse? People say I'm savage. Supposed to stay in the house? Really, supposed to stay in the house on the Sabbath? Is that what the scripture said, right? The hell is this?
 
 
-**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[23:51](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1431s)]*
+**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[24:10](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1450s)]*
 
 > <sup>[22](/bible/galatians/5#v22)</sup> But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 > <sup>[23](/bible/galatians/5#v23)</sup> Meekness, temperance: against such there is no law.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[24:43](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1483s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[25:09](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1509s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -283,16 +283,16 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - Therefore shalt thou serve thine enemies: Christmas, Easter, Valentine's Day, Mother's Day. And everybody in here remember, come Christmas time, how happy we was, how joyful we was. Santa Claus has come on. Joy to the world, the Lord. The hell is this? That's what we got our joy: serving the enemy after you whip the hell out of us. Now we come back to the truth, and you still start seeing disgruntled spirits left and right. Here we go, let's make up a doctrine: morning to morning, sunrise. Same spirits.
 
 
-**[Galatians 5:23](/bible/galatians/5#v23)**  *[[27:05](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1625s)]*
+**[Galatians 5:23](/bible/galatians/5#v23)**  *[[27:38](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1658s)]*
 
 > <sup>[23](/bible/galatians/5#v23)</sup> Meekness, temperance: against such there is no law.
 
 - against such there is no law: There's no law that you can pull in the Bible to go against the fruits of the spirit. None.
 
 
-*[[27:05](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1625s)]* So Christ gave us parables about loving our neighbor as we love ourselves. Which one of the parables dealt with northern kingdom. And you see the hatred on YouTube. Do y'all see the hatred on YouTube, with Judah having a hatred against northern kingdom? Those are not Israelites. Those are half breeds, the Lord ain't dealing with them. Same hatred all over again. Those spirits like that, they ain't getting the kingdom. Why? Because they don't love their neighbors, they love themselves. And when we come into this truth, we gotta learn to count the cost.
+*[[27:53](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1673s)]* So Christ gave us parables about loving our neighbor as we love ourselves. Which one of the parables dealt with northern kingdom. And you see the hatred on YouTube. Do y'all see the hatred on YouTube, with Judah having a hatred against northern kingdom? Those are not Israelites. Those are half breeds, the Lord ain't dealing with them. Same hatred all over again. Those spirits like that, they ain't getting the kingdom. Why? Because they don't love their neighbors, they love themselves. And when we come into this truth, we gotta learn to count the cost.
 
-**[Luke 14:28-33](/bible/luke/14#v28)**  *[[28:02](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1682s)]*
+**[Luke 14:28-33](/bible/luke/14#v28)**  *[[28:35](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=1715s)]*
 
 > <sup>[28](/bible/luke/14#v28)</sup> For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?
 
@@ -331,7 +331,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - whosoever he be of you that forsaketh not all that he hath, he cannot be my disciple: So you gotta make up in your mind: do you have enough to finish what you started? Now you've laid the foundation, can you finish it? That's the question every man and every woman got to ask themselves. Don't ask me. That's that question you got to answer between you and the Lord.
 
 
-**[Luke 9:62](/bible/luke/9#v62)**  *[[33:35](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2015s)]*
+**[Luke 9:62](/bible/luke/9#v62)**  *[[34:06](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2046s)]*
 
 > <sup>[62](/bible/luke/9#v62)</sup> And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.
 
@@ -340,7 +340,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - Spirits like that, they're not fit. You can't win them spirits back to this truth, to this gospel. Don't get confused with Galatians 6 and 1. That's somebody struggling, fighting, trying to stay in. That's Galatians 6 and 1, but that's not what Luke 9:62 is talking about. What Luke 9:62 is talking about is Hebrews 6.
 
 
-**[Hebrews 6:1-6](/bible/hebrews/6#v1)**  *[[35:13](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2113s)]*
+**[Hebrews 6:1-6](/bible/hebrews/6#v1)**  *[[35:29](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2129s)]*
 
 > <sup>[1](/bible/hebrews/6#v1)</sup> Therefore leaving the principles of the doctrine of Christ, let us go on unto perfection; not laying again the foundation of repentance from dead works, and of faith toward God,
 
@@ -361,30 +361,30 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 > <sup>[6](/bible/hebrews/6#v6)</sup> If they shall fall away, to renew them again unto repentance; seeing they crucify to themselves the Son of God afresh, and put him to an open shame.
 
 
-*[[37:34](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2254s)]* You gotta understand the value of what you're in. You got to see the value of this truth. Y'all see the kingdom coming. You see that this president Trump is like damn Nero reborn, right? You see pestilence worldwide, and you want to act stupid and go back into the world? Well, good riddance, brother, sister, goodbye. So me and you ain't talking no more. That's why God gave laws about that in Romans 16, where said have no company, no fellowship with them. Somebody want to be stupid: nobody can't tell me who to talk to. Okay, well, alrighty then.
+*[[37:37](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2257s)]* You gotta understand the value of what you're in. You got to see the value of this truth. Y'all see the kingdom coming. You see that this president Trump is like damn Nero reborn, right? You see pestilence worldwide, and you want to act stupid and go back into the world? Well, good riddance, brother, sister, goodbye. So me and you ain't talking no more. That's why God gave laws about that in Romans 16, where said have no company, no fellowship with them. Somebody want to be stupid: nobody can't tell me who to talk to. Okay, well, alrighty then.
 
-**[Romans 16:17](/bible/romans/16#v17)**  *[[38:26](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2306s)]*
+**[Romans 16:17](/bible/romans/16#v17)**  *[[38:32](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2312s)]*
 
 > <sup>[17](/bible/romans/16#v17)</sup> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
 
 - contrary to the doctrine which ye have learned; and avoid them: The Bible says avoid them. Now why? That's to save your soul. Because if you, I'ma keep calling them, I want to call her, she was my friend, before you know it all that evil talk he or she's doing has entered your soul. Now you pulled out, now you pulled your wife out and kids out, and you bitter. What did they do to you? Nothing.
 
 
-**[Matthew 18:17](/bible/matthew/18#v17)**  *[[39:17](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2357s)]*
+**[Matthew 18:17](/bible/matthew/18#v17)**  *[[39:32](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2372s)]*
 
 > <sup>[17](/bible/matthew/18#v17)</sup> And if he shall neglect to hear them, tell it unto the church: but if he neglect to hear the church, let him be unto thee as an heathen man and a publican.
 
 - but if he neglect to hear the church, let him be unto thee as an heathen man and a publican: You see that? Christ said if somebody refuses to hear the church, which is the body of Christ, treat them, let him be unto thee as a heathen. Let him be as the white man and a tax collector. That's the heathen man, the white man, the Roman. He said treat him like that. So Christ also is telling you, leave those spirits alone. Leave him alone. Well, bye bye bye. Shalom.
 
 
-**[Matthew 13:44](/bible/matthew/13#v44)**  *[[40:12](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2412s)]*
+**[Matthew 13:44](/bible/matthew/13#v44)**  *[[40:18](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2418s)]*
 
 > <sup>[44](/bible/matthew/13#v44)</sup> Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field.
 
 - the kingdom of heaven is like unto treasure hid in a field: Now that's some heavy stuff right there.
 
 
-**[Proverbs 2:1-5](/bible/proverbs/2#v1)**  *[[40:12](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2412s)]*
+**[Proverbs 2:1-5](/bible/proverbs/2#v1)**  *[[40:40](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2440s)]*
 
 > <sup>[1](/bible/proverbs/2#v1)</sup> My son, if thou wilt receive my words, and hide my commandments with thee;
 >
@@ -403,7 +403,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - Then shalt thou understand the fear of the Lord: Then shall you understand the fear. When you search this Bible, the word of God, treat it like silver and gold. That's what the scripture is telling us to do.
 
 
-**[Matthew 13:44](/bible/matthew/13#v44)**  *[[41:00](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2460s)]*
+**[Matthew 13:44](/bible/matthew/13#v44)**  *[[41:33](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2493s)]*
 
 > <sup>[44](/bible/matthew/13#v44)</sup> Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field.
 
@@ -426,14 +426,14 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - and for joy thereof goeth and selleth all that he hath, and buyeth that field: So it's like you buying land. You see some real nice land over there, then you see some land over here that's not that nice. You know something he don't know: that realtor walked up and down that land many a time, but he never noticed the silver and gold that was hidden there. So now you said, no, I want to buy that. He says, well, how much you got? And you, I give you everything I got. You gonna give me everything you got for this little piece of land? 'Cause you know the silver and gold in there, which is the word of God, is worth much more value than anything on earth. So you gotta acknowledge and see that this truth is of great value.
 
 
-**[Matthew 13:45-46](/bible/matthew/13#v45)**  *[[44:23](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2663s)]*
+**[Matthew 13:45-46](/bible/matthew/13#v45)**  *[[44:29](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2669s)]*
 
 > <sup>[45](/bible/matthew/13#v45)</sup> Again, the kingdom of heaven is like unto a merchant man, seeking goodly pearls:
 >
 > <sup>[46](/bible/matthew/13#v46)</sup> Who, when he had found one pearl of great price, went and sold all that he had, and bought it.
 
 
-**[Matthew 7:6](/bible/matthew/7#v6)**  *[[44:23](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2663s)]*
+**[Matthew 7:6](/bible/matthew/7#v6)**  *[[44:54](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2694s)]*
 
 > <sup>[6](/bible/matthew/7#v6)</sup> Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them under their feet, and turn again and rend you.
 
@@ -442,7 +442,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 - lest they trample them under their feet: Meaning what? They want to fight. 'Cause some people got such evil spirits, you giving them the greatest knowledge but they don't see it as silver and gold. So now they want to fight you, they want to trample you down. So Christ said let them keep walking. Let those spirits go.
 
 
-**[Matthew 13:47-50](/bible/matthew/13#v47)**  *[[45:18](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2718s)]*
+**[Matthew 13:47-50](/bible/matthew/13#v47)**  *[[45:51](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2751s)]*
 
 > <sup>[47](/bible/matthew/13#v47)</sup> Again, the kingdom of heaven is like unto a net, that was cast into the sea, and gathered of every kind:
 
@@ -459,9 +459,9 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 > <sup>[50](/bible/matthew/13#v50)</sup> And shall cast them into the furnace of fire: there shall be wailing and gnashing of teeth.
 
 
-*[[47:25](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2845s)]* So Christ gave us parables of wisdom in terms of loving our neighbors we love ourselves, which include loving northern kingdom. He told us to count the cost when you come into this truth. He told us to treat this truth like treasure.
+*[[47:37](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2857s)]* So Christ gave us parables of wisdom in terms of loving our neighbors we love ourselves, which include loving northern kingdom. He told us to count the cost when you come into this truth. He told us to treat this truth like treasure.
 
-**[Matthew 12:42](/bible/matthew/12#v42)**  *[[47:25](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2845s)]*
+**[Matthew 12:42](/bible/matthew/12#v42)**  *[[48:12](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2892s)]*
 
 > <sup>[42](/bible/matthew/12#v42)</sup> The queen of the south shall rise up in the judgment with this generation, and shall condemn it: for she came from the uttermost parts of the earth to hear the wisdom of Solomon; and, behold, a greater than Solomon is here.
 
@@ -474,7 +474,7 @@ tags: ["IUIC in the ClassRoom", "angels", "sabbath", "salvation", "the-word"]
 
 ## In Closing
 
-*[[49:00](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2940s)]* But not the Israelites. They don't value this truth at all. Okay, they want to go out on the street and call a white man a devil, but then when it gets down to the nitty-gritty of the truth and doing the work, they got all kind of excuses. Let those spirits go. Let those men go.
+*[[49:21](https://www.youtube.com/watch?v=OVy9G-KuVDo&t=2961s)]* But not the Israelites. They don't value this truth at all. Okay, they want to go out on the street and call a white man a devil, but then when it gets down to the nitty-gritty of the truth and doing the work, they got all kind of excuses. Let those spirits go. Let those men go.
 
 ---
 

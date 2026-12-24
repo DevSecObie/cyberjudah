@@ -17,20 +17,20 @@ tags: ["IUIC in the ClassRoom", "purpose"]
 
 ## Introduction
 
-*[[10:27](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=627s)]* All praises. Sisters, how are you doing this Sabbath? All praises to the Most High. Brothers, how are y'all doing? Good. Aren't you from Atlanta? Okay, all right, I know you looking familiar there. All praise to the Most High. I thought I was in the wrong place. Where am I? All praises. Today's lesson is Israel on the islands of the sea. Israel on the island of the sea. So myself, Deacon Isaac, Deacon Malachi, Captain Joel, Captain aranel, Captain yah and Officer Yuri. You know what, I don't see Yuri in that picture. Oh, he took the picture. But Officer Yuri from Atlanta was with us out there. All praise to the Most High. We went to Papua New Guinea and followed from there to Solomon Islands. Malachi, you want to speak on a little bit?
+*[[10:56](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=656s)]* All praises. Sisters, how are you doing this Sabbath? All praises to the Most High. Brothers, how are y'all doing? Good. Aren't you from Atlanta? Okay, all right, I know you looking familiar there. All praise to the Most High. I thought I was in the wrong place. Where am I? All praises. Today's lesson is Israel on the islands of the sea. Israel on the island of the sea. So myself, Deacon Isaac, Deacon Malachi, Captain Joel, Captain aranel, Captain yah and Officer Yuri. You know what, I don't see Yuri in that picture. Oh, he took the picture. But Officer Yuri from Atlanta was with us out there. All praise to the Most High. We went to Papua New Guinea and followed from there to Solomon Islands. Malachi, you want to speak on a little bit?
 
 ## Scriptures Opened
 
-**[James 1:1](/bible/james/1#v1)**  *[[15:12](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=912s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[15:47](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=947s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
 - to the twelve tribes which are scattered abroad: So the 12 tribes are scattered abroad, and that's what most churches ignore. And it's amazing that the churches will read that and ignore that. The whole Bible's about the 12 tribes being scattered abroad, and Paul and the apostles were gathering them back together.
 
 
-*[[16:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=973s)]* Get me down in Acts 15. Just popped in my mind, 15:15. I said that's what the apostles were doing. That's what Cornelius was about.
+*[[16:09](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=969s)]* Get me down in Acts 15. Just popped in my mind, 15:15. I said that's what the apostles were doing. That's what Cornelius was about.
 
-**[Acts 15:15-16](/bible/acts/15#v15)**  *[[16:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=973s)]*
+**[Acts 15:15-16](/bible/acts/15#v15)**  *[[16:26](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=986s)]*
 
 > <sup>[15](/bible/acts/15#v15)</sup> And to this agree the words of the prophets; as it is written,
 
@@ -41,21 +41,21 @@ tags: ["IUIC in the ClassRoom", "purpose"]
 - and I will build again the ruins thereof, and I will set it up: So he'll build again the ruins of the 12 tribes and build it up, set it up. And that's what the whole Bible is about.
 
 
-**[Romans 11:26](/bible/romans/11#v26)**  *[[16:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=973s)]*
+**[Romans 11:26](/bible/romans/11#v26)**  *[[17:06](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1026s)]*
 
 > <sup>[26](/bible/romans/11#v26)</sup> And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob:
 
 - and shall turn away ungodliness from Jacob: That's the whole Bible is about.
 
 
-**[Romans 10:1](/bible/romans/10#v1)**  *[[17:16](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1036s)]*
+**[Romans 10:1](/bible/romans/10#v1)**  *[[17:23](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1043s)]*
 
 > <sup>[1](/bible/romans/10#v1)</sup> Brethren, my heart’s desire and prayer to God for Israel is, that they might be saved.
 
 - that they might be saved: You got to stress the right word. You got to stress the they. That's what it's about.
 
 
-**[Romans 9:4-5](/bible/romans/9#v4)**  *[[17:16](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1036s)]*
+**[Romans 9:4-5](/bible/romans/9#v4)**  *[[17:46](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1066s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 >
@@ -71,14 +71,14 @@ tags: ["IUIC in the ClassRoom", "purpose"]
 
 *[[18:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1093s)]* So what happened? We're going back to James 1:1 real quick. What happened? Why did James say they were scattered? Here's what Moses prophesied would happen. Deuteronomy 32:6.
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[18:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1093s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[18:59](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1139s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
 - I would make the remembrance of them to cease from among men: So the Israelites were scattered to the four corners of the earth, and their remembrance was forgotten among men. And that's what Paul was doing, bringing those Israelite Gentiles back to the covenant.
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[19:07](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1147s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[19:58](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1198s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "purpose"]
 - and teach the Gentiles: So he's calling the scattered Israelites Gentiles. He's calling the scattered Israelites Gentiles. Here's an example.
 
 
-**[Matthew 4:15](/bible/matthew/4#v15)**  *[[20:00](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1200s)]*
+**[Matthew 4:15](/bible/matthew/4#v15)**  *[[20:46](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1246s)]*
 
 > <sup>[15](/bible/matthew/4#v15)</sup> The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles;
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "purpose"]
 - Galilee of the Gentiles: Galilee of the Gentiles, cuz they were scattered amongst the Gentiles. So they're calling them Gentiles. They were calling them Gentiles.
 
 
-**[Isaiah 11:10-11](/bible/isaiah/11#v10)**  *[[20:59](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1259s)]*
+**[Isaiah 11:10-11](/bible/isaiah/11#v10)**  *[[21:14](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1274s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "purpose"]
 
 <div class="reading">
 
-Reading from A page on the word *guinea* (on the screen)  *[[25:22](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1522s)]*
+Reading from A page on the word *guinea* (on the screen)  *[[25:34](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1534s)]*
 
 > Guinea: region along the west coast of Africa, presumably from an African word, perhaps
 >
@@ -148,11 +148,11 @@ Reading from A page on the word *guinea* (on the screen)  *[[25:22](https://www.
 </div>
 
 
-*[[26:20](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1580s)]* So you got Polynesian islands, you got Micronesian, which was smaller, and then you got Melanesia. And Melan-, y'all know, comes from the word melanated, or melanin. Those are the brown, black people over there, that section right there. You got New Guinea to the left. That's where we at. We went to New Guinea, and from New Guinea we flew over to Solomon Island. We haven't hit the rest of those islands yet. Now Captain Joel was, we was running out of money out there. Y'all don't know, it was expensive out there. Y'all be thinking it's cheap, and them flights ain't cheap. So Yosua was mad: how much money you spending out? This most expensive trip. So that's why we always ask y'all to donate, donate, donate. You can't get over there on Captain Joel's good looks over there. You got to, you know.
+*[[26:47](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1607s)]* So you got Polynesian islands, you got Micronesian, which was smaller, and then you got Melanesia. And Melan-, y'all know, comes from the word melanated, or melanin. Those are the brown, black people over there, that section right there. You got New Guinea to the left. That's where we at. We went to New Guinea, and from New Guinea we flew over to Solomon Island. We haven't hit the rest of those islands yet. Now Captain Joel was, we was running out of money out there. Y'all don't know, it was expensive out there. Y'all be thinking it's cheap, and them flights ain't cheap. So Yosua was mad: how much money you spending out? This most expensive trip. So that's why we always ask y'all to donate, donate, donate. You can't get over there on Captain Joel's good looks over there. You got to, you know.
 
 <div class="reading">
 
-Reading from A dictionary entry for *frizzy* (on the screen)  *[[27:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1633s)]*
+Reading from A dictionary entry for *frizzy* (on the screen)  *[[27:49](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1669s)]*
 
 > Frizzy: of hair, very curly and not smooth or shiny. My hair goes all frizzy if it gets rained on.
 
@@ -165,11 +165,11 @@ Reading from A dictionary entry for *frizzy* (on the screen)  *[[27:13](https://
 </div>
 
 
-*[[28:12](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1692s)]* Shout out to Captain Yia, Captain Joel. They did an excellent job, and your Obie helped put the trip together and got this information. All praise to the Most High for them.
+*[[28:50](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1730s)]* Shout out to Captain Yia, Captain Joel. They did an excellent job, and your Obie helped put the trip together and got this information. All praise to the Most High for them.
 
 <div class="reading">
 
-Reading from *The Papua New Guinea Experience* (the book)  *[[28:12](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1692s)]*
+Reading from *The Papua New Guinea Experience* (the book)  *[[29:02](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1742s)]*
 
 > Papua New Guinea is the eastern half of a large island just north of Australia and south of the Equator. It is a tropical land, more than 92,000 square miles, with mighty rivers, rainforests, steaming jungles and mountains rising 14,000 ft into the blue mist. There are no railroads and only a few rough highways. The main island was first sighted in 1526 by a Portuguese navigator and was given the name Papua, a Malay term for woolly-headed, which is an apt description of the people.
 
@@ -190,7 +190,7 @@ Reading from *The Papua New Guinea Experience* (the book)  *[[28:12](https://www
 
 <div class="reading">
 
-Reading from *Light and Truth* (the book)  *[[31:44](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1904s)]*
+Reading from *Light and Truth* (the book)  *[[32:03](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1923s)]*
 
 > Our common enemies in America call frizzle or curly hair on the head of an African wool.
 
@@ -201,7 +201,7 @@ Reading from *Light and Truth* (the book)  *[[31:44](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from A book on Guinea (on the screen)  *[[32:55](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1975s)]*
+Reading from A book on Guinea (on the screen)  *[[32:03](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1923s)]*
 
 
 
@@ -248,7 +248,7 @@ Reading from A book on Guinea (on the screen)  *[[32:55](https://www.youtube.com
 
 <div class="reading">
 
-Reading from *The Nautical Magazine and Naval Chronicle for 1870*  *[[35:03](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2103s)]*
+Reading from *The Nautical Magazine and Naval Chronicle for 1870*  *[[32:49](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=1969s)]*
 
 > Deportation of South Sea natives. Commodore Lambert had been directed to use the utmost vigilance in checking the slave trade character of the operations in the South Sea Islands
 
@@ -265,7 +265,7 @@ Reading from *The Nautical Magazine and Naval Chronicle for 1870*  *[[35:03](htt
 
 <div class="reading">
 
-Reading from The Daily Mail article on the kanaka workers  *[[37:38](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2258s)]*
+Reading from The Daily Mail article on the kanaka workers  *[[38:14](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2294s)]*
 
 > Kidnapped, ripped from the arms of their loved ones and forced into backbreaking labor: the brutal reality of life as a kanaka worker
 
@@ -312,7 +312,7 @@ Reading from The Daily Mail article on the kanaka workers  *[[37:38](https://www
 
 <div class="reading">
 
-Reading from The Wikipedia page *Kanaka (Pacific Island worker)*  *[[45:08](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2708s)]*
+Reading from The Wikipedia page *Kanaka (Pacific Island worker)*  *[[45:21](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2721s)]*
 
 > Kanaka, Pacific Island worker. Kanakas were workers, a mix of voluntary and involuntary, from various Pacific Islands
 
@@ -345,11 +345,11 @@ Reading from The Wikipedia page *Kanaka (Pacific Island worker)*  *[[45:08](http
 </div>
 
 
-*[[48:03](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2883s)]* It's a picture that they had a celebration. So that's them there.
+*[[48:27](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2907s)]* It's a picture that they had a celebration. So that's them there.
 
 <div class="reading">
 
-Reading from A dictionary entry for *kanaka* (on the screen)  *[[48:03](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2883s)]*
+Reading from A dictionary entry for *kanaka* (on the screen)  *[[48:37](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2917s)]*
 
 > Kanaka, plural noun kanakas: a native of Hawaii. Historical: a Pacific Islander employed as an indentured laborer
 
@@ -364,7 +364,7 @@ Reading from A dictionary entry for *kanaka* (on the screen)  *[[48:03](https://
 
 <div class="reading">
 
-Reading from *A Zulu-English Dictionary* by Alfred T. Bryant  *[[48:53](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2933s)]*
+Reading from *A Zulu-English Dictionary* by Alfred T. Bryant  *[[49:29](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=2969s)]*
 
 > The history of the Zulu people is the history of the whole Bantu race, and the history of the Bantu race is the history of half the African continent.
 
@@ -433,17 +433,17 @@ Reading from *A Zulu-English Dictionary* by Alfred T. Bryant  *[[48:53](https://
 </div>
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[55:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3313s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[55:56](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3356s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 
-**[Deuteronomy 28:25](/bible/deuteronomy/28#v25)**  *[[55:13](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3313s)]*
+**[Deuteronomy 28:25](/bible/deuteronomy/28#v25)**  *[[56:15](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3375s)]*
 
 > <sup>[25](/bible/deuteronomy/28#v25)</sup> The Lord shall cause thee to be smitten before thine enemies: thou shalt go out one way against them, and flee seven ways before them: and shalt be removed into all the kingdoms of the earth.
 
 
-**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[56:15](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3375s)]*
+**[Deuteronomy 28:32-33](/bible/deuteronomy/28#v32)**  *[[56:34](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3394s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -454,14 +454,14 @@ Reading from *A Zulu-English Dictionary* by Alfred T. Bryant  *[[48:53](https://
 - The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up: While we were in Papua New Guinea, we saw the military there. We saw Australian military there, British and German, and they were mining. And I think either Captain Joel or Captain Y asked them, you know, what was going on, and it said they were digging for the bones of the soldiers from World War II. So you know they were digging like 20 feet underground. Who buries people 20 feet below? So they're digging for gold and diamonds and oil. That's what they're doing.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[57:05](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3425s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[57:45](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3465s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - And thou shalt become an astonishment, a proverb, and a byword, among all nations: So now we know one of the words is kanakas, or blackbirding. These names that Esau puts on our people.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[57:59](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3479s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[58:02](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3482s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -470,11 +470,11 @@ Reading from *A Zulu-English Dictionary* by Alfred T. Bryant  *[[48:53](https://
 - even wood and stone: Even wood and stone. Christianity is a big one out there.
 
 
-*[[58:00](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3480s)]* Now you can see, from Europe they made stops. You see, they took slaves even from South America. You see the stop there, it says Rio de Janeiro. Then they went to Cape Town, and then they went over there, those islands there, Sydney, Australia, over there, and brought slaves there. If you take a look, Papua New Guinea is the red, top left over there. Right there, that's Papua New Guinea. And you can see the arrow goes down to Queensland. And notice those other islands all around. You got Solomon Islands. You see they took all of them. See the arrow going to Australia there. All these people they took to Australia, and they got this funky look in Australia, those people over there. Okay. And you see all the arrows, and this is the history of the slave, look, blackbirding. See what they call it, blackbirding. Forced labor trafficking routes in the Pacific. We really don't even go into this history right here at all, but it is a history. And notice that some of the arrows go to Peru and Guatemala, southern Mexico, Hawaii at the top. See arrows pointing there, where they took slaves there too. So when God says the seed of Israel is scattered, he means exactly what he says. We just got to absorb it and start to understand it. Some camps think only Israelites is in America. What the hell wrong with you?
+*[[58:39](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3519s)]* Now you can see, from Europe they made stops. You see, they took slaves even from South America. You see the stop there, it says Rio de Janeiro. Then they went to Cape Town, and then they went over there, those islands there, Sydney, Australia, over there, and brought slaves there. If you take a look, Papua New Guinea is the red, top left over there. Right there, that's Papua New Guinea. And you can see the arrow goes down to Queensland. And notice those other islands all around. You got Solomon Islands. You see they took all of them. See the arrow going to Australia there. All these people they took to Australia, and they got this funky look in Australia, those people over there. Okay. And you see all the arrows, and this is the history of the slave, look, blackbirding. See what they call it, blackbirding. Forced labor trafficking routes in the Pacific. We really don't even go into this history right here at all, but it is a history. And notice that some of the arrows go to Peru and Guatemala, southern Mexico, Hawaii at the top. See arrows pointing there, where they took slaves there too. So when God says the seed of Israel is scattered, he means exactly what he says. We just got to absorb it and start to understand it. Some camps think only Israelites is in America. What the hell wrong with you?
 
 <div class="reading">
 
-Reading from *Australasia, the Oceanic Region* by William Brackley Wildey  *[[59:52](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3592s)]*
+Reading from *Australasia, the Oceanic Region* by William Brackley Wildey  *[[1:00:40](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3640s)]*
 
 > and rise and fall from 8 feet to 12. Varieties of race exist in this great island. The black Papuan inhabits the south coast of New Guinea, apparently from Cape
 >
@@ -501,7 +501,7 @@ Reading from *Australasia, the Oceanic Region* by William Brackley Wildey  *[[59
 
 <div class="reading">
 
-Reading from *Uncovering Pacific Pasts: Histories of Archaeology in Oceania*  *[[1:03:31](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3811s)]*
+Reading from *Uncovering Pacific Pasts: Histories of Archaeology in Oceania*  *[[1:03:49](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=3829s)]*
 
 > The term Melanesia is absent from Turner's discussion of oceanic ethnology, using Polynesia to cover all of the Pacific Islands, as was the tendency for British scholars until the turn of the 20th century (Douglas 2011, 17).
 
@@ -516,7 +516,7 @@ Reading from *Uncovering Pacific Pasts: Histories of Archaeology in Oceania*  *[
 
 <div class="reading">
 
-Reading from The *Daily Post* (Vanuatu) article on the name New Hebrides (his snapshots)  *[[1:07:54](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=4074s)]*
+Reading from The *Daily Post* (Vanuatu) article on the name New Hebrides (his snapshots)  *[[1:08:25](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=4105s)]*
 
 > Who gave our former name the New Hebrides, and where did the name originate from? Please allow me some space in your paper to share some historical information about the above heading, after Mr Johnny Koanapo, MP
 >
@@ -584,7 +584,7 @@ Reading from The article *Black Power in Papua New Guinea*  *[[1:14:49](https://
 
 <div class="reading">
 
-Reading from *To Die for the People* by Huey P. Newton  *[[1:22:02](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=4922s)]*
+Reading from *To Die for the People* by Huey P. Newton  *[[1:22:16](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=4936s)]*
 
 > The main purpose of the vanguard group should be to raise the consciousness of the masses through educational programs and other activities. The sleeping masses must be bombarded with the correct approach to struggle, and the party must use all means available to get this information across to the masses.
 
@@ -613,9 +613,9 @@ Reading from *To Die for the People* by Huey P. Newton  *[[1:22:02](https://www.
 </div>
 
 
-*[[1:23:45](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=5025s)]* Give me Ezekiel 37. Talk about this, and let's start at verse 1. I'm just going to glide through it. I'm not going to be in it too long.
+*[[1:24:34](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=5074s)]* Give me Ezekiel 37. Talk about this, and let's start at verse 1. I'm just going to glide through it. I'm not going to be in it too long.
 
-**[Ezekiel 37:1-11](/bible/ezekiel/37#v1)**  *[[1:24:44](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=5084s)]*
+**[Ezekiel 37:1-11](/bible/ezekiel/37#v1)**  *[[1:24:52](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=5092s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 
@@ -714,35 +714,35 @@ Reading from *To Die for the People* by Huey P. Newton  *[[1:22:02](https://www.
 
 *[[1:35:39](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=5739s)]* All right, now y'all see here. That's Papua New Guinea. So this is, we were teaching there. This was, I believe, a day two, or day, I forgot. Yeah, day two, I believe it is. If y'all notice this, after a while people started, they sat down, and they really, they started taking notes. They never heard this before. They took notes.
 
-*[[1:36:43](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=5803s)]* Oh, we wanted to go to the other parts of the island, and people said no, we want to hear us again tomorrow.
+*[[1:36:39](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=5799s)]* Oh, we wanted to go to the other parts of the island, and people said no, we want to hear us again tomorrow.
 
-*[[1:41:16](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6076s)]* Hey, can y'all put those pictures back up? Let's look at those pictures that we had. So people sat down and listen and learn. And the crowds was getting, like, they was getting bigger, bigger, you know. So what happened, after we left Papua New Guinea, we were going to Solomon Island, and the flight was set for Sunday morning. The flights for Sunday were cancelled. And Captain Joel, you said there were only two flights, Sundays and Thursday?
+*[[1:41:34](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6094s)]* Hey, can y'all put those pictures back up? Let's look at those pictures that we had. So people sat down and listen and learn. And the crowds was getting, like, they was getting bigger, bigger, you know. So what happened, after we left Papua New Guinea, we were going to Solomon Island, and the flight was set for Sunday morning. The flights for Sunday were cancelled. And Captain Joel, you said there were only two flights, Sundays and Thursday?
 
-*[[1:43:29](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6209s)]* Put the church up. So this was the church. You see, they got the star right there. So the man there, we call him Little Red Beard. So Deacon Malachi and Captain Joel, I told him, said, listen, we don't want to be, when we get there, we just want to teach. We don't want to be involved in the singing and dancing stuff. They said okay. Soon as we get there, what did they do? Sing and dance. So we had to march in behind the, you see the girls with the tambourines, and oh man. And they gave us these flowers there. Some flowers mean a welcome. So that's Deacon Isaac. He was there. I'm on the other side, and we had to march into the music. So that's the pastor, Little Red Beard we call him. I forgot his name now. So these were the elders back here. These were the church elders. So this was the crowd here. These are all the people. So these were the flyers. Captain Joel, them, the men gave out the flyers to everybody there. There was a lot of people there, believe it or not. There was a lot there. So like Cap said, it were like four churches, four or five churches there combined. So they were reading along. Oh, these sisters here, they were on a plane with us. They from a place called Bougainville, and everybody in Bougainville is like cold black. They made me and Deac look light-skinned. I mean, all of them, they all dark, dark. But they was very receptive to the truth, and they invited us to come to their island.
+*[[1:43:34](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6214s)]* Put the church up. So this was the church. You see, they got the star right there. So the man there, we call him Little Red Beard. So Deacon Malachi and Captain Joel, I told him, said, listen, we don't want to be, when we get there, we just want to teach. We don't want to be involved in the singing and dancing stuff. They said okay. Soon as we get there, what did they do? Sing and dance. So we had to march in behind the, you see the girls with the tambourines, and oh man. And they gave us these flowers there. Some flowers mean a welcome. So that's Deacon Isaac. He was there. I'm on the other side, and we had to march into the music. So that's the pastor, Little Red Beard we call him. I forgot his name now. So these were the elders back here. These were the church elders. So this was the crowd here. These are all the people. So these were the flyers. Captain Joel, them, the men gave out the flyers to everybody there. There was a lot of people there, believe it or not. There was a lot there. So like Cap said, it were like four churches, four or five churches there combined. So they were reading along. Oh, these sisters here, they were on a plane with us. They from a place called Bougainville, and everybody in Bougainville is like cold black. They made me and Deac look light-skinned. I mean, all of them, they all dark, dark. But they was very receptive to the truth, and they invited us to come to their island.
 
-*[[1:46:04](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6364s)]* So this, they allowed us to teach. And how long we taught for, Captain Joel?
+*[[1:46:16](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6376s)]* So this, they allowed us to teach. And how long we taught for, Captain Joel?
 
-*[[1:48:53](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6533s)]* So put the star back up that we showed. When we covered that, the star, because they were saying it was a Star of David, and they have an affinity with Amalek. So when we went over the scriptures with that, give me that in Amos 5:26. So a lot of people in the church were happy, but the pastor, some of the leaders there, were not happy.
+*[[1:49:38](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6578s)]* So put the star back up that we showed. When we covered that, the star, because they were saying it was a Star of David, and they have an affinity with Amalek. So when we went over the scriptures with that, give me that in Amos 5:26. So a lot of people in the church were happy, but the pastor, some of the leaders there, were not happy.
 
-**[Amos 5:26-27](/bible/amos/5#v26)**  *[[1:50:08](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6608s)]*
+**[Amos 5:26-27](/bible/amos/5#v26)**  *[[1:50:16](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6616s)]*
 
 > <sup>[26](/bible/amos/5#v26)</sup> But ye have borne the tabernacle of your Moloch and Chiun your images, the star of your god, which ye made to yourselves.
 >
 > <sup>[27](/bible/amos/5#v27)</sup> Therefore will I cause you to go into captivity beyond Damascus, saith the Lord, whose name is The God of hosts.
 
 
-**[Acts 7:43](/bible/acts/7#v43)**  *[[1:50:08](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6608s)]*
+**[Acts 7:43](/bible/acts/7#v43)**  *[[1:50:44](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6644s)]*
 
 > <sup>[43](/bible/acts/7#v43)</sup> Yea, ye took up the tabernacle of Moloch, and the star of your god Remphan, figures which ye made to worship them: and I will carry you away beyond Babylon.
 
 - and I will carry you away beyond Babylon: So when we were going through those scriptures, the pastors was tight. And some of them pastors didn't even have their Bibles open, and I said, open your Bibles and read along with us. They was tight. One pastor couldn't find the scriptures, and Captain Yah went to help him find. He reached over, he said, let me help you get the scripture, and a dude karate chop Yah. He was, the hell is this?
 
 
-*[[1:51:12](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6672s)]* **In The News: The man in the Instagram clip about the Star of David: "the Star of David is a hexagram and the hexagrams always represented in the ancient world the planet Saturn"** — Give me that Instagram clip about the Star of David.
+*[[1:51:21](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6681s)]* **In The News: The man in the Instagram clip about the Star of David: "the Star of David is a hexagram and the hexagrams always represented in the ancient world the planet Saturn"** — Give me that Instagram clip about the Star of David.
 
-*[[1:52:14](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6734s)]* Give me Isaiah chapter 8, because so the pastor, one of the pastor, Little Red, he didn't want to shake our hand. He didn't want to speak. He was so mad, cuz they thought we was just going to go and teach about where Israel, but when we got into it, we were showing that we're Israel and those white people are not. So he was furious over that. He said he had an agreement with the Israelis.
+*[[1:52:43](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6763s)]* Give me Isaiah chapter 8, because so the pastor, one of the pastor, Little Red, he didn't want to shake our hand. He didn't want to speak. He was so mad, cuz they thought we was just going to go and teach about where Israel, but when we got into it, we were showing that we're Israel and those white people are not. So he was furious over that. He said he had an agreement with the Israelis.
 
-**[Isaiah 8:8-10](/bible/isaiah/8#v8)**  *[[1:53:03](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6783s)]*
+**[Isaiah 8:8-10](/bible/isaiah/8#v8)**  *[[1:53:11](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6791s)]*
 
 > <sup>[8](/bible/isaiah/8#v8)</sup> And he shall pass through Judah; he shall overflow and go over, he shall reach even to the neck; and the stretching out of his wings shall fill the breadth of thy land, O Immanuel.
 
@@ -775,9 +775,9 @@ Reading from *To Die for the People* by Huey P. Newton  *[[1:22:02](https://www.
 - for God is with us: For God is with us. All of us, men and women, we got to understand that. Y'all know God is with us, right? We got to believe that. That's what Emmanuel means. God is with us.
 
 
-*[[1:55:44](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6944s)]* Give me Revelation 2:9, please. You know what I want. Oh, and they were shocked with Revelation 2:9. Scriptures we take for granted was like a shock and awe to these islands.
+*[[1:56:22](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6982s)]* Give me Revelation 2:9, please. You know what I want. Oh, and they were shocked with Revelation 2:9. Scriptures we take for granted was like a shock and awe to these islands.
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:56:26](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6986s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:56:36](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=6996s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -799,9 +799,9 @@ Reading from *To Die for the People* by Huey P. Newton  *[[1:22:02](https://www.
 - and to know that I have loved thee: You see that part right there? And to know that I have loved thee. Why is that so important, that last sentence? Because currently, right now, it seems like God don't love our people. So Christ said, I'm going to prove to the world that I have always loved you. I'm going to make these people come bow and worship before your feet. Everybody understand that thing? So we got to stress these certain points in the scriptures that we just read on.
 
 
-*[[1:58:43](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7123s)]* Give me Ezekiel 7:20. I know Amalek thought I was going to ignore them today, but I'm not ignoring the devil.
+*[[1:58:54](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7134s)]* Give me Ezekiel 7:20. I know Amalek thought I was going to ignore them today, but I'm not ignoring the devil.
 
-**[Ezekiel 7:20-24](/bible/ezekiel/7#v20)**  *[[1:58:43](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7123s)]*
+**[Ezekiel 7:20-24](/bible/ezekiel/7#v20)**  *[[1:59:03](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7143s)]*
 
 > <sup>[20](/bible/ezekiel/7#v20)</sup> As for the beauty of his ornament, he set it in majesty: but they made the images of their abominations and of their detestable things therein: therefore have I set it far from them.
 
@@ -842,11 +842,11 @@ Reading from *To Die for the People* by Huey P. Newton  *[[1:22:02](https://www.
 - Wherefore I will bring the worst of the heathen: What is God calling a white man? The worst of the heathen.
 
 
-*[[2:02:51](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7371s)]* So when this white man, what he does, once he conquers, he sends his missionaries out worldwide to brainwash and indoctrinate our people. He did it in Papua New Guinea. He did it in Solomon Islands. This what he did, the same thing. And you know they was raping them little boys too. That's what they do. That's what they do. Look, a little white woman right there. Miss Laura, we gonna say goodbye to Miss Laura soon. Bye, Miss Laura. Look at this. These white women, you can't tell, they starving these kids. That's voluntary. Yeah, that's voluntary starvation. Don't give them no food as a punishment for not accepting white Jesus. You don't want to accept our religion? Starve them. Y'all be thinking this white woman is so innocent. Keep on thinking that. This is more modern. They still do the same thing today. So next week starting, I believe it's September 6, I know it's September, first week of September, the Pope is making a visit to Papua New Guinea and Solomon Islands. He's going to be out there for 11 days. And the people were, some, they were excited at first, and so we had to break it down: the Pope is the devil the Bible speaks of.
+*[[2:02:59](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7379s)]* So when this white man, what he does, once he conquers, he sends his missionaries out worldwide to brainwash and indoctrinate our people. He did it in Papua New Guinea. He did it in Solomon Islands. This what he did, the same thing. And you know they was raping them little boys too. That's what they do. That's what they do. Look, a little white woman right there. Miss Laura, we gonna say goodbye to Miss Laura soon. Bye, Miss Laura. Look at this. These white women, you can't tell, they starving these kids. That's voluntary. Yeah, that's voluntary starvation. Don't give them no food as a punishment for not accepting white Jesus. You don't want to accept our religion? Starve them. Y'all be thinking this white woman is so innocent. Keep on thinking that. This is more modern. They still do the same thing today. So next week starting, I believe it's September 6, I know it's September, first week of September, the Pope is making a visit to Papua New Guinea and Solomon Islands. He's going to be out there for 11 days. And the people were, some, they were excited at first, and so we had to break it down: the Pope is the devil the Bible speaks of.
 
 <div class="reading">
 
-Reading from A page on where the term *Pope* comes from (on the screen)  *[[2:04:31](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7471s)]*
+Reading from A page on where the term *Pope* comes from (on the screen)  *[[2:04:48](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7488s)]*
 
 > Where did the term Pope come from? Etymology. The word Pope is derived ultimately from the Greek papas, originally an affectionate term meaning father, later referring to a bishop or patriarch
 
@@ -855,7 +855,7 @@ Reading from A page on where the term *Pope* comes from (on the screen)  *[[2:04
 </div>
 
 
-**[Matthew 23:8-9](/bible/matthew/23#v8)**  *[[2:04:31](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7471s)]*
+**[Matthew 23:8-9](/bible/matthew/23#v8)**  *[[2:06:04](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7564s)]*
 
 > <sup>[8](/bible/matthew/23#v8)</sup> But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren.
 >
@@ -874,7 +874,7 @@ Reading from A page on where the term *Pope* comes from (on the screen)  *[[2:04
 
 <div class="reading">
 
-Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7592s)]*
+Reading from The Catholic article on Pope Francis's trip  *[[2:06:48](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7608s)]*
 
 > 20,000 miles over the sea: here's where Pope Francis is headed in Southeast Asia and Oceania. Pope Francis will embark on an 11-day trip on September 2nd that will bring him to Indonesia, Papua New Guinea, Timor-Leste, East Timor, and Singapore.
 
@@ -883,11 +883,11 @@ Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://ww
 </div>
 
 
-*[[2:06:32](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7592s)]* Give me them images of that demon. Put it on the screen. I want y'all to notice something. Y'all see he's sitting between two angels, right? Or fake angels. See that? I was reading up on this. They said his throne represents the Ark of the Covenant, where the angels was on either side and the light came down, the spirit of God was in a center. That's what all this represents.
+*[[2:07:27](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7647s)]* Give me them images of that demon. Put it on the screen. I want y'all to notice something. Y'all see he's sitting between two angels, right? Or fake angels. See that? I was reading up on this. They said his throne represents the Ark of the Covenant, where the angels was on either side and the light came down, the spirit of God was in a center. That's what all this represents.
 
-*[[2:08:33](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7713s)]* Go to Daniel 8:23. So just like Antiochus Epiphanes had certain understanding on how to destroy Israel, you're going to have leaders in these last days, false prophets, false leaders, that going about to rise up, coming very soon.
+*[[2:09:04](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7744s)]* Go to Daniel 8:23. So just like Antiochus Epiphanes had certain understanding on how to destroy Israel, you're going to have leaders in these last days, false prophets, false leaders, that going about to rise up, coming very soon.
 
-**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[2:09:22](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7762s)]*
+**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[2:09:35](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7775s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -918,12 +918,12 @@ Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://ww
 
 *[[2:11:56](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7916s)]* **In The News: Deacon Isaac, in the video from the islands: "Many of you have the image of white Jesus on the cross in your house right now. God says you must burn it with fire. Get rid of it."** — Give me that next video, with Deacon Isaac casting his silver and gold idols. Now what y'all didn't see was the next part. A Catholic dude got up, wanted to fight Deacon Isaac. He was furious. Y'all wait till, we going to do it, he going to edit that thing. Y'all going to see.
 
-**[Isaiah 31:7](/bible/isaiah/31#v7)**  *[[2:11:56](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7916s)]*
+**[Isaiah 31:7](/bible/isaiah/31#v7)**  *[[2:12:45](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=7965s)]*
 
 > <sup>[7](/bible/isaiah/31#v7)</sup> For in that day every man shall cast away his idols of silver, and his idols of gold, which your own hands have made unto you for a sin.
 
 
-**[Matthew 13:24-30](/bible/matthew/13#v24)**  *[[2:14:46](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8086s)]*
+**[Matthew 13:24-30](/bible/matthew/13#v24)**  *[[2:15:11](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8111s)]*
 
 > <sup>[24](/bible/matthew/13#v24)</sup> Another parable put he forth unto them, saying, The kingdom of heaven is likened unto a man which sowed good seed in his field:
 
@@ -968,7 +968,7 @@ Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://ww
 - but gather the wheat into my barn: But gather the Israelites into my barn. His barn is the kingdom. His barn is the kingdom. Hey, jump over real quick. Where's the part where he explains it? It's in here somewhere, where they said what does that mean. 37, 38.
 
 
-**[Matthew 13:37-39](/bible/matthew/13#v37)**  *[[2:17:16](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8236s)]*
+**[Matthew 13:37-39](/bible/matthew/13#v37)**  *[[2:18:05](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8285s)]*
 
 > <sup>[37](/bible/matthew/13#v37)</sup> He answered and said unto them, He that soweth the good seed is the Son of man;
 
@@ -987,9 +987,9 @@ Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://ww
 - and the reapers are the angels: So he said, let the angels separate them. You guys going to make a mistake. You run around: who's your daddy? Uh, I don't know. Then you're not an Israelite, get out of here. Who's your daddy? I think my dad was Chinese. Get out of here, not an Israelite. How you know he's 100? Y'all, these women here, do y'all know women lie about the fathers of kids? Y'all don't see them videos where they just, a lot of them lie, lie, lie? And you meet a brother, his mama lied to him all his life, and then you say you're not Israel, you got to go. And you make a big mistake.
 
 
-*[[2:19:50](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8390s)]* That kills two things. One, it kills the genetic doctrine, genetics, your E1b1. That destroys that. Oh, that was in Solomon Island, they told, we got to check our DNA. We said no, your DNA is the Bible. And to that also points out what Paul said about endless genealogies, right? You don't know who's who or whatever. Get that in 1 Timothy 1:4. That's what Paul warned us about, cuz a lot of our people don't know their fathers. And guess what? A lot of our people been lied to about their fathers by lying black women.
+*[[2:19:59](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8399s)]* That kills two things. One, it kills the genetic doctrine, genetics, your E1b1. That destroys that. Oh, that was in Solomon Island, they told, we got to check our DNA. We said no, your DNA is the Bible. And to that also points out what Paul said about endless genealogies, right? You don't know who's who or whatever. Get that in 1 Timothy 1:4. That's what Paul warned us about, cuz a lot of our people don't know their fathers. And guess what? A lot of our people been lied to about their fathers by lying black women.
 
-**[1 Timothy 1:4](/bible/1-timothy/1#v4)**  *[[2:20:37](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8437s)]*
+**[1 Timothy 1:4](/bible/1-timothy/1#v4)**  *[[2:20:40](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8440s)]*
 
 > <sup>[4](/bible/1-timothy/1#v4)</sup> Neither give heed to fables and endless genealogies, which minister questions, rather than godly edifying which is in faith: so do.
 
@@ -1000,23 +1000,23 @@ Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://ww
 - rather than godly edifying which is in faith: Rather than godly edifying. So godly edification is us just teaching. That's what Christ said: my sheep hear my voice, strangers they will not follow. So for example, we're teaching about, remember Christ said in Matthew 11:6.
 
 
-**[Matthew 11:6](/bible/matthew/11#v6)**  *[[2:21:22](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8482s)]*
+**[Matthew 11:6](/bible/matthew/11#v6)**  *[[2:21:26](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8486s)]*
 
 > <sup>[6](/bible/matthew/11#v6)</sup> And blessed is he, whosoever shall not be offended in me.
 
 - And blessed is he, whosoever shall not be offended in me: So when we teach in the Bible and they're believing, when we get to certain things that it is offensive to these people, like when we get on Esau, and they go, that's an offense to me, they're going to leave. Their judgment sealed in. We getting on Moab, cuz you got some of our people out there with them eyes. There's a lot of mixing out there. Don't worry about it. Just teach. When they, if they get offended, let them go. This ain't for them. Okay.
 
 
-**[John 7:24](/bible/john/7#v24)**  *[[2:26:44](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8804s)]*
+**[John 7:24](/bible/john/7#v24)**  *[[2:26:58](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8818s)]*
 
 > <sup>[24](/bible/john/7#v24)</sup> Judge not according to the appearance, but judge righteous judgment.
 
 - Judge not according to the appearance, but judge righteous judgment: There you go. Don't judge according to appearance. Judge righteous judgment. Just teach. That's what Christ was saying. Just teach the people. That's it. All praises.
 
 
-*[[2:26:44](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8804s)]* Give me Job 24, as we about to close out. Job 24:1.
+*[[2:27:09](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8829s)]* Give me Job 24, as we about to close out. Job 24:1.
 
-**[Job 24:1-16](/bible/job/24#v1)**  *[[2:26:44](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8804s)]*
+**[Job 24:1-16](/bible/job/24#v1)**  *[[2:27:29](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=8849s)]*
 
 > <sup>[1](/bible/job/24#v1)</sup> Why, seeing times are not hidden from the Almighty, do they that know him not see his days?
 
@@ -1155,7 +1155,7 @@ Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://ww
 
 *[[2:43:23](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=9803s)]* **In The News: The Al Jazeera report on the West Bank: "Rights groups and villagers say that Israeli soldiers often assist settlers' action."** — See that?
 
-**[Job 24:16-17](/bible/job/24#v16)**  *[[2:46:32](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=9992s)]*
+**[Job 24:16-17](/bible/job/24#v16)**  *[[2:46:42](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10002s)]*
 
 > <sup>[16](/bible/job/24#v16)</sup> In the dark they dig through houses, which they had marked for themselves in the daytime: they know not the light.
 
@@ -1172,7 +1172,7 @@ Reading from The Catholic article on Pope Francis's trip  *[[2:06:32](https://ww
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 23-24 (as he called them)  *[[2:47:26](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10046s)]*
+Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 23-24 (as he called them)  *[[2:47:29](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10049s)]*
 
 > There is not one favorable or positive statement in the Bible in relation to Esau-Edom.
 
@@ -1205,7 +1205,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 23-24 (as he called 
 </div>
 
 
-**[Job 24:16-20](/bible/job/24#v16)**  *[[2:49:11](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10151s)]*
+**[Job 24:16-20](/bible/job/24#v16)**  *[[2:50:02](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10202s)]*
 
 > <sup>[16](/bible/job/24#v16)</sup> In the dark they dig through houses, which they had marked for themselves in the daytime: they know not the light.
 >
@@ -1224,9 +1224,9 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 23-24 (as he called 
 - he shall be no more remembered: He will not be remembered in earth no more.
 
 
-*[[2:50:29](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10229s)]* Real quick, real quick. Let me see something. Give me Isaiah 41:1. Almost done.
+*[[2:50:56](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10256s)]* Real quick, real quick. Let me see something. Give me Isaiah 41:1. Almost done.
 
-**[Isaiah 41:1](/bible/isaiah/41#v1)**  *[[2:50:29](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10229s)]*
+**[Isaiah 41:1](/bible/isaiah/41#v1)**  *[[2:51:09](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10269s)]*
 
 > <sup>[1](/bible/isaiah/41#v1)</sup> Keep silence before me, O islands; and let the people renew their strength: let them come near; then let them speak: let us come near together to judgment.
 
@@ -1237,9 +1237,9 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 23-24 (as he called 
 - let us come near together to judgment: Meaning God's judgment.
 
 
-*[[2:51:23](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10283s)]* Go to chapter 42 and verse 6. I'm just jumping now, just get to some key points.
+*[[2:51:53](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10313s)]* Go to chapter 42 and verse 6. I'm just jumping now, just get to some key points.
 
-**[Isaiah 42:6-16](/bible/isaiah/42#v6)**  *[[2:51:23](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10283s)]*
+**[Isaiah 42:6-16](/bible/isaiah/42#v6)**  *[[2:52:02](https://www.youtube.com/watch?v=wSs_GhzBz7s&t=10322s)]*
 
 > <sup>[6](/bible/isaiah/42#v6)</sup> I the Lord have called thee in righteousness, and will hold thine hand, and will keep thee, and give thee for a covenant of the people, for a light of the Gentiles;
 

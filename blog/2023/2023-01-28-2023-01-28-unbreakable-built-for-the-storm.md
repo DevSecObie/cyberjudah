@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 
 ## Introduction
 
-*[[11:59](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=719s)]* Give it up for the Most High God. We here, y'all, we here. Thanking the Father for another Sabbath day. I'm gonna tell y'all something: we made it. Whatever happened during the week, it's over. It's time to reset, restart. Let's do it right and get it right. Today's topic is Unbreakable: Built For The Storm.
+*[[12:52](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=772s)]* Give it up for the Most High God. We here, y'all, we here. Thanking the Father for another Sabbath day. I'm gonna tell y'all something: we made it. Whatever happened during the week, it's over. It's time to reset, restart. Let's do it right and get it right. Today's topic is Unbreakable: Built For The Storm.
 
 ## Scriptures Opened
 
-*[[14:25](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=865s)]* So in reality the day you decided to do what God said to do, you signed up for the fight and everything that comes along with it. You're gonna have to take it on the cheek, on the top of the head, on the forehead and on the back, in the knees; wherever it hits you, you're gonna have to take it. Okay, but we got to be built for this battle, built for this storm, because guess what, ain't no turning back now.
+*[[14:28](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=868s)]* So in reality the day you decided to do what God said to do, you signed up for the fight and everything that comes along with it. You're gonna have to take it on the cheek, on the top of the head, on the forehead and on the back, in the knees; wherever it hits you, you're gonna have to take it. Okay, but we got to be built for this battle, built for this storm, because guess what, ain't no turning back now.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[14:25](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=865s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[16:10](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=970s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - and comfort of the scriptures might have hope: These things give us comfort. This is what builds us up to, you know what, I've seen how Job did it, I've seen how Daniel did it, you know what, I can do it too. Let me reflect on what Esther was going through so I can do it too.
 
 
-**[1 Corinthians 10:1-4](/bible/1-corinthians/10#v1)**  *[[16:42](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1002s)]*
+**[1 Corinthians 10:1-4](/bible/1-corinthians/10#v1)**  *[[17:21](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1041s)]*
 
 > <sup>[1](/bible/1-corinthians/10#v1)</sup> Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;
 >
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - and that Rock was Christ: We always speak on it, but I don't know if we really get that Christ has been there from the jump. He's been the one that's been walking with us through our crooked ways. He was there in many different instances throughout the Old Testament before he came in what we call the New Testament. Christ was there.
 
 
-**[Numbers 14:29-31](/bible/numbers/14#v29)**  *[[19:07](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1147s)]*
+**[Numbers 14:29-31](/bible/numbers/14#v29)**  *[[19:50](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1190s)]*
 
 > <sup>[29](/bible/numbers/14#v29)</sup> Your carcases shall fall in this wilderness; and all that were numbered of you, according to your whole number, from twenty years old and upward, which have murmured against me,
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - which have murmured against me: It's already happened. There's nothing that you can't overcome, that you can't deal with, that's not already written in that Bible. Somebody went through something worse. So you got to dig down deep, and say, you know what, what did they do in their situation? And if they can show faith when there's snakes on the ground biting them, and they could say, you know what, I'm gonna look up like Moses told me, look up at the brazen serpent and not die, you should be able to just show a little faith now and keep it pushing.
 
 
-**[1 Corinthians 10:6-7](/bible/1-corinthians/10#v6)**  *[[23:48](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1428s)]*
+**[1 Corinthians 10:6-7](/bible/1-corinthians/10#v6)**  *[[23:56](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1436s)]*
 
 > <sup>[6](/bible/1-corinthians/10#v6)</sup> Now these things were our examples, to the intent we should not lust after evil things, as they also lusted.
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - The people sat down to eat and drink, and rose up to play: They started bugging.
 
 
-**[Exodus 32:1-10](/bible/exodus/32#v1)**  *[[24:30](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1470s)]*
+**[Exodus 32:1-10](/bible/exodus/32#v1)**  *[[26:29](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1589s)]*
 
 > <sup>[1](/bible/exodus/32#v1)</sup> And when the people saw that Moses delayed to come down out of the mount, the people gathered themselves together unto Aaron, and said unto him, Up, make us gods, which shall go before us; for as for this Moses, the man that brought us up out of the land of Egypt, we wot not what is become of him.
 
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - let me alone, that my wrath may wax hot against them: God said, listen, get out the way. I'm about to put everybody to death. I'm gonna start a whole new nation with you. Now I'm gonna tell y'all something, this is how I know in the spirit I was not Moses. Yes Lord, all right, you're right, they crazy. But Moses loved his people, and he went before the Lord and begged for God's forgiveness, for his mercy.
 
 
-**[1 Corinthians 10:7-13](/bible/1-corinthians/10#v7)**  *[[32:11](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1931s)]*
+**[1 Corinthians 10:7-13](/bible/1-corinthians/10#v7)**  *[[32:46](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=1966s)]*
 
 > <sup>[7](/bible/1-corinthians/10#v7)</sup> Neither be ye idolaters, as were some of them; as it is written, The people sat down to eat and drink, and rose up to play.
 >
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 
 *[[38:21](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=2301s)]* **In The News: A motivational video: "No one's coming to save you. The only person that's going to make a drastic change in your life, whether that's physically, mentally, emotionally, spiritually, the only person that is going to dig you out of your holes: who? You."** — We are our worst enemies when it comes to that, y'all.
 
-**[Romans 5:1-8](/bible/romans/5#v1)**  *[[43:28](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=2608s)]*
+**[Romans 5:1-8](/bible/romans/5#v1)**  *[[44:32](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=2672s)]*
 
 > <sup>[1](/bible/romans/5#v1)</sup> Therefore being justified by faith, we have peace with God through our Lord Jesus Christ:
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - while we were yet sinners, Christ died for us: While we was in the midst of sin, we was wicked, we was evil, Christ died for us. Y'all remember all them people was there, and who was that that washed his hands, like, nah, my hands is clear from this man. And then what did our people say? Let his blood fall on us and our children. The people that was there condemning Christ still gave his life. He said forgive them, Lord, for they know not what they do. He still gave his life for us, y'all.
 
 
-**[Wisdom of Solomon 5:15-16](/bible/wisdom-of-solomon/5#v15)**  *[[54:17](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3257s)]*
+**[Wisdom of Solomon 5:15-16](/bible/wisdom-of-solomon/5#v15)**  *[[54:43](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3283s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/5#v15)</sup> But the righteous live for evermore; their reward also is with the Lord, and the care of them is with the most High.
 >
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - with his right hand shall he cover them, and with his arm shall he protect them: What does that sound like to y'all? God having to cover you, protect you.
 
 
-**[2 Esdras 7:54-58](/bible/2-esdras/7#v54)**  *[[55:13](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3313s)]*
+**[2 Esdras 7:54-58](/bible/2-esdras/7#v54)**  *[[55:30](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3330s)]*
 
 > <sup>[54](/bible/2-esdras/7#v54)</sup> (For we have walked in unpleasant places.)
 >
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - but if he get the victory, he shall receive the thing that I say: He gonna receive the kingdom of heaven.
 
 
-**[Wisdom of Solomon 5:17-23](/bible/wisdom-of-solomon/5#v17)**  *[[57:01](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3421s)]*
+**[Wisdom of Solomon 5:17-23](/bible/wisdom-of-solomon/5#v17)**  *[[58:27](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3507s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/5#v17)</sup> He shall take to him his jealousy for complete armour, and make the creature his weapon for the revenge of his enemies.
 
@@ -233,23 +233,23 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - like a storm shall blow them away: Everyone who didn't gird themselves up in the armor of the Most High, the true protection, is going to be blown away in the storm.
 
 
-*[[1:01:14](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3674s)]* I'm gonna tell y'all something. This present world that we live in, it is the fruits of our fall, when we didn't do what God said to do, when we didn't line ourselves up under the armor of God. The whole world fell. Nothing is in place right now. You on the bottom. Bottom of the totem pole. We out here picking crumbs off the dag on ground. You're supposed to be at the top, but because of our fall we on the bottom.
+*[[1:01:35](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3695s)]* I'm gonna tell y'all something. This present world that we live in, it is the fruits of our fall, when we didn't do what God said to do, when we didn't line ourselves up under the armor of God. The whole world fell. Nothing is in place right now. You on the bottom. Bottom of the totem pole. We out here picking crumbs off the dag on ground. You're supposed to be at the top, but because of our fall we on the bottom.
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[1:02:12](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3732s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[1:02:17](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3737s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
 - the love of many shall wax cold: Why? Because of sin.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:03:14](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3794s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:03:40](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3820s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - The earth is given into the hand of the wicked: Y'all remember whenever Satan took Christ to the mountain, and in a moment of time he showed them all the kingdoms of the world. He has the power to give control over the world to whomever he chooses. Because it's been given to him, he's able to do it, because it's been given to him for a period. All of this is due to what? Our fall. This is when everything went bad.
 
 
-**[2 Esdras 7:6-14](/bible/2-esdras/7#v6)**  *[[1:04:09](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3849s)]*
+**[2 Esdras 7:6-14](/bible/2-esdras/7#v6)**  *[[1:04:51](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=3891s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -288,7 +288,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - If then they that live labour not to enter these strait and vain things: If we don't labor, will never get those things that God has made for us. We'll never obtain it if we don't work towards it.
 
 
-**[Revelation 22:11-12](/bible/revelation/22#v11)**  *[[1:09:25](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4165s)]*
+**[Revelation 22:11-12](/bible/revelation/22#v11)**  *[[1:10:08](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4208s)]*
 
 > <sup>[11](/bible/revelation/22#v11)</sup> He that is unjust, let him be unjust still: and he which is filthy, let him be filthy still: and he that is righteous, let him be righteous still: and he that is holy, let him be holy still.
 
@@ -299,7 +299,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - to give every man according as his work shall be: We all are working towards something, and everybody's going to get a special prize when Christ returns. Congratulations, you earned it. He's gonna give every man according as his works. We're all going to be judged for our works, and guess what, we are all going to earn whatever judgment we receive.
 
 
-**[2 Esdras 7:15-16](/bible/2-esdras/7#v15)**  *[[1:12:01](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4321s)]*
+**[2 Esdras 7:15-16](/bible/2-esdras/7#v15)**  *[[1:12:25](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4345s)]*
 
 > <sup>[15](/bible/2-esdras/7#v15)</sup> Now therefore why disquietest thou thyself, seeing thou art but a corruptible man? and why art thou moved, whereas thou art but mortal?
 >
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - why hast thou not considered in thy mind this thing that is to come, rather than that which is present: Listen, why are you worried about all this is happening now? You need to worry about what's to happen. Ezra had the same spirit as Moses. He moved like Moses did. Ezra had a love for his people. He had a genuine care for his nation, and he wanted to do what he could do to make it better for his folk. Well, ain't that what we trying to do too?
 
 
-**[Luke 6:46-49](/bible/luke/6#v46)**  *[[1:13:41](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4421s)]*
+**[Luke 6:46-49](/bible/luke/6#v46)**  *[[1:13:51](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4431s)]*
 
 > <sup>[46](/bible/luke/6#v46)</sup> And why call ye me, Lord, Lord, and do not the things which I say?
 
@@ -331,7 +331,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - and the ruin of that house was great: That person that don't do what God said, that's not in this for the right reasons, his house is on sand. His house is on unstable ground. The only thing you can build on is Christ. Anything else is going to fall. It might stand for a little while. Great is the fall.
 
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:21:04](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4864s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:21:52](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=4912s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -346,14 +346,14 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - they shall call on my name, and I will hear them: The fire is hot as hell, and they know there's no way to conquer that fire, the tribulation, the temptation, the issues, whatever it may be, without God. It's impossible. The attribute they possess is knowing where their help is. If you don't understand that, what the heck are you doing?
 
 
-**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[1:26:58](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5218s)]*
+**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[1:27:13](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5233s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
 - for this is the whole duty of man: Is this not why we're here? All of you all have come to the realization that God is real and he requires something of you.
 
 
-**[Psalms 119:60](/bible/psalms/119#v60)**  *[[1:29:13](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5353s)]*
+**[Psalms 119:60](/bible/psalms/119#v60)**  *[[1:29:51](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5391s)]*
 
 > <sup>[60](/bible/psalms/119#v60)</sup> I made haste, and delayed not to keep thy commandments.
 
@@ -362,7 +362,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 
 *[[1:30:46](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5446s)]* **In The News: A video on being built different: "Some people just can't be stopped. Some people just can't be broken."** — Why? Because some individuals is built different. Some individuals ain't like everybody else, and we got to pray for that same spirit.
 
-**[James 1:2-3](/bible/james/1#v2)**  *[[1:31:39](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5499s)]*
+**[James 1:2-3](/bible/james/1#v2)**  *[[1:33:03](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5583s)]*
 
 > <sup>[2](/bible/james/1#v2)</sup> My brethren, count it all joy when ye fall into divers temptations;
 
@@ -373,7 +373,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 > <sup>[3](/bible/james/1#v3)</sup> Knowing this, that the trying of your faith worketh patience.
 
 
-**[Sirach 2:1-6](/bible/sirach/2#v1)**  *[[1:33:17](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5597s)]*
+**[Sirach 2:1-6](/bible/sirach/2#v1)**  *[[1:34:05](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5645s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -404,9 +404,9 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 
 *[[1:37:23](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5843s)]* **In The News: A speaker in a video: "If Jesus were here in America today, he wouldn't be going to the white man. The white man is the oppressor. He would be going to the oppressed."** — Facts.
 
-*[[1:39:22](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5962s)]* There's not one of us in here, I'm talking about the warriors of God, not one of us has not caught some type of hell because of this truth. The day you accept it, said, I'm putting my face out here, I'm gonna hit these streets, I'ma teach this Bible, I'm gonna do this work, that day you decided to put in the work of the Lord, guess what, you was a target, and we all had to deal with something because of that. Oklahoma's small, y'all. You out here on these corners, guess what, somebody notices you. Somebody is going to recognize you. Somebody's gonna see your shirts. And I'm gonna tell you out here, if you didn't know it, when Esau asked you what are those, he already knows. He want to see if you gonna keep it 100 with him. He gonna see if you're gonna tell the truth. Oh man, so what are those things on your shirt there, buddy? You're like, oh man, no, I'm just fashionable. Lion ass. All right, I know you are. You ain't hiding. All the prophets went through something. Why? Because they understood the mission. They jeopard their lives for this thing.
+*[[1:39:19](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=5959s)]* There's not one of us in here, I'm talking about the warriors of God, not one of us has not caught some type of hell because of this truth. The day you accept it, said, I'm putting my face out here, I'm gonna hit these streets, I'ma teach this Bible, I'm gonna do this work, that day you decided to put in the work of the Lord, guess what, you was a target, and we all had to deal with something because of that. Oklahoma's small, y'all. You out here on these corners, guess what, somebody notices you. Somebody is going to recognize you. Somebody's gonna see your shirts. And I'm gonna tell you out here, if you didn't know it, when Esau asked you what are those, he already knows. He want to see if you gonna keep it 100 with him. He gonna see if you're gonna tell the truth. Oh man, so what are those things on your shirt there, buddy? You're like, oh man, no, I'm just fashionable. Lion ass. All right, I know you are. You ain't hiding. All the prophets went through something. Why? Because they understood the mission. They jeopard their lives for this thing.
 
-**[James 1:5-8](/bible/james/1#v5)**  *[[1:41:59](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6119s)]*
+**[James 1:5-8](/bible/james/1#v5)**  *[[1:42:14](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6134s)]*
 
 > <sup>[5](/bible/james/1#v5)</sup> If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
 
@@ -421,7 +421,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 > <sup>[8](/bible/james/1#v8)</sup> A double minded man is unstable in all his ways.
 
 
-**[Luke 18:2-8](/bible/luke/18#v2)**  *[[1:43:42](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6222s)]*
+**[Luke 18:2-8](/bible/luke/18#v2)**  *[[1:44:08](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6248s)]*
 
 > <sup>[2](/bible/luke/18#v2)</sup> Saying, There was in a city a judge, which feared not God, neither regarded man:
 
@@ -446,7 +446,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - I tell you that he will avenge them speedily: Listen, the Most High is going to avenge, and the Lord will hear your prayers. If there's something that you asking for and it's the right thing, you ask him for more faith, you ask to be strengthened in a certain area, you keep asking until you get there. You may not even realize the whole road to get there, he was always answering your prayers. He was always looking out for you. You just had to go through the fire to get stronger.
 
 
-**[Wisdom of Solomon 3:5-9](/bible/wisdom-of-solomon/3#v5)**  *[[1:46:13](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6373s)]*
+**[Wisdom of Solomon 3:5-9](/bible/wisdom-of-solomon/3#v5)**  *[[1:46:50](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6410s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/3#v5)</sup> And having been a little chastised, they shall be greatly rewarded: for God proved them, and found them worthy for himself.
 
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 > <sup>[9](/bible/wisdom-of-solomon/3#v9)</sup> They that put their trust in him shall understand the truth: and such as be faithful in love shall abide with him: for grace and mercy is to his saints, and he hath care for his elect.
 
 
-**[Wisdom of Solomon 12:17-22](/bible/wisdom-of-solomon/12#v17)**  *[[1:53:55](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6835s)]*
+**[Wisdom of Solomon 12:17-22](/bible/wisdom-of-solomon/12#v17)**  *[[1:54:39](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=6879s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/12#v17)</sup> For when men will not believe that thou art of a full power, thou shewest thy strength, and among them that know it thou makest their boldness manifest.
 
@@ -488,7 +488,7 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 - thou scourgest our enemies a thousand times more: They gonna catch it a thousand times more. See, we know what's to come. Most High's dealing with us a certain type of way now, but best believe, whenever redemption cometh, it's on and popping.
 
 
-**[2 Corinthians 12:9-10](/bible/2-corinthians/12#v9)**  *[[1:57:13](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=7033s)]*
+**[2 Corinthians 12:9-10](/bible/2-corinthians/12#v9)**  *[[1:57:49](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=7069s)]*
 
 > <sup>[9](/bible/2-corinthians/12#v9)</sup> And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.
 
@@ -505,9 +505,9 @@ tags: ["IUIC in the ClassRoom", "endurance"]
 
 *[[2:03:22](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=7402s)]* **In The News: The Bishop, continuing: "I'm just telling you, be careful. He said they got their eyes on purple and gold."** — Y'all remember what year this was? COVID was popping, everything slowed down, and Bishop went into high gear, pedal to the metal. What did we do? We hit the road. We didn't slow down. Why? Because whenever you have the mindset of a warrior, when tribulation comes you don't back off, you don't lay down, you fight. And that's the example that we've seen.
 
-*[[2:07:21](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=7641s)]* **In The News: A video: "Conversely, when the devil comes at you, maybe it's because you're trying to do something right."** — Facts. Satan came harder than ever, because there's real factors in here. I know Bishop's going through stuff. The bishops, the deacons, everybody's catching hell right now because we're factors. Y'all, don't let them take us down. Don't let them slow us down.
+*[[2:08:06](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=7686s)]* **In The News: A video: "Conversely, when the devil comes at you, maybe it's because you're trying to do something right."** — Facts. Satan came harder than ever, because there's real factors in here. I know Bishop's going through stuff. The bishops, the deacons, everybody's catching hell right now because we're factors. Y'all, don't let them take us down. Don't let them slow us down.
 
-**[Hebrews 10:36-39](/bible/hebrews/10#v36)**  *[[2:08:26](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=7706s)]*
+**[Hebrews 10:36-39](/bible/hebrews/10#v36)**  *[[2:09:04](https://www.youtube.com/watch?v=W1PY_Ja1P1w&t=7744s)]*
 
 > <sup>[36](/bible/hebrews/10#v36)</sup> For ye have need of patience, that, after ye have done the will of God, ye might receive the promise.
 
