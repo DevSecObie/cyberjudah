@@ -1,1 +1,1 @@
-- Search site: Listen in the Bible reader plays the human King James recording, with the verse being read marked, on chapters that have one; other chapters still use the device's voice.
+- Search site: Listen in the Bible reader plays a human King James recording on every chapter of the 66 books: the timed recording with the verse being read marked where a chapter has one, a public-domain whole-chapter reading elsewhere, and the device's voice only where neither exists.

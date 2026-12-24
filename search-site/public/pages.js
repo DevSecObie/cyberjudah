@@ -1079,6 +1079,9 @@ const RED_BOOKS = new Set(["matthew", "mark", "luke", "john", "acts", "1-corinth
 const redFor = (slug, ch) => !RED_BOOKS.has(slug) ? Promise.resolve({}) : (redLetter ??= fetch("/red-letter.json").then((r) => r.ok ? r.json() : {}).catch(() => ({}))).then((all) => all[`${slug}/${ch}`] || {});
 // The chapters with a human recording and verse timings (scripts/build-bible-audio.py); the sound itself is on cyberjudah.io.
 const AUDIO_ORIGIN = "https://cyberjudah.io/api/audio";
+// A whole-chapter King James reading for the 66 books (OpenBible, public domain), for chapters with no timed recording.
+const OB_BOOKS = "Gen Exo Lev Num Deu Jos Jdg Rut 1Sa 2Sa 1Ki 2Ki 1Ch 2Ch Ezr Neh Est Job Psa Pro Ecc Sng Isa Jer Lam Ezk Dan Hos Jol Amo Oba Jon Mic Nam Hab Zep Hag Zec Mal Mat Mrk Luk Jhn Act Rom 1Co 2Co Gal Eph Php Col 1Th 2Th 1Ti 2Ti Tts Phm Heb Jas 1Pe 2Pe 1Jn 2Jn 3Jn Jud Rev".split(" ");
+const chapterAudio = (i, ch) => i >= 0 && i < 66 ? `https://openbible.com/audio/kjv/KJV_${String(i + 1).padStart(2, "0")}_${OB_BOOKS[i]}_${String(ch).padStart(3, "0")}.mp3` : "";
 let bibleAudioList;
 const bibleAudio = () => (bibleAudioList ??= fetch("/bible-audio.json").then((r) => r.ok ? r.json() : {}).catch(() => ({})));
 async function bibleReader(el, slug, n, hash = "", peek = false) {
@@ -1332,7 +1335,8 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     float.innerHTML = `${prevA ? `<a href="${prevA.getAttribute("href")}" data-replace aria-label="Previous chapter">${chev("m15 6-6 6 6 6")}</a>` : "<span></span>"}${`<button type="button" data-listen ${canSpeak ? "" : "hidden"} aria-pressed="false" aria-label="Listen to this chapter"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>`}${nextA ? `<a href="${nextA.getAttribute("href")}" data-replace aria-label="Next chapter">${chev("m9 6 6 6-6 6")}</a>` : "<span></span>"}`;
     root.append(float);
     // Listen: the human recording where the chapter has one, verse by verse; the device's own voice elsewhere.
-    let reading = 0, player = null, track = null;
+    let reading = 0, player = null, track = null; const whole = chapterAudio(i, ch);
+    if (whole && !canSpeak) float.querySelector("[data-listen]")?.removeAttribute("hidden");
     bibleAudio().then((all) => { track = all[`${slug}/${ch}`] || null; if (track && !canSpeak) float.querySelector("[data-listen]")?.removeAttribute("hidden"); });
     const mark = (v) => { for (const s of root.querySelectorAll(".bb-v.reading")) s.classList.remove("reading"); if (v) { const s = root.querySelector(`#v${v}`); s?.classList.add("reading"); s?.scrollIntoView({ block: "center", behavior: "smooth" }); } };
     const stop = () => { reading = 0; if (player) { player.pause(); player = null; } if (canSpeak) speechSynthesis.cancel(); mark(0); float.querySelector("[data-listen]")?.setAttribute("aria-pressed", "false"); };
@@ -1343,21 +1347,21 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
       mark(v.verse); speechSynthesis.speak(u);
     };
     const play = (from) => {
-      const turn = reading, a = player = new Audio(`${AUDIO_ORIGIN}/${track.a}`), first = track.v.find((x) => x[0] === k.verses[from]?.verse) || track.v[0];
+      const turn = reading, timed = track, a = player = new Audio(timed ? `${AUDIO_ORIGIN}/${timed.a}` : whole), first = timed ? timed.v.find((x) => x[0] === k.verses[from]?.verse) || timed.v[0] : [0, 0];
       let at = 0;
       a.addEventListener("loadedmetadata", () => { if (first[1] > 0.5) a.currentTime = first[1]; }, { once: true });
-      a.addEventListener("timeupdate", () => { const t = a.currentTime, v = track.v.find((x) => t >= x[1] && t < x[2]); if (v && v[0] !== at && reading === turn) { at = v[0]; mark(at); } });
+      if (timed) a.addEventListener("timeupdate", () => { const t = a.currentTime, v = timed.v.find((x) => t >= x[1] && t < x[2]); if (v && v[0] !== at && reading === turn) { at = v[0]; mark(at); } });
       a.addEventListener("ended", () => { if (reading === turn) stop(); });
-      a.addEventListener("error", () => { if (reading !== turn) return; player = null; if (canSpeak) say(from); else stop(); });   // no recording after all: the device's voice
+      a.addEventListener("error", () => { if (reading !== turn) return; player = null; if (timed && whole) { track = null; play(from); track = timed; } else if (canSpeak) say(from); else stop(); });   // no recording after all: the whole-chapter reading, then the device's voice
       a.play().catch(() => {});
     };
-    const listen = () => { if (!canSpeak && !track) return; if (reading) { stop(); return; } reading = Date.now(); float.querySelector("[data-listen]")?.setAttribute("aria-pressed", "true"); const from = Math.max(0, sel.size ? k.verses.findIndex((x) => x.verse === Math.min(...sel)) : 0); if (track) play(from); else say(from); };
+    const listen = () => { if (!canSpeak && !track && !whole) return; if (reading) { stop(); return; } reading = Date.now(); float.querySelector("[data-listen]")?.setAttribute("aria-pressed", "true"); const from = Math.max(0, sel.size ? k.verses.findIndex((x) => x.verse === Math.min(...sel)) : 0); if (track || whole) play(from); else say(from); };
     float.querySelector("[data-listen]")?.addEventListener("click", listen);
     if (canSpeak) speechSynthesis.cancel();
     addEventListener("pagehide", stop, { once: true }); addEventListener("popstate", stop, { once: true }); float.addEventListener("click", (e) => { if (e.target.closest("a")) stop(); });
     // The ⋮ menu
     const more = root.querySelector("[data-bb-more]"), menu = root.querySelector(".bb-menu");
-    if (!canSpeak) bibleAudio().then((all) => { if (!all[`${slug}/${ch}`]) menu.querySelector('[data-menu="listen"]')?.remove(); });
+    if (!canSpeak) bibleAudio().then((all) => { if (!all[`${slug}/${ch}`] && !chapterAudio(i, ch)) menu.querySelector('[data-menu="listen"]')?.remove(); });
     const shut = () => { menu.hidden = true; more.setAttribute("aria-expanded", "false"); };
     root.append(menu);  // out of the bar, which clips what hangs below it
     more.addEventListener("click", (e) => { e.stopPropagation(); menu.hidden = !menu.hidden; const r = more.getBoundingClientRect(); menu.style.setProperty("top", `${r.bottom + 8}px`); menu.style.setProperty("right", `${Math.max(8, innerWidth - r.right)}px`); more.setAttribute("aria-expanded", String(!menu.hidden)); if (!menu.hidden) menu.querySelector("button")?.focus(); });

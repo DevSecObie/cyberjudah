@@ -19,7 +19,7 @@ const SECURITY = {
     "connect-src 'self' https://data.cyberjudah.io",
     "img-src 'self' data: https://data.cyberjudah.io https://img.youtube.com https://i.ytimg.com https://archive.org https://*.archive.org",
     "frame-src https://www.youtube-nocookie.com https://web.cyberjudah.io",
-    "media-src 'self' https://cyberjudah.io",
+    "media-src 'self' https://cyberjudah.io https://openbible.com",
     "style-src 'self'",
     "frame-ancestors 'none'", "base-uri 'none'", "form-action 'self'",
   ].join("; "),
