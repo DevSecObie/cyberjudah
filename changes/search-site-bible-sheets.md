@@ -1,0 +1,1 @@
+- Search site: the Bible reader's verse menu is a bottom sheet (highlight colours, action tiles, and Annotate, Study and Share groups), the book picker lists each book with its chapters opening under it, and reading settings add day and night colours.

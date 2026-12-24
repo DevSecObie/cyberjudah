@@ -850,8 +850,8 @@ async function cases(el) {
 export async function drawPage(el, url = location) {
   const path = decodeURI(url.pathname);
   const params = new URLSearchParams(url.search);
-  document.getElementById("app")?.classList.remove("at-reader", "at-bible");
-  pageTheme("");
+  document.getElementById("app")?.classList.remove("at-reader", "at-bible", "bb-pick");
+  pageTheme(null);
   el.innerHTML = loading;
   for (const [re, fn] of ROUTES) {
     const m = path.match(re);
@@ -1041,13 +1041,34 @@ addEventListener("popstate", () => { if (!/^\/bible\/[a-z0-9-]+/.test(location.p
 const BOOK_ABBR = (name) => name;
 let bibleState = { strongs: (() => { try { return localStorage.getItem("cj-strongs") === "1"; } catch { return false; } })(),
   // How the reader likes the page: text size, line spacing, teaching under the verses, a verse a line.
-  prefs: (() => { try { return { size: 2, gap: 1, lines: false, just: false, theme: "auto", ...JSON.parse(localStorage.getItem("cj-bible-prefs") || "{}") }; } catch { return { size: 2, gap: 1, teach: true, lines: false }; } })() };
+  prefs: (() => { try { return { size: 2, gap: 1, lines: false, just: false, theme: "auto", day: "light", night: "dark", ...JSON.parse(localStorage.getItem("cj-bible-prefs") || "{}") }; } catch { return { size: 2, gap: 1, teach: true, lines: false }; } })() };
 const BB_SIZES = [16, 18, 20, 22, 25, 28], BB_GAPS = [1.55, 1.8, 2.05];
-const BB_THEMES = [["auto", "Auto"], ["light", "Day"], ["sepia", "Sepia"], ["dark", "Night"], ["black", "Black"]];
+const BB_THEMES = [["auto", "Auto"], ["day", "Day"], ["night", "Night"]];
+const BB_DAY = [["light", "White"], ["sepia", "Sepia"]], BB_NIGHT = [["dark", "Dark"], ["black", "Black"]];
+const BB_LOOKS = ["light", "sepia", "dark", "black"];
 const BB_COLORS = ["y", "g", "b", "p"];
+const BB_ICONS = {
+  study: '<path d="M4 5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h14"/>',
+  xref: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+  strongs: '<path d="M5 20 12 4l7 16"/><path d="M8 14h8"/>',
+  note: '<path d="M5 3h10l4 4v14H5z"/><path d="M9 12h6M9 16h6"/>',
+  save: '<path d="M7 3h10v18l-5-4-5 4z"/>',
+  copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/>',
+  share: '<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.200l7.600 4.400"/>',
+  all: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/>',
+};
+const actTile = (a, label) => `<button type="button" class="bb-tile" data-act="${a}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${BB_ICONS[a]}</svg><span>${label}</span></button>`;
 const notes_ = () => { try { return JSON.parse(localStorage.getItem("cj-bible-notes") || "{}"); } catch { return {}; } };
 const recent_ = () => { try { return JSON.parse(localStorage.getItem("cj-bible-recent") || "[]"); } catch { return []; } };
-const pageTheme = (t) => { const h = document.documentElement; for (const [x] of BB_THEMES) h.classList.toggle(`bb-th-${x}`, !!t && t !== "auto" && x === t); };
+// The look for the reader: none when it follows the device with the plain colours.
+const lookOf = (f) => {
+  if (!f) return "";
+  const day = f.day || "light", night = f.night || "dark";
+  if (f.theme === "day") return day; if (f.theme === "night") return night;
+  if (day === "light" && night === "dark") return "";
+  return matchMedia("(prefers-color-scheme: dark)").matches ? night : day;
+};
+const pageTheme = (f) => { const h = document.documentElement, t = lookOf(f); for (const x of BB_LOOKS) h.classList.toggle(`bb-th-${x}`, x === t); };
 const saved_ = () => { try { return JSON.parse(localStorage.getItem("cj-bible-saved") || "[]"); } catch { return []; } };
 const marked_ = () => { try { return JSON.parse(localStorage.getItem("cj-bible-marks") || "{}"); } catch { return {}; } };
 
@@ -1081,10 +1102,12 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
       <div class="bb-cited"></div>
     </article><aside class="bb-panel" aria-live="polite"><p class="bb-hint">Tap a verse to see what the classes taught on it, its cross-references and the Strong's of its words.</p></aside></div>
     ${prev ? `<a class="bb-side bb-side-l" data-replace href="${prev}" aria-label="Previous chapter">${chev("m15 6-6 6 6 6")}</a>` : ""}${next ? `<a class="bb-side bb-side-r" data-replace href="${next}" aria-label="Next chapter">${chev("m9 6 6 6-6 6")}</a>` : ""}
-    <div class="bb-act" hidden><div class="bb-act-top"><b class="bb-act-ref"></b><div class="bb-act-tabs" role="tablist">${[["study", "Study"], ["mark", "Annotate"], ["share", "Share"]].map(([g, l], i) => `<button type="button" role="tab" data-grp="${g}" aria-selected="${i === 0}">${l}</button>`).join("")}</div><button type="button" class="bb-act-x" data-act="clear" aria-label="Clear the selection">✕</button></div>
-      <div class="bb-act-row" data-row="study"><button type="button" data-act="study">Teaching</button><button type="button" data-act="xref">References</button><button type="button" data-act="strongs">Strong's</button></div>
-      <div class="bb-act-row" data-row="mark" hidden>${BB_COLORS.map((c) => `<button type="button" class="bb-dot bb-dot-${c}" data-act="mark" data-c="${c}" aria-label="Highlight"></button>`).join("")}<button type="button" class="bb-dot bb-dot-x" data-act="unmark" aria-label="Remove the highlight">✕</button><button type="button" data-act="save">Bookmark</button><button type="button" data-act="note">Note</button></div>
-      <div class="bb-act-row" data-row="share" hidden><button type="button" data-act="copy">Copy</button><button type="button" data-act="share">Share</button><button type="button" data-act="all">Select all</button></div></div>
+    <div class="bb-act" hidden><div class="bb-act-top"><b class="bb-act-ref"></b><button type="button" class="bb-act-x" data-act="clear" aria-label="Clear the selection">✕</button></div>
+      <div class="bb-act-colors">${BB_COLORS.map((c) => `<button type="button" class="bb-dot bb-dot-${c}" data-act="mark" data-c="${c}" aria-label="Highlight"></button>`).join("")}<button type="button" class="bb-dot bb-dot-x" data-act="unmark" aria-label="Remove the highlight">✕</button></div>
+      <div class="bb-act-row" data-row="mark" hidden>${actTile("note", "Note")}${actTile("save", "Bookmark")}</div>
+      <div class="bb-act-row" data-row="study">${actTile("study", "Teaching")}${actTile("xref", "References")}${actTile("strongs", "Strong's")}</div>
+      <div class="bb-act-row" data-row="share" hidden>${actTile("copy", "Copy")}${actTile("share", "Share")}${actTile("all", "Select all")}</div>
+      <div class="bb-act-tabs" role="tablist">${[["mark", "Annotate"], ["study", "Study"], ["share", "Share"]].map(([g, l]) => `<button type="button" role="tab" data-grp="${g}" aria-selected="${g === "study"}">${l}</button>`).join("")}</div></div>
   </div>`;
 
   const root = el.querySelector(".bb");
@@ -1103,7 +1126,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
   const ref = () => { const vs = [...sel].sort((a, b) => a - b); if (!vs.length) return ""; const runs = []; for (const v of vs) { const r = runs[runs.length - 1]; if (r && v === r[1] + 1) r[1] = v; else runs.push([v, v]); } return `${k.book} ${ch}:${runs.map(([a, z]) => a === z ? a : `${a}-${z}`).join(",")}`; };
   const paint = () => {
     for (const s of root.querySelectorAll(".bb-v")) s.classList.toggle("on", sel.has(Number(s.dataset.v)));
-    act.hidden = !sel.size; root.querySelector(".bb-act-ref").textContent = ref();
+    act.hidden = !sel.size; root.classList.toggle("bb-picking", !!sel.size); if (!peek) document.getElementById("app")?.classList.toggle("bb-pick", !!sel.size); root.querySelector(".bb-act-ref").textContent = ref();
     if (wide() && !sel.size && root._home && !panel.contains(root._home)) panel.replaceChildren(root._home);
     if (wide() && sel.size) study(Math.min(...sel));
   };
@@ -1173,7 +1196,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     else if (a === "xref" || a === "strongs") study(vs[0], a);
     else if (a === "all") { for (const v of k.verses) sel.add(v.verse); paint(); }
     else if (a === "note") noteFor(vs[0]);
-    else if (a === "copy") { try { await navigator.clipboard.writeText(text); act.querySelector('[data-act="copy"]').textContent = "Copied"; setTimeout(() => { const c = act.querySelector('[data-act="copy"]'); if (c) c.textContent = "Copy"; }, 1500); } catch {} }
+    else if (a === "copy") { try { await navigator.clipboard.writeText(text); act.querySelector('[data-act="copy"] span').textContent = "Copied"; setTimeout(() => { const c = act.querySelector('[data-act="copy"] span'); if (c) c.textContent = "Copy"; }, 1500); } catch {} }
     else if (a === "mark" || a === "unmark") {
       // Highlights stay on this device, per chapter, each with its colour.
       const all = marked_(), key = `${slug}/${ch}`, has = marksOf(all[key]);
@@ -1187,7 +1210,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
       const list = saved_(), path = `/bible/${slug}/${ch}#v${vs[0]}`, at = list.findIndex((x) => x.path === path);
       if (at >= 0) list.splice(at, 1); else list.unshift({ path, ref: `${k.book} ${ch}:${vs[0]}`, text: String(k.verses.find((x) => x.verse === vs[0])?.text || "").slice(0, 120) });
       try { localStorage.setItem("cj-bible-saved", JSON.stringify(list.slice(0, 200))); } catch {}
-      const b = act.querySelector('[data-act="save"]'); b.textContent = at >= 0 ? "Removed" : "Saved"; setTimeout(() => { if (b.isConnected) b.textContent = "Bookmark"; }, 1400);
+      const b = act.querySelector('[data-act="save"] span'); b.textContent = at >= 0 ? "Removed" : "Saved"; setTimeout(() => { if (b.isConnected) b.textContent = "Bookmark"; }, 1400);
     }
     else if (a === "share") { const url = `${location.origin}/bible/${slug}/${ch}#v${vs[0]}`; if (navigator.share) navigator.share({ title: ref(), text, url }).catch(() => {}); else { try { await navigator.clipboard.writeText(url); } catch {} } }
     else { sel.clear(); paint(); }
@@ -1228,7 +1251,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     const f = bibleState.prefs;
     root.style.setProperty("--bb-fs", `${BB_SIZES[f.size] || 20}px`); root.style.setProperty("--bb-lh", String(BB_GAPS[f.gap] || 1.8));
     root.classList.toggle("bb-lines", !!f.lines); root.classList.toggle("bb-just", !!f.just);
-    if (!peek) pageTheme(f.theme);
+    if (!peek) pageTheme(f);
   };
   applyPrefs();
   let aaSheet;
@@ -1236,8 +1259,10 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     const d = (aaSheet ??= sheetFor(root)), f = bibleState.prefs;
     const draw = () => {
       d.innerHTML = `<div class="pg-sheet-in bb-sheet bb-set"><header class="bb-ph"><b>Reading</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
-        <div class="bb-set-row bb-set-col"><span>Theme</span><div class="bb-seg">${BB_THEMES.map(([x, l]) => `<button type="button" data-set="theme" data-v="${x}" aria-pressed="${(f.theme || "auto") === x}">${l}</button>`).join("")}</div></div>
-        <div class="bb-set-row"><span>Text size</span><div class="bb-step"><button type="button" data-set="size" data-d="-1" aria-label="Smaller text"${f.size <= 0 ? " disabled" : ""}>A</button><button type="button" class="big" data-set="size" data-d="1" aria-label="Larger text"${f.size >= BB_SIZES.length - 1 ? " disabled" : ""}>A</button></div></div>
+        <div class="bb-set-row"><span>Theme</span><div class="bb-seg">${BB_THEMES.map(([x, l]) => `<button type="button" data-set="theme" data-v="${x}" aria-pressed="${(f.theme || "auto") === x}">${l}</button>`).join("")}</div></div>
+        <div class="bb-set-row"><span>Day colour</span><div class="bb-swatches">${BB_DAY.map(([x, l]) => `<button type="button" class="bb-swatch bb-swatch-${x}" data-set="day" data-v="${x}" aria-pressed="${(f.day || "light") === x}" aria-label="${l}" title="${l}"></button>`).join("")}</div></div>
+        <div class="bb-set-row"><span>Night colour</span><div class="bb-swatches">${BB_NIGHT.map(([x, l]) => `<button type="button" class="bb-swatch bb-swatch-${x}" data-set="night" data-v="${x}" aria-pressed="${(f.night || "dark") === x}" aria-label="${l}" title="${l}"></button>`).join("")}</div></div>
+        <div class="bb-set-row"><span>Text size</span><div class="bb-step"><button type="button" data-set="size" data-d="-1" aria-label="Smaller text"${f.size <= 0 ? " disabled" : ""}>A</button><b class="bb-pct">${Math.round((BB_SIZES[f.size] || 20) / 20 * 100)}%</b><button type="button" class="big" data-set="size" data-d="1" aria-label="Larger text"${f.size >= BB_SIZES.length - 1 ? " disabled" : ""}>A</button></div></div>
         <div class="bb-set-row"><span>Line spacing</span><div class="bb-seg">${["Close", "Normal", "Open"].map((x, i) => `<button type="button" data-set="gap" data-v="${i}" aria-pressed="${f.gap === i}">${x}</button>`).join("")}</div></div>
         <div class="bb-set-row"><span>Text alignment</span><div class="bb-seg"><button type="button" data-set="just" data-v="0" aria-pressed="${!f.just}">Left</button><button type="button" data-set="just" data-v="1" aria-pressed="${!!f.just}">Justified</button></div></div>
         <div class="bb-set-row"><span>Verses</span><div class="bb-seg"><button type="button" data-set="lines" data-v="0" aria-pressed="${!f.lines}">Continuous</button><button type="button" data-set="lines" data-v="1" aria-pressed="${!!f.lines}">Line by line</button></div></div></div>`;
@@ -1248,7 +1273,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
       const key = b.dataset.set;
       if (key === "size") f.size = Math.min(BB_SIZES.length - 1, Math.max(0, f.size + Number(b.dataset.d)));
       else if (key === "gap") f.gap = Number(b.dataset.v);
-      else if (key === "theme") f.theme = b.dataset.v;
+      else if (key === "theme" || key === "day" || key === "night") f[key] = b.dataset.v;
       else f[key] = b.dataset.v === "1";
       try { localStorage.setItem("cj-bible-prefs", JSON.stringify(f)); } catch {}
       applyPrefs(); draw(); d.querySelector(`[data-set="${key}"][aria-pressed="true"]`)?.focus();
@@ -1507,16 +1532,17 @@ function pickBook(root, bs, current) {
   pickDlg ??= (() => { const d = document.createElement("dialog"); d.className = "pg-sheet bb-pickdlg"; document.querySelector(".tg.site")?.append(d); d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) d.close(); else if (e.target.closest("a")) d.close(); }); return d; })();
   const groups = [...new Set(bs.map((b) => b.testament))];
   const marks = saved_(), recent = recent_();
-  const books = () => `<header class="bb-ph"><b>Books</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
+  const chapters = (bk) => { const n = bk.chapters?.length ?? bk.chapters; return `<div class="bb-chs">${Array.from({ length: n }, (_, i) => `<a href="/bible/${esc(bk.slug)}/${i + 1}" data-ch>${i + 1}</a>`).join("")}</div>`; };
+  // Like the app: one row for each book, and a tap opens its chapters right under it.
+  pickDlg.innerHTML = `<div class="pg-sheet-in bb-sheet"><header class="bb-ph"><b>Books</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
     ${recent.length ? `<h3 class="bb-pg">Recent</h3><div class="bb-recent">${recent.map((m) => `<a href="${esc(m.path)}">${esc(m.ref)}</a>`).join("")}</div>` : ""}
     ${marks.length ? `<h3 class="bb-pg">Bookmarks</h3><div class="bb-saved">${marks.map((m) => `<a href="${esc(m.path)}"><b>${esc(m.ref)}</b><span>${esc(m.text)}</span></a>`).join("")}</div>` : ""}
-    ${groups.map((g) => `<h3 class="bb-pg">${esc(g)}</h3><div class="bb-books">${bs.filter((b) => b.testament === g).map((b) => `<button type="button" data-book="${esc(b.slug)}"${b.slug === current ? ' class="on"' : ""}>${esc(b.book)}</button>`).join("")}</div>`).join("")}`;
-  pickDlg.innerHTML = `<div class="pg-sheet-in bb-sheet">${books()}</div>`;
+    ${groups.map((g) => `<h3 class="bb-pg">${esc(g)}</h3><div class="bb-blist">${bs.filter((b) => b.testament === g).map((b) => `<div class="bb-brow${b.slug === current ? " on open" : ""}"><button type="button" data-book="${esc(b.slug)}" aria-expanded="${b.slug === current}"><span>${esc(b.book)}</span><i aria-hidden="true"></i></button>${b.slug === current ? chapters(b) : ""}</div>`).join("")}</div>`).join("")}</div>`;
   pickDlg.onclick = (e) => {
     const b = e.target.closest("[data-book]"); if (!b) return;
-    const bk = bs.find((x) => x.slug === b.dataset.book); const n = bk.chapters?.length ?? bk.chapters;
-    pickDlg.querySelector(".bb-sheet").innerHTML = `<header class="bb-ph"><button type="button" class="bb-pback" data-pback>‹ Books</button><b>${esc(bk.book)}</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header><div class="bb-chs">${Array.from({ length: n }, (_, i) => `<a href="/bible/${esc(bk.slug)}/${i + 1}" data-replace>${i + 1}</a>`).join("")}</div>`;
-    pickDlg.querySelector("[data-pback]").onclick = (ev) => { ev.stopPropagation(); pickDlg.querySelector(".bb-sheet").innerHTML = books(); };
+    const row = b.parentElement, open = !row.classList.contains("open");
+    for (const r of pickDlg.querySelectorAll(".bb-brow.open")) { r.classList.remove("open"); r.querySelector("[data-book]").setAttribute("aria-expanded", "false"); r.querySelector(".bb-chs")?.remove(); }
+    if (open) { row.classList.add("open"); b.setAttribute("aria-expanded", "true"); row.insertAdjacentHTML("beforeend", chapters(bs.find((x) => x.slug === b.dataset.book))); row.scrollIntoView({ block: "nearest" }); }
   };
   if (!pickDlg.open) pickDlg.showModal();
   pickDlg.querySelector(".on")?.scrollIntoView({ block: "center" });
