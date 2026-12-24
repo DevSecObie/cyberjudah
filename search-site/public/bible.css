@@ -286,3 +286,40 @@ html.bb-th-black .tg.site .bb { --bb-gold: #e0b44c; }
 .tg.site .bb-note-b .go { background: var(--hig-blue); color: #fff; }
 .tg.site .bb-recent { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 6px; }
 .tg.site .bb-recent a { padding: 8px 14px; border-radius: 999px; background: var(--hig-fill); color: var(--hig-blue); text-decoration: none; font: 500 14px/1 var(--hig-font); }
+
+/* The selection sheet, laid out like the app's: colours, then tiles, then the three groups */
+.tg.site .bb-act { gap: 10px; padding: 10px 12px 12px; width: min(460px, calc(100vw - 24px)); box-sizing: border-box; }
+.tg.site .bb-act-top { justify-content: space-between; }
+.tg.site .bb-act-colors { display: flex; align-items: center; gap: 10px; }
+.tg.site .bb-act .bb-dot { width: 30px; height: 30px; border-radius: 50%; }
+.tg.site .bb-act-row { gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.tg.site .bb-act .bb-tile { display: grid; justify-items: center; gap: 5px; height: auto; min-width: 74px; padding: 10px 8px 8px; border-radius: 14px; background: var(--hig-fill); color: var(--hig-label); font: 500 12px/1.2 var(--hig-font); }
+.tg.site .bb-act .bb-tile svg { color: var(--hig-blue); }
+.tg.site .bb-act .bb-tile[data-act="study"] { background: var(--hig-fill); color: var(--hig-label); }
+.tg.site .bb-act-tabs { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+.tg.site .bb-act .bb-act-tabs button { height: 34px; }
+.tg.site .bb-act .bb-act-tabs button[aria-selected="true"] { color: var(--hig-blue); font-weight: 600; }
+@media (max-width: 1023px) {
+  .tg.site .bb-act { left: 0; right: 0; translate: none; width: auto; max-width: none; bottom: 0; z-index: 60; border-radius: 22px 22px 0 0; border-width: 0.5px 0 0; padding-bottom: calc(14px + env(safe-area-inset-bottom)); background: var(--hig-cell); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .tg.site .bb-act::before { content: ""; justify-self: center; width: 36px; height: 5px; border-radius: 3px; background: var(--hig-label3); }
+  .tg.site .bb-picking .bb-text { padding-bottom: 260px; }
+}
+/* While verses are picked the rest of the chapter steps back */
+.tg.site .bb-picking .bb-v:not(.on), .tg.site .bb-picking .bb-after, .tg.site .bb-picking .bb-mk { opacity: 0.42; transition: opacity 0.2s; }
+/* Book list: a row for each book, its chapters open under it */
+.tg.site .bb-blist { display: grid; margin: 0 -20px; }
+.tg.site .bb-brow > button { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 13px 20px; border: 0; background: none; color: var(--hig-label); font: 400 17px/22px var(--hig-font); text-align: left; cursor: pointer; }
+.tg.site .bb-brow > button i { width: 9px; height: 9px; border: solid var(--hig-label3); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate 0.2s; }
+.tg.site .bb-brow.open > button i { rotate: 225deg; }
+.tg.site .bb-brow.on > button { color: var(--hig-blue); font-weight: 600; }
+.tg.site .bb-brow.open { background: var(--hig-fill); }
+.tg.site .bb-brow .bb-chs { padding: 4px 20px 16px; grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)); }
+.tg.site .bb-brow .bb-chs a { background: var(--hig-cell); }
+/* Day and night colours */
+.tg.site .bb-swatches { display: flex; gap: 10px; }
+.tg.site .bb-swatch { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--hig-sep); cursor: pointer; padding: 0; }
+.tg.site .bb-swatch[aria-pressed="true"] { outline: 2px solid var(--hig-blue); outline-offset: 2px; }
+.tg.site .bb-swatch-light { background: #fff; } .tg.site .bb-swatch-sepia { background: #f4ecd8; } .tg.site .bb-swatch-dark { background: #17212b; } .tg.site .bb-swatch-black { background: #000; }
+.tg.site .bb-step { align-items: center; } .tg.site .bb-pct { min-width: 46px; text-align: center; font: 500 14px/1 var(--hig-font); color: var(--hig-label2); }
+@media (max-width: 1023px) { .tg.site .bb-act { z-index: 200; } }
+@media (max-width: 1023px) { .tg.site.bb-pick .tg-modebar { display: none; } }
