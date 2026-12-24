@@ -1038,7 +1038,11 @@ addEventListener("popstate", () => { if (!/^\/bible\/[a-z0-9-]+/.test(location.p
 // switch makes every word a door to its Strong's entry. Teaching cards sit under the verses taught.
 
 const BOOK_ABBR = (name) => name;
-let bibleState = { strongs: (() => { try { return localStorage.getItem("cj-strongs") === "1"; } catch { return false; } })() };
+let bibleState = { strongs: (() => { try { return localStorage.getItem("cj-strongs") === "1"; } catch { return false; } })(),
+  // How the reader likes the page: text size, line spacing, teaching under the verses, a verse a line.
+  prefs: (() => { try { return { size: 2, gap: 1, teach: true, lines: false, ...JSON.parse(localStorage.getItem("cj-bible-prefs") || "{}") }; } catch { return { size: 2, gap: 1, teach: true, lines: false }; } })() };
+const BB_SIZES = [16, 18, 20, 22, 25, 28], BB_GAPS = [1.55, 1.8, 2.05];
+const marked_ = () => { try { return JSON.parse(localStorage.getItem("cj-bible-marks") || "{}"); } catch { return {}; } };
 
 async function bibleReader(el, slug, n, hash = "", peek = false) {
   const ch = Number(n) || 1;
@@ -1060,6 +1064,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     <div class="bb-bar">
       <button type="button" class="bb-back" data-bb-back aria-label="${history.state?.results ? "Back to results" : "Back"}">${chev("m15 6-6 6 6 6")}<span>${history.state?.results ? "Results" : ""}</span></button>
       <button type="button" class="bb-pick" data-bb-pick aria-haspopup="dialog"><b>${esc(title)}</b><span>KJV</span></button>
+      <button type="button" class="bb-s bb-aa" data-bb-aa aria-haspopup="dialog" aria-label="Reading settings" title="Reading settings">Aa</button>
       <button type="button" class="bb-s" data-bb-strongs aria-pressed="${bibleState.strongs}" title="Strong's on every word">S</button>
     </div>
     <div class="bb-cols"><article class="bb-text" lang="en">
@@ -1069,7 +1074,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
       <div class="bb-cited"></div>
     </article><aside class="bb-panel" aria-live="polite"><p class="bb-hint">Tap a verse to see what the classes taught on it, its cross-references and the Strong's of its words.</p></aside></div>
     ${prev ? `<a class="bb-side bb-side-l" data-replace href="${prev}" aria-label="Previous chapter">${chev("m15 6-6 6 6 6")}</a>` : ""}${next ? `<a class="bb-side bb-side-r" data-replace href="${next}" aria-label="Next chapter">${chev("m9 6 6 6-6 6")}</a>` : ""}
-    <div class="bb-act" hidden><b class="bb-act-ref"></b><button type="button" data-act="study">Study</button><button type="button" data-act="copy">Copy</button><button type="button" data-act="share">Share</button><button type="button" class="bb-act-x" data-act="clear" aria-label="Clear the selection">✕</button></div>
+    <div class="bb-act" hidden><b class="bb-act-ref"></b><button type="button" data-act="study">Study</button><button type="button" data-act="mark">Highlight</button><button type="button" data-act="copy">Copy</button><button type="button" data-act="share">Share</button><button type="button" class="bb-act-x" data-act="clear" aria-label="Clear the selection">✕</button></div>
   </div>`;
 
   const root = el.querySelector(".bb");
@@ -1153,6 +1158,14 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     const text = `${vs.map((v) => k.verses.find((x) => x.verse === v)?.text).join(" ")}\n${ref()} KJV`;
     if (a === "study") study(vs[0]);
     else if (a === "copy") { try { await navigator.clipboard.writeText(text); act.querySelector('[data-act="copy"]').textContent = "Copied"; setTimeout(() => { const c = act.querySelector('[data-act="copy"]'); if (c) c.textContent = "Copy"; }, 1500); } catch {} }
+    else if (a === "mark") {
+      // Highlights stay on this device, per chapter. Highlighting verses already marked takes the mark off.
+      const all = marked_(), key = `${slug}/${ch}`, has = new Set(all[key] || []), off = vs.every((v) => has.has(v));
+      for (const v of vs) { if (off) has.delete(v); else has.add(v); }
+      if (has.size) all[key] = [...has].sort((x, y) => x - y); else delete all[key];
+      try { localStorage.setItem("cj-bible-marks", JSON.stringify(all)); } catch {}
+      paintMarks(); sel.clear(); paint();
+    }
     else if (a === "share") { const url = `${location.origin}/bible/${slug}/${ch}#v${vs[0]}`; if (navigator.share) navigator.share({ title: ref(), text, url }).catch(() => {}); else { try { await navigator.clipboard.writeText(url); } catch {} } }
     else { sel.clear(); paint(); }
   });
@@ -1161,6 +1174,54 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     root.classList.toggle("bb-strongs", bibleState.strongs); e.currentTarget.setAttribute("aria-pressed", String(bibleState.strongs));
   });
   root.querySelector("[data-bb-back]").addEventListener("click", () => document.getElementById("back")?.click());
+  const paintMarks = () => { const has = new Set(marked_()[`${slug}/${ch}`] || []); for (const s of root.querySelectorAll(".bb-v")) s.classList.toggle("mk", has.has(Number(s.dataset.v))); };
+  paintMarks();
+  // Reading settings
+  const applyPrefs = () => {
+    const f = bibleState.prefs;
+    root.style.setProperty("--bb-fs", `${BB_SIZES[f.size] || 20}px`); root.style.setProperty("--bb-lh", String(BB_GAPS[f.gap] || 1.8));
+    root.classList.toggle("bb-noteach", !f.teach); root.classList.toggle("bb-lines", !!f.lines);
+  };
+  applyPrefs();
+  let aaSheet;
+  root.querySelector("[data-bb-aa]").addEventListener("click", () => {
+    const d = (aaSheet ??= sheetFor(root)), f = bibleState.prefs;
+    const draw = () => {
+      d.innerHTML = `<div class="pg-sheet-in bb-sheet bb-set"><header class="bb-ph"><b>Reading</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
+        <div class="bb-set-row"><span>Text size</span><div class="bb-step"><button type="button" data-set="size" data-d="-1" aria-label="Smaller text"${f.size <= 0 ? " disabled" : ""}>A</button><button type="button" class="big" data-set="size" data-d="1" aria-label="Larger text"${f.size >= BB_SIZES.length - 1 ? " disabled" : ""}>A</button></div></div>
+        <div class="bb-set-row"><span>Line spacing</span><div class="bb-seg">${["Close", "Normal", "Open"].map((x, i) => `<button type="button" data-set="gap" data-v="${i}" aria-pressed="${f.gap === i}">${x}</button>`).join("")}</div></div>
+        <div class="bb-set-row"><span>Teaching under the verses</span><button type="button" class="bb-sw" role="switch" data-set="teach" aria-checked="${!!f.teach}" aria-label="Teaching under the verses"><i></i></button></div>
+        <div class="bb-set-row"><span>Each verse on its own line</span><button type="button" class="bb-sw" role="switch" data-set="lines" aria-checked="${!!f.lines}" aria-label="Each verse on its own line"><i></i></button></div>
+        <p class="bb-set-tip">With the teaching hidden, tap any verse for what the classes taught on it.</p></div>`;
+    };
+    draw(); if (!d.open) d.showModal();
+    d.onclick = (e) => {
+      const b = e.target.closest("[data-set]"); if (!b) return;
+      const key = b.dataset.set;
+      if (key === "size") f.size = Math.min(BB_SIZES.length - 1, Math.max(0, f.size + Number(b.dataset.d)));
+      else if (key === "gap") f.gap = Number(b.dataset.v);
+      else f[key] = !f[key];
+      try { localStorage.setItem("cj-bible-prefs", JSON.stringify(f)); } catch {}
+      applyPrefs(); draw(); d.querySelector(`[data-set="${key}"]${key === "gap" ? `[data-v="${f.gap}"]` : ""}:not([disabled])`)?.focus();
+    };
+  });
+  if (!peek) {
+    // Left and right arrow keys turn the chapter; so does a sideways swipe on a phone.
+    const turn = (d) => root.querySelector(d < 0 ? ".bb-prev" : ".bb-next")?.click();
+    const onKey = (e) => {
+      if (!root.isConnected) { removeEventListener("keydown", onKey); return; }
+      if (e.altKey || e.metaKey || e.ctrlKey || e.shiftKey || document.querySelector("dialog[open]") || e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+      if (e.key === "ArrowLeft") turn(-1); else if (e.key === "ArrowRight") turn(1);
+    };
+    addEventListener("keydown", onKey);
+    let sx = 0, sy = 0;
+    const page = root.querySelector(".bb-text");
+    page.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+    page.addEventListener("touchend", (e) => {
+      const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) > 90 && Math.abs(dy) < 40 && !String(getSelection?.() || "")) turn(dx > 0 ? -1 : 1);
+    }, { passive: true });
+  }
   root.querySelector("[data-bb-pick]").addEventListener("click", () => pickBook(root, bs, slug));
 
   const want = (hash || "").match(/^#v(\d+)(?:-(\d+))?$/);
@@ -1188,7 +1249,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     const topic = cardTopic(titles, `${slug}/${ch}`, v.verse);
     // The title: the passage's own words where a title is written for it, else the reference.
     const title = topic ? (first.ref ? `Scriptures on “${topic}”` : topic.charAt(0).toUpperCase() + topic.slice(1)) : first.ref ? `Scriptures on ${at}` : at;
-    const meta = [topic ? at : "", who || "", more > 0 ? `${more} more` : ""].filter(Boolean).join(" · ");
+    const meta = [topic ? at : "", who || "", more > 0 ? "and more" : ""].filter(Boolean).join(" · ");
     slot.innerHTML = `<button type="button" class="bb-card" data-v="${v.verse}">${who ? avatarFor(data.set, who) : ""}<span class="bb-card-t"><b>${esc(title)}</b>${meta ? `<i>${esc(meta)}</i>` : ""}<span>${snip}</span></span></button>`;
   }
   // The cards above moved the text: bring a linked verse back into view.
@@ -1330,7 +1391,7 @@ function playIn(slot, { video, t, title, url, sub }) {
   slot.scrollIntoView({ block: "nearest" });
 }
 function classesSheet(host, isWide, k, ch, v, list) {
-  const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(m.video)}<span><b>${esc(m.title || "Class")}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
+  const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(m.video)}<span><b>${esc(String(m.title || "Class").replace(/^\s*\|\s*/, ""))}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
   const taught = list.filter((m) => m.url && m.label), read = list.filter((m) => !(m.url && m.label));
   const body = list.length ? `<div class="bb-play" hidden></div>${taught.length ? `<h3>${v ? "Classes that taught it" : "Classes with notes on it"}</h3>${taught.map((m) => row(m, list.indexOf(m))).join("")}` : ""}${read.length ? `<h3>${taught.length ? "Also read in class" : "Read in class"}</h3>${read.map((m) => row(m, list.indexOf(m))).join("")}` : ""}`
     : `<p class="pg-none">No class has read this verse yet.</p>`;

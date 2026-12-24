@@ -1,0 +1,1 @@
+- Search site: the Bible reader gets reading settings (text size, line spacing, teaching under the verses on or off, a verse a line), verse highlights kept on the device, and chapter turns by arrow key or swipe.
