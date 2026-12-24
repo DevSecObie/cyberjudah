@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy", "satan", "unity"]
 
 ## Introduction
 
-*[[6:27](https://www.youtube.com/watch?v=i69IDGod3KQ&t=387s)]* Hey, all praises, man. Last week I had the flu. It been years since a flu put me down like that, man. But all praise to the Lord. You all make sure that if you all feeling sick, y'all stay home, man, because that thing is very contagious. Don't force to come to the school and spread your sickness. We in the city of brotherly love. I know you all see the setup is a little different. We out here in Philly. Praises to the Lord. So I'm going to get into the topic. But before I get into the topic, I want to hit you all with some wisdom for the week. I got two videos there.
+*[[6:29](https://www.youtube.com/watch?v=i69IDGod3KQ&t=389s)]* Hey, all praises, man. Last week I had the flu. It been years since a flu put me down like that, man. But all praise to the Lord. You all make sure that if you all feeling sick, y'all stay home, man, because that thing is very contagious. Don't force to come to the school and spread your sickness. We in the city of brotherly love. I know you all see the setup is a little different. We out here in Philly. Praises to the Lord. So I'm going to get into the topic. But before I get into the topic, I want to hit you all with some wisdom for the week. I got two videos there.
 
 ## Scriptures Opened
 
-*[[8:24](https://www.youtube.com/watch?v=i69IDGod3KQ&t=504s)]* **In The News: Wisdom for the week, the first video: "Ego kills growth because the moment you think you know everything, you stop learning."** — So it says ego kill growth because from the time you think you know everything, you stop from growing. Okay, I want all of you all to take that in mind. Every day you supposed to be learning something new and you're supposed to be growing. So when you got that type of spirit on you, you're going to stay stagnant and you're not going to mature and you're not going to grow. No matter what level you at, there's always room for more growth.
+*[[8:56](https://www.youtube.com/watch?v=i69IDGod3KQ&t=536s)]* **In The News: Wisdom for the week, the first video: "Ego kills growth because the moment you think you know everything, you stop learning."** — So it says ego kill growth because from the time you think you know everything, you stop from growing. Okay, I want all of you all to take that in mind. Every day you supposed to be learning something new and you're supposed to be growing. So when you got that type of spirit on you, you're going to stay stagnant and you're not going to mature and you're not going to grow. No matter what level you at, there's always room for more growth.
 
-*[[11:20](https://www.youtube.com/watch?v=i69IDGod3KQ&t=680s)]* **In The News: The same video: "Fear kills dreams because you can't reach a new life by holding on to your old comfort."** — A lot of time fear jump on brothers and sisters and fear kill dreams. You fear to make certain moves because you are comfortable where you at in your life.
+*[[11:24](https://www.youtube.com/watch?v=i69IDGod3KQ&t=684s)]* **In The News: The same video: "Fear kills dreams because you can't reach a new life by holding on to your old comfort."** — A lot of time fear jump on brothers and sisters and fear kill dreams. You fear to make certain moves because you are comfortable where you at in your life.
 
-**[Wisdom of Solomon 17:12](/bible/wisdom-of-solomon/17#v12)**  *[[13:07](https://www.youtube.com/watch?v=i69IDGod3KQ&t=787s)]*
+**[Wisdom of Solomon 17:12](/bible/wisdom-of-solomon/17#v12)**  *[[13:22](https://www.youtube.com/watch?v=i69IDGod3KQ&t=802s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/17#v12)</sup> For fear is nothing else but a betraying of the succours which reason offereth.
 
@@ -34,9 +34,9 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy", "satan", "unity"]
 - Which reason offereth: You are reasoning within yourself. So the fear comes up and say, yo, I'm going to lose this comfortability if I do this and if I do that.
 
 
-*[[14:02](https://www.youtube.com/watch?v=i69IDGod3KQ&t=842s)]* **In The News: The same video: "Anger kills wisdom because a moment of rage can destroy years of understanding."** — So anger, it kills wisdom. When you angry and you got bitterness, it's going to kill wisdom. So that's why when you're angry, it's good not to speak. It's good to be, you know what, I'm mad right now. Let me just be quiet. I might say something that I cannot take back.
+*[[14:31](https://www.youtube.com/watch?v=i69IDGod3KQ&t=871s)]* **In The News: The same video: "Anger kills wisdom because a moment of rage can destroy years of understanding."** — So anger, it kills wisdom. When you angry and you got bitterness, it's going to kill wisdom. So that's why when you're angry, it's good not to speak. It's good to be, you know what, I'm mad right now. Let me just be quiet. I might say something that I cannot take back.
 
-**[Wisdom of Solomon 1:4-5](/bible/wisdom-of-solomon/1#v4)**  *[[14:54](https://www.youtube.com/watch?v=i69IDGod3KQ&t=894s)]*
+**[Wisdom of Solomon 1:4-5](/bible/wisdom-of-solomon/1#v4)**  *[[15:56](https://www.youtube.com/watch?v=i69IDGod3KQ&t=956s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/1#v4)</sup> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.
 >
@@ -49,13 +49,13 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy", "satan", "unity"]
 - For into a malicious soul wisdom shall not enter: Into a hateful angry soul wisdom shall not enter. Into a malicious soul, a hateful soul, wisdom is not going to enter.
 
 
-*[[15:44](https://www.youtube.com/watch?v=i69IDGod3KQ&t=944s)]* **In The News: The same video: "Jealousy kills peace because you can't enjoy your own journey while watching someone else's."** — So it said jealousy can kill peace. You can't enjoy your experience if you're watching other people and you're jealous of other people. A lot of time you got sisters will look at somebody else house or will watch at the grass on somebody else lawn and they see that grass is greener than theirs. And you know what's an example of that? Social media. A lot of you all see brothers and sisters on social media and they put on a front and they act like everything is good and they show it to the world. So all you all be careful. The grass is not always green on the other side. So what you got to do is water your grass on your lawn, on your property, and make it grow well instead of watching out other people.
+*[[16:33](https://www.youtube.com/watch?v=i69IDGod3KQ&t=993s)]* **In The News: The same video: "Jealousy kills peace because you can't enjoy your own journey while watching someone else's."** — So it said jealousy can kill peace. You can't enjoy your experience if you're watching other people and you're jealous of other people. A lot of time you got sisters will look at somebody else house or will watch at the grass on somebody else lawn and they see that grass is greener than theirs. And you know what's an example of that? Social media. A lot of you all see brothers and sisters on social media and they put on a front and they act like everything is good and they show it to the world. So all you all be careful. The grass is not always green on the other side. So what you got to do is water your grass on your lawn, on your property, and make it grow well instead of watching out other people.
 
-*[[22:02](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1322s)]* **In The News: The same video again: "Jealousy kills peace because you can't enjoy your own journey while watching someone else's."** — Stop watching other people journey. Focus on your journey.
+*[[22:39](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1359s)]* **In The News: The same video again: "Jealousy kills peace because you can't enjoy your own journey while watching someone else's."** — Stop watching other people journey. Focus on your journey.
 
-*[[22:55](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1375s)]* **In The News: Wisdom for the week, the second video: "Correction feels like judgment when you don't want to change."** — That's some heavy stuff right there. So a lot of time, when you correct someone, brothers and sisters watch at it as condemnation or judgment. You want to hold on to that bad part of yourself and you don't want to change it. So when someone criticize you, you watch at it as an attack. Wisdom for the week, brothers and sisters. Not every criticism is an attack. When somebody correct you, it's not about hatred. When you are criticized, always examine yourself and ask yourself the two W's. You got to see yourself. That's the only way you could grow. Constructive criticism.
+*[[23:06](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1386s)]* **In The News: Wisdom for the week, the second video: "Correction feels like judgment when you don't want to change."** — That's some heavy stuff right there. So a lot of time, when you correct someone, brothers and sisters watch at it as condemnation or judgment. You want to hold on to that bad part of yourself and you don't want to change it. So when someone criticize you, you watch at it as an attack. Wisdom for the week, brothers and sisters. Not every criticism is an attack. When somebody correct you, it's not about hatred. When you are criticized, always examine yourself and ask yourself the two W's. You got to see yourself. That's the only way you could grow. Constructive criticism.
 
-**[Proverbs 15:10](/bible/proverbs/15#v10)**  *[[26:25](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1585s)]*
+**[Proverbs 15:10](/bible/proverbs/15#v10)**  *[[26:54](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1614s)]*
 
 > <sup>[10](/bible/proverbs/15#v10)</sup> Correction is grievous unto him that forsaketh the way: and he that hateth reproof shall die.
 
@@ -70,11 +70,11 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy", "satan", "unity"]
 
 *[[31:18](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1878s)]* **In The News: The thumbnail video: "Keeping the unity doesn't mean we never clash. It means we humble ourselves when we do that."** — That's fire right there. So to endeavor to keep the unity. Endeavoring to keep the unity.
 
-*[[31:18](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1878s)]* **The lesson** — I like watching them small little clips, them little motivational stuff. A lot of them stuff I be watching and comparing it to the scripture. It be some heavy stuff though. The lesson I'm touching on today is endeavoring to keep the unity.
+*[[31:28](https://www.youtube.com/watch?v=i69IDGod3KQ&t=1888s)]* **The lesson** — I like watching them small little clips, them little motivational stuff. A lot of them stuff I be watching and comparing it to the scripture. It be some heavy stuff though. The lesson I'm touching on today is endeavoring to keep the unity.
 
-*[[33:53](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2033s)]* **Endeavoring to keep the unity** — Now Malachi be going over this a lot. But I'm going to touch on it today. And I see what Satan be doing in a lot of the schools all over the world that we have, that a lot of you brothers and sisters is waking up to this truth, and there's conflicts arising among some of y'all. That's what this lesson is about, endeavoring to keep the unity. We have to endeavor to keep unity because the Most High God is about unity. And anytime we allow that unity to be broken, where you can't forgive your brother or there's division amongst us, guess what? You have lost. I'm not going to say we have lost, because the scripture says that this kingdom that the Lord is building is never going to be destroyed. But you have lost.
+*[[33:49](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2029s)]* **Endeavoring to keep the unity** — Now Malachi be going over this a lot. But I'm going to touch on it today. And I see what Satan be doing in a lot of the schools all over the world that we have, that a lot of you brothers and sisters is waking up to this truth, and there's conflicts arising among some of y'all. That's what this lesson is about, endeavoring to keep the unity. We have to endeavor to keep unity because the Most High God is about unity. And anytime we allow that unity to be broken, where you can't forgive your brother or there's division amongst us, guess what? You have lost. I'm not going to say we have lost, because the scripture says that this kingdom that the Lord is building is never going to be destroyed. But you have lost.
 
-**[Ephesians 4:1-2](/bible/ephesians/4#v1)**  *[[38:31](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2311s)]*
+**[Ephesians 4:1-2](/bible/ephesians/4#v1)**  *[[38:52](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2332s)]*
 
 > <sup>[1](/bible/ephesians/4#v1)</sup> I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called,
 >
@@ -108,7 +108,7 @@ Reading from A definition of forbearing, on screen  *[[39:28](https://www.youtub
 </div>
 
 
-**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[40:23](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2423s)]*
+**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[41:06](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2466s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
@@ -117,7 +117,7 @@ Reading from A definition of forbearing, on screen  *[[39:28](https://www.youtub
 
 <div class="reading">
 
-Reading from A definition of endeavor, on screen ("I sent you all a definition of endeavor. A screenshot.")  *[[41:18](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2478s)]*
+Reading from A definition of endeavor, on screen ("I sent you all a definition of endeavor. A screenshot.")  *[[41:59](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2519s)]*
 
 > Endeavoring means actively trying,
 
@@ -134,11 +134,11 @@ Reading from A definition of endeavor, on screen ("I sent you all a definition o
 </div>
 
 
-*[[42:28](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2548s)]* **Why we have to strive** — So why is it we got to try hard to keep unity? Because unity is not something that we are accustomed doing. But God says we must endeavor to keep unity and peace with each other. Why is Paul saying this? Because let me tell you all something. Satan job is to bring division. Satan job is to bring disunity.
+*[[42:44](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2564s)]* **Why we have to strive** — So why is it we got to try hard to keep unity? Because unity is not something that we are accustomed doing. But God says we must endeavor to keep unity and peace with each other. Why is Paul saying this? Because let me tell you all something. Satan job is to bring division. Satan job is to bring disunity.
 
 Endeavoring to keep the unity of the Spirit in the bond of peace. So we must strive hard to keep unity, cuz unity is not easy to keep. Why? Because some people going to get you on your nerves. What's that word that we read early on? Forbearing. You got to forbear them, meaning you got to forgive and you got to try hard to keep that unity and keep peace with each other.
 
-**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[45:36](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2736s)]*
+**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[45:38](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2738s)]*
 
 > <sup>[11](/bible/2-corinthians/2#v11)</sup> Lest Satan should get an advantage of us: for we are not ignorant of his devices.
 
@@ -149,7 +149,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - For we are not ignorant of his devices: To be ignorant of something, meaning you don't know. Well, I will say some of you all are ignorant of Satan devices. That's why you carry grudges against each other. Satan will use that negative feeling that you got towards that person. Even if that person did you something wrong, Satan will use that to destroy you.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[48:47](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2927s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[49:13](https://www.youtube.com/watch?v=i69IDGod3KQ&t=2953s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -160,7 +160,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Walketh about, seeking whom he may devour: A lion, he's gonna hide. He's going to wait for the right opportune moment until he can see that one prey that's separated himself from the flock, so that way he can get the weakest one, so he can devour that one and attack that one where there's nobody else to protect him. So when you are unified, it's harder for Satan to attack and destroy. But once you start pulling to yourself and you start straying on by yourself, guess what? It's easy for that lion to pick you off. We are only stronger through unity. Division, that's Satan device.
 
 
-**[Romans 16:17](/bible/romans/16#v17)**  *[[52:49](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3169s)]*
+**[Romans 16:17](/bible/romans/16#v17)**  *[[53:00](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3180s)]*
 
 > <sup>[17](/bible/romans/16#v17)</sup> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
 
@@ -173,11 +173,11 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Contrary to the doctrine which ye have learned: Some of you all might come up with some stupid doctrine. The flat earth. That doctrine is so old, man. Oh, well, the earth is flat, but the scripture said the circle of the earth. So they said, okay, it's a flat circle. What about the moon? Is the moon flat? Is the sun flat? Is the planet Jupiter flat? Is Mars flat? So all these planet God created, all of them is a circle, but just earth is flat.
 
 
-*[[59:31](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3571s)]* **In The News: A sound bite: "Guys are"** — Even you brothers, some of y'all that's in IUIC that we keep kicking out of here with that flat earth dumb stupid doctrine. doctrine you'll be coming up in here with. Come on, man. The earth is flat. The moon is flat. The sun, the other planets flat. So just the earth. Come on, man. Circle. Not flat like a pancake.
+*[[59:34](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3574s)]* **In The News: A sound bite: "Guys are"** — Even you brothers, some of y'all that's in IUIC that we keep kicking out of here with that flat earth dumb stupid doctrine. doctrine you'll be coming up in here with. Come on, man. The earth is flat. The moon is flat. The sun, the other planets flat. So just the earth. Come on, man. Circle. Not flat like a pancake.
 
-*[[59:31](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3571s)]* And avoid them. Get rid of them. That's what we going to do with a lot of you brothers and sisters.
+*[[1:00:26](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3626s)]* And avoid them. Get rid of them. That's what we going to do with a lot of you brothers and sisters.
 
-**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:00:29](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3629s)]*
+**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:00:57](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3657s)]*
 
 > <sup>[25](/bible/matthew/12#v25)</sup> And Jesus knew their thoughts, and said unto them, Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand:
 
@@ -188,9 +188,9 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Every city or house divided against itself shall not stand: And that does not mean, okay, you might be cool with this sister because you have a lot in common, or this brother might be cool with this brother because they got a lot in common. I ain't talking about that. Because I'm telling you, some of y'all I don't mess with. But on a personal note, I'm not inviting you to my house. So don't get it confused. If a sister does not allow another sister to her house, that's like, oh, she's not Christlike. Sister, I don't know you like that. You got to prove a friend.
 
 
-*[[1:03:49](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3829s)]* Now what I'm going to show you all is certain instances in the scriptures that division arise.
+*[[1:04:03](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3843s)]* Now what I'm going to show you all is certain instances in the scriptures that division arise.
 
-**[1 Samuel 18:7-9](/bible/1-samuel/18#v7)**  *[[1:03:49](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3829s)]*
+**[1 Samuel 18:7-9](/bible/1-samuel/18#v7)**  *[[1:04:28](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3868s)]*
 
 > <sup>[7](/bible/1-samuel/18#v7)</sup> And the women answered one another as they played, and said, Saul hath slain his thousands, and David his ten thousands.
 >
@@ -203,7 +203,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - And Saul eyed David from that day and forward: What does it mean when he said he eyed him? He envied him. Or he start watching him. And you know the scripture talk about having an evil eye. Like sometime some brothers go like, yo, I'm watching that dude, man. So Saul had an evil eye towards David because of jealousy, envy. But Saul envied him. Why? Because the people start honoring David more than him. So that was division. Envy bring division also.
 
 
-**[1 Samuel 26:18-19](/bible/1-samuel/26#v18)**  *[[1:05:48](https://www.youtube.com/watch?v=i69IDGod3KQ&t=3948s)]*
+**[1 Samuel 26:18-19](/bible/1-samuel/26#v18)**  *[[1:06:40](https://www.youtube.com/watch?v=i69IDGod3KQ&t=4000s)]*
 
 > <sup>[18](/bible/1-samuel/26#v18)</sup> And he said, Wherefore doth my lord thus pursue after his servant? for what have I done? or what evil is in mine hand?
 
@@ -222,7 +222,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - But if they be the children of men: Now let me tell you all something. Nobody could come and say, your Deacon Malachiyah say this about you. Because whatever views or whatever I think concerning any one of y'all, I will tell you first. Let me tell you all something. Whatever you can say to someone to their face, don't say it behind their back.
 
 
-**[Sirach 28:13](/bible/sirach/28#v13)**  *[[1:16:09](https://www.youtube.com/watch?v=i69IDGod3KQ&t=4569s)]*
+**[Sirach 28:13](/bible/sirach/28#v13)**  *[[1:16:38](https://www.youtube.com/watch?v=i69IDGod3KQ&t=4598s)]*
 
 > <sup>[13](/bible/sirach/28#v13)</sup> Curse the whisperer and doubletongued: for such have destroyed many that were at peace.
 
@@ -233,7 +233,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - And doubletongued: Double tongue is you in my face, hey, shalom Deacon, Most High in Christ bless, and behind my back, yo, Deacon ain't right, you heard what he said about you. That's the double tongue. Your tongue is like a snake. You a freaking snake. You go both way. You got split tongue. So if somebody come to you whispering on some double tongue stuff, you got to call him out. Did you ever spoke to the person about what you saying to me? If they say no, so why are you speaking to me about this? I'm telling you all, those of you that listen and say nothing is because you are evil just like that person. And what that person is bringing? Division.
 
 
-**[1 Samuel 26:19](/bible/1-samuel/26#v19)**  *[[1:18:53](https://www.youtube.com/watch?v=i69IDGod3KQ&t=4733s)]*
+**[1 Samuel 26:19](/bible/1-samuel/26#v19)**  *[[1:19:30](https://www.youtube.com/watch?v=i69IDGod3KQ&t=4770s)]*
 
 > <sup>[19](/bible/1-samuel/26#v19)</sup> Now therefore, I pray thee, let my lord the king hear the words of his servant. If the Lord have stirred thee up against me, let him accept an offering: but if they be the children of men, cursed be they before the Lord; for they have driven me out this day from abiding in the inheritance of the Lord, saying, Go, serve other gods.
 
@@ -242,7 +242,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - For they have driven me out this day from abiding in the inheritance of the Lord: So they driven out David. He was on the run from Saul.
 
 
-**[Acts 15:36-39](/bible/acts/15#v36)**  *[[1:20:30](https://www.youtube.com/watch?v=i69IDGod3KQ&t=4830s)]*
+**[Acts 15:36-39](/bible/acts/15#v36)**  *[[1:21:11](https://www.youtube.com/watch?v=i69IDGod3KQ&t=4871s)]*
 
 > <sup>[36](/bible/acts/15#v36)</sup> And some days after Paul said unto Barnabas, Let us go again and visit our brethren in every city where we have preached the word of the Lord, and see how they do.
 
@@ -263,14 +263,14 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - And the contention was so sharp between them: So who was at fault here? Somebody had Satan on them. Paul had Satan on him. What does contention mean? Strife. So was Paul a righteous man? Yes, Paul was a righteous man. But contention rose up between Barnabas and Paul and division took place. Division took place for a time. Let me say it, for a time.
 
 
-**[Proverbs 13:10](/bible/proverbs/13#v10)**  *[[1:24:20](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5060s)]*
+**[Proverbs 13:10](/bible/proverbs/13#v10)**  *[[1:25:06](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5106s)]*
 
 > <sup>[10](/bible/proverbs/13#v10)</sup> Only by pride cometh contention: but with the well advised is wisdom.
 
 - Only by pride cometh contention: So how contention comes? By pride. So who had pride on him? Paul had pride on him. Paul saw how Satan jumped on him and caused disunity between him and Barnabas. But guess what? He fixed it though.
 
 
-**[Galatians 2:9](/bible/galatians/2#v9)**  *[[1:26:28](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5188s)]*
+**[Galatians 2:9](/bible/galatians/2#v9)**  *[[1:27:05](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5225s)]*
 
 > <sup>[9](/bible/galatians/2#v9)</sup> And when James, Cephas, and John, who seemed to be pillars, perceived the grace that was given unto me, they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision.
 
@@ -281,7 +281,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - That we should go unto the heathen: So the heathen there is talking about the northern kingdom. It's talking about all people that was brought up in heathen customs. Paul was still under the twelve apostles. He wasn't just doing his own thing. They said that they were so bad that they call them Mars and Mercury or something like that.
 
 
-**[2 Timothy 4:11](/bible/2-timothy/4#v11)**  *[[1:29:27](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5367s)]*
+**[2 Timothy 4:11](/bible/2-timothy/4#v11)**  *[[1:30:17](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5417s)]*
 
 > <sup>[11](/bible/2-timothy/4#v11)</sup> Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry.
 
@@ -290,7 +290,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - For he is profitable to me for the ministry: So before, Paul said Mark ain't right. Now we're reading down the line, Paul said, yo, Mark is profitable for the gospel, for the ministry. So over that time, Paul learned unity. That's why he's saying, listen, you have to endeavor to keep unity. Because he like, yo, I did not in the beginning. I did not try hard. And I allow Satan to bring division between me, Mark, and Barnabas. And we doesn't know what happened to Barnabas, but he ain't mentioned Barnabas here, meaning Barnabas most likely was probably already dead, because he doesn't hear about Barnabas again. So Paul learned. Paul evolved. You do not understand certain things unless you go through it first.
 
 
-**[Philippians 4:12](/bible/philippians/4#v12)**  *[[1:32:12](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5532s)]*
+**[Philippians 4:12](/bible/philippians/4#v12)**  *[[1:32:41](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5561s)]*
 
 > <sup>[12](/bible/philippians/4#v12)</sup> I know both how to be abased, and I know how to abound: every where and in all things I am instructed both to be full and to be hungry, both to abound and to suffer need.
 
@@ -301,9 +301,9 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Both to abound and to suffer need: So Paul knew what it mean to suffer need.
 
 
-*[[1:34:00](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5640s)]* **What causes division** — Okay, I got to speed stuff up. The things that cause division is offenses. Murmuring, backbiting, envy, bitterness, grudge, being unforgiving. All these things cause division.
+*[[1:34:08](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5648s)]* **What causes division** — Okay, I got to speed stuff up. The things that cause division is offenses. Murmuring, backbiting, envy, bitterness, grudge, being unforgiving. All these things cause division.
 
-**[Luke 17:1-5](/bible/luke/17#v1)**  *[[1:34:00](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5640s)]*
+**[Luke 17:1-5](/bible/luke/17#v1)**  *[[1:34:49](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5689s)]*
 
 > <sup>[1](/bible/luke/17#v1)</sup> Then said he unto the disciples, It is impossible but that offences will come: but woe unto him, through whom they come!
 
@@ -332,7 +332,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - And the apostles said unto the Lord, Increase our faith: That's how you keep unity. You keep unity by forbearing, by forgiving.
 
 
-**[2 Timothy 2:20](/bible/2-timothy/2#v20)**  *[[1:38:37](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5917s)]*
+**[2 Timothy 2:20](/bible/2-timothy/2#v20)**  *[[1:39:07](https://www.youtube.com/watch?v=i69IDGod3KQ&t=5947s)]*
 
 > <sup>[20](/bible/2-timothy/2#v20)</sup> But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour.
 
@@ -341,7 +341,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - And some to honour, and some to dishonour: In the house of Israel, there are vessels to honor and vessels to dishonor. Some of you brothers and sisters is honorable and some of you all are dishonorable. Somebody come and told you, yo, what you did to me, it hurt and it's wrong. What a honorable person going to do? They going to say, I'm sorry, and they gonna fix it. A dishonorable person is going to say, well, I didn't mean it like that and I ain't saying sorry. But there's ways to deal with the dishonorable brothers and sisters. If you are causing division and offenses and you don't want to fix it, the scripture says, make him be as a publican.
 
 
-**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[1:40:27](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6027s)]*
+**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[1:41:05](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6065s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -360,7 +360,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Let him be unto thee as an heathen man and a publican: So what you doing to that brother that causing that offense, that don't want to change and don't want to acknowledge his faults? You kicking him out. You treating him as a heathen and a publican.
 
 
-**[Matthew 16:22-23](/bible/matthew/16#v22)**  *[[1:42:20](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6140s)]*
+**[Matthew 16:22-23](/bible/matthew/16#v22)**  *[[1:43:24](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6204s)]*
 
 > <sup>[22](/bible/matthew/16#v22)</sup> Then Peter took him, and began to rebuke him, saying, Be it far from thee, Lord: this shall not be unto thee.
 >
@@ -373,7 +373,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - But those that be of men: But you worrying about the things of men. I go here to show you even leaders could make mistakes. Satan jumped on Peter, and Peter was going against what the scripture said. And Christ says, listen, you are offense unto me, Peter.
 
 
-**[Galatians 2:11-14](/bible/galatians/2#v11)**  *[[1:45:13](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6313s)]*
+**[Galatians 2:11-14](/bible/galatians/2#v11)**  *[[1:45:27](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6327s)]*
 
 > <sup>[11](/bible/galatians/2#v11)</sup> But when Peter was come to Antioch, I withstood him to the face, because he was to be blamed.
 
@@ -398,7 +398,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - I said unto Peter before them all: So what Paul end up doing to Peter? He end up correcting him. Because guess what? Satan jumped on Peter and he was causing division. But the key thing is learning from it. And the Lord will always send somebody, another prophet, to correct you. That's why Paul had to check Peter and Barnabas and them in front of everyone. So I'm showing you all, even our forefathers made mistakes, but they fixed it. And they grow into these great leaders that we read about today.
 
 
-**[1 Corinthians 6:6-7](/bible/1-corinthians/6#v6)**  *[[1:48:03](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6483s)]*
+**[1 Corinthians 6:6-7](/bible/1-corinthians/6#v6)**  *[[1:48:52](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6532s)]*
 
 > <sup>[6](/bible/1-corinthians/6#v6)</sup> But brother goeth to law with brother, and that before the unbelievers.
 
@@ -409,7 +409,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Why do ye not rather take wrong: So brothers and sisters, sometime is good to take the wrong. Why am I taking the wrong? To keep unity, because I don't want to fight with you. I see Satan on you trying to pull us into confrontation. And I don't want to fight with you. That kill it. You take the wrong and you forgot about it, because you trying to keep unity. Sometime it's good to take the wrong to keep the unity.
 
 
-**[Sirach 28:7-8](/bible/sirach/28#v7)**  *[[1:50:06](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6606s)]*
+**[Sirach 28:7-8](/bible/sirach/28#v7)**  *[[1:50:56](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6656s)]*
 
 > <sup>[7](/bible/sirach/28#v7)</sup> Remember the commandments, and bear no malice to thy neighbour: remember the covenant of the Highest, and wink at ignorance.
 
@@ -426,7 +426,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - For a furious man will kindle strife: A furious man will kindle strife.
 
 
-**[Sirach 10:6](/bible/sirach/10#v6)**  *[[1:52:46](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6766s)]*
+**[Sirach 10:6](/bible/sirach/10#v6)**  *[[1:53:04](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6784s)]*
 
 > <sup>[6](/bible/sirach/10#v6)</sup> Bear not hatred to thy neighbour for every wrong; and do nothing at all by injurious practices.
 
@@ -435,7 +435,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - And do nothing at all by injurious practices: Don't do nothing to pay them back, like to injure them, or that person did this to me, I'm going to do it back to them. You all know that saying, he that dig a ditch, he going to fall in it. Time going to reveal everything. Always remember that. If a brother ain't right, time going to reveal.
 
 
-**[Sirach 19:13-17](/bible/sirach/19#v13)**  *[[1:54:32](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6872s)]*
+**[Sirach 19:13-17](/bible/sirach/19#v13)**  *[[1:54:41](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6881s)]*
 
 > <sup>[13](/bible/sirach/19#v13)</sup> Admonish a friend, it may be he hath not done it: and if he have done it, that he do it no more.
 
@@ -464,7 +464,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Give place to the law of the most High: Give place to the law of the Lord.
 
 
-**[1 Corinthians 13:4-5](/bible/1-corinthians/13#v4)**  *[[1:56:18](https://www.youtube.com/watch?v=i69IDGod3KQ&t=6978s)]*
+**[1 Corinthians 13:4-5](/bible/1-corinthians/13#v4)**  *[[1:57:09](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7029s)]*
 
 > <sup>[4](/bible/1-corinthians/13#v4)</sup> Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,
 >
@@ -475,7 +475,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 - Thinketh no evil: And the key thing is charity thinketh no evil. Now let me tell you all something. A lot of the problems that arise in how you deal with each other is evil thoughts. Satan will play with your thoughts. But how you deal with that? You say, charity thinketh no evil. If you got that true love, probably the brother didn't mean it like that. So charity, we must control our thoughts. Don't let Satan bring division in your mind and put thoughts in your mind.
 
 
-**[Sirach 3:24](/bible/sirach/3#v24)**  *[[1:58:08](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7088s)]*
+**[Sirach 3:24](/bible/sirach/3#v24)**  *[[1:58:36](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7116s)]*
 
 > <sup>[24](/bible/sirach/3#v24)</sup> For many are deceived by their own vain opinion; and an evil suspicion hath overthrown their judgment.
 
@@ -486,7 +486,7 @@ Endeavoring to keep the unity of the Spirit in the bond of peace. So we must str
 
 <div class="reading">
 
-Reading from A definition of evil surmising, on screen  *[[1:59:05](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7145s)]*
+Reading from A definition of evil surmising, on screen  *[[1:59:13](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7153s)]*
 
 > Evil surmising means assuming the worst motives or intentions about someone without solid evidence.
 
@@ -523,14 +523,14 @@ Reading from A definition of evil surmising, on screen  *[[1:59:05](https://www.
 </div>
 
 
-**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[2:02:50](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7370s)]*
+**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[2:03:06](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7386s)]*
 
 > <sup>[28](/bible/proverbs/25#v28)</sup> He that hath no rule over his own spirit is like a city that is broken down, and without walls.
 
 - He that hath no rule over his own spirit is like a city that is broken down, and without walls: Your spirit is where your mind, right? So if you don't got control over your thoughts, it says you are like a city without walls, meaning it's easy for Satan, or our enemy, to come in and attack you. How does Satan attack us? With our mind. The scripture says, charity think no evil. Probably the brother didn't mean it that way.
 
 
-**[1 Corinthians 9:24-27](/bible/1-corinthians/9#v24)**  *[[2:03:44](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7424s)]*
+**[1 Corinthians 9:24-27](/bible/1-corinthians/9#v24)**  *[[2:04:10](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7450s)]*
 
 > <sup>[24](/bible/1-corinthians/9#v24)</sup> Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.
 
@@ -553,7 +553,7 @@ Reading from A definition of evil surmising, on screen  *[[1:59:05](https://www.
 - But I keep under my body, and bring it into subjection: So how you bring your body into subjection? You bring this body into subjection with your mind. You control what comes from your mind. You control the thoughts. You tell the mind, charity think no evil. I'm not going to hate this brother. We all have to learn to control our thoughts, because our thoughts becomes action, and our actions become who we are.
 
 
-**[Ephesians 4:3-6](/bible/ephesians/4#v3)**  *[[2:06:23](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7583s)]*
+**[Ephesians 4:3-6](/bible/ephesians/4#v3)**  *[[2:06:46](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7606s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
@@ -574,7 +574,7 @@ Reading from A definition of evil surmising, on screen  *[[1:59:05](https://www.
 - One God and Father of all: And there's one God and father of all.
 
 
-**[Psalms 133:1-2](/bible/psalms/133#v1)**  *[[2:07:18](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7638s)]*
+**[Psalms 133:1-2](/bible/psalms/133#v1)**  *[[2:07:51](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7671s)]*
 
 > <sup>[1](/bible/psalms/133#v1)</sup> Behold, how good and how pleasant it is for brethren to dwell together in unity!
 
@@ -585,7 +585,7 @@ Reading from A definition of evil surmising, on screen  *[[1:59:05](https://www.
 - It is like the precious ointment upon the head: It's like that precious ointment that Aaron used. So the Lord love unity.
 
 
-**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[2:08:09](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7689s)]*
+**[1 Peter 3:8-9](/bible/1-peter/3#v8)**  *[[2:08:47](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7727s)]*
 
 > <sup>[8](/bible/1-peter/3#v8)</sup> Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous:
 
@@ -608,7 +608,7 @@ Reading from A definition of evil surmising, on screen  *[[1:59:05](https://www.
 
 ## In Closing
 
-*[[2:09:01](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7741s)]* All right. With that, Most High in Christ bless you all. Keep the unity. We must endeavor to keep the unity in the bond of peace.
+*[[2:09:41](https://www.youtube.com/watch?v=i69IDGod3KQ&t=7781s)]* All right. With that, Most High in Christ bless you all. Keep the unity. We must endeavor to keep the unity in the bond of peace.
 
 ---
 

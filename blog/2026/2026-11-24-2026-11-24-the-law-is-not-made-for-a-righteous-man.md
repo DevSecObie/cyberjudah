@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 
 ## Introduction
 
-*[[7:07](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=427s)]* All right. All right. More praise to the Most High. Happy feast to y'all. Happy feast day, brothers. Happy feast day, sisters. It's still people coming in. I know it's kind of early, but I also know that some of y'all have to work. Some of y'all are coming from work, or have to be at work tomorrow. So, I will not keep you here too long. But we do have to go over some things tonight that I feel are imperative, because these are plaguing the congregation. Maybe congregations, as far as I know, but definitely this one in particular. Today's class is entitled The Law is Not Made for a Righteous Man. It's not too long, but I want to start off on a different note. I'm going to cover a few things at one time. I think I have the time to do it.
+*[[7:24](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=444s)]* All right. All right. More praise to the Most High. Happy feast to y'all. Happy feast day, brothers. Happy feast day, sisters. It's still people coming in. I know it's kind of early, but I also know that some of y'all have to work. Some of y'all are coming from work, or have to be at work tomorrow. So, I will not keep you here too long. But we do have to go over some things tonight that I feel are imperative, because these are plaguing the congregation. Maybe congregations, as far as I know, but definitely this one in particular. Today's class is entitled The Law is Not Made for a Righteous Man. It's not too long, but I want to start off on a different note. I'm going to cover a few things at one time. I think I have the time to do it.
 
 ## Scriptures Opened
 
-**[Sirach 33:7-9](/bible/sirach/33#v7)**  *[[8:02](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=482s)]*
+**[Sirach 33:7-9](/bible/sirach/33#v7)**  *[[8:50](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=530s)]*
 
 > <sup>[7](/bible/sirach/33#v7)</sup> Why doth one day excel another, when as all the light of every day in the year is of the sun?
 
@@ -42,9 +42,9 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and some of them hath he made ordinary days: So why did I go here? Because the Lord is the one who determines which days are ordinary days and which days are hallowed. He altered seasons and feasts. What is used to determine the seasons and the feast?
 
 
-*[[10:28](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=628s)]* **Thanksgiving week** — Because many of you who may be watching, or may not be here for some ungodly reason, if you can be here, you may be out here with your family celebrating the massacre and bloodshed of your brothers and sisters who are still inhabited this land originally, because Thanksgiving is about the massacre and murdering of our brothers and sisters on this side of the world who were not brought here on slave ships. Okay, those are our brothers as well.
+*[[10:36](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=636s)]* **Thanksgiving week** — Because many of you who may be watching, or may not be here for some ungodly reason, if you can be here, you may be out here with your family celebrating the massacre and bloodshed of your brothers and sisters who are still inhabited this land originally, because Thanksgiving is about the massacre and murdering of our brothers and sisters on this side of the world who were not brought here on slave ships. Okay, those are our brothers as well.
 
-**[Sirach 43:6-9](/bible/sirach/43#v6)**  *[[11:23](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=683s)]*
+**[Sirach 43:6-9](/bible/sirach/43#v6)**  *[[11:28](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=688s)]*
 
 > <sup>[6](/bible/sirach/43#v6)</sup> He made the moon also to serve in her season for a declaration of times, and a sign of the world.
 
@@ -73,9 +73,9 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - an ornament giving light in the highest places of the Lord: It is the light that gives us declaration and the sign of times. The light of the moon is what determines an ordinary day as opposed to a high day. That's why I start off at Sirach 33, because the moon lets us know when those days begin and when they end.
 
 
-*[[14:26](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=866s)]* Now why am I going here? Because as you know, this week, what so-called folly day is taking place? This week is Thanksgiving. Is that dedicated to the moon? No. Did God give us the declaration to celebrate that feast day? No. So it's an ordinary day. It's not a high day. Where in the Bible do we read about Thanksgiving being a high day? We don't read it at all. It ain't biblical.
+*[[15:14](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=914s)]* Now why am I going here? Because as you know, this week, what so-called folly day is taking place? This week is Thanksgiving. Is that dedicated to the moon? No. Did God give us the declaration to celebrate that feast day? No. So it's an ordinary day. It's not a high day. Where in the Bible do we read about Thanksgiving being a high day? We don't read it at all. It ain't biblical.
 
-**[Genesis 1:14-16](/bible/genesis/1#v14)**  *[[15:19](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=919s)]*
+**[Genesis 1:14-16](/bible/genesis/1#v14)**  *[[15:44](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=944s)]*
 
 > <sup>[14](/bible/genesis/1#v14)</sup> And God said, Let there be lights in the firmament of the heaven to divide the day from the night; and let them be for signs, and for seasons, and for days, and years:
 
@@ -98,9 +98,9 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - he made the stars also: You can't use an unseen star to know how you're going now, can you? The light of the stars, light of the sun, light of the moon are used for us to give us guidance and declare where we are. Whether it be in terms of a feast day, in terms of a season, and even in terms of location. The moon determines where you are in terms of what feast day you keep. The light.
 
 
-*[[17:36](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1056s)]* For those of y'all who are watching the class in your phone at a Thanksgiving table next to grandma, damn your evil ass.
+*[[18:20](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1100s)]* For those of y'all who are watching the class in your phone at a Thanksgiving table next to grandma, damn your evil ass.
 
-**[Matthew 9:10-17](/bible/matthew/9#v10)**  *[[18:24](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1104s)]*
+**[Matthew 9:10-17](/bible/matthew/9#v10)**  *[[18:31](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1111s)]*
 
 > <sup>[10](/bible/matthew/9#v10)</sup> And it came to pass, as Jesus sat at meat in the house, behold, many publicans and sinners came and sat down with him and his disciples.
 
@@ -145,9 +145,9 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - but they put new wine into new bottles, and both are preserved: But if you put new wine into a new bottle, then it's preserved. It stays. If you're still trying to put Thanksgiving into your life while celebrating another feast at the same time, like the new moon, but then Thanksgiving at the same time, eventually you're going to pop. You're going to burst. It's incompatible. You can't mix the two. That's what Christ said, you can't serve two masters. You can't serve both at the same time.
 
 
-*[[25:36](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1536s)]* Now, this lays to that scripture, but I'm just using the context of this week as an example. What Christ is saying in context is you must change inwardly and outwardly. You can't be Israel outside but do wicked things on the inside or secretly.
+*[[25:59](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1559s)]* Now, this lays to that scripture, but I'm just using the context of this week as an example. What Christ is saying in context is you must change inwardly and outwardly. You can't be Israel outside but do wicked things on the inside or secretly.
 
-**[Mark 2:15-20](/bible/mark/2#v15)**  *[[26:22](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1582s)]*
+**[Mark 2:15-20](/bible/mark/2#v15)**  *[[26:29](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1589s)]*
 
 > <sup>[15](/bible/mark/2#v15)</sup> And it came to pass, that, as Jesus sat at meat in his house, many publicans and sinners sat also together with Jesus and his disciples: for there were many, and they followed him.
 
@@ -168,7 +168,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and then shall they fast in those days: So that's repeating Matthew 9. Notice Christ didn't say those guys are followers of a fake Israelite camp. Christ answered that question. He didn't ignore them and go, "Oh, till you join me and follow me, you're not in the truth." That's not what Christ said here in Mark.
 
 
-**[1 Timothy 1:5-9](/bible/1-timothy/1#v5)**  *[[28:23](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1703s)]*
+**[1 Timothy 1:5-9](/bible/1-timothy/1#v5)**  *[[28:44](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1724s)]*
 
 > <sup>[5](/bible/1-timothy/1#v5)</sup> Now the end of the commandment is charity out of a pure heart, and of a good conscience, and of faith unfeigned:
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - Knowing this, that the law is not made for a righteous man: That's what Christ said earlier. A physician is not sent to those who are not sick. He's sent to those who are sick. The law is not made for those who are not sick. It's made for those who are sick. All of us in this room are sick. We all got something we battle all the time. No one's better than the other. At the end of the day, sin is sin regardless. Some of us battle with bitterness, resentment, sodomy, drugs, whoredom, alcoholism, gluttony, hatred, anger, jealousy, vainglory, highmindedness. Because we're covered in this troublesome flesh of ours.
 
 
-**[Romans 7:24](/bible/romans/7#v24)**  *[[31:25](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1885s)]*
+**[Romans 7:24](/bible/romans/7#v24)**  *[[32:57](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=1977s)]*
 
 > <sup>[24](/bible/romans/7#v24)</sup> O wretched man that I am! who shall deliver me from the body of this death?
 
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - who shall deliver me from the body of this death: This is a deathly body, man. We're covered in this flesh and we got to fight it. We got to fight ourselves. The worst enemy is you. That's who your enemy going to be until Christ returns, is you. White man this, white man that, devil, devil, devil. Just true, true, true. But at the end of the day, the man you see in the mirror, the woman you see in the mirror, is the enemy you're going to fight off every day.
 
 
-**[1 Timothy 1:9](/bible/1-timothy/1#v9)**  *[[34:31](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=2071s)]*
+**[1 Timothy 1:9](/bible/1-timothy/1#v9)**  *[[34:49](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=2089s)]*
 
 > <sup>[9](/bible/1-timothy/1#v9)</sup> Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - but for the lawless and disobedient: For those that need a physician, those who are not whole. Look who the law is for. So I went there first. We are not whole. We are not healthy spiritually. We are sickly people. We are a sickly people.
 
 
-**[Isaiah 1:4-6](/bible/isaiah/1#v4)**  *[[35:17](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=2117s)]*
+**[Isaiah 1:4-6](/bible/isaiah/1#v4)**  *[[35:56](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=2156s)]*
 
 > <sup>[4](/bible/isaiah/1#v4)</sup> Ah sinful nation, a people laden with iniquity, a seed of evildoers, children that are corrupters: they have forsaken the Lord, they have provoked the Holy One of Israel unto anger, they are gone away backward.
 
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - which was committed to my trust: So the laws of God is committed to his trust. The laws of God are according to the glorious gospel.
 
 
-**[1 Timothy 1:12-16](/bible/1-timothy/1#v12)**  *[[52:51](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3171s)]*
+**[1 Timothy 1:12-16](/bible/1-timothy/1#v12)**  *[[52:54](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3174s)]*
 
 > <sup>[12](/bible/1-timothy/1#v12)</sup> And I thank Christ Jesus our Lord, who hath enabled me, for that he counted me faithful, putting me into the ministry;
 >
@@ -330,7 +330,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - which should hereafter believe on him to life everlasting: Meaning those that come in here battling them spirits. Those hereafter that come in here will most likely be guilty of some of these things listed in verse 9 to 10, and his longsuffering will fall upon them as it fell upon Paul. That's what Paul is saying here. A pattern. So many of you in here are battling those things listed in verses 9-10 in First Timothy, and you have to stop.
 
 
-**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[1:00:07](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3607s)]*
+**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[1:00:04](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3604s)]*
 
 > <sup>[10](/bible/1-corinthians/1#v10)</sup> Now I beseech you, brethren, by the name of our Lord Jesus Christ, that ye all speak the same thing, and that there be no divisions among you; but that ye be perfectly joined together in the same mind and in the same judgment.
 
@@ -347,7 +347,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and in the same judgment: And evil men understand not judgment. So if you don't understand judgment, you're evil. And if you're evil, you ain't perfectly joined with us. You can't be here with that confusion. Some of y'all feel that y'all are equal to your teachers. You on par with them. That makes it where you become imperfectly joined to us. When you start taking on that highminded spirit, it don't work that way.
 
 
-**[Romans 16:17-18](/bible/romans/16#v17)**  *[[1:01:36](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3696s)]*
+**[Romans 16:17-18](/bible/romans/16#v17)**  *[[1:02:21](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3741s)]*
 
 > <sup>[17](/bible/romans/16#v17)</sup> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
 
@@ -364,7 +364,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and by good words and fair speeches deceive the hearts of the simple: Then you begin to spread that ideology, that thought process, to others, causing what? An imperfection in the body. What should be joined together perfectly, you bringing in that imperfection. You become a virus in the body. No. Can't happen. Can't be a thing.
 
 
-**[Jude 1:19-23](/bible/jude/1#v19)**  *[[1:03:07](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3787s)]*
+**[Jude 1:19-23](/bible/jude/1#v19)**  *[[1:03:27](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=3807s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -391,7 +391,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - hating even the garment spotted by the flesh: What does it mean by hating even the garment spotted by the flesh?
 
 
-**[2 Peter 2:12-14](/bible/2-peter/2#v12)**  *[[1:09:59](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4199s)]*
+**[2 Peter 2:12-14](/bible/2-peter/2#v12)**  *[[1:10:16](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4216s)]*
 
 > <sup>[12](/bible/2-peter/2#v12)</sup> But these, as natural brute beasts, made to be taken and destroyed, speak evil of the things that they understand not; and shall utterly perish in their own corruption;
 
@@ -420,9 +420,9 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - beguiling unstable souls: That's the video game. Social media, a lot of that too. The world beguiling unstable souls.
 
 
-*[[1:16:40](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4600s)]* **Watch your children** — Be mindful of your kids, man. Now some of y'all may reply with this response: "Well, what do I do with them? I'm not married to anyone. I got to work." And I understand that response. But it's up to you to figure that out. You got to learn to put safeguards on the things your child watches, and limit the time they watch it. Sisters, y'all need males around. Y'all cannot do it alone.
+*[[1:17:19](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4639s)]* **Watch your children** — Be mindful of your kids, man. Now some of y'all may reply with this response: "Well, what do I do with them? I'm not married to anyone. I got to work." And I understand that response. But it's up to you to figure that out. You got to learn to put safeguards on the things your child watches, and limit the time they watch it. Sisters, y'all need males around. Y'all cannot do it alone.
 
-**[Jude 1:12](/bible/jude/1#v12)**  *[[1:19:53](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4793s)]*
+**[Jude 1:12](/bible/jude/1#v12)**  *[[1:20:09](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4809s)]*
 
 > <sup>[12](/bible/jude/1#v12)</sup> These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;
 
@@ -441,7 +441,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - twice dead, plucked up by the roots: They came into the truth, kill the old man, then they go back in the world again and killed the new man. They died twice. Now we're a cult. We're full of hate. We're evil. Twice dead, plucked up by the roots. That's what that means. Now we're the crazy ones, and we try to help you.
 
 
-**[Deuteronomy 16:10-14](/bible/deuteronomy/16#v10)**  *[[1:22:12](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4932s)]*
+**[Deuteronomy 16:10-14](/bible/deuteronomy/16#v10)**  *[[1:22:59](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=4979s)]*
 
 > <sup>[10](/bible/deuteronomy/16#v10)</sup> And thou shalt keep the feast of weeks unto the Lord thy God with a tribute of a freewill offering of thine hand, which thou shalt give unto the Lord thy God, according as the Lord thy God hath blessed thee:
 
@@ -464,7 +464,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - And thou shalt rejoice in thy feast: Why would they rejoice? Because you're giving them what? Your corn and wine. Your crops. They all share in what you get. The Lord blessed you, and so you share what the Lord blessed you with. You share with who? You share with your wife, your son, your daughter, your manservant, your maidservant. You all feast in charity. That's the feast of charity. It's talking about feast days, not Thanksgiving.
 
 
-**[Nehemiah 8:9-10](/bible/nehemiah/8#v9)**  *[[1:24:30](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5070s)]*
+**[Nehemiah 8:9-10](/bible/nehemiah/8#v9)**  *[[1:25:10](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5110s)]*
 
 > <sup>[9](/bible/nehemiah/8#v9)</sup> And Nehemiah, which is the Tirshatha, and Ezra the priest the scribe, and the Levites that taught the people, said unto all the people, This day is holy unto the Lord your God; mourn not, nor weep. For all the people wept, when they heard the words of the law.
 
@@ -481,7 +481,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - for the joy of the Lord is your strength: Remember the law said rejoice earlier. The feasts are to be kept in joy. Not in depression, not in sadness. If you like that, just stay home. Don't bring that here. Don't bring that weakness. If you bitter and angry, just stay home. You depressed, "Oh, woe is me." Like what's that, that cow from Winnie the Pooh, Eeyore. "Oh dear." Eeyore, that's y'all. So that's a feast of charity. Love as yourself. Give them portions.
 
 
-**[Esther 9:22](/bible/esther/9#v22)**  *[[1:26:42](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5202s)]*
+**[Esther 9:22](/bible/esther/9#v22)**  *[[1:27:36](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5256s)]*
 
 > <sup>[22](/bible/esther/9#v22)</sup> As the days wherein the Jews rested from their enemies, and the month which was turned unto them from sorrow to joy, and from mourning into a good day: that they should make them days of feasting and joy, and of sending portions one to another, and gifts to the poor.
 
@@ -492,7 +492,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and gifts to the poor: Charity. Feast of charity. So the disciples and them said, "Be mindful of those who are spots in your feast of charity." What feasts are they keeping? The same ones you're eating in Christ, the feast of charity.
 
 
-**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[1:28:31](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5311s)]*
+**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[1:28:42](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5322s)]*
 
 > <sup>[7](/bible/1-corinthians/5#v7)</sup> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
 
@@ -511,7 +511,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - but with the unleavened bread of sincerity and truth: So they kept the feast days in Christ, or the feast of charity in Christ. So add that to your arsenal. That's the commandments of God. That's the feast days and law. There's no disciple day. There's no Easter. There's no Christmas in the Bible. There's no Thanksgiving in the Bible. There's no Halloween in the Bible. There's no New Year's in the Bible. Feast of charity based upon the moon.
 
 
-**[Psalms 42:4](/bible/psalms/42#v4)**  *[[1:29:58](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5398s)]*
+**[Psalms 42:4](/bible/psalms/42#v4)**  *[[1:30:24](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5424s)]*
 
 > <sup>[4](/bible/psalms/42#v4)</sup> When I remember these things, I pour out my soul in me: for I had gone with the multitude, I went with them to the house of God, with the voice of joy and praise, with a multitude that kept holyday.
 
@@ -522,7 +522,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - with a multitude that kept holyday: What holidays did David keep? Pentecost, tabernacles, Passover, new moons. Later on, he added Esther to the mix. Dedication. Holy day is holiday. David kept holy day, found where? In the Bible. If it's not in here, it's not a holy day at all. It's a man-made day. It's man's day. Some man's day.
 
 
-**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[1:30:53](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5453s)]*
+**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[1:31:38](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5498s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -533,7 +533,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 > <sup>[17](/bible/2-timothy/3#v17)</sup> That the man of God may be perfect, throughly furnished unto all good works.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:31:49](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5509s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:32:41](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5561s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -544,7 +544,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and not after Christ: And why is it philosophy? "Oh, Christ birthday was December 25th." Where is that in the Bible? That's philosophy. Lent. "Oh, you take the ash and throw it on your forehead." Where is that in the Bible? Philosophy. "Oh, we're going to sit around and make a turkey and cook it." Who taught you that? Where's Halloween from? Don't talk to strangers, except on Halloween, and eat their candy. Where is that in the law?
 
 
-**[1 Thessalonians 2:11-13](/bible/1-thessalonians/2#v11)**  *[[1:34:27](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5667s)]*
+**[1 Thessalonians 2:11-13](/bible/1-thessalonians/2#v11)**  *[[1:34:39](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5679s)]*
 
 > <sup>[11](/bible/1-thessalonians/2#v11)</sup> As ye know how we exhorted and comforted and charged every one of you, as a father doth his children,
 
@@ -569,14 +569,14 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - which effectually worketh also in you that believe: And these words work in you that believe in Christ and his disciples.
 
 
-**[2 Thessalonians 2:15](/bible/2-thessalonians/2#v15)**  *[[1:36:44](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5804s)]*
+**[2 Thessalonians 2:15](/bible/2-thessalonians/2#v15)**  *[[1:36:41](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5801s)]*
 
 > <sup>[15](/bible/2-thessalonians/2#v15)</sup> Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle.
 
 - hold the traditions which ye have been taught, whether by word, or our epistle: You will not find Thanksgiving, New Year's, Easter, or Labor Day, Valentine's Day in the epistles or the words of the apostles. It's nowhere in there. We're to follow their words, not another man's words of the world. The white man's words.
 
 
-**[2 Thessalonians 3:6](/bible/2-thessalonians/3#v6)**  *[[1:36:44](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5804s)]*
+**[2 Thessalonians 3:6](/bible/2-thessalonians/3#v6)**  *[[1:37:24](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5844s)]*
 
 > <sup>[6](/bible/2-thessalonians/3#v6)</sup> Now we command you, brethren, in the name of our Lord Jesus Christ, that ye withdraw yourselves from every brother that walketh disorderly, and not after the tradition which he received of us.
 
@@ -585,7 +585,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and not after the tradition which he received of us: Which is what? Keeping the commandments in Christ. You do not read about no Halloween or Thanksgiving by the order of the apostles or the disciples anywhere.
 
 
-**[2 Thessalonians 3:13-15](/bible/2-thessalonians/3#v13)**  *[[1:37:34](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5854s)]*
+**[2 Thessalonians 3:13-15](/bible/2-thessalonians/3#v13)**  *[[1:37:54](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5874s)]*
 
 > <sup>[13](/bible/2-thessalonians/3#v13)</sup> But ye, brethren, be not weary in well doing.
 >
@@ -598,7 +598,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - but admonish him as a brother: You must be warned as a brother. You're not an enemy of ours. You must be warned and corrected as a brother, despite being removed.
 
 
-**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[1:38:21](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5901s)]*
+**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[1:38:44](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=5924s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -615,7 +615,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 > <sup>[10](/bible/1-corinthians/6#v10)</sup> Nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners, shall inherit the kingdom of God.
 
 
-**[Sirach 33:27](/bible/sirach/33#v27)**  *[[1:41:52](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6112s)]*
+**[Sirach 33:27](/bible/sirach/33#v27)**  *[[1:42:40](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6160s)]*
 
 > <sup>[27](/bible/sirach/33#v27)</sup> Send him to labour, that he be not idle; for idleness teacheth much evil.
 
@@ -626,14 +626,14 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - for idleness teacheth much evil: That's what it does. The mind's wandering. But when we are exposed to certain things at a certain age, we're worse. Watch your sons and watch your daughters. Go into your child's history on YouTube. See what they're watching. Now, if you find all those things are erased tonight, you know what the child is doing. Be very mindful. Idleness.
 
 
-**[Proverbs 22:15](/bible/proverbs/22#v15)**  *[[1:44:01](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6241s)]*
+**[Proverbs 22:15](/bible/proverbs/22#v15)**  *[[1:45:02](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6302s)]*
 
 > <sup>[15](/bible/proverbs/22#v15)</sup> Foolishness is bound in the heart of a child; but the rod of correction shall drive it far from him.
 
 - but the rod of correction shall drive it far from him: Got to give him something to do. Tune them up. Give them a tune-up. You got to handle them. You got to deal with it. Got to put the fear in them. Some of y'all children are too far gone. You can't now. You just got to hope they fast and pray it off. We got to work with them now.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:45:00](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6300s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:45:43](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6343s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -652,7 +652,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and by the Spirit of our God: So again, this is nothing new. These activities of debauchery and so forth are not new. America is an extension of Rome. Heavily sexualized society, men with men, women with women, cross-dressing. That was prominent in Rome, and we are in the extension of it. Except in Rome, they were doing it in the street. Now we watch it from your phone. So that's why people fell into these sins here, because they were exposed to those things under Greco-Roman influence, like we are today.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:48:03](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6483s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:48:26](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6506s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -673,7 +673,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - All these evil things come from within: They're all within, all of it. They're within us. Some of us, a few of us, most of us, they're within us. And that's our battle every day. Some of us battle that all the time. We battle these spirits. Some of these here, was it 13? I think it is. We battle these spirits among us. We got to fight. That's our fight every single time. All the time.
 
 
-**[Philippians 2:12-15](/bible/philippians/2#v12)**  *[[1:48:57](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6537s)]*
+**[Philippians 2:12-15](/bible/philippians/2#v12)**  *[[1:49:43](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6583s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
@@ -692,14 +692,14 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - in the midst of a crooked and perverse nation: Now, this is going into our people, but it's going also into our society we're raised in. Esau is a crooked and perverse nation. We've been among him for centuries. So we pick up a lot of his bad habits and his indulgences, his evils. And what Esau does is he takes the evil and he normalizes it. It makes it socially acceptable. Put it in movies. Sneak it in cartoons. Put it in games. Put it in music. Desensitize.
 
 
-**[Sirach 4:11](/bible/sirach/4#v11)**  *[[1:51:27](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6687s)]*
+**[Sirach 4:11](/bible/sirach/4#v11)**  *[[1:51:50](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6710s)]*
 
 > <sup>[11](/bible/sirach/4#v11)</sup> Wisdom exalteth her children, and layeth hold of them that seek her.
 
 - Wisdom exalteth her children: So the context is wisdom. Wisdom is the context.
 
 
-**[Sirach 4:16-19](/bible/sirach/4#v16)**  *[[1:51:27](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6687s)]*
+**[Sirach 4:16-19](/bible/sirach/4#v16)**  *[[1:52:03](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6723s)]*
 
 > <sup>[16](/bible/sirach/4#v16)</sup> If a man commit himself unto her, he shall inherit her; and his generation shall hold her in possession.
 
@@ -722,7 +722,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and give him over to his own ruin: You'll be destroyed. You will be destroyed. Reputation, or yourself physically.
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:53:38](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6818s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:54:37](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=6877s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -735,7 +735,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - doth undermine the simple mind: Means destroys over time. You may see something like that and go, "Ah, that's gay. I turn it off." But you keep playing around with it. After a while, you go, "Huh, that's not too bad." It corrupts you over time. That's what the world around us does. Wears us down till it becomes normal. "Oh, it's just comedy." Let your guard down, to make it more acceptable through laughter.
 
 
-**[Proverbs 2:1-22](/bible/proverbs/2#v1)**  *[[1:57:12](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=7032s)]*
+**[Proverbs 2:1-22](/bible/proverbs/2#v1)**  *[[1:57:29](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=7049s)]*
 
 > <sup>[1](/bible/proverbs/2#v1)</sup> My son, if thou wilt receive my words, and hide my commandments with thee;
 >
@@ -816,7 +816,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 - and the transgressors shall be rooted out of it: Rooted out, twice dead, plucked up by the roots. It's up to you.
 
 
-**[Psalms 125:3-5](/bible/psalms/125#v3)**  *[[2:00:52](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=7252s)]*
+**[Psalms 125:3-5](/bible/psalms/125#v3)**  *[[2:01:18](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=7278s)]*
 
 > <sup>[3](/bible/psalms/125#v3)</sup> For the rod of the wicked shall not rest upon the lot of the righteous; lest the righteous put forth their hands unto iniquity.
 
@@ -831,7 +831,7 @@ tags: ["IUIC in the ClassRoom", "health", "love", "mercy", "passover-feasts", "t
 
 ## In Closing
 
-*[[2:01:35](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=7295s)]* All right. So with that, that help you. You're good. Good.
+*[[2:01:54](https://www.youtube.com/watch?v=O3ifAKB2i8o&t=7314s)]* All right. So with that, that help you. You're good. Good.
 
 ---
 

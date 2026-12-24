@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "false-religion", "leadership"]
 
 ## Introduction
 
-*[[9:35](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=575s)]* I want to also make a point that the last time I was here was before tabernacles, so I didn't really get to address and be thankful that we were able to come again. It's kind of hard for us to all meet in one area because through the blessings of the Lord the congregations is constantly growing. But what I want to say to our efforts at the tabernacles is that it is a moment. It's a chance. It's a high holy day that we are supposed to keep and it is for us to get acclimated into being a nation. That's what it's about. When you really think about it, when we were delivered out of Egypt through the prophet Moses, who was our leader at that point, who was our intercessor between the Most High and us, when we got into the wilderness there had to be an understanding on how we needed to learn how to be a nation again. That's why many things were set up after we had made our exodus from Egypt. He had to sever us from the umbilical cord. The umbilical cord of Egypt. We had to be severed from that and we had to be incubated and nourished into being a nation again. So we had to learn how to do that on our own. And the Most High is bringing that back to us now. He's bringing that back to us today. So in our tabernacles, we literally learn how to be a nation. We have all kinds of departments, all kinds of services, all kinds of things going on right there in the tabernacles that teaches us how we are to cohabit, coexist, different departments, different services, different things that we do. We use his Bible to set things in order because that's what the Lord is about. So as we did that, as we continue to do that, we are learning how to be more and more a nation. Christianity and the creation of criminals. Oh man, that was on point because what it shows is that the doctrine of white supremacy by our enemies to set up Christianity. It is a religious outpost. That's what Christianity is. Designed to encapsulate the brothers' minds to keep them as perfect slaves. Cuz it is a military action. When you set up Christianity against it, that's a military act. Even though it's disguised as religion, it's a military act because it's literally training your brain to operate in a militant posture against your own soul. When you trying to deal with your own people, you literally meet a military type of resistance from your own people that you're trying to help and save. So that doctrine that's in their head was set up by religious outposts that was set up by our enemies. Christianity and the creation of criminals. Everywhere you have a church, you have some serious crime things going on right around the church. How in the world could you have more Christians and more crime? That shows you that the crime, the criminals must be in cahoots with Christianity. Deacon Eythan was going into the title, I have loved strangers and after them will I go. The strangers is Israel. We have to reach our people because Christianity again is designed to destroy our people. You got all this FBA madness movement that's trying to go against the nation of Israel, trying to go against the Israelites, trying to go against the program of God. That's what they're really about. A lot of people probably missed it, because you have people that's trying to doubt the Bible, trying to say the Bible is not really the book to deal with. But it's history and you cannot deny it.
+*[[10:52](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=652s)]* I want to also make a point that the last time I was here was before tabernacles, so I didn't really get to address and be thankful that we were able to come again. It's kind of hard for us to all meet in one area because through the blessings of the Lord the congregations is constantly growing. But what I want to say to our efforts at the tabernacles is that it is a moment. It's a chance. It's a high holy day that we are supposed to keep and it is for us to get acclimated into being a nation. That's what it's about. When you really think about it, when we were delivered out of Egypt through the prophet Moses, who was our leader at that point, who was our intercessor between the Most High and us, when we got into the wilderness there had to be an understanding on how we needed to learn how to be a nation again. That's why many things were set up after we had made our exodus from Egypt. He had to sever us from the umbilical cord. The umbilical cord of Egypt. We had to be severed from that and we had to be incubated and nourished into being a nation again. So we had to learn how to do that on our own. And the Most High is bringing that back to us now. He's bringing that back to us today. So in our tabernacles, we literally learn how to be a nation. We have all kinds of departments, all kinds of services, all kinds of things going on right there in the tabernacles that teaches us how we are to cohabit, coexist, different departments, different services, different things that we do. We use his Bible to set things in order because that's what the Lord is about. So as we did that, as we continue to do that, we are learning how to be more and more a nation. Christianity and the creation of criminals. Oh man, that was on point because what it shows is that the doctrine of white supremacy by our enemies to set up Christianity. It is a religious outpost. That's what Christianity is. Designed to encapsulate the brothers' minds to keep them as perfect slaves. Cuz it is a military action. When you set up Christianity against it, that's a military act. Even though it's disguised as religion, it's a military act because it's literally training your brain to operate in a militant posture against your own soul. When you trying to deal with your own people, you literally meet a military type of resistance from your own people that you're trying to help and save. So that doctrine that's in their head was set up by religious outposts that was set up by our enemies. Christianity and the creation of criminals. Everywhere you have a church, you have some serious crime things going on right around the church. How in the world could you have more Christians and more crime? That shows you that the crime, the criminals must be in cahoots with Christianity. Deacon Eythan was going into the title, I have loved strangers and after them will I go. The strangers is Israel. We have to reach our people because Christianity again is designed to destroy our people. You got all this FBA madness movement that's trying to go against the nation of Israel, trying to go against the Israelites, trying to go against the program of God. That's what they're really about. A lot of people probably missed it, because you have people that's trying to doubt the Bible, trying to say the Bible is not really the book to deal with. But it's history and you cannot deny it.
 
 ## Scriptures Opened
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[17:28](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1048s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[18:01](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1081s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "leadership"]
 
 <div class="reading">
 
-Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  *[[22:29](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1349s)]*
+Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  *[[22:44](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1364s)]*
 
 
 
@@ -82,7 +82,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 </div>
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[24:03](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1443s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[25:24](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1524s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -107,7 +107,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - The Religious Instruction of the Negroes in the United States: We going to show that on the board. The Religious Instruction of the Negroes in the United States by Charles Colcock Jones. They wrote a book on it, on how to keep the so-called negroes subversive into submission. And this has gone to all the 12 tribes, because everywhere you go on this planet, all of our people are basically suffering the same kind of oppression. Northern kingdom is suffering the same. Southern kingdom is suffering the same. All over the planet. We're suffering this. This is all the same book. Captain Yahn was reading from this book this morning. It's showing you how it's all set up to keep us in destruction. Excellent information and scriptures.
 
 
-*[[29:52](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1792s)]* **The willful neglect of our shepherds and pastors** — So, now we getting ready to get into it. The willful neglect of our shepherds and pastors. That's what today's title is. The willful neglect of our shepherds. They are willfully neglectful of properly shepherding and pastoring the 12 tribes of Israel. It's a willful neglect. They turn their back. They turn their eyes the other way. They're acting in perfect concert with the oppressor to make sure that we stay destroyed.
+*[[29:54](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1794s)]* **The willful neglect of our shepherds and pastors** — So, now we getting ready to get into it. The willful neglect of our shepherds and pastors. That's what today's title is. The willful neglect of our shepherds. They are willfully neglectful of properly shepherding and pastoring the 12 tribes of Israel. It's a willful neglect. They turn their back. They turn their eyes the other way. They're acting in perfect concert with the oppressor to make sure that we stay destroyed.
 
 *[[31:17](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=1877s)]* **Two standards of justice** — Furthermore, we definitely see that there are two standards of justice, or rather I should say just us. That's in this country. And the resources that our people need, especially in the inner cities, are not really readily available to our people in the cities. So the resources that our people need are not really available to them. So, we're supposed to, as leaders and preachers, if you will, we're supposed to see these disparities and we're supposed to see these injustices and organize the community to solve our own problems. That's what a pastor is supposed to do. That's what a leader is supposed to do. We're supposed to look out and organize the people in righteousness to take them away from the very things that's harming them. The breaking of God's laws that's killing us. Our mothers, unwed mothers, the drugs, the alcohol, all of these things are tearing our people up. And you have leaders that's right there, a church right around the corner that's not even dealing with no level of that at all. Just collecting their tithes, which is not even biblical. That's showing you again, it's an outpost. It's a religious outpost, but I dare to say it's a military outpost, because the actions against us is definitely militaristic.
 
@@ -117,11 +117,11 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 
 *[[36:26](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2186s)]* **In The News: The class thumbnail video: a train, a pastor praying over people, a single mother holding her baby, a brother with an alcohol addiction, a man in a straitjacket** — The willful neglect of our shepherds and pastors. Cuz it's a willful neglect. They know what they're doing. And y'all are probably thinking, "What the hell does a train have to do with a pastor?" We going to go through all of these things.
 
-*[[37:15](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2235s)]* **The thumbnail** — The willful neglect of our shepherds and pastors. Cuz it's a willful neglect. They know what they're doing. They know what they're doing. And y'all are probably thinking, "What the hell does a train have to do with a pastor?" And what does this man sitting in the back? You got a sister holding her baby. You see her, sister here. She's a single mother. You see basically brother, alcohol addiction. You see the pastor here is so-called praying over people. He ain't doing nothing but sending them to hell with lies. You see the guy here? He's in a straitjacket. Y'all didn't recognize what that was. He's in a mental hospital. That's why I said I want to explain it. He's in a mental hospital because he lost it, because things are going on so crazily in his surrounding and he figured like he has no way out. So they literally break in spirit. People, our brothers and sisters, literally come into the hospitals broken. I've seen this for years, man. People be broken. I'm talking about people that's mothers, fathers, children, you name it. Messed up, and they come in there and they have to get this kind of treatment. But what we going to go through? We going to go through all of these things.
+*[[36:54](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2214s)]* **The thumbnail** — The willful neglect of our shepherds and pastors. Cuz it's a willful neglect. They know what they're doing. They know what they're doing. And y'all are probably thinking, "What the hell does a train have to do with a pastor?" And what does this man sitting in the back? You got a sister holding her baby. You see her, sister here. She's a single mother. You see basically brother, alcohol addiction. You see the pastor here is so-called praying over people. He ain't doing nothing but sending them to hell with lies. You see the guy here? He's in a straitjacket. Y'all didn't recognize what that was. He's in a mental hospital. That's why I said I want to explain it. He's in a mental hospital because he lost it, because things are going on so crazily in his surrounding and he figured like he has no way out. So they literally break in spirit. People, our brothers and sisters, literally come into the hospitals broken. I've seen this for years, man. People be broken. I'm talking about people that's mothers, fathers, children, you name it. Messed up, and they come in there and they have to get this kind of treatment. But what we going to go through? We going to go through all of these things.
 
 *[[38:54](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2334s)]* **A prophecy about the captive Israelites** — A prophecy about the captive Israelites. That's us in these ghettos, in these inner cities. Even in the rural cities, our brothers and sisters are catching hell. Our people are all over the planet Earth catching hell. But I'm going to direct my attention to the city life, so to speak. A little bit, because what's going on in the city is going on in the rural areas of this society as well. I remember I was listening to an interview by Chuck D, actually, you know, Public Enemy. They was going out to Rikers Island and he just made, it was a one-liner, and he said what's going on in the prisons is just basically another method of what they do here in society. The different things that people do in society to make money, exchange, you know, the barter systems and all of the things that we do out here, gambling, you know, have a currency, all of that, they have the same kind of system in prison as well. So, everywhere we go, we have that same kind of system, whether it's in prison, whether it's in the society, whether it's in the inner city, or even if it's in the rural south, as they would say.
 
-**[Luke 1:67-75](/bible/luke/1#v67)**  *[[40:23](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2423s)]*
+**[Luke 1:67-75](/bible/luke/1#v67)**  *[[40:28](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2428s)]*
 
 > <sup>[67](/bible/luke/1#v67)</sup> And his father Zacharias was filled with the Holy Ghost, and prophesied, saying,
 
@@ -164,7 +164,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - In holiness and righteousness before him, all the days of our life: That's what we're looking for. We looking to be holy and righteous before the Lord all the days of our lives.
 
 
-**[Habakkuk 3:11-14](/bible/habakkuk/3#v11)**  *[[45:47](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2747s)]*
+**[Habakkuk 3:11-14](/bible/habakkuk/3#v11)**  *[[46:11](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=2771s)]*
 
 > <sup>[11](/bible/habakkuk/3#v11)</sup> The sun and moon stood still in their habitation: at the light of thine arrows they went, and at the shining of thy glittering spear.
 
@@ -193,7 +193,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - To devour the poor secretly: Secretly, covertly. But the pastors of God, the leaders of God, the prophets of God, is to take what you think is secret and to expose it and let the brothers and sisters know what they're really up against. Not only that, but to also cultivate them in keeping God's commandments, so that the Lord could have favor on us and bring to pass exactly what we just read. Y'all understand? They don't want a real shepherd coming to you. They don't want a real pastor coming to you. That's what the Bible says.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[50:50](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3050s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[51:05](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3065s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -210,7 +210,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - And understanding: And give them understanding. Wisdom is the principal thing, but in all thy getting of wisdom, get understanding. We have to give the people the understanding as well. That's what's going to straighten you up. That's what straightened me up. That's what's going to continue to straighten me up. That's what's straightening up you sisters. That's what's straightening up you brothers. The rest of our people need that intervention. The rest of our people need that enlightenment. And we have to do that as shepherds.
 
 
-**[Habakkuk 3:15-16](/bible/habakkuk/3#v15)**  *[[52:19](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3139s)]*
+**[Habakkuk 3:15-16](/bible/habakkuk/3#v15)**  *[[52:28](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3148s)]*
 
 > <sup>[15](/bible/habakkuk/3#v15)</sup> Thou didst walk through the sea with thine horses, through the heap of great waters.
 
@@ -270,13 +270,13 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 
 *[[59:14](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3554s)]* **We must wake our people up out of sleep** — We must wake our people up out of sleep. They must be made aware of the social plots and traps designed to enslave and destroy the next generation of our people, which includes our babies, our children, and our adults, men and women. We must enlighten our people to unite and organize themselves into an exceeding army of men who are about keeping God's commandments. I ain't talking about picking up weapons and doing no craziness. That ain't what I'm talking about. A disciplined army of men who will guide his household, who will guide his nation, who will teach righteousness to his children, his wives, his daughters. That's the army that the Lord is looking for. Don't worry about the power and the weapons yet. The Lord going to bring that. Right now, he needs us to get our mind right.
 
-*[[1:00:05](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3605s)]* **Get our minds right first** — I remember watching a clip from Braveheart, and a little boy said, "I want to go to war with you." But the little boy whose father was killed in war, his uncle took him in. And the little boy said, "I want to go to war, too." He little now. And he's showing, he said, "I can do this. I can do that." And uncle said, "Listen, put the sword down." He said, "First, learn how to use this and it will teach you how to use this." So the Lord wants us to get our minds right first before you get the power, so that you will know what to do with the power. Y'all understand? So we have an obligation to fix ourselves now. Y'all understand that? That's why they put guns all over the dag on ghetto. But my point is, they allow them to have it to make criminals out of them, because what are they going to do? They ain't going to do nothing but bring havoc to their own people, bring havoc to their own neighborhoods and all of that.
+*[[1:00:41](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3641s)]* **Get our minds right first** — I remember watching a clip from Braveheart, and a little boy said, "I want to go to war with you." But the little boy whose father was killed in war, his uncle took him in. And the little boy said, "I want to go to war, too." He little now. And he's showing, he said, "I can do this. I can do that." And uncle said, "Listen, put the sword down." He said, "First, learn how to use this and it will teach you how to use this." So the Lord wants us to get our minds right first before you get the power, so that you will know what to do with the power. Y'all understand? So we have an obligation to fix ourselves now. Y'all understand that? That's why they put guns all over the dag on ghetto. But my point is, they allow them to have it to make criminals out of them, because what are they going to do? They ain't going to do nothing but bring havoc to their own people, bring havoc to their own neighborhoods and all of that.
 
 *[[1:01:48](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3708s)]* **Where is this organizing going to come from** — Where is this organizing going to come from? It's going to come through the Israelites, meaning us. It's not going to come through your willfully blind pastors. It's not. They're not looking to organize our people at all. This is where it's going to come from. The Bible has the solution to our people's problems. The Bishop came up with this. We go way back in the old school. We had the original show called The Bible, the Book of Our Fathers. And that was the slogan that he had put at the back. And I love it because it makes perfect sense. The Bible has the solution to our people's problems. This is in New York. This is 241st Street and White Plains Road. That's where the number two train ends, for those of you who are from New York. That's our billboard that we put up there. That's a train station. That's an actual train station up there, y'all.
 
 *[[1:03:08](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3788s)]* **The beginning of organization** — But I wanted to show you that because this is the beginning of organization. This is the beginning of cleaning our brothers, and hence our sisters and children, up. You got to think about it. All those brothers that you see there, the enemy wanted to make sure that they was into selling drugs, being evil fathers, being murderers. You got to look at it. Look at all those men. And the enemy's gritting their teeth. When they see this, they said, "Damn, that's another potential drug dealer that we could have had. That's a potential robber that we could have had. That's a potential man that we could have had that's making babies all over the place and ain't taking care of nothing." And all that's been taken away from them because these brothers got themselves right. The enemy hates this.
 
-**[Isaiah 60:1-2](/bible/isaiah/60#v1)**  *[[1:03:39](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3819s)]*
+**[Isaiah 60:1-2](/bible/isaiah/60#v1)**  *[[1:04:05](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=3845s)]*
 
 > <sup>[1](/bible/isaiah/60#v1)</sup> Arise, shine; for thy light is come, and the glory of the Lord is risen upon thee.
 
@@ -309,7 +309,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - And his glory shall be seen upon thee: The glory of God will be seen on you. And that's exactly what the people see when they see us in the streets. They're saying, "We know that these are not no ordinary so-called negroes." They see how we move. They see how we stand. They see how we march. They see how we deal, what we set up, how we deal with each other in our departments, how we deal in the organization, how we're cleaning up men, cleaning up women, all by the power of the Lord. They see this, and you know damn well that they ain't helping us. They ain't giving us no breaks for us to do these things. We're doing this despite their efforts to destroy us. So God has got to be with us, brothers. God has got to be with us, sisters.
 
 
-**[Isaiah 29:10-13](/bible/isaiah/29#v10)**  *[[1:09:00](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=4140s)]*
+**[Isaiah 29:10-13](/bible/isaiah/29#v10)**  *[[1:09:33](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=4173s)]*
 
 > <sup>[10](/bible/isaiah/29#v10)</sup> For the Lord hath poured out upon you the spirit of deep sleep, and hath closed your eyes: the prophets and your rulers, the seers hath he covered.
 
@@ -348,7 +348,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - But have removed their heart far from me: The reason why they removed their heart far from the Lord, because they're not being taught. That's why it says that in Isaiah 5. This is the reason why the people ain't responding right when it comes to this Bible, because the preachers that's leading them is destroying them.
 
 
-**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:16:40](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=4600s)]*
+**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:16:45](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=4605s)]*
 
 > <sup>[13](/bible/isaiah/5#v13)</sup> Therefore my people are gone into captivity, because they have no knowledge: and their honourable men are famished, and their multitude dried up with thirst.
 
@@ -371,7 +371,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - And their glory, and their multitude, and their pomp, and he that rejoiceth, shall descend into it: All of what our people are about is going to descend into destruction. The vortex of destruction.
 
 
-**[Isaiah 29:13-14](/bible/isaiah/29#v13)**  *[[1:19:27](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=4767s)]*
+**[Isaiah 29:13-14](/bible/isaiah/29#v13)**  *[[1:20:10](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=4810s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -388,7 +388,7 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 - A marvellous work and a wonder: All right. So with the beginning stages of this marvelous work, the Lord will assist us in reaching his ultimate task of delivering us from the hand of our enemies. So it began in 2003 with the inception of IUIC. Bishop Nathanyel heads IUIC, and we as the supporting bishops work along with him, along with the deacons, the captains and so forth. But this mission is Christ's mission.
 
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[1:24:07](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5047s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[1:24:35](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5075s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
@@ -411,11 +411,11 @@ Reading from Definition of Egypt, out of a dictionary, p. 183 (read on screen)  
 
 *[[1:28:45](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5325s)]* **No such thing as racist questions** — We must be extremely mindful that there is no such thing as racist questions. No such thing as racist questions. Now I'm going to show you something. When I say there's no such thing as racist questions, I had a question about something when I was living in New York, y'all. All right. I've been there many years. I used to work downtown. There was an electronic store that I used to work on, on Fifth Avenue. And I used to ride the 7th Avenue line. That's the IRT number two. And when the train got to 96th Street, those who are from New York, you're going to know what I'm talking about. The next stop after 96th Street on the IRT is 110th Street, where it has to go around that sharp turn underground and it comes out on 110th Street. But at the 96th Street train station, whether you on the number one, whether you're on the number two train, whether you're on the four train, you got the other side, too, the four, five, and the six. 96th Street was the street where you just seen a demographic change right there on the train.
 
-*[[1:30:19](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5419s)]* **When you got to 96th Street** — Who in here is from New York? When you got to 96th Street, you see all the … get off. All the white folks get off. I had a question about that. Y'all all right? I think I was like 20. It was in the '80s. But it never stopped. It never stopped. This is my question. Now I said racist question because there's no such thing as a racist question. This is an honest question. "Oh, you're a racist for asking that question." No, I ain't, because this is what I experienced. Y'all understand what I'm saying? This is me writing this and waiting for an AI response. So, that's what's happening here. This is my writing. This is my question.
+*[[1:30:27](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5427s)]* **When you got to 96th Street** — Who in here is from New York? When you got to 96th Street, you see all the … get off. All the white folks get off. I had a question about that. Y'all all right? I think I was like 20. It was in the '80s. But it never stopped. It never stopped. This is my question. Now I said racist question because there's no such thing as a racist question. This is an honest question. "Oh, you're a racist for asking that question." No, I ain't, because this is what I experienced. Y'all understand what I'm saying? This is me writing this and waiting for an AI response. So, that's what's happening here. This is my writing. This is my question.
 
 <div class="reading">
 
-Reading from His question on the subway at 96th Street, and the answer (read on screen)  *[[1:31:03](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5463s)]*
+Reading from His question on the subway at 96th Street, and the answer (read on screen)  *[[1:31:09](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5469s)]*
 
 > In New York City on the subway on the IRT number two and number one trains heading uptown at 96th Street, I used to see the majority of white people get off and the remaining passengers were mainly black and Hispanic. Why did I witness that repeatedly?
 
@@ -428,7 +428,7 @@ Reading from His question on the subway at 96th Street, and the answer (read on 
 
 <div class="reading">
 
-Reading from Robert Moses (Wikipedia, read on screen)  *[[1:31:46](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5506s)]*
+Reading from Robert Moses (Wikipedia, read on screen)  *[[1:32:26](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5546s)]*
 
 
 
@@ -451,7 +451,7 @@ Reading from Robert Moses (Wikipedia, read on screen)  *[[1:31:46](https://www.y
 
 <div class="reading">
 
-Reading from Historical redlining and urban planning (read on screen)  *[[1:33:27](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5607s)]*
+Reading from Historical redlining and urban planning (read on screen)  *[[1:33:57](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=5637s)]*
 
 > Historical redlining and urban planning. The boundary at 96th Street was not accidental. It was institutionalized.
 
@@ -511,7 +511,7 @@ Reading from Why the Metro North train goes underground at 96th Street and Park 
 
 <div class="reading">
 
-Reading from Residential demographics, north versus south of 96th Street (read on screen)  *[[1:46:03](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=6363s)]*
+Reading from Residential demographics, north versus south of 96th Street (read on screen)  *[[1:46:49](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=6409s)]*
 
 
 
@@ -573,7 +573,7 @@ Reading from The tracks below ground in the wealthy part of Park Avenue, and the
 
 <div class="reading">
 
-Reading from How noise, smoke, and real estate values shaped the decision to put the trains underground (read on screen)  *[[2:01:13](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=7273s)]*
+Reading from How noise, smoke, and real estate values shaped the decision to put the trains underground (read on screen)  *[[2:01:46](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=7306s)]*
 
 > Why was the Metro North train directed to go underground at 96th and Park Avenue? Was it a noise pollution matter?
 
@@ -640,7 +640,7 @@ Reading from How noise, smoke, and real estate values shaped the decision to put
 
 <div class="reading">
 
-Reading from Persistent environmental noise and sleep (read on screen)  *[[2:10:15](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=7815s)]*
+Reading from Persistent environmental noise and sleep (read on screen)  *[[2:10:17](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=7817s)]*
 
 > The noisy subway trains at the Tremont curve, where nearby residents are agitated by the trains.
 
@@ -699,7 +699,7 @@ Reading from Persistent environmental noise and sleep (read on screen)  *[[2:10:
 </div>
 
 
-**[Ecclesiastes 5:12](/bible/ecclesiastes/5#v12)**  *[[2:16:40](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=8200s)]*
+**[Ecclesiastes 5:12](/bible/ecclesiastes/5#v12)**  *[[2:17:09](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=8229s)]*
 
 > <sup>[12](/bible/ecclesiastes/5#v12)</sup> The sleep of a labouring man is sweet, whether he eat little or much: but the abundance of the rich will not suffer him to sleep.
 
@@ -710,7 +710,7 @@ Reading from Persistent environmental noise and sleep (read on screen)  *[[2:10:
 
 <div class="reading">
 
-Reading from Cognitive and medical guidance (read on screen)  *[[2:17:31](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=8251s)]*
+Reading from Cognitive and medical guidance (read on screen)  *[[2:17:35](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=8255s)]*
 
 > Cognitive and medical guidance: consulting a health care professional or sleep specialist to explore cognitive strategies,
 
@@ -798,7 +798,7 @@ Reading from The effects of sleep deprivation (Johns Hopkins University, read on
 
 <div class="reading">
 
-Reading from Effects of sleep deprivation, short-term and long-term (read on screen)  *[[2:24:07](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=8647s)]*
+Reading from Effects of sleep deprivation, short-term and long-term (read on screen)  *[[2:24:33](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=8673s)]*
 
 > Effects of sleep deprivation. A lack of sleep (getting fewer than the recommended 7 to 9 hours daily for adults) impacts nearly every system in the body,
 
@@ -849,7 +849,7 @@ Reading from Effects of sleep deprivation, short-term and long-term (read on scr
 
 <div class="reading">
 
-Reading from His own words on the slides: the result of no hope (read on screen)  *[[2:30:13](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=9013s)]*
+Reading from His own words on the slides: the result of no hope (read on screen)  *[[2:30:44](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=9044s)]*
 
 > Total spiritual and mental despair leading into hopelessness and depression, and leading further into homicidal, suicidal ideation, where hospital and clinical intervention is now their reality.
 
@@ -866,11 +866,11 @@ Reading from His own words on the slides: the result of no hope (read on screen)
 </div>
 
 
-*[[2:35:05](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=9305s)]* **In The News: A song played to close the class (Hey, Israel, where you at? ... You just got to hold on)** — There was a song that I thought about that I wanted to end the class with and show the efforts of what we're trying to do and what we are going to do. So, with our community blitzes, community outreaches, you know, we need to show what we are about.
+*[[2:30:44](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=9044s)]* **In The News: A song played to close the class (Hey, Israel, where you at? ... You just got to hold on)** — There was a song that I thought about that I wanted to end the class with and show the efforts of what we're trying to do and what we are going to do. So, with our community blitzes, community outreaches, you know, we need to show what we are about.
 
 ## In Closing
 
-*[[2:32:45](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=9165s)]* But what caused all of this noise, sleep deprivation, and the craziness of an environment that nobody's addressing the issues and so forth, y'all? So now we're going to show what we need to do. In order to address these problems, brothers and sisters, we need to get ourselves together and bring our people this gospel, because they're in trouble and they really feel that they're at their end. The preachers ain't helping them. Leaders ain't helping them. Nobody's doing anything to help our people. So, we are obligated to do that. We are the real shepherds. We are the real leaders and the pastors. And it's time for us to step in to help our people. I'm going to close out this lesson with a song that I was thinking about, because, you know, being in New York and the times that I had to deal with many different people, I could see the despair in a lot of people's eyes, and it really hurt. It really bothered me, to see the despair, and they feel like they have no hope, no tomorrow, no nothing. And you want to be able to help them, you know? And when you work in a hospital, you only have capacity to do so much. They need resources beyond what an ordinary hospital worker can do or whatever. They need a whole community behind them. And community leaders, pastors, you know, leaders, they're supposed to have it in at least their interests to address these very serious problems that we all just witnessed. And I didn't finish my lesson, but I got the most part about it, and I'll deal with the rest of it on Bible, Book of Our Fathers. So, with our community blitzes, community outreaches, you know, we need to show what we are about. This the work that we got to do. You see, our people need us, brother. Nobody cares for our people. Consistency and discipline work together. I remember brother Yan from Kelly said that. I like that thing. Consistency and discipline work together. Brothers often ask, "How do I always stay motivated? Easy. I'm not always motivated, but I'm always disciplined." Discipline, discipline, discipline, discipline. All praise to the Most High. Happy Sabbath. Stay in the spirit, brothers and sisters. Hold on. Christ is coming.
+*[[2:32:51](https://www.youtube.com/watch?v=Am3Q1G6jmk4&t=9171s)]* But what caused all of this noise, sleep deprivation, and the craziness of an environment that nobody's addressing the issues and so forth, y'all? So now we're going to show what we need to do. In order to address these problems, brothers and sisters, we need to get ourselves together and bring our people this gospel, because they're in trouble and they really feel that they're at their end. The preachers ain't helping them. Leaders ain't helping them. Nobody's doing anything to help our people. So, we are obligated to do that. We are the real shepherds. We are the real leaders and the pastors. And it's time for us to step in to help our people. I'm going to close out this lesson with a song that I was thinking about, because, you know, being in New York and the times that I had to deal with many different people, I could see the despair in a lot of people's eyes, and it really hurt. It really bothered me, to see the despair, and they feel like they have no hope, no tomorrow, no nothing. And you want to be able to help them, you know? And when you work in a hospital, you only have capacity to do so much. They need resources beyond what an ordinary hospital worker can do or whatever. They need a whole community behind them. And community leaders, pastors, you know, leaders, they're supposed to have it in at least their interests to address these very serious problems that we all just witnessed. And I didn't finish my lesson, but I got the most part about it, and I'll deal with the rest of it on Bible, Book of Our Fathers. So, with our community blitzes, community outreaches, you know, we need to show what we are about. This the work that we got to do. You see, our people need us, brother. Nobody cares for our people. Consistency and discipline work together. I remember brother Yan from Kelly said that. I like that thing. Consistency and discipline work together. Brothers often ask, "How do I always stay motivated? Easy. I'm not always motivated, but I'm always disciplined." Discipline, discipline, discipline, discipline. All praise to the Most High. Happy Sabbath. Stay in the spirit, brothers and sisters. Hold on. Christ is coming.
 
 ---
 

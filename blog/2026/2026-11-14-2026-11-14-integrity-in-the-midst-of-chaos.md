@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prayer", "prophecy", "war", "wisdom"
 
 <div class="reading">
 
-Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=521s)]*
+Reading from the class thumbnail video  *[[8:43](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=523s)]*
 
 > **The thumbnail video:** It's easy to speak about faith when the windows aren't shaking. But when the war reaches your door, when you're hungry, when you're afraid, when doing right could cost you everything, will you still obey? War does not rewrite his commandments.
 >
@@ -37,19 +37,19 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
 ## Scriptures Opened
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[11:15](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=675s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[11:18](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=678s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
-- *[[11:24](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=684s)]* The wickedness of man began to get worse and worse and worse, to the point it was great in the earth. And we're starting to see the same exact thing play out in these days: all types of evil, debauchery, murders, secret plots, commotions. A lot of these things are orchestrated behind closed doors. But we want to get to the root of Genesis 6 and 5.
+- *[[11:22](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=682s)]* The wickedness of man began to get worse and worse and worse, to the point it was great in the earth. And we're starting to see the same exact thing play out in these days: all types of evil, debauchery, murders, secret plots, commotions. A lot of these things are orchestrated behind closed doors. But we want to get to the root of Genesis 6 and 5.
 
-**[Genesis 4:8](/bible/genesis/4#v8)**  *[[12:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=739s)]*
+**[Genesis 4:8](/bible/genesis/4#v8)**  *[[12:28](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=748s)]*
 
 > <sup>[8](/bible/genesis/4#v8)</sup> And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him.
 
-- *[[12:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=758s)]* The first murder to take place in the Bible. And this came through Cain.
+- *[[12:43](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=763s)]* The first murder to take place in the Bible. And this came through Cain.
 
-**[Genesis 4:17-24](/bible/genesis/4#v17)**  *[[12:52](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=772s)]*
+**[Genesis 4:17-24](/bible/genesis/4#v17)**  *[[13:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=780s)]*
 
 > <sup>[17](/bible/genesis/4#v17)</sup> And Cain knew his wife; and she conceived, and bare Enoch: and he builded a city, and called the name of the city, after the name of his son, Enoch.
 >
@@ -67,15 +67,15 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 >
 > <sup>[24](/bible/genesis/4#v24)</sup> If Cain shall be avenged sevenfold, truly Lamech seventy and sevenfold.
 
-- *[[13:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=803s)]* Cain committed the first murder. He had hatred, the evil seed. He's the first one in the Bible to have two wives.
+- *[[13:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=805s)]* Cain committed the first murder. He had hatred, the evil seed. He's the first one in the Bible to have two wives.
 
 - *[[13:59](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=839s)]* Every artificer in brass and iron: this is going into weapons. So we see that came from Cain's seed.
 
-- *[[14:22](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=862s)]* I have slain a man to my wounding. He continued on that same evil of his forefather Cain. He's a murderer as well.
+- *[[14:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=859s)]* I have slain a man to my wounding. He continued on that same evil of his forefather Cain. He's a murderer as well.
 
-- *[[14:52](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=892s)]* Seventy and sevenfold. You know what that's called? Multiplication. So at this time, through Cain's seed, evils began to multiply in the earth.
+- *[[14:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=890s)]* Seventy and sevenfold. You know what that's called? Multiplication. So at this time, through Cain's seed, evils began to multiply in the earth.
 
-**[Wisdom of Solomon 10:1-4](/bible/wisdom-of-solomon/10#v1)**  *[[15:12](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=912s)]*
+**[Wisdom of Solomon 10:1-4](/bible/wisdom-of-solomon/10#v1)**  *[[15:24](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=924s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/10#v1)</sup> She preserved the first formed father of the world, that was created alone, and brought him out of his fall,
 >
@@ -85,7 +85,7 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 >
 > <sup>[4](/bible/wisdom-of-solomon/10#v4)</sup> For whose cause the earth being drowned with the flood, wisdom again preserved it, and directed the course of the righteous in a piece of wood of small value.
 
-- *[[15:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=927s)]* She preserved the first formed father of the world. That she right there is going into wisdom.
+- *[[15:24](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=924s)]* She preserved the first formed father of the world. That she right there is going into wisdom.
 
   Precepts:
   - **[1 Corinthians 1:24](/bible/1-corinthians/1#v24)**
@@ -95,7 +95,7 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
 - *[[16:26](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=986s)]* Adam transgressed God's commandments by listening to Eve, his wife. But the Lord lets us know that Adam recovered himself from his transgression.
 
-- *[[17:04](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1024s)]* But when the unrighteous went away from her: that her once again is wisdom, going into God's commandments. God's commandments was always around, back in the days of Adam.
+- *[[17:02](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1022s)]* But when the unrighteous went away from her: that her once again is wisdom, going into God's commandments. God's commandments was always around, back in the days of Adam.
 
   Precepts:
   - **[Sirach 19:20](/bible/sirach/19#v20)**
@@ -103,7 +103,7 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
     What is wisdom? The performance of God's laws.
 
-- *[[18:05](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1085s)]* So the first formed man: the Lord breathed forth the breath of life into Adam.
+- *[[18:09](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1089s)]* So the first formed man: the Lord breathed forth the breath of life into Adam.
 
   Precepts:
   - **[Genesis 2:7](/bible/genesis/2#v7)**
@@ -117,9 +117,9 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
 - *[[19:48](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1188s)]* Who's the unrighteous right here in verse three? He committed the first murder.
 
-- *[[20:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1220s)]* For whose cause the earth being drowned with the flood. Whose cause would be Cain's cause. When he committed that first murder, that introduced that evil, that corruption to the rest of the world. That's why Noah had to build his ark.
+- *[[20:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1225s)]* For whose cause the earth being drowned with the flood. Whose cause would be Cain's cause. When he committed that first murder, that introduced that evil, that corruption to the rest of the world. That's why Noah had to build his ark.
 
-**[1 Maccabees 1:1,6-9](/bible/1-maccabees/1#v1)**  *[[21:31](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1291s)]*
+**[1 Maccabees 1:1,6-9](/bible/1-maccabees/1#v1)**  *[[21:47](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1307s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 >
@@ -131,11 +131,11 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 >
 > <sup>[9](/bible/1-maccabees/1#v9)</sup> And after his death they all put crowns upon themselves; so did their sons after them many years: and evils were multiplied in the earth.
 
-- *[[22:30](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1350s)]* They all put crowns upon themselves. This is going into Alexander's four generals. They all put crowns upon their head and took over the regions in which he ruled. Just like you had Cain, and we read about his lineage in Genesis 4. Same thing right here.
+- *[[22:39](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1359s)]* They all put crowns upon themselves. This is going into Alexander's four generals. They all put crowns upon their head and took over the regions in which he ruled. Just like you had Cain, and we read about his lineage in Genesis 4. Same thing right here.
 
-- *[[23:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1405s)]* And evils were multiplied in the earth. So the Lord is letting us know that pure evil, that wickedness, is coming from this particular lineage or seed: the Greeks, who are the Romans, the Europeans, the Americans, and the Israelis, Israel Amalek today. They are the ones who multiplied the evil in this day and time.
+- *[[23:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1400s)]* And evils were multiplied in the earth. So the Lord is letting us know that pure evil, that wickedness, is coming from this particular lineage or seed: the Greeks, who are the Romans, the Europeans, the Americans, and the Israelis, Israel Amalek today. They are the ones who multiplied the evil in this day and time.
 
-**[Daniel 11:1-3,36](/bible/daniel/11#v1)**  *[[24:02](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1442s)]*
+**[Daniel 11:1-3,36](/bible/daniel/11#v1)**  *[[24:18](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1458s)]*
 
 > <sup>[1](/bible/daniel/11#v1)</sup> Also I in the first year of Darius the Mede, even I, stood to confirm and to strengthen him.
 >
@@ -145,7 +145,7 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 >
 > <sup>[36](/bible/daniel/11#v36)</sup> And the king shall do according to his will; and he shall exalt himself, and magnify himself above every god, and shall speak marvellous things against the God of gods, and shall prosper till the indignation be accomplished: for that that is determined shall be done.
 
-- *[[25:18](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1518s)]* He shall exalt himself and magnify himself above every god. You see those traits in Trump. You see those traits in presidents prior to Donald Trump. It's not just talking about Antiochus. It's talking about that seed, that lineage. Remember, those evils were multiplied in the earth.
+- *[[25:08](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1508s)]* He shall exalt himself and magnify himself above every god. You see those traits in Trump. You see those traits in presidents prior to Donald Trump. It's not just talking about Antiochus. It's talking about that seed, that lineage. Remember, those evils were multiplied in the earth.
 
 **[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[26:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1579s)]*
 
@@ -157,21 +157,21 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
 - *[[26:34](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1594s)]* Not by his own power: cause he has Satan that's literally using him, that's guiding him and directing him.
 
-- *[[27:05](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1625s)]* When we do wicked, the Lord makes sure that we get judged for it. This man has never paid for his crimes. But his day is coming.
+- *[[27:10](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1630s)]* When we do wicked, the Lord makes sure that we get judged for it. This man has never paid for his crimes. But his day is coming.
 
-- *[[27:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1670s)]* And shall destroy the mighty and the holy people. Ain't that the same thing that Cain did to Abel? Now you see the seed of Edom, Esau. They can't stand Jacob's kids, the so-called blacks, Hispanics, and Native Americans. So they conjure up plots behind closed doors, to afflict the poor secretly.
+- *[[27:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1661s)]* And shall destroy the mighty and the holy people. Ain't that the same thing that Cain did to Abel? Now you see the seed of Edom, Esau. They can't stand Jacob's kids, the so-called blacks, Hispanics, and Native Americans. So they conjure up plots behind closed doors, to afflict the poor secretly.
 
 - *[[29:01](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1741s)]* Antiochus Epiphanes: God manifest on earth.
 
-- *[[29:47](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1787s)]* By peace shall destroy many. They say they're spreading peace. But they go around from country to country spreading destabilization, so they could put their leaders in place.
+- *[[29:45](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1785s)]* By peace shall destroy many. They say they're spreading peace. But they go around from country to country spreading destabilization, so they could put their leaders in place.
 
 - *[[30:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1838s)]* But he shall be broken without hand. These are the vessels fit for destruction.
 
-**[Daniel 11:36](/bible/daniel/11#v36)**  *[[30:56](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1856s)]*
+**[Daniel 11:36](/bible/daniel/11#v36)**  *[[31:02](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1862s)]*
 
 > <sup>[36](/bible/daniel/11#v36)</sup> And the king shall do according to his will; and he shall exalt himself, and magnify himself above every god, and shall speak marvellous things against the God of gods, and shall prosper till the indignation be accomplished: for that that is determined shall be done.
 
-- *[[31:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1880s)]* He shall prosper until the indignation be accomplished: till the sins reach the heaven, till the Lord had enough.
+- *[[31:26](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1886s)]* He shall prosper until the indignation be accomplished: till the sins reach the heaven, till the Lord had enough.
 
   Precepts:
   - **[Revelation 18:5-6](/bible/revelation/18#v5)**
@@ -181,11 +181,11 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
     Her sins have reached unto heaven. Whose sins? Babylon. Esau, Edom, the evil seed. All of the evil that they've been multiplying, century after century, the Lord says he's going to remember all of it.
 
-**[Daniel 11:36](/bible/daniel/11#v36)**  *[[32:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1940s)]*
+**[Daniel 11:36](/bible/daniel/11#v36)**  *[[32:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1943s)]*
 
 > <sup>[36](/bible/daniel/11#v36)</sup> And the king shall do according to his will; and he shall exalt himself, and magnify himself above every god, and shall speak marvellous things against the God of gods, and shall prosper till the indignation be accomplished: for that that is determined shall be done.
 
-- *[[32:46](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1966s)]* The Lord's determination is against the nations, that they're going to get their reward, which is going to be the judgment, his fierce anger.
+- *[[32:49](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1969s)]* The Lord's determination is against the nations, that they're going to get their reward, which is going to be the judgment, his fierce anger.
 
 **[1 Maccabees 3:52](/bible/1-maccabees/3#v52)**  *[[33:01](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=1981s)]*
 
@@ -195,7 +195,7 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
 - *[[33:55](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2035s)]* It's always a plot against the righteous. It's always a battle between good and evil, and that's what we seeing play out.
 
-- *[[34:14](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2054s)]* A lot of our people, including Philip Anthony Mitchell, all he know is warfare. He thinks that the war is against them. No. They're just repeating history. Remember, you had the Crusades before you had the Inquisition.
+- *[[34:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2060s)]* A lot of our people, including Philip Anthony Mitchell, all he know is warfare. He thinks that the war is against them. No. They're just repeating history. Remember, you had the Crusades before you had the Inquisition.
 
   Precepts:
   - **[Sirach 33:14](/bible/sirach/33#v14)**
@@ -205,13 +205,13 @@ Reading from the class thumbnail video  *[[8:41](https://www.youtube.com/watch?v
 
 - *[[36:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2160s)]* Only the Lord knows what they truly want to do. Haman wanted to exterminate all Israel. That's the same thing Hoover wanted to do with COINTELPRO. That's the spirit that's in them.
 
-**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[36:32](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2192s)]*
+**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[36:55](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2215s)]*
 
 > <sup>[39](/bible/2-esdras/11#v39)</sup> Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them?
 
 - *[[37:04](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2224s)]* Four beasts: that's from Rome all the way to America.
 
-- *[[37:13](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2233s)]* You had Tubal-cain, who created the weapons. So that means there was war back during that time. And who was responsible for it? Cain and his people. In like manner, who is the leading weapon distributor? It would be the United States of America.
+- *[[37:15](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2235s)]* You had Tubal-cain, who created the weapons. So that means there was war back during that time. And who was responsible for it? Cain and his people. In like manner, who is the leading weapon distributor? It would be the United States of America.
 
 <div class="reading">
 
@@ -219,11 +219,11 @@ Reading from the quote on the screen  *[[37:45](https://www.youtube.com/watch?v=
 
 > Now I am become death, the destroyer of worlds. J. Robert Oppenheimer, father of the atomic bomb, after witnessing the first test.
 
-- *[[37:57](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2277s)]* These are those people.
+- *[[38:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2305s)]* These are those people.
 
 </div>
 
-**[Joel 2:1-2](/bible/joel/2#v1)**  *[[38:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2300s)]*
+**[Joel 2:1-2](/bible/joel/2#v1)**  *[[38:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2305s)]*
 
 > <sup>[1](/bible/joel/2#v1)</sup> Blow ye the trumpet in Zion, and sound an alarm in my holy mountain: let all the inhabitants of the land tremble: for the day of the Lord cometh, for it is nigh at hand;
 >
@@ -231,21 +231,21 @@ Reading from the quote on the screen  *[[37:45](https://www.youtube.com/watch?v=
 
 - *[[38:36](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2316s)]* Judgment is coming to the earth. A day of clouds and thick darkness: if you blasting missiles, ICBMs, you're going to see a bunch of explosions, a bunch of soot, a bunch of clouds and darkness. It's talking about nuclear war right there.
 
-- *[[39:10](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2350s)]* There hath not been ever the like: there's never been anything like the United States military, the United Nations, their joint force.
+- *[[39:07](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2347s)]* There hath not been ever the like: there's never been anything like the United States military, the United Nations, their joint force.
 
-**[Revelation 13:4](/bible/revelation/13#v4)**  *[[39:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2381s)]*
+**[Revelation 13:4](/bible/revelation/13#v4)**  *[[39:47](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2387s)]*
 
 > <sup>[4](/bible/revelation/13#v4)</sup> And they worshipped the dragon which gave power unto the beast: and they worshipped the beast, saying, Who is like unto the beast? who is able to make war with him?
 
-- *[[39:56](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2396s)]* Which gave power unto the beast: United States of America. Satan gave his power to America.
+- *[[39:52](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2392s)]* Which gave power unto the beast: United States of America. Satan gave his power to America.
 
-- *[[40:35](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2435s)]* When the nations saw America drop the atomic bomb on Hiroshima and Nagasaki, that was never done before in the earth, and they saw it as a miracle. So they said, who can make war with these people?
+- *[[40:39](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2439s)]* When the nations saw America drop the atomic bomb on Hiroshima and Nagasaki, that was never done before in the earth, and they saw it as a miracle. So they said, who can make war with these people?
 
-**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[41:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2460s)]*
+**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[41:08](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2468s)]*
 
 > <sup>[39](/bible/2-esdras/11#v39)</sup> Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them?
 
-- *[[41:15](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2475s)]* Just like it was the end of the world at that time with the flood, guess what, they're going to have their end the same way. Tubal-cain created the weaponry, and evils multiplied, murders, killings multiplied. Same thing with this nation.
+- *[[41:17](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2477s)]* Just like it was the end of the world at that time with the flood, guess what, they're going to have their end the same way. Tubal-cain created the weaponry, and evils multiplied, murders, killings multiplied. Same thing with this nation.
 
 **[Isaiah 54:16-17](/bible/isaiah/54#v16)**  *[[41:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2501s)]*
 
@@ -253,11 +253,11 @@ Reading from the quote on the screen  *[[37:45](https://www.youtube.com/watch?v=
 >
 > <sup>[17](/bible/isaiah/54#v17)</sup> No weapon that is formed against thee shall prosper; and every tongue that shall rise against thee in judgment thou shalt condemn. This is the heritage of the servants of the Lord, and their righteousness is of me, saith the Lord.
 
-- *[[41:48](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2508s)]* These are the war mongers, going from nation to nation destabilizing countries in the name of white Jesus.
+- *[[41:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2510s)]* These are the war mongers, going from nation to nation destabilizing countries in the name of white Jesus.
 
-- *[[42:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2543s)]* The Lord created all nations and kindreds and tongues to fulfill his purpose. So he has Esau create these weapons for him. But it's still the Lord's spirit behind it.
+- *[[42:26](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2546s)]* The Lord created all nations and kindreds and tongues to fulfill his purpose. So he has Esau create these weapons for him. But it's still the Lord's spirit behind it.
 
-- *[[43:21](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2601s)]* But the Lord is saying, guess what? The righteous of his people, we ain't got nothing to worry about.
+- *[[43:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2599s)]* But the Lord is saying, guess what? The righteous of his people, we ain't got nothing to worry about.
 
 *[[43:36](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2616s)]* **In The News: What on earth is happening: a global outage, a nationwide ground stop, nationwide communication issues** — Remember, they've been warning us about cyber attacks. Who's feeding this to you? Where is this coming from? So don't think it's farfetched if they're the ones causing it, and then the ones coming up with the solution.
 
@@ -265,29 +265,29 @@ Reading from the quote on the screen  *[[37:45](https://www.youtube.com/watch?v=
 
 > <sup>[16](/bible/2-maccabees/4#v16)</sup> By reason whereof sore calamity came upon them: for they had them to be their enemies and avengers, whose custom they followed so earnestly, and unto whom they desired to be like in all things.
 
-- *[[44:49](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2689s)]* Their enemies and avengers. That's how Esau, Edom, or America operates. They're going to cause the evil. Just like Bill Gates: he creates Windows, then creates the virus, and then sells you the antivirus. It's all a ploy for money.
+- *[[44:46](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2686s)]* Their enemies and avengers. That's how Esau, Edom, or America operates. They're going to cause the evil. Just like Bill Gates: he creates Windows, then creates the virus, and then sells you the antivirus. It's all a ploy for money.
 
 *[[46:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2780s)]* **In The News: The Brooklyn building collapse, where eight people died** — Don't ever think it's farfetched that Esau behind this stuff. Was I there? No. Can I say that for a fact? But I'm just saying, don't see it as farfetched.
 
-*[[47:03](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2823s)]* **In The News: The nationwide ground stop at all airports across the United States, only the second time since 9/11** — Don't you find that suspicious? It's very, very odd.
+*[[47:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2845s)]* **In The News: The nationwide ground stop at all airports across the United States, only the second time since 9/11** — Don't you find that suspicious? It's very, very odd.
 
-*[[48:51](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2931s)]* **In The News: The US 90-day doomsday survival plan: the Pentagon preparing military bases to operate independently for at least 90 days during a major war** — So obviously they know something is coming.
+*[[48:48](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2928s)]* **In The News: The US 90-day doomsday survival plan: the Pentagon preparing military bases to operate independently for at least 90 days during a major war** — So obviously they know something is coming.
 
-**[2 Esdras 7:42](/bible/2-esdras/7#v42)**  *[[49:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2981s)]*
+**[2 Esdras 7:42](/bible/2-esdras/7#v42)**  *[[49:53](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2993s)]*
 
 > <sup>[42](/bible/2-esdras/7#v42)</sup> He answered me, and said, This present life is not the end where much glory doth abide; therefore have they prayed for the weak.
 
-- *[[50:01](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3001s)]* Esau, Edom, that's how they treat this life: as if this is the end all, be all.
+- *[[49:58](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=2998s)]* Esau, Edom, that's how they treat this life: as if this is the end all, be all.
 
-**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[50:30](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3030s)]*
+**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[51:03](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3063s)]*
 
 > <sup>[6](/bible/isaiah/33#v6)</sup> And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.
 
 - *[[51:12](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3072s)]* Wisdom and knowledge: the scriptures, the Bible. Trusting in the Lord with all our heart, not leaning unto our own understanding.
 
-- *[[51:31](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3091s)]* When we see all the commotions, when we see the death: don't be worried. Don't be troubled, cause he already told us these things was going to happen.
+- *[[51:47](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3107s)]* When we see all the commotions, when we see the death: don't be worried. Don't be troubled, cause he already told us these things was going to happen.
 
-**[1 Thessalonians 5:4-7](/bible/1-thessalonians/5#v4)**  *[[52:13](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3133s)]*
+**[1 Thessalonians 5:4-7](/bible/1-thessalonians/5#v4)**  *[[52:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3147s)]*
 
 > <sup>[4](/bible/1-thessalonians/5#v4)</sup> But ye, brethren, are not in darkness, that that day should overtake you as a thief.
 >
@@ -301,21 +301,21 @@ Reading from the quote on the screen  *[[37:45](https://www.youtube.com/watch?v=
 
 - *[[53:14](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3194s)]* We shouldn't be able to see what's going on on the news, social media, and be shocked and surprised. The Lord already told us.
 
-- *[[53:48](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3228s)]* So the scripture is telling us, don't hit the snooze button. Sober in doctrine, sober in mind.
+- *[[53:46](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3226s)]* So the scripture is telling us, don't hit the snooze button. Sober in doctrine, sober in mind.
 
-**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[54:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3281s)]*
+**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[54:51](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3291s)]*
 
 > <sup>[6](/bible/isaiah/33#v6)</sup> And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.
 
-*[[55:12](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3312s)]* They were trying to push diaspora wars, to pit us against each other, the so-called African immigrants against the black Americans. But the Lord fixed that thing.
+*[[55:22](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3322s)]* They were trying to push diaspora wars, to pit us against each other, the so-called African immigrants against the black Americans. But the Lord fixed that thing.
 
-*[[55:52](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3352s)]* The Lord has already let us know there's going to be famines, food shortages, water shortages. So we got to make sure we plan accordingly.
+*[[56:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3360s)]* The Lord has already let us know there's going to be famines, food shortages, water shortages. So we got to make sure we plan accordingly.
 
-**[Jeremiah 10:22](/bible/jeremiah/10#v22)**  *[[56:24](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3384s)]*
+**[Jeremiah 10:22](/bible/jeremiah/10#v22)**  *[[56:26](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3386s)]*
 
 > <sup>[22](/bible/jeremiah/10#v22)</sup> Behold, the noise of the bruit is come, and a great commotion out of the north country, to make the cities of Judah desolate, and a den of dragons.
 
-- *[[56:32](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3392s)]* And a great commotion out of the north country. Give me the definition of commotion.
+- *[[56:30](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3390s)]* And a great commotion out of the north country. Give me the definition of commotion.
 
 <div class="reading">
 
@@ -325,13 +325,13 @@ Reading from the definition on the screen: commotion  *[[56:50](https://www.yout
 
 </div>
 
-**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[57:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3420s)]*
+**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[57:14](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3434s)]*
 
 > <sup>[73](/bible/1-esdras/5#v73)</sup> And by their secret plots, and popular persuasions and commotions, they hindered the finishing of the building all the time that king Cyrus lived: so they were hindered from building for the space of two years, until the reign of Darius.
 
 - *[[57:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3440s)]* Their popular persuasions is their media, which leads to the commotion, the civil unrest. They'll cause the chaos to give them reason or justification to carry out their evil plots.
 
-**[Jeremiah 10:22](/bible/jeremiah/10#v22)**  *[[57:40](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3460s)]*
+**[Jeremiah 10:22](/bible/jeremiah/10#v22)**  *[[57:51](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3471s)]*
 
 > <sup>[22](/bible/jeremiah/10#v22)</sup> Behold, the noise of the bruit is come, and a great commotion out of the north country, to make the cities of Judah desolate, and a den of dragons.
 
@@ -339,13 +339,13 @@ Reading from the definition on the screen: commotion  *[[56:50](https://www.yout
 
 - *[[59:35](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3575s)]* To make our land desolate. We're not even in our land today. Meaning they succeeded.
 
-**[Isaiah 22:4-5](/bible/isaiah/22#v4)**  *[[59:43](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3583s)]*
+**[Isaiah 22:4-5](/bible/isaiah/22#v4)**  *[[1:00:02](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3602s)]*
 
 > <sup>[4](/bible/isaiah/22#v4)</sup> Therefore said I, Look away from me; I will weep bitterly, labour not to comfort me, because of the spoiling of the daughter of my people.
 >
 > <sup>[5](/bible/isaiah/22#v5)</sup> For it is a day of trouble, and of treading down, and of perplexity by the Lord God of hosts in the valley of vision, breaking down the walls, and of crying to the mountains.
 
-- *[[1:00:11](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3611s)]* The daughter of my people: nobody else except the Israelites.
+- *[[1:00:08](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3608s)]* The daughter of my people: nobody else except the Israelites.
 
 <div class="reading">
 
@@ -355,7 +355,7 @@ Reading from the definition on the screen: perplexity  *[[1:00:39](https://www.y
 >
 > Perplexed: filled with uncertainty.
 
-- *[[1:00:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3650s)]* Chaotic uncertainty. That's what they're doing. They're causing chaos. They're causing uncertainty.
+- *[[1:00:53](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3653s)]* Chaotic uncertainty. That's what they're doing. They're causing chaos. They're causing uncertainty.
 
 </div>
 
@@ -363,9 +363,9 @@ Reading from the definition on the screen: perplexity  *[[1:00:39](https://www.y
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
-- *[[1:01:09](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3669s)]* Because of our disobedience, the Lord gave us into the hands of our enemies.
+- *[[1:01:11](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3671s)]* Because of our disobedience, the Lord gave us into the hands of our enemies.
 
-- *[[1:01:46](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3706s)]* If we want electricity, who do we get that from? We get that from our enemies. The enemies that created something called the grid. But they're telling us that the grid is about to go down.
+- *[[1:01:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3710s)]* If we want electricity, who do we get that from? We get that from our enemies. The enemies that created something called the grid. But they're telling us that the grid is about to go down.
 
 **[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:02:03](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=3723s)]*
 
@@ -399,15 +399,15 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
 </div>
 
-*[[1:08:32](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4112s)]* The officer asked me a question: Cap, it's crazy, the FAA grounded all of the flights, the 90 days without power and all of this. Do you think the Lord trying to wait for us to get right? I said, absolutely. Because it's always been in their mind to destroy us, eradicate us, exterminate us. So absolutely, the only reason that things have not gotten to the point of no return yet is because the Lord loves us.
+*[[1:08:39](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4119s)]* The officer asked me a question: Cap, it's crazy, the FAA grounded all of the flights, the 90 days without power and all of this. Do you think the Lord trying to wait for us to get right? I said, absolutely. Because it's always been in their mind to destroy us, eradicate us, exterminate us. So absolutely, the only reason that things have not gotten to the point of no return yet is because the Lord loves us.
 
-**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[1:09:39](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4179s)]*
+**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[1:09:43](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4183s)]*
 
 > <sup>[22](/bible/lamentations/3#v22)</sup> It is of the Lord’s mercies that we are not consumed, because his compassions fail not.
 
 - *[[1:10:01](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4201s)]* The fact that we even woke up and know who we are today, that is a present-day miracle. That's the grace of God.
 
-**[Sirach 10:4](/bible/sirach/10#v4)**  *[[1:10:48](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4248s)]*
+**[Sirach 10:4](/bible/sirach/10#v4)**  *[[1:10:55](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4255s)]*
 
 > <sup>[4](/bible/sirach/10#v4)</sup> The power of the earth is in the hand of the Lord, and in due time he will set over it one that is profitable.
 
@@ -425,7 +425,7 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
 - *[[1:11:53](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4313s)]* In due time. But in that time, the Lord is perfecting us. He's purging out all of the evil, the fornication, the lying, the deceit, the hatred. So when it's time to rule, we going to be right.
 
-**[Revelation 7:1](/bible/revelation/7#v1)**  *[[1:12:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4358s)]*
+**[Revelation 7:1](/bible/revelation/7#v1)**  *[[1:12:40](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4360s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -441,7 +441,7 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
 *[[1:14:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4467s)]* In our captivity, remember Romans 15:4: we have to look at the stories of old, from our forefathers and our foremothers, and learn from them, and see how they operated in their captivities.
 
-**[Zechariah 7:3-5](/bible/zechariah/7#v3)**  *[[1:14:52](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4492s)]*
+**[Zechariah 7:3-5](/bible/zechariah/7#v3)**  *[[1:15:07](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4507s)]*
 
 > <sup>[3](/bible/zechariah/7#v3)</sup> And to speak unto the priests which were in the house of the Lord of hosts, and to the prophets, saying, Should I weep in the fifth month, separating myself, as I have done these so many years?
 >
@@ -449,9 +449,9 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 >
 > <sup>[5](/bible/zechariah/7#v5)</sup> Speak unto all the people of the land, and to the priests, saying, When ye fasted and mourned in the fifth and seventh month, even those seventy years, did ye at all fast unto me, even to me?
 
-- *[[1:15:33](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4533s)]* Jerusalem was besieged by the Babylonians, and in our captivity we had certain tragedies that happened. So we started fasting certain months, that the Lord have mercy on us so it don't happen again.
+- *[[1:15:39](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4539s)]* Jerusalem was besieged by the Babylonians, and in our captivity we had certain tragedies that happened. So we started fasting certain months, that the Lord have mercy on us so it don't happen again.
 
-**[2 Kings 25:8-10](/bible/2-kings/25#v8)**  *[[1:16:05](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4565s)]*
+**[2 Kings 25:8-10](/bible/2-kings/25#v8)**  *[[1:16:08](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4568s)]*
 
 > <sup>[8](/bible/2-kings/25#v8)</sup> And in the fifth month, on the seventh day of the month, which is the nineteenth year of king Nebuchadnezzar king of Babylon, came Nebuzar–adan, captain of the guard, a servant of the king of Babylon, unto Jerusalem:
 >
@@ -461,13 +461,13 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
 - *[[1:16:37](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4597s)]* So you see what happened in the fifth month.
 
-**[Zechariah 7:5](/bible/zechariah/7#v5)**  *[[1:16:40](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4600s)]*
+**[Zechariah 7:5](/bible/zechariah/7#v5)**  *[[1:16:48](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4608s)]*
 
 > <sup>[5](/bible/zechariah/7#v5)</sup> Speak unto all the people of the land, and to the priests, saying, When ye fasted and mourned in the fifth and seventh month, even those seventy years, did ye at all fast unto me, even to me?
 
 - *[[1:16:55](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4615s)]* So we just read about the fifth. And now it says the seventh.
 
-**[2 Kings 25:22-25](/bible/2-kings/25#v22)**  *[[1:16:59](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4619s)]*
+**[2 Kings 25:22-25](/bible/2-kings/25#v22)**  *[[1:17:07](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4627s)]*
 
 > <sup>[22](/bible/2-kings/25#v22)</sup> And as for the people that remained in the land of Judah, whom Nebuchadnezzar king of Babylon had left, even over them he made Gedaliah the son of Ahikam, the son of Shaphan, ruler.
 >
@@ -477,15 +477,15 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 >
 > <sup>[25](/bible/2-kings/25#v25)</sup> But it came to pass in the seventh month, that Ishmael the son of Nethaniah, the son of Elishama, of the seed royal, came, and ten men with him, and smote Gedaliah, that he died, and the Jews and the Chaldees that were with him at Mizpah.
 
-- *[[1:17:59](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4679s)]* Dwell in the land and serve the king of Babylon: that was the commandment. Jeremiah said, you got to stay in your captivity. This is judgment that came upon us.
+- *[[1:17:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4670s)]* Dwell in the land and serve the king of Babylon: that was the commandment. Jeremiah said, you got to stay in your captivity. This is judgment that came upon us.
 
-**[Zechariah 7:5](/bible/zechariah/7#v5)**  *[[1:18:21](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4701s)]*
+**[Zechariah 7:5](/bible/zechariah/7#v5)**  *[[1:18:28](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4708s)]*
 
 > <sup>[5](/bible/zechariah/7#v5)</sup> Speak unto all the people of the land, and to the priests, saying, When ye fasted and mourned in the fifth and seventh month, even those seventy years, did ye at all fast unto me, even to me?
 
 - *[[1:18:35](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4715s)]* So what did we see our forefathers do in captivity, when troublesome times happened to us? We fasted.
 
-**[Matthew 9:15](/bible/matthew/9#v15)**  *[[1:19:05](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4745s)]*
+**[Matthew 9:15](/bible/matthew/9#v15)**  *[[1:19:14](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4754s)]*
 
 > <sup>[15](/bible/matthew/9#v15)</sup> And Jesus said unto them, Can the children of the bridechamber mourn, as long as the bridegroom is with them? but the days will come, when the bridegroom shall be taken from them, and then shall they fast.
 
@@ -493,7 +493,7 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
 - *[[1:20:10](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4810s)]* So Christ is telling us, there's going to come some perilous times, some troublesome times, that you're going to have to fast in order to get through.
 
-**[Daniel 9:2](/bible/daniel/9#v2)**  *[[1:20:45](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4845s)]*
+**[Daniel 9:2](/bible/daniel/9#v2)**  *[[1:21:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4860s)]*
 
 > <sup>[2](/bible/daniel/9#v2)</sup> In the first year of his reign I Daniel understood by books the number of the years, whereof the word of the Lord came to Jeremiah the prophet, that he would accomplish seventy years in the desolations of Jerusalem.
 
@@ -505,13 +505,13 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
     What you think God going to do to the daughter of Babylon? He's going to punish Babylon, aka America, for what they've done to the children of Israel, the same way that he said he would bring punishment to Nebuchadnezzar, king of Babylon.
 
-**[Zechariah 7:5](/bible/zechariah/7#v5)**  *[[1:22:13](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4933s)]*
+**[Zechariah 7:5](/bible/zechariah/7#v5)**  *[[1:22:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4947s)]*
 
 > <sup>[5](/bible/zechariah/7#v5)</sup> Speak unto all the people of the land, and to the priests, saying, When ye fasted and mourned in the fifth and seventh month, even those seventy years, did ye at all fast unto me, even to me?
 
 - *[[1:22:43](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=4963s)]* So the question is, were we sincere? A lot of times people do not be praying, studying, fasting when everything's good. When do we tend to do that? When everything is bad.
 
-- *[[1:23:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5030s)]* When everything good, are we studying like we should? Are we fasting? Are we showing discipline, integrity? Self-reflection is important.
+- *[[1:24:05](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5045s)]* When everything good, are we studying like we should? Are we fasting? Are we showing discipline, integrity? Self-reflection is important.
 
   Precepts:
   - **[Sirach 11:25](/bible/sirach/11#v25)**
@@ -519,7 +519,7 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
     When we got our own land, we cast God behind our backs.
 
-**[Zechariah 8:1-3,12-15](/bible/zechariah/8#v1)**  *[[1:25:08](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5108s)]*
+**[Zechariah 8:1-3,12-15](/bible/zechariah/8#v1)**  *[[1:25:29](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5129s)]*
 
 > <sup>[1](/bible/zechariah/8#v1)</sup> Again the word of the Lord of hosts came to me, saying,
 >
@@ -543,7 +543,7 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
     That ring is a circular motion: it goes round and round. When we go around again, we going to get that judgment again.
 
-**[Zechariah 8:15-16](/bible/zechariah/8#v15)**  *[[1:27:58](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5278s)]*
+**[Zechariah 8:15-16](/bible/zechariah/8#v15)**  *[[1:28:09](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5289s)]*
 
 > <sup>[15](/bible/zechariah/8#v15)</sup> So again have I thought in these days to do well unto Jerusalem and to the house of Judah: fear ye not.
 >
@@ -551,7 +551,7 @@ Reading from the definition on the screen: tumult  *[[1:07:04](https://www.youtu
 
 - *[[1:28:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5330s)]* The Lord said he going to flip it around. He wants to save us. Don't fear, as long as you do these things right here.
 
-- *[[1:29:18](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5358s)]* In these last days we shouldn't be lying one to another. We got to be upright and honest. So if you want salvation, these are the things that we have to do.
+- *[[1:29:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5360s)]* In these last days we shouldn't be lying one to another. We got to be upright and honest. So if you want salvation, these are the things that we have to do.
 
   Precepts:
   - **[Leviticus 19:11](/bible/leviticus/19#v11)**
@@ -577,35 +577,35 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 - *[[1:33:53](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5633s)]* The Lord can give you peace while you being tortured. Think about the fiery furnace. There was a fourth person that showed up: the Son of God, Christ. The three holy children was not burned, cause Christ was there.
 
-- *[[1:34:33](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5673s)]* Christ said we shouldn't fast when he right there with us, cause he's our strength. So when he not with us, in order to tap into that power, we got to fast.
+- *[[1:34:36](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5676s)]* Christ said we shouldn't fast when he right there with us, cause he's our strength. So when he not with us, in order to tap into that power, we got to fast.
 
-- *[[1:35:06](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5706s)]* They wasn't begging the oppressor for their life. They just said, all right. Just like Paul: it's time.
+- *[[1:35:09](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5709s)]* They wasn't begging the oppressor for their life. They just said, all right. Just like Paul: it's time.
 
 </div>
 
-**[Zechariah 8:16](/bible/zechariah/8#v16)**  *[[1:36:29](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5789s)]*
+**[Zechariah 8:16](/bible/zechariah/8#v16)**  *[[1:36:32](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5792s)]*
 
 > <sup>[16](/bible/zechariah/8#v16)</sup> These are the things that ye shall do; Speak ye every man the truth to his neighbour; execute the judgment of truth and peace in your gates:
 
-**[2 Corinthians 8:21](/bible/2-corinthians/8#v21)**  *[[1:36:47](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5807s)]*
+**[2 Corinthians 8:21](/bible/2-corinthians/8#v21)**  *[[1:36:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5810s)]*
 
 > <sup>[21](/bible/2-corinthians/8#v21)</sup> Providing for honest things, not only in the sight of the Lord, but also in the sight of men.
 
-**[Luke 6:31](/bible/luke/6#v31)**  *[[1:37:15](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5835s)]*
+**[Luke 6:31](/bible/luke/6#v31)**  *[[1:37:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5839s)]*
 
 > <sup>[31](/bible/luke/6#v31)</sup> And as ye would that men should do to you, do ye also to them likewise.
 
 - *[[1:37:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5845s)]* Treat each other with integrity, just like you want somebody to treat you. Don't be lying to people. Be there for each other in these last days.
 
-**[2 Peter 3:11](/bible/2-peter/3#v11)**  *[[1:37:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5858s)]*
+**[2 Peter 3:11](/bible/2-peter/3#v11)**  *[[1:37:47](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5867s)]*
 
 > <sup>[11](/bible/2-peter/3#v11)</sup> Seeing then that all these things shall be dissolved, what manner of persons ought ye to be in all holy conversation and godliness,
 
-- *[[1:38:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5903s)]* What type of Israelite have I been? Have you been that brother or sister that's there for each other?
+- *[[1:38:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5899s)]* What type of Israelite have I been? Have you been that brother or sister that's there for each other?
 
 - *[[1:38:55](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5935s)]* As long as you still got breath in your body, you got a chance to make it right. So let's get it right, Israel. Let's get right and go home.
 
-**[Romans 12:10-11](/bible/romans/12#v10)**  *[[1:39:13](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5953s)]*
+**[Romans 12:10-11](/bible/romans/12#v10)**  *[[1:39:30](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5970s)]*
 
 > <sup>[10](/bible/romans/12#v10)</sup> Be kindly affectioned one to another with brotherly love; in honour preferring one another;
 >
@@ -613,7 +613,7 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 - *[[1:39:46](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=5986s)]* So thinking about what the Lord told us, these are the things we got to do. He's telling us to have brotherly love. He's telling us not to lie one to another. Speak truth, love one another.
 
-**[Job 2:1-5](/bible/job/2#v1)**  *[[1:40:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6000s)]*
+**[Job 2:1-5](/bible/job/2#v1)**  *[[1:40:04](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6004s)]*
 
 > <sup>[1](/bible/job/2#v1)</sup> Again there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them to present himself before the Lord.
 >
@@ -625,9 +625,9 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 >
 > <sup>[5](/bible/job/2#v5)</sup> But put forth thine hand now, and touch his bone and his flesh, and he will curse thee to thy face.
 
-- *[[1:41:06](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6066s)]* When things get hard, and we just throw in the towel and revert back to who we were: you're shaming the Lord. That's not integrity right there.
+- *[[1:41:10](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6070s)]* When things get hard, and we just throw in the towel and revert back to who we were: you're shaming the Lord. That's not integrity right there.
 
-- *[[1:41:49](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6109s)]* Times are going to get worse and worse. Think about it as a preparation for the real thing. None of us has resisted unto blood yet, like it says in Hebrews 12. So stop complaining.
+- *[[1:41:59](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6119s)]* Times are going to get worse and worse. Think about it as a preparation for the real thing. None of us has resisted unto blood yet, like it says in Hebrews 12. So stop complaining.
 
 **[Job 27:5](/bible/job/27#v5)**  *[[1:42:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6143s)]*
 
@@ -639,7 +639,7 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 > <sup>[21](/bible/psalms/25#v21)</sup> Let integrity and uprightness preserve me; for I wait on thee.
 
-- *[[1:43:16](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6196s)]* Don't be lying. Don't be dealing falsely. Walk upright in this captivity. Deal right with the congregations. Do right to your brothers and your sisters.
+- *[[1:43:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6199s)]* Don't be lying. Don't be dealing falsely. Walk upright in this captivity. Deal right with the congregations. Do right to your brothers and your sisters.
 
   Precepts:
   - **[2 Esdras 9:7-8](/bible/2-esdras/9#v7)**
@@ -649,17 +649,17 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
     By his works, which is keeping God's commandments, and by faith, faith in Christ, shall be preserved from the said perils: these perilous times, these judgments, the chaos.
 
-- *[[1:44:54](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6294s)]* For I wait on thee. Don't fear. Just wait on the Lord.
+- *[[1:44:52](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6292s)]* For I wait on thee. Don't fear. Just wait on the Lord.
 
-**[Proverbs 11:3](/bible/proverbs/11#v3)**  *[[1:45:01](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6301s)]*
+**[Proverbs 11:3](/bible/proverbs/11#v3)**  *[[1:45:17](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6317s)]*
 
 > <sup>[3](/bible/proverbs/11#v3)</sup> The integrity of the upright shall guide them: but the perverseness of transgressors shall destroy them.
 
-- *[[1:45:24](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6324s)]* The integrity is our keeping of God's commandments. It's up to you what decision you want to make.
+- *[[1:45:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6327s)]* The integrity is our keeping of God's commandments. It's up to you what decision you want to make.
 
 - *[[1:46:03](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6363s)]* We grew up by what we saw here in Babylon, America, or our various captivities.
 
-**[Isaiah 19:14,20-22](/bible/isaiah/19#v14)**  *[[1:46:16](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6376s)]*
+**[Isaiah 19:14,20-22](/bible/isaiah/19#v14)**  *[[1:46:18](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6378s)]*
 
 > <sup>[14](/bible/isaiah/19#v14)</sup> The Lord hath mingled a perverse spirit in the midst thereof: and they have caused Egypt to err in every work thereof, as a drunken man staggereth in his vomit.
 >
@@ -669,13 +669,13 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 >
 > <sup>[22](/bible/isaiah/19#v22)</sup> And the Lord shall smite Egypt: he shall smite and heal it: and they shall return even to the Lord, and he shall be intreated of them, and shall heal them.
 
-- *[[1:46:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6387s)]* A perverse spirit: it's talking about spiritual Egypt, Babylon, here in America.
+- *[[1:46:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6385s)]* A perverse spirit: it's talking about spiritual Egypt, Babylon, here in America.
 
-- *[[1:46:58](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6418s)]* They shall cry unto the Lord because of the oppressors. That's us in these last days.
+- *[[1:46:54](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6414s)]* They shall cry unto the Lord because of the oppressors. That's us in these last days.
 
-- *[[1:47:25](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6445s)]* Those Egyptians right there are Israelites.
+- *[[1:47:30](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6450s)]* Those Egyptians right there are Israelites.
 
-- *[[1:47:50](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6470s)]* He shall smite and heal it. How is he going to smite us in our captivity? Through the torture, the evils, the perilous times to come.
+- *[[1:47:47](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6467s)]* He shall smite and heal it. How is he going to smite us in our captivity? Through the torture, the evils, the perilous times to come.
 
   Precepts:
   - **[Hosea 6:1-3](/bible/hosea/6#v1)**
@@ -689,17 +689,17 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 - *[[1:49:05](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6545s)]* The heathen, they never knew the Lord. So how they going to return to the Lord? It's talking about the Israelites.
 
-**[Isaiah 19:14](/bible/isaiah/19#v14)**  *[[1:49:16](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6556s)]*
+**[Isaiah 19:14](/bible/isaiah/19#v14)**  *[[1:49:18](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6558s)]*
 
 > <sup>[14](/bible/isaiah/19#v14)</sup> The Lord hath mingled a perverse spirit in the midst thereof: and they have caused Egypt to err in every work thereof, as a drunken man staggereth in his vomit.
 
 - *[[1:49:24](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6564s)]* Even though we grow up in perverseness, debauchery, all types of evil, the Lord says, guess what? We're going to go through the affliction, but we're going to make it out.
 
-**[Proverbs 11:3](/bible/proverbs/11#v3)**  *[[1:49:36](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6576s)]*
+**[Proverbs 11:3](/bible/proverbs/11#v3)**  *[[1:49:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6581s)]*
 
 > <sup>[3](/bible/proverbs/11#v3)</sup> The integrity of the upright shall guide them: but the perverseness of transgressors shall destroy them.
 
-**[Zechariah 8:16-19](/bible/zechariah/8#v16)**  *[[1:49:51](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6591s)]*
+**[Zechariah 8:16-19](/bible/zechariah/8#v16)**  *[[1:50:02](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6602s)]*
 
 > <sup>[16](/bible/zechariah/8#v16)</sup> These are the things that ye shall do; Speak ye every man the truth to his neighbour; execute the judgment of truth and peace in your gates:
 >
@@ -713,7 +713,7 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 - *[[1:51:09](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6669s)]* The Lord said he's going to turn that mourning into joyfulness, as long as we apply what the Lord is saying.
 
-- *[[1:51:53](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6713s)]* We got to love truth, and we got to love being peacemakers. It's time to lock in.
+- *[[1:51:55](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6715s)]* We got to love truth, and we got to love being peacemakers. It's time to lock in.
 
 **[Matthew 5:9](/bible/matthew/5#v9)**  *[[1:52:26](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6746s)]*
 
@@ -721,7 +721,7 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 - *[[1:52:45](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6765s)]* Those are the only ones that's going to be called the children of God: those who want to make peace. Not the ones that want to keep the strife going.
 
-**[Psalms 26:1-3](/bible/psalms/26#v1)**  *[[1:52:59](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6779s)]*
+**[Psalms 26:1-3](/bible/psalms/26#v1)**  *[[1:53:08](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6788s)]*
 
 > <sup>[1](/bible/psalms/26#v1)</sup> Judge me, O Lord; for I have walked in mine integrity: I have trusted also in the Lord; therefore I shall not slide.
 >
@@ -729,9 +729,9 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 >
 > <sup>[3](/bible/psalms/26#v3)</sup> For thy lovingkindness is before mine eyes: and I have walked in thy truth.
 
-- *[[1:53:21](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6801s)]* And I have walked in thy truth. The Bible said to love truth and peace.
+- *[[1:53:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6803s)]* And I have walked in thy truth. The Bible said to love truth and peace.
 
-*[[1:54:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6860s)]* **In The News: A clip on a dramatic increase in cyber attacks on hospitals, the electric network, banks: "Pandemics. That one didn't work the way I expected."** — So he just said the pandemic did not work the way he expected it to work. Did y'all hear that?
+*[[1:53:51](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6831s)]* **In The News: A clip on a dramatic increase in cyber attacks on hospitals, the electric network, banks: "Pandemics. That one didn't work the way I expected."** — So he just said the pandemic did not work the way he expected it to work. Did y'all hear that?
 
 > **The speaker, in the clip:** So over the next several years, certainly in the cyber domain, cause there's a business model there, you will see a lot of attacks.
 
@@ -743,13 +743,13 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 *[[1:56:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=6987s)]* If hospitals lose power, because they all operate off the grid, if that shut down, that's going to be real bad. All those things he's saying is going to happen. Why? Cause that's how they roll.
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[1:56:56](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7016s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[1:57:03](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7023s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
 - *[[1:57:14](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7034s)]* They got the power to do these things, to make sure that they stay ahead. And they got hatred against God's chosen people. So they going to make sure they're the beneficiaries, and we're the ones that suffer.
 
-**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[1:57:35](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7055s)]*
+**[Habakkuk 3:14](/bible/habakkuk/3#v14)**  *[[1:57:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7058s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
@@ -761,17 +761,17 @@ Reading from the fasting and martyrdom graphic on the screen  *[[1:31:36](https:
 
 <div class="reading">
 
-Reading from the COINTELPRO slides on the screen  *[[2:03:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7400s)]*
+Reading from the COINTELPRO slides on the screen  *[[2:04:36](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7476s)]*
 
 > The tactics used were not improvised: forged documents, fake media stories, anonymous threatening phone calls, IRS audits deployed as weapons, letters designed to turn allies against each other.
 
-- *[[2:04:41](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7481s)]* They're going to use these measures all over again.
+- *[[2:05:05](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7505s)]* They're going to use these measures all over again.
 
 - *[[2:05:33](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7533s)]* This class is about keeping your integrity in the midst of chaos. When they really start coming for us, a lot are going to say: I knew he wasn't who he said he was. But you don't even realize that's the enemy putting that stuff out there.
 
 </div>
 
-*[[2:06:06](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7566s)]* **In The News: The SPLC list of America's largest hate groups, with Israel United in Christ at number three** — How does that happen? Because they fear the rise of a black Messiah.
+*[[2:06:03](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7563s)]* **In The News: The SPLC list of America's largest hate groups, with Israel United in Christ at number three** — How does that happen? Because they fear the rise of a black Messiah.
 
 *[[2:06:33](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7593s)]* **In The News: A PBS report on shutting down racial hate groups, and the Department of Justice reconstituting a domestic terrorism task force** — Bishop has brought this up many times.
 
@@ -779,21 +779,21 @@ Reading from the COINTELPRO slides on the screen  *[[2:03:20](https://www.youtub
 
 *[[2:09:13](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7753s)]* But some of y'all entertain communication with some brothers and sisters when they speaking against leaders. You don't even realize who you talking to. You dealing with the enemy. The same people they sent here to infiltrate and disrupt. A lot of us came in through YouTube, watched the teachers, and then come in and don't want nothing to do with the leaders. Nobody ever be like, wait a second, that's a little odd?
 
-**[Matthew 24:10](/bible/matthew/24#v10)**  *[[2:10:39](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7839s)]*
+**[Matthew 24:10](/bible/matthew/24#v10)**  *[[2:10:42](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7842s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
-- *[[2:10:52](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7852s)]* Some of y'all are letting Satan use you, to the point where you actually are disgruntled.
+- *[[2:11:03](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7863s)]* Some of y'all are letting Satan use you, to the point where you actually are disgruntled.
 
-- *[[2:11:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7883s)]* If you betray your people, your God, and your nation, judgment's coming to you. God's going to enforce that.
+- *[[2:11:31](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7891s)]* If you betray your people, your God, and your nation, judgment's coming to you. God's going to enforce that.
 
-**[Isaiah 28:15,18](/bible/isaiah/28#v15)**  *[[2:12:09](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7929s)]*
+**[Isaiah 28:15,18](/bible/isaiah/28#v15)**  *[[2:12:11](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7931s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 >
 > <sup>[18](/bible/isaiah/28#v18)</sup> And your covenant with death shall be disannulled, and your agreement with hell shall not stand; when the overflowing scourge shall pass through, then ye shall be trodden down by it.
 
-- *[[2:12:29](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7949s)]* Some think, let me just lay back a little bit so I ain't seen. So don't play yourself.
+- *[[2:12:35](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=7955s)]* Some think, let me just lay back a little bit so I ain't seen. So don't play yourself.
 
 - *[[2:13:29](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8009s)]* You're going to get that judgment, cause you didn't esteem God's commandments as your delight.
 
@@ -801,11 +801,11 @@ Reading from the COINTELPRO slides on the screen  *[[2:03:20](https://www.youtub
 
 *[[2:14:59](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8099s)]* **In The News: A clip with Major Garrett on how, through this little instrument, anyone can be painted as a monster: if I say it often enough, enough people will believe it** — Remember, they're going to try to make leaders look like hypocrites.
 
-*[[2:16:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8198s)]* Now is the age of AI technology. If they want your voice on something, that's very, very easy. But a lot of our people, because they was never with us in the first place, or they allowed that grudge or that hatred to grow: these things are going to happen, cause COINTELPRO is alive and well today. It's going to be worse in these days. Will you be able to keep your integrity when they really come against us? Or you going to let grudges get in between? You know what, I'm actually glad to see their downfall. But really, that was a test for you.
+*[[2:16:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8187s)]* Now is the age of AI technology. If they want your voice on something, that's very, very easy. But a lot of our people, because they was never with us in the first place, or they allowed that grudge or that hatred to grow: these things are going to happen, cause COINTELPRO is alive and well today. It's going to be worse in these days. Will you be able to keep your integrity when they really come against us? Or you going to let grudges get in between? You know what, I'm actually glad to see their downfall. But really, that was a test for you.
 
 *[[2:17:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8258s)]* **In The News: A clip showing a product video that is 100% AI, the person and the voice included** — Y'all seeing it.
 
-**[Matthew 10:21](/bible/matthew/10#v21)**  *[[2:18:40](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8320s)]*
+**[Matthew 10:21](/bible/matthew/10#v21)**  *[[2:18:45](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8325s)]*
 
 > <sup>[21](/bible/matthew/10#v21)</sup> And the brother shall deliver up the brother to death, and the father the child: and the children shall rise up against their parents, and cause them to be put to death.
 
@@ -813,7 +813,7 @@ Reading from the COINTELPRO slides on the screen  *[[2:03:20](https://www.youtub
 
 <div class="reading">
 
-Reading from the slides on the Crusades and the Inquisition  *[[2:19:39](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8379s)]*
+Reading from the slides on the Crusades and the Inquisition  *[[2:20:51](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8451s)]*
 
 > Land, wealth, power, and political influence. Religion was not the only motivation.
 
@@ -827,11 +827,11 @@ Reading from the slides on the Crusades and the Inquisition  *[[2:19:39](https:/
 
 </div>
 
-**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[2:25:14](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8714s)]*
+**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[2:25:26](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8726s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
-- *[[2:25:38](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8738s)]* So it's saying that it's prophesying of a great insurrection.
+- *[[2:25:36](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8736s)]* So it's saying that it's prophesying of a great insurrection.
 
 <div class="reading">
 
@@ -843,7 +843,7 @@ Reading from the definition on the screen: insurrection  *[[2:25:48](https://www
 
 </div>
 
-*[[2:26:17](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8777s)]* Because we're the ones who have right to the Holy Land. And they know that.
+*[[2:26:20](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8780s)]* Because we're the ones who have right to the Holy Land. And they know that.
 
 **[Isaiah 34:8](/bible/isaiah/34#v8)**  *[[2:26:35](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8795s)]*
 
@@ -851,7 +851,7 @@ Reading from the definition on the screen: insurrection  *[[2:25:48](https://www
 
 - *[[2:26:46](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8806s)]* They are infatuated with that land, because they want to continue their lie. By us existing, we challenge that lie. When we bring forth the banner, the Bible, and our signs, we're showing that land belongs to us.
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:27:19](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8839s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:27:23](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8843s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 >
@@ -863,7 +863,7 @@ Reading from the definition on the screen: insurrection  *[[2:25:48](https://www
 
 - *[[2:27:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8847s)]* It don't matter where we're scattered. Every place, everybody going to turn against us. But will you be able to keep your integrity during those times?
 
-- *[[2:28:00](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8880s)]* When it gets this bad, that's when we're going to know who God's chosen really are.
+- *[[2:28:02](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8882s)]* When it gets this bad, that's when we're going to know who God's chosen really are.
 
 *[[2:28:14](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=8894s)]* **In The News: A preacher on the domination of Islam taking over the East, Africa, the UK and the United States** — I thought God came for all nations? They're showing their hand. Christianity is nothing more than white supremacy. And they put these black faces up to fool the people.
 
@@ -875,9 +875,9 @@ Reading from the definition on the screen: insurrection  *[[2:25:48](https://www
 
 ## In Closing
 
-*[[2:34:04](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=9244s)]* So, we seen the Crusades all over again. And after the Crusades came the Inquisition. So, brothers and sisters, we pray that you got something from today's class on how to keep your integrity in the midst of chaos. And we're going to end with this scripture right here.
+*[[2:34:07](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=9247s)]* So, we seen the Crusades all over again. And after the Crusades came the Inquisition. So, brothers and sisters, we pray that you got something from today's class on how to keep your integrity in the midst of chaos. And we're going to end with this scripture right here.
 
-**[Psalms 41:12](/bible/psalms/41#v12)**  *[[2:34:24](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=9264s)]*
+**[Psalms 41:12](/bible/psalms/41#v12)**  *[[2:34:27](https://www.youtube.com/watch?v=1pPuO_cLRXQ&t=9267s)]*
 
 > <sup>[12](/bible/psalms/41#v12)</sup> And as for me, thou upholdest me in mine integrity, and settest me before thy face for ever.
 

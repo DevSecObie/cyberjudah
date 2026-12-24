@@ -17,22 +17,22 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 
 ## Introduction
 
-*[[7:56](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=476s)]* Hey, shalom family. Most high Christ bless brothers. Ladies, most high Christ bless you all. For all those online, most high Christ bless you as always. Happy Sabbath.
+*[[8:22](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=502s)]* Hey, shalom family. Most high Christ bless brothers. Ladies, most high Christ bless you all. For all those online, most high Christ bless you as always. Happy Sabbath.
 
 ## Scriptures Opened
 
-*[[9:22](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=562s)]* You got some sellout coons. Today's class is for you all. I know right now in here in Austin, Texas, we got some spies, some snake in the grass, that is trying to destroy what Christ is building. My first prayer, I pray that you repent. What we promote is the building of Christ's kingdom. For us, it ain't coming by war. It ain't coming by picking up guns. It's by this.
+*[[9:49](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=589s)]* You got some sellout coons. Today's class is for you all. I know right now in here in Austin, Texas, we got some spies, some snake in the grass, that is trying to destroy what Christ is building. My first prayer, I pray that you repent. What we promote is the building of Christ's kingdom. For us, it ain't coming by war. It ain't coming by picking up guns. It's by this.
 
-*[[11:07](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=667s)]* **The Judas Protocol** — So today's class is entitled the Judas Protocol, the Savior, the Servant, and the Saboteur. Our Lord and Savior Jesus Christ, the Messiah, his whole purpose was to gather the 12 tribes of Israel, to set in place what our job is to do as servants, is to continue that mission in building back Christ's kingdom. But then you got some snake in the grass amongst us who think they slick.
+*[[11:33](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=693s)]* **The Judas Protocol** — So today's class is entitled the Judas Protocol, the Savior, the Servant, and the Saboteur. Our Lord and Savior Jesus Christ, the Messiah, his whole purpose was to gather the 12 tribes of Israel, to set in place what our job is to do as servants, is to continue that mission in building back Christ's kingdom. But then you got some snake in the grass amongst us who think they slick.
 
-**[2 Esdras 16:40](/bible/2-esdras/16#v40)**  *[[17:03](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1023s)]*
+**[2 Esdras 16:40](/bible/2-esdras/16#v40)**  *[[17:42](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1062s)]*
 
 > <sup>[40](/bible/2-esdras/16#v40)</sup> O my people, hear my word: make you ready to the battle, and in those evils be even as pilgrims upon the earth.
 
 - Be even as pilgrims upon the earth: In other words, don't get too comfortable here. We have to be able to pivot. But what's not going to change is we're going to do this work.
 
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[18:36](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1116s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[18:54](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1134s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Then shall they be known, who are my chosen: The only way we're going to know who God's chosen is, is when these things happen.
 
 
-**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[23:27](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1407s)]*
+**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[23:57](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1437s)]*
 
 > <sup>[23](/bible/1-corinthians/11#v23)</sup> For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Many sleep: For the cause of working contrary to the building back of Christ's kingdom. Because they sit here amongst us in pretense. God said, it's time for you to go.
 
 
-**[Acts 9:1-4](/bible/acts/9#v1)**  *[[31:43](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1903s)]*
+**[Acts 9:1-4](/bible/acts/9#v1)**  *[[32:08](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=1928s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
     If you come against God's anointed, man, you got to be out your mind. That's why I tell brothers, know how you deal with one another in here. Be respectful, cuz each one of you is God's anointed.
 
 
-**[1 Chronicles 16:13-22](/bible/1-chronicles/16#v13)**  *[[36:18](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=2178s)]*
+**[1 Chronicles 16:13-22](/bible/1-chronicles/16#v13)**  *[[36:22](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=2182s)]*
 
 > <sup>[13](/bible/1-chronicles/16#v13)</sup> O ye seed of Israel his servant, ye children of Jacob, his chosen ones.
 >
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 
 *[[41:11](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=2471s)]* **In The News: The clip on Fred Hampton: "He was dedicated. That's all I can say to it."** — So why did you do it then? We are some disloyal, disobedient, distrustful people. We will sell each other out for money.
 
-**[Acts 9:5](/bible/acts/9#v5)**  *[[42:11](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=2531s)]*
+**[Acts 9:5](/bible/acts/9#v5)**  *[[42:20](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=2540s)]*
 
 > <sup>[5](/bible/acts/9#v5)</sup> And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.
 
@@ -163,18 +163,18 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
     When they heard this, they were pricked in their heart. Because they knew the word of God. They knew the prophecies of the Messiah was to come. If you a sellout, brother, repent. Ask the Lord for mercy.
 
 
-*[[48:15](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=2895s)]* **The Judas Protocol: concealed disloyalty** — Judas protocol: a pattern of concealed disloyalty in which an individual uses proximity, trust, position, and influence to advance their agenda. How to identify between genuine servants, an imperfect but faithful brother or sister, and a calculated saboteur.
+*[[48:49](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=2929s)]* **The Judas Protocol: concealed disloyalty** — Judas protocol: a pattern of concealed disloyalty in which an individual uses proximity, trust, position, and influence to advance their agenda. How to identify between genuine servants, an imperfect but faithful brother or sister, and a calculated saboteur.
 
 *[[50:20](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=3020s)]* **The Savior, the Servant and the Saboteur** — The Savior: he's establishing the kingdom. The servant: he advances that position of building a kingdom. And a saboteur: he attempts to undermine the building back of Christ's kingdom. Let's talk proximity. Entering close to leadership.
 
-**[Psalms 55:17](/bible/psalms/55#v17)**  *[[51:22](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=3082s)]*
+**[Psalms 55:17](/bible/psalms/55#v17)**  *[[51:40](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=3100s)]*
 
 > <sup>[17](/bible/psalms/55#v17)</sup> Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.
 
 - Evening, and morning, and at noon, will I pray, and cry aloud: We cry aloud to God morning, noon, and night. What are we crying for?
 
 
-**[Psalms 55:3](/bible/psalms/55#v3)**  *[[51:22](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=3082s)]*
+**[Psalms 55:3](/bible/psalms/55#v3)**  *[[52:08](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=3128s)]*
 
 > <sup>[3](/bible/psalms/55#v3)</sup> Because of the voice of the enemy, because of the oppression of the wicked: for they cast iniquity upon me, and in wrath they hate me.
 
@@ -185,11 +185,11 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - And in wrath they hate me: Social media is a trap, bro. If you're on social media, you are letting him know exactly how you think. He'll plant that same thought that you have in your life in real time. Bro, that's a setup.
 
 
-*[[57:25](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=3445s)]* **In The News: The honeypot interview: "He's powerful. He's rich... A beautiful young woman makes eye contact and everything changes."** — This is about Nvidia. He's talking about the CEO who got caught up with a honeypot, and she got him to sell five billions worth of microchips to a company that had two employees and no revenue.
+*[[57:57](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=3477s)]* **In The News: The honeypot interview: "He's powerful. He's rich... A beautiful young woman makes eye contact and everything changes."** — This is about Nvidia. He's talking about the CEO who got caught up with a honeypot, and she got him to sell five billions worth of microchips to a company that had two employees and no revenue.
 
-*[[1:15:33](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=4533s)]* **In The News: The honeypot interview: "You never approach your target first. You always make a desire."** — That's why we have to be spiritually discerned in our minds. Ask yourself: how did a person enter into my life? What is their need? What do they want? Why did you pick me to come up and talk to me right now?
+*[[1:14:59](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=4499s)]* **In The News: The honeypot interview: "You never approach your target first. You always make a desire."** — That's why we have to be spiritually discerned in our minds. Ask yourself: how did a person enter into my life? What is their need? What do they want? Why did you pick me to come up and talk to me right now?
 
-**[Psalms 55:10-17](/bible/psalms/55#v10)**  *[[1:17:12](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=4632s)]*
+**[Psalms 55:10-17](/bible/psalms/55#v10)**  *[[1:18:26](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=4706s)]*
 
 > <sup>[10](/bible/psalms/55#v10)</sup> Day and night they go about it upon the walls thereof: mischief also and sorrow are in the midst of it.
 
@@ -214,7 +214,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 > <sup>[17](/bible/psalms/55#v17)</sup> Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice.
 
 
-**[Psalms 41:9-13](/bible/psalms/41#v9)**  *[[1:21:12](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=4872s)]*
+**[Psalms 41:9-13](/bible/psalms/41#v9)**  *[[1:22:06](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=4926s)]*
 
 > <sup>[9](/bible/psalms/41#v9)</sup> Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.
 >
@@ -233,7 +233,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 > <sup>[13](/bible/psalms/41#v13)</sup> Blessed be the Lord God of Israel from everlasting, and to everlasting. Amen, and Amen.
 
 
-**[Mark 3:14-19](/bible/mark/3#v14)**  *[[1:23:50](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5030s)]*
+**[Mark 3:14-19](/bible/mark/3#v14)**  *[[1:24:25](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5065s)]*
 
 > <sup>[14](/bible/mark/3#v14)</sup> And he ordained twelve, that they should be with him, and that he might send them forth to preach,
 
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - And Judas Iscariot, which also betrayed him: Judas Iscariot, he was ordained to be an apostle. But because of the love of filthy lucre, for 30 pieces. He didn't believe. He really didn't believe.
 
 
-**[Matthew 26:45-50](/bible/matthew/26#v45)**  *[[1:25:47](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5147s)]*
+**[Matthew 26:45-50](/bible/matthew/26#v45)**  *[[1:26:18](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5178s)]*
 
 > <sup>[45](/bible/matthew/26#v45)</sup> Then cometh he to his disciples, and saith unto them, Sleep on now, and take your rest: behold, the hour is at hand, and the Son of man is betrayed into the hands of sinners.
 >
@@ -271,21 +271,21 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Friend, wherefore art thou come: You think Christ didn't know he was a sellout? You think Christ didn't read the prophecies? Friend, that's what you came for.
 
 
-**[Luke 22:48](/bible/luke/22#v48)**  *[[1:29:15](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5355s)]*
+**[Luke 22:48](/bible/luke/22#v48)**  *[[1:29:39](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5379s)]*
 
 > <sup>[48](/bible/luke/22#v48)</sup> But Jesus said unto him, Judas, betrayest thou the Son of man with a kiss?
 
 - Judas, betrayest thou the Son of man with a kiss: In other words, Judas, you know who I am. I expect a to sell me out, cuz I ain't the son of man.
 
 
-**[John 6:64](/bible/john/6#v64)**  *[[1:30:12](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5412s)]*
+**[John 6:64](/bible/john/6#v64)**  *[[1:31:14](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5474s)]*
 
 > <sup>[64](/bible/john/6#v64)</sup> But there are some of you that believe not. For Jesus knew from the beginning who they were that believed not, and who should betray him.
 
 - Jesus knew from the beginning: When he called him friend, he already knew. He knew this had to play out. People who is in your close proximity may not be your real friend. Might be your betrayer. The only ones that can ever do you real damage are the ones that's closest to you.
 
 
-**[2 Corinthians 13:11-12](/bible/2-corinthians/13#v11)**  *[[1:32:43](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5563s)]*
+**[2 Corinthians 13:11-12](/bible/2-corinthians/13#v11)**  *[[1:33:57](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5637s)]*
 
 > <sup>[11](/bible/2-corinthians/13#v11)</sup> Finally, brethren, farewell. Be perfect, be of good comfort, be of one mind, live in peace; and the God of love and peace shall be with you.
 
@@ -296,14 +296,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Greet one another with an holy kiss: That's why he said to Judas, you betray me with a kiss. Was that not kiss supposed to be holy? Were we not of one mind?
 
 
-**[Proverbs 27:6](/bible/proverbs/27#v6)**  *[[1:34:35](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5675s)]*
+**[Proverbs 27:6](/bible/proverbs/27#v6)**  *[[1:34:44](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5684s)]*
 
 > <sup>[6](/bible/proverbs/27#v6)</sup> Faithful are the wounds of a friend; but the kisses of an enemy are deceitful.
 
 - But the kisses of an enemy are deceitful: It's about people that are intimately close to you, that break bread in your house. He's in close proximity to you, but he's not of you. He's not for you. He's just there for opportunity.
 
 
-**[2 Samuel 15:1-13](/bible/2-samuel/15#v1)**  *[[1:36:01](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5761s)]*
+**[2 Samuel 15:1-13](/bible/2-samuel/15#v1)**  *[[1:36:06](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=5766s)]*
 
 > <sup>[1](/bible/2-samuel/15#v1)</sup> And it came to pass after this, that Absalom prepared him chariots and horses, and fifty men to run before him.
 >
@@ -352,9 +352,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - The hearts of the men of Israel are after Absalom: After years of plotting, he was able to move the hearts of the people towards him. It didn't work out. After he committed to it, he realized, this is not going to work. But it was too late.
 
 
-*[[1:44:19](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6259s)]* **Proximity, then participation** — Some brothers try to build personal loyalties with brothers. Undermine leadership so they can pursue their own agenda. We work collectively as a body to the building of Christ's kingdom. And if you're not working in that direction, you are the antichrist. Let's deal with participation.
+*[[1:45:02](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6302s)]* **Proximity, then participation** — Some brothers try to build personal loyalties with brothers. Undermine leadership so they can pursue their own agenda. We work collectively as a body to the building of Christ's kingdom. And if you're not working in that direction, you are the antichrist. Let's deal with participation.
 
-**[Acts 1:16-20](/bible/acts/1#v16)**  *[[1:46:10](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6370s)]*
+**[Acts 1:16-20](/bible/acts/1#v16)**  *[[1:46:19](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6379s)]*
 
 > <sup>[16](/bible/acts/1#v16)</sup> Men and brethren, this scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before concerning Judas, which was guide to them that took Jesus.
 >
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 > <sup>[20](/bible/acts/1#v20)</sup> For it is written in the book of Psalms, Let his habitation be desolate, and let no man dwell therein: and his bishoprick let another take.
 
 
-**[1 Corinthians 9:17](/bible/1-corinthians/9#v17)**  *[[1:48:42](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6522s)]*
+**[1 Corinthians 9:17](/bible/1-corinthians/9#v17)**  *[[1:49:45](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6585s)]*
 
 > <sup>[17](/bible/1-corinthians/9#v17)</sup> For if I do this thing willingly, I have a reward: but if against my will, a dispensation of the gospel is committed unto me.
 
@@ -380,28 +380,28 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 
 *[[1:49:45](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6585s)]* **In The News: A video of the street teaching: "We are the Israelites... We need more laborers."** — We're going to pray for more laborers. But we need men that are sincere. Men that's not attached to this world. If you're not doing this willingly, you're going to hit a ceiling, and that's where Satan enters in.
 
-**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[1:51:41](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6701s)]*
+**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[1:52:01](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6721s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 
 - In the last days perilous times shall come: So now that we know that perilous times are going to come, what should we do prior to that coming?
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[1:52:37](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6757s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[1:53:20](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6800s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
 - Study to shew thyself approved unto God: You should study, if you know perilous times to come. And when perilous times come, we will suffer.
 
 
-**[2 Timothy 2:12](/bible/2-timothy/2#v12)**  *[[1:53:42](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6822s)]*
+**[2 Timothy 2:12](/bible/2-timothy/2#v12)**  *[[1:53:52](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6832s)]*
 
 > <sup>[12](/bible/2-timothy/2#v12)</sup> If we suffer, we shall also reign with him: if we deny him, he also will deny us:
 
 - If we suffer, we shall also reign with him: If you living as pilgrims on the earth, that means you're not attached. You're not entangled in this world.
 
 
-**[2 Timothy 2:2-4](/bible/2-timothy/2#v2)**  *[[1:54:35](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6875s)]*
+**[2 Timothy 2:2-4](/bible/2-timothy/2#v2)**  *[[1:55:55](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6955s)]*
 
 > <sup>[2](/bible/2-timothy/2#v2)</sup> And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.
 >
@@ -420,7 +420,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - The same commit thou to faithful men: It proves that you're faithful to this gospel. It shows that you studied, because you know it's going to happen.
 
 
-**[2 Esdras 13:21-23](/bible/2-esdras/13#v21)**  *[[1:56:13](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6973s)]*
+**[2 Esdras 13:21-23](/bible/2-esdras/13#v21)**  *[[1:56:37](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=6997s)]*
 
 > <sup>[21](/bible/2-esdras/13#v21)</sup> The interpretation of the vision shall I shew thee, and I will open unto thee the thing that thou hast required.
 >
@@ -439,7 +439,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Such as have works, and faith toward the Almighty: They got works, and they prove that they are believers. The ones that don't want to go through this is because they don't study, they don't believe, and they still in sin.
 
 
-**[2 Timothy 3:1-9](/bible/2-timothy/3#v1)**  *[[1:58:46](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=7126s)]*
+**[2 Timothy 3:1-9](/bible/2-timothy/3#v1)**  *[[1:59:19](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=7159s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 >
@@ -474,7 +474,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - But they shall proceed no further: Their plots and plans will never come to fruition. Egypt thought that too. Rome thought that too. There is an end to it, and it's Christ's kingdom coming to be established.
 
 
-**[2 Corinthians 11:13-16](/bible/2-corinthians/11#v13)**  *[[2:05:41](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=7541s)]*
+**[2 Corinthians 11:13-16](/bible/2-corinthians/11#v13)**  *[[2:06:09](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=7569s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -491,14 +491,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 > <sup>[16](/bible/2-corinthians/11#v16)</sup> I say again, Let no man think me a fool; if otherwise, yet as a fool receive me, that I may boast myself a little.
 
 
-**[Matthew 7:15](/bible/matthew/7#v15)**  *[[2:09:55](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=7795s)]*
+**[Matthew 7:15](/bible/matthew/7#v15)**  *[[2:10:21](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=7821s)]*
 
 > <sup>[15](/bible/matthew/7#v15)</sup> Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves.
 
 - But inwardly they are ravening wolves: They look the part, but inwardly they the devil. They are here to bite and devour and destroy. They're not here to build.
 
 
-**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[2:13:58](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=8038s)]*
+**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[2:14:04](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=8044s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 
@@ -507,7 +507,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 > <sup>[27](/bible/ezekiel/22#v27)</sup> Her princes in the midst thereof are like wolves ravening the prey, to shed blood, and to destroy souls, to get dishonest gain.
 
 
-**[Acts 20:27-30](/bible/acts/20#v27)**  *[[2:15:37](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=8137s)]*
+**[Acts 20:27-30](/bible/acts/20#v27)**  *[[2:16:11](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=8171s)]*
 
 > <sup>[27](/bible/acts/20#v27)</sup> For I have not shunned to declare unto you all the counsel of God.
 
@@ -528,7 +528,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - To draw away disciples after them: They are involved in the body. They participate. Brothers that pull away from leadership, and then they up in the corner with a bunch of young brothers by themselves, I quick bust that stuff up.
 
 
-**[Acts 20:31-32](/bible/acts/20#v31)**  *[[2:29:52](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=8992s)]*
+**[Acts 20:31-32](/bible/acts/20#v31)**  *[[2:30:27](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9027s)]*
 
 > <sup>[31](/bible/acts/20#v31)</sup> Therefore watch, and remember, that by the space of three years I ceased not to warn every one night and day with tears.
 >
@@ -543,14 +543,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
     These are men that participate. They're like sleeper cells. They sit dormant for a while until Satan gives them their instructions, because you're one of his ministers.
 
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[2:31:27](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9087s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[2:32:04](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9124s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
 - For there are certain men crept in unawares: That's those men that rise up among you. Sometime they sneak in.
 
 
-**[Jude 1:16-19](/bible/jude/1#v16)**  *[[2:32:16](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9136s)]*
+**[Jude 1:16-19](/bible/jude/1#v16)**  *[[2:34:17](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9257s)]*
 
 > <sup>[16](/bible/jude/1#v16)</sup> These are murmurers, complainers, walking after their own lusts; and their mouth speaketh great swelling words, having men’s persons in admiration because of advantage.
 
@@ -567,7 +567,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - These be they who separate themselves: When you are in sin like that, you are separating yourself from the body of Christ. They hit a ceiling in this truth, and they can't push forward. If you haven't found your calling, you cursed of God.
 
 
-**[Proverbs 26:2](/bible/proverbs/26#v2)**  *[[2:35:59](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9359s)]*
+**[Proverbs 26:2](/bible/proverbs/26#v2)**  *[[2:36:16](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9376s)]*
 
 > <sup>[2](/bible/proverbs/26#v2)</sup> As the bird by wandering, as the swallow by flying, so the curse causeless shall not come.
 
@@ -576,7 +576,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - So the curse causeless shall not come: Causeless is to have no cause in life. God said you cursed. He gave you this truth and you don't bring no value to this truth. Even folding a flyer.
 
 
-**[Jude 1:19-23](/bible/jude/1#v19)**  *[[2:38:47](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9527s)]*
+**[Jude 1:19-23](/bible/jude/1#v19)**  *[[2:39:06](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9546s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 >
@@ -595,7 +595,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - And others save with fear, pulling them out of the fire: Some you got to fire up with fear. Young men, attach yourself to men of understanding that you can learn.
 
 
-**[3 John 1:9-11](/bible/3-john/1#v9)**  *[[2:41:41](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9701s)]*
+**[3 John 1:9-11](/bible/3-john/1#v9)**  *[[2:42:10](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=9730s)]*
 
 > <sup>[9](/bible/3-john/1#v9)</sup> I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not.
 
@@ -610,14 +610,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Beloved, follow not that which is evil: Prating with malicious words, seeking to have the preeminence. So we dealt with participation, proximity. Now we're gonna deal with position.
 
 
-**[John 13:29](/bible/john/13#v29)**  *[[2:47:45](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10065s)]*
+**[John 13:29](/bible/john/13#v29)**  *[[2:48:28](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10108s)]*
 
 > <sup>[29](/bible/john/13#v29)</sup> For some of them thought, because Judas had the bag, that Jesus had said unto him, Buy those things that we have need of against the feast; or, that he should give something to the poor.
 
 - Because Judas had the bag: Because of position, certain people have certain access. You're only tempted of your own lust. If you're not a thief, it don't matter how much money in front of you, you just ain't going to take it. It only exposes you that you are a thief.
 
 
-**[John 12:3-6](/bible/john/12#v3)**  *[[2:49:33](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10173s)]*
+**[John 12:3-6](/bible/john/12#v3)**  *[[2:49:53](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10193s)]*
 
 > <sup>[3](/bible/john/12#v3)</sup> Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped his feet with her hair: and the house was filled with the odour of the ointment.
 >
@@ -630,7 +630,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Not that he cared for the poor; but because he was a thief, and had the bag: A spiritual man discerneth all things. Scripture says think no evil, but it does not turn off your spiritual eye either. After a while, too many dots are connecting to be wrong.
 
 
-**[Ezekiel 34:1-5](/bible/ezekiel/34#v1)**  *[[2:52:13](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10333s)]*
+**[Ezekiel 34:1-5](/bible/ezekiel/34#v1)**  *[[2:52:39](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10359s)]*
 
 > <sup>[1](/bible/ezekiel/34#v1)</sup> And the word of the Lord came unto me, saying,
 >
@@ -649,7 +649,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - And they were scattered, because there is no shepherd: A shepherd feeds the flock. We as leaders are servants to you. So am I to rob and fleece you because of my position? If that's what I'm doing, cursed be me.
 
 
-**[1 Peter 5:1-6](/bible/1-peter/5#v1)**  *[[2:55:07](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10507s)]*
+**[1 Peter 5:1-6](/bible/1-peter/5#v1)**  *[[2:56:23](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10583s)]*
 
 > <sup>[1](/bible/1-peter/5#v1)</sup> The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed:
 >
@@ -688,7 +688,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Humble yourselves therefore under the mighty hand of God: That will get you exaltation in due time.
 
 
-**[Jeremiah 5:28](/bible/jeremiah/5#v28)**  *[[2:59:38](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10778s)]*
+**[Jeremiah 5:28](/bible/jeremiah/5#v28)**  *[[3:00:30](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10830s)]*
 
 > <sup>[28](/bible/jeremiah/5#v28)</sup> They are waxen fat, they shine: yea, they overpass the deeds of the wicked: they judge not the cause, the cause of the fatherless, yet they prosper; and the right of the needy do they not judge.
 
@@ -697,7 +697,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Yet they prosper: They take advantage of people, but they don't do the work. It's strictly about filthy lucre.
 
 
-**[Proverbs 26:24-28](/bible/proverbs/26#v24)**  *[[3:01:16](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10876s)]*
+**[Proverbs 26:24-28](/bible/proverbs/26#v24)**  *[[3:01:57](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=10917s)]*
 
 > <sup>[24](/bible/proverbs/26#v24)</sup> He that hateth dissembleth with his lips, and layeth up deceit within him;
 
@@ -718,7 +718,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - A lying tongue hateth those that are afflicted by it: Brothers have sought to tear apart IUIC because they had a problem with one person.
 
 
-**[Sirach 11:1-6](/bible/sirach/11#v1)**  *[[3:03:50](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11030s)]*
+**[Sirach 11:1-6](/bible/sirach/11#v1)**  *[[3:04:59](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11099s)]*
 
 > <sup>[1](/bible/sirach/11#v1)</sup> Wisdom lifteth up the head of him that is of low degree, and maketh him to sit among great men.
 >
@@ -737,14 +737,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Many mighty men have been greatly disgraced: God have to expose them, that they're not really who they are. The titles that we have, officer, captain, bishop, are only there in place if you see us as that, and you will only see us as that if we are walking in that role.
 
 
-**[Sirach 12:16](/bible/sirach/12#v16)**  *[[3:09:06](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11346s)]*
+**[Sirach 12:16](/bible/sirach/12#v16)**  *[[3:09:49](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11389s)]*
 
 > <sup>[16](/bible/sirach/12#v16)</sup> An enemy speaketh sweetly with his lips, but in his heart he imagineth how to throw thee into a pit: he will weep with his eyes, but if he find opportunity, he will not be satisfied with blood.
 
 - In his heart he imagineth how to throw thee into a pit: In his mind he's calculating, how can I make him look bad? Your job is to help him be the best version of the man he could be. But a saboteur like, I can break down Revelation, why I'm not the guy? You proceed no further.
 
 
-**[Sirach 19:25-26](/bible/sirach/19#v25)**  *[[3:13:12](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11592s)]*
+**[Sirach 19:25-26](/bible/sirach/19#v25)**  *[[3:13:28](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11608s)]*
 
 > <sup>[25](/bible/sirach/19#v25)</sup> There is an exquisite subtilty, and the same is unjust; and there is one that turneth aside to make judgment appear; and there is a wise man that justifieth in judgment.
 
@@ -755,7 +755,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - Inwardly he is full of deceit: A spiritual man discerneth all things. I never pay as much attention to the infraction or sin, opposed to what they do afterwards, because every one of us is messed up. What I pay attention to is what you going to do afterwards.
 
 
-**[1 Maccabees 7:5-18](/bible/1-maccabees/7#v5)**  *[[3:14:49](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11689s)]*
+**[1 Maccabees 7:5-18](/bible/1-maccabees/7#v5)**  *[[3:15:43](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=11743s)]*
 
 > <sup>[5](/bible/1-maccabees/7#v5)</sup> There came unto him all the wicked and ungodly men of Israel, having Alcimus, who was desirous to be high priest, for their captain:
 
@@ -806,14 +806,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 - For they have broken the covenant and oath that they made: Esau always broke every covenant he made. That's all the pastors of the church is: black representatives for the white man.
 
 
-**[1 Maccabees 7:23](/bible/1-maccabees/7#v23)**  *[[3:22:16](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=12136s)]*
+**[1 Maccabees 7:23](/bible/1-maccabees/7#v23)**  *[[3:22:42](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=12162s)]*
 
 > <sup>[23](/bible/1-maccabees/7#v23)</sup> Now when Judas saw all the mischief that Alcimus and his company had done among the Israelites, even above the heathen,
 
 - Even above the heathen: He did more damage than the heathen, because he was of their people. You have people of our own people that's sitting here that will do worse to us than a heathen.
 
 
-**[Matthew 9:37-38](/bible/matthew/9#v37)**  *[[3:23:40](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=12220s)]*
+**[Matthew 9:37-38](/bible/matthew/9#v37)**  *[[3:24:17](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=12257s)]*
 
 > <sup>[37](/bible/matthew/9#v37)</sup> Then saith he unto his disciples, The harvest truly is plenteous, but the labourers are few;
 >
@@ -834,7 +834,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "faith", "leadership", "satan", "the
 
 ## In Closing
 
-*[[3:24:38](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=12278s)]* So I pray you all receive some from today's class, Judas Protocol, the servants and the saboteurs. Y'all stay faithful. Most high Christ bless you all. The real Jews are black.
+*[[3:25:26](https://www.youtube.com/watch?v=Hh--DRQOpmI&t=12326s)]* So I pray you all receive some from today's class, Judas Protocol, the servants and the saboteurs. Y'all stay faithful. Most high Christ bless you all. The real Jews are black.
 
 ---
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[0:14](https://www.youtube.com/watch?v=JrPMktELe0Y&t=14s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[0:53](https://www.youtube.com/watch?v=JrPMktELe0Y&t=53s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 
 *[[1:46](https://www.youtube.com/watch?v=JrPMktELe0Y&t=106s)]* Let's think about it. They had a lot more years on their life. Like you'll be reading that somebody was living 700 years, 800 years, 900 years. How is it that they were able to live so long? And we have a lifespan between what, 70 to 80 years old. It's because they were keeping God's commandments. Now, you may find examples of those who didn't keep them and a lot of them that died. But for the most part, when you keep the commandments of God, you should live.
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[2:32](https://www.youtube.com/watch?v=JrPMktELe0Y&t=152s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[2:44](https://www.youtube.com/watch?v=JrPMktELe0Y&t=164s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - his praise endureth for ever: His praise will endure forever. That's how we praise God, by keeping the commandments.
 
 
-**[Psalms 119:120](/bible/psalms/119#v120)**  *[[3:16](https://www.youtube.com/watch?v=JrPMktELe0Y&t=196s)]*
+**[Psalms 119:120](/bible/psalms/119#v120)**  *[[3:50](https://www.youtube.com/watch?v=JrPMktELe0Y&t=230s)]*
 
 > <sup>[120](/bible/psalms/119#v120)</sup> My flesh trembleth for fear of thee; and I am afraid of thy judgments.
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - and I am afraid of thy judgments: Can you imagine being so scared of the judgments of God that it causes you to tremble? That's what real fear looks like. Real fear. When you fear God's judgments, you know what he can do to you. David was a warrior. And he's scared of breaking God's commandments. It lets you know God's judgments is not something you want to play with.
 
 
-**[Psalms 119:59-60](/bible/psalms/119#v59)**  *[[5:36](https://www.youtube.com/watch?v=JrPMktELe0Y&t=336s)]*
+**[Psalms 119:59-60](/bible/psalms/119#v59)**  *[[5:49](https://www.youtube.com/watch?v=JrPMktELe0Y&t=349s)]*
 
 > <sup>[59](/bible/psalms/119#v59)</sup> I thought on my ways, and turned my feet unto thy testimonies.
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - I made haste, and delayed not to keep thy commandments: I understand my ways now. So I made haste. Meaning to move quickly. You must move quickly to keeping these commandments of God because tomorrow is not promised. Here we are at the end of days living however we want and our people are out there not considering to keep God's commandments. We out there dying. You see crime after crime after crime, disease after disease after disease. And nobody considers that God is pissed off at me. Why is he pissed off? Because his people are not keeping his commandments.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[7:10](https://www.youtube.com/watch?v=JrPMktELe0Y&t=430s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[7:37](https://www.youtube.com/watch?v=JrPMktELe0Y&t=457s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -78,14 +78,14 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - they will seek me early: You're going to have no choice but to turn to God. You're going to put yourself in situations that you can't get yourself out of. And the only person who can get you out is the most high God.
 
 
-**[Psalms 119:60](/bible/psalms/119#v60)**  *[[8:36](https://www.youtube.com/watch?v=JrPMktELe0Y&t=516s)]*
+**[Psalms 119:60](/bible/psalms/119#v60)**  *[[8:58](https://www.youtube.com/watch?v=JrPMktELe0Y&t=538s)]*
 
 > <sup>[60](/bible/psalms/119#v60)</sup> I made haste, and delayed not to keep thy commandments.
 
 - I made haste, and delayed not to keep thy commandments: David said, I made haste and delay not to keep his commandments. Why? Because he feared his judgments. We can say I can die a physical death, but nobody wants to see that spiritual one where you're burning internally. So, watching this class, hopefully if you're brand new to understanding this truth, you will understand that you need to make haste to keep God's commandments. Let's get the milk.
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[9:25](https://www.youtube.com/watch?v=JrPMktELe0Y&t=565s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[9:59](https://www.youtube.com/watch?v=JrPMktELe0Y&t=599s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - rightly dividing the word of truth: So when you study to show yourself approved, not to me, not to them, not to that officer, not to that captain, not to that deacon, not to that bishop, but to God, rightly dividing the word of truth. You have to show yourself approvable to God. Be a God pleaser. Because our leadership, our brothers, they will see and know when you're studying and when you're not studying. It shows that you're in that book studying to the best of your ability. Like it said in Hosea 5, you got to seek his face.
 
 
-**[Genesis 6:3](/bible/genesis/6#v3)**  *[[11:39](https://www.youtube.com/watch?v=JrPMktELe0Y&t=699s)]*
+**[Genesis 6:3](/bible/genesis/6#v3)**  *[[11:59](https://www.youtube.com/watch?v=JrPMktELe0Y&t=719s)]*
 
 > <sup>[3](/bible/genesis/6#v3)</sup> And the Lord said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years.
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - yet his days shall be an hundred and twenty years: So right here you can see that we are going from living like over 500, 800 years or so down to 120 years. The Lord said, "My spirit is not going to always dwell with y'all." He knew that there was going to be a day where he had to turn his back. He like, "All right, y'all don't want to get it." Like we are a rebellious people. The so-called blacks, Hispanics, and Native Americans. The children of Israel. We are a rebellious people right now.
 
 
-**[Psalms 90:10](/bible/psalms/90#v10)**  *[[14:43](https://www.youtube.com/watch?v=JrPMktELe0Y&t=883s)]*
+**[Psalms 90:10](/bible/psalms/90#v10)**  *[[15:02](https://www.youtube.com/watch?v=JrPMktELe0Y&t=902s)]*
 
 > <sup>[10](/bible/psalms/90#v10)</sup> The days of our years are threescore years and ten; and if by reason of strength they be fourscore years, yet is their strength labour and sorrow; for it is soon cut off, and we fly away.
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - and if by reason of strength they be fourscore years: It's literally saying you getting between 70 years to 80 years. How is it that we done went from like 800, 900 years to 120 years to now 70, 80 years?
 
 
-**[Genesis 6:1-3](/bible/genesis/6#v1)**  *[[15:35](https://www.youtube.com/watch?v=JrPMktELe0Y&t=935s)]*
+**[Genesis 6:1-3](/bible/genesis/6#v1)**  *[[16:15](https://www.youtube.com/watch?v=JrPMktELe0Y&t=975s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - yet his days shall be an hundred and twenty years: That's the beginning of us dying. As soon as you go into sin, that's when you start taking off your lifespan.
 
 
-**[Wisdom of Solomon 2:23](/bible/wisdom-of-solomon/2#v23)**  *[[17:48](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1068s)]*
+**[Wisdom of Solomon 2:23](/bible/wisdom-of-solomon/2#v23)**  *[[18:03](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1083s)]*
 
 > <sup>[23](/bible/wisdom-of-solomon/2#v23)</sup> For God created man to be immortal, and made him to be an image of his own eternity.
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - and made him to be an image of his own eternity: Made us to be an image of his own eternity. We are supposed to be here eternally. That's us. But we sought out sins.
 
 
-**[Psalms 82:6-7](/bible/psalms/82#v6)**  *[[17:48](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1068s)]*
+**[Psalms 82:6-7](/bible/psalms/82#v6)**  *[[18:40](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1120s)]*
 
 > <sup>[6](/bible/psalms/82#v6)</sup> I have said, Ye are gods; and all of you are children of the most High.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - and fall like one of the princes: Why? Because we broke God's commandments. We stop drinking the milk of God, the basic instructions. It's cool to learn about the prophecies and the dark sayings and all of that stuff, but the way that you get there, you got to start with milk.
 
 
-**[Ecclesiastes 7:29](/bible/ecclesiastes/7#v29)**  *[[20:23](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1223s)]*
+**[Ecclesiastes 7:29](/bible/ecclesiastes/7#v29)**  *[[20:26](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1226s)]*
 
 > <sup>[29](/bible/ecclesiastes/7#v29)</sup> Lo, this only have I found, that God hath made man upright; but they have sought out many inventions.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - but they have sought out many inventions: When God has made us upright, that debunks the idea of, "Oh, I was born like this." When you ask a homosexual or someone from the alphabet community, you'd be like that guy, "What, are you gay?" And they'd be like, "I was born like this." No, you wasn't. We were made upright, but we sought out many inventions. Those inventions are sin.
 
 
-**[2 Esdras 16:62-63](/bible/2-esdras/16#v62)**  *[[21:12](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1272s)]*
+**[2 Esdras 16:62-63](/bible/2-esdras/16#v62)**  *[[21:26](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1286s)]*
 
 > <sup>[62](/bible/2-esdras/16#v62)</sup> Yea, and the Spirit of Almighty God, which made all things, and searcheth out all hidden things in the secrets of the earth,
 
@@ -177,9 +177,9 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - and would hide their sin: And you would hide those inventions. You would hide your sin. God says, "My eyes are brighter than the sun." 10,000 times brighter than the sun. I see your sins. You think you can hide those inventions? God knows and sees all. Those sins is what shorten our lifespan.
 
 
-*[[21:56](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1316s)]* **Basic Instructions Before Leaving Earth** — The Bible we like to use is what they call a backronym. A backronym is words that explains the acronyms or the letters of a word to give it its meaning. Basic instructions before leaving earth. That's what the backronym is about the Bible. This Bible is the basic instructions. Meaning it's the book of the law.
+*[[23:02](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1382s)]* **Basic Instructions Before Leaving Earth** — The Bible we like to use is what they call a backronym. A backronym is words that explains the acronyms or the letters of a word to give it its meaning. Basic instructions before leaving earth. That's what the backronym is about the Bible. This Bible is the basic instructions. Meaning it's the book of the law.
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[22:48](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1368s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[23:20](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1400s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - and the law that endureth for ever: This book is the book of the commandments of God and the law that endureth forever. His word does not change. It endures forever. This is the milk. This is why I keep calling it milk.
 
 
-**[1 Peter 2:2](/bible/1-peter/2#v2)**  *[[23:38](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1418s)]*
+**[1 Peter 2:2](/bible/1-peter/2#v2)**  *[[24:06](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1446s)]*
 
 > <sup>[2](/bible/1-peter/2#v2)</sup> As newborn babes, desire the sincere milk of the word, that ye may grow thereby:
 
@@ -197,7 +197,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - that ye may grow thereby: That ye may grow your understanding, your works, how you move in this truth, who you are. You will grow by keeping the commandments, meaning drinking the milk.
 
 
-**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[25:26](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1526s)]*
+**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[25:35](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1535s)]*
 
 > <sup>[9](/bible/isaiah/28#v9)</sup> Whom shall he teach knowledge? and whom shall he make to understand doctrine? them that are weaned from the milk, and drawn from the breasts.
 
@@ -212,14 +212,14 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 - For precept must be upon precept: Now I can give you some deep precepts, precept upon precept. Now I can feed you some solids, because after a while a babe drinks milk all the way up until the point now it desiring something heavier. That's an example of a lot of brothers in this truth, and you sisters. You've been in the truth for three, four, five, six, seven years and all you know is the basic things. If it hasn't grown, multiple reasons why: one, you didn't ask for it. Two, you're not studying. Three, you're not applying. There's a reason why your spirit is not growing, and you have to get back to the foundation of growth. It all started with the milk.
 
 
-**[Acts 18:1](/bible/acts/18#v1)**  *[[27:57](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1677s)]*
+**[Acts 18:1](/bible/acts/18#v1)**  *[[27:59](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1679s)]*
 
 > <sup>[1](/bible/acts/18#v1)</sup> After these things Paul departed from Athens, and came to Corinth;
 
 - After these things Paul departed from Athens, and came to Corinth: Paul came to Athens and he came to Corinth. Paul is teaching the word of God.
 
 
-**[Acts 18:11](/bible/acts/18#v11)**  *[[27:57](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1677s)]*
+**[Acts 18:11](/bible/acts/18#v11)**  *[[28:12](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1692s)]*
 
 > <sup>[11](/bible/acts/18#v11)</sup> And he continued there a year and six months, teaching the word of God among them.
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law"]
 
 <div class="reading">
 
-Reading from An AI overview on why babies drink milk, on screen  *[[28:44](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1724s)]*
+Reading from An AI overview on why babies drink milk, on screen  *[[29:19](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1759s)]*
 
 > Babies drink breast milk or infant formula because it is a complete, easily digestible food that provides all the calories, fats, proteins, vitamins, and fluids their growing bodies and brains need during their first year of life.
 
@@ -253,11 +253,11 @@ Reading from An AI overview on why babies drink milk, on screen  *[[28:44](https
 </div>
 
 
-*[[32:12](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1932s)]* Now I want you to see how significant that is according to our lessons. The milk that God has given, let's just say is made of the blood.
+*[[32:09](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1929s)]* Now I want you to see how significant that is according to our lessons. The milk that God has given, let's just say is made of the blood.
 
 <div class="reading">
 
-Reading from An AI overview: how does the woman's body provide milk? (on screen)  *[[32:12](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1932s)]*
+Reading from An AI overview: how does the woman's body provide milk? (on screen)  *[[32:36](https://www.youtube.com/watch?v=JrPMktELe0Y&t=1956s)]*
 
 > How does the woman's body provide milk?
 
@@ -270,7 +270,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 </div>
 
 
-**[Numbers 1:18](/bible/numbers/1#v18)**  *[[33:47](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2027s)]*
+**[Numbers 1:18](/bible/numbers/1#v18)**  *[[34:03](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2043s)]*
 
 > <sup>[18](/bible/numbers/1#v18)</sup> And they assembled all the congregation together on the first day of the second month, and they declared their pedigrees after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, by their polls.
 
@@ -281,7 +281,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - by the house of their fathers: So, whoever the father is in your bloodline is who you are. There's no such thing as mixed races. Oh, my daddy's black and my mama's white. I'm mixed. I'm half white, half black. No, you are what the bloodline of your father is. You're black. That means you're from the tribe of Judah. That means you are an Israelite, right? So the bloodline, it's the father's blood, that seed, and it produces the milk to nourish the baby.
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[34:36](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2076s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[35:24](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2124s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
@@ -294,7 +294,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - and as for his judgments, they have not known them: That's what God is saying. I gave you my word and I told you what would happen if you didn't keep my word. Therefore, for breaking my word, I'm going to whoop you, not them other nations. They gonna get theirs later, but I'mma whip your tail because you are my chosen people.
 
 
-**[Romans 9:3-5](/bible/romans/9#v3)**  *[[37:01](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2221s)]*
+**[Romans 9:3-5](/bible/romans/9#v3)**  *[[37:28](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2248s)]*
 
 > <sup>[3](/bible/romans/9#v3)</sup> For I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh:
 
@@ -321,7 +321,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - God blessed for ever. Amen: That's a beautiful thing. That's why we don't need to be ashamed.
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[39:19](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2359s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[40:03](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2403s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
@@ -334,7 +334,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - and my people shall never be ashamed: And you should never be ashamed of that thing. His people. So if you out there being ashamed, if you out there trying to share this word and kingdom with other nations because you believe it's meant for everybody, then you are not his people. His people, his chosen, his calling, they shall never be ashamed. So that's why you can see the men in purple and gold marching up and down the streets and our communities trying to clean it up. We are not ashamed. God said his people would not be ashamed of that. We are his people.
 
 
-**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[42:22](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2542s)]*
+**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[42:39](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2559s)]*
 
 > <sup>[1](/bible/proverbs/7#v1)</sup> My son, keep my words, and lay up my commandments with thee.
 
@@ -347,7 +347,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - and my law as the apple of thine eye: That apple of thine eye. That's how God wants us to seek out his word. He want us to keep his commandments and have that on the forefront of our mind, always seeking his laws. It says keep his commandments, right? And live, because when you break his commandments, you die.
 
 
-**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[44:38](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2678s)]*
+**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[44:52](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2692s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 
@@ -369,21 +369,21 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - for sin is the transgression of the law: The transgression, or the breaking, or the stop-doing of the law.
 
 
-**[Romans 3:23](/bible/romans/3#v23)**  *[[48:01](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2881s)]*
+**[Romans 3:23](/bible/romans/3#v23)**  *[[48:40](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2920s)]*
 
 > <sup>[23](/bible/romans/3#v23)</sup> For all have sinned, and come short of the glory of God;
 
 - For all have sinned, and come short of the glory of God: I want to tap in on sin. Showing you that the opposite is death. Because we understand that you get life by keeping commandments, right? Proverbs 7 and 2, Matthew 19:17. If you keep the commandments, then you can live, right? Well, here is the opposite. For everyone who sinned, all have sinned. For come short of the glory of God. That means we die.
 
 
-**[Romans 6:23](/bible/romans/6#v23)**  *[[48:52](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2932s)]*
+**[Romans 6:23](/bible/romans/6#v23)**  *[[49:06](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2946s)]*
 
 > <sup>[23](/bible/romans/6#v23)</sup> For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.
 
 - For the wages of sin is death: So your earnings of sin that you commit here on earth is death. Your earnings of sin of not taking that milk, not applying that milk, is death. You die.
 
 
-**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[49:43](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2983s)]*
+**[Ecclesiastes 8:11](/bible/ecclesiastes/8#v11)**  *[[49:52](https://www.youtube.com/watch?v=JrPMktELe0Y&t=2992s)]*
 
 > <sup>[11](/bible/ecclesiastes/8#v11)</sup> Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.
 
@@ -394,7 +394,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - therefore the heart of the sons of men is fully set in them to do evil: Your heart now, which is your mind, is set for you to continue to keep sinning. Just because it hasn't executed speedily, meaning immediately, right after you sinned or whatnot, doesn't mean it's not going to happen. A day of judgment is coming. That's what David saw and that's what David feared, which is why he was trembling. It was coming. You going to get yours. You think God forgot? A day of judgment is coming.
 
 
-**[1 Corinthians 3:16-17](/bible/1-corinthians/3#v16)**  *[[51:14](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3074s)]*
+**[1 Corinthians 3:16-17](/bible/1-corinthians/3#v16)**  *[[51:16](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3076s)]*
 
 > <sup>[16](/bible/1-corinthians/3#v16)</sup> Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?
 
@@ -409,9 +409,9 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - him shall God destroy: God is going to destroy you. He will kill you. Defiling your temple looks like smoking. It looks like eating the unclean things, right? Those are the things that defiles your temple. Tattoos defile your temple. Blonde hair. And hopefully this puts some type of spark in your spirit to make you seek out his word. God said, "Those who defile their temple, God will destroy."
 
 
-*[[51:59](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3119s)]* **The Ten Commandments** — So, here's the common commandments that we normally listen to or see in the Christian church. The ten commandments. Having no other gods before me, what that looks like is if God told you to do something, you do it. And if he told you not to do it, you don't do it. But if you listen to anything outside of what God tells you to do and not do, you done made that thing that told you that it's okay to break his words, you made that thing your God.
+*[[52:26](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3146s)]* **The Ten Commandments** — So, here's the common commandments that we normally listen to or see in the Christian church. The ten commandments. Having no other gods before me, what that looks like is if God told you to do something, you do it. And if he told you not to do it, you don't do it. But if you listen to anything outside of what God tells you to do and not do, you done made that thing that told you that it's okay to break his words, you made that thing your God.
 
-**[Exodus 20:4-5](/bible/exodus/20#v4)**  *[[53:22](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3202s)]*
+**[Exodus 20:4-5](/bible/exodus/20#v4)**  *[[53:26](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3206s)]*
 
 > <sup>[4](/bible/exodus/20#v4)</sup> Thou shalt not make unto thee any graven image, or any likeness of any thing that is in heaven above, or that is in the earth beneath, or that is in the water under the earth:
 
@@ -424,28 +424,28 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - unto the third and fourth generation of them that hate me: And the reason why he had to mention up until the third and fourth generation, that's us. We are still generating. It's ongoing. So when you have a cross on your neck or a cross in your temple that you bow down and pray to, you serving and bowing down to graven images. A Christmas tree, graven image. What do you do? It says don't bow down to it, right? Well, what do you do? You get on your knees to pick up them presents under them Christmas tree. You are bowing down. Those are graven images. God said, "I'm a jealous God. How you going to have things that I created and you turn it into a god to worship? You should be worshiping me."
 
 
-**[Exodus 35:3](/bible/exodus/35#v3)**  *[[55:33](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3333s)]*
+**[Exodus 35:3](/bible/exodus/35#v3)**  *[[56:22](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3382s)]*
 
 > <sup>[3](/bible/exodus/35#v3)</sup> Ye shall kindle no fire throughout your habitations upon the sabbath day.
 
 - Ye shall kindle no fire throughout your habitations upon the sabbath day: Remember the Sabbath day to keep it holy. So, here is some milk that you can pay attention to and apply in your everyday life, these ten commandments. Let's tap into some of this milk. How we keep the Sabbath. Don't kindle no fire. Does that mean don't have candle lights? Don't have heat? No, it's talking about cooking.
 
 
-**[Exodus 35:14](/bible/exodus/35#v14)**  *[[56:22](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3382s)]*
+**[Exodus 35:14](/bible/exodus/35#v14)**  *[[56:40](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3400s)]*
 
 > <sup>[14](/bible/exodus/35#v14)</sup> The candlestick also for the light, and his furniture, and his lamps, with the oil for the light,
 
 - The candlestick also for the light: So it's telling you that you can have light. So, this is clearly not talking about that you can't have fire. It's talking about cooking.
 
 
-**[Exodus 16:23](/bible/exodus/16#v23)**  *[[57:02](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3422s)]*
+**[Exodus 16:23](/bible/exodus/16#v23)**  *[[57:37](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3457s)]*
 
 > <sup>[23](/bible/exodus/16#v23)</sup> And he said unto them, This is that which the Lord hath said, To morrow is the rest of the holy sabbath unto the Lord: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning.
 
 - To morrow is the rest of the holy sabbath unto the Lord: I saw a post on social media today, somebody who claims to be an Israelite. Now, technically he is an Israelite by blood, but somebody who claims to be an Israelite is saying that I warm up my food on the Sabbath using a microwave. There go that wise invention. We seek to do sin. This is talking about cooking. So this is preparation. The Lord just said, "Tomorrow is the Lord's day of rest." The Sabbath tomorrow.
 
 
-**[Exodus 20:8-10](/bible/exodus/20#v8)**  *[[57:46](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3466s)]*
+**[Exodus 20:8-10](/bible/exodus/20#v8)**  *[[58:14](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3494s)]*
 
 > <sup>[8](/bible/exodus/20#v8)</sup> Remember the sabbath day, to keep it holy.
 
@@ -460,7 +460,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - But the seventh day is the sabbath of the Lord thy God: So the seventh day of the week is the Sabbath of the Lord thy God. So he said, I gave you six days, but the seventh is the Sabbath. So when you look on your calendar, the first day of the week is Sunday. Sunday, Monday, Tuesday, Wednesday, Thursday, Friday.
 
 
-**[Exodus 16:23](/bible/exodus/16#v23)**  *[[58:33](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3513s)]*
+**[Exodus 16:23](/bible/exodus/16#v23)**  *[[59:14](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3554s)]*
 
 > <sup>[23](/bible/exodus/16#v23)</sup> And he said unto them, This is that which the Lord hath said, To morrow is the rest of the holy sabbath unto the Lord: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning.
 
@@ -473,7 +473,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - and that which remaineth over lay up for you to be kept until the morning: Black folks was raised off of leftovers. This is where leftovers came from. Eat it tomorrow. You ain't got to warm it up. Just eat it tomorrow. God is showing you basic instructions. He's telling us if you cook it now, it's good for 24 hours. So eat it tomorrow. That's the definition right there of leftovers. When the sun went down, there was no more fire for cooking. So that's showing you you can cook the day before, but not the day of. No cooking on the Sabbath.
 
 
-**[Leviticus 23:3](/bible/leviticus/23#v3)**  *[[1:01:40](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3700s)]*
+**[Leviticus 23:3](/bible/leviticus/23#v3)**  *[[1:01:49](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3709s)]*
 
 > <sup>[3](/bible/leviticus/23#v3)</sup> Six days shall work be done: but the seventh day is the sabbath of rest, an holy convocation; ye shall do no work therein: it is the sabbath of the Lord in all your dwellings.
 
@@ -484,7 +484,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - it is the sabbath of the Lord in all your dwellings: It is our Sabbath day. That's the commandment. So you are not in the truth if you are not congregating. According to the Bible, you are breaking God's commandments. You are sinning if you are not congregating on the Sabbath day. That hurts, but it's the truth. So if you laying up at home, just, I'm resting, that's not keeping the Sabbath day. God has given us basic instructions. That means get your behind up and go dwell with your brethren, with your sisters.
 
 
-**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[1:03:21](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3801s)]*
+**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[1:03:24](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3804s)]*
 
 > <sup>[25](/bible/hebrews/10#v25)</sup> Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.
 
@@ -495,7 +495,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - and so much the more, as ye see the day approaching: And you need to do this way more when you see this day approaching. What day? The Sabbath day. Your mind should already be meditating on seeing your brothers and your sisters on the Sabbath day.
 
 
-**[Nehemiah 10:31](/bible/nehemiah/10#v31)**  *[[1:04:45](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3885s)]*
+**[Nehemiah 10:31](/bible/nehemiah/10#v31)**  *[[1:05:08](https://www.youtube.com/watch?v=JrPMktELe0Y&t=3908s)]*
 
 > <sup>[31](/bible/nehemiah/10#v31)</sup> And if the people of the land bring ware or any victuals on the sabbath day to sell, that we would not buy it of them on the sabbath, or on the holy day: and that we would leave the seventh year, and the exaction of every debt.
 
@@ -508,7 +508,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - and that we would leave the seventh year, and the exaction of every debt: If the blacks and Hispanics and Native Americans all around the world stopped shopping on Saturday, what would that look like? You really want to know how to hurt our enemies? You hurt them by their pockets. It will hurt their pockets. But God says, "Don't buy on Saturday."
 
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:07:53](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4073s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:08:20](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4100s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
@@ -519,7 +519,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 
 *[[1:09:28](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4168s)]* **In The News: A reel on tight-fitting clothing: "Women who are used to wearing tight fitting clothing for most part of the day should remember that tight fitting clothing, especially if it is made of synthetic fibers like polyester, spandex, lycra, etc., can trap moisture and heat and make the skin more vulnerable to infections."** — The title of this class is called milk does the body good. When you're not drinking the milk, meaning keeping the laws and statutes and commandments, there are certain things that happen to cause your body to start failing. It's going to make you more eligible for infections. But this is all pants, right? When females wear pants, it creates that heat in the body. That heat and moisture, it traps moisture and there comes an infection with it. What is that infection called? Yeast infection. Take the pants off, sister. Put that dress on. Put that skirt and dress on.
 
-**[Isaiah 47:1-2](/bible/isaiah/47#v1)**  *[[1:11:08](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4268s)]*
+**[Isaiah 47:1-2](/bible/isaiah/47#v1)**  *[[1:11:40](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4300s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -532,16 +532,16 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - uncover the thigh: And even all the way up to your thigh. Uncover your thigh. Uncover your leg. So them skirts and dresses that goes above your knees, that's not godly. Them skirts and dresses that shows a lot of leg, that's ungodly.
 
 
-**[1 Timothy 2:9](/bible/1-timothy/2#v9)**  *[[1:12:45](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4365s)]*
+**[1 Timothy 2:9](/bible/1-timothy/2#v9)**  *[[1:13:12](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4392s)]*
 
 > <sup>[9](/bible/1-timothy/2#v9)</sup> In like manner also, that women adorn themselves in modest apparel, with shamefacedness and sobriety; not with broided hair, or gold, or pearls, or costly array;
 
 - that women adorn themselves in modest apparel: You should cover yourself up. You are a princess to the most high God. You are daughters of Sarah. Y'all are royalty. Why are you showing body parts? That's only for your husband. Modest mean covered up. So a woman shall not wear that which pertaineth to a man. Neither shall a man put on a woman's garment. For all that do so are an abomination unto God.
 
 
-*[[1:13:36](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4416s)]* **What abomination looks like today** — Let's show what abomination looks like today in 2026. They make it look like, "Oh, this is cool to do now. Oh, it's fashion. This is the new thing." Well, for you men who crossdress, that's gay. God doesn't change. He said that's an abomination to God. God is very unhappy with us because we drew away from the milk. We no longer want to drink milk. When God says women don't wear what pertaineth to a man and men don't wear what pertaineth to a woman, he means that.
+*[[1:13:41](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4421s)]* **What abomination looks like today** — Let's show what abomination looks like today in 2026. They make it look like, "Oh, this is cool to do now. Oh, it's fashion. This is the new thing." Well, for you men who crossdress, that's gay. God doesn't change. He said that's an abomination to God. God is very unhappy with us because we drew away from the milk. We no longer want to drink milk. When God says women don't wear what pertaineth to a man and men don't wear what pertaineth to a woman, he means that.
 
-**[Exodus 28:41-42](/bible/exodus/28#v41)**  *[[1:15:17](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4517s)]*
+**[Exodus 28:41-42](/bible/exodus/28#v41)**  *[[1:16:07](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4567s)]*
 
 > <sup>[41](/bible/exodus/28#v41)</sup> And thou shalt put them upon Aaron thy brother, and his sons with him; and shalt anoint them, and consecrate them, and sanctify them, that they may minister unto me in the priest’s office.
 
@@ -552,7 +552,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - And thou shalt make them linen breeches: How your grandmama used to say, pull your britches up, right? Make them some pants. He said britches. Pull them up. Them are pants, y'all. Them are our pants. They were only given to the man. The whole purpose of pulling that scripture, you won't find in the scripture women wearing hosen, women wearing pants. No, pants were only given to the men, not the women.
 
 
-**[Leviticus 11:7](/bible/leviticus/11#v7)**  *[[1:16:59](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4619s)]*
+**[Leviticus 11:7](/bible/leviticus/11#v7)**  *[[1:17:15](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4635s)]*
 
 > <sup>[7](/bible/leviticus/11#v7)</sup> And the swine, though he divide the hoof, and be clovenfooted, yet he cheweth not the cud; he is unclean to you.
 
@@ -561,7 +561,7 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 - yet he cheweth not the cud: But because it doesn't eat the cud, the things that grow from the earth, it is unclean for us.
 
 
-**[Leviticus 11:9-10](/bible/leviticus/11#v9)**  *[[1:17:43](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4663s)]*
+**[Leviticus 11:9-10](/bible/leviticus/11#v9)**  *[[1:18:15](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4695s)]*
 
 > <sup>[9](/bible/leviticus/11#v9)</sup> These shall ye eat of all that are in the waters: whatsoever hath fins and scales in the waters, in the seas, and in the rivers, them shall ye eat.
 
@@ -578,11 +578,11 @@ Reading from An AI overview: how does the woman's body provide milk? (on screen)
 
 *[[1:21:35](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4895s)]* **In The News: *Finding Nemo*, the scene with the shrimp: "He hasn't been decontaminated yet. Jacques, clean him."** — Here's the shrimp. He done ate all the filth off of that fish that came from the sea.
 
-*[[1:22:31](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4951s)]* **In The News: A video of a shrimp cleaning the teeth of another fish** — Here you're going to see a real video of a shrimp cleaning the mouth of another fish. Other fish are not even eating this shrimp. Everything on this earth besides mankind keeps the commandments of God. Why didn't that other fish just chomp down and eat that shrimp? Because he knew the purpose of that shrimp. That shrimp was created to clean me. But here we are. We collect that fish, that shrimp, and say, this is good eating right here. Shrimp cocktails, put it in a cup with some cocktail sauce. God said, "No, that's an abomination." How is it that other animals have more respect and keeping God's commandments than his own people?
+*[[1:22:33](https://www.youtube.com/watch?v=JrPMktELe0Y&t=4953s)]* **In The News: A video of a shrimp cleaning the teeth of another fish** — Here you're going to see a real video of a shrimp cleaning the mouth of another fish. Other fish are not even eating this shrimp. Everything on this earth besides mankind keeps the commandments of God. Why didn't that other fish just chomp down and eat that shrimp? Because he knew the purpose of that shrimp. That shrimp was created to clean me. But here we are. We collect that fish, that shrimp, and say, this is good eating right here. Shrimp cocktails, put it in a cup with some cocktail sauce. God said, "No, that's an abomination." How is it that other animals have more respect and keeping God's commandments than his own people?
 
 ## In Closing
 
-*[[1:23:35](https://www.youtube.com/watch?v=JrPMktELe0Y&t=5015s)]* Israel, we have to get back to the milk of God. This is part one of my class. The milk does a body good. Lord willing, if I'm allowed to, I will do part two of some milk. I want to give you the basic instructions before leaving earth. I'm Soldier Zamar from IUIC Oklahoma. Most high in Christ bless. Shalom.
+*[[1:23:49](https://www.youtube.com/watch?v=JrPMktELe0Y&t=5029s)]* Israel, we have to get back to the milk of God. This is part one of my class. The milk does a body good. Lord willing, if I'm allowed to, I will do part two of some milk. I want to give you the basic instructions before leaving earth. I'm Soldier Zamar from IUIC Oklahoma. Most high in Christ bless. Shalom.
 
 ---
 

@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 
 *[[13:24](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=804s)]* **In The News: Donald Trump speech on incomes, jobs, the stock market and poverty rates ("African American poverty, Hispanic American poverty, and Native American poverty rates")** — I want to show you about your boy Donald Trump. Who you think he talking about? So, he says lowest ever, right? So when he says jobs are there and it's for them, MAGA is for them. He said the 12 tribes, he named them.
 
-**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[17:51](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1071s)]*
+**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[18:18](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1098s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - Be fruitful, and multiply, and replenish the earth, and subdue it: And subdue the earth. I want you, after I'm making you after my likeness and image, to have dominion over earth. And then I want you to subdue. The word subdue is to bring under control everything. Everything that lives you subdue and put them under control and subdue it.
 
 
-**[Psalms 47:1-4](/bible/psalms/47#v1)**  *[[26:29](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1589s)]*
+**[Psalms 47:1-4](/bible/psalms/47#v1)**  *[[27:06](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1626s)]*
 
 > <sup>[1](/bible/psalms/47#v1)</sup> O clap your hands, all ye people; shout unto God with the voice of triumph.
 >
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - But I'mma kind of go back before I get that far and say we lost it, man. Oh, we fumbled. We fumbled. We fumbled big time. We made such a big mistake and we're still paying for it. But it hurts every time I read the scripture.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[28:18](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1698s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[29:11](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1751s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - And breathed into his nostrils the breath of life: And that breath of life is what was breathed into all nostrils.
 
 
-**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[29:16](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1756s)]*
+**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[30:00](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=1800s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/7#v24)</sup> For wisdom is more moving than any motion: she passeth and goeth through all things by reason of her pureness.
 
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - Why do I know that? Because if you give us power, the black people, dominion, I'm telling what we're going to do right now. We're going to do drugs. We're going to … We're going to steal. We're going to murder. Because we have no laws governing us. Without wisdom, we're shot. That's why they don't want to deal with us with this Bible because they know we going to read out this book. The same book they hold, we going to read out of this book. We can explain it without our words. We can explain it with God's words. That's why we dangerous.
 
 
-**[2 Esdras 6:53-54](/bible/2-esdras/6#v53)**  *[[33:20](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=2000s)]*
+**[2 Esdras 6:53-54](/bible/2-esdras/6#v53)**  *[[34:07](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=2047s)]*
 
 > <sup>[53](/bible/2-esdras/6#v53)</sup> Upon the sixth day thou gavest commandment unto the earth, that before thee it should bring forth beasts, cattle, and creeping things:
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - And my spirit was sore moved, so that I began to speak words full of fear to the most High: So now watch this. He began to have this prayer, Ezra, after he saw the desolation of Zion and the wealth of Babylon. So he's there witnessing all that Babylon has. So if Babylon has the wealth and Jerusalem is destroyed, that means all people in poverty. And he sees this and he's saying, "Look Lord, you gave us everything and we lost it."
 
 
-**[2 Esdras 2:45](/bible/2-esdras/2#v45)**  *[[43:51](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=2631s)]*
+**[2 Esdras 2:45](/bible/2-esdras/2#v45)**  *[[43:55](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=2635s)]*
 
 > <sup>[45](/bible/2-esdras/2#v45)</sup> He answered and said unto me, These be they that have put off the mortal clothing, and put on the immortal, and have confessed the name of God: now are they crowned, and receive palms.
 
@@ -168,7 +168,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - And for the ones of us that are better off financially, what you going to do? You can't live in a hood by your people cuz they going to rob you. And you can't go by Esau because they going to kill you. Well, they may kill the hood too. But you understand that point I'm saying: until we are in full rulership of dominion, it don't matter what we have here. We just pilgrims on earth surviving.
 
 
-**[2 Esdras 3:20](/bible/2-esdras/3#v20)**  *[[47:16](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=2836s)]*
+**[2 Esdras 3:20](/bible/2-esdras/3#v20)**  *[[47:29](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=2849s)]*
 
 > <sup>[20](/bible/2-esdras/3#v20)</sup> And yet tookest thou not away from them a wicked heart, that thy law might bring forth fruit in them.
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - That thy law might bring forth fruit in them: Right? He says he's not going to take away that wicked heart because he wants us to choose him. He said, "I want to see my laws activate in your life." And when that happens, we will get dominion again. Until then, this is what we have and it's of our own doing.
 
 
-**[2 Esdras 1:17-23](/bible/2-esdras/1#v17)**  *[[50:28](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3028s)]*
+**[2 Esdras 1:17-23](/bible/2-esdras/1#v17)**  *[[51:04](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3064s)]*
 
 > <sup>[17](/bible/2-esdras/1#v17)</sup> Where are the benefits that I have done for you? when ye were hungry and thirsty in the wilderness, did ye not cry unto me,
 
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 - But cast a tree in the water, and made the river sweet: And you still turn your back. We still turn them back on them. That's how I know we the people of the Bible also.
 
 
-**[2 Esdras 6:54](/bible/2-esdras/6#v54)**  *[[54:47](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3287s)]*
+**[2 Esdras 6:54](/bible/2-esdras/6#v54)**  *[[55:13](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3313s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "money"]
 
 <div class="reading">
 
-Reading from Definitions of "special" and "particular" (dictionary, as read on air)  *[[56:40](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3400s)]*
+Reading from Definitions of "special" and "particular" (dictionary, as read on air)  *[[56:49](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3409s)]*
 
 > Special, definition: distinguished by some unusual quality, especially being in some way superior.
 >
@@ -236,7 +236,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 </div>
 
 
-**[1 Peter 2:9-11](/bible/1-peter/2#v9)**  *[[59:06](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3546s)]*
+**[1 Peter 2:9-11](/bible/1-peter/2#v9)**  *[[59:09](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3549s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 
@@ -263,21 +263,21 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
     Wherein they think it strange: They think it peculiar. That ye run not with them to the same excess of riot: Yeah, we don't do that. Gods don't do that. The sperm that's in your body that released from you is chosen sperm of God. You just don't plant that anywhere. That's to raise up a nation of royal priests. That's life that's inside of you. That's not how God's kings and priests move. That's what makes us peculiar.
 
 
-**[Deuteronomy 14:2](/bible/deuteronomy/14#v2)**  *[[1:04:13](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3853s)]*
+**[Deuteronomy 14:2](/bible/deuteronomy/14#v2)**  *[[1:04:56](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3896s)]*
 
 > <sup>[2](/bible/deuteronomy/14#v2)</sup> For thou art an holy people unto the Lord thy God, and the Lord hath chosen thee to be a peculiar people unto himself, above all the nations that are upon the earth.
 
 - Above all the nations that are upon the earth: Chosen. We read Deuteronomy 7. It says it in Deuteronomy 14. Says it again. Above all the nation that are upon the earth. We are a holy people unto the Lord thy God. He hath chosen thee. We just read chosen in Second Esdras. We read chosen in Deuteronomy 7. We read in Peter's and we read again over and over again he's specifying that we are chosen. He chose us above everything. He said I met all these people but I'm choosing you. I'm putting the breath of life in you. You're the chosen people that I have. So if we're chosen that mean everybody else does not matter to him because he chose us, above all nations upon the face of the earth. Above all nations that are upon the earth, I should say. The Lord has shown us we're not the same. I chose you and the world was made for our sakes.
 
 
-**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[1:05:08](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3908s)]*
+**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[1:06:06](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=3966s)]*
 
 > <sup>[55](/bible/2-esdras/6#v55)</sup> All this have I spoken before thee, O Lord, because thou madest the world for our sakes.
 
 - Because thou madest the world for our sakes: You hear what he said? He said, the Lord, you made this world specifically fashioned for us. And until we are back in rulership, this earth will never run properly. You will have problems with the ozone, with the earth, with earthquakes, with tsunamis until the Israelites, the gods of the earth, are back in control. The world will not move properly. Listen, we are spiritually tethered to this earth because we're made from the dust of the ground. That's why this earth is so corrupt and falling apart now, is because the rightful ownership of it is not in our hands. But guess what? We gave it up.
 
 
-**[Deuteronomy 11:24-25](/bible/deuteronomy/11#v24)**  *[[1:07:09](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4029s)]*
+**[Deuteronomy 11:24-25](/bible/deuteronomy/11#v24)**  *[[1:07:52](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4072s)]*
 
 > <sup>[24](/bible/deuteronomy/11#v24)</sup> Every place whereon the soles of your feet shall tread shall be yours: from the wilderness and Lebanon, from the river, the river Euphrates, even unto the uttermost sea shall your coast be.
 
@@ -294,7 +294,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 - The fear of you and the dread of you: That's what I want. I want them to see me. I want them to be afraid. That's the power I want.
 
 
-**[1 Samuel 4:8-9](/bible/1-samuel/4#v8)**  *[[1:11:12](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4272s)]*
+**[1 Samuel 4:8-9](/bible/1-samuel/4#v8)**  *[[1:12:02](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4322s)]*
 
 > <sup>[8](/bible/1-samuel/4#v8)</sup> Woe unto us! who shall deliver us out of the hand of these mighty Gods? these are the Gods that smote the Egyptians with all the plagues in the wilderness.
 
@@ -307,14 +307,14 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 - Be strong, and quit yourselves like men, O ye Philistines, that ye be not servants unto the Hebrews, as they have been to you: The word quit means to behave. Oh you Philistines, that you be not servants unto the Hebrews, as they have been to you. Quit yourself and be like men. Because at one time in the book of Judges, we were slaves and servants to all these other nations. Time and time again, we went into captivity. Time again. We are hard neck people.
 
 
-**[Deuteronomy 28:10](/bible/deuteronomy/28#v10)**  *[[1:13:09](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4389s)]*
+**[Deuteronomy 28:10](/bible/deuteronomy/28#v10)**  *[[1:13:50](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4430s)]*
 
 > <sup>[10](/bible/deuteronomy/28#v10)</sup> And all people of the earth shall see that thou art called by the name of the Lord; and they shall be afraid of thee.
 
 - And all people of the earth shall see that thou art called by the name of the Lord; and they shall be afraid of thee: That was one of the blessings, that when they knew we were called the sons of God, by the name of the Lord, prince of the power, all the nations were afraid of us. Do you know on some level Esau still afraid of us? That's why they move the way they move. They're intimidated of us. And rightfully so. Cuz even us living this curse, we're still tapped in with God on some level. Our aura is what makes them uncomfortable. As much as they hate us, they want to be like us secretly. We were animals to them in slavery. Yet they wanted to sleep with our women. They want to dance like us. They want to tan their skin like us, put injections in their bodies to be like us. Here's the thing, and then we want to be like them.
 
 
-**[2 Esdras 6:56-57](/bible/2-esdras/6#v56)**  *[[1:15:22](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4522s)]*
+**[2 Esdras 6:56-57](/bible/2-esdras/6#v56)**  *[[1:15:35](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4535s)]*
 
 > <sup>[56](/bible/2-esdras/6#v56)</sup> As for the other people, which also come of Adam, thou hast said that they are nothing, but be like unto spittle: and hast likened the abundance of them unto a drop that falleth from a vessel.
 
@@ -331,7 +331,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 - And to devour us: So there has to be a certain spirit in them to move like that.
 
 
-**[Jeremiah 50:6-7](/bible/jeremiah/50#v6)**  *[[1:19:38](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4778s)]*
+**[Jeremiah 50:6-7](/bible/jeremiah/50#v6)**  *[[1:20:26](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=4826s)]*
 
 > <sup>[6](/bible/jeremiah/50#v6)</sup> My people hath been lost sheep: their shepherds have caused them to go astray, they have turned them away on the mountains: they have gone from mountain to hill, they have forgotten their restingplace.
 >
@@ -356,14 +356,14 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
     Lest they should say, Our hand is high, and the Lord hath not done all this: He says, "Yeah, the Lord didn't do this." They really, they pride think they really in place. The Lord is a master chess player. He has all these pieces set in place. Is this Esau, and you know, since you went too far with it?
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[1:25:17](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5117s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[1:25:37](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5137s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
 - And that I am the Lord your God, and none else: This is why they hate us. And none else. And he's the Lord God of Israel. Why? You ain't never heard that in the church. I'll tell you, I know English and there's no other way to explain it other way is written. I'm the God of Israel and none else. There's no etymology. There's no different breakdown to that word. None else means nobody else. Go get a Blue Letter. Don't change nothing. Only you have I known out of all the families of the earth. None else. You want a precept? There go your precept for it. Don't try to tell me God love the world.
 
 
-**[Zechariah 2:8-11](/bible/zechariah/2#v8)**  *[[1:26:14](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5174s)]*
+**[Zechariah 2:8-11](/bible/zechariah/2#v8)**  *[[1:27:59](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5279s)]*
 
 - For, lo, I come, and I will dwell in the midst of thee, saith the Lord (verse 10): God said he's going to dwell in the midst of.
 
@@ -392,7 +392,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
     That's his people that are scattered throughout all these countries. You can read that again in the New Testament. Acts 2, out of every nation we came. And the dispersed of Judah from the four quarters of the earth: That's God's people that in the nations scattered. That's why he said what he said over there. Very good precept. Very good.
 
 
-**[Amos 3:1-2](/bible/amos/3#v1)**  *[[1:30:08](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5408s)]*
+**[Amos 3:1-2](/bible/amos/3#v1)**  *[[1:30:45](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5445s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 >
@@ -403,7 +403,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 - You only have I known: But the point says, "I only knew you." You know something? When we say that, we're racist. That's what they coined us as, racist. When Amalek says that, because he believes he's God's chosen, I don't know how he believe that, but he believe he's God's chosen. It's prophetic. It's to the point that he got Christian, white Christians here believing that the white man over there in Israel is God's chosen people. And what they're doing with this genocide is divine war said by God to bring about the Mashiach.
 
 
-**[Baruch 3:35-37](/bible/baruch/3#v35)**  *[[1:32:50](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5570s)]*
+**[Baruch 3:35-37](/bible/baruch/3#v35)**  *[[1:33:31](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5611s)]*
 
 > <sup>[35](/bible/baruch/3#v35)</sup> This is our God, and there shall none other be accounted of in comparison of him.
 
@@ -416,7 +416,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 - Afterward did he shew himself upon earth, and conversed with men: And he showed himself on earth and conversed with us. How did God converse with us here? He gave us understanding. That's how God has conversed with us. We're able to open this book and explain God.
 
 
-**[Baruch 3:10-14](/bible/baruch/3#v10)**  *[[1:33:51](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5631s)]*
+**[Baruch 3:10-14](/bible/baruch/3#v10)**  *[[1:34:33](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5673s)]*
 
 > <sup>[10](/bible/baruch/3#v10)</sup> How happeneth it, Israel, that thou art in thine enemies’ land, that thou art waxen old in a strange country, that thou art defiled with the dead,
 
@@ -441,7 +441,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 - Where is understanding; that thou mayest know also where is length of days, and life, where is the light of the eyes, and peace: Where is the length of days, life, where is what? The light of the eyes and peace. The light of the eye is the word of God. And with that comes peace. So how did we end up in captivity, subject?
 
 
-**[Baruch 3:7](/bible/baruch/3#v7)**  *[[1:36:34](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5794s)]*
+**[Baruch 3:7](/bible/baruch/3#v7)**  *[[1:37:13](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5833s)]*
 
 > <sup>[7](/bible/baruch/3#v7)</sup> And for this cause thou hast put thy fear in our hearts, to the intent that we should call upon thy name, and praise thee in our captivity: for we have called to mind all the iniquity of our forefathers, that sinned before thee.
 
@@ -452,7 +452,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 - For we have called to mind all the iniquity of our forefathers, that sinned before thee: We remembered all our forefathers that have sinned before thee.
 
 
-**[Baruch 2:30-35](/bible/baruch/2#v30)**  *[[1:38:21](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5901s)]*
+**[Baruch 2:30-35](/bible/baruch/2#v30)**  *[[1:38:41](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=5921s)]*
 
 > <sup>[30](/bible/baruch/2#v30)</sup> For I knew that they would not hear me, because it is a stiffnecked people: but in the land of their captivities they shall remember themselves,
 
@@ -485,7 +485,7 @@ Reading from Definitions of "special" and "particular" (dictionary, as read on a
 
 <div class="reading">
 
-Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6337s)]*
+Reading from Definition of "lord" (dictionary, as read on air)  *[[1:46:03](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6363s)]*
 
 > Lord: one having power and authority over others.
 
@@ -494,14 +494,14 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 </div>
 
 
-**[Baruch 2:34](/bible/baruch/2#v34)**  *[[1:45:37](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6337s)]*
+**[Baruch 2:34](/bible/baruch/2#v34)**  *[[1:46:32](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6392s)]*
 
 > <sup>[34](/bible/baruch/2#v34)</sup> And I will bring them again into the land which I promised with an oath unto their fathers, Abraham, Isaac, and Jacob, and they shall be lords of it: and I will increase them, and they shall not be diminished.
 
 - Which I promised with an oath: So, wait a second. He says, "Which I have promised with an oath. The promise with an oath is the Lord promised us. And then to nail it down, he said, "And I swear to you.
 
 
-**[Hebrews 6:13-18](/bible/hebrews/6#v13)**  *[[1:47:48](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6468s)]*
+**[Hebrews 6:13-18](/bible/hebrews/6#v13)**  *[[1:48:52](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6532s)]*
 
 > <sup>[13](/bible/hebrews/6#v13)</sup> For when God made promise to Abraham, because he could swear by no greater, he sware by himself,
 
@@ -528,7 +528,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - That by two immutable things, in which it was impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us: The hope that was set before us was Christ. That was the hope, that we have a chance of reconciliation. And in reconciliation to Christ comes rulership, dominion, power. We become gods again. Right now we African-Americans, Puerto Ricans, Dominicans, Mexicans. But in that day, in that time, because he promised us by oath, we will rule once again.
 
 
-**[Genesis 12:1-4](/bible/genesis/12#v1)**  *[[1:54:54](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6894s)]*
+**[Genesis 12:1-4](/bible/genesis/12#v1)**  *[[1:55:12](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6912s)]*
 
 > <sup>[1](/bible/genesis/12#v1)</sup> Now the Lord had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee:
 >
@@ -543,7 +543,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - And Abram was seventy and five years old when he departed out of Haran: So he promised Abraham, "In thee shall all the nations of the earth be blessed." And Abraham was how old?
 
 
-**[Genesis 15:1-6](/bible/genesis/15#v1)**  *[[1:55:42](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6942s)]*
+**[Genesis 15:1-6](/bible/genesis/15#v1)**  *[[1:56:04](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=6964s)]*
 
 > <sup>[1](/bible/genesis/15#v1)</sup> After these things the word of the Lord came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward.
 >
@@ -562,7 +562,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 > <sup>[6](/bible/genesis/15#v6)</sup> And he believed in the Lord; and he counted it to him for righteousness.
 
 
-**[Genesis 17:15-18](/bible/genesis/17#v15)**  *[[1:57:13](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7033s)]*
+**[Genesis 17:15-18](/bible/genesis/17#v15)**  *[[1:57:26](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7046s)]*
 
 > <sup>[15](/bible/genesis/17#v15)</sup> And God said unto Abraham, As for Sarai thy wife, thou shalt not call her name Sarai, but Sarah shall her name be.
 >
@@ -575,7 +575,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 > <sup>[18](/bible/genesis/17#v18)</sup> And Abraham said unto God, O that Ishmael might live before thee!
 
 
-**[Genesis 21:1-5](/bible/genesis/21#v1)**  *[[1:58:03](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7083s)]*
+**[Genesis 21:1-5](/bible/genesis/21#v1)**  *[[1:58:53](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7133s)]*
 
 > <sup>[1](/bible/genesis/21#v1)</sup> And the Lord visited Sarah as he had said, and the Lord did unto Sarah as he had spoken.
 >
@@ -590,7 +590,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - And Abraham was an hundred years old, when his son Isaac was born unto him: Finally, he was 100 years old. 25 years has elapsed. That's him patiently waiting and enduring. God made a promise to him. You promised them, don't worry, your seed, you going to have a child. It'll come from your seed. So, I'm going through this real quick to kind of explain Hebrews 6, but take from it with us. We have to be patient and wait on the Lord. Don't get discouraged. He that endureth to the end, the same shall be saved. Hold fast. Lord is not a God that he should lie. He said that I will give you the heathens for an inheritance. I believe.
 
 
-**[Genesis 22:1-2](/bible/genesis/22#v1)**  *[[1:59:56](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7196s)]*
+**[Genesis 22:1-2](/bible/genesis/22#v1)**  *[[2:00:31](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7231s)]*
 
 > <sup>[1](/bible/genesis/22#v1)</sup> And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am.
 >
@@ -599,7 +599,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - Take now thy son, thine only son Isaac, whom thou lovest, and offer him there for a burnt offering: And so now after he waited 25 years to have him, he said, "Go ahead. Now we're going to go kill him." If that ain't patiently enduring. And what did he do? He took him up there. That shows a level of faith.
 
 
-**[Genesis 22:16-18](/bible/genesis/22#v16)**  *[[2:00:55](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7255s)]*
+**[Genesis 22:16-18](/bible/genesis/22#v16)**  *[[2:01:29](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7289s)]*
 
 > <sup>[16](/bible/genesis/22#v16)</sup> And said, By myself have I sworn, saith the Lord, for because thou hast done this thing, and hast not withheld thy son, thine only son:
 
@@ -616,7 +616,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - That's why it says in that day it said to be weeping and gnashing of teeth, because you have to purposely, I said this a thousand times, we're already written in the book. You got to get your name blotted out of the book. You're already in the book. That means you got to actively work to get out of the book. That's some crazy work. That would suck to go through all this and at the end you don't get the kingdom.
 
 
-**[Hebrews 6:18](/bible/hebrews/6#v18)**  *[[2:04:25](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7465s)]*
+**[Hebrews 6:18](/bible/hebrews/6#v18)**  *[[2:04:42](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7482s)]*
 
 > <sup>[18](/bible/hebrews/6#v18)</sup> That by two immutable things, in which it was impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us:
 
@@ -645,7 +645,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
     And Lord Jesus Christ, which is our hope: Which is our hope that is set before us. That's the refuge. Christ said, "Come unto me all you that's heavy laden and I'll give you rest." He's our refuge. He's our comfort. And ladies, let me bring you up on speed. We are your refuge. You need us like we need Christ.
 
 
-**[Isaiah 32:1-2](/bible/isaiah/32#v1)**  *[[2:09:52](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7792s)]*
+**[Isaiah 32:1-2](/bible/isaiah/32#v1)**  *[[2:11:03](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=7863s)]*
 
 > <sup>[1](/bible/isaiah/32#v1)</sup> Behold, a king shall reign in righteousness, and princes shall rule in judgment.
 >
@@ -667,7 +667,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - Only let us be called by thy name, to take away our reproach: I said the only thing I want out of that was only let us be called by thy name to take away our reproach in that day. In what day? In a day of destruction. Anyway, the point is they understood when destruction was coming.
 
 
-**[Isaiah 1:7-9](/bible/isaiah/1#v7)**  *[[2:17:31](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8251s)]*
+**[Isaiah 1:7-9](/bible/isaiah/1#v7)**  *[[2:18:00](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8280s)]*
 
 > <sup>[7](/bible/isaiah/1#v7)</sup> Your country is desolate, your cities are burned with fire: your land, strangers devour it in your presence, and it is desolate, as overthrown by strangers.
 >
@@ -678,14 +678,14 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - Except the Lord of hosts had left unto us a very small remnant, we should have been as Sodom: He said there's going to be a small remnant when his destruction is coming. If it was not that, he would have totally destroyed this place.
 
 
-**[Isaiah 3:1](/bible/isaiah/3#v1)**  *[[2:18:27](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8307s)]*
+**[Isaiah 3:1](/bible/isaiah/3#v1)**  *[[2:18:38](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8318s)]*
 
 > <sup>[1](/bible/isaiah/3#v1)</sup> For, behold, the Lord, the Lord of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water,
 
 - The whole stay of bread, and the whole stay of water: There's going to be a famine in the earth. That's why he said in Matthew 24, "Woe to them that give suck in those days. He said, "There's going to be a famine in the earth like it was back then. Like it was in 70 AD. There's going to be a famine in the earth.
 
 
-**[Isaiah 32:4-9](/bible/isaiah/32#v4)**  *[[2:18:27](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8307s)]*
+**[Isaiah 32:4-9](/bible/isaiah/32#v4)**  *[[2:20:15](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8415s)]*
 
 > <sup>[4](/bible/isaiah/32#v4)</sup> The heart also of the rash shall understand knowledge, and the tongue of the stammerers shall be ready to speak plainly.
 >
@@ -706,7 +706,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - To make empty the soul of the hungry, and he will cause the drink of the thirsty to fail (verse 6): Right? He's going to add affliction on them, the thirst and the hunger of those that did not listen. So if you want to endure through this time, the scriptures told us to speak plainly to you so you can understand. And if you listen to what we're saying, you are gaining what? And what is wisdom?
 
 
-**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[2:21:18](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8478s)]*
+**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[2:21:35](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8495s)]*
 
 > <sup>[6](/bible/isaiah/33#v6)</sup> And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.
 
@@ -715,14 +715,14 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - The fear of the Lord is his treasure: And the fear of the Lord is his treasure.
 
 
-**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[2:21:18](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8478s)]*
+**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[2:22:00](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8520s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
 - We will eat our own bread, and wear our own apparel: only let us be called by thy name: So when destruction is happening, famine is happening, thirst is happening, there are seven women going to cleave unto one godly man and say, "Hold up, we'll wear our own apparel. We don't want no clothes from nothing. We just want to be under your hedge. Because when that's coming, when that's happening, everybody's going to be looking for the prophets. These are the guys that were teaching the word of God. They was warning us about this happening. It's going to be men and women looking for the prophets. "No, I can't help you. Cuz what are the prophets going to be doing? Zephaniah, right? All those that have wrought judgment, before the decree bring forth, before the fierce anger of the Lord, they're going to gather together. Not when it's happening. All those that have wrought judgment.
 
 
-**[Isaiah 3:6-9](/bible/isaiah/3#v6)**  *[[2:23:07](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8587s)]*
+**[Isaiah 3:6-9](/bible/isaiah/3#v6)**  *[[2:23:28](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8608s)]*
 
 > <sup>[6](/bible/isaiah/3#v6)</sup> When a man shall take hold of his brother of the house of his father, saying, Thou hast clothing, be thou our ruler, and let this ruin be under thy hand:
 
@@ -739,7 +739,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - And they declare their sin as Sodom: Right? They are prideful, unapologetic, take no accountability. Their sins are like the sins of Sodom and Gomorrah because they was openly sitting in Sodom and Gomorrah. For all people who do not want to change, nah, we can't help you.
 
 
-**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[2:24:40](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8680s)]*
+**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[2:24:43](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8683s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
@@ -750,14 +750,14 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 - Comely for them that are escaped of Israel: For them that are escaped from the destruction. Only will our eyes will we see the destruction for the godly. But in that day, guess what?
 
 
-**[Isaiah 65:13](/bible/isaiah/65#v13)**  *[[2:25:29](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8729s)]*
+**[Isaiah 65:13](/bible/isaiah/65#v13)**  *[[2:26:14](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8774s)]*
 
 > <sup>[13](/bible/isaiah/65#v13)</sup> Therefore thus saith the Lord God, Behold, my servants shall eat, but ye shall be hungry: behold, my servants shall drink, but ye shall be thirsty: behold, my servants shall rejoice, but ye shall be ashamed:
 
 - Behold, my servants shall eat, but ye shall be hungry: Hey, this is the Lord saying, listen, don't be careless because my servants are going to escape. His servants escaped out of Babylon. Daniel survived. Habakkuk survived. Baruch survived. Many of them survived out of that. They went into Babylon emaciated, skinny, but they survived. Jeremiah was eating. He was in a prison getting food. But for those that didn't listen, that was evil. There's a book called Lamentations. You can read it and read what they was doing. They were eating their children.
 
 
-**[Psalms 2:8-9](/bible/psalms/2#v8)**  *[[2:27:52](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8872s)]*
+**[Psalms 2:8-9](/bible/psalms/2#v8)**  *[[2:28:41](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8921s)]*
 
 > <sup>[8](/bible/psalms/2#v8)</sup> Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession.
 
@@ -774,7 +774,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 > <sup>[9](/bible/psalms/2#v9)</sup> Thou shalt break them with a rod of iron; thou shalt dash them in pieces like a potter’s vessel.
 
 
-**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[2:28:54](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8934s)]*
+**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[2:29:28](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8968s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -783,14 +783,14 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
 
-**[Judith 5:11](/bible/judith/5#v11)**  *[[2:29:46](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8986s)]*
+**[Judith 5:11](/bible/judith/5#v11)**  *[[2:29:58](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=8998s)]*
 
 > <sup>[11](/bible/judith/5#v11)</sup> Therefore the king of Egypt rose up against them, and dealt subtilly with them, and brought them low with labouring in brick, and made them slaves.
 
 - And dealt subtilly with them, and brought them low with labouring in brick, and made them slaves: That's crafty counsel. They worked us to death. Today, old people are working jobs, just getting by, struggling. Some of people actually work jobs to their own physical detriment. Killing their bodies, hard labor, mental stress, and don't have a supervisor's position, and you on salary cuz you taking that work home with you, bro. You going home with that work, dude.
 
 
-*[[2:31:55](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=9115s)]* But the point I'm trying to make was you could have came out of high school with a trade. I mean, actually come out of high school and be a journeyman. In my high school, they rebuilt car engines. I mean, literally, when I say rebuild, I'm talking about from bones down to nothing. Engine block. Machine. I'm talking about machine to engine block. I ain't talking about put together. Machine it and then build it out. They had, what my high school had too, they had welding. There was welding in there. High school students. Woodwork, carpentry. Sisters came out of school and they knew how to cook.
+*[[2:31:58](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=9118s)]* But the point I'm trying to make was you could have came out of high school with a trade. I mean, actually come out of high school and be a journeyman. In my high school, they rebuilt car engines. I mean, literally, when I say rebuild, I'm talking about from bones down to nothing. Engine block. Machine. I'm talking about machine to engine block. I ain't talking about put together. Machine it and then build it out. They had, what my high school had too, they had welding. There was welding in there. High school students. Woodwork, carpentry. Sisters came out of school and they knew how to cook.
 
 *[[2:32:38](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=9158s)]* **In The News: News segment on a high school vocational program (students welding)** — Look now, they're still doing it in some schools, but I want you to look at the people that's in there.
 
@@ -800,7 +800,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 
 *[[2:36:17](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=9377s)]* **In The News: Muhammad Ali interview: telling a kid to get an education and a trade instead of chasing boxing or sports** — He said this many years ago.
 
-*[[2:39:04](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=9544s)]* You see, back then they had to get rid of that generation of black men that were trying to instill real discipline and real ideas of how to become a man. They took trades out of school. They had a social programming where they would push you through school irregardless if you passed. I think it was Ronald Reagan or Nixon. One of them defunded schooling. Many of them defunded schooling on a federal and a state level. And the end result is just generational YNS stupid. They dumb as do knobs. I'm telling, generation stupid. Brain rot on video games and YouTube. Brain rot. That's why they sit down and read a book, they can't read a book because they have no attention span because they watch YouTube shorts all day. Their brain is conditioned and fried.
+*[[2:38:54](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=9534s)]* You see, back then they had to get rid of that generation of black men that were trying to instill real discipline and real ideas of how to become a man. They took trades out of school. They had a social programming where they would push you through school irregardless if you passed. I think it was Ronald Reagan or Nixon. One of them defunded schooling. Many of them defunded schooling on a federal and a state level. And the end result is just generational YNS stupid. They dumb as do knobs. I'm telling, generation stupid. Brain rot on video games and YouTube. Brain rot. That's why they sit down and read a book, they can't read a book because they have no attention span because they watch YouTube shorts all day. Their brain is conditioned and fried.
 
 *[[2:40:05](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=9605s)]* But men like that was speaking. And this was a sports person speaking like that. Who's a sports athlete today talking like that? None of them. That's by design. So they could try to destroy this generation. And we're the last hope. We are. I'm telling, we're the last hope. Where do you see Nation of Islam speaking out like this no more? They don't. They're not doing it. Christian church, that's a wash. Where are the black thinkers? We are it. We are it. And that's it. After this, there's no more. We have to groom this next generation or we gonna stay dependent on our enemies. And that's what I'm going to get to next week. We gonna stay dependent on our enemies. And as long as we depend, they got us in a trick bag. It's time for us to man up, get our minds together, teach this next generation that, guess what? We can do it. And as we're doing it, we don't get comfortable in here like this is the end result. This just buying time till we get out of here.
 
@@ -814,21 +814,21 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 
 *[[2:47:20](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10040s)]* So, all that was part of the counsel. Now, I was going to say this too. Do you remember in the summertime schools were still open? They used to drive through the neighborhood and bring lunches for the kids in the neighborhood. They still kept jobs. I remember as a child the lunch truck used to come around and bring sandwiches and juices for the kids that lived in the neighborhood. All that's part of this wise counsel.
 
-**[Baruch 4:6](/bible/baruch/4#v6)**  *[[2:47:22](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10042s)]*
+**[Baruch 4:6](/bible/baruch/4#v6)**  *[[2:48:19](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10099s)]*
 
 > <sup>[6](/bible/baruch/4#v6)</sup> Ye were sold to the nations, not for your destruction: but because ye moved God to wrath, ye were delivered unto the enemies.
 
 - Ye were sold to the nations, not for your destruction: but because ye moved God to wrath, ye were delivered unto the enemies: Right? We was delivered to the enemies because the wrath of God. We wasn't sold for destruction, but it was punishment.
 
 
-**[Baruch 4:25](/bible/baruch/4#v25)**  *[[2:48:24](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10104s)]*
+**[Baruch 4:25](/bible/baruch/4#v25)**  *[[2:48:40](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10120s)]*
 
 > <sup>[25](/bible/baruch/4#v25)</sup> My children, suffer patiently the wrath that is come upon you from God: for thine enemy hath persecuted thee; but shortly thou shalt see his destruction, and shalt tread upon his neck.
 
 - My children, suffer patiently the wrath that is come upon you from God: for thine enemy hath persecuted thee; but shortly thou shalt see his destruction, and shalt tread upon his neck: Right? It says, but surely, if you be patient, we will see our enemy's destruction. But it begins now. It begins with us dismantling our mind from this world. Come out of this world. Stop being dependent on this world. We have to come from under the dependency of believing that America is going to do us right. We have to do what's pleasing to God.
 
 
-**[Baruch 4:4-5](/bible/baruch/4#v4)**  *[[2:49:13](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10153s)]*
+**[Baruch 4:4-5](/bible/baruch/4#v4)**  *[[2:49:26](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10166s)]*
 
 > <sup>[4](/bible/baruch/4#v4)</sup> O Israel, happy are we: for things that are pleasing to God are made known unto us.
 
@@ -848,7 +848,7 @@ Reading from Definition of "lord" (dictionary, as read on air)  *[[1:45:37](http
 
 ## In Closing
 
-*[[2:50:07](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10207s)]* Listen, with that I'm going to end this class. I pray you all receive something from today's class. For those online listening, Austin, I love you all. Stay faithful, stay godly, and the real Jews are black.
+*[[2:50:44](https://www.youtube.com/watch?v=uuA0OmtQ6Fo&t=10244s)]* Listen, with that I'm going to end this class. I pray you all receive something from today's class. For those online listening, Austin, I love you all. Stay faithful, stay godly, and the real Jews are black.
 
 ---
 

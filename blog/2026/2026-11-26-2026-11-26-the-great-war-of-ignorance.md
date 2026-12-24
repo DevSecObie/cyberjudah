@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "the-americas", "war"]
 
 ## Introduction
 
-*[[11:24](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=684s)]* All praise to the most high, man. I be thinking, man, that we are right where God wants us to be and this the best place we could possibly be, learning from bishops and deacons with the wisdom and knowledge that they got. You don't see other congregations with men that are under them that are learning from them that put out classes the way that IUIC does.
+*[[11:25](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=685s)]* All praise to the most high, man. I be thinking, man, that we are right where God wants us to be and this the best place we could possibly be, learning from bishops and deacons with the wisdom and knowledge that they got. You don't see other congregations with men that are under them that are learning from them that put out classes the way that IUIC does.
 
 ## Scriptures Opened
 
-*[[14:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=870s)]* **In The News: The class thumbnail video: "Happy Thanksgiving. Where's the liquor?"** — That's right. Gad catching hell right now, but he going to overcome.
+*[[14:46](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=886s)]* **In The News: The class thumbnail video: "Happy Thanksgiving. Where's the liquor?"** — That's right. Gad catching hell right now, but he going to overcome.
 
-*[[15:58](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=958s)]* **In The News: The second thumbnail video: "Grandpa made sure this ham was marinated to perfection. God himself blessed this ham."** — That's how it really went down for Gad. And us on the other side is just partaking in their genocide as if it's ordained by God.
+*[[16:31](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=991s)]* **In The News: The second thumbnail video: "Grandpa made sure this ham was marinated to perfection. God himself blessed this ham."** — That's how it really went down for Gad. And us on the other side is just partaking in their genocide as if it's ordained by God.
 
-**[Wisdom of Solomon 14:22](/bible/wisdom-of-solomon/14#v22)**  *[[18:16](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1096s)]*
+**[Wisdom of Solomon 14:22](/bible/wisdom-of-solomon/14#v22)**  *[[19:04](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1144s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/14#v22)</sup> Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great war of ignorance, those so great plagues called they peace.
 
@@ -40,20 +40,20 @@ tags: ["IUIC in the ClassRoom", "the-americas", "war"]
 
 *[[21:26](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1286s)]* **In The News: Aaron McGruder, the creator of The Boondocks: "White America has been watching us act like fools for a long enough time where any sympathy they may have had to our plight is completely gone."** — That's a good point he makes. That's why nobody cares that we are in the conditions that we are in.
 
-*[[23:34](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1414s)]* **In The News: Aaron McGruder: "Black people have always had a certain amount of moral currency that we have been using."** — You go back and look at the pictures of our close ancestors and they had some morals about them. That's long gone. It's find your own way now.
+*[[23:26](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1406s)]* **In The News: Aaron McGruder: "Black people have always had a certain amount of moral currency that we have been using."** — You go back and look at the pictures of our close ancestors and they had some morals about them. That's long gone. It's find your own way now.
 
-*[[24:26](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1466s)]* It's gone. That moral that we once had is gone. We replaced it with money. That's what happened. That's why the morals is gone.
+*[[24:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1476s)]* It's gone. That moral that we once had is gone. We replaced it with money. That's what happened. That's why the morals is gone.
 
-*[[25:39](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1539s)]* **In The News: Aaron McGruder: "Will you suffer? Yeah. But oh, your kids are going to catch hell."** — Y'all heard what he said. Your kids is going to suffer. Oh, they're going to suffer on a whole another level.
+*[[25:37](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1537s)]* **In The News: Aaron McGruder: "Will you suffer? Yeah. But oh, your kids are going to catch hell."** — Y'all heard what he said. Your kids is going to suffer. Oh, they're going to suffer on a whole another level.
 
-**[Sirach 33:24](/bible/sirach/33#v24)**  *[[27:02](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1622s)]*
+**[Sirach 33:24](/bible/sirach/33#v24)**  *[[27:34](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1654s)]*
 
 > <sup>[24](/bible/sirach/33#v24)</sup> Fodder, a wand, and burdens, are for the ass; and bread, correction, and work, for a servant.
 
 - Fodder, a wand, and burdens, are for the ass; and bread, correction, and work, for a servant: The Bible talk about this stuff, man. Is for the servant, right? Correction is for the servant. Put some burdens on them and some work.
 
 
-**[Galatians 4:1-2](/bible/galatians/4#v1)**  *[[27:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1672s)]*
+**[Galatians 4:1-2](/bible/galatians/4#v1)**  *[[28:09](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1689s)]*
 
 > <sup>[1](/bible/galatians/4#v1)</sup> Now I say, That the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all;
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "war"]
 - But is under tutors and governors until the time appointed of the father: He is a servant and he's supposed to be under tutelage. Until then, they are a servant to you as a parent. They'll please God because you done trained them up in their servitude.
 
 
-**[Sirach 33:25-29](/bible/sirach/33#v25)**  *[[28:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1716s)]*
+**[Sirach 33:25-29](/bible/sirach/33#v25)**  *[[29:18](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=1758s)]*
 
 > <sup>[25](/bible/sirach/33#v25)</sup> If thou set thy servant to labour, thou shalt find rest: but if thou let him go idle, he shall seek liberty.
 
@@ -95,15 +95,15 @@ tags: ["IUIC in the ClassRoom", "the-americas", "war"]
 - and without discretion do nothing: That's you as a parent using wisdom on what to put on them, when to lay off of them, when to let them have fun and be a kid.
 
 
-*[[34:45](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2085s)]* **In The News: Dr. Jawanza Kunjufu: "At birth, black boys outnumber black girls."** — It's a conspiracy to destroy black boys so they'll never become men. They have caught the whole nation with just an Instagram and a TikTok, social media.
+*[[35:49](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2149s)]* **In The News: Dr. Jawanza Kunjufu: "At birth, black boys outnumber black girls."** — It's a conspiracy to destroy black boys so they'll never become men. They have caught the whole nation with just an Instagram and a TikTok, social media.
 
-*[[37:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2258s)]* **In The News: A news report: "Hundreds of teens vandalized Huntersville church."** — Now, I know I grew up in a time where you wouldn't do that stuff to a church. Not the kids today. They out THERE FIRING SHOTS AT the church.
+*[[38:06](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2286s)]* **In The News: A news report: "Hundreds of teens vandalized Huntersville church."** — Now, I know I grew up in a time where you wouldn't do that stuff to a church. Not the kids today. They out THERE FIRING SHOTS AT the church.
 
 *[[38:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2309s)]* **In The News: A man from the church: "I think this generation, all the kids, regardless of culture, persuasion, have just lost their mind."** — He can't even put a word to it. THE MAJORITY of them going to be just like that as adults.
 
 *[[40:06](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2406s)]* **In The News: A man from the church: "It's like we're sitting ducks in the word of God. The laws for the lawless."** — He said the laws for the lawless. The laws are for the lawless, but you DON'T TEACH THEM. THAT'S HOW MUCH THEY HATE GOD.
 
-**[Sirach 30:11-13](/bible/sirach/30#v11)**  *[[40:45](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2445s)]*
+**[Sirach 30:11-13](/bible/sirach/30#v11)**  *[[41:01](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2461s)]*
 
 > <sup>[11](/bible/sirach/30#v11)</sup> Give him no liberty in his youth, and wink not at his follies.
 
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "war"]
 
 *[[46:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2793s)]* **In The News: A video from the OKC State Fair** — No, they ain't innocent in OKC either, y'all.
 
-**[Sirach 30:7-8](/bible/sirach/30#v7)**  *[[47:28](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2848s)]*
+**[Sirach 30:7-8](/bible/sirach/30#v7)**  *[[48:16](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=2896s)]*
 
 > <sup>[7](/bible/sirach/30#v7)</sup> He that maketh too much of his son shall bind up his wounds; and his bowels will be troubled at every cry.
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "war"]
 
 *[[50:44](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3044s)]* **In The News: A teacher on her students: "All these students has a story to tell."** — These kids got problems, man. This is why you hear leadership say, if you can, homeschool your kids.
 
-**[Deuteronomy 28:28-29](/bible/deuteronomy/28#v28)**  *[[53:13](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3193s)]*
+**[Deuteronomy 28:28-29](/bible/deuteronomy/28#v28)**  *[[53:50](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3230s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "the-americas", "war"]
 
 <div class="reading">
 
-Reading from On-screen headline: Gen Z one of the unhappiest generations  *[[54:39](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3279s)]*
+Reading from On-screen headline: Gen Z one of the unhappiest generations  *[[54:48](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3288s)]*
 
 > New study claims Gen Z is one of the unhappiest generations
 
@@ -173,7 +173,7 @@ Reading from On-screen headline: Gen Z one of the unhappiest generations  *[[54:
 </div>
 
 
-**[Deuteronomy 28:34](/bible/deuteronomy/28#v34)**  *[[56:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3377s)]*
+**[Deuteronomy 28:34](/bible/deuteronomy/28#v34)**  *[[56:47](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3407s)]*
 
 > <sup>[34](/bible/deuteronomy/28#v34)</sup> So that thou shalt be mad for the sight of thine eyes which thou shalt see.
 
@@ -182,7 +182,7 @@ Reading from On-screen headline: Gen Z one of the unhappiest generations  *[[54:
 
 <div class="reading">
 
-Reading from On-screen article: Britannica on Gen Z  *[[57:04](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3424s)]*
+Reading from On-screen article: Britannica on Gen Z  *[[57:24](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3444s)]*
 
 > As opposed to millennials, the generation that lived through the rise of the internet while still growing up with cable television and landline phones.
 
@@ -199,13 +199,13 @@ Reading from On-screen article: Britannica on Gen Z  *[[57:04](https://www.youtu
 </div>
 
 
-*[[59:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3576s)]* **In The News: A reporter: "The earlier that a kid got a smartphone, the worse their mental health outcomes were between the ages of 18 to 22."** — That's not intelligence cuz you know how to work technology. No, our ancestors knew how to actually build some stuff from hand.
+*[[1:00:10](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3610s)]* **In The News: A reporter: "The earlier that a kid got a smartphone, the worse their mental health outcomes were between the ages of 18 to 22."** — That's not intelligence cuz you know how to work technology. No, our ancestors knew how to actually build some stuff from hand.
 
-*[[1:01:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3698s)]* We had to write five, especially if you went to college, baby. You had to write five page, 10 page papers. There was no AI out.
+*[[1:02:01](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3721s)]* We had to write five, especially if you went to college, baby. You had to write five page, 10 page papers. There was no AI out.
 
 <div class="reading">
 
-Reading from On-screen post: an MIT brain scan study on ChatGPT  *[[1:04:44](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3884s)]*
+Reading from On-screen post: an MIT brain scan study on ChatGPT  *[[1:04:58](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3898s)]*
 
 > A MIT brain scan study found ChatGPT use led to a 47% drop in neural engagement. Users type faster but remembered less and showed weaker cognitive performance over time.
 
@@ -214,11 +214,11 @@ Reading from On-screen post: an MIT brain scan study on ChatGPT  *[[1:04:44](htt
 </div>
 
 
-*[[1:05:35](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3935s)]* **In The News: The reporter: "The first question is, am I ready as the parent?"** — Because you're gonna have to check the phone. And I'm telling you, the kids mind is wise to do evil.
+*[[1:06:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=3989s)]* **In The News: The reporter: "The first question is, am I ready as the parent?"** — Because you're gonna have to check the phone. And I'm telling you, the kids mind is wise to do evil.
 
 <div class="reading">
 
-Reading from On-screen text: children today  *[[1:07:01](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4021s)]*
+Reading from On-screen text: children today  *[[1:07:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4056s)]*
 
 > Children today, especially boys, are overmothered and underfathered. Overindulged and underdisciplined, overtaught and underworked.
 
@@ -227,7 +227,7 @@ Reading from On-screen text: children today  *[[1:07:01](https://www.youtube.com
 </div>
 
 
-**[Jeremiah 6:16](/bible/jeremiah/6#v16)**  *[[1:07:55](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4075s)]*
+**[Jeremiah 6:16](/bible/jeremiah/6#v16)**  *[[1:08:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4097s)]*
 
 > <sup>[16](/bible/jeremiah/6#v16)</sup> Thus saith the Lord, Stand ye in the ways, and see, and ask for the old paths, where is the good way, and walk therein, and ye shall find rest for your souls. But they said, We will not walk therein.
 
@@ -240,9 +240,9 @@ Reading from On-screen text: children today  *[[1:07:01](https://www.youtube.com
 - But they said, We will not walk therein: Man, kids are so lazy. You know how they go outside? Virtually. SO THEY OUTSIDE virtually and grow up jacked up.
 
 
-*[[1:09:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4169s)]* **In The News: Mase on male influence: "He'll listen to this girl because he was raised listening to a woman."** — That's a good point. The lack of male influence in modern man is real.
+*[[1:10:32](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4232s)]* **In The News: Mase on male influence: "He'll listen to this girl because he was raised listening to a woman."** — That's a good point. The lack of male influence in modern man is real.
 
-**[Proverbs 3:1-2](/bible/proverbs/3#v1)**  *[[1:11:06](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4266s)]*
+**[Proverbs 3:1-2](/bible/proverbs/3#v1)**  *[[1:11:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4298s)]*
 
 > <sup>[1](/bible/proverbs/3#v1)</sup> My son, forget not my law; but let thine heart keep my commandments:
 
@@ -253,7 +253,7 @@ Reading from On-screen text: children today  *[[1:07:01](https://www.youtube.com
 - For length of days, and long life, and peace, shall they add to thee: Look at these laws that ain't being taught in the Christian church, that ain't being spoken by the elders. It says it will give our youth length of days, long life, and peace shall it add unto them. It's so bad amongst kids today, they come up with, I got ops out here on the streets. That means you ain't got no peace.
 
 
-**[Proverbs 23:26](/bible/proverbs/23#v26)**  *[[1:12:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4356s)]*
+**[Proverbs 23:26](/bible/proverbs/23#v26)**  *[[1:13:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4397s)]*
 
 > <sup>[26](/bible/proverbs/23#v26)</sup> My son, give me thine heart, and let thine eyes observe my ways.
 
@@ -262,7 +262,7 @@ Reading from On-screen text: children today  *[[1:07:01](https://www.youtube.com
 - and let thine eyes observe my ways: That's male influence. That's how they learn to keep the commandments.
 
 
-**[Titus 2:6-8](/bible/titus/2#v6)**  *[[1:13:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4409s)]*
+**[Titus 2:6-8](/bible/titus/2#v6)**  *[[1:14:10](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4450s)]*
 
 > <sup>[6](/bible/titus/2#v6)</sup> Young men likewise exhort to be sober minded.
 
@@ -277,7 +277,7 @@ Reading from On-screen text: children today  *[[1:07:01](https://www.youtube.com
 - Sound speech, that cannot be condemned: And how do they get to that point? By watching the man. Here's the proof.
 
 
-**[Titus 2:1-2](/bible/titus/2#v1)**  *[[1:14:14](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4454s)]*
+**[Titus 2:1-2](/bible/titus/2#v1)**  *[[1:14:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4476s)]*
 
 > <sup>[1](/bible/titus/2#v1)</sup> But speak thou the things which become sound doctrine:
 >
@@ -292,7 +292,7 @@ Reading from On-screen text: children today  *[[1:07:01](https://www.youtube.com
 
 <div class="reading">
 
-Reading from On-screen headline: a high school teacher on the literacy of his students  *[[1:18:28](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4708s)]*
+Reading from On-screen headline: a high school teacher on the literacy of his students  *[[1:18:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4720s)]*
 
 > High school teacher gets emotional while discussing the literacy of his students. They couldn't fill in four words.
 
@@ -303,15 +303,15 @@ Reading from On-screen headline: a high school teacher on the literacy of his st
 
 *[[1:19:14](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=4754s)]* **In The News: The high school teacher: "I'm teaching seniors."** — He crying for real cuz he care about them kids. He care about his people.
 
-*[[1:27:12](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5232s)]* **In The News: The high school teacher: "Our young black men, our young brown men, our young black girls, and our young brown girls."** — Cut it. We said black and brown. How about northern kingdom, southern kingdom, black and Latinos?
+*[[1:28:04](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5284s)]* **In The News: The high school teacher: "Our young black men, our young brown men, our young black girls, and our young brown girls."** — Cut it. We said black and brown. How about northern kingdom, southern kingdom, black and Latinos?
 
-*[[1:29:20](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5360s)]* Couldn't apply the same thing. He can argue and combat. He got all the jokes for the homeboys and can quote all the lyrics in the songs, but can't apply it to paperwork.
+*[[1:29:26](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5366s)]* Couldn't apply the same thing. He can argue and combat. He got all the jokes for the homeboys and can quote all the lyrics in the songs, but can't apply it to paperwork.
 
 *[[1:30:48](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5448s)]* **In The News: A video on Brandolini's law: "It's easier to win a debate against a hundred geniuses than against one idiot."** — That is us dealing with our people today, trying to give them their nationality, their heritage, what God requires of them. They don't care if you right at all, cuz they foolish.
 
 *[[1:30:48](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5448s)]* Now, that leads to furthering the Great War of ignorance, because we go out there on the streets to try to talk to them.
 
-**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[1:33:00](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5580s)]*
+**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[1:33:45](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5625s)]*
 
 > <sup>[15](/bible/proverbs/12#v15)</sup> The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise.
 
@@ -320,7 +320,7 @@ Reading from On-screen headline: a high school teacher on the literacy of his st
 - but he that hearkeneth unto counsel is wise: That's the taking into, oh, let me think about it. I never thought about it. I'll go back and research it. That's somebody that you can work with.
 
 
-**[Proverbs 10:23](/bible/proverbs/10#v23)**  *[[1:33:56](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5636s)]*
+**[Proverbs 10:23](/bible/proverbs/10#v23)**  *[[1:34:26](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5666s)]*
 
 > <sup>[23](/bible/proverbs/10#v23)</sup> It is as sport to a fool to do mischief: but a man of understanding hath wisdom.
 
@@ -329,7 +329,7 @@ Reading from On-screen headline: a high school teacher on the literacy of his st
 - but a man of understanding hath wisdom: He has wisdom. That's why it's hard to talk to an idiot. No matter what you say, it can never be right with him.
 
 
-**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[1:34:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5680s)]*
+**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[1:35:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5730s)]*
 
 > <sup>[14](/bible/isaiah/22#v14)</sup> And it was revealed in mine ears by the Lord of hosts, Surely this iniquity shall not be purged from you till ye die, saith the Lord God of hosts.
 
@@ -340,13 +340,13 @@ Reading from On-screen headline: a high school teacher on the literacy of his st
 - saith the Lord God of hosts: You just got to Jazzy Jeff them. Let God deal with them cuz they just ain't going to change. They love the sin that they in. And that adds on to this great war of ignorance.
 
 
-*[[1:36:09](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5769s)]* **In The News: A video: "Recommended reading for anyone who doesn't understand why indigenous peoples call Thanksgiving..."** — Cuz black people don't know where Thanksgiving come from. They have no idea where this stuff come from.
+*[[1:36:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5812s)]* **In The News: A video: "Recommended reading for anyone who doesn't understand why indigenous peoples call Thanksgiving..."** — Cuz black people don't know where Thanksgiving come from. They have no idea where this stuff come from.
 
-*[[1:37:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5856s)]* You want to hide anything from a negro, you put it in a book. Ask your families. Ask where did Thanksgiving come from. And they will give you the story they learned in elementary.
+*[[1:38:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=5897s)]* You want to hide anything from a negro, you put it in a book. Ask your families. Ask where did Thanksgiving come from. And they will give you the story they learned in elementary.
 
 *[[1:41:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6089s)]* **In The News: A video on Thanksgiving after a massacre: "William Bradford wrote down what he saw at Mystic."** — Y'all see that? He did that and called it a sweet sacrifice.
 
-**[Psalms 55:20-21](/bible/psalms/55#v20)**  *[[1:42:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6137s)]*
+**[Psalms 55:20-21](/bible/psalms/55#v20)**  *[[1:43:37](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6217s)]*
 
 > <sup>[20](/bible/psalms/55#v20)</sup> He hath put forth his hands against such as be at peace with him: he hath broken his covenant.
 
@@ -363,13 +363,13 @@ Reading from On-screen headline: a high school teacher on the literacy of his st
 
 *[[1:44:41](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6281s)]* **In The News: A Mashantucket Pequot man: "The Pequot people were burned alive in the middle of their sleep at night in 1637."** — They out here remembering the horror that was done to them and we up here feasting with family like ain't nothing ever happened. Black folk, you can't be Christian and celebrate Thanksgiving.
 
-*[[1:49:13](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6553s)]* **In The News: A video: "The same torturous and sadistic ways in which the Nazis committed genocide during the Holocaust were the same ways that the English colonizers killed Native Americans of the Northeast."** — He said what the pilgrims did was like Nazis. Black people, we partake in it like it's the best thing to EVER HAPPEN.
+*[[1:49:42](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6582s)]* **In The News: A video: "The same torturous and sadistic ways in which the Nazis committed genocide during the Holocaust were the same ways that the English colonizers killed Native Americans of the Northeast."** — He said what the pilgrims did was like Nazis. Black people, we partake in it like it's the best thing to EVER HAPPEN.
 
-*[[1:52:21](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6741s)]* **In The News: The same video: "This is all to say that the Nazis studied American history in order to emulate it."** — And that stuff is still going on to this very day. Do we care? Not at all.
+*[[1:52:18](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=6738s)]* **In The News: The same video: "This is all to say that the Nazis studied American history in order to emulate it."** — And that stuff is still going on to this very day. Do we care? Not at all.
 
-*[[1:57:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7056s)]* You know what kind of evil person you got to be to have a collection of skulls just hanging around just to test? AND BLACK FOLK OUT HERE CELEBRATE THANKSGIVING. I'm telling you.
+*[[1:58:00](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7080s)]* You know what kind of evil person you got to be to have a collection of skulls just hanging around just to test? AND BLACK FOLK OUT HERE CELEBRATE THANKSGIVING. I'm telling you.
 
-**[Habakkuk 2:4-5](/bible/habakkuk/2#v4)**  *[[1:58:31](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7111s)]*
+**[Habakkuk 2:4-5](/bible/habakkuk/2#v4)**  *[[1:58:45](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7125s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -384,11 +384,11 @@ Reading from On-screen headline: a high school teacher on the literacy of his st
 - and is as death: That's why he love it so much. THAT'S CUZ THEY LOVE DEATH. THAT'S WHO THEY ARE AS A PEOPLE.
 
 
-*[[2:00:42](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7242s)]* This is what you see. He's bringing out these classes.
+*[[2:00:43](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7243s)]* This is what you see. He's bringing out these classes.
 
 <div class="reading">
 
-Reading from On-screen headline: the Day of Mourning event (sent by Cap Gideon)  *[[2:00:42](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7242s)]*
+Reading from On-screen headline: the Day of Mourning event (sent by Cap Gideon)  *[[2:00:43](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7243s)]*
 
 > Won't stop Native American group to move ahead with Day of Mourning event.
 
@@ -401,7 +401,7 @@ Reading from On-screen headline: the Day of Mourning event (sent by Cap Gideon) 
 
 <div class="reading">
 
-Reading from On-screen quote: "The first step in liquidating a people is to erase its memory"  *[[2:06:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7600s)]*
+Reading from On-screen quote: "The first step in liquidating a people is to erase its memory"  *[[2:06:51](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7611s)]*
 
 > The first step in liquidating the people is to erase its memory.
 
@@ -422,7 +422,7 @@ Reading from On-screen quote: "The first step in liquidating a people is to eras
 </div>
 
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[2:07:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7650s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[2:08:04](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7684s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -435,7 +435,7 @@ Reading from On-screen quote: "The first step in liquidating a people is to eras
 - that the name of Israel may be no more in remembrance: That's what it all goes back to, is that the name of Israel may be no more in remembrance. It worked on us. We don't remember who we are, that we the tribe of Judah.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[2:09:37](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7777s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[2:10:12](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7812s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -444,7 +444,7 @@ Reading from On-screen quote: "The first step in liquidating a people is to eras
 - or to profess himself at all to be a Jew: See, we did it back when we was Greeks. We can do it now.
 
 
-**[1 Maccabees 1:41-45](/bible/1-maccabees/1#v41)**  *[[2:10:19](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7819s)]*
+**[1 Maccabees 1:41-45](/bible/1-maccabees/1#v41)**  *[[2:10:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=7836s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -473,7 +473,7 @@ Reading from On-screen quote: "The first step in liquidating a people is to eras
 
 <div class="reading">
 
-Reading from On-screen quote again: "The first step in liquidating a people is to erase its memory"  *[[2:14:05](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8045s)]*
+Reading from On-screen quote again: "The first step in liquidating a people is to erase its memory"  *[[2:14:15](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8055s)]*
 
 > The first step in liquidating a people is to erase its memory.
 
@@ -484,9 +484,9 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 
 *[[2:15:05](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8105s)]* **In The News: A video of the rapper who mocked the Israelites to get in on Druski's fame, now rapping about Thanksgiving** — This negro right here, he tried to mock the Israelites cuz he tried to get in on Druski's fame. But now he done been relegated to HAVING A CROSS ON HIS NECK, but rapping about Thanksgiving.
 
-*[[2:15:55](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8155s)]* Black folk, you don't go to Thanksgiving to be around your family. You go to be a glutton. You go to eat.
+*[[2:16:32](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8192s)]* Black folk, you don't go to Thanksgiving to be around your family. You go to be a glutton. You go to eat.
 
-**[Sirach 37:29-31](/bible/sirach/37#v29)**  *[[2:17:23](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8243s)]*
+**[Sirach 37:29-31](/bible/sirach/37#v29)**  *[[2:18:18](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8298s)]*
 
 > <sup>[29](/bible/sirach/37#v29)</sup> Be not unsatiable in any dainty thing, nor too greedy upon meats:
 
@@ -501,7 +501,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - but he that taketh heed prolongeth his life: That taking heed is, don't celebrate this stuff. Don't be a glutton.
 
 
-**[Sirach 31:16-17](/bible/sirach/31#v16)**  *[[2:18:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8310s)]*
+**[Sirach 31:16-17](/bible/sirach/31#v16)**  *[[2:19:22](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8362s)]*
 
 > <sup>[16](/bible/sirach/31#v16)</sup> Eat, as it becometh a man, those things which are set before thee; and devour not, lest thou be hated.
 
@@ -512,13 +512,13 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - and be not unsatiable, lest thou offend: We are celebrating Thanksgiving so we can, we use it as an excuse to be unsatiable, to overeat, to destroy our bodies. Evil, evil, evil.
 
 
-*[[2:19:22](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8362s)]* **In The News: A street video: "What would you describe yourself if you was a Thanksgiving dish?"** — We make a mockery of everything. I understand why our brothers from Africa DON'T WANT NOTHING TO DO WITH YOU negroes when YOU COME HERE.
+*[[2:19:57](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8397s)]* **In The News: A street video: "What would you describe yourself if you was a Thanksgiving dish?"** — We make a mockery of everything. I understand why our brothers from Africa DON'T WANT NOTHING TO DO WITH YOU negroes when YOU COME HERE.
 
 *[[2:24:25](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8665s)]* **In The News: A video of a family fight: "I'mma give you one more time."** — WE ALL KNOW IT. THEY GOING TO FIGHT. We doing sin after sin after sin.
 
-*[[2:25:15](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8715s)]* **In The News: A Gadite woman, "How non-natives sound talking about Thanksgiving": "9/11 favorite holiday. The food is just so good."** — She equated it to 9/11. Why don't you praise Bin Laden for airport security safety? BUT YOU DOING it with your own brothers with Thanksgiving, and ain't nothing wrong with it to you.
+*[[2:26:18](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8778s)]* **In The News: A Gadite woman, "How non-natives sound talking about Thanksgiving": "9/11 favorite holiday. The food is just so good."** — She equated it to 9/11. Why don't you praise Bin Laden for airport security safety? BUT YOU DOING it with your own brothers with Thanksgiving, and ain't nothing wrong with it to you.
 
-**[Deuteronomy 4:1-2](/bible/deuteronomy/4#v1)**  *[[2:28:03](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8883s)]*
+**[Deuteronomy 4:1-2](/bible/deuteronomy/4#v1)**  *[[2:28:43](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8923s)]*
 
 > <sup>[1](/bible/deuteronomy/4#v1)</sup> Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the Lord God of your fathers giveth you.
 
@@ -529,7 +529,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - Ye shall not add unto the word: Black folk add to the word of God for Thanksgiving. You're adding to it 1,000%. It's nowhere in here that that was commanded for us to do.
 
 
-**[Revelation 22:18](/bible/revelation/22#v18)**  *[[2:29:36](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8976s)]*
+**[Revelation 22:18](/bible/revelation/22#v18)**  *[[2:29:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=8978s)]*
 
 > <sup>[18](/bible/revelation/22#v18)</sup> For I testify unto every man that heareth the words of the prophecy of this book, If any man shall add unto these things, God shall add unto him the plagues that are written in this book:
 
@@ -538,7 +538,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - God shall add unto him the plagues that are written in this book: Now you understand why the black community is destroyed. He going to bring more and more of that judgment and that affliction on us.
 
 
-**[Amos 5:21](/bible/amos/5#v21)**  *[[2:30:23](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9023s)]*
+**[Amos 5:21](/bible/amos/5#v21)**  *[[2:31:02](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9062s)]*
 
 > <sup>[21](/bible/amos/5#v21)</sup> I hate, I despise your feast days, and I will not smell in your solemn assemblies.
 
@@ -547,7 +547,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - and I will not smell in your solemn assemblies: You know what that mean? He ain't there. God ain't there at all.
 
 
-**[Isaiah 65:11](/bible/isaiah/65#v11)**  *[[2:31:10](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9070s)]*
+**[Isaiah 65:11](/bible/isaiah/65#v11)**  *[[2:31:47](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9107s)]*
 
 > <sup>[11](/bible/isaiah/65#v11)</sup> But ye are they that forsake the Lord, that forget my holy mountain, that prepare a table for that troop, and that furnish the drink offering unto that number.
 
@@ -558,7 +558,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - and that furnish the drink offering unto that number: You put drinks on the table for them. You put out drinks and you put out food to honor that troop and celebrate what they done.
 
 
-**[Psalms 42:1-2](/bible/psalms/42#v1)**  *[[2:33:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9220s)]*
+**[Psalms 42:1-2](/bible/psalms/42#v1)**  *[[2:34:13](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9253s)]*
 
 > <sup>[1](/bible/psalms/42#v1)</sup> As the hart panteth after the water brooks, so panteth my soul after thee, O God.
 
@@ -571,7 +571,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - when shall I come and appear before God?: Ain't no negro at a Thanksgiving ready to meet their maker. David is like, I'm ready to meet my God. Ain't nobody there trying to meet their maker.
 
 
-**[Psalms 44:20-21](/bible/psalms/44#v20)**  *[[2:35:11](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9311s)]*
+**[Psalms 44:20-21](/bible/psalms/44#v20)**  *[[2:35:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9329s)]*
 
 > <sup>[20](/bible/psalms/44#v20)</sup> If we have forgotten the name of our God, or stretched out our hands to a strange god;
 
@@ -586,7 +586,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - for he knoweth the secrets of the heart: He know. It said he knoweth the secrets of the heart. God going to search it out.
 
 
-**[Psalms 44:19](/bible/psalms/44#v19)**  *[[2:36:04](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9364s)]*
+**[Psalms 44:19](/bible/psalms/44#v19)**  *[[2:36:27](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9387s)]*
 
 > <sup>[19](/bible/psalms/44#v19)</sup> Though thou hast sore broken us in the place of dragons, and covered us with the shadow of death.
 
@@ -595,7 +595,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - and covered us with the shadow of death: We live in THE SHADOW OF DEATH. God done searched out what we done, and he's seen us stick our hand out to another God. He said, "I got affliction for you."
 
 
-**[Psalms 42:4](/bible/psalms/42#v4)**  *[[2:36:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9412s)]*
+**[Psalms 42:4](/bible/psalms/42#v4)**  *[[2:37:20](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9440s)]*
 
 > <sup>[4](/bible/psalms/42#v4)</sup> When I remember these things, I pour out my soul in me: for I had gone with the multitude, I went with them to the house of God, with the voice of joy and praise, with a multitude that kept holyday.
 
@@ -606,7 +606,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - with a multitude that kept holyday: You're supposed to keep a holy day. WHERE'S THE PASSOVERS AT, CHRISTIANS? WHERE'S THE tabernacles at? No, you can only say that to the white man, who you obey, your oppressor.
 
 
-**[2 Kings 4:22-23](/bible/2-kings/4#v22)**  *[[2:38:23](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9503s)]*
+**[2 Kings 4:22-23](/bible/2-kings/4#v22)**  *[[2:39:22](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9562s)]*
 
 > <sup>[22](/bible/2-kings/4#v22)</sup> And she called unto her husband, and said, Send me, I pray thee, one of the young men, and one of the asses, that I may run to the man of God, and come again.
 
@@ -623,7 +623,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - And she said, It shall be well: Cuz men of God keep holy days. They don't keep holidays. ASK THEM WHAT holy day they done kept and see if they start naming off what is written in the Bible. If they don't, then you know they not a man of God.
 
 
-**[1 Corinthians 10:19-22](/bible/1-corinthians/10#v19)**  *[[2:39:59](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9599s)]*
+**[1 Corinthians 10:19-22](/bible/1-corinthians/10#v19)**  *[[2:40:53](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9653s)]*
 
 > <sup>[19](/bible/1-corinthians/10#v19)</sup> What say I then? that the idol is any thing, or that which is offered in sacrifice to idols is any thing?
 
@@ -652,7 +652,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - are we stronger than he?: Are we stronger than him? But black folk, you will tempt your God.
 
 
-**[Luke 22:14-18](/bible/luke/22#v14)**  *[[2:43:26](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9806s)]*
+**[Luke 22:14-18](/bible/luke/22#v14)**  *[[2:43:39](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9819s)]*
 
 > <sup>[14](/bible/luke/22#v14)</sup> And when the hour was come, he sat down, and the twelve apostles with him.
 
@@ -673,7 +673,7 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - I will not drink of the fruit of the vine, until the kingdom of God shall come: So that means Christ ain't at no Thanksgiving, partaking in none of your spiritual drink offerings to another God.
 
 
-**[Luke 22:28-30](/bible/luke/22#v28)**  *[[2:45:01](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9901s)]*
+**[Luke 22:28-30](/bible/luke/22#v28)**  *[[2:45:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=9917s)]*
 
 > <sup>[28](/bible/luke/22#v28)</sup> Ye are they which have continued with me in my temptations.
 
@@ -690,11 +690,11 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 - and sit on thrones judging the twelve tribes of Israel: Negroes ain't worried about doing that at all. The love of the world is what Negroes are worried about, instead of the table with Christ, sitting down with him, with Abraham, Isaac, and Jacob in the kingdom.
 
 
-*[[2:53:25](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10405s)]* That's because you partook in it. NOW, BIBLE SAY YOU GOT ALL YOUR EATING OUT THE WAY. Now it's time to starve.
+*[[2:53:37](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10417s)]* That's because you partook in it. NOW, BIBLE SAY YOU GOT ALL YOUR EATING OUT THE WAY. Now it's time to starve.
 
 <div class="reading">
 
-Reading from On-screen quote again: "The first step in liquidating a people is to erase its memory"  *[[2:53:25](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10405s)]*
+Reading from On-screen quote again: "The first step in liquidating a people is to erase its memory"  *[[2:54:08](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10448s)]*
 
 > The first step in liquidating the people is to erase its memory. Destroy its books, its culture, its history.
 
@@ -703,15 +703,15 @@ Reading from On-screen quote again: "The first step in liquidating a people is t
 </div>
 
 
-*[[2:54:14](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10454s)]* **In The News: A woman: "We're not from Africa. We are native. This is our land."** — One thing I know about Gad in the Bible, I ain't never seen none of them walk around with blonde hair. And now we are trying to replace our brothers.
+*[[2:54:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10473s)]* **In The News: A woman: "We're not from Africa. We are native. This is our land."** — One thing I know about Gad in the Bible, I ain't never seen none of them walk around with blonde hair. And now we are trying to replace our brothers.
 
-*[[2:55:09](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10509s)]* **In The News: A video: "I don't care what ethnicity you claim to be."** — You ain't nothing but another negro. We have been disconnected, cut off, and reinventing history.
+*[[2:55:41](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10541s)]* **In The News: A video: "I don't care what ethnicity you claim to be."** — You ain't nothing but another negro. We have been disconnected, cut off, and reinventing history.
 
 *[[2:56:05](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10565s)]* **In The News: A woman: "It is not a sin to celebrate Thanksgiving, Christmas, and Resurrection Sunday."** — So you can put aside the atrocities that happened to people in your family, because you was able to buy back the land from the people THAT TOOK IT.
 
 <div class="reading">
 
-Reading from On-screen post: Indian in your family  *[[2:56:05](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10565s)]*
+Reading from On-screen post: Indian in your family  *[[2:56:09](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10569s)]*
 
 > Y'all got Indian in your family and still celebrate Thanksgiving.
 
@@ -720,9 +720,9 @@ Reading from On-screen post: Indian in your family  *[[2:56:05](https://www.yout
 </div>
 
 
-*[[2:57:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10650s)]* **In The News: The same woman: "Those pilgrims might have had the advantage back then, but they don't today."** — Along with black people, we are delusional. They still control everything.
+*[[2:57:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10660s)]* **In The News: The same woman: "Those pilgrims might have had the advantage back then, but they don't today."** — Along with black people, we are delusional. They still control everything.
 
-**[Mark 7:6-9](/bible/mark/7#v6)**  *[[2:58:15](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10695s)]*
+**[Mark 7:6-9](/bible/mark/7#v6)**  *[[2:58:43](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10723s)]*
 
 > <sup>[6](/bible/mark/7#v6)</sup> He answered and said unto them, Well hath Esaias prophesied of you hypocrites, as it is written, This people honoureth me with their lips, but their heart is far from me.
 
@@ -745,15 +745,15 @@ Reading from On-screen post: Indian in your family  *[[2:56:05](https://www.yout
 - that ye may keep your own tradition: AND CHRIST WAS AGAINST your own traditions. You just a Pharisee of today's age, like a Pharisee of old. You afraid of Rome reborn today.
 
 
-*[[3:00:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10833s)]* **In The News: A pastor on prayer: "These jokers was face down with they butts up."** — The reason you say that stuff is cuz you got these two bit hustling lying pastors IN THE CHURCH SAYING THIS STUFF. THE Christian church is the antichrist.
+*[[3:00:41](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10841s)]* **In The News: A pastor on prayer: "These jokers was face down with they butts up."** — The reason you say that stuff is cuz you got these two bit hustling lying pastors IN THE CHURCH SAYING THIS STUFF. THE Christian church is the antichrist.
 
-*[[3:03:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=10997s)]* You said they celebrating it right now. You know what just popped in my head? Black folk is celebrating Thanksgiving right now with a Christmas tree already up in their house. They already READY FOR IT.
+*[[3:03:55](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11035s)]* You said they celebrating it right now. You know what just popped in my head? Black folk is celebrating Thanksgiving right now with a Christmas tree already up in their house. They already READY FOR IT.
 
-*[[3:04:03](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11043s)]* **In The News: A woman preacher: "How can you tell me women should not have authority in church when they were given authority over the earth?"** — Why did God tell Eve that he shall rule over thee? But in the Christian church, everybody on the same level.
+*[[3:04:14](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11054s)]* **In The News: A woman preacher: "How can you tell me women should not have authority in church when they were given authority over the earth?"** — Why did God tell Eve that he shall rule over thee? But in the Christian church, everybody on the same level.
 
-*[[3:04:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11092s)]* **In The News: Jamal Bryant: "You will outlive every lie told about you."** — I'M TELLING YOU, when you read in the Bible about prophets, they were not FORTUNE TELLERS. NOBODY KNOWS WHEN EACH PERSON is going to leave this earth.
+*[[3:05:58](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11158s)]* **In The News: Jamal Bryant: "You will outlive every lie told about you."** — I'M TELLING YOU, when you read in the Bible about prophets, they were not FORTUNE TELLERS. NOBODY KNOWS WHEN EACH PERSON is going to leave this earth.
 
-**[Psalms 68:20](/bible/psalms/68#v20)**  *[[3:06:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11198s)]*
+**[Psalms 68:20](/bible/psalms/68#v20)**  *[[3:07:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11258s)]*
 
 > <sup>[20](/bible/psalms/68#v20)</sup> He that is our God is the God of salvation; and unto God the Lord belong the issues from death.
 
@@ -762,7 +762,7 @@ Reading from On-screen post: Indian in your family  *[[2:56:05](https://www.yout
 - and unto God the Lord belong the issues from death: What belongs to God? The issues from death.
 
 
-**[Job 14:5](/bible/job/14#v5)**  *[[3:07:42](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11262s)]*
+**[Job 14:5](/bible/job/14#v5)**  *[[3:08:15](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11295s)]*
 
 > <sup>[5](/bible/job/14#v5)</sup> Seeing his days are determined, the number of his months are with thee, thou hast appointed his bounds that he cannot pass;
 
@@ -771,11 +771,11 @@ Reading from On-screen post: Indian in your family  *[[2:56:05](https://www.yout
 - thou hast appointed his bounds that he cannot pass: But Jamal Bryant will tell you that December 31st, you going to outlive all of these lies. How does he know? He don't know that.
 
 
-*[[3:08:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11318s)]* **In The News: Philip Anthony Mitchell: "Let us not go into Christmas day arguing about paganism and fighting with people on social media."** — The world has set apart, not God. The world made up Christmas.
+*[[3:09:23](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11363s)]* **In The News: Philip Anthony Mitchell: "Let us not go into Christmas day arguing about paganism and fighting with people on social media."** — The world has set apart, not God. The world made up Christmas.
 
-*[[3:10:27](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11427s)]* **In The News: Philip Anthony Mitchell: "If you're in the noncelebrate camp because you think it's pagan, then you don't celebrate."** — So idolatry of worshiping a man-made holiday is not sin. But to slander somebody worshiping that man-made holiday is a sin. Make that make sense.
+*[[3:10:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11429s)]* **In The News: Philip Anthony Mitchell: "If you're in the noncelebrate camp because you think it's pagan, then you don't celebrate."** — So idolatry of worshiping a man-made holiday is not sin. But to slander somebody worshiping that man-made holiday is a sin. Make that make sense.
 
-**[Psalms 19:7-8](/bible/psalms/19#v7)**  *[[3:11:22](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11482s)]*
+**[Psalms 19:7-8](/bible/psalms/19#v7)**  *[[3:11:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11512s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -788,9 +788,9 @@ Reading from On-screen post: Indian in your family  *[[2:56:05](https://www.yout
 - the commandment of the Lord is pure, enlightening the eyes: Now, that's why you can't tell a false prophet from a real one. Your eyes is closed. Spiritual eyes closed.
 
 
-*[[3:13:06](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11586s)]* **In The News: Philip Anthony Mitchell: "And if you're in the celebrate camp, please don't slander, which is a sin, your brothers and sisters who are in the don't celebrate camp, and just give each other..."** — There is no grace when we are willfully in the midst of sin, that you give somebody. You supposed to intervene.
+*[[3:13:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11610s)]* **In The News: Philip Anthony Mitchell: "And if you're in the celebrate camp, please don't slander, which is a sin, your brothers and sisters who are in the don't celebrate camp, and just give each other..."** — There is no grace when we are willfully in the midst of sin, that you give somebody. You supposed to intervene.
 
-**[Romans 6:1-2](/bible/romans/6#v1)**  *[[3:13:58](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11638s)]*
+**[Romans 6:1-2](/bible/romans/6#v1)**  *[[3:14:26](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11666s)]*
 
 > <sup>[1](/bible/romans/6#v1)</sup> What shall we say then? Shall we continue in sin, that grace may abound?
 
@@ -803,7 +803,7 @@ Reading from On-screen post: Indian in your family  *[[2:56:05](https://www.yout
 
 <div class="reading">
 
-Reading from On-screen articles: Saturnalia  *[[3:18:06](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11886s)]*
+Reading from On-screen articles: Saturnalia  *[[3:19:03](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11943s)]*
 
 > How Saturnalia led to Christmas. Today's western cultures derive many of their traditional celebrations of midwinter from Saturnalia.
 
@@ -822,7 +822,7 @@ Reading from On-screen articles: Saturnalia  *[[3:18:06](https://www.youtube.com
 
 <div class="reading">
 
-Reading from On-screen entry: Saturnalia in the Oxford dictionary of phrase and fable (as stated on air)  *[[3:19:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=11973s)]*
+Reading from On-screen entry: Saturnalia in the Oxford dictionary of phrase and fable (as stated on air)  *[[3:20:20](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12020s)]*
 
 > The unrestrained revelry of the original festival extended even to slaves.
 
@@ -850,7 +850,7 @@ Reading from On-screen list: History of Christmas  *[[3:20:30](https://www.youtu
 </div>
 
 
-*[[3:22:08](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12128s)]* Now remember, we talking about Negroes recreating a new history. Negroes should have never got ChatGPT and got a premium subscription. Now Negroes is making these AI stuff. Aboriginal American: look like a black Indian.
+*[[3:22:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12153s)]* Now remember, we talking about Negroes recreating a new history. Negroes should have never got ChatGPT and got a premium subscription. Now Negroes is making these AI stuff. Aboriginal American: look like a black Indian.
 
 *[[3:22:59](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12179s)]* **In The News: A woman with Black's Law Dictionary: "An Indian and a Native American are two different things by definition."** — This is the great war of ignorance we be talking about.
 
@@ -858,7 +858,7 @@ Reading from On-screen list: History of Christmas  *[[3:20:30](https://www.youtu
 
 <div class="reading">
 
-Reading from On-screen definition: aboriginal  *[[3:25:11](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12311s)]*
+Reading from On-screen definition: aboriginal  *[[3:25:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12317s)]*
 
 > Aboriginal: being the first or earliest known of its kind present in a region
 
@@ -873,7 +873,7 @@ Reading from On-screen definition: aboriginal  *[[3:25:11](https://www.youtube.c
 
 <div class="reading">
 
-Reading from On-screen text: the Bering Strait theory  *[[3:26:00](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12360s)]*
+Reading from On-screen text: the Bering Strait theory  *[[3:26:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12377s)]*
 
 > The Bering Strait theory or Bering land bridge theory claims that early humans migrated from Asia into North America across a now submerged land mass.
 
@@ -884,7 +884,7 @@ Reading from On-screen text: the Bering Strait theory  *[[3:26:00](https://www.y
 
 <div class="reading">
 
-Reading from On-screen articles: when did they cross the land bridge  *[[3:27:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12450s)]*
+Reading from On-screen articles: when did they cross the land bridge  *[[3:27:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12453s)]*
 
 > Clovis points were everywhere by 12,000 years ago.
 
@@ -901,7 +901,7 @@ Reading from On-screen articles: when did they cross the land bridge  *[[3:27:30
 </div>
 
 
-**[2 Esdras 13:40-41](/bible/2-esdras/13#v40)**  *[[3:29:13](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12553s)]*
+**[2 Esdras 13:40-41](/bible/2-esdras/13#v40)**  *[[3:29:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12578s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 
@@ -918,23 +918,23 @@ Reading from On-screen articles: when did they cross the land bridge  *[[3:27:30
 - and go forth into a further country, where never mankind dwelt: It's called the United States, y'all, today. And what did Gad do? Gad stopped in the United States. He chose the best places for himself.
 
 
-*[[3:30:00](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12600s)]* Now, why does Gad look different than us? That's why we look different than our brothers, the Native Americans and the Latinos, because we got different mothers. All the same father, different mothers.
+*[[3:30:42](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12642s)]* Now, why does Gad look different than us? That's why we look different than our brothers, the Native Americans and the Latinos, because we got different mothers. All the same father, different mothers.
 
-**[Genesis 35:26](/bible/genesis/35#v26)**  *[[3:30:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12652s)]*
+**[Genesis 35:26](/bible/genesis/35#v26)**  *[[3:31:39](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12699s)]*
 
 > <sup>[26](/bible/genesis/35#v26)</sup> And the sons of Zilpah, Leah’s handmaid; Gad, and Asher: these are the sons of Jacob, which were born to him in Padan–aram.
 
 - And the sons of Zilpah, Leah’s handmaid; Gad, and Asher: these are the sons of Jacob: So, they had a different mother, but we got the same father. They come out looking a little different than us.
 
 
-**[Genesis 35:23](/bible/genesis/35#v23)**  *[[3:31:46](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12706s)]*
+**[Genesis 35:23](/bible/genesis/35#v23)**  *[[3:32:00](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12720s)]*
 
 > <sup>[23](/bible/genesis/35#v23)</sup> The sons of Leah; Reuben, Jacob’s firstborn, and Simeon, and Levi, and Judah, and Issachar, and Zebulun:
 
 - The sons of Leah; Reuben, Jacob’s firstborn, and Simeon, and Levi, and Judah: We had a different mother, same father. Now you got different mothers and have the same daddy, BUT Y'ALL LOOK DIFFERENT. How come we can't apply that to the Native Americans and us being brothers?
 
 
-**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:32:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12750s)]*
+**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:32:37](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12757s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -943,7 +943,7 @@ Reading from On-screen articles: when did they cross the land bridge  *[[3:27:30
 
 <div class="reading">
 
-Reading from On-screen: Hosea 7:8 in other translations  *[[3:32:30](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12750s)]*
+Reading from On-screen: Hosea 7:8 in other translations  *[[3:32:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12772s)]*
 
 > NIV, New International Version. Ephraim mixes with the nations.
 
@@ -958,7 +958,7 @@ Reading from On-screen: Hosea 7:8 in other translations  *[[3:32:30](https://www
 
 <div class="reading">
 
-Reading from On-screen article: Hispanic family facts  *[[3:33:24](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12804s)]*
+Reading from On-screen article: Hispanic family facts  *[[3:33:50](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12830s)]*
 
 > More than one in four Hispanic newlyweds marry someone of another race.
 
@@ -973,7 +973,7 @@ Reading from On-screen article: Hispanic family facts  *[[3:33:24](https://www.y
 
 <div class="reading">
 
-Reading from On-screen article: American Indian intermarriage  *[[3:34:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12857s)]*
+Reading from On-screen article: American Indian intermarriage  *[[3:35:04](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12904s)]*
 
 > In the United States, American Indian and Alaskan native people have the highest interracial marriage rate among single race groups, with more than half marrying outside their race.
 
@@ -986,14 +986,14 @@ Reading from On-screen article: American Indian intermarriage  *[[3:34:17](https
 </div>
 
 
-**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:36:05](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12965s)]*
+**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:36:21](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=12981s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
 - Ephraim, he hath mixed himself among the people: He mixed himself among the people in ancient times, even to THIS DAY. SO THAT'S WHY YOUR BROTHER LOOKS different than you. That still don't mean that the seed of Israel is gone in him from mixing itself.
 
 
-**[Jeremiah 31:35-36](/bible/jeremiah/31#v35)**  *[[3:36:58](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13018s)]*
+**[Jeremiah 31:35-36](/bible/jeremiah/31#v35)**  *[[3:37:13](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13033s)]*
 
 > <sup>[35](/bible/jeremiah/31#v35)</sup> Thus saith the Lord, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The Lord of hosts is his name:
 
@@ -1006,23 +1006,23 @@ Reading from On-screen article: American Indian intermarriage  *[[3:34:17](https
 - then the seed of Israel also shall cease from being a nation before me for ever: It said the seed of Israel would cease. Them still your brothers. God say the seed is still in them.
 
 
-*[[3:39:19](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13159s)]* Excellent scripture right there. So, you know, black folk, stop trying to be all scientific until you learn the basics, Negro. Learn where these holidays that you celebrate come from.
+*[[3:39:42](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13182s)]* Excellent scripture right there. So, you know, black folk, stop trying to be all scientific until you learn the basics, Negro. Learn where these holidays that you celebrate come from.
 
-*[[3:40:04](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13204s)]* **In The News: A man: "Y'all lied and gave us a false identity."** — He said we were the plantation owners. That's a real image of black people in the field.
+*[[3:40:31](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13231s)]* **In The News: A man: "Y'all lied and gave us a false identity."** — He said we were the plantation owners. That's a real image of black people in the field.
 
-*[[3:41:22](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13282s)]* **In The News: The same man: "In 1705, they made it illegal for us to own YT servants."** — Oh God, he made it illegal for us to own white servants. We bugged out ignorance.
+*[[3:41:57](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13317s)]* **In The News: The same man: "In 1705, they made it illegal for us to own YT servants."** — Oh God, he made it illegal for us to own white servants. We bugged out ignorance.
 
-*[[3:41:59](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13319s)]* **In The News: A man: "I just put a video out showing y'all the old map 1700s North America, but I showed you the Red Sea."** — He said a 1700s map of America and I showed you the Red Sea. We bugged out, y'all.
+*[[3:42:19](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13339s)]* **In The News: A man: "I just put a video out showing y'all the old map 1700s North America, but I showed you the Red Sea."** — He said a 1700s map of America and I showed you the Red Sea. We bugged out, y'all.
 
-*[[3:46:14](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13574s)]* **In The News: A pastor: "The Bible is not about the transatlantic slave trade."** — HOW DOES HE KNOW THAT? The negro said GPT it.
+*[[3:46:49](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13609s)]* **In The News: A pastor: "The Bible is not about the transatlantic slave trade."** — HOW DOES HE KNOW THAT? The negro said GPT it.
 
-*[[3:48:08](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13688s)]* **In The News: The pastor: "Ask ChatGPT to answer you, yes or no."** — That's what now our understanding is relying, a spiritual book, is now relying on a computer generated program to tell us who we are in God.
+*[[3:48:13](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13693s)]* **In The News: The pastor: "Ask ChatGPT to answer you, yes or no."** — That's what now our understanding is relying, a spiritual book, is now relying on a computer generated program to tell us who we are in God.
 
 *[[3:49:55](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13795s)]* **In The News: A man before a white host: "It just does not make sense logistically to take people from all the way from over there to bring them here."** — That means that it actually happened then, Negro. They got the proof that it happened.
 
 <div class="reading">
 
-Reading from On-screen image: the stowage of the British slave ship Brooks  *[[3:51:53](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13913s)]*
+Reading from On-screen image: the stowage of the British slave ship Brooks  *[[3:52:13](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=13933s)]*
 
 > The stowage of the British slave ship Brooks under the regulated slave trade.
 
@@ -1035,23 +1035,23 @@ Reading from On-screen image: the stowage of the British slave ship Brooks  *[[3
 </div>
 
 
-*[[3:54:21](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14061s)]* They got detailed records of putting negroes on ships over in Africa and bringing them to America on the ships. This book here is called the Atlas of the Transatlantic Slave Trade.
+*[[3:54:49](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14089s)]* They got detailed records of putting negroes on ships over in Africa and bringing them to America on the ships. This book here is called the Atlas of the Transatlantic Slave Trade.
 
-*[[3:55:59](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14159s)]* **In The News: A woman: "I see no Africa playing no parts in none of this."** — This is why negroes are deceitful. You're just causing more confusion.
+*[[3:57:06](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14226s)]* **In The News: A woman: "I see no Africa playing no parts in none of this."** — This is why negroes are deceitful. You're just causing more confusion.
 
-*[[3:58:06](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14286s)]* This is called Slave Voyages. This is them tracking all the ships that came from there. They know exactly when they left, where they went to.
+*[[3:58:24](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14304s)]* This is called Slave Voyages. This is them tracking all the ships that came from there. They know exactly when they left, where they went to.
 
 *[[4:03:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14620s)]* **In The News: A video on "FBA pretendians": "The black American still lives in the 13 colonies where slavery existed."** — Why is all the ones that say we the Native American, how come all of you are where the ships landed? You're only in the places where the ships landed.
 
-*[[4:05:05](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14705s)]* This is what's big on the Great War of ignorance. You got people all on the internet TALKING ABOUT THEY RECLASSIFIED US. THEY TURNED US INTO BLACK PEOPLE WHEN WE WAS THE NATIVE AMERICANS.
+*[[4:05:32](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14732s)]* This is what's big on the Great War of ignorance. You got people all on the internet TALKING ABOUT THEY RECLASSIFIED US. THEY TURNED US INTO BLACK PEOPLE WHEN WE WAS THE NATIVE AMERICANS.
 
-*[[4:05:52](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14752s)]* **In The News: A video: "Plantations once covered the American South."** — All of the 43,000 PLANTATIONS IN THE SAME EXACT PLACE WHERE NEGROES claim that they the Native Americans. YOU KNOW WHY YOU WERE RECLASSIFIED? IS BECAUSE your daddy is a negro.
+*[[4:06:08](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14768s)]* **In The News: A video: "Plantations once covered the American South."** — All of the 43,000 PLANTATIONS IN THE SAME EXACT PLACE WHERE NEGROES claim that they the Native Americans. YOU KNOW WHY YOU WERE RECLASSIFIED? IS BECAUSE your daddy is a negro.
 
-*[[4:06:45](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14805s)]* **In The News: The same video: "In May 2025, the largest surviving antebellum plantation mansion in the south burned down."** — What do you think, when Judah and Gad got together and were slaves on the plantation, what you think we was doing?
+*[[4:07:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14837s)]* **In The News: The same video: "In May 2025, the largest surviving antebellum plantation mansion in the south burned down."** — What do you think, when Judah and Gad got together and were slaves on the plantation, what you think we was doing?
 
 <div class="reading">
 
-Reading from On-screen text: the one drop rule  *[[4:07:45](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14865s)]*
+Reading from On-screen text: the one drop rule  *[[4:08:11](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14891s)]*
 
 > North Carolina vital records begin using the one drop rule.
 
@@ -1072,21 +1072,21 @@ Reading from On-screen text: the one drop rule  *[[4:07:45](https://www.youtube.
 </div>
 
 
-*[[4:08:46](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14926s)]* Here is Native Mississippians. Don't none of them look like no on a plantation. They are dressed in Native American garb for the time. Them ain't no negroes on plantations. They from Mississippi.
+*[[4:08:48](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14928s)]* Here is Native Mississippians. Don't none of them look like no on a plantation. They are dressed in Native American garb for the time. Them ain't no negroes on plantations. They from Mississippi.
 
-*[[4:09:44](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14984s)]* **Black Indians, by William Loren Katz** — It's a whole book, bro. Black Indians. THE BOOK TELL YOU, THIS BLACK MAN WHO WROTE THE BOOK, WILLIAM Loren Katz, tell you how black people became native.
+*[[4:09:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=14980s)]* **Black Indians, by William Loren Katz** — It's a whole book, bro. Black Indians. THE BOOK TELL YOU, THIS BLACK MAN WHO WROTE THE BOOK, WILLIAM Loren Katz, tell you how black people became native.
 
-*[[4:11:19](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15079s)]* **In The News: A woman from Philadelphia: "Why did so many black girls feel like they needed a bloodline to justify the beauty they already had?"** — Why do we used to say I got Indian in my family? It's because it's a form of self-hatred.
+*[[4:13:29](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15209s)]* **In The News: A woman from Philadelphia: "Why did so many black girls feel like they needed a bloodline to justify the beauty they already had?"** — Why do we used to say I got Indian in my family? It's because it's a form of self-hatred.
 
 *[[4:13:45](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15225s)]* **In The News: Videos on black women's natural hair: "This is what society has confined us to, which is a wig."** — We was taught to hate that look as a people. This is what ignorance do. It keeps on compiling and get worse and worse and worse over generations.
 
-*[[4:16:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15393s)]* **In The News: A speech: "Who taught you to hate the texture of your hair? Who taught you to hate the color of your skin?"** — You got to love the hair that God gave us as southern kingdom, because it's the hair he got, man. Find out who we are according to the Bible and take pride in that.
+*[[4:17:08](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15428s)]* **In The News: A speech: "Who taught you to hate the texture of your hair? Who taught you to hate the color of your skin?"** — You got to love the hair that God gave us as southern kingdom, because it's the hair he got, man. Find out who we are according to the Bible and take pride in that.
 
-*[[4:18:10](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15490s)]* **In The News: A video: "So you see these are dark skinned brothers and sisters."** — Some of us are Gad by default, because we got Gadite grandfathers that were already here, and our southern kingdom mothers or whatever slept with them at the plantation, and then that lineage stayed the same, and you will be Gad. That's not all of us in America.
+*[[4:18:25](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15505s)]* **In The News: A video: "So you see these are dark skinned brothers and sisters."** — Some of us are Gad by default, because we got Gadite grandfathers that were already here, and our southern kingdom mothers or whatever slept with them at the plantation, and then that lineage stayed the same, and you will be Gad. That's not all of us in America.
 
 <div class="reading">
 
-Reading from *Africans and Native Americans: The Language of Race and the Evolution of Red-Black Peoples*  *[[4:19:03](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15543s)]*
+Reading from *Africans and Native Americans: The Language of Race and the Evolution of Red-Black Peoples*  *[[4:19:59](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15599s)]*
 
 > This change may not have affected dark people of solely African and American descent, especially if the African ancestry dominated.
 
@@ -1103,11 +1103,11 @@ Reading from *Africans and Native Americans: The Language of Race and the Evolut
 </div>
 
 
-*[[4:21:35](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15695s)]* **In The News: A video on the Trail of Tears: "All told, some 60,000 Native Americans and black slaves that lived among the tribes were forced to relocate out of the American southeast."** — You can't replace them, cuz when they got here and saw the people that was here before you, they didn't look like Negroes off a boat. Stop trying to replace your brothers, the tribe of Gad.
+*[[4:21:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15693s)]* **In The News: A video on the Trail of Tears: "All told, some 60,000 Native Americans and black slaves that lived among the tribes were forced to relocate out of the American southeast."** — You can't replace them, cuz when they got here and saw the people that was here before you, they didn't look like Negroes off a boat. Stop trying to replace your brothers, the tribe of Gad.
 
 <div class="reading">
 
-Reading from On-screen text: Black native identity and futurity  *[[4:24:11](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15851s)]*
+Reading from On-screen text: Black native identity and futurity  *[[4:24:39](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15879s)]*
 
 > This identity often includes freedmen, the freedmen and women who were once enslaved by citizens of the five tribes: Cherokee, Chickasaw, Creek, Seminole, and Choctaw.
 
@@ -1118,7 +1118,7 @@ Reading from On-screen text: Black native identity and futurity  *[[4:24:11](htt
 
 <div class="reading">
 
-Reading from On-screen text: the Freedmen  *[[4:25:03](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15903s)]*
+Reading from On-screen text: the Freedmen  *[[4:25:40](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15940s)]*
 
 > Freedmen are formerly enslaved black people and their descendants who lived among the five tribes, Cherokee, Chickasaw, Choctaw, Muscogee Creek, and Seminole Nations, prior to and during the US Civil War. Many were forcibly removed to Indian territory, present day Oklahoma, alongside tribal citizens along the Trail of Tears in the 1830s and 1840s.
 
@@ -1129,7 +1129,7 @@ Reading from On-screen text: the Freedmen  *[[4:25:03](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from On-screen page: Oklahoma Historical Society, Freedmen history  *[[4:25:48](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15948s)]*
+Reading from On-screen page: Oklahoma Historical Society, Freedmen history  *[[4:26:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=15993s)]*
 
 > After the civil war, new treaties between the US government and the Cherokee, Chickasaw, Choctaw, and Muscogee Creek and Seminole abolished slavery among the tribes and outlined citizenship rights available to the freedmen and their descendants.
 
@@ -1138,15 +1138,15 @@ Reading from On-screen page: Oklahoma Historical Society, Freedmen history  *[[4
 </div>
 
 
-*[[4:26:42](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16002s)]* So these were the enslaved people among Gad, and some of them had kids with them, and they look like this. That ain't everybody, y'all. This is where you could tell they searching for identity.
+*[[4:27:11](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16031s)]* So these were the enslaved people among Gad, and some of them had kids with them, and they look like this. That ain't everybody, y'all. This is where you could tell they searching for identity.
 
-*[[4:27:38](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16058s)]* These are images of OHS collections. These are black people, southern kingdom, that was enslaved, that lived amongst Gad in the southeast, and came west in the Trail of Tears with him.
+*[[4:28:17](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16097s)]* These are images of OHS collections. These are black people, southern kingdom, that was enslaved, that lived amongst Gad in the southeast, and came west in the Trail of Tears with him.
 
-*[[4:29:21](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16161s)]* We got to go through this history, because it's a great war of ignorance of Negroes, is just say I got Indian in my family, and you really don't know how it happened that you got Indian in your family.
+*[[4:30:12](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16212s)]* We got to go through this history, because it's a great war of ignorance of Negroes, is just say I got Indian in my family, and you really don't know how it happened that you got Indian in your family.
 
 <div class="reading">
 
-Reading from On-screen text: tribal citizenship and freedom  *[[4:31:03](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16263s)]*
+Reading from On-screen text: tribal citizenship and freedom  *[[4:31:11](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16271s)]*
 
 > In 2021, the Cherokee Nation Supreme Court affirmed that descendants of Cherokee freedmen have inherent citizenship rights under the 1866 treaty.
 
@@ -1165,14 +1165,14 @@ Reading from On-screen text: tribal citizenship and freedom  *[[4:31:03](https:/
 
 *[[4:32:48](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16368s)]* This is Oklahoma Historical Society: African Americans. They clearly notice a difference between Native Americans and African Americans. You can see it, that we was amongst them on the Trail of Tears.
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[4:33:39](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16419s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[4:33:44](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16424s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
 - The children of Israel and the children of Judah were oppressed together: We were oppressed together. What did Israelites do when they was oppressed together? Make babies. So some of us ARE GAD OUT OF THAT.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[4:34:28](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16468s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[4:34:39](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16479s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -1181,7 +1181,7 @@ Reading from On-screen text: tribal citizenship and freedom  *[[4:31:03](https:/
 - which shall feed you with knowledge and understanding: That's why we here, to clear up the confusion. They are our brothers from the tribe of Gad. But Judah came to America on the ships.
 
 
-**[Genesis 49:8-9](/bible/genesis/49#v8)**  *[[4:36:00](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16560s)]*
+**[Genesis 49:8-9](/bible/genesis/49#v8)**  *[[4:36:16](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16576s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 
@@ -1207,7 +1207,7 @@ Reading from On-screen text: tribal citizenship and freedom  *[[4:31:03](https:/
 
 ## In Closing
 
-*[[4:38:33](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16713s)]* Stop doing that. Stop trying to replace your brothers as the Gadites of the Bible, the Native Americans. We from the tribe of Judah, they from the tribe of Gad. And some of us are dark-skinned Gadites. Yep. But now we know the history of how it happened. It wasn't that we replaced them and we ALWAYS BEEN HERE. STOP IT WITH THE GREAT WAR of ignorance, MAN. SO THAT'S BEEN MY TIME HERE FOR ESCAPING THE SIN. ALL PRAISE TO THE MOST HIGH, MAN. WITH THAT, WE GOING TO SAY SHALOM. ALL PRAISES TO THE MOST HIGH. 12 TRIBES. 12 TRIBES. 12 TRIBES.
+*[[4:38:46](https://www.youtube.com/watch?v=WCAQPC2Fq4Q&t=16726s)]* Stop doing that. Stop trying to replace your brothers as the Gadites of the Bible, the Native Americans. We from the tribe of Judah, they from the tribe of Gad. And some of us are dark-skinned Gadites. Yep. But now we know the history of how it happened. It wasn't that we replaced them and we ALWAYS BEEN HERE. STOP IT WITH THE GREAT WAR of ignorance, MAN. SO THAT'S BEEN MY TIME HERE FOR ESCAPING THE SIN. ALL PRAISE TO THE MOST HIGH, MAN. WITH THAT, WE GOING TO SAY SHALOM. ALL PRAISES TO THE MOST HIGH. 12 TRIBES. 12 TRIBES. 12 TRIBES.
 
 ---
 

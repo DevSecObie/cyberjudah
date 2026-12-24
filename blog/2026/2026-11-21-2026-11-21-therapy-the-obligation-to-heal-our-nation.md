@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "endurance", "health", "mental-health", "mercy"]
 
 ## Introduction
 
-*[[4:55](https://www.youtube.com/watch?v=qApLhKNF0ps&t=295s)]* All praises to the most high. Shalom Israel. Most high Christ blessed. How y'all brothers doing this Sabbath? How your sisters doing this Sabbath? All praise to the most high. We in Gastonia, North Carolina, bright and early this morning. All praise to the most high. So, listen. Today we're going to go over a lesson this morning called therapy. The obligation to heal our nation. Therapy. The obligation to heal our nation. Because we are, the Bible says, "Freely have you received, freely give." Meaning the Lord gave us this understanding. He woke us up to the truth of who we are. And he gave us the wisdom through these scriptures to heal ourselves, overcome our challenges, our trials, our tribulations, come back from our traumas, and the traumatic things we've been through. Now, we got to take that wisdom and understand and we got to take it to our people. So, we going to talk about therapy today. Real therapy. God therapy. You understand? God's therapy today.
+*[[5:10](https://www.youtube.com/watch?v=qApLhKNF0ps&t=310s)]* All praises to the most high. Shalom Israel. Most high Christ blessed. How y'all brothers doing this Sabbath? How your sisters doing this Sabbath? All praise to the most high. We in Gastonia, North Carolina, bright and early this morning. All praise to the most high. So, listen. Today we're going to go over a lesson this morning called therapy. The obligation to heal our nation. Therapy. The obligation to heal our nation. Because we are, the Bible says, "Freely have you received, freely give." Meaning the Lord gave us this understanding. He woke us up to the truth of who we are. And he gave us the wisdom through these scriptures to heal ourselves, overcome our challenges, our trials, our tribulations, come back from our traumas, and the traumatic things we've been through. Now, we got to take that wisdom and understand and we got to take it to our people. So, we going to talk about therapy today. Real therapy. God therapy. You understand? God's therapy today.
 
 ## Scriptures Opened
 
-*[[6:24](https://www.youtube.com/watch?v=qApLhKNF0ps&t=384s)]* **In The News: The class thumbnail video: "This is a perfect introduction. Welcome to hell, Alice."** — Yeah, I tell you every time when I watch the AI openings and so forth, that's a testament that order and unity is where it's at. Without unity, none of this would exist. We'd be sitting in the grass somewhere with no clothes on. Okay, that's how bad it can get when we're not organized. So, we have to constantly fight for that.
+*[[6:31](https://www.youtube.com/watch?v=qApLhKNF0ps&t=391s)]* **In The News: The class thumbnail video: "This is a perfect introduction. Welcome to hell, Alice."** — Yeah, I tell you every time when I watch the AI openings and so forth, that's a testament that order and unity is where it's at. Without unity, none of this would exist. We'd be sitting in the grass somewhere with no clothes on. Okay, that's how bad it can get when we're not organized. So, we have to constantly fight for that.
 
 <div class="reading">
 
-Reading from On-screen definition: therapy · read by Officer John  *[[10:44](https://www.youtube.com/watch?v=qApLhKNF0ps&t=644s)]*
+Reading from On-screen definition: therapy · read by Officer John  *[[10:59](https://www.youtube.com/watch?v=qApLhKNF0ps&t=659s)]*
 
 > The word therapy comes from the modern Latin therapia derived from the ancient Greek therape which means curing.
 
@@ -53,7 +53,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Matthew 9:10-13](/bible/matthew/9#v10)**  *[[11:28](https://www.youtube.com/watch?v=qApLhKNF0ps&t=688s)]*
+**[Matthew 9:10-13](/bible/matthew/9#v10)**  *[[12:06](https://www.youtube.com/watch?v=qApLhKNF0ps&t=726s)]*
 
 > <sup>[10](/bible/matthew/9#v10)</sup> And it came to pass, as Jesus sat at meat in the house, behold, many publicans and sinners came and sat down with him and his disciples.
 >
@@ -76,7 +76,7 @@ Strong's Greek dictionary
 - I am not come to call the righteous: You understand? Brother been molested when he was young. You ever seen Antwone Fisher? You think he want to hear about the damn Trinity? God gave us the tools and the wisdom and the understanding to identify the issues in our community and give the word of God to solve it. Like Bishop Nathanyel said, the Bible has the solutions to all our people problems.
 
 
-**[Isaiah 1:3-6](/bible/isaiah/1#v3)**  *[[14:50](https://www.youtube.com/watch?v=qApLhKNF0ps&t=890s)]*
+**[Isaiah 1:3-6](/bible/isaiah/1#v3)**  *[[15:05](https://www.youtube.com/watch?v=qApLhKNF0ps&t=905s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -111,7 +111,7 @@ Strong's Greek dictionary
 - From the sole of the foot even unto the head there is no soundness in it; but wounds, and bruises, and putrifying sores: That's physically and spiritually and mentally.
 
 
-*[[19:26](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1166s)]* A bruised mind is the definition of trauma. Trauma is a wound. That's what it is. Greek for wound. So when a person goes through a traumatic experience, there's a wound left behind. And the Most High is saying wounds and bruises and putrifying sores.
+*[[19:44](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1184s)]* A bruised mind is the definition of trauma. Trauma is a wound. That's what it is. Greek for wound. So when a person goes through a traumatic experience, there's a wound left behind. And the Most High is saying wounds and bruises and putrifying sores.
 
 <div class="reading">
 
@@ -122,16 +122,16 @@ Strong's Greek dictionary
 </div>
 
 
-*[[20:07](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1207s)]* So our people haven't gotten the true healing. That's what it's telling you. Our people have not received true therapy. True healing. There's a place for people that do counseling, that do therapy. We're not here to bash therapists, counselors, because there's a need for that. But what we're trying to show you is the true healing come from this word and applying God's laws to your life. We going to get into some stuff today.
+*[[20:08](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1208s)]* So our people haven't gotten the true healing. That's what it's telling you. Our people have not received true therapy. True healing. There's a place for people that do counseling, that do therapy. We're not here to bash therapists, counselors, because there's a need for that. But what we're trying to show you is the true healing come from this word and applying God's laws to your life. We going to get into some stuff today.
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[20:07](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1207s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[20:50](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1250s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
 - The Lord shall smite thee with madness, and blindness, and astonishment of heart: The Lord said he going to smite us with madness and blindness and astonishment of heart. What is that madness? Mental disorders, evil thoughts. Sometime we see our people on the street and they talking to themselves. And guess what? Hallucinations don't just come from drugs, y'all. Some of our people bugged out from trauma and from things they've been through. I'm gonna show you that today.
 
 
-**[Deuteronomy 28:32-34](/bible/deuteronomy/28#v32)**  *[[21:22](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1282s)]*
+**[Deuteronomy 28:32-34](/bible/deuteronomy/28#v32)**  *[[21:33](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1293s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -154,7 +154,7 @@ Strong's Greek dictionary
 - So that thou shalt be mad: That stuff work for people in a sense that you start identifying certain flaws in your life and things of that nature. When we talk about that self-examination as well. But that stuff is not the true therapy that we need. I'm going to show you what the true therapy is today.
 
 
-**[Jeremiah 6:13-14](/bible/jeremiah/6#v13)**  *[[24:47](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1487s)]*
+**[Jeremiah 6:13-14](/bible/jeremiah/6#v13)**  *[[25:37](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1537s)]*
 
 > <sup>[13](/bible/jeremiah/6#v13)</sup> For from the least of them even unto the greatest of them every one is given to covetousness; and from the prophet even unto the priest every one dealeth falsely.
 
@@ -165,7 +165,7 @@ Strong's Greek dictionary
 - Saying, Peace, peace; when there is no peace: They telling you get at peace. Take acupuncture, meditate, do yoga. And you're like, "All right, I did all that. But these still trying to rob me next door." So how is me laying on your couch and you telling me to forgive my mom and forgive my daddy, which is proper, I should, but I still got to go right back to the oppressive system that you laid out for me. So therefore, I'm not getting the true therapy.
 
 
-**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[26:42](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1602s)]*
+**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[27:21](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1641s)]*
 
 > <sup>[12](/bible/proverbs/13#v12)</sup> Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.
 
@@ -184,11 +184,11 @@ Strong's Greek dictionary
 
 *[[32:11](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1931s)]* **In The News: Dr. Tracey Marks, a psychiatrist, in the clip: "Psychologically, trauma occurs when an event or a series of events profoundly impacts a person's sense of safety, identity, and world view."** — So, what I want y'all to see is that sometimes you have a certain event, and it's just that one event. Complex trauma is prolonged and continuous events. If you've been abused once, twice, three, four, and then now it become every weekend when your little cousin come over or your cousin come over, he molest you. You understand? What I'm showing you is that over time those stressors, we think trauma is just mental. It ain't just mental. It becomes psychological and physiological, meaning it affect your body. Muscles tense up, body aches, heart rush, cortisol levels spike. It's because you're reacting to those events or the cues that those events may happen again.
 
-*[[32:11](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1931s)]* Let's play that first video. So, the mind must breathe. That's the point. The mind must breathe.
+*[[32:16](https://www.youtube.com/watch?v=qApLhKNF0ps&t=1936s)]* Let's play that first video. So, the mind must breathe. That's the point. The mind must breathe.
 
 *[[35:19](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2119s)]* **In The News: Dr. Tracey Marks, in the clip: "It's important to note that trauma is subjective. What's traumatic for one person may not be for another depending on factors like personal history, support systems, and neurobiological resilience."** — Pause it. I want to stop right there. The reason she said it's subjective: there may be something that I've been through in my life that I look at as not being a big deal and I just got over it. I move past it. But to you, it lingers. It weighs heavier on your spirit. That's why the Lord brought us all together. So all of the things we've been through, our experiences, our collective injury, we can come together and we can help. All of our experiences are for one another to help one another.
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[36:02](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2162s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[36:18](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2178s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -203,11 +203,11 @@ Strong's Greek dictionary
 - Make a way to escape: We talked about the congregation, unity, applying the commandments. These things help heal us.
 
 
-*[[40:15](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2415s)]* Drop the video. Sometimes I be scared to play these videos too long. I be sure they going to take the class down. I get anxiety. They get mad at us because we playing their stuff. So anyway, drop Tracey Marks. Although I like them.
+*[[40:32](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2432s)]* Drop the video. Sometimes I be scared to play these videos too long. I be sure they going to take the class down. I get anxiety. They get mad at us because we playing their stuff. So anyway, drop Tracey Marks. Although I like them.
 
 <div class="reading">
 
-Reading from On-screen text: the physical effects of trauma · read by Officer John  *[[40:56](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2456s)]*
+Reading from On-screen text: the physical effects of trauma · read by Officer John  *[[41:01](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2461s)]*
 
 > Trauma triggers a survival cascade in the nervous system and stress hormones that can cause both immediate physical reactions and long-term health effects.
 
@@ -240,14 +240,14 @@ Reading from On-screen text: the physical effects of trauma · read by Officer J
 </div>
 
 
-**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[44:39](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2679s)]*
+**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[45:05](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2705s)]*
 
 > <sup>[6](/bible/proverbs/22#v6)</sup> Train up a child in the way he should go: and when he is old, he will not depart from it.
 
 - Train up a child in the way he should go: and when he is old, he will not depart from it: So you train up a child with these scriptures. You give them the proper example. And then you have to give them a voice. Your children have to have a voice. They got to be able to come to their father and say what they need to say. And then you can correct it. If it's wrong, then you can correct it. That's what a father does, right?
 
 
-**[Proverbs 19:18](/bible/proverbs/19#v18)**  *[[45:16](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2716s)]*
+**[Proverbs 19:18](/bible/proverbs/19#v18)**  *[[45:44](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2744s)]*
 
 > <sup>[18](/bible/proverbs/19#v18)</sup> Chasten thy son while there is hope, and let not thy soul spare for his crying.
 
@@ -267,7 +267,7 @@ Reading from On-screen text: system shifts · read by Officer John  *[[46:32](ht
 </div>
 
 
-**[Proverbs 17:22](/bible/proverbs/17#v22)**  *[[47:24](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2844s)]*
+**[Proverbs 17:22](/bible/proverbs/17#v22)**  *[[47:41](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2861s)]*
 
 > <sup>[22](/bible/proverbs/17#v22)</sup> A merry heart doeth good like a medicine: but a broken spirit drieth the bones.
 
@@ -278,7 +278,7 @@ Reading from On-screen text: system shifts · read by Officer John  *[[46:32](ht
 
 <div class="reading">
 
-Reading from On-screen text: ongoing physical and long-term effects · read by Officer John  *[[48:06](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2886s)]*
+Reading from On-screen text: ongoing physical and long-term effects · read by Officer John  *[[48:39](https://www.youtube.com/watch?v=qApLhKNF0ps&t=2919s)]*
 
 > Pain and muscle tension.
 >
@@ -299,7 +299,7 @@ Reading from On-screen text: ongoing physical and long-term effects · read by O
 </div>
 
 
-**[Psalms 32:3-5](/bible/psalms/32#v3)**  *[[50:25](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3025s)]*
+**[Psalms 32:3-5](/bible/psalms/32#v3)**  *[[50:51](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3051s)]*
 
 > <sup>[3](/bible/psalms/32#v3)</sup> When I kept silence, my bones waxed old through my roaring all the day long.
 
@@ -316,9 +316,9 @@ Reading from On-screen text: ongoing physical and long-term effects · read by O
 
 *[[52:29](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3149s)]* **In The News: A man in the clip, "Trauma from my mother": "When I was 7 years old, my mother took my life. She cracked me over my head and I died. And then when I regained consciousness, blood was everywhere. ... She continued to abuse me all throughout my life until I was 15 when she kicked me out."** — Oh, oh, oh. We can't just run past that. He was 7 years old. He said his mother cracked him over the head and he died and came back. When he came to it was blood everywhere and she abused him from the time. Now, what makes a mother so disassociated? What kind of traumatic things has she been through that caused her to have so much hatred for the boy? And you know how many boys go through this? Because a lot of us don't open up about mama trauma. A lot of black men got the brunt of their father's mistakes.
 
-*[[55:08](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3308s)]* These women become hardened towards their sons because of their bad mistakes. Them choosing, quote unquote, no good negro, or them running a good man out, and she resent the son because the man gone. She don't want to accept accountability for the evil she did to run that man off.
+*[[55:23](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3323s)]* These women become hardened towards their sons because of their bad mistakes. Them choosing, quote unquote, no good negro, or them running a good man out, and she resent the son because the man gone. She don't want to accept accountability for the evil she did to run that man off.
 
-**[Lamentations 4:3](/bible/lamentations/4#v3)**  *[[55:08](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3308s)]*
+**[Lamentations 4:3](/bible/lamentations/4#v3)**  *[[55:42](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3342s)]*
 
 > <sup>[3](/bible/lamentations/4#v3)</sup> Even the sea monsters draw out the breast, they give suck to their young ones: the daughter of my people is become cruel, like the ostriches in the wilderness.
 
@@ -385,7 +385,7 @@ Reading from Slide: shame versus guilt · read by Officer John  *[[59:46](https:
 
 <div class="reading">
 
-Reading from Slide: the cycle of trauma and self-esteem · read by Officer John  *[[1:01:51](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3711s)]*
+Reading from Slide: the cycle of trauma and self-esteem · read by Officer John  *[[1:02:04](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3724s)]*
 
 > The cycle of trauma and self-esteem.
 
@@ -428,7 +428,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 </div>
 
 
-**[1 Timothy 1:12-16](/bible/1-timothy/1#v12)**  *[[1:04:31](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3871s)]*
+**[1 Timothy 1:12-16](/bible/1-timothy/1#v12)**  *[[1:04:38](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3878s)]*
 
 > <sup>[12](/bible/1-timothy/1#v12)</sup> And I thank Christ Jesus our Lord, who hath enabled me, for that he counted me faithful, putting me into the ministry;
 >
@@ -445,7 +445,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 - For a pattern to them which should hereafter believe on him to life everlasting: You are the Apostle Paul. You are Saul that became Paul. Cuz the same evil you was doing, the Lord forgave you for it. The very Bible you spake against, you now teaching. Paul was an example for us. So the guilt is good, because the guilt caused you to say, "You know what? I got to stop living like this. I got to fix this." That's what guilt does.
 
 
-**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:05:58](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3958s)]*
+**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:06:22](https://www.youtube.com/watch?v=qApLhKNF0ps&t=3982s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -460,7 +460,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 - For without the law sin was dead: He said, "But without the law, sin was dead." It is meant to convict you to fix your life, to get your stuff together. Stop harping on what you've been through. Recognize it and put the scriptures in place. You know, yeah, I was like that, but I ain't that no more. I was a chief of sinners, but I ain't chief of sinners no more. I'm an apostle now. I'm doing the work.
 
 
-**[Sirach 8:5](/bible/sirach/8#v5)**  *[[1:07:53](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4073s)]*
+**[Sirach 8:5](/bible/sirach/8#v5)**  *[[1:08:03](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4083s)]*
 
 > <sup>[5](/bible/sirach/8#v5)</sup> Reproach not a man that turneth from sin, but remember that we are all worthy of punishment.
 
@@ -469,7 +469,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 - But remember that we are all worthy of punishment: Boom. There you go right there. Remember you also worthy of punishment. All right. Don't hold a brother's sins over his head. Brother moved on. Let's move on.
 
 
-**[Acts 2:37-38](/bible/acts/2#v37)**  *[[1:08:26](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4106s)]*
+**[Acts 2:37-38](/bible/acts/2#v37)**  *[[1:08:52](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4132s)]*
 
 > <sup>[37](/bible/acts/2#v37)</sup> Now when they heard this, they were pricked in their heart, and said unto Peter and to the rest of the apostles, Men and brethren, what shall we do?
 
@@ -482,14 +482,14 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 
 *[[1:10:35](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4235s)]* Now let's go to shame. Let's talk about shame for a second. So like I said earlier, when you read in the book of Psalms, King David always expressed his emotions, how he felt. And David was a warrior. He wasn't weak. King David was a man's man, a man of war. But King David understood these emotions that's in me, I got to let them out, cuz if I don't fix this, if I don't go to the Lord about this, this gonna overcome me. And I can't let it overcome me. So that makes you a man when you express it and move on from it. Go back to the Lord.
 
-**[Psalms 31:1](/bible/psalms/31#v1)**  *[[1:11:20](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4280s)]*
+**[Psalms 31:1](/bible/psalms/31#v1)**  *[[1:11:35](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4295s)]*
 
 > <sup>[1](/bible/psalms/31#v1)</sup> In thee, O Lord, do I put my trust; let me never be ashamed: deliver me in thy righteousness.
 
 - Let me never be ashamed: Let me never be ashamed. Let me never fall into shame. Negative self-beliefs about myself, low self-esteem, not seeing myself as being able to produce anything, no vision. Never let me be that way, Lord.
 
 
-**[Psalms 31:9-11](/bible/psalms/31#v9)**  *[[1:12:01](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4321s)]*
+**[Psalms 31:9-11](/bible/psalms/31#v9)**  *[[1:12:02](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4322s)]*
 
 > <sup>[9](/bible/psalms/31#v9)</sup> Have mercy upon me, O Lord, for I am in trouble: mine eye is consumed with grief, yea, my soul and my belly.
 
@@ -504,7 +504,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 - Especially among my neighbours: Among my own people.
 
 
-**[Psalms 31:13-15](/bible/psalms/31#v13)**  *[[1:12:41](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4361s)]*
+**[Psalms 31:13-15](/bible/psalms/31#v13)**  *[[1:13:01](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4381s)]*
 
 > <sup>[13](/bible/psalms/31#v13)</sup> For I have heard the slander of many: fear was on every side: while they took counsel together against me, they devised to take away my life.
 
@@ -521,7 +521,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 - Deliver me from the hand of mine enemies, and from them that persecute me: So David went where? He went to the Lord. When he was emotional, when he had issues, he went to the Lord. That's the healing. But guess what? Our people in the church can't go to the Lord because they going to the white man. That ain't the Lord that's going to heal you. The Lord that's going to heal you is the most high God of Israel and his son Jesus the Christ.
 
 
-**[Matthew 27:3-5](/bible/matthew/27#v3)**  *[[1:13:56](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4436s)]*
+**[Matthew 27:3-5](/bible/matthew/27#v3)**  *[[1:14:02](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4442s)]*
 
 > <sup>[3](/bible/matthew/27#v3)</sup> Then Judas, which had betrayed him, when he saw that he was condemned, repented himself, and brought again the thirty pieces of silver to the chief priests and elders,
 
@@ -538,7 +538,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 - And went and hanged himself: What did Judas experience? Shame. That's why David said, "Let me not be overcome by shame, Lord. Let me never be ashamed." Because when you in a mindset of shame or in a position of shame, you'll do things like this. You'll do drastic things. You'll unalive yourself.
 
 
-**[Tobit 3:7-10](/bible/tobit/3#v7)**  *[[1:14:33](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4473s)]*
+**[Tobit 3:7-10](/bible/tobit/3#v7)**  *[[1:15:08](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4508s)]*
 
 > <sup>[7](/bible/tobit/3#v7)</sup> It came to pass the same day, that in Ecbatane a city of Media Sara the daughter of Raguel was also reproached by her father’s maids;
 
@@ -563,7 +563,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 - So that she thought to have strangled herself: I remember a brother told me that. He said, "I used to be a high ranking officer. Now I'm a brother. I've been put out. I'm ashamed." And we had to build him up. We love you. You our brother. You effed up. If I f up, I want you to build me back up. Restore me in the spirit of meekness. Let's build back what we've been building in the first place.
 
 
-**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[1:17:02](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4622s)]*
+**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[1:17:31](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4651s)]*
 
 > <sup>[2](/bible/hebrews/12#v2)</sup> Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.
 
@@ -578,14 +578,14 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 
 *[[1:20:28](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4828s)]* **In The News: The doctor in the interview clip: "It can create depression and anxiety, even on a mild level, even that's undiagnosed, and that contributes to physical illness."** — That's all I wanted. It contributes to physical illness.
 
-**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[1:20:28](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4828s)]*
+**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[1:21:22](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4882s)]*
 
 > <sup>[12](/bible/proverbs/13#v12)</sup> Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.
 
 - Hope deferred maketh the heart sick: It contributes to physical illness. Now we going to go heavy. Hope deferred maketh the heart sick, the mind sick.
 
 
-**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[1:21:14](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4874s)]*
+**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[1:21:33](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4893s)]*
 
 > <sup>[13](/bible/proverbs/15#v13)</sup> A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.
 
@@ -594,7 +594,7 @@ Reading from Slide: the cycle of trauma and self-esteem · read by Officer John 
 
 <div class="reading">
 
-Reading from Slides: the five emotions and organ systems · read by Officer John  *[[1:21:53](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4913s)]*
+Reading from Slides: the five emotions and organ systems · read by Officer John  *[[1:22:27](https://www.youtube.com/watch?v=qApLhKNF0ps&t=4947s)]*
 
 > The five emotions and organ systems. What traditional Chinese medicine, trauma psychology, and scripture can teach us.
 
@@ -639,11 +639,11 @@ Reading from Slides: the five emotions and organ systems · read by Officer John
 </div>
 
 
-*[[1:24:43](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5083s)]* So, TCM stands for traditional Chinese medicine. We know that they got this from us. But what I'm showing you is that scientists know, doctors know, psychologists know, and the Bible always knew. God always knew how these things affect us.
+*[[1:24:48](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5088s)]* So, TCM stands for traditional Chinese medicine. We know that they got this from us. But what I'm showing you is that scientists know, doctors know, psychologists know, and the Bible always knew. God always knew how these things affect us.
 
 <div class="reading">
 
-Reading from Slide: the liver · read by Officer John  *[[1:24:43](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5083s)]*
+Reading from Slide: the liver · read by Officer John  *[[1:25:04](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5104s)]*
 
 > The liver. The liver governs the smooth flow of Qi.
 >
@@ -656,7 +656,7 @@ Reading from Slide: the liver · read by Officer John  *[[1:24:43](https://www.y
 </div>
 
 
-**[Ephesians 4:31-32](/bible/ephesians/4#v31)**  *[[1:25:28](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5128s)]*
+**[Ephesians 4:31-32](/bible/ephesians/4#v31)**  *[[1:25:38](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5138s)]*
 
 > <sup>[31](/bible/ephesians/4#v31)</sup> Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice:
 >
@@ -669,7 +669,7 @@ Reading from Slide: the liver · read by Officer John  *[[1:24:43](https://www.y
 
 <div class="reading">
 
-Reading from Slide: the liver (forgiveness) · read by Officer John  *[[1:26:05](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5165s)]*
+Reading from Slide: the liver (forgiveness) · read by Officer John  *[[1:26:12](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5172s)]*
 
 > Forgiveness does not equal pretending abuse never happened.
 
@@ -688,7 +688,7 @@ Reading from Slide: the liver (forgiveness) · read by Officer John  *[[1:26:05]
 
 <div class="reading">
 
-Reading from Slide: the lungs · read by Officer John  *[[1:26:41](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5201s)]*
+Reading from Slide: the lungs · read by Officer John  *[[1:27:11](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5231s)]*
 
 > The lungs. Grief is linked to the lung system and can show up in breathing, sleep, appetite, energy, and tension.
 >
@@ -701,7 +701,7 @@ Reading from Slide: the lungs · read by Officer John  *[[1:26:41](https://www.y
 </div>
 
 
-**[Psalms 34:18-19](/bible/psalms/34#v18)**  *[[1:27:25](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5245s)]*
+**[Psalms 34:18-19](/bible/psalms/34#v18)**  *[[1:28:01](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5281s)]*
 
 > <sup>[18](/bible/psalms/34#v18)</sup> The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.
 
@@ -714,7 +714,7 @@ Reading from Slide: the lungs · read by Officer John  *[[1:26:41](https://www.y
 
 <div class="reading">
 
-Reading from Slide: the spleen · read by Officer John  *[[1:28:07](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5287s)]*
+Reading from Slide: the spleen · read by Officer John  *[[1:28:22](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5302s)]*
 
 > The spleen. The spleen system is tied to worry and overthinking. A different role than the anatomical spleen.
 >
@@ -723,7 +723,7 @@ Reading from Slide: the spleen · read by Officer John  *[[1:28:07](https://www.
 </div>
 
 
-**[Matthew 6:32-34](/bible/matthew/6#v32)**  *[[1:28:48](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5328s)]*
+**[Matthew 6:32-34](/bible/matthew/6#v32)**  *[[1:28:55](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5335s)]*
 
 > <sup>[32](/bible/matthew/6#v32)</sup> (For after all these things do the Gentiles seek:) for your heavenly Father knoweth that ye have need of all these things.
 
@@ -744,7 +744,7 @@ Reading from Slide: the spleen · read by Officer John  *[[1:28:07](https://www.
 
 <div class="reading">
 
-Reading from Slide: the heart and the kidneys · read by Officer John  *[[1:29:22](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5362s)]*
+Reading from Slide: the heart and the kidneys · read by Officer John  *[[1:29:55](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5395s)]*
 
 > The heart. Joy and agitation. Trauma discussion: emotional regulation, restlessness and difficulty settling down.
 >
@@ -759,7 +759,7 @@ Reading from Slide: the heart and the kidneys · read by Officer John  *[[1:29:2
 
 <div class="reading">
 
-Reading from On-screen text: joy lag syndrome · read by Officer John  *[[1:30:41](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5441s)]*
+Reading from On-screen text: joy lag syndrome · read by Officer John  *[[1:32:11](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5531s)]*
 
 > Joy lag syndrome is an informal term for the delay between a stressful or demanding period ending and your nervous system feeling safe or ready to experience enjoyment.
 
@@ -776,14 +776,14 @@ Reading from On-screen text: joy lag syndrome · read by Officer John  *[[1:30:4
 </div>
 
 
-**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:32:43](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5563s)]*
+**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:33:14](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5594s)]*
 
 > <sup>[10](/bible/nehemiah/8#v10)</sup> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength.
 
 - For the joy of the Lord is your strength: For what? The joy of the Lord is your strength. That's going to help you overcome that joy lag syndrome, because it's affecting your heart. It's affecting your heart.
 
 
-**[Psalms 42:4](/bible/psalms/42#v4)**  *[[1:33:28](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5608s)]*
+**[Psalms 42:4](/bible/psalms/42#v4)**  *[[1:33:44](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5624s)]*
 
 > <sup>[4](/bible/psalms/42#v4)</sup> When I remember these things, I pour out my soul in me: for I had gone with the multitude, I went with them to the house of God, with the voice of joy and praise, with a multitude that kept holyday.
 
@@ -792,7 +792,7 @@ Reading from On-screen text: joy lag syndrome · read by Officer John  *[[1:30:4
 
 <div class="reading">
 
-Reading from On-screen text: joy lag syndrome and anhedonia · read by Officer John  *[[1:34:09](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5649s)]*
+Reading from On-screen text: joy lag syndrome and anhedonia · read by Officer John  *[[1:34:28](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5668s)]*
 
 > The difference from anhedonia: with joy lag syndrome, pleasure can still surface once you ease into a moment.
 
@@ -807,7 +807,7 @@ Reading from On-screen text: joy lag syndrome and anhedonia · read by Officer J
 
 <div class="reading">
 
-Reading from Slides: post-traumatic growth and resilience · read by Officer John  *[[1:35:30](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5730s)]*
+Reading from Slides: post-traumatic growth and resilience · read by Officer John  *[[1:35:50](https://www.youtube.com/watch?v=qApLhKNF0ps&t=5750s)]*
 
 > Post-traumatic growth and resilience. Moving beyond surviving. How trauma affects the human experience and how we begin building a healthier relationship with ourselves, others, and God.
 
@@ -904,7 +904,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 </div>
 
 
-**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:41:48](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6108s)]*
+**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:42:02](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6122s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -919,14 +919,14 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - And hope maketh not ashamed: And guess what? That's why we don't fall into shame, because we got hope.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:42:25](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6145s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:42:35](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6155s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
 - Be ye transformed by the renewing of your mind: So you got to be transformed by the renewing of your mind. Your mind can change. You can change. You can grow from what you've been through. It's up to you to take hold of it.
 
 
-**[Hebrews 12:6-11](/bible/hebrews/12#v6)**  *[[1:43:06](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6186s)]*
+**[Hebrews 12:6-11](/bible/hebrews/12#v6)**  *[[1:43:08](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6188s)]*
 
 > <sup>[6](/bible/hebrews/12#v6)</sup> For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.
 
@@ -955,21 +955,21 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - Nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby: When you go through it, it builds something in you. Some of the traumatic things we went through in our life was to make us who we are today, to help the next brother that come in, that tell us about his life story. That's our duty. It's our duty to help that brother that's coming in. We got a big job.
 
 
-**[Isaiah 52:7](/bible/isaiah/52#v7)**  *[[1:44:59](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6299s)]*
+**[Isaiah 52:7](/bible/isaiah/52#v7)**  *[[1:45:26](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6326s)]*
 
 > <sup>[7](/bible/isaiah/52#v7)</sup> How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!
 
 - That saith unto Zion, Thy God reigneth: Thy God reign. So God said it's a beautiful thing to go out here and heal his people, to teach his people.
 
 
-**[Romans 10:14](/bible/romans/10#v14)**  *[[1:45:38](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6338s)]*
+**[Romans 10:14](/bible/romans/10#v14)**  *[[1:45:50](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6350s)]*
 
 > <sup>[14](/bible/romans/10#v14)</sup> How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher?
 
 - And how shall they hear without a preacher: And how should they hear without a preacher? They need a preacher, a teacher, somebody to edify them, show them the way of righteousness. Now, they need therapists. Biblical therapists.
 
 
-**[Acts 2:29-30](/bible/acts/2#v29)**  *[[1:46:18](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6378s)]*
+**[Acts 2:29-30](/bible/acts/2#v29)**  *[[1:46:29](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6389s)]*
 
 > <sup>[29](/bible/acts/2#v29)</sup> Men and brethren, let me freely speak unto you of the patriarch David, that he is both dead and buried, and his sepulchre is with us unto this day.
 
@@ -980,14 +980,14 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - Therefore being a prophet: So David was a prophet.
 
 
-**[Acts 13:22](/bible/acts/13#v22)**  *[[1:46:18](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6378s)]*
+**[Acts 13:22](/bible/acts/13#v22)**  *[[1:47:01](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6421s)]*
 
 > <sup>[22](/bible/acts/13#v22)</sup> And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will.
 
 - A man after mine own heart, which shall fulfil all my will: So, brothers, now we got to get into the therapy. So, King David was a man after what? God's own heart.
 
 
-**[Psalms 58:3-11](/bible/psalms/58#v3)**  *[[1:47:05](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6425s)]*
+**[Psalms 58:3-11](/bible/psalms/58#v3)**  *[[1:47:47](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6467s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
@@ -1028,7 +1028,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - Verily he is a God that judgeth in the earth: He is a God that judgeth in the earth.
 
 
-**[Wisdom of Solomon 18:6-8](/bible/wisdom-of-solomon/18#v6)**  *[[1:50:24](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6624s)]*
+**[Wisdom of Solomon 18:6-8](/bible/wisdom-of-solomon/18#v6)**  *[[1:51:02](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6662s)]*
 
 > <sup>[6](/bible/wisdom-of-solomon/18#v6)</sup> Of that night were our fathers certified afore, that assuredly knowing unto what oaths they had given credence, they might afterwards be of good cheer.
 
@@ -1045,7 +1045,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - By the same thou didst glorify us: What did he do? By the same the Lord glorified us.
 
 
-**[Sirach 25:7](/bible/sirach/25#v7)**  *[[1:51:43](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6703s)]*
+**[Sirach 25:7](/bible/sirach/25#v7)**  *[[1:52:13](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6733s)]*
 
 > <sup>[7](/bible/sirach/25#v7)</sup> There be nine things which I have judged in mine heart to be happy, and the tenth I will utter with my tongue: A man that hath joy of his children; and he that liveth to see the fall of his enemy:
 
@@ -1054,7 +1054,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - And he that liveth to see the fall of his enemy: And what? He that liveth to see the fall of his enemy. That's therapy. To live to see the fall of your enemy. And the Bible says this is a beautiful thing, to be able to live to watch your enemies fall. That's therapy right there.
 
 
-**[Tobit 14:15](/bible/tobit/14#v15)**  *[[1:52:25](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6745s)]*
+**[Tobit 14:15](/bible/tobit/14#v15)**  *[[1:52:47](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6767s)]*
 
 > <sup>[15](/bible/tobit/14#v15)</sup> But before he died he heard of the destruction of Nineve, which was taken by Nabuchodonosor and Assuerus: and before his death he rejoiced over Nineve.
 
@@ -1063,14 +1063,14 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - And before his death he rejoiced over Nineve: And before his death, he did what? He rejoiced over Nineveh. You see, they'll tell you, the white man will tell you it's wrong to look for the destruction of your enemies. But over and over in the Bible, all our forefathers said was, "It's a blessing to not die before your enemies fall. To be alive when they fall." That's therapy. And that's what so desperately our people need.
 
 
-**[Psalms 112:8](/bible/psalms/112#v8)**  *[[1:53:05](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6785s)]*
+**[Psalms 112:8](/bible/psalms/112#v8)**  *[[1:53:37](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6817s)]*
 
 > <sup>[8](/bible/psalms/112#v8)</sup> His heart is established, he shall not be afraid, until he see his desire upon his enemies.
 
 - Until he see his desire upon his enemies: Let's go back to David in the Psalms. King David over and over and over again prayed for the destruction of his enemies. What is the scriptures talking about? What is David saying? What is King David constantly reminding us of throughout the scriptures?
 
 
-**[Psalms 55:22-23](/bible/psalms/55#v22)**  *[[1:53:45](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6825s)]*
+**[Psalms 55:22-23](/bible/psalms/55#v22)**  *[[1:54:02](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6842s)]*
 
 > <sup>[22](/bible/psalms/55#v22)</sup> Cast thy burden upon the Lord, and he shall sustain thee: he shall never suffer the righteous to be moved.
 >
@@ -1081,7 +1081,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - But I will trust in thee: So constantly, over and over and over, David said, okay, I'm going through trauma. Okay, I got a physiological response to grief and sorrow, but I never let it overcome me. I'm gonna believe in the Lord. I'm gonna keep his commandments, and I'm gonna watch him destroy my enemies before my face.
 
 
-**[Psalms 59:1-8](/bible/psalms/59#v1)**  *[[1:54:28](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6868s)]*
+**[Psalms 59:1-8](/bible/psalms/59#v1)**  *[[1:54:55](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6895s)]*
 
 > <sup>[1](/bible/psalms/59#v1)</sup> Deliver me from mine enemies, O my God: defend me from them that rise up against me.
 >
@@ -1110,7 +1110,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - Thou shalt have all the heathen in derision: Thou shalt have all the heathen in derision. That's Bible over and over and over again.
 
 
-**[Psalms 149:1-9](/bible/psalms/149#v1)**  *[[1:56:23](https://www.youtube.com/watch?v=qApLhKNF0ps&t=6983s)]*
+**[Psalms 149:1-9](/bible/psalms/149#v1)**  *[[1:57:24](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7044s)]*
 
 > <sup>[1](/bible/psalms/149#v1)</sup> Praise ye the Lord. Sing unto the Lord a new song, and his praise in the congregation of saints.
 
@@ -1145,7 +1145,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 - This honour have all his saints. Praise ye the Lord: And then he said, "Praise the Lord." That's therapy. That's the therapy we looking for.
 
 
-**[Psalms 18:38-50](/bible/psalms/18#v38)**  *[[1:58:56](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7136s)]*
+**[Psalms 18:38-50](/bible/psalms/18#v38)**  *[[1:59:49](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7189s)]*
 
 > <sup>[38](/bible/psalms/18#v38)</sup> I have wounded them that they were not able to rise: they are fallen under my feet.
 
@@ -1202,7 +1202,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 
 *[[2:03:25](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7405s)]* **In The News: The videos the Hebrew Journal made, of the kingdom to come** — This us right here. This what we going to receive right here. Look at that. Our children going to rejoice in the streets. You understand? Zechariah 8 verse 5. Look at that. That's what's coming, brothers and sisters. Ain't no trauma there. Ain't no anxiety and depression there. Look at that. Beautiful. And look, this AI. The Bible says, "I have not seen nor ear heard, neither have it entered into the heart of man what the Lord God for those that love him." So this right here still ain't going to do it justice.
 
-**[Zechariah 8:1-8](/bible/zechariah/8#v1)**  *[[2:04:54](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7494s)]*
+**[Zechariah 8:1-8](/bible/zechariah/8#v1)**  *[[2:05:04](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7504s)]*
 
 > <sup>[1](/bible/zechariah/8#v1)</sup> Again the word of the Lord of hosts came to me, saying,
 >
@@ -1229,7 +1229,7 @@ Reading from Slides: post-traumatic growth and resilience · read by Officer Joh
 
 ## In Closing
 
-*[[2:06:06](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7566s)]* This is the real therapy. Pray for the destruction of your enemies. Overcome your trauma and your past issues. Meditate on these scriptures day and night. Build with your congregations and move forward, post-traumatic growth. All right. So, hey, listen, brothers. Therapy is our obligation to heal our nation. All right. With that, we say shalom.
+*[[2:06:14](https://www.youtube.com/watch?v=qApLhKNF0ps&t=7574s)]* This is the real therapy. Pray for the destruction of your enemies. Overcome your trauma and your past issues. Meditate on these scriptures day and night. Build with your congregations and move forward, post-traumatic growth. All right. So, hey, listen, brothers. Therapy is our obligation to heal our nation. All right. With that, we say shalom.
 
 ---
 

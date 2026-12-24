@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 
 ## Introduction
 
-*[[10:24](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=624s)]* Men of Israel, sons of God, patient saints, sons of God, hand salute. Salute down. And to the daughters of Sarah, we say shalom. Hope everybody having a blessed Sabbath. Happy Sabbath, brothers and sisters. So, we got the camera thing situated. All praises to the Lord. I ain't going to be playing that thumbnail again, but that thumbnail was bad. I ain't going to play it again till the end of the lesson. But that thumbnail should give you all a insight of the topic that I'm going to go into today. Now, there's a lot of big things going on in New York, man. The name of the class is Mystery Babylon lifting up the banner on the high mountain. Now, I feel like I'm in a war mood tonight. This is war.
+*[[10:35](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=635s)]* Men of Israel, sons of God, patient saints, sons of God, hand salute. Salute down. And to the daughters of Sarah, we say shalom. Hope everybody having a blessed Sabbath. Happy Sabbath, brothers and sisters. So, we got the camera thing situated. All praises to the Lord. I ain't going to be playing that thumbnail again, but that thumbnail was bad. I ain't going to play it again till the end of the lesson. But that thumbnail should give you all a insight of the topic that I'm going to go into today. Now, there's a lot of big things going on in New York, man. The name of the class is Mystery Babylon lifting up the banner on the high mountain. Now, I feel like I'm in a war mood tonight. This is war.
 
 ## Scriptures Opened
 
-*[[17:03](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1023s)]* So, what happened today, we did a march in the Bronx. A lot of you all know about the young brother. He migrated from Ghana. He was killed. He was bullied and killed, young brother. And the family asked us for support, so we was out there today and we went and support. A lot of time people say we don't march. You don't see us when it's black on black crime, only when it's white on black crime. No, we always here when is any kind of injustice take place.
+*[[17:27](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1047s)]* So, what happened today, we did a march in the Bronx. A lot of you all know about the young brother. He migrated from Ghana. He was killed. He was bullied and killed, young brother. And the family asked us for support, so we was out there today and we went and support. A lot of time people say we don't march. You don't see us when it's black on black crime, only when it's white on black crime. No, we always here when is any kind of injustice take place.
 
-*[[18:50](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1130s)]* **In The News: Videos of the march in the Bronx today** — This is the Bronx, man. We were deep in the Bronx.
+*[[17:30](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1050s)]* **In The News: Videos of the march in the Bronx today** — This is the Bronx, man. We were deep in the Bronx.
 
 *[[21:16](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1276s)]* **In The News: Fox 5 News on the march in the Bronx** — So, that's Fox 5 News. When you read the scripture it says your eyes shall see your teachers. That's what you are seeing right there on the screen. So we shut down the Bronx today. New York. The gods was out there today.
 
@@ -31,9 +31,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 
 *[[25:40](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1540s)]* The violence got to stop, man. The black-on-black crime got to stop. You all know what's the number one reason for us killing each other is hatred. Not just hatred, but it's self-hatred. We hate ourselves. We love the oppressor. Part of why we hate ourselves is because of Christianity. Christianity teach us to love white people and to hate ourselves. That's why you see that when George Zimmerman kill Trayvon Martin, no gangster say, "Yo, let's go get him and kill him." Even though that's wrong. But guess what? You are quick to kill each other. We quick to kill each other. It got to stop, man. And the only way going to stop, we got to change and come back to the laws of God.
 
-*[[27:23](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1643s)]* **In The News: The class thumbnail video, "Mystery Babylon lifting up the banner"** — That's Isaiah right there. That's Isaiah. He's seeing visions. You all thought it was just ancient Babylon. No, he saw visions of America being destroyed. Yes, Isaiah saw the bishop. He saw me. He saw all of y'all. He saw us in the Bronx today. If the Lord showed the prophecies of the future, you'd think they didn't see what you see taking place right now. Yes, they did see it.
+*[[27:47](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1667s)]* **In The News: The class thumbnail video, "Mystery Babylon lifting up the banner"** — That's Isaiah right there. That's Isaiah. He's seeing visions. You all thought it was just ancient Babylon. No, he saw visions of America being destroyed. Yes, Isaiah saw the bishop. He saw me. He saw all of y'all. He saw us in the Bronx today. If the Lord showed the prophecies of the future, you'd think they didn't see what you see taking place right now. Yes, they did see it.
 
-**[Isaiah 13:1](/bible/isaiah/13#v1)**  *[[31:51](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1911s)]*
+**[Isaiah 13:1](/bible/isaiah/13#v1)**  *[[32:26](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1946s)]*
 
 - Some of you all think you all understand Isaiah 13 1-6, but I'm going to take it to another level with you all today.
 
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 - The burden of Babylon: So when it says the burden of Babylon that Isaiah did see, what is the burden of Babylon that he's talking about? The burden of Babylon is going into the destruction of Babylon that Isaiah saw. And the Babylon he's talking about is not ancient Babylon. The Babylon destruction that Isaiah saw is mystery Babylon the great, Babylon in the future.
 
 
-**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[32:46](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=1966s)]*
+**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[33:39](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2019s)]*
 
 > <sup>[1](/bible/revelation/18#v1)</sup> And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory.
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 - and is become the habitation of devils: So John the revelator, he saw the same vision that Isaiah saw. The same vision that Isaiah saw, John the Revelator saw. He saw America, which is mystery Babylon, being destroyed. He saw the burden of Babylon.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[33:53](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2033s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[34:26](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2066s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 - Lift ye up a banner upon the high mountain: So which mountain is the high mountain? It's talking about Babylon.
 
 
-**[Revelation 17:1-5](/bible/revelation/17#v1)**  *[[34:55](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2095s)]*
+**[Revelation 17:1-5](/bible/revelation/17#v1)**  *[[35:23](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2123s)]*
 
 - Explain the high mountain.
 
@@ -89,14 +89,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 - AND ABOMINATIONS OF THE EARTH: And she's the abomination of the earth. So that mystery Babylon the great is talking about America. Mystery Babylon the great. That is that great mountain, that high mountain that we read about in where? Isaiah 13. It's talking about America, mystery Babylon the great.
 
 
-**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[37:35](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2255s)]*
+**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[37:54](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2274s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
 - Lift ye up a banner upon the high mountain: That high mountain is mystery Babylon the great, the mother of harlot.
 
 
-**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[37:35](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2255s)]*
+**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[38:33](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2313s)]*
 
 - Now to explain the high mountain.
 
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 - and will make thee a burnt mountain: So God says, I'm going to make thee a burnt mountain. That's what God says. This is going into who? It's going into Babylon. Mystery Babylon the great.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[39:26](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2366s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[39:56](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2396s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "pride", "war"]
 
 <div class="reading">
 
-Reading from On-screen definition: what banners mean in scripture  *[[43:34](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2614s)]*
+Reading from On-screen definition: what banners mean in scripture  *[[43:59](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2639s)]*
 
 > The Lord is my banner. God acts as the central military and spiritual rallying point for his people.
 
@@ -149,7 +149,7 @@ Reading from On-screen definition: what banners mean in scripture  *[[43:34](htt
 
 <div class="reading">
 
-Reading from On-screen definition: ensign in the Bible  *[[45:25](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2725s)]*
+Reading from On-screen definition: ensign in the Bible  *[[45:42](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2742s)]*
 
 > An ensign in the Bible is a raised banner, flag, pole, or signal used to gather people,
 
@@ -183,7 +183,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from On-screen definition: a standard in the Bible  *[[47:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2834s)]*
+Reading from On-screen definition: a standard in the Bible  *[[48:00](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2880s)]*
 
 > In the Bible, a standard carries both a physical military meaning and a spiritual/moral meaning. Literal and military meaning: banner or flag.
 
@@ -209,7 +209,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Psalms 60:4](/bible/psalms/60#v4)**  *[[48:21](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=2901s)]*
+**[Psalms 60:4](/bible/psalms/60#v4)**  *[[50:15](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3015s)]*
 
 > <sup>[4](/bible/psalms/60#v4)</sup> Thou hast given a banner to them that fear thee, that it may be displayed because of the truth. Selah.
 
@@ -220,7 +220,7 @@ Strong's Hebrew dictionary
 - So when we go back to Isaiah 13, when it says, "Lift ye up the banner upon that high mountain," that banner, guess what? God gave it to certain men. And in them displaying that banner, they bringing forth what? The truth.
 
 
-**[Exodus 17:14-16](/bible/exodus/17#v14)**  *[[50:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3037s)]*
+**[Exodus 17:14-16](/bible/exodus/17#v14)**  *[[51:11](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3071s)]*
 
 > <sup>[14](/bible/exodus/17#v14)</sup> And the Lord said unto Moses, Write this for a memorial in a book, and rehearse it in the ears of Joshua: for I will utterly put out the remembrance of Amalek from under heaven.
 
@@ -239,7 +239,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from The note on Jehovah-nissi  *[[52:44](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3164s)]*
+Reading from The note on Jehovah-nissi  *[[52:58](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3178s)]*
 
 > Jehovah-nissi ... means the Lord is my banner.
 
@@ -257,7 +257,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Exodus 17:10-13](/bible/exodus/17#v10)**  *[[53:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3217s)]*
+**[Exodus 17:10-13](/bible/exodus/17#v10)**  *[[54:26](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3266s)]*
 
 > <sup>[10](/bible/exodus/17#v10)</sup> So Joshua did as Moses had said to him, and fought with Amalek: and Moses, Aaron, and Hur went up to the top of the hill.
 >
@@ -276,7 +276,7 @@ Strong's Hebrew dictionary
 - And Joshua discomfited Amalek and his people with the edge of the sword: So when you read the history, his staff he was holding up. So his staff was used as a what? As a standard, or as a ensign, or as a banner. But that's why he named it the Lord is my banner. Because the Lord was with him when he raised it up. The Lord was with him fighting with Israel. The Lord is my banner. That's what Jehovah-nissi mean. That's what that altar mean. The Lord was there with him when he raised up his staff.
 
 
-**[Numbers 21:8](/bible/numbers/21#v8)**  *[[56:39](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3399s)]*
+**[Numbers 21:8](/bible/numbers/21#v8)**  *[[57:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3457s)]*
 
 - So remember what I said, that the banner also represent Christ. That banner that we got to lift up on the high mountain, it also represent Christ. Christ is our heritage. It's us gathering together, being rallied together under Christ.
 
@@ -285,7 +285,7 @@ Strong's Hebrew dictionary
 - and set it upon a pole: So you'll see that in the wilderness Moses had a pole. Remember what's a banner? A banner is put on a pole, right? And it's lifted up, right? The serpent was put on a pole and it was lifted up for all Israel to look upon. Then Israel start worshiping it. But I'm going to show you all, with that standard that was put for Israel to look upon, or that banner that was raised up in the wilderness for Israel to look upon, I'm going to show you all what that symbolized.
 
 
-**[John 3:14-15](/bible/john/3#v14)**  *[[58:38](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3518s)]*
+**[John 3:14-15](/bible/john/3#v14)**  *[[58:45](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3525s)]*
 
 > <sup>[14](/bible/john/3#v14)</sup> And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up:
 
@@ -309,7 +309,7 @@ Strong's Hebrew dictionary
 - Lift ye up a banner upon the high mountain: When it says lift up the banner, what we got to lift up? Who we got to lift up? We have to teach our king. We have to teach Yahawashi. We got to teach Christ on the high mountain.
 
 
-**[Isaiah 11:10-12](/bible/isaiah/11#v10)**  *[[1:00:33](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3633s)]*
+**[Isaiah 11:10-12](/bible/isaiah/11#v10)**  *[[1:01:21](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3681s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 
@@ -332,7 +332,7 @@ Strong's Hebrew dictionary
 - from the four corners of the earth: That's what that banner is going to do.
 
 
-**[Isaiah 18:3](/bible/isaiah/18#v3)**  *[[1:04:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3854s)]*
+**[Isaiah 18:3](/bible/isaiah/18#v3)**  *[[1:05:48](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3948s)]*
 
 - So remember the banner that we raising up on the high mountain. That banner first and foremost is who? Christ. He got to be lifted up. So when we lift that banner on the high mountain, it's talking about us teaching Christ. That's one part of that banner. Another part of that banner is this.
 
@@ -345,7 +345,7 @@ Strong's Hebrew dictionary
 - hear ye: You all better hear. You better hear. When you hear that ensign, or that trumpet, the teachings of Christ, you better listen.
 
 
-**[Isaiah 49:6](/bible/isaiah/49#v6)**  *[[1:06:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3974s)]*
+**[Isaiah 49:6](/bible/isaiah/49#v6)**  *[[1:06:35](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=3995s)]*
 
 > <sup>[6](/bible/isaiah/49#v6)</sup> And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.
 
@@ -356,7 +356,7 @@ Strong's Hebrew dictionary
 - and to restore the preserved of Israel: And to restore us as a nation, as a people. We warring on the streets of New York tonight. And we roaring in the classroom, too.
 
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:08:07](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4087s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:08:30](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4110s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 
@@ -375,7 +375,7 @@ Strong's Hebrew dictionary
 - and the heart of the children to their fathers: So what is that saying? That we going to remember who our fathers is. We going to remember our nationality. So part of that banner being lift up on the high mountain is Elijah coming and teach you that you are the children of Israel. You are Judah. You are Benjamin. You are Levi.
 
 
-**[Numbers 2:34](/bible/numbers/2#v34)**  *[[1:10:00](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4200s)]*
+**[Numbers 2:34](/bible/numbers/2#v34)**  *[[1:10:42](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4242s)]*
 
 > <sup>[34](/bible/numbers/2#v34)</sup> And the children of Israel did according to all that the Lord commanded Moses: so they pitched by their standards, and so they set forward, every one after their families, according to the house of their fathers.
 
@@ -384,7 +384,7 @@ Strong's Hebrew dictionary
 - according to the house of their fathers: According to the house of their fathers. Remember what we read in Malachi, that he shall turn the heart of the children to the who? Fathers. Meaning you going to know what tribe you from. Back then everybody had to pitch by the tribes of their fathers.
 
 
-**[Numbers 2:2](/bible/numbers/2#v2)**  *[[1:12:03](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4323s)]*
+**[Numbers 2:2](/bible/numbers/2#v2)**  *[[1:12:48](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4368s)]*
 
 > <sup>[2](/bible/numbers/2#v2)</sup> Every man of the children of Israel shall pitch by his own standard, with the ensign of their father’s house: far off about the tabernacle of the congregation shall they pitch.
 
@@ -395,7 +395,7 @@ Strong's Hebrew dictionary
 - This is I want you all to understand. This is a ensign, or a banner. This is how it was in the wilderness. And it represent our father's house. Whether you from the house of Benjamin, Judah, Ephraim, that's what it represent.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:15:10](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4510s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:16:31](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4591s)]*
 
 - So the reason why that standard need to be restored, or that banner need to be raised in Babylon, this is why.
 
@@ -408,7 +408,7 @@ Strong's Hebrew dictionary
 - for ye have kindled a fire in mine anger: So this is why we need to be restored, because we will forget who we are.
 
 
-**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[1:17:53](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4673s)]*
+**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[1:18:57](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4737s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -427,7 +427,7 @@ Strong's Hebrew dictionary
 - that the name of Israel may be no more in remembrance: And we remembering that we are the Israelites is no more. We no more remember who we are as a nation, as a people. That's why in Isaiah 13, what God command us to do? Lift ye up a banner upon the high mountain. That banner is also representing the tribes. That ensign for each tribe.
 
 
-**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:19:35](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4775s)]*
+**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:20:06](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4806s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
@@ -436,14 +436,14 @@ Strong's Hebrew dictionary
 
 *[[1:20:32](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4832s)]* **In The News: Videos of the brothers marching with the banners of the tribes** — You see that? That's the banner of Judah. That's a flag being lifted up letting the people know that that's Benjamin, Levi. So we are fulfilling prophecies. Even today we was out there fulfilling prophecies. You saw the banners on them being lifted up on the high mountain. Us letting everybody know that we are the 12 tribes of the children of Israel.
 
-**[Psalms 74:4](/bible/psalms/74#v4)**  *[[1:20:32](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4832s)]*
+**[Psalms 74:4](/bible/psalms/74#v4)**  *[[1:21:17](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4877s)]*
 
 > <sup>[4](/bible/psalms/74#v4)</sup> Thine enemies roar in the midst of thy congregations; they set up their ensigns for signs.
 
 - they set up their ensigns for signs: What did our enemies did? They set up their ensigns. That's what our enemies did. What is their ensigns? Remember what an ensign is? Remember what is a standard? It's a banner. It's used as the tribes. They set up theirs. Let me give you an example of that. Let me show you how they set up their ensigns.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:21:35](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4895s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:22:17](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4937s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -452,7 +452,7 @@ Strong's Hebrew dictionary
 - wherein the heathen had sought to paint the likeness of their images: That's them setting up their ensign. They set themselves up as Jesus Christ. They set themselves up as the people of God, the people of Moses. Guess what? That's them setting up their ensigns.
 
 
-**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[1:22:39](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=4959s)]*
+**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[1:23:20](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5000s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 >
@@ -467,14 +467,14 @@ Strong's Hebrew dictionary
 - saying, I am Christ; and shall deceive many: Who did that? White people did that. The Caucasian race did that. They came in the name of Christ and they deceived the whole world, saying that they are Christ. They set up their ensign, meaning them being the people of Christ, them being Christ. That's what they did.
 
 
-**[Psalms 74:4](/bible/psalms/74#v4)**  *[[1:24:36](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5076s)]*
+**[Psalms 74:4](/bible/psalms/74#v4)**  *[[1:25:06](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5106s)]*
 
 > <sup>[4](/bible/psalms/74#v4)</sup> Thine enemies roar in the midst of thy congregations; they set up their ensigns for signs.
 
 - they set up their ensigns for signs: They set up their ensigns for signs. And that's what our people follow today. They follow our enemy's ensigns. And what's a ensign? A banner, a standard. It's all going into the same thing. A ensign is a banner or a standard.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:25:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5137s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:25:56](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5156s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -483,7 +483,7 @@ Strong's Hebrew dictionary
 - but are the synagogue of Satan: But they are the synagogues of Satan. So that's them setting up their ensigns for signs.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:25:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5137s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:26:35](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5195s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -496,7 +496,7 @@ Strong's Hebrew dictionary
 - exalt the voice unto them, shake the hand, that they may go into the gates of the nobles: So, I'm going to explain: exalt the voice, shake the hands, and that they may go into the gates of the nobles.
 
 
-**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[1:27:43](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5263s)]*
+**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[1:28:33](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5313s)]*
 
 - Now, shake the hand.
 
@@ -505,7 +505,7 @@ Strong's Hebrew dictionary
 - and give them warning from me: So when we shake the hand, what are we doing? Give them warning from me. So part of lifting up that banner is doing what? Warning the people. Shaking the hand. So that's what we doing when we lift up the banner. We are warning the people. That's what shaking the hand is.
 
 
-**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:28:45](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5325s)]*
+**[Isaiah 58:1](/bible/isaiah/58#v1)**  *[[1:29:12](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5352s)]*
 
 > <sup>[1](/bible/isaiah/58#v1)</sup> Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins.
 
@@ -514,21 +514,21 @@ Strong's Hebrew dictionary
 - and shew my people their transgression, and the house of Jacob their sins: Is us showing our people their sins and teaching them repentance in the name of Christ, that they are the children of Israel.
 
 
-**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:29:38](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5378s)]*
+**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:29:56](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5396s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
 - that they may go into the gates of the nobles: That they may go to the gates of the nobles. So to explain the gates of the nobles.
 
 
-**[Matthew 16:18](/bible/matthew/16#v18)**  *[[1:29:38](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5378s)]*
+**[Matthew 16:18](/bible/matthew/16#v18)**  *[[1:30:26](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5426s)]*
 
 > <sup>[18](/bible/matthew/16#v18)</sup> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 
 - shall not prevail against it: The gates of hell is the gates of the what? Nobles. So who is the gates of hell? Is it demons? I'm going to show you all who the gates of hell is that shall not prevail against the gospel.
 
 
-**[Acts 4:25-27](/bible/acts/4#v25)**  *[[1:30:33](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5433s)]*
+**[Acts 4:25-27](/bible/acts/4#v25)**  *[[1:31:02](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5462s)]*
 
 > <sup>[25](/bible/acts/4#v25)</sup> Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things?
 >
@@ -545,7 +545,7 @@ Strong's Hebrew dictionary
 - and the people of Israel: And the people of Israel goes into religious leaders and politicians. Same way. Because back then was the Pharisees, the Sadducees and so forth. Today is these damn Christians and these politicians, black politicians and black Christians that worship white people. That's the gates of hell. The leaders of society, governments, people that sign laws and make laws.
 
 
-**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:32:16](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5536s)]*
+**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:32:45](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5565s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
@@ -556,7 +556,7 @@ Strong's Hebrew dictionary
 - that they may go into the gates of the nobles: And in we doing this, they going to go to politicians, people that make laws and so forth, to try to stop us from doing what we doing. Because people don't want to change. Our people want to stay in their sins. So they going to go and complain. You all see the other day Obama had a book and he even run across the Israelites. They know who we are.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:33:11](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5591s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:33:53](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5633s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -580,7 +580,7 @@ Strong's Hebrew dictionary
 - terrible as an army with banners: Terrible. It's talking about 144. They are like what? As an army. They are like an army with what? With banners. Them banners is the tribe of Judah, Benjamin, Levi. That's what them banners is.
 
 
-**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[1:37:08](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5828s)]*
+**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[1:37:44](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5864s)]*
 
 > <sup>[9](/bible/ezekiel/37#v9)</sup> Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord God; Come from the four winds, O breath, and breathe upon these slain, that they may live.
 
@@ -593,7 +593,7 @@ Strong's Hebrew dictionary
 - an exceeding great army: So you all understand that as we wake up, we become a what? An exceeding great army.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:38:05](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5885s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:38:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5917s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -606,7 +606,7 @@ Strong's Hebrew dictionary
 - Lift ye up a banner upon the high mountain: The destruction took place with us lifting up the banner, meaning us going to war with Babylon.
 
 
-**[2 Timothy 2:2-4](/bible/2-timothy/2#v2)**  *[[1:38:51](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5931s)]*
+**[2 Timothy 2:2-4](/bible/2-timothy/2#v2)**  *[[1:39:24](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=5964s)]*
 
 > <sup>[2](/bible/2-timothy/2#v2)</sup> And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.
 >
@@ -621,14 +621,14 @@ Strong's Hebrew dictionary
 - that he may please him who hath chosen him to be a soldier: So Christ chose us to be what? A soldier. He chose us to be soldiers. So that's why I'm telling you all, when the Bible says lift up the banner on the high mountain, he's telling us to go to war. The Lord is telling us to go to war with Babylon.
 
 
-**[Philippians 2:25](/bible/philippians/2#v25)**  *[[1:40:43](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6043s)]*
+**[Philippians 2:25](/bible/philippians/2#v25)**  *[[1:40:46](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6046s)]*
 
 > <sup>[25](/bible/philippians/2#v25)</sup> Yet I supposed it necessary to send to you Epaphroditus, my brother, and companion in labour, and fellowsoldier, but your messenger, and he that ministered to my wants.
 
 - and fellowsoldier: So this brother Paul said, "You my fellow soldier. Me and you warring together." We warring together.
 
 
-**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[1:40:43](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6043s)]*
+**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[1:41:27](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6087s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -647,7 +647,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6194s)]*
+Reading from Search result: stronghold definition  *[[1:43:29](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6209s)]*
 
 > A stronghold is a strongly fortified place, building, or position designed to protect people or valuables from attack, or an area dominated by a specific group.
 
@@ -656,7 +656,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 </div>
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:44:12](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6252s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:44:25](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6265s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -671,7 +671,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - So in order for this fourth beast to be established, they set up a bunch of stronghold all over the earth to keep this system running. Like they set themselves up as the Jews. That's a stronghold on the earth, right? We going to destroy that. They set themselves and say they are the Christians. That's a stronghold on the earth, right? Christianity, brothers, we going to destroy that. Every last establishment that is set up upholding this wicked system, we going to tear it down. And how are we tearing it down? With the word of God. We lifting up the banner on the high mountain.
 
 
-**[1 Corinthians 1:26-28](/bible/1-corinthians/1#v26)**  *[[1:46:57](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6417s)]*
+**[1 Corinthians 1:26-28](/bible/1-corinthians/1#v26)**  *[[1:47:49](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6469s)]*
 
 > <sup>[26](/bible/1-corinthians/1#v26)</sup> For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:
 >
@@ -690,7 +690,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - things that are: All these governments that you see set up on the earth today, we going to bring every last one of them to nothing. Everything you all see set up in society today, everything that set itself up above the knowledge of God, we going to bring all of it to nought. To nothing. We going to see.
 
 
-**[1 Corinthians 1:27-29](/bible/1-corinthians/1#v27)**  *[[1:49:36](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6576s)]*
+**[1 Corinthians 1:27-29](/bible/1-corinthians/1#v27)**  *[[1:50:17](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6617s)]*
 
 - Wait, I ain't finished. Go back to Corinthians. I got 15 more scriptures.
 
@@ -709,7 +709,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - That no flesh should glory in his presence: None of you all should glory and say it's because of me. God using you. Every last one of us that going to do great things on this earth, God is the one that's using us. He is going to use us.
 
 
-**[Zechariah 4:6-7](/bible/zechariah/4#v6)**  *[[1:51:11](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6671s)]*
+**[Zechariah 4:6-7](/bible/zechariah/4#v6)**  *[[1:51:25](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6685s)]*
 
 > <sup>[6](/bible/zechariah/4#v6)</sup> Then he answered and spake unto me, saying, This is the word of the Lord unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the Lord of hosts.
 
@@ -720,7 +720,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - Who art thou, O great mountain: That great mountain is talking about where? It's talking about that stronghold.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:52:04](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6724s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:52:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6734s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -731,7 +731,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - upon the high mountain: That great mountain is that high mountain, Babylon. Mystery Babylon.
 
 
-**[Zechariah 4:7-10](/bible/zechariah/4#v7)**  *[[1:52:04](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6724s)]*
+**[Zechariah 4:7-10](/bible/zechariah/4#v7)**  *[[1:53:03](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6783s)]*
 
 > <sup>[7](/bible/zechariah/4#v7)</sup> Who art thou, O great mountain? before Zerubbabel thou shalt become a plain: and he shall bring forth the headstone thereof with shoutings, crying, Grace, grace unto it.
 
@@ -754,7 +754,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - they are the eyes of the Lord: So it telling you how Babylon going to be destroyed. Remember we read not by power nor by might, but by my spirit. Now it's explaining how Zerubbabel going to make Babylon a plain. He's going to make Babylon a plain with those seven.
 
 
-**[Revelation 4:5](/bible/revelation/4#v5)**  *[[1:55:36](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6936s)]*
+**[Revelation 4:5](/bible/revelation/4#v5)**  *[[1:56:18](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6978s)]*
 
 - So Zerubbabel going to destroy that great mountain. That great mountain is Babylon. It's going to become a plain through Zerubbabel, with those seven. Those seven is the seven archangels.
 
@@ -763,7 +763,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - and there were seven lamps of fire burning before the throne, which are the seven Spirits of God: So them seven lamps, which also represent seven men, it is the seven archangels.
 
 
-**[Revelation 5:6](/bible/revelation/5#v6)**  *[[1:56:34](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=6994s)]*
+**[Revelation 5:6](/bible/revelation/5#v6)**  *[[1:56:52](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7012s)]*
 
 > <sup>[6](/bible/revelation/5#v6)</sup> And I beheld, and, lo, in the midst of the throne and of the four beasts, and in the midst of the elders, stood a Lamb as it had been slain, having seven horns and seven eyes, which are the seven Spirits of God sent forth into all the earth.
 
@@ -772,7 +772,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - which are the seven Spirits of God: Which is the seven spirits of God. So when the Lord told Zerubbabel, "Not by your might, but by my spirit," he's talking about who?
 
 
-**[Mark 11:22-23](/bible/mark/11#v22)**  *[[1:57:22](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7042s)]*
+**[Mark 11:22-23](/bible/mark/11#v22)**  *[[1:58:42](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7122s)]*
 
 - Let me show you all the power that you all have. Now, you all see what been going on in France, right? Ever since France locked up our brother and deported him and shut down our schools over there, we start praying against France. It's not a coincidence. It happened because we pray and we asked God for it. Whether you believe it or not, I'm telling you all, it's because of us.
 
@@ -791,7 +791,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - he shall have whatsoever he saith: Now, what is this really saying? Which mountain this is talking about? It's talking about Rome at that time. But we know America is an extension of Rome. That's the mountain. Christ ain't talking about a literal mountain. He's talking about a nation. When he says to Zerubbabel, that mountain you shall make it a plain, is the same thing it's saying here.
 
 
-**[Revelation 8:8](/bible/revelation/8#v8)**  *[[2:02:39](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7359s)]*
+**[Revelation 8:8](/bible/revelation/8#v8)**  *[[2:03:02](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7382s)]*
 
 > <sup>[8](/bible/revelation/8#v8)</sup> And the second angel sounded, and as it were a great mountain burning with fire was cast into the sea: and the third part of the sea became blood;
 
@@ -800,7 +800,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - was cast into the sea: Why did that happen? Why that happened, brothers? Because we said it. And we believe what we said. And when we said it and we believe what we said, God fulfill it.
 
 
-**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:03:32](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7412s)]*
+**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:04:26](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7466s)]*
 
 > <sup>[25](/bible/jeremiah/51#v25)</sup> Behold, I am against thee, O destroying mountain, saith the Lord, which destroyest all the earth: and I will stretch out mine hand upon thee, and roll thee down from the rocks, and will make thee a burnt mountain.
 
@@ -809,7 +809,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - and will make thee a burnt mountain: That burnt mountain is America. Now guess what? I'm not going to go into this, but you'll know what Amos 3 said: has there any evil in the city and the Lord haven't done it? The Lord will do nothing but reveal his mystery to the prophets. And when we prophesy, it's going to come to pass.
 
 
-**[Isaiah 54:17](/bible/isaiah/54#v17)**  *[[2:05:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7514s)]*
+**[Isaiah 54:17](/bible/isaiah/54#v17)**  *[[2:05:41](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7541s)]*
 
 - Let me show you all the power that we got, cuz some of you all still be second-guessing the spirit that dwelling in you.
 
@@ -820,7 +820,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - thou shalt condemn: We going to condemn every last one of them. That's the kind of power that God gave us.
 
 
-**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[2:06:07](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7567s)]*
+**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[2:06:19](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7579s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -835,7 +835,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - I have commanded my sanctified ones, I have also called my mighty ones for mine anger: So the sanctified ones and the mighty ones. I'm going to touch on that real quick.
 
 
-**[John 17:6](/bible/john/17#v6)**  *[[2:06:58](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7618s)]*
+**[John 17:6](/bible/john/17#v6)**  *[[2:07:38](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7658s)]*
 
 > <sup>[6](/bible/john/17#v6)</sup> I have manifested thy name unto the men which thou gavest me out of the world: thine they were, and thou gavest them me; and they have kept thy word.
 
@@ -851,7 +851,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - thy word is truth: Thy word is truth. So the apostles is the sanctified ones. But not just the apostles.
 
 
-**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[2:09:05](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7745s)]*
+**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[2:09:33](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7773s)]*
 
 - Some of you all thought you all understand Isaiah 13. There's levels to this.
 
@@ -862,7 +862,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - and prepared for thee twelve trees: That's the 12 apostles. The 12 trees is the 12 apostles.
 
 
-**[Matthew 19:28](/bible/matthew/19#v28)**  *[[2:09:54](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7794s)]*
+**[Matthew 19:28](/bible/matthew/19#v28)**  *[[2:10:30](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7830s)]*
 
 > <sup>[28](/bible/matthew/19#v28)</sup> And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.
 
@@ -871,7 +871,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - ye also shall sit upon twelve thrones, judging the twelve tribes of Israel: So the apostles and them is coming back. They coming back.
 
 
-**[Revelation 10:11](/bible/revelation/10#v11)**  *[[2:10:48](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7848s)]*
+**[Revelation 10:11](/bible/revelation/10#v11)**  *[[2:11:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7874s)]*
 
 > <sup>[11](/bible/revelation/10#v11)</sup> And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.
 
@@ -880,7 +880,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - before many peoples, and nations, and tongues, and kings: So guess what? John the revelator is back again.
 
 
-**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[2:10:48](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7848s)]*
+**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[2:12:09](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=7929s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -901,7 +901,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - I have also called my mighty ones for mine anger: So the mighty ones that God called for his anger. I'm going to show you the sanctified ones and the mighty ones work hand in hand. Remember we read it in Zechariah. It says Zerubbabel go make that great mountain a plain with those what? With those seven, right? With those seven, the mighty ones that God called forth for his anger is who?
 
 
-**[Revelation 16:1-6](/bible/revelation/16#v1)**  *[[2:13:34](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8014s)]*
+**[Revelation 16:1-6](/bible/revelation/16#v1)**  *[[2:14:12](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8052s)]*
 
 > <sup>[1](/bible/revelation/16#v1)</sup> And I heard a great voice out of the temple saying to the seven angels, Go your ways, and pour out the vials of the wrath of God upon the earth.
 
@@ -928,7 +928,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - and thou hast given them blood to drink: So they going to be drinking poisonous water here in America. That's future prophecy.
 
 
-**[2 Thessalonians 1:7-8](/bible/2-thessalonians/1#v7)**  *[[2:16:02](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8162s)]*
+**[2 Thessalonians 1:7-8](/bible/2-thessalonians/1#v7)**  *[[2:16:19](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8179s)]*
 
 > <sup>[7](/bible/2-thessalonians/1#v7)</sup> And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,
 
@@ -939,7 +939,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - and that obey not the gospel of our Lord Jesus Christ: And you don't obey the gospel of the Lord Jesus Christ.
 
 
-**[Isaiah 13:3-5](/bible/isaiah/13#v3)**  *[[2:16:56](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8216s)]*
+**[Isaiah 13:3-5](/bible/isaiah/13#v3)**  *[[2:17:11](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8231s)]*
 
 > <sup>[3](/bible/isaiah/13#v3)</sup> I have commanded my sanctified ones, I have also called my mighty ones for mine anger, even them that rejoice in my highness.
 
@@ -962,7 +962,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - They come from a far country, from the end of heaven: Who this is talking about that coming from a far country? From the end of heaven.
 
 
-**[Hebrews 11:14-16](/bible/hebrews/11#v14)**  *[[2:18:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8317s)]*
+**[Hebrews 11:14-16](/bible/hebrews/11#v14)**  *[[2:19:18](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8358s)]*
 
 > <sup>[14](/bible/hebrews/11#v14)</sup> For they that say such things declare plainly that they seek a country.
 >
@@ -975,7 +975,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - that is, an heavenly: So when it says that they come from a far country, what country is it talking about? That heavenly. The end of heaven. They coming from the end of heaven.
 
 
-**[Isaiah 13:5](/bible/isaiah/13#v5)**  *[[2:19:28](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8368s)]*
+**[Isaiah 13:5](/bible/isaiah/13#v5)**  *[[2:19:48](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8388s)]*
 
 > <sup>[5](/bible/isaiah/13#v5)</sup> They come from a far country, from the end of heaven, even the Lord, and the weapons of his indignation, to destroy the whole land.
 
@@ -986,7 +986,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - and the weapons of his indignation: So when the Lord coming back, he's coming back with what? With weapons. The weapons of his indignation.
 
 
-**[Jeremiah 51:20](/bible/jeremiah/51#v20)**  *[[2:20:16](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8416s)]*
+**[Jeremiah 51:20](/bible/jeremiah/51#v20)**  *[[2:21:26](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8486s)]*
 
 > <sup>[20](/bible/jeremiah/51#v20)</sup> Thou art my battle axe and weapons of war: for with thee will I break in pieces the nations, and with thee will I destroy kingdoms;
 
@@ -997,7 +997,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - and with thee will I destroy kingdoms: And with you, I'm going to destroy kingdoms. That's what you all see happening right now. But guess what? When you say it, you got to believe it. The kingdoms is the mountains. God says, "With you, I'm going to destroy kingdoms."
 
 
-**[Zechariah 9:13-14](/bible/zechariah/9#v13)**  *[[2:22:04](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8524s)]*
+**[Zechariah 9:13-14](/bible/zechariah/9#v13)**  *[[2:22:28](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8548s)]*
 
 > <sup>[13](/bible/zechariah/9#v13)</sup> When I have bent Judah for me, filled the bow with Ephraim, and raised up thy sons, O Zion, against thy sons, O Greece, and made thee as the sword of a mighty man.
 
@@ -1012,7 +1012,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - And the Lord shall be seen over them: And at that day the Lord going to be seen over us.
 
 
-**[Jude 1:14-15](/bible/jude/1#v14)**  *[[2:22:53](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8573s)]*
+**[Jude 1:14-15](/bible/jude/1#v14)**  *[[2:23:17](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8597s)]*
 
 - This is the weapons that the Lord is coming back with. The weapons of his indignation.
 
@@ -1023,7 +1023,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 > <sup>[15](/bible/jude/1#v15)</sup> To execute judgment upon all, and to convince all that are ungodly among them of all their ungodly deeds which they have ungodly committed, and of all their hard speeches which ungodly sinners have spoken against him.
 
 
-**[Isaiah 13:1-7](/bible/isaiah/13#v1)**  *[[2:23:37](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8617s)]*
+**[Isaiah 13:1-7](/bible/isaiah/13#v1)**  *[[2:24:22](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8662s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -1056,7 +1056,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - Therefore shall all hands be faint: Everybody going to be afraid.
 
 
-**[Jeremiah 51:29-30](/bible/jeremiah/51#v29)**  *[[2:25:53](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8753s)]*
+**[Jeremiah 51:29-30](/bible/jeremiah/51#v29)**  *[[2:26:20](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8780s)]*
 
 > <sup>[29](/bible/jeremiah/51#v29)</sup> And the land shall tremble and sorrow: for every purpose of the Lord shall be performed against Babylon, to make the land of Babylon a desolation without an inhabitant.
 
@@ -1077,7 +1077,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 - they have burned her dwellingplaces: All them dwelling places. This is mystery Babylon. This ain't talking about ancient Babylon. This ain't happened back then.
 
 
-**[Jeremiah 51:45-47](/bible/jeremiah/51#v45)**  *[[2:26:45](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8805s)]*
+**[Jeremiah 51:45-47](/bible/jeremiah/51#v45)**  *[[2:27:31](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8851s)]*
 
 > <sup>[45](/bible/jeremiah/51#v45)</sup> My people, go ye out of the midst of her, and deliver ye every man his soul from the fierce anger of the Lord.
 
@@ -1102,7 +1102,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 > <sup>[47](/bible/jeremiah/51#v47)</sup> Therefore, behold, the days come, that I will do judgment upon the graven images of Babylon: and her whole land shall be confounded, and all her slain shall fall in the midst of her.
 
 
-**[Jeremiah 51:60-64](/bible/jeremiah/51#v60)**  *[[2:29:46](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=8986s)]*
+**[Jeremiah 51:60-64](/bible/jeremiah/51#v60)**  *[[2:30:05](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9005s)]*
 
 > <sup>[60](/bible/jeremiah/51#v60)</sup> So Jeremiah wrote in a book all the evil that should come upon Babylon, even all these words that are written against Babylon.
 
@@ -1133,7 +1133,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 > <sup>[64](/bible/jeremiah/51#v64)</sup> And thou shalt say, Thus shall Babylon sink, and shall not rise from the evil that I will bring upon her: and they shall be weary. Thus far are the words of Jeremiah.
 
 
-**[Revelation 18:20-21](/bible/revelation/18#v20)**  *[[2:32:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9134s)]*
+**[Revelation 18:20-21](/bible/revelation/18#v20)**  *[[2:32:27](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9147s)]*
 
 > <sup>[20](/bible/revelation/18#v20)</sup> Rejoice over her, thou heaven, and ye holy apostles and prophets; for God hath avenged you on her.
 
@@ -1146,15 +1146,15 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 
 *[[2:33:04](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9184s)]* **In The News: The class thumbnail video, played again** — That thumbnail is bad. That's Isaiah right there. Isaiah saw the future of Babylon being destroyed. So Isaiah saw America, mystery Babylon, being destroyed.
 
-*[[2:34:00](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9240s)]* So now we took Isaiah 13 to another number today. We going to lift the banner. We going to make war on Babylon and destroy every stronghold here in Babylon. Isaiah saw us lifting up the banner and making war and bringing forth that destruction in our teachings.
+*[[2:34:05](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9245s)]* So now we took Isaiah 13 to another number today. We going to lift the banner. We going to make war on Babylon and destroy every stronghold here in Babylon. Isaiah saw us lifting up the banner and making war and bringing forth that destruction in our teachings.
 
 *[[2:43:59](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9839s)]* So, we know that God is going to use us to bring forth this truth. He's using us to bring forth his word through the four corners of the earth. And I want you brothers to always remember, no matter what you go through, don't give up in this walk, man. And I ain't telling you all it going to be easy. This is not going to be easy. Scripture said lift up the banner, that they may go to the gates of the nobles. When they go to the nobles, guess what is going to happen? Imprisonment going to start taking place. Law's going to change. All kind of stuff that they're going to do to try to stop us from teaching this word. But we got to endure in this truth. We got to endure. We cannot give up.
 
-*[[2:44:48](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9888s)]* I want to say something concerning the election that took place with the Democrats winning the Senate and so forth. This is concerning the election that took place where you got the first gay senator. You got a bunch of woman, and openly gay. I'm like, damn. Yo, this is really Sodom and Gomorrah. So my point is this. Some people see what's going on and they thinking that, oh, Democrats won. Oh, they're going to stop Trump. It's the end of Trump. No, it's not. What you see happening is a stage being set up for civil war. Them rednecks, white Christian nationalists, is going to take back their country. And guess what? They going to win. The Democrats going to lose. The liberals going to lose. Remember what the scripture says: the liberal things shall what? These Democrats is going to lose. America will become a dictatorship and a white Christian nationalist society. And these liberals is going to lose. It will be no more.
+*[[2:45:01](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=9901s)]* I want to say something concerning the election that took place with the Democrats winning the Senate and so forth. This is concerning the election that took place where you got the first gay senator. You got a bunch of woman, and openly gay. I'm like, damn. Yo, this is really Sodom and Gomorrah. So my point is this. Some people see what's going on and they thinking that, oh, Democrats won. Oh, they're going to stop Trump. It's the end of Trump. No, it's not. What you see happening is a stage being set up for civil war. Them rednecks, white Christian nationalists, is going to take back their country. And guess what? They going to win. The Democrats going to lose. The liberals going to lose. Remember what the scripture says: the liberal things shall what? These Democrats is going to lose. America will become a dictatorship and a white Christian nationalist society. And these liberals is going to lose. It will be no more.
 
 *[[2:47:14](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=10034s)]* **In The News: A video on the Georgia election: "In Georgia, Democrats won every statewide race in Georgia. ... I need to also tell you specifically that it is black women who won every single one of those races in Georgia for the Democrat."** — Yo, this I tell you, this is the end we live in. Some of these liberal woman, they going to change. God is going to show them. You see how they trust in this system? Everything going to fail. And some of them will change. And some of them going to come to us and we going to teach, we going to give them our name. We going to give them our name and we going to teach them repentance.
 
-**[Daniel 2:40-43](/bible/daniel/2#v40)**  *[[2:49:25](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=10165s)]*
+**[Daniel 2:40-43](/bible/daniel/2#v40)**  *[[2:50:06](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=10206s)]*
 
 - This is what's going to take place here in America.
 
@@ -1185,7 +1185,7 @@ Reading from Search result: stronghold definition  *[[1:43:14](https://www.youtu
 
 ## In Closing
 
-*[[2:54:19](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=10459s)]* No, as I said, I'm not against women in certain position, because Queen Esther was in a certain position and she used it to benefit her nation and her people. But these women, they get in them position and they pushing LGBTQ and all kind of craziness. So, I don't respect them. You all repent and come and learn from us and push our agenda.
+*[[2:54:41](https://www.youtube.com/watch?v=hGBBZ9s9MMw&t=10481s)]* No, as I said, I'm not against women in certain position, because Queen Esther was in a certain position and she used it to benefit her nation and her people. But these women, they get in them position and they pushing LGBTQ and all kind of craziness. So, I don't respect them. You all repent and come and learn from us and push our agenda.
 
 ---
 

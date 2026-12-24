@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 
 ## Introduction
 
-*[[7:05](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=425s)]* Today's topic is only a God can save us. Only a God can save us. So, what we got to realize, brothers and sisters, especially those of you online who are just tuning in, who probably just joined IUIC and not too familiar what we teach, we are the biblical Israelites, descendants of those Israelites you read about in the Bible. And our Lord and Savior is Jesus the Christ and only him. Nobody else can save us. There's nobody else you can wait on. No politician, no court jester, entertainer, no president, no Ibrahim Traoré, nobody. The only one that could save us is Jesus the Christ. And what we got to understand is we have a long history of oppression, affliction, being broken, broken families, broke in spirit, broke mentally and broke physically. And we have to understand that the greatest obstacle to overcome is our sin. The reason we are in this position at the bottom base of society, base in the world, is because of our sin.
+*[[8:05](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=485s)]* Today's topic is only a God can save us. Only a God can save us. So, what we got to realize, brothers and sisters, especially those of you online who are just tuning in, who probably just joined IUIC and not too familiar what we teach, we are the biblical Israelites, descendants of those Israelites you read about in the Bible. And our Lord and Savior is Jesus the Christ and only him. Nobody else can save us. There's nobody else you can wait on. No politician, no court jester, entertainer, no president, no Ibrahim Traoré, nobody. The only one that could save us is Jesus the Christ. And what we got to understand is we have a long history of oppression, affliction, being broken, broken families, broke in spirit, broke mentally and broke physically. And we have to understand that the greatest obstacle to overcome is our sin. The reason we are in this position at the bottom base of society, base in the world, is because of our sin.
 
 ## Scriptures Opened
 
-*[[8:05](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=485s)]* **In The News: Class trailer: thousands of black men and women crying out for mercy** — Today's topic is only a God can save us. Amen. Only a God can save us.
+*[[8:37](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=517s)]* **In The News: Class trailer: thousands of black men and women crying out for mercy** — Today's topic is only a God can save us. Amen. Only a God can save us.
 
 *[[11:31](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=691s)]* **In The News: Donald Trump: African-American, Hispanic American and Native American poverty rates 'the highest and the best numbers ever recorded'** — This is when I realized we are cooked. Super cooked. I'm talking about southern fried chicken cooked when I seen this video right here. We know we oppressed, but Lord have mercy. Stop it right there. Now, Donald Trump, your president, is on a world campaign right before his term is over. And some people might say, well, you know, this probably was a slip of the tongue. Let's say benefit of the doubt, it was a slip of the tongue. The Most High caused it. The scripture says, "In the abundance of the heart, the abundance of the mind, the heart speaketh." All right, I might be butchering that, but y'all get the point. But look at the crowd behind him, how they react. You got some people that are cheering. You can hear them cheering. You see the reaction? Y'all heard that, right? You heard what he said. But forget the president. Forget him, but the people behind, the way they reacted to it. It's almost like, it's not almost. They're telling you how they truly feel about the so-called black man in America and Hispanic man. That's not like, damn, we're cooked. There's nobody else that could save us out of this situation. And the Most High is going to bend our people to his will to where we call on his name. And that's what this class is about.
 
-**[Isaiah 59:1-4](/bible/isaiah/59#v1)**  *[[13:08](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=788s)]*
+**[Isaiah 59:1-4](/bible/isaiah/59#v1)**  *[[13:54](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=834s)]*
 
 > <sup>[1](/bible/isaiah/59#v1)</sup> Behold, the Lord’s hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear:
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
     That's Hosea 6 and 1. It goes with Hosea 5:15. Seek my face early.
 
 
-**[Job 36:15](/bible/job/36#v15)**  *[[18:51](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1131s)]*
+**[Job 36:15](/bible/job/36#v15)**  *[[19:39](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1179s)]*
 
 > <sup>[15](/bible/job/36#v15)</sup> He delivereth the poor in his affliction, and openeth their ears in oppression.
 
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And openeth their ears in oppression: He's going to oppress the living daylights out of us in order for us to wake up and turn back to him again. This is not the last of it. Some of us are furious as to what's going on. But the Most High said, "Oh, you ain't seen nothing yet, oh Jacob. I'm gonna turn up the oven on your behinds until you cry after me and realizing I'm the only one that could save you."
 
 
-**[Psalms 80:3](/bible/psalms/80#v3)**  *[[19:45](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1185s)]*
+**[Psalms 80:3](/bible/psalms/80#v3)**  *[[20:30](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1230s)]*
 
 > <sup>[3](/bible/psalms/80#v3)</sup> Turn us again, O God, and cause thy face to shine; and we shall be saved.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And cause thy face to shine; and we shall be saved: Cause your face to shine. And once you do those things, black men, Hispanic men, and native men, then you will be saved. But you must what? Turn back to God. Turn back to God.
 
 
-**[Hosea 13:4](/bible/hosea/13#v4)**  *[[20:36](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1236s)]*
+**[Hosea 13:4](/bible/hosea/13#v4)**  *[[21:36](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1296s)]*
 
 > <sup>[4](/bible/hosea/13#v4)</sup> Yet I am the Lord thy God from the land of Egypt, and thou shalt know no god but me: for there is no saviour beside me.
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 
 *[[24:15](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1455s)]* You heard it from the devil himself. That was the goal. That was the goal. A lot of people, guess what? A lot of people heard this truth. A lot of people know about the history of Cesare Borgia. And guess what? They are still filling up the Christian church. Still filling up the Catholic church.
 
-**[Hosea 13:4-10](/bible/hosea/13#v4)**  *[[24:47](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1487s)]*
+**[Hosea 13:4-10](/bible/hosea/13#v4)**  *[[24:41](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1481s)]*
 
 > <sup>[4](/bible/hosea/13#v4)</sup> Yet I am the Lord thy God from the land of Egypt, and thou shalt know no god but me: for there is no saviour beside me.
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And thy judges of whom thou saidst, Give me a king and princes: So we ask for the Most High to have rulers over us. But the only ruler really, the only righteous ruler is Jesus Christ. And that's who we are waiting for. That's the only God that can save us.
 
 
-**[Revelation 3:14](/bible/revelation/3#v14)**  *[[28:38](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1718s)]*
+**[Revelation 3:14](/bible/revelation/3#v14)**  *[[29:19](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1759s)]*
 
 > <sup>[14](/bible/revelation/3#v14)</sup> And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;
 
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - The faithful and true witness, the beginning of the creation of God: So what is Christ's title, brothers? Amen. And what does amen mean? It means for certainty. It means faithful. And it also means true.
 
 
-**[Deuteronomy 7:6-10](/bible/deuteronomy/7#v6)**  *[[29:38](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1778s)]*
+**[Deuteronomy 7:6-10](/bible/deuteronomy/7#v6)**  *[[30:33](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=1833s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -201,7 +201,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - He will not be slack to him that hateth him, he will repay him to his face: And he's not going to slack. Well, he's going to repay us. And that's what happened to our forefathers and that's why we are in the condition that we're in today globally.
 
 
-**[Exodus 19:5-6](/bible/exodus/19#v5)**  *[[33:49](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2029s)]*
+**[Exodus 19:5-6](/bible/exodus/19#v5)**  *[[34:27](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2067s)]*
 
 > <sup>[5](/bible/exodus/19#v5)</sup> Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure unto me above all people: for all the earth is mine:
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - These are the words which thou shalt speak unto the children of Israel: Only unto the children of Israel.
 
 
-**[Deuteronomy 28:1-6](/bible/deuteronomy/28#v1)**  *[[36:59](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2219s)]*
+**[Deuteronomy 28:1-6](/bible/deuteronomy/28#v1)**  *[[37:12](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2232s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -239,7 +239,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 > <sup>[6](/bible/deuteronomy/28#v6)</sup> Blessed shalt thou be when thou comest in, and blessed shalt thou be when thou goest out.
 
 
-**[Deuteronomy 28:14](/bible/deuteronomy/28#v14)**  *[[38:38](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2318s)]*
+**[Deuteronomy 28:14](/bible/deuteronomy/28#v14)**  *[[38:46](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2326s)]*
 
 > <sup>[14](/bible/deuteronomy/28#v14)</sup> And thou shalt not go aside from any of the words which I command thee this day, to the right hand, or to the left, to go after other gods to serve them.
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - To the right hand, or to the left, to go after other gods to serve them: So Most High wants complete obedience.
 
 
-**[Leviticus 26:14-17](/bible/leviticus/26#v14)**  *[[40:29](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2429s)]*
+**[Leviticus 26:14-17](/bible/leviticus/26#v14)**  *[[40:40](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2440s)]*
 
 > <sup>[14](/bible/leviticus/26#v14)</sup> But if ye will not hearken unto me, and will not do all these commandments;
 >
@@ -273,14 +273,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And I will set my face against you: Most High said he's going to set his face against us.
 
 
-**[Leviticus 26:25](/bible/leviticus/26#v25)**  *[[43:03](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2583s)]*
+**[Leviticus 26:25](/bible/leviticus/26#v25)**  *[[43:20](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2600s)]*
 
 > <sup>[25](/bible/leviticus/26#v25)</sup> And I will bring a sword upon you, that shall avenge the quarrel of my covenant: and when ye are gathered together within your cities, I will send the pestilence among you; and ye shall be delivered into the hand of the enemy.
 
 - And when ye are gathered together within your cities, I will send the pestilence among you: We tried to gather together in many cities. One city in particular called Black Wall Street. What happened over there? They firebombed us from the sky. Why? Because of our disobedience. We have to always bring it right back home. We have to look at ourselves. We were the problems of this. We caused these issues because we broke God's commandments.
 
 
-**[Leviticus 26:33](/bible/leviticus/26#v33)**  *[[43:51](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2631s)]*
+**[Leviticus 26:33](/bible/leviticus/26#v33)**  *[[44:17](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2657s)]*
 
 > <sup>[33](/bible/leviticus/26#v33)</sup> And I will scatter you among the heathen, and will draw out a sword after you: and your land shall be desolate, and your cities waste.
 
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And your land shall be desolate, and your cities waste: And our land will be desolate and our cities waste. So before Assyria invaded Israel, before Babylon carried Judah captive, before Jerusalem fell to Rome, God already warned Israel about disobedience and how our disobedience would lead to our captivities. And he used the prophets to do it. But we always what? Disobeyed the prophets. And we always shut our ears when the prophets spoke. Same thing in these times. Okay? You have the Israelites rising up. We're telling our people repent for the kingdom of Lord is at hand. We're telling them to repent before thermal nuclear destruction. It's up to them if they want to listen. Okay? So sin destroyed our relationship with God. And that's something we must embed in our minds because we could talk about Esau going into slavery all day. But why is Esau ruling over us? Why is Ishmael ruling over us? What happened to God's people who were above all people? How did we get below? We got below because of what? Our sins.
 
 
-**[Jeremiah 2:11-15](/bible/jeremiah/2#v11)**  *[[46:11](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2771s)]*
+**[Jeremiah 2:11-15](/bible/jeremiah/2#v11)**  *[[46:35](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2795s)]*
 
 > <sup>[11](/bible/jeremiah/2#v11)</sup> Hath a nation changed their gods, which are yet no gods? but my people have changed their glory for that which doth not profit.
 
@@ -326,7 +326,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 > <sup>[15](/bible/jeremiah/2#v15)</sup> The young lions roared upon him, and yelled, and they made his land waste: his cities are burned without inhabitant.
 
 
-**[Jeremiah 5:25-29](/bible/jeremiah/5#v25)**  *[[49:31](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2971s)]*
+**[Jeremiah 5:25-29](/bible/jeremiah/5#v25)**  *[[49:52](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=2992s)]*
 
 > <sup>[25](/bible/jeremiah/5#v25)</sup> Your iniquities have turned away these things, and your sins have withholden good things from you.
 
@@ -357,7 +357,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - Shall not my soul be avenged on such a nation as this: So God said his soul is going to be avenged on a nation. And is that happening? Did that happen to our people? Absolutely. Absolutely. We are a walking example that God's word is faithful and true. Okay. We are a walking example of that.
 
 
-**[Jeremiah 7:23-24](/bible/jeremiah/7#v23)**  *[[51:40](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3100s)]*
+**[Jeremiah 7:23-24](/bible/jeremiah/7#v23)**  *[[52:01](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3121s)]*
 
 > <sup>[23](/bible/jeremiah/7#v23)</sup> But this thing commanded I them, saying, Obey my voice, and I will be your God, and ye shall be my people: and walk ye in all the ways that I have commanded you, that it may be well unto you.
 
@@ -388,14 +388,14 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And went backward, and not forward: Backward away from God. We're supposed to be going forward to the kingdom into God's hand. But what we doing? That's why Jeremiah calls us what? Backsliding children. You got a bunch of negroes here moonwalking away from the Most High God. That's what we're doing. That's what we're doing. Going away. Going backward away from the Most High God.
 
 
-**[Proverbs 14:34](/bible/proverbs/14#v34)**  *[[54:55](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3295s)]*
+**[Proverbs 14:34](/bible/proverbs/14#v34)**  *[[55:33](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3333s)]*
 
 > <sup>[34](/bible/proverbs/14#v34)</sup> Righteousness exalteth a nation: but sin is a reproach to any people.
 
 - But sin is a reproach to any people: You hear that? That's how we become a reproach unto the whole world. Why are we a reproach, brothers? Sin. Sin has made us a reproach. Sin has made us base.
 
 
-**[2 Chronicles 36:15-16](/bible/2-chronicles/36#v15)**  *[[55:48](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3348s)]*
+**[2 Chronicles 36:15-16](/bible/2-chronicles/36#v15)**  *[[56:04](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3364s)]*
 
 > <sup>[15](/bible/2-chronicles/36#v15)</sup> And the Lord God of their fathers sent to them by his messengers, rising up betimes, and sending; because he had compassion on his people, and on his dwelling place:
 
@@ -416,7 +416,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - Until the wrath of the Lord arose against his people, till there was no remedy: And there was no remedy. No remedy. No remedy. So think about this illustration, right? A father who established rules for his household. The father discipline does not mean he no longer loves his children, but neither can his children... But neither can his children assume that love removes accountability. We cannot assume that the father's love for us removes us being held accountable. We will be held accountable for everything that we do.
 
 
-**[2 Kings 17:7-23](/bible/2-kings/17#v7)**  *[[1:00:19](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3619s)]*
+**[2 Kings 17:7-23](/bible/2-kings/17#v7)**  *[[1:01:02](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=3662s)]*
 
 > <sup>[7](/bible/2-kings/17#v7)</sup> For so it was, that the children of Israel had sinned against the Lord their God, which had brought them up out of the land of Egypt, from under the hand of Pharaoh king of Egypt, and had feared other gods,
 
@@ -499,7 +499,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 > <sup>[23](/bible/2-kings/17#v23)</sup> Until the Lord removed Israel out of his sight, as he had said by all his servants the prophets. So was Israel carried away out of their own land to Assyria unto this day.
 
 
-**[1 Kings 11:9-13](/bible/1-kings/11#v9)**  *[[1:08:28](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4108s)]*
+**[1 Kings 11:9-13](/bible/1-kings/11#v9)**  *[[1:08:40](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4120s)]*
 
 > <sup>[9](/bible/1-kings/11#v9)</sup> And the Lord was angry with Solomon, because his heart was turned from the Lord God of Israel, which had appeared unto him twice,
 
@@ -518,7 +518,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 > <sup>[13](/bible/1-kings/11#v13)</sup> Howbeit I will not rend away all the kingdom; but will give one tribe to thy son for David my servant’s sake, and for Jerusalem’s sake which I have chosen.
 
 
-**[1 Kings 12:26-33](/bible/1-kings/12#v26)**  *[[1:09:21](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4161s)]*
+**[1 Kings 12:26-33](/bible/1-kings/12#v26)**  *[[1:10:08](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4208s)]*
 
 > <sup>[26](/bible/1-kings/12#v26)</sup> And Jeroboam said in his heart, Now shall the kingdom return to the house of David:
 >
@@ -553,7 +553,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - Even in the month which he had devised of his own heart; and ordained a feast: Making up their own stuff. Just like you have today with, what is that joint? Kwanzaa. You got Kwanzaa. You got all this stuff that people sell like, where are you getting that from? Because they're trying to get away from Esau's hell days. So they start making up, concocting whatever they can get that might be somewhat afroentric and they turn it into a day of worship or some kind of religion or whatever.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[1:12:21](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4341s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[1:13:04](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4384s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -568,7 +568,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - So the question is, did Assyria become stronger than the God of Israel or did he allow Assyria to execute judgment that he forewarned us about? So what is he doing with America? Same exact thing. No difference. The Most High is allowing America to do what he's doing to the so-called blacks and Hispanics here because we won't wake up. We won't wake up to who we are and we keep forsaking his laws. Now, that was northern kingdom. Let's get to Judah now.
 
 
-**[Jeremiah 25:4-11](/bible/jeremiah/25#v4)**  *[[1:14:08](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4448s)]*
+**[Jeremiah 25:4-11](/bible/jeremiah/25#v4)**  *[[1:14:40](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4480s)]*
 
 > <sup>[4](/bible/jeremiah/25#v4)</sup> And the Lord hath sent unto you all his servants the prophets, rising early and sending them; but ye have not hearkened, nor inclined your ear to hear.
 
@@ -613,7 +613,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And these nations shall serve the king of Babylon seventy years: So it was spoken. So it happened. God's word is faithful and true.
 
 
-**[Daniel 9:5-11](/bible/daniel/9#v5)**  *[[1:22:33](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=4953s)]*
+**[Daniel 9:5-11](/bible/daniel/9#v5)**  *[[1:23:57](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5037s)]*
 
 > <sup>[5](/bible/daniel/9#v5)</sup> We have sinned, and have committed iniquity, and have done wickedly, and have rebelled, even by departing from thy precepts and from thy judgments:
 
@@ -654,7 +654,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - Therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him: Because we've sinned against him.
 
 
-**[Psalms 137:1-6](/bible/psalms/137#v1)**  *[[1:27:29](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5249s)]*
+**[Psalms 137:1-6](/bible/psalms/137#v1)**  *[[1:28:14](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5294s)]*
 
 > <sup>[1](/bible/psalms/137#v1)</sup> By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.
 
@@ -683,7 +683,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - If I prefer not Jerusalem above my chief joy: So we have to, after we confess, we have to remember Jerusalem is our chief joy. Not Haiti, not Jamaica, not America, okay? Not Puerto Rico, not Cuba, wherever the hell we're from. Absolutely not. These are temporary holding cells for the children of Israel. These are temporary prisons for the children of Israel. We must desire Jerusalem above our chief joy. That has to be our chief joy. Y'all understand that?
 
 
-**[1 Maccabees 1:10-12](/bible/1-maccabees/1#v10)**  *[[1:30:13](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5413s)]*
+**[1 Maccabees 1:10-12](/bible/1-maccabees/1#v10)**  *[[1:31:10](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5470s)]*
 
 > <sup>[10](/bible/1-maccabees/1#v10)</sup> And there came out of them a wicked root, Antiochus surnamed Epiphanes, son of Antiochus the king, who had been an hostage at Rome, and he reigned in the hundred and thirty and seventh year of the kingdom of the Greeks.
 
@@ -700,7 +700,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 > <sup>[12](/bible/1-maccabees/1#v12)</sup> So this device pleased them well.
 
 
-**[John 11:47-48](/bible/john/11#v47)**  *[[1:32:10](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5530s)]*
+**[John 11:47-48](/bible/john/11#v47)**  *[[1:32:27](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5547s)]*
 
 > <sup>[47](/bible/john/11#v47)</sup> Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.
 >
@@ -713,7 +713,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - Vote or die. How about repent or die?
 
 
-**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[1:33:49](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5629s)]*
+**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[1:35:26](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5726s)]*
 
 - For since we departed from them we have had much sorrow. So this device pleased them well: That's it. So we have to understand that worldly accommodation cannot replace our obedience to the covenant that we made. And that's what these men were doing in the book of Maccabees. And that was the same trend that the Pharisees and scribes followed, thinking that some kind of worldly accommodation or agreement with the nations you could escape God's wrath. No, God want full obedience. He doesn't want you to … God hates coons. You understand that, right? God despises coons.
 
@@ -764,7 +764,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - And whosoever would not do according to the commandment of the king, he said, he should die: And he killed many of us that would not hearken unto his ways.
 
 
-**[2 Maccabees 6:1-9](/bible/2-maccabees/6#v1)**  *[[1:37:48](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5868s)]*
+**[2 Maccabees 6:1-9](/bible/2-maccabees/6#v1)**  *[[1:38:33](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=5913s)]*
 
 > <sup>[1](/bible/2-maccabees/6#v1)</sup> Not long after this the king sent an old man of Athens to compel the Jews to depart from the laws of their fathers, and not to live after the laws of God:
 
@@ -795,7 +795,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 > <sup>[9](/bible/2-maccabees/6#v9)</sup> And whoso would not conform themselves to the manners of the Gentiles should be put to death. Then might a man have seen the present misery.
 
 
-**[1 Corinthians 9:24-25](/bible/1-corinthians/9#v24)**  *[[1:40:22](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6022s)]*
+**[1 Corinthians 9:24-25](/bible/1-corinthians/9#v24)**  *[[1:41:13](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6073s)]*
 
 > <sup>[24](/bible/1-corinthians/9#v24)</sup> Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.
 
@@ -814,7 +814,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - But we an incorruptible: Okay, we're supposed to run the race with temperance so we could receive that incorruptible crown, meaning eternal life with Christ. They that do it, they run the race that's for idolatry, butt ass naked, running a race. How you think they know they uncircumcised? You think Greece was just walking around checking people's pants? Because a lot of those sporting events, you was butt naked. That's how they knew whether you were circumcised or not.
 
 
-**[2 Maccabees 6:7-9](/bible/2-maccabees/6#v7)**  *[[1:42:44](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6164s)]*
+**[2 Maccabees 6:7-9](/bible/2-maccabees/6#v7)**  *[[1:43:09](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6189s)]*
 
 > <sup>[7](/bible/2-maccabees/6#v7)</sup> And in the day of the king’s birth every month they were brought by bitter constraint to eat of the sacrifices; and when the feast of Bacchus was kept, the Jews were compelled to go in procession to Bacchus, carrying ivy.
 
@@ -833,7 +833,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 - Then might a man have seen the present misery: So that's what they tried to use during the time of Greece to oppress us and force us to follow their ways. Now let's move on to Rome.
 
 
-**[Matthew 23:37-39](/bible/matthew/23#v37)**  *[[1:43:35](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6215s)]*
+**[Matthew 23:37-39](/bible/matthew/23#v37)**  *[[1:44:28](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6268s)]*
 
 > <sup>[37](/bible/matthew/23#v37)</sup> O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!
 
@@ -856,7 +856,7 @@ tags: ["IUIC in the ClassRoom", "obedience", "repentance"]
 
 <div class="reading">
 
-Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6319s)]*
+Reading from On-screen image  *[[1:45:32](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6332s)]*
 
 > A colonized mind will fight harder to protect the master's image
 
@@ -869,7 +869,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 </div>
 
 
-**[Matthew 23:37-39](/bible/matthew/23#v37)**  *[[1:46:48](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6408s)]*
+**[Matthew 23:37-39](/bible/matthew/23#v37)**  *[[1:46:56](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6416s)]*
 
 > <sup>[37](/bible/matthew/23#v37)</sup> O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!
 
@@ -884,7 +884,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - For I say unto you, Ye shall not see me henceforth: So what was Christ making reference to? Christ was making reference to his death, right? Him going to sit on the right hand of the father. And then 30 something years after that, what happened? Huh? 70 AD.
 
 
-**[Matthew 24:1-2](/bible/matthew/24#v1)**  *[[1:47:31](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6451s)]*
+**[Matthew 24:1-2](/bible/matthew/24#v1)**  *[[1:47:53](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6473s)]*
 
 > <sup>[1](/bible/matthew/24#v1)</sup> And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple.
 
@@ -895,7 +895,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - There shall not be left here one stone upon another, that shall not be thrown down: And Christ prophesied it.
 
 
-**[Luke 21:20-24](/bible/luke/21#v20)**  *[[1:48:19](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6499s)]*
+**[Luke 21:20-24](/bible/luke/21#v20)**  *[[1:49:14](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6554s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -928,7 +928,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Until the times of the Gentiles be fulfilled: We are still in the time of the Gentiles because that rock has not returned yet and smoke the foot of the great statue we read about in Daniel 2:43-44 on down. So that means the Israelites will be still in the land of their enemies and that the current inhabitants of Israel today are extreme impostors, blasphemers, synagogue of Satan. That's what the Bible is telling you. Crystal clear. Can't be confused unless you're in Christianity, of course. Okay.
 
 
-**[Isaiah 10:5-15](/bible/isaiah/10#v5)**  *[[1:50:38](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6638s)]*
+**[Isaiah 10:5-15](/bible/isaiah/10#v5)**  *[[1:51:58](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=6718s)]*
 
 > <sup>[5](/bible/isaiah/10#v5)</sup> O Assyrian, the rod of mine anger, and the staff in their hand is mine indignation.
 
@@ -1105,7 +1105,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - As if the rod should shake itself against them that lift it up: So what is the Most High talking about? The Most High said he's going to do away with these nations. He's going to destroy these nations cuz they become very prideful against the children of Israel and they have not acknowledged that he used them as his whipping tool on this earth.
 
 
-**[Zechariah 1:14-15](/bible/zechariah/1#v14)**  *[[1:58:10](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7090s)]*
+**[Zechariah 1:14-15](/bible/zechariah/1#v14)**  *[[1:58:14](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7094s)]*
 
 > <sup>[14](/bible/zechariah/1#v14)</sup> So the angel that communed with me said unto me, Cry thou, saying, Thus saith the Lord of hosts; I am jealous for Jerusalem and for Zion with a great jealousy.
 
@@ -1118,7 +1118,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - For I was but a little displeased, and they helped forward the affliction: And they helped forward our affliction until this very day. Until this very day.
 
 
-**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[1:59:08](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7148s)]*
+**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[1:59:21](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7161s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 
@@ -1137,7 +1137,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And will return and gather thee from all the nations, whither the Lord thy God hath scattered thee: Whither the Lord hath scattered us. And that scattering is outside of Jerusalem.
 
 
-**[Leviticus 26:40-42](/bible/leviticus/26#v40)**  *[[2:00:44](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7244s)]*
+**[Leviticus 26:40-42](/bible/leviticus/26#v40)**  *[[2:00:41](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7241s)]*
 
 > <sup>[40](/bible/leviticus/26#v40)</sup> If they shall confess their iniquity, and the iniquity of their fathers, with their trespass which they trespassed against me, and that also they have walked contrary unto me;
 
@@ -1156,7 +1156,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Then will I remember my covenant with Jacob, and also my covenant with Isaac, and also my covenant with Abraham will I remember: He's not going to do it just because of your prayer or because of whatever little bit of righteousness you think you have, which is like a menstruous rag. He ain't doing it for you or me or none of us. He's doing it because of what? He's going to remember that. And out of those three came what? The Messiah. So he's going to remember the covenant.
 
 
-**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[2:02:20](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7340s)]*
+**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[2:03:52](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7432s)]*
 
 > <sup>[14](/bible/2-chronicles/7#v14)</sup> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
 
@@ -1181,7 +1181,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And will forgive their sin, and will heal their land: So it's a process. It's a mandatory process. Not optional. Mandatory. Okay.
 
 
-**[Ezekiel 18:30-32](/bible/ezekiel/18#v30)**  *[[2:04:08](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7448s)]*
+**[Ezekiel 18:30-32](/bible/ezekiel/18#v30)**  *[[2:04:51](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7491s)]*
 
 > <sup>[30](/bible/ezekiel/18#v30)</sup> Therefore I will judge you, O house of Israel, every one according to his ways, saith the Lord God. Repent, and turn yourselves from all your transgressions; so iniquity shall not be your ruin.
 
@@ -1206,7 +1206,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 > <sup>[32](/bible/ezekiel/18#v32)</sup> For I have no pleasure in the death of him that dieth, saith the Lord God: wherefore turn yourselves, and live ye.
 
 
-**[Isaiah 55:6-7](/bible/isaiah/55#v6)**  *[[2:05:55](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7555s)]*
+**[Isaiah 55:6-7](/bible/isaiah/55#v6)**  *[[2:06:32](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7592s)]*
 
 > <sup>[6](/bible/isaiah/55#v6)</sup> Seek ye the Lord while he may be found, call ye upon him while he is near:
 
@@ -1221,7 +1221,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And to our God, for he will abundantly pardon: And to our God, for he will abundantly pardon us of our transgressions if we truly turn back to him. All right. If we truly turn back to him in sincerity.
 
 
-**[Acts 3:19-21](/bible/acts/3#v19)**  *[[2:06:44](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7604s)]*
+**[Acts 3:19-21](/bible/acts/3#v19)**  *[[2:07:35](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7655s)]*
 
 > <sup>[19](/bible/acts/3#v19)</sup> Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;
 
@@ -1238,7 +1238,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Which God hath spoken by the mouth of all his holy prophets since the world began: And the prophets always spoke about Christ from the beginning. Hell, Christ is the beginning. That's why he's the alpha and omega. Christ is the beginning. So, repentance is more than just identity. We see a lot of that going on online. Repentance is more than just I'm an Israelite, I'm in the truth. It's more than that.
 
 
-**[Matthew 3:7-9](/bible/matthew/3#v7)**  *[[2:08:19](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7699s)]*
+**[Matthew 3:7-9](/bible/matthew/3#v7)**  *[[2:08:56](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7736s)]*
 
 > <sup>[7](/bible/matthew/3#v7)</sup> But when he saw many of the Pharisees and Sadducees come to his baptism, he said unto them, O generation of vipers, who hath warned you to flee from the wrath to come?
 
@@ -1255,7 +1255,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And think not to say within yourselves, We have Abraham to our father: Don't think to say I'm an Israelite from Abraham, Isaac, and Jacob.
 
 
-**[John 8:39-44](/bible/john/8#v39)**  *[[2:09:13](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7753s)]*
+**[John 8:39-44](/bible/john/8#v39)**  *[[2:10:10](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=7810s)]*
 
 > <sup>[39](/bible/john/8#v39)</sup> They answered and said unto him, Abraham is our father. Jesus saith unto them, If ye were Abraham’s children, ye would do the works of Abraham.
 
@@ -1280,7 +1280,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it: And the father of it. Demons. That's was these Pharisees and scribes. Brothers got to watch their back. You don't know where else they gonna try to follow you.
 
 
-**[Luke 13:1-5](/bible/luke/13#v1)**  *[[2:13:34](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8014s)]*
+**[Luke 13:1-5](/bible/luke/13#v1)**  *[[2:13:44](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8024s)]*
 
 > <sup>[1](/bible/luke/13#v1)</sup> There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices.
 
@@ -1299,7 +1299,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 > <sup>[5](/bible/luke/13#v5)</sup> I tell you, Nay: but, except ye repent, ye shall all likewise perish.
 
 
-**[Ezekiel 16:45](/bible/ezekiel/16#v45)**  *[[2:15:15](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8115s)]*
+**[Ezekiel 16:45](/bible/ezekiel/16#v45)**  *[[2:16:10](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8170s)]*
 
 > <sup>[45](/bible/ezekiel/16#v45)</sup> Thou art thy mother’s daughter, that lotheth her husband and her children; and thou art the sister of thy sisters, which lothed their husbands and their children: your mother was an Hittite, and your father an Amorite.
 
@@ -1308,7 +1308,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Your mother was an Hittite, and your father an Amorite: You hear what God is comparing us to? The heathen. Why? For when we walk in sin. We want to hear, "Oh, Judah, Benjamin, Levi." No, we don't want to hear no tribe. No, you're walking like an Ammonite. Repent. Stop. Stop being a damn Hamite. Stop it. Walk with some sense. Walk with some dignity, some integrity. Keep the laws of God. Okay, but we can't walk as heathen because the covenants was given unto us. We got to keep the commandments of God. That's the oath that we made between us and the Most High.
 
 
-**[James 1:22](/bible/james/1#v22)**  *[[2:16:55](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8215s)]*
+**[James 1:22](/bible/james/1#v22)**  *[[2:17:31](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8251s)]*
 
 > <sup>[22](/bible/james/1#v22)</sup> But be ye doers of the word, and not hearers only, deceiving your own selves.
 
@@ -1317,7 +1317,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Deceiving your own selves: Cuz you just tricking your own selves. You're just going to destroy your own soul. That's all. We must keep the commandments of God. All right. So, the prophets of old time and new, both Old and New Testament, declared that salvation belongs to the Most High God. We must accept Christ as our Lord and Savior in order to receive salvation.
 
 
-**[Isaiah 43:10-11](/bible/isaiah/43#v10)**  *[[2:17:47](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8267s)]*
+**[Isaiah 43:10-11](/bible/isaiah/43#v10)**  *[[2:18:15](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8295s)]*
 
 > <sup>[10](/bible/isaiah/43#v10)</sup> Ye are my witnesses, saith the Lord, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.
 
@@ -1330,7 +1330,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And beside me there is no saviour: There is no savior but Christ. There is no savior but Christ.
 
 
-**[Isaiah 45:21](/bible/isaiah/45#v21)**  *[[2:18:38](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8318s)]*
+**[Isaiah 45:21](/bible/isaiah/45#v21)**  *[[2:18:56](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8336s)]*
 
 > <sup>[21](/bible/isaiah/45#v21)</sup> Tell ye, and bring them near; yea, let them take counsel together: who hath declared this from ancient time? who hath told it from that time? have not I the Lord? and there is no God else beside me; a just God and a Saviour; there is none beside me.
 
@@ -1343,7 +1343,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - There is none beside me: There is what? None beside me. There is none beside Christ. There is none beside him. So if God says salvation belongs to him, why do we put trust in politicians, present day military forces, people of the world? Why? No, we have to put our faith in the Most High, in Christ, by keeping his commandments, following his word, and being obedient. Remember the scripture says to humble ourselves before the Most High God, following his commandments.
 
 
-**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[2:20:22](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8422s)]*
+**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[2:20:26](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8426s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
@@ -1376,14 +1376,14 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - The zeal of the Lord of hosts will perform this: The zeal of the Lord of hosts will perform this.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[2:21:57](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8517s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[2:22:21](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8541s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
 - For he shall save his people from their sins: First purpose of Christ, to save us from our sins, especially the sins that we could not repent from. That's why he had to replace those animal sacrifices which were null, cuz he had to be that ultimate sacrifice for us, because there was certain sins that required our own blood, like breaking the Sabbath, adultery, right? Idolatry, your own blood. You were the sacrifice. You couldn't bring forth a bullock or a lamb for that. Your head had to roll. Christ replaced all of that.
 
 
-**[Luke 1:71](/bible/luke/1#v71)**  *[[2:22:49](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8569s)]*
+**[Luke 1:71](/bible/luke/1#v71)**  *[[2:23:26](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8606s)]*
 
 > <sup>[71](/bible/luke/1#v71)</sup> That we should be saved from our enemies, and from the hand of all that hate us;
 
@@ -1398,28 +1398,28 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
     That's why Zephaniah 2 verse 1 says what? Gather ye together. Gather ye together, oh nation, what? Not desired. We are the ones that are not desired.
 
 
-**[Revelation 3:14](/bible/revelation/3#v14)**  *[[2:23:41](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8621s)]*
+**[Revelation 3:14](/bible/revelation/3#v14)**  *[[2:24:13](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8653s)]*
 
 > <sup>[14](/bible/revelation/3#v14)</sup> And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;
 
 - These things saith the Amen, the faithful and true witness: So Christ is also called Amen. So all those scriptures that we read where we say amen to the word of the Most High God, we're in agreement with Christ because he's faithful. We understand that whatever he says is going to come to pass because the word amen translates to faithful, reliability and truth.
 
 
-**[Numbers 23:19](/bible/numbers/23#v19)**  *[[2:24:36](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8676s)]*
+**[Numbers 23:19](/bible/numbers/23#v19)**  *[[2:25:05](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8705s)]*
 
 > <sup>[19](/bible/numbers/23#v19)</sup> God is not a man, that he should lie; neither the son of man, that he should repent: hath he said, and shall he not do it? or hath he spoken, and shall he not make it good?
 
 - God is not a man, that he should lie: He didn't lie about Deuteronomy 28:15-68. So what makes you think he's going to lie about Deuteronomy 28:1 to 4? Keep the commandments because the word that he says is truthful. And we said amen to that in the book of Deuteronomy. We said amen to that, to the covenant. When you read chapter 27, we said amen to that and look what happened. We are the walking proof that this Bible is real. You want to know if the Bible's a real book, just look at the Negro. We are the walking proof. Okay?
 
 
-**[Psalms 89:34](/bible/psalms/89#v34)**  *[[2:25:31](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8731s)]*
+**[Psalms 89:34](/bible/psalms/89#v34)**  *[[2:25:50](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8750s)]*
 
 > <sup>[34](/bible/psalms/89#v34)</sup> My covenant will I not break, nor alter the thing that is gone out of my lips.
 
 - My covenant will I not break, nor alter the thing that is gone out of my lips: Amen. Everything he says is faithful and true. Okay, we're walking proof of that.
 
 
-**[Isaiah 55:10-11](/bible/isaiah/55#v10)**  *[[2:25:31](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8731s)]*
+**[Isaiah 55:10-11](/bible/isaiah/55#v10)**  *[[2:26:17](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8777s)]*
 
 > <sup>[10](/bible/isaiah/55#v10)</sup> For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater:
 >
@@ -1428,7 +1428,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - So shall my word be that goeth forth out of my mouth: it shall not return unto me void: So God's word is born. That's what it's saying there. It's the same thing we got to believe when he says he's going to come back and save us if we repent and turn back to him.
 
 
-**[2 Corinthians 1:20-21](/bible/2-corinthians/1#v20)**  *[[2:26:34](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8794s)]*
+**[2 Corinthians 1:20-21](/bible/2-corinthians/1#v20)**  *[[2:27:13](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8833s)]*
 
 > <sup>[20](/bible/2-corinthians/1#v20)</sup> For all the promises of God in him are yea, and in him Amen, unto the glory of God by us.
 
@@ -1445,7 +1445,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 > <sup>[21](/bible/2-corinthians/1#v21)</sup> Now he which stablisheth us with you in Christ, and hath anointed us, is God;
 
 
-**[Isaiah 47:3](/bible/isaiah/47#v3)**  *[[2:28:20](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8900s)]*
+**[Isaiah 47:3](/bible/isaiah/47#v3)**  *[[2:29:45](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8985s)]*
 
 > <sup>[3](/bible/isaiah/47#v3)</sup> Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.
 
@@ -1462,7 +1462,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - I will take vengeance, and I will not meet thee as a man: Christ said when he come back, he ain't coming back as the same man you put on the cross. He's coming back with his what? His extraterrestrial body, his glorified body. Power. Christ said he's coming back with power.
 
 
-**[John 17:5](/bible/john/17#v5)**  *[[2:29:57](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=8997s)]*
+**[John 17:5](/bible/john/17#v5)**  *[[2:30:23](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9023s)]*
 
 > <sup>[5](/bible/john/17#v5)</sup> And now, O Father, glorify thou me with thine own self with the glory which I had with thee before the world was.
 
@@ -1471,7 +1471,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - With the glory which I had with thee before the world was: Second Ezra 13, it talks about his word being like fire. Everything came from him just speaking. He didn't have to lift a finger. Everything was spoken. That's how powerful Christ was. That's how powerful he was. And he exemplified some of those attributes when he was in the flesh. But some of those things that he did when he was in flesh was also a similitude of what he did in the beginning. That's why he says, "I am the alpha and omega."
 
 
-**[Genesis 1:6-10](/bible/genesis/1#v6)**  *[[2:30:50](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9050s)]*
+**[Genesis 1:6-10](/bible/genesis/1#v6)**  *[[2:31:33](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9093s)]*
 
 > <sup>[6](/bible/genesis/1#v6)</sup> And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.
 
@@ -1490,7 +1490,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And God called the dry land Earth: And he called the dry land earth. So in the beginning, he just spoke about this and it happened. He formed the waters. He had power over the waters.
 
 
-**[Matthew 14:22-26](/bible/matthew/14#v22)**  *[[2:32:26](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9146s)]*
+**[Matthew 14:22-26](/bible/matthew/14#v22)**  *[[2:33:14](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9194s)]*
 
 > <sup>[22](/bible/matthew/14#v22)</sup> And straightway Jesus constrained his disciples to get into a ship, and to go before him unto the other side, while he sent the multitudes away.
 >
@@ -1507,7 +1507,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - They were troubled, saying, It is a spirit; and they cried out for fear: And they cried out for fear.
 
 
-**[Mark 4:35-40](/bible/mark/4#v35)**  *[[2:34:05](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9245s)]*
+**[Mark 4:35-40](/bible/mark/4#v35)**  *[[2:34:42](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9282s)]*
 
 > <sup>[35](/bible/mark/4#v35)</sup> And the same day, when the even was come, he saith unto them, Let us pass over unto the other side.
 
@@ -1528,7 +1528,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 > <sup>[40](/bible/mark/4#v40)</sup> And he said unto them, Why are ye so fearful? how is it that ye have no faith?
 
 
-**[Psalms 89:8-10](/bible/psalms/89#v8)**  *[[2:35:25](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9325s)]*
+**[Psalms 89:8-10](/bible/psalms/89#v8)**  *[[2:35:54](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9354s)]*
 
 > <sup>[8](/bible/psalms/89#v8)</sup> O Lord God of hosts, who is a strong Lord like unto thee? or to thy faithfulness round about thee?
 >
@@ -1539,7 +1539,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 > <sup>[10](/bible/psalms/89#v10)</sup> Thou hast broken Rahab in pieces, as one that is slain; thou hast scattered thine enemies with thy strong arm.
 
 
-**[Job 38:8-11](/bible/job/38#v8)**  *[[2:36:21](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9381s)]*
+**[Job 38:8-11](/bible/job/38#v8)**  *[[2:36:44](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9404s)]*
 
 > <sup>[8](/bible/job/38#v8)</sup> Or who shut up the sea with doors, when it brake forth, as if it had issued out of the womb?
 >
@@ -1554,7 +1554,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And said, Hitherto shalt thou come, but no further: This is how far you're going to go. And no further unless I tell you. Like, that's how we have tsunamis and tidal waves. If I want the tsunami to go further out into the inland and wipe out a whole bunch of Ammonites, Moabites, damn it, I'm going to say so. I'm going to tell you to do that. But till then, you don't move. You don't go past but so far.
 
 
-**[Psalms 107:23-30](/bible/psalms/107#v23)**  *[[2:37:11](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9431s)]*
+**[Psalms 107:23-30](/bible/psalms/107#v23)**  *[[2:37:36](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9456s)]*
 
 > <sup>[23](/bible/psalms/107#v23)</sup> They that go down to the sea in ships, that do business in great waters;
 
@@ -1579,7 +1579,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Then are they glad because they be quiet: That's the same thing he did in the New Testament when he rebuked the waves just by talking to it.
 
 
-**[Genesis 2:6-7](/bible/genesis/2#v6)**  *[[2:38:35](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9515s)]*
+**[Genesis 2:6-7](/bible/genesis/2#v6)**  *[[2:38:48](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9528s)]*
 
 > <sup>[6](/bible/genesis/2#v6)</sup> But there went up a mist from the earth, and watered the whole face of the ground.
 
@@ -1594,7 +1594,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And the Lord God formed man of the dust of the ground: So you have water, some form of water, and dust of the ground, right? Which makes what? Mud. Mud.
 
 
-**[John 9:6-7](/bible/john/9#v6)**  *[[2:40:07](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9607s)]*
+**[John 9:6-7](/bible/john/9#v6)**  *[[2:40:44](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9644s)]*
 
 > <sup>[6](/bible/john/9#v6)</sup> When he had thus spoken, he spat on the ground, and made clay of the spittle, and he anointed the eyes of the blind man with the clay,
 
@@ -1611,7 +1611,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Go, wash in the pool of Siloam: So he went, washed in the pool of Siloam. And when he came back, he regained his eyesight again. Okay. That's why I think there's another one where the same man, he put his hand on his face and said, "What do you see?" And he says, I saw men like trees. Where were men like trees? Where's the garden? Where do we read about the garden? In the Genesis. Christ brought him back to the beginning, cuz he was the one that created man in the beginning. So Christ exemplifies his power on this earth. He said he's coming back. He's coming back with greater power. He's coming back with greater power.
 
 
-**[Genesis 1:20-22](/bible/genesis/1#v20)**  *[[2:41:38](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9698s)]*
+**[Genesis 1:20-22](/bible/genesis/1#v20)**  *[[2:42:17](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9737s)]*
 
 > <sup>[20](/bible/genesis/1#v20)</sup> And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven.
 
@@ -1624,14 +1624,14 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And God blessed them, saying, Be fruitful, and multiply: That's why Christ was able to do what? Multiply what? Remember he multiplied what? Multiplied fish. Okay. He has control over all of that. All right. Even the loaves of bread, because he is the bread of life. Okay. Christ is the bread of life. Henceforth he can multiply bread. He is the man that created the abundance of the fishes in the beginning. Henceforth he can multiply fish.
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[2:43:13](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9793s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[2:43:34](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9814s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
 - And let them have dominion over the fish of the sea: So he gave them dominion, power over the fish of the sea, because he had power over the fish of the sea.
 
 
-**[Luke 5:4-6](/bible/luke/5#v4)**  *[[2:43:13](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9793s)]*
+**[Luke 5:4-6](/bible/luke/5#v4)**  *[[2:43:51](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9831s)]*
 
 > <sup>[4](/bible/luke/5#v4)</sup> Now when he had left speaking, he said unto Simon, Launch out into the deep, and let down your nets for a draught.
 >
@@ -1646,7 +1646,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - Nevertheless at thy word I will let down the net: And notice what it says, because it says at thy word I let down the net. It's the same word that he spoke in the book of Genesis in the beginning where he says let the fish multiply. Those were words. He gave the commandment. He gave the order and they did what he said. He spoke it into existence.
 
 
-**[Matthew 17:27](/bible/matthew/17#v27)**  *[[2:44:02](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9842s)]*
+**[Matthew 17:27](/bible/matthew/17#v27)**  *[[2:44:44](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9884s)]*
 
 > <sup>[27](/bible/matthew/17#v27)</sup> Notwithstanding, lest we should offend them, go thou to the sea, and cast an hook, and take up the fish that first cometh up; and when thou hast opened his mouth, thou shalt find a piece of money: that take, and give unto them for me and thee.
 
@@ -1659,7 +1659,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - That take, and give unto them for me and thee: And take this and give for me and thee. That was dominion over the fish. The same dominion he said when he said, "Have thou dominion. Where do you think Esau get these movies from, where we could talk to animals, have them do what we want? When he told Adam, "Have thou dominion," that was power over these creatures, not just simply naming them. No, it was more than that. He spoke this thing into existence. He said, "Peter, go here. Throw your net. You going to find this fish. This fish ate the coin. He spoke that into existence. And what do you think the fish did? He went and ate that coin. Swallowed up that coin that somebody had thrown in the ocean and he gave it to Peter. That's some power right there. That's a glimpse. That's a damn fingernail of Christ's power. He is the God of Genesis. And every knee is going to bow to Christ when he returns.
 
 
-**[Revelation 11:15](/bible/revelation/11#v15)**  *[[2:46:11](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9971s)]*
+**[Revelation 11:15](/bible/revelation/11#v15)**  *[[2:46:27](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=9987s)]*
 
 > <sup>[15](/bible/revelation/11#v15)</sup> And the seventh angel sounded; and there were great voices in heaven, saying, The kingdoms of this world are become the kingdoms of our Lord, and of his Christ; and he shall reign for ever and ever.
 
@@ -1668,7 +1668,7 @@ Reading from On-screen image  *[[1:45:19](https://www.youtube.com/watch?v=mLMEKE
 - And he shall reign for ever and ever: And he shall reign forever and ever. That's it. That's it.
 
 
-**[Revelation 19:11-16](/bible/revelation/19#v11)**  *[[2:47:00](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=10020s)]*
+**[Revelation 19:11-16](/bible/revelation/19#v11)**  *[[2:47:03](https://www.youtube.com/watch?v=mLMEKEVj_OE&t=10023s)]*
 
 > <sup>[11](/bible/revelation/19#v11)</sup> And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war.
 

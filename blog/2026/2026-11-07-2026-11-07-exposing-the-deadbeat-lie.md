@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "media", "women"]
 
 ## Introduction
 
-*[[7:00](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=420s)]* Shalom Israel. Happy Sabbath. I'm Captain Matthew, IUIC Austin. And this is the morning Sabbath class. All praise to the Lord. So as y'all have seen in the thumbnail, the class is exposing the deadbeat lie. It is an honor to be able to teach the nation of Israel. So the thing about this class is there are many systems, there are many agents of propaganda that are out and geared against black men in particular. When I say black men, I'm talking about you so-called Hispanics as well. All right? This the same thing for y'all as it is for Judah. All right? There's no difference. Don't think that there is. And if they do successfully take down Judah, who you think they coming after next? All right, if they do us away, they got to come after y'all. But it ain't going to happen because it's already written that we going to win. All right, but we have to expose these systems. Why? Because they're here and they're spread and they constantly devalue our image in society. So, we're here to give back that image to make sure that we come back as the men that God told us that we are.
+*[[8:38](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=518s)]* Shalom Israel. Happy Sabbath. I'm Captain Matthew, IUIC Austin. And this is the morning Sabbath class. All praise to the Lord. So as y'all have seen in the thumbnail, the class is exposing the deadbeat lie. It is an honor to be able to teach the nation of Israel. So the thing about this class is there are many systems, there are many agents of propaganda that are out and geared against black men in particular. When I say black men, I'm talking about you so-called Hispanics as well. All right? This the same thing for y'all as it is for Judah. All right? There's no difference. Don't think that there is. And if they do successfully take down Judah, who you think they coming after next? All right, if they do us away, they got to come after y'all. But it ain't going to happen because it's already written that we going to win. All right, but we have to expose these systems. Why? Because they're here and they're spread and they constantly devalue our image in society. So, we're here to give back that image to make sure that we come back as the men that God told us that we are.
 
 ## Scriptures Opened
 
-**[Proverbs 8:4](/bible/proverbs/8#v4)**  *[[9:28](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=568s)]*
+**[Proverbs 8:4](/bible/proverbs/8#v4)**  *[[10:41](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=641s)]*
 
 - Understand that we were at our most threatening when we were unified as men.
 
@@ -30,11 +30,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "media", "women"]
 - Unto you, O men, I call: God say he calls to the men. Women have their role to play as well. But without the men, the nation don't succeed. It is what it is. You're not going to have all power in this society and then do your men dirty and think that we going to rise as a people. Not going to happen. So, one of those pieces of propaganda is that term deadbeat.
 
 
-*[[11:13](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=673s)]* **Where the term deadbeat comes from** — Just like they say that we're in a cult when we say that we the Israelites and we follow what the Bible says, the term deadbeat was created in order to devalue us as men. Why? Because there were systems put in place that either removed us from the home, that overly incarcerated us, that put us to death unjustly, or made it a fun thing to commit debauchery. Now, where would that term deadbeat come from? Well, let's get that first article.
+*[[11:09](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=669s)]* **Where the term deadbeat comes from** — Just like they say that we're in a cult when we say that we the Israelites and we follow what the Bible says, the term deadbeat was created in order to devalue us as men. Why? Because there were systems put in place that either removed us from the home, that overly incarcerated us, that put us to death unjustly, or made it a fun thing to commit debauchery. Now, where would that term deadbeat come from? Well, let's get that first article.
 
 <div class="reading">
 
-Reading from An article on the origins of the deadbeat dad label (on screen)  *[[11:13](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=673s)]*
+Reading from An article on the origins of the deadbeat dad label (on screen)  *[[11:59](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=719s)]*
 
 > Deadbeat Dad origins. The Deadbeat Dad label originates from a 1986 CBS report titled The Vanishing Family: The Crisis in Black America.
 
@@ -55,7 +55,7 @@ Reading from An article on the origins of the deadbeat dad label (on screen)  *[
 </div>
 
 
-*[[15:08](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=908s)]* **In The News: CBS documentary The Vanishing Family: Crisis in Black America (1986), the first two minutes. In the clip: "Raise your hand if you would like to be married to your baby's father."** — First of all, I want you to see how young all of them women look. How young they really are in that video. And they say, "Well, how many of you would like to be married to your baby's father?" That right there, that is a community curse to where we're not looked at as husbands, wives, we're looked at as baby mamas and baby daddies. You can say whatever you want about the man, but at the same time, y'all have kids. And this is not an attack on black women. This is not a divide on black men and black women. This is to show that systemic biases and oppression attributed to all of the stuff that we going to see today in this class. It was by design, right? And the design is to keep the black household divided. That's why they separated the men, right? The men and the women, they separate them. They talk to the women over here by their self and they talk to the men over there by their self. Why do they do that? So to keep us divided.
+*[[15:25](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=925s)]* **In The News: CBS documentary The Vanishing Family: Crisis in Black America (1986), the first two minutes. In the clip: "Raise your hand if you would like to be married to your baby's father."** — First of all, I want you to see how young all of them women look. How young they really are in that video. And they say, "Well, how many of you would like to be married to your baby's father?" That right there, that is a community curse to where we're not looked at as husbands, wives, we're looked at as baby mamas and baby daddies. You can say whatever you want about the man, but at the same time, y'all have kids. And this is not an attack on black women. This is not a divide on black men and black women. This is to show that systemic biases and oppression attributed to all of the stuff that we going to see today in this class. It was by design, right? And the design is to keep the black household divided. That's why they separated the men, right? The men and the women, they separate them. They talk to the women over here by their self and they talk to the men over there by their self. Why do they do that? So to keep us divided.
 
 *[[17:06](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=1026s)]* **In The News: A young mother, in the clip: "I wouldn't want no man holding me down because I think I can make it as a single parent." ... "Not really. I didn't have a father."** — And who knows, this is 1986. You have the drug epidemic, the so-called war on drugs, which was a target by Richard Nixon and his presidential candidacy to come against black people, black men in particular. We were overly incarcerated. We got extreme jail sentences. We got pushed out the house. The welfare state started. It was a whole bunch of stuff. Now, "I don't need no man. I mean, I got my child to think about." What? "I can't think about a whole family." What are you talking about? You're not thinking about the family by yourself. If a man is in the house with you, both of y'all are taking care of that child. You understand what I'm saying? Like, if that be the case, why do you not want a family, but you start a family? That doesn't make sense. That's why morality has to come back to us as a people. Morality has to return back to the household of the nation of Israel. And you wonder why they starting to push this whole multiple wives thing on us now. Why? Because that's the lust that comes after the men and the women. That's the lust. They play on our lust all the time. They've been doing it for decades. Now we exposing it. And who gets the butt end of the lust? We do, us as black men. We get put on child support. We get kicked out the house. We get slandered. We get all of that stuff after our lust is fulfilled.
 
@@ -65,7 +65,7 @@ Reading from An article on the origins of the deadbeat dad label (on screen)  *[
 
 *[[21:09](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=1269s)]* **In The News: The narrator, in the clip: "Three out of four children had both parents at home. That is true no longer. Most black children are now growing up without their fathers. The result is a world turned upside down as children copy what they see and repeat what they learn."** — So it said the world is turned upside down. 25 years before this three out of four children grew up in a two parent household. Three out of four. So in a 25 year span what happened? Did we just all of a sudden become debaucherous after we fought for our rights? We were just in our right state of mind to fight for equality, and then after we got equality, now we no longer take care of our neighborhood and our communities? That doesn't make sense. Something had to have happened.
 
-**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[22:08](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=1328s)]*
+**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[23:27](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=1407s)]*
 
 - Something had to have happened in order for us to go from three out of four being a two parent household to one in four being a two parent household.
 
@@ -97,7 +97,7 @@ Reading from An article on the origins of the deadbeat dad label (on screen)  *[
 
 <div class="reading">
 
-Reading from An article on recent stats: black men, fertility and fatherhood (on screen)  *[[30:03](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=1803s)]*
+Reading from An article on recent stats: black men, fertility and fatherhood (on screen)  *[[31:05](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=1865s)]*
 
 > Black men fertility. Men under age 50. Black demographics. 46% of black men aged 15 to 49 have had a biological child.
 >
@@ -114,7 +114,7 @@ Reading from An article on recent stats: black men, fertility and fatherhood (on
 </div>
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[33:42](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2022s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[33:59](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2039s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -125,11 +125,11 @@ Reading from An article on recent stats: black men, fertility and fatherhood (on
 - But statistically, that white man was just put to shame. Ain't no way y'all going to say, "Yeah, 80% of black children grow up without a father." That's a lie. And ever since the Israelites been talking about marriage, more people have gotten married. A lot of people are getting married. There's a lot of people we talk to on the street on a day-to-day basis, and a lot of men that we run into, a lot of them be married. A lot of them be sitting there with their wives.
 
 
-*[[37:23](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2243s)]* **Divided by economics** — So, there's a reason why a lot of the black men, 54% don't have kids. And it's because in society, what's pushed on social media? "Oh, I'mma get pregnant by this guy and then I'mma leave him and put him on child support." And it was told to us throughout society that in order to be a real man, you got to be making a certain amount of money. So now that men are going out and making that certain amount of money, now you want to get their seed so that they can go ahead and pay child support. I'm telling you, they got us in a trick bag. And all of this is doing is keeping us divided. That's all it's doing. It's keeping the black men and the black women separated from one another. And they're doing it through economics. They're doing it through education. The same thing that you thought was going to save us. You thought politics would save us. That's not going to work because they divide us by politics. You thought education was going to save us, they divide us by education. "I got a PhD. I got this. I got that." They divide us by education. They divide us by businesses, by economics. "Oh, I make this much. I need somebody to make that much." What does your amount of money have to do with us as a nation? If you're not doing anything to help your nation as a whole, what are you doing? What are you doing? That is a bigger threat than you being able to splurge on yourself. You don't believe me? Just ask some of them athletes that try to help their people when their financial handlers prevent them from spending money on their people. Just like with Muhammad Ali. He said, "I'm not going to no war to fight no other nation that ain't got no problem with me." They stopped him from boxing. They hit him in his pockets. And that's exactly what they do to black people who stand up. Black men that stand up, they hit us hard.
+*[[37:26](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2246s)]* **Divided by economics** — So, there's a reason why a lot of the black men, 54% don't have kids. And it's because in society, what's pushed on social media? "Oh, I'mma get pregnant by this guy and then I'mma leave him and put him on child support." And it was told to us throughout society that in order to be a real man, you got to be making a certain amount of money. So now that men are going out and making that certain amount of money, now you want to get their seed so that they can go ahead and pay child support. I'm telling you, they got us in a trick bag. And all of this is doing is keeping us divided. That's all it's doing. It's keeping the black men and the black women separated from one another. And they're doing it through economics. They're doing it through education. The same thing that you thought was going to save us. You thought politics would save us. That's not going to work because they divide us by politics. You thought education was going to save us, they divide us by education. "I got a PhD. I got this. I got that." They divide us by education. They divide us by businesses, by economics. "Oh, I make this much. I need somebody to make that much." What does your amount of money have to do with us as a nation? If you're not doing anything to help your nation as a whole, what are you doing? What are you doing? That is a bigger threat than you being able to splurge on yourself. You don't believe me? Just ask some of them athletes that try to help their people when their financial handlers prevent them from spending money on their people. Just like with Muhammad Ali. He said, "I'm not going to no war to fight no other nation that ain't got no problem with me." They stopped him from boxing. They hit him in his pockets. And that's exactly what they do to black people who stand up. Black men that stand up, they hit us hard.
 
 <div class="reading">
 
-Reading from An article on black family household stats (on screen)  *[[39:43](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2383s)]*
+Reading from An article on black family household stats (on screen)  *[[40:17](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2417s)]*
 
 > Family structure. Culturally, black Americans have long highly valued romantic partnerships, marriage and children.
 
@@ -142,7 +142,7 @@ Reading from An article on black family household stats (on screen)  *[[39:43](h
 </div>
 
 
-**[Exodus 1:10-12](/bible/exodus/1#v10)**  *[[41:49](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2509s)]*
+**[Exodus 1:10-12](/bible/exodus/1#v10)**  *[[42:43](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2563s)]*
 
 > <sup>[10](/bible/exodus/1#v10)</sup> Come on, let us deal wisely with them; lest they multiply, and it come to pass, that, when there falleth out any war, they join also unto our enemies, and fight against us, and so get them up out of the land.
 
@@ -159,7 +159,7 @@ Reading from An article on black family household stats (on screen)  *[[39:43](h
 
 <div class="reading">
 
-Reading from An article on black family household stats, continued (on screen)  *[[45:26](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2726s)]*
+Reading from An article on black family household stats, continued (on screen)  *[[46:00](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=2760s)]*
 
 > From 1987 to 2017, the rates of cohabitation among black women ages 19 to 44 increased from 36% to 62%. A rate similar to that seen among women from other racial groups.
 
@@ -192,7 +192,7 @@ Reading from An article on black family household stats, continued (on screen)  
 </div>
 
 
-**[Matthew 12:29](/bible/matthew/12#v29)**  *[[52:55](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3175s)]*
+**[Matthew 12:29](/bible/matthew/12#v29)**  *[[53:56](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3236s)]*
 
 - So they've provided for their house. We are commanded to provide for our houses. Okay. The reason why is because black men are the backbone of the house. That's who we are. We are the structure, the order, and the discipline of the household. But there's a reason why the households remain divided. It's by design.
 
@@ -205,7 +205,7 @@ Reading from An article on black family household stats, continued (on screen)  
 - My wife calls me a contrarian because everything that everybody finds good and popular, I do the opposite. I really be untrusting. I'm like, "Hold on. Wait a minute. Why they making that look cool? That ain't never been cool before. Why they doing it now? Nope. I'm not doing it. I'm not dealing with it." It was never cool before. See, when you had like Jim Jones and you had all of those little white cults that had polygamy going on, you could look up documentaries on Hulu, Netflix, all of those little cults that had multiple wives in polygamy. There was always something wrong. There was always something wrong. Now all of a sudden they're trying to promote multiple wives and polygamy to the black community. Come on now. There's got to be something wrong with that.
 
 
-**[Genesis 2:23-24](/bible/genesis/2#v23)**  *[[55:38](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3338s)]*
+**[Genesis 2:23-24](/bible/genesis/2#v23)**  *[[56:20](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3380s)]*
 
 - Let alone the fact that the first marriage on earth was Adam. Sister wives, it started with them. Don't follow them. Don't follow them. This is the first marriage.
 
@@ -216,7 +216,7 @@ Reading from An article on black family household stats, continued (on screen)  
 - Therefore shall a man leave his father and his mother: Therefore shall a man leave father and mother, cleave to his wife, and they two shall be one flesh. It was always two, no matter what was allowed beforehand. You understand? Because they gonna automatically go to the examples of men having more than one wife. Not to mention the fact that, yeah, when David had more than one wife, he committed murder. He repented of it, but he committed murder and adultery. Took the man's wife. There was another man, well, Abigail, Nabal got merked and his wife got took. Then the crime that David committed forced his son to take all of his wives. Damn. Then that destroyed his family. Then when Solomon was born, he had multiple wives, went off into idolatry, repented for it, but still went off into idolatry. That created the split of the nation of Israel. All because men wanted to follow after they lust. And yes, it was something that happened. It was allowed back then. But the Lord said he going to have mercy on whom he will have mercy.
 
 
-**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[57:42](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3462s)]*
+**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[58:15](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3495s)]*
 
 - The first marriage was one man, one woman.
 
@@ -227,11 +227,11 @@ Reading from An article on black family household stats, continued (on screen)  
 - And let every woman have her own husband: There's no polygamy and no polyamory and none of that stuff. All right. Why do they do this? Because they know that there's a lust inside of us. It been there. We've been going after other nations. Remember, there was a brother in the wilderness who took a doggone Moabite woman in the tent. You know what I'm saying? And he got killed by doing that. So, yes, things happened in the Bible. We weren't always righteous doing it. Just because it happened doesn't mean it was always righteous. Hell, Levi has sodomite houses. Y'all going to start that, too? Y'all going to start that, too? You going get some sodomite houses and go and freak with them? Oh, you're not going to do that part, huh? Benji, too. Y'all not going to do that part, huh? But y'all want the multiple wives part. Make it make sense. Make it make sense.
 
 
-*[[59:30](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3570s)]* **In The News: Video: the absent father lie was built by design. The narrator, in the clip: "After slavery ended, white lawmakers needed a new system to control black people. So, they created black codes. These laws criminalized everyday life for freed men."** — So it's said that the black codes arrested us for everything. It's still going on today. Blacks and Hispanics alike are stopped. "Hey, where's your ID?" Sometimes they be asking you for your passport. Who the hell walking around holding their passport? You understand? "Oh, what are you doing here? You just standing around? That's loitering. Oh, you just, you're over here walking with your son. Y'all on a morning walk? I need to see your ID. Do you live in this neighborhood?" They still do the same thing today.
+*[[59:40](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3580s)]* **In The News: Video: the absent father lie was built by design. The narrator, in the clip: "After slavery ended, white lawmakers needed a new system to control black people. So, they created black codes. These laws criminalized everyday life for freed men."** — So it's said that the black codes arrested us for everything. It's still going on today. Blacks and Hispanics alike are stopped. "Hey, where's your ID?" Sometimes they be asking you for your passport. Who the hell walking around holding their passport? You understand? "Oh, what are you doing here? You just standing around? That's loitering. Oh, you just, you're over here walking with your son. Y'all on a morning walk? I need to see your ID. Do you live in this neighborhood?" They still do the same thing today.
 
 *[[1:00:35](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3635s)]* **In The News: The narrator, in the clip: "So ask yourself, was it the people or the policy? The lie of the absent black father wasn't born in our neighborhoods. It was built in courtrooms, jails, and boardrooms."** — So it was built, that lie was built. It was constructed so that we would not look at ourselves as the black saviors that we are. That's why it's important for us to know our history, to know who we are. Be proud of who you are. You are one of the kings and priests of the nation of Israel, called to be one of the saviors of this nation. And that's what they fear. That's why they said negro unity was the biggest threat. And that's why they always came after us. They came after the black men in Exodus.
 
-**[Exodus 1:15-16](/bible/exodus/1#v15)**  *[[1:02:29](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3749s)]*
+**[Exodus 1:15-16](/bible/exodus/1#v15)**  *[[1:03:50](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3830s)]*
 
 - Let's go to Exodus 1 and see, from the Old Testament to the New Testament, let's see if they was really trying to keep the black men around. And when I say black men, I'm talking about Israelite men.
 
@@ -242,7 +242,7 @@ Reading from An article on black family household stats, continued (on screen)  
 - If it be a son, then ye shall kill him: Why would they want to kill the sons?
 
 
-**[Exodus 1:9-10](/bible/exodus/1#v9)**  *[[1:03:29](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3809s)]*
+**[Exodus 1:9-10](/bible/exodus/1#v9)**  *[[1:04:16](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3856s)]*
 
 > <sup>[9](/bible/exodus/1#v9)</sup> And he said unto his people, Behold, the people of the children of Israel are more and mightier than we:
 
@@ -253,7 +253,7 @@ Reading from An article on black family household stats, continued (on screen)  
 - And fight against us: They wasn't worried about the women fighting against them. Because guess what? Without the men, y'all are vulnerable. You don't believe me? Just look at what happened with the so-called DEI hires and all those government jobs that black women lost. You push the black men away. Now you have no defense. Then when they take whatever they give you, what are you going to do about it? What you going to do about it? "Yeah, we gave you the job and we took it back. What you going to do about it?" Nothing. That's why black men were the threat. Because we going to do something about it. Whether it's going to cost us our lives or our freedom, we're going to do something about it, because that's how men are. You're not just going to play with me like that. Now with the laws of God, now we have the right mind and the right spirit to fight back. And how do we do that? By rebuilding the family. By teaching our men that this is how we need to walk. This is what we need to do.
 
 
-**[Sirach 30:1-6](/bible/sirach/30#v1)**  *[[1:05:11](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3911s)]*
+**[Sirach 30:1-6](/bible/sirach/30#v1)**  *[[1:05:58](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=3958s)]*
 
 > <sup>[1](/bible/sirach/30#v1)</sup> He that loveth his son causeth him oft to feel the rod, that he may have joy of him in the end.
 >
@@ -282,7 +282,7 @@ Reading from An article on black family household stats, continued (on screen)  
 
 <div class="reading">
 
-Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4257s)]*
+Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:11:26](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4286s)]*
 
 > Factor two, father. The men of the household must be housebroken to ensure that junior will grow up with the right social training and attitudes.
 
@@ -317,7 +317,7 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 </div>
 
 
-**[Genesis 18:18-19](/bible/genesis/18#v18)**  *[[1:17:09](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4629s)]*
+**[Genesis 18:18-19](/bible/genesis/18#v18)**  *[[1:18:09](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4689s)]*
 
 > <sup>[18](/bible/genesis/18#v18)</sup> Seeing that Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?
 >
@@ -330,7 +330,7 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 - And they shall keep the way of the Lord, to do justice and judgment: Why would God bless Abraham? Because he knew Abraham would control his house. And if the word control offends you, then you have your own personal issues to get over. You have no opinion when white man controls your paycheck, when Esau controls your job, when he controls whether or not you get a promotion, whether he controls whether or not you get treated like a DEI hire. But soon as a black man comes with some sort of order and structure, now it's a problem. Now there's abuse. Now he's physically and mentally and verbally abusive. No, sometimes you need to be quiet and sit down.
 
 
-**[Deuteronomy 4:5-6](/bible/deuteronomy/4#v5)**  *[[1:19:07](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4747s)]*
+**[Deuteronomy 4:5-6](/bible/deuteronomy/4#v5)**  *[[1:19:50](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4790s)]*
 
 > <sup>[5](/bible/deuteronomy/4#v5)</sup> Behold, I have taught you statutes and judgments, even as the Lord my God commanded me, that ye should do so in the land whither ye go to possess it.
 
@@ -341,14 +341,14 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 - Surely this great nation is a wise and understanding people: They not saying that today. They're not saying this is a wise and understanding people today. They looking at saying 80% of black fathers are not in the home. "This is apocalyptic behavior. There's no way that these people could be just and holy." That's why all of their churches are full of women. That's why their households are destroyed. They can say all of these things because we're giving them the ammo to. It all stops when we provide for ourselves. It all stops when we come back as the men that God created us to be.
 
 
-**[Deuteronomy 4:9](/bible/deuteronomy/4#v9)**  *[[1:21:43](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4903s)]*
+**[Deuteronomy 4:9](/bible/deuteronomy/4#v9)**  *[[1:22:01](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4921s)]*
 
 > <sup>[9](/bible/deuteronomy/4#v9)</sup> Only take heed to thyself, and keep thy soul diligently, lest thou forget the things which thine eyes have seen, and lest they depart from thy heart all the days of thy life: but teach them thy sons, and thy sons’ sons;
 
 - But teach them thy sons, and thy sons' sons: Why would you teach your sons and your sons' sons? You do teach your daughters as well, but why did it signify the sons and the sons' sons? Because those are the warriors. Those are the avengers. Those are the ones that's going to come back after time and still uphold the things that you taught them.
 
 
-**[Deuteronomy 6:6-7](/bible/deuteronomy/6#v6)**  *[[1:22:30](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4950s)]*
+**[Deuteronomy 6:6-7](/bible/deuteronomy/6#v6)**  *[[1:22:41](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=4961s)]*
 
 > <sup>[6](/bible/deuteronomy/6#v6)</sup> And these words, which I command thee this day, shall be in thine heart:
 >
@@ -357,7 +357,7 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 - And thou shalt teach them diligently unto thy children: We supposed to teach our children this Bible all the time. But you know what they got us teaching our kids? Hands on your knees. They got us teaching our kids about Christmas. Y'all just had them in Halloween costumes last week. Now y'all about to teach them that Thanksgiving is a time to come together for family. No, it's not. Halloween is demonic and Thanksgiving is the celebration of the slaughter of your family members.
 
 
-**[Job 14:4](/bible/job/14#v4)**  *[[1:23:22](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5002s)]*
+**[Job 14:4](/bible/job/14#v4)**  *[[1:23:57](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5037s)]*
 
 - "Well, that's not why I celebrated." It don't matter what you think in your mind. It is what it is. It was made as a holiday to celebrate the destruction of your people where they come together and feast on it.
 
@@ -368,7 +368,7 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 - But where's Galatians 3 when black codes was there? Where's Galatians 3 with the school to prison pipeline? Where's Galatians 3 with redlining? Where's Galatians 3 when they just said that 80% of our households are absent with fathers? What happened to that? Where's Galatians 3 then? With the mass incarceration, with the private prisons making contracts that says we're going to keep this prison 90, 95, 97% filled, with all of the millions of dollars that get repaid to black men that spend 30, 40, 20, 50 years in jail behind crimes that they never committed. Where's Galatians 3:28 then? That's how they break your backbone. They do it with religion now. They make you love everybody while everybody still hates you.
 
 
-**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[1:27:23](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5243s)]*
+**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[1:28:02](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5282s)]*
 
 - This is why this is important. Because when the father is in the household and he's providing and he's doing what he's supposed to do according to the laws of God, who is going to go against that? Who is going to be able to stop us? Who's going to be able to stand against the children of the Lord? Who's going to be able to do it? Not one. That's why real men is returning.
 
@@ -418,7 +418,7 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 - Not greedy of filthy lucre: You could lock all of the doors and take all of the money from the people. See how crazy that sounds? "I'm not a bishop, so I can have multiple wives." But what about all the other aspects? What about all the other ones? This is why y'all got to stop listening to them doggone pastors. Those are the jelly backbone people that Bill Cooper was talking about. Some of them, I pray that they repent. But some of them, they seared with a hot iron. They don't want black men to be ordered and structured cuz they not ordered and structured. They don't even know what order and structure looks like. It looks like abuse to them. Just like how it looks to the women, it looks like abuse to them, too. Cuz they don't know how to operate in order and structure and discipline.
 
 
-**[Colossians 3:18-19](/bible/colossians/3#v18)**  *[[1:35:35](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5735s)]*
+**[Colossians 3:18-19](/bible/colossians/3#v18)**  *[[1:36:20](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5780s)]*
 
 > <sup>[18](/bible/colossians/3#v18)</sup> Wives, submit yourselves unto your own husbands, as it is fit in the Lord.
 
@@ -429,20 +429,20 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 - Husbands, love your wives, and be not bitter against them: Don't be bitter against your wives. If you're teaching your wife, if y'all agree together, Sirach 25 and one, if y'all agree together, if y'all have the same mindset, cuz remember your wife has your mind. Whatever you see in her that you don't like, it's in you. So fix you and that'll help fix her. But why would you be bitter? Why would you argue? I don't argue with my wife. I don't argue. I don't do that. I never really did argue. What's said is, that's what's said. It is not going to change, because I'm not telling you something that's evil. I'm not telling you something that's wicked. I'm not telling you something that's harmful. This is the order and structure that we want in our house and this is how it's going to get. And I say we want in our house because she agrees with me.
 
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:38:07](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5887s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:38:24](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5904s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
 - A man and a wife that agree together: The Lord is beautified in that. Beautified in that.
 
 
-*[[1:38:57](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5937s)]* **Not made by man** — Go to the Charleston White video. And I don't agree with a lot of stuff that he say, but some stuff, when he talks about the mother-father dynamic and the gangs, he be on point. It is what it is. He be on point. Even though he tried to slander us, and then we showed all kind of videos with Northern Kingdom bringing the word of God out. It is what it is. Look, y'all not going to destroy us. This is a nondestroyable movement because it's not made by man. We wasn't raised in this. We woke up one day, saw a YouTube video, and the spirit resonated, and then we said, "You know what? Let me learn more." And here we are. What good did the Christian church do? They subject themselves to politics. They subject themselves to the economy. They subject themselves to Esau fullheartedly. They subject themselves to everything that they can in order for them to stay ahead. That's what the Pharisees did. Said, "We have no king but Caesar." That's why they telling y'all to go and vote. The Democratic and the Republican party, it's the same bird. Left wing, right wing, same eagle. And you don't have nothing that they don't want give you. If they don't want to give it to you, you ain't going to have it.
+*[[1:39:22](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5962s)]* **Not made by man** — Go to the Charleston White video. And I don't agree with a lot of stuff that he say, but some stuff, when he talks about the mother-father dynamic and the gangs, he be on point. It is what it is. He be on point. Even though he tried to slander us, and then we showed all kind of videos with Northern Kingdom bringing the word of God out. It is what it is. Look, y'all not going to destroy us. This is a nondestroyable movement because it's not made by man. We wasn't raised in this. We woke up one day, saw a YouTube video, and the spirit resonated, and then we said, "You know what? Let me learn more." And here we are. What good did the Christian church do? They subject themselves to politics. They subject themselves to the economy. They subject themselves to Esau fullheartedly. They subject themselves to everything that they can in order for them to stay ahead. That's what the Pharisees did. Said, "We have no king but Caesar." That's why they telling y'all to go and vote. The Democratic and the Republican party, it's the same bird. Left wing, right wing, same eagle. And you don't have nothing that they don't want give you. If they don't want to give it to you, you ain't going to have it.
 
 *[[1:39:48](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=5988s)]* **In The News: Charleston White video. Charleston White, in the clip: "Children hate their fathers. Check this out. They mama raised them to resent us. ... Do you know what it's like to be a boy, not to have a hero? Mama kill his hero."** — Hold on. You not going to tell me that this dude ain't watching the Bishop? How you end that quote off quoting the Bishop? But what he said was right. What he said was right.
 
 *[[1:41:28](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6088s)]* **In The News: Charleston White, in the clip: "He was playing in mama high heels first."** — Cuz I watched my son do that. He didn't play in his mama's shoes. He put on my camp boots when he was like two years old. Why? Because that's what he see daddy do. That's what The Vanishing Family said. Children do what they see. That's why a lot of these brothers don't have no emotional intelligence because a lot of times women don't have emotional intelligence. They go off of how they feel. And that's what a lot of these young boys do nowadays. They're overly emotional. When a woman is overly emotional, she'll cuss you out. She'll throw a temper tantrum. Now, the men when they have a temper tantrum, they shooting people. They're being violent. They stabbing. Same emotional outbursts. One is more violent because one is a man. That's why it's important for fathers to be there. That's why it's important for our image as fathers to be there. And don't expect white folk to do it. We got to take back our image. We got to take back our community.
 
-**[Sirach 7:23-26](/bible/sirach/7#v23)**  *[[1:43:53](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6233s)]*
+**[Sirach 7:23-26](/bible/sirach/7#v23)**  *[[1:44:56](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6296s)]*
 
 - There's this video that I have. I saw this video yesterday. I had to add it in there simply because women be putting a battery in some of these brothers' backs. Women be putting a battery in some of these brothers' backs. Some of these weak men, they be putting batteries in your backs to go head first for them in some stuff that ain't even your business.
 
@@ -469,21 +469,21 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 
 *[[1:50:26](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6626s)]* **In The News: The father, in the clip: "So please, please, in God's name, can you please let her let me see my kids?"** — "Well, every time I come around to try to see my kids, she trying to sleep with me." Wait, hold on. What you saying? "Yeah, she's trying to sleep." What you talking about? This is what happens. That's the drama of baby mama, baby daddy. Every time y'all get back together. Oh yeah, there's a little flicker there. That's the dysfunction that happens. You understand? Don't go having a battery in your back thinking that, oh yeah, I'mma go in there and I'mma show this dude. No, you're not. You're not going to show anybody anything other than you're a fool. Just chill. That's all you got to do. Don't go headlong into something that's not your business. That's why it's important for us to be married. Cuz you know that conversation would not have happened if that was a married couple. "I'm their new daddy." Can't no man ever call my phone and say, "Yeah, I'm the daddy to your kids." No, you're not. The hell? My kids live with me and my wife. You must have the wrong number. It's not going to happen like that.
 
-**[Proverbs 20:7](/bible/proverbs/20#v7)**  *[[1:53:00](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6780s)]*
+**[Proverbs 20:7](/bible/proverbs/20#v7)**  *[[1:53:21](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6801s)]*
 
 > <sup>[7](/bible/proverbs/20#v7)</sup> The just man walketh in his integrity: his children are blessed after him.
 
 - The just man walketh in his integrity: When a man has integrity, that's when his children are blessed. You can't have blessed children and lack integrity. Integrity will keep you faithful. Integrity will make you know, you know what, the laws of God say I got to marry this woman. All right, this what I'm going to do. And that's what a lot of us did. A lot of us didn't come into this truth married. I ain't come into this truth married. When I came into the truth, me and my wife was shacked up. We was boyfriend and girlfriend. You understand? Integrity came into play when leadership did so many classes talking about boyfriend and girlfriend and marriage. It was integrity that said, "Hey, you know what? We need to get married, bro. We need to get married. If you serious about this truth, we need to get married. If not, you can leave and then we'll call this that. But we need to get married." That's integrity. Integrity is not committing adultery. Integrity is not having outside children. That is when your children will be blessed.
 
 
-**[Proverbs 17:6](/bible/proverbs/17#v6)**  *[[1:53:48](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6828s)]*
+**[Proverbs 17:6](/bible/proverbs/17#v6)**  *[[1:54:45](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6885s)]*
 
 > <sup>[6](/bible/proverbs/17#v6)</sup> Children’s children are the crown of old men; and the glory of children are their fathers.
 
 - Children's children are the crown of old men: Children's children are the honor. That's why those of y'all whose grandfathers are still alive, just go talk to him. Just go talk to him. No matter how ornery he may have gotten over the years, he love his grandbabies. His children's children, he loved his grandbabies. Why? Because that's a blessing from his loins. His children had children and he was able to see them among our community. The way that our males be dying so fast, that's a blessing. You want that. You want that to happen. Why? Because that's the honor that's due. A man watching his son's sons grow up. Come on, man. That's why culturally we've always valued marriage and children. It's always been a part of our culture, because it's always been in this Bible for us to do so.
 
 
-**[Psalms 128:1-6](/bible/psalms/128#v1)**  *[[1:54:43](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6883s)]*
+**[Psalms 128:1-6](/bible/psalms/128#v1)**  *[[1:56:29](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=6989s)]*
 
 > <sup>[1](/bible/psalms/128#v1)</sup> Blessed is every one that feareth the Lord; that walketh in his ways.
 >
@@ -506,7 +506,7 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 
 *[[2:00:36](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=7236s)]* **In The News: Video: fathers versus a capitalist system. The speaker, in the clip: "Most of the court order, the very common court order, is the dad can see his kid every other weekend. ... What you want that man to teach those children in 4 days a month is beyond me."** — So that's the catch 22 that we have. You understand? That's the catch 22 that we have where you have kids but you can only spend certain amount of time with them. We destroying all of that.
 
-**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[2:02:00](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=7320s)]*
+**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[2:03:00](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=7380s)]*
 
 - All right. So the fact of the matter is this class was to show that the deadbeat dad is a lie, because we are the most active fathers out of every demographic. We live with our children. Marriage is promoted, and there's a small amount of them that are doing the wrong thing and they are not the majority. They are not the ones that's speaking for us. We're coming back to control our image, and we're coming back to show that the true men of God, the Israelite man, we're going to be the fathers and the saviors of our nation.
 
@@ -517,7 +517,7 @@ Reading from *Behold a Pale Horse* by Bill Cooper (on screen)  *[[1:10:57](https
 
 ## In Closing
 
-*[[2:03:27](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=7407s)]* All right. So all praise to the Most High. I pray that y'all got some sort of edification out of today. Subscribe to IUIC Austin 12 tribes. We on the rise. Shalom.
+*[[2:03:22](https://www.youtube.com/watch?v=-xtTaGjlrCU&t=7402s)]* All right. So all praise to the Most High. I pray that y'all got some sort of edification out of today. Subscribe to IUIC Austin 12 tribes. We on the rise. Shalom.
 
 ---
 
