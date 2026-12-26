@@ -2,7 +2,7 @@
 title: "Christmas: The Holiday of the Master and His Slaves"
 slug: "2026/2026-12-26-christmas-the-holiday-of-the-master-and-his-slaves"
 date: "2026-12-26"
-teacher: ""
+teacher: "Deacon Eythan"
 description: "IUIC in the ClassRoom · 2026-12-26"
 tags: ["IUIC in the ClassRoom", "christ", "idolatry"]
 ---
