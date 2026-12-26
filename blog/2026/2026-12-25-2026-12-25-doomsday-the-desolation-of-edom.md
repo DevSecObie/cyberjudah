@@ -490,9 +490,14 @@ Reading from *A History of Women in America*, p. 338  *[[2:01:26](https://www.yo
 </div>
 
 
+*[[2:03:09](https://www.youtube.com/watch?v=623hyePyTmI&t=7389s)]* Kevin Lynch, he came up with the bright idea. Let's make a musical of a man that had a knee on his neck for eight minutes and called for his mama that was already in the afterlife. This is how they mock us, y'all.
+
+
 **[Wisdom of Solomon 12:10](/bible/wisdom-of-solomon/12#v10)**  *[[2:05:36](https://www.youtube.com/watch?v=623hyePyTmI&t=7536s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/12#v10)</sup> But executing thy judgments upon them by little and little, thou gavest them place of repentance, not being ignorant that they were a naughty generation, and that their malice was bred in them, and that their cogitation would never be changed.
+
+- their cogitation would never be changed: That's why they can hang you and take a picture under you and smile.
 
 
 **[Isaiah 14:23](/bible/isaiah/14#v23)**  *[[2:07:58](https://www.youtube.com/watch?v=623hyePyTmI&t=7678s)]*
@@ -580,7 +585,14 @@ Reading from Thomas Jefferson, read on screen  *[[2:13:37](https://www.youtube.c
 >
 > <sup>[15](/bible/micah/5#v15)</sup> And I will execute vengeance in anger and fury upon the heathen, such as they have not heard.
 
-- such as they have not heard: What did Thomas Jefferson say? The Almighty has no attribute which can take side with us in such a contest. God said, "I'mma do something that you ain't never heard in your life before." You can't even imagine what he going to do with all the power he got when he come back.
+- such as they have not heard: What did Thomas Jefferson say? The Almighty has no attribute which can take side with us in such a contest. There's been some destruction. They've dropped an atomic bomb. They dropped two nuclear bombs on the people and seen the remnants of what it done. God said, "I'mma do something that you ain't never heard in your life before." You can't even imagine what he going to do with all the power he got when he come back.
+
+
+*[[2:22:30](https://www.youtube.com/watch?v=623hyePyTmI&t=8550s)]* You the northern kingdom, you think they love you? You think they see you separate from … and black fatigue? Nope. They see you the same way they see us. The only people you going to join with in the end of days is your brothers.
+
+*[[2:26:50](https://www.youtube.com/watch?v=623hyePyTmI&t=8810s)]* They use the black man's civil rights of us getting lynched, hung, Jim Crowed to step on our back and get closer to where the white man is.
+
+*[[2:27:36](https://www.youtube.com/watch?v=623hyePyTmI&t=8856s)]* Ain't no damn language barrier. It's hatred. Everybody always want to put it off on something else instead of calling it what it really is. It's hatred for us just like all nations have for us.
 
 
 **[2 Esdras 15:46-47](/bible/2-esdras/15#v46)**  *[[2:28:03](https://www.youtube.com/watch?v=623hyePyTmI&t=8883s)]*
@@ -589,7 +601,7 @@ Reading from Thomas Jefferson, read on screen  *[[2:13:37](https://www.youtube.c
 >
 > <sup>[47](/bible/2-esdras/15#v47)</sup> Woe be unto thee, thou wretch, because thou hast made thyself like unto her; and hast decked thy daughters in whoredom, that they might please and glory in thy lovers, which have always desired to commit whoredom with thee!
 
-- thou hast made thyself like unto her: Always wanted to be like her.
+- thou hast made thyself like unto her: Always wanted to be like her. The same way that Esau feel about us is the same way Moab feel about us. Moab got doomsday coming to their ass, too. They ain't exempt for it either.
 
 
 **[2 Esdras 16:1-2](/bible/2-esdras/16#v1)**  *[[2:28:12](https://www.youtube.com/watch?v=623hyePyTmI&t=8892s)]*
@@ -611,7 +623,7 @@ Reading from Thomas Jefferson, read on screen  *[[2:13:37](https://www.youtube.c
 
 > <sup>[10](/bible/zephaniah/2#v10)</sup> This shall they have for their pride, because they have reproached and magnified themselves against the people of the Lord of hosts.
 
-- This shall they have for their pride: For their pride against the children of Israel.
+- This shall they have for their pride: For their pride against the children of Israel. They don't care nothing about your kids, nothing about your people. You better open up your eyes that Moab has always been prideful.
 
 
 **[Revelation 19:11-15](/bible/revelation/19#v11)**  *[[2:33:24](https://www.youtube.com/watch?v=623hyePyTmI&t=9204s)]*
@@ -639,7 +651,7 @@ Reading from Thomas Jefferson, read on screen  *[[2:13:37](https://www.youtube.c
 
 - leaped down from heaven out of thy royal throne: He jumping off the throne from the heavens. That's what you read about Judah Maccabees when he was at war. He gave the speech and then he was the first one to jump in the battle. He going to be in the heavens talking to the angels that he rolling with, with the armies.
 
-- into the midst of a land of destruction: He coming back when it's destroyed. During the destruction, he said, "I'm going to finish this off."
+- into the midst of a land of destruction: He coming back when it's destroyed. During the destruction, he said, "I'm going to finish this off." And he leaping down from the heaven the same way he did in Egypt. And he's spilling everybody's blood of the other nations.
 
 
 **[Isaiah 63:1](/bible/isaiah/63#v1)**  *[[2:36:32](https://www.youtube.com/watch?v=623hyePyTmI&t=9392s)]*
@@ -655,18 +667,18 @@ Reading from Thomas Jefferson, read on screen  *[[2:13:37](https://www.youtube.c
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
-- For the Lord will have mercy on Jacob, and will yet choose Israel: Now we know who he coming back to save. It's Israel. Stop letting them lie to you about John 3:16.
+- For the Lord will have mercy on Jacob, and will yet choose Israel: Now we know who he coming back to save. It's Israel. White man even know there ain't nothing in God that will make him choose our side after what we've done. Stop letting them lie to you about John 3:16.
 
 > <sup>[2](/bible/isaiah/14#v2)</sup> And the people shall take them, and bring them to their place: and the house of Israel shall possess them in the land of the Lord for servants and handmaids: and they shall take them captives, whose captives they were; and they shall rule over their oppressors.
 
-- and they shall rule over their oppressors: That's what's waiting on us.
+- and they shall rule over their oppressors: That's what's waiting on us. If Israel ain't saved then all the wrath of the Almighty God can't come. He got some pent up anger that he wants to take out. And guess who he chose to do it? Esau the white man. He already got us. We scattered all over the earth. We in slavery. We on the bottom. He already got it out on us. And Moab going down with him, too.
 
 
 **[Isaiah 13:15](/bible/isaiah/13#v15)**  *[[2:39:09](https://www.youtube.com/watch?v=623hyePyTmI&t=9549s)]*
 
 > <sup>[15](/bible/isaiah/13#v15)</sup> Every one that is found shall be thrust through; and every one that is joined unto them shall fall by the sword.
 
-- every one that is joined unto them shall fall by the sword: You bet not be celebrating they Christmas. Cuz if you join hand in hand with them, you going to fall by the sword as well.
+- every one that is joined unto them shall fall by the sword: That's the warning from God during doomsday. You negroes bet not be around them. You bet not be holding hands. You bet not be celebrating they Christmas. Cuz if you join hand in hand with them, you going to fall by the sword as well.
 
 
 *[[2:39:51](https://www.youtube.com/watch?v=623hyePyTmI&t=9591s)]* **In The News: A preacher on Christmas: "It's pagan holiday, so we should not celebrate it."** — So that means don't do it then. What he's saying is, I know this is wrong, but leave us the hell alone. I'm going to do it anyway.
