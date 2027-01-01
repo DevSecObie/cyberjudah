@@ -12,5 +12,12 @@
     "status": "upcoming",
     "scheduledStart": "2027-01-04T17:00:00Z",
     "actualStart": ""
+  },
+  "ohjhfqd25lA": {
+    "channel": "IUICintheClassRoom",
+    "title": "The Life & Wisdom of King Solomon",
+    "status": "live",
+    "scheduledStart": "2027-01-01T21:55:13Z",
+    "actualStart": "2027-01-01T21:55:26Z"
   }
 }
